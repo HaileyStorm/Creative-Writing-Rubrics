@@ -39,7 +39,7 @@ from .core import (
 )
 from .paths import prompts_dir, schema_dir
 from .weights import materialize_weight_profile
-from . import codex_receipts, codex_receipts_v2, codex_receipts_v3, codex_receipts_v4, codex_receipts_v5
+from . import codex_receipts, codex_receipts_v2, codex_receipts_v3, codex_receipts_v4, codex_receipts_v5, codex_receipts_v6
 
 
 MAX_RESPONSE_BYTES = 16 * 1024 * 1024
@@ -544,6 +544,8 @@ def _codex_receipt_reader(policy: str):
         return codex_receipts_v4
     if policy == codex_receipts_v5.POLICY:
         return codex_receipts_v5
+    if policy == codex_receipts_v6.POLICY:
+        return codex_receipts_v6
     raise HBQError("Unknown Codex receipt policy")
 
 
@@ -646,9 +648,9 @@ def _call_codex(
     ]
     if receipt_reader is codex_receipts_v4:
         arguments[1:1] = codex_receipts_v4.LAUNCH_ARGUMENTS
-    elif receipt_reader is codex_receipts_v5:
+    elif receipt_reader in {codex_receipts_v5, codex_receipts_v6}:
         try:
-            arguments[1:1] = codex_receipts_v5.launch_arguments(output_dir)
+            arguments[1:1] = receipt_reader.launch_arguments(output_dir)
         except (OSError, ValueError) as exc:
             raise HBQError(f'Frozen tools-off catalog differs: {exc}') from exc
     if native_receipt:
@@ -693,9 +695,9 @@ def _call_codex(
         command = _command_argv(executable, arguments)
         if before_provider_attempt is not None:
             before_provider_attempt()
-        if receipt_reader is codex_receipts_v5:
+        if receipt_reader in {codex_receipts_v5, codex_receipts_v6}:
             try:
-                codex_receipts_v5.frozen_catalog(output_dir)
+                receipt_reader.frozen_catalog(output_dir)
             except (OSError, ValueError) as exc:
                 raise HBQError(f'Frozen tools-off catalog differs before dispatch: {exc}') from exc
     except BaseException:
@@ -3629,19 +3631,19 @@ def run_judge(
         raise HBQError("provider must be 'openai', 'codex', 'grok', or 'nous'")
     catalog_raw = None
     catalog_source = None
-    if codex_receipt_policy == codex_receipts_v5.POLICY:
+    if codex_receipt_policy in {codex_receipts_v5.POLICY, codex_receipts_v6.POLICY}:
         if codex_model_catalog_path is None or model != 'gpt-6.1-sol' or reasoning != 'high':
-            raise HBQError('V5 requires the qualified catalog path and gpt-6.1-sol/high')
+            raise HBQError('V5/V6 requires the qualified catalog path and gpt-6.1-sol/high')
         catalog_source = Path(codex_model_catalog_path).resolve()
         try:
             catalog_raw = codex_receipts_v5.catalog_bytes(catalog_source)
         except (OSError, ValueError, KeyError, TypeError) as exc:
             raise HBQError(f'Invalid tools-off catalog: {exc}') from exc
     elif codex_model_catalog_path is not None:
-        raise HBQError('codex_model_catalog_path requires the V5 receipt policy')
+        raise HBQError('codex_model_catalog_path requires the V5 or V6 receipt policy')
     codex_binding = None
     if codex_receipt_policy is not None:
-        if (codex_receipt_policy not in {codex_receipts.POLICY, codex_receipts_v2.POLICY, codex_receipts_v3.POLICY, codex_receipts_v4.POLICY, codex_receipts_v5.POLICY} or provider != "codex"
+        if (codex_receipt_policy not in {codex_receipts.POLICY, codex_receipts_v2.POLICY, codex_receipts_v3.POLICY, codex_receipts_v4.POLICY, codex_receipts_v5.POLICY, codex_receipts_v6.POLICY} or provider != "codex"
                 or batch_attempts != 1 or attempt_lifecycle_policy != ATTEMPT_LIFECYCLE_POLICY
                 or response_schema_mode != "batch_question_ids_v1"):
             raise HBQError("Native Codex receipt policy requires codex, one attempt, terminal_sidecar_v1 and batch_question_ids_v1")

@@ -475,3 +475,21 @@ policy. V1–V4 source/receipt meanings remain unchanged; source-pinned old runs
 their original runner. The catalog/configuration and observed activity remain
 operational evidence, not provider authentication, complete backend inventory or
 an absolute single-transmission guarantee.
+
+
+### Goals-disabled catalog receipts for new runs
+
+`codex_native_rollout_catalog_goals_off_v6` retains the V5 catalog, record admission
+and one-attempt requirements and adds `--disable goals` to the process-local
+launch. V6 binds `goals: false`, its exact reader and the unchanged V5 binding.
+Its receipt nests the original-byte V5 projection under its actual V5 identity;
+it does not relabel a V5 receipt or modify V5 globals. The additional flag addresses
+the goal tools observed with the preceding profile in full native execution.
+
+Use the same explicit `codex_model_catalog_path` and qualified Sol/high catalog.
+V6 preserves V5's frozen-copy, source/path drift, pre-launch check and rejected
+raw-record retention rules. Switching an existing V5 run to V6 fails configuration
+equality before dispatch; only fresh runs may select V6. V1–V5 remain historical
+contracts requiring their original source-pinned runner. A zero-tool native
+rendering check is operational evidence for the reviewed runtime, not proof of
+backend identity, complete future tool inventory or physical-send cardinality.
