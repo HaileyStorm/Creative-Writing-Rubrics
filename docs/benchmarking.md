@@ -493,3 +493,35 @@ equality before dispatch; only fresh runs may select V6. V1–V5 remain historic
 contracts requiring their original source-pinned runner. A zero-tool native
 rendering check is operational evidence for the reviewed runtime, not proof of
 backend identity, complete future tool inventory or physical-send cardinality.
+
+
+### Explicit global-instruction-augmented receipts for new runs
+
+`codex_native_rollout_agents_augmented_v7` is a separately configured augmented
+condition for fresh Sol/high grading. It keeps the V6 catalog, goals-off, tools-off
+and retry controls. Its V5-derived original-byte projector requires exactly one
+additional user message typed as `agents_md.instructions` plus
+`environments.environment_context`, with exactly two input-text parts and the
+bound turn. The first part must be exactly 19,852 UTF-8 bytes with SHA-256
+`1b5e814b09357ccd0bbc472fac0c6dec96755e8778b6bca45c955117489c3ee4`.
+The environment remains variable; receipts record its actual byte count/hash and
+the original message-line hash. Exactly one separate `user.text` prompt must still
+equal the frozen grading prompt. Missing, changed or repeated instructions fail.
+
+Before dispatch V7 reads the selected `CODEX_HOME/AGENTS.md`, checks exact source
+SHA-256 `628d4c5c2ef7d31d546c847753b0865ce797351e0eb91f1f459220acb4c58c13`,
+and checks the observed no-directory native wrapper around its UTF-8 trimmed body.
+The wrapper is `# AGENTS.md instructions`, two newlines, `<INSTRUCTIONS>`, newline,
+the body, newline, `</INSTRUCTIONS>`. Source path/hash/size and wrapped hash/size
+are bound into run configuration and rechecked immediately before launch;
+post-run admission checks the actual first part. Source construction matches the
+reviewed native UserInstructions format and saved run readback, not an attestation
+of the installed executable's source. Environment contents are hashed as observed,
+not presumed constant or instruction-free.
+
+This is an AGENTS-and-environment-augmented condition and must never be described
+as pristine or pooled silently with a condition lacking those instructions.
+Original bytes, strict JSON/item/tool checks, capture/replay and no-resend rules
+remain. V1–V6 sources and receipts remain unchanged: V7 cannot upgrade, repair,
+reclassify or resend any old V6 attempt. Use fresh inputs/attempt identities under
+the approved study; existing source-pinned runs require their original runner.
