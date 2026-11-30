@@ -39,7 +39,7 @@ from .core import (
 )
 from .paths import prompts_dir, schema_dir
 from .weights import materialize_weight_profile
-from . import codex_receipts, codex_receipts_v2, codex_receipts_v3, codex_receipts_v4
+from . import codex_receipts, codex_receipts_v2, codex_receipts_v3, codex_receipts_v4, codex_receipts_v5
 
 
 MAX_RESPONSE_BYTES = 16 * 1024 * 1024
@@ -542,6 +542,8 @@ def _codex_receipt_reader(policy: str):
         return codex_receipts_v3
     if policy == codex_receipts_v4.POLICY:
         return codex_receipts_v4
+    if policy == codex_receipts_v5.POLICY:
+        return codex_receipts_v5
     raise HBQError("Unknown Codex receipt policy")
 
 
@@ -644,6 +646,11 @@ def _call_codex(
     ]
     if receipt_reader is codex_receipts_v4:
         arguments[1:1] = codex_receipts_v4.LAUNCH_ARGUMENTS
+    elif receipt_reader is codex_receipts_v5:
+        try:
+            arguments[1:1] = codex_receipts_v5.launch_arguments(output_dir)
+        except (OSError, ValueError) as exc:
+            raise HBQError(f'Frozen tools-off catalog differs: {exc}') from exc
     if native_receipt:
         arguments.remove("--ephemeral")
     if capture_jsonl_events:
@@ -686,6 +693,11 @@ def _call_codex(
         command = _command_argv(executable, arguments)
         if before_provider_attempt is not None:
             before_provider_attempt()
+        if receipt_reader is codex_receipts_v5:
+            try:
+                codex_receipts_v5.frozen_catalog(output_dir)
+            except (OSError, ValueError) as exc:
+                raise HBQError(f'Frozen tools-off catalog differs before dispatch: {exc}') from exc
     except BaseException:
         release_event_reservation()
         raise
@@ -3586,6 +3598,7 @@ def run_judge(
     codex_receipt_policy: str | None = None,
     response_json_policy: str | None = None,
     selector_policy: str | None = None,
+    codex_model_catalog_path: str | Path | None = None,
 ) -> dict[str, Any]:
     """Judge one artifact against one bundle, checkpointing every batch.
 
@@ -3614,9 +3627,21 @@ def run_judge(
 
     if provider not in {"openai", "codex", "grok", "nous"}:
         raise HBQError("provider must be 'openai', 'codex', 'grok', or 'nous'")
+    catalog_raw = None
+    catalog_source = None
+    if codex_receipt_policy == codex_receipts_v5.POLICY:
+        if codex_model_catalog_path is None or model != 'gpt-6.1-sol' or reasoning != 'high':
+            raise HBQError('V5 requires the qualified catalog path and gpt-6.1-sol/high')
+        catalog_source = Path(codex_model_catalog_path).resolve()
+        try:
+            catalog_raw = codex_receipts_v5.catalog_bytes(catalog_source)
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            raise HBQError(f'Invalid tools-off catalog: {exc}') from exc
+    elif codex_model_catalog_path is not None:
+        raise HBQError('codex_model_catalog_path requires the V5 receipt policy')
     codex_binding = None
     if codex_receipt_policy is not None:
-        if (codex_receipt_policy not in {codex_receipts.POLICY, codex_receipts_v2.POLICY, codex_receipts_v3.POLICY, codex_receipts_v4.POLICY} or provider != "codex"
+        if (codex_receipt_policy not in {codex_receipts.POLICY, codex_receipts_v2.POLICY, codex_receipts_v3.POLICY, codex_receipts_v4.POLICY, codex_receipts_v5.POLICY} or provider != "codex"
                 or batch_attempts != 1 or attempt_lifecycle_policy != ATTEMPT_LIFECYCLE_POLICY
                 or response_schema_mode != "batch_question_ids_v1"):
             raise HBQError("Native Codex receipt policy requires codex, one attempt, terminal_sidecar_v1 and batch_question_ids_v1")
@@ -3625,6 +3650,10 @@ def run_judge(
         codex_binding = {**_codex_receipt_reader(codex_receipt_policy).binding(), "policy_sha256": _sha256_bytes(Path(__file__).read_bytes()),
                          "codex_home_sha256": _sha256_bytes(
             str(Path(os.environ["CODEX_HOME"]).resolve()).encode("utf-8"))}
+    if catalog_raw is not None:
+        codex_binding['model_catalog'] = {'source_path': str(catalog_source),
+            'path': codex_receipts_v5.CATALOG_FILE, 'bytes': len(catalog_raw),
+            'sha256': codex_receipts_v5.CATALOG_SHA256, 'profile': codex_receipts_v5.PROFILE}
     if response_schema_mode not in {None, "batch_question_ids_v1"}:
         raise HBQError("Unknown response_schema_mode")
     if not model.strip():
@@ -4030,6 +4059,16 @@ def run_judge(
     if response_schema_mode is not None:
         _complete_batch_schema_initialization(destination, dict(prior_manifest) if prior_manifest is not None else manifest, batch_schema_records, batch_schema_raw)
         _validate_batch_schema_inventory(destination, batch_schema_records, batch_schema_raw)
+
+    if catalog_raw is not None:
+        frozen_path = destination / codex_receipts_v5.CATALOG_FILE
+        if prior_manifest is None:
+            with frozen_path.open('xb') as catalog_handle:
+                catalog_handle.write(catalog_raw)
+        try:
+            codex_receipts_v5.frozen_catalog(destination)
+        except (OSError, ValueError) as exc:
+            raise HBQError(f'Frozen tools-off catalog differs: {exc}') from exc
 
     completed = _load_completed(verdicts_path)
     checkpointed, checkpoint_count, previous_checkpoint_sha256 = _load_checkpoints(

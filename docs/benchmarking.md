@@ -445,3 +445,33 @@ V1–V3 implementations and meanings are preserved. Do not relabel old receipts,
 upgrade policies on resume or use the alias with those older policies. Frozen
 runs require their original source-pinned runner; new runner bytes do not migrate
 them. V4 applies only to newly configured runs.
+
+
+### Catalog tools-off receipts for new Sol/high runs
+
+`codex_native_rollout_catalog_tools_off_v5` adds the qualified
+`sol_no_tools_20261130` model catalog (SHA-256
+`d376ce60d4b652bc716126ff4e260205474c63b81dc4822bda4dacb2186c8df6`)
+to the V4 process-local launch settings. Pass its absolute source file as
+`run_judge(codex_model_catalog_path=...)`. V5 requires `gpt-6.1-sol`/`high`.
+The source path and exact bytes/hash/profile are bound into run configuration;
+a create-only `codex-model-catalog.json` copy is initialized after response-schema
+initialization and used by the CLI. Missing or changed retained copies stop resume;
+source/path changes cannot silently rebind the run. Checkpoint replay also checks
+the retained catalog, and it is reread immediately before each native launch.
+A partial initialization is retained for reconciliation, never overwritten.
+
+The launch additionally disables `sleep_tool` and `current_time_reminder`, disables
+experimental request-user-input, and disables multi-agent v2 native tools. The
+existing read-only sandbox and tools-off settings remain. These settings address
+the native extra tool surfaces observed in the failed V4 run; that run remains
+held and cannot be resent or upgraded.
+
+V5 parses original rollout bytes and accepts at most one response-item
+`configuration_update` with exactly `type` plus `reasoning: {effort: <requested>}`.
+Unknown fields, changed effort, repeated updates, `additional_tools` fields and
+tool activity are rejected. No records are stripped or projected into a historical
+policy. V1–V4 source/receipt meanings remain unchanged; source-pinned old runs need
+their original runner. The catalog/configuration and observed activity remain
+operational evidence, not provider authentication, complete backend inventory or
+an absolute single-transmission guarantee.
