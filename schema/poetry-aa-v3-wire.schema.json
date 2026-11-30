@@ -1,0 +1,84 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "abstention_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "result": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "explanation": {
+                "type": "string"
+              },
+              "quote": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "quote",
+              "explanation"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "limitations": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "method": {
+          "enum": [
+            "poetry_aa_published_question_endpoints_wire_v3"
+          ],
+          "type": "string"
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "score": {
+          "type": "integer"
+        },
+        "strengths": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "method",
+        "score",
+        "rationale",
+        "strengths",
+        "limitations",
+        "evidence"
+      ],
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "SCORED",
+        "CANNOT_ASSESS"
+      ],
+      "type": "string"
+    }
+  },
+  "required": [
+    "status",
+    "result",
+    "abstention_reason"
+  ],
+  "type": "object"
+}

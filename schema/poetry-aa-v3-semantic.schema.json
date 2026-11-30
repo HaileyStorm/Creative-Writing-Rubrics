@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "else": {
+        "properties": {
+          "abstention_reason": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "result": {
+            "type": "null"
+          }
+        }
+      },
+      "if": {
+        "properties": {
+          "status": {
+            "const": "SCORED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "abstention_reason": {
+            "type": "null"
+          },
+          "result": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  ],
+  "properties": {
+    "abstention_reason": {
+      "maxLength": 1600,
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "result": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "explanation": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "quote": {
+                "maxLength": 500,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "quote",
+              "explanation"
+            ],
+            "type": "object"
+          },
+          "maxItems": 3,
+          "minItems": 1,
+          "type": "array"
+        },
+        "limitations": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 4,
+          "minItems": 0,
+          "type": "array"
+        },
+        "method": {
+          "const": "poetry_aa_published_question_endpoints_wire_v3"
+        },
+        "rationale": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "score": {
+          "maximum": 7,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "strengths": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 4,
+          "minItems": 0,
+          "type": "array"
+        }
+      },
+      "required": [
+        "method",
+        "score",
+        "rationale",
+        "strengths",
+        "limitations",
+        "evidence"
+      ],
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "SCORED",
+        "CANNOT_ASSESS"
+      ]
+    }
+  },
+  "required": [
+    "status",
+    "result",
+    "abstention_reason"
+  ],
+  "type": "object"
+}
