@@ -415,3 +415,33 @@ Hide author and model identity. Shuffle candidate order. Do not reward length or
 ## What this is not
 
 HBQ-RS does not claim human-agreement proof from syntax checks or a single uncalibrated model. Calibrate against a labeled set before treating deltas as significant.
+
+
+### Named ChatGPT CLI receipts for new runs
+
+`codex_native_rollout_named_chatgpt_v4` is an explicit opt-in native receipt
+policy. It retains unique-key/finite JSON and classified non-tool item admission,
+but requires the distinct `cwr_no_retry` provider identity in session metadata
+and rejects conflicting turn/applied provider settings. Original rollout and
+CLI event bytes are retained and hashed; the alias is never projected as `openai`.
+
+Only this policy adds process-local CLI configuration selecting `cwr_no_retry`,
+forcing ChatGPT login, requiring OpenAI authentication, disabling WebSockets and
+setting HTTP and stream retry budgets to zero. It sets no endpoint URL or API
+key. Existing tool-disable flags and the environment allowlist still apply.
+The installed CLI rejects retry overrides for its reserved built-in `openai`
+provider; the separate name expresses these settings without persistent config
+changes. Native config acceptance is not authenticated transport acceptance.
+
+The binding records the exact launch policy, reader/dependency hashes, runner
+hash and declared home. Use one attempt, `terminal_sidecar_v1` and
+`batch_question_ids_v1`, as for the preceding native receipt policies. A failed
+or ambiguous attempt remains retained and cannot be automatically resent.
+These controls and receipts do not attest current Desktop-account equality,
+backend identity, complete enabled tool inventory, or one physical transmission:
+auth recovery and other transport behavior can be separate from retry budgets.
+
+V1–V3 implementations and meanings are preserved. Do not relabel old receipts,
+upgrade policies on resume or use the alias with those older policies. Frozen
+runs require their original source-pinned runner; new runner bytes do not migrate
+them. V4 applies only to newly configured runs.
