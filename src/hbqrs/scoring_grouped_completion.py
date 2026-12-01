@@ -12,7 +12,8 @@ import math
 from pathlib import Path
 from . import core, scoring_v2
 
-CORE_SHA256 = '08255abf84727f24c26475e2374eb5b85621ba0b6553284182ce9c0bd4706602'
+# Reviewed validator-only core change; compilation and scoring are unchanged.
+CORE_SHA256 = '47b7c589f83969d3112bf9db0ba842eac5a63fe5efa8a19249ab44afc8901b3e'
 MAX_GROUP_ASSIGNMENTS = 531441
 MAX_WORK_UNITS = 50000000
 STATES = ('NO', 'YES', 'NOT_APPLICABLE')

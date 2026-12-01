@@ -3,7 +3,7 @@ import copy
 
 import pytest
 
-from hbqrs import core, scoring_completion_envelope, scoring_grouped_completion
+from hbqrs import completion_readiness, core, scoring_completion_envelope, scoring_grouped_completion
 
 
 def test_grouped_v3_contract_admission_and_historical_compatibility(modules, bundles):
@@ -36,6 +36,12 @@ def test_grouped_v3_contract_admission_and_historical_compatibility(modules, bun
         admission_policy='strict_import_v3')
     assert (strict['lower'], strict['upper']) == (
         exhaustive['numeric_completion_bounds']['lower'], exhaustive['numeric_completion_bounds']['upper'])
+    readiness = completion_readiness.readiness(
+        modules, bundle, records, artifact_id='synthetic', task_contract=contract,
+        admission_policy='strict_import_v3', threshold=0)
+    assert readiness['completion_readiness']['status'] == 'AVAILABLE'
+    assert readiness['completion_readiness']['bounds'] == exhaustive['numeric_completion_bounds']
+    assert readiness['completion_readiness']['relation'] == 'ROBUSTLY_MEETS'
     assert admission['policy'] == 'strict_import_v3'
     assert len(admission['task_contract_schema_sha256']) == 64
     assert (modules, bundle, records, contract) == before
