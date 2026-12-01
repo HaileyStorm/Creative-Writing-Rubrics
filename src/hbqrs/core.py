@@ -358,6 +358,8 @@ def validate_registry(
 
     for bundle in bundles:
         bundle_id = bundle.get("bundle_id", "<missing>")
+        if "module_ids" in bundle and not isinstance(bundle["module_ids"], list):
+            errors.append(f"Bundle {bundle_id} module_ids must be a list")
         try:
             _validate_coverage_policy(bundle)
         except HBQError as exc:
@@ -454,6 +456,15 @@ def validate_registry(
                     for err in validator.iter_errors(record):
                         location = "/".join(str(p) for p in err.absolute_path)
                         errors.append(f"Schema bundle {record.get('bundle_id')}/{location}: {err.message}")
+    # Reuse compilation's selected-weight arithmetic and aggregate guards.  A
+    # structurally valid registry must not validate successfully when its finite
+    # factors underflow or overflow during the actual compilation arithmetic.
+    if not errors:
+        for bundle in bundles:
+            try:
+                compile_bundle(modules, bundle)
+            except HBQError as exc:
+                errors.append(str(exc))
     return errors
 
 
