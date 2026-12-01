@@ -237,6 +237,28 @@ schema hash in the admission receipt. `strict_import_v1` and `strict_import_v2`
 retain their historical verdict-admission behavior for reproducibility. This
 checks structure, not whether evidence or quotations are grounded in the source.
 
+For new direct score imports, opt into `strict_import_v4`. It retains v3's task
+contract, verdict and artifact-identity checks and rejects any duplicate criterion
+ID in the full compiled selection before building the admission lookup. This
+includes the same criterion selected in both a domain and a penalty role; a
+single supplied verdict cannot silently cover both compiled slots. The v4 receipt
+records its distinct policy and compiled question count. No deduplication,
+criterion rewriting or scoring change is performed. The direct Python
+`hbqrs.scoring_v2.score_bundle` API, `cwr score --admission-policy strict_import_v4`
+(both report versions), and the optional ladder-import API/CLI accept this policy.
+Artifact identity inferred from a valid task contract propagates to both ladder
+reports. Structured-file parsing remains a separate opt-in policy.
+
+Existing defaults, `historical_permissive_v1` and `strict_import_v1`–`v3` retain
+their prior behavior and receipt shapes, including historical duplicate-compiled
+selection handling. This policy does not relabel old imports or frozen runs.
+Finite/grouped completion and completion-readiness helpers retain their existing
+v1–v3 contracts and explicitly reject v4; they do not downgrade it. The supplied
+response-bank API still names v3 internally under its existing versioned receipt
+contract. V4 is not automatically substituted there. Duplicate-ID rejection is
+structural admission, not quotation grounding, native authenticity or semantic
+validation of the judgments.
+
 Task contracts may opt into `contract_version: 2` for corrected instructions
 on absence requirements: YES means the prohibited condition is absent, NO means
 it is present, and insufficient evidence remains CANNOT_ASSESS. Version 1
