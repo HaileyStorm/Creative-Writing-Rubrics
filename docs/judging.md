@@ -2,7 +2,7 @@
 
 `cwr judge` compiles one text artifact into a bundle, validates and checkpoints each batch of verdicts, then writes a deterministic score. It supports OpenAI-compatible endpoints, authenticated Codex and Grok Build CLIs, and the Windows Nous tool-free bridge. A frozen task contract may add weighted author goals and objective binding requirements without conflating them.
 
-`hard_gate_status` is objective eligibility; `coverage` is the weighted assessed share; `final_score.observed` is the assessed-applicable score after capped penalties; and `lower`/`upper` are unresolved-evidence bounds, not confidence intervals. Results belong to their judged scope: chapter and scene diagnostics do not average back into a manuscript. [Benchmarking](benchmarking.md) defines the report fully.
+`hard_gate_status` is objective eligibility; `coverage` is the weighted assessed share; `final_score.observed` is the assessed-applicable score after capped penalties; and `lower`/`upper` are unresolved-evidence bounds, not confidence intervals. A `VALID` status can occur with no configured hard gates or only `NOT_APPLICABLE` gates; inspect `hard_gates` to see what was assessed. Results belong to their judged scope: chapter and scene diagnostics do not average back into a manuscript. [Benchmarking](benchmarking.md) defines the report fully.
 
 ## Local OpenAI-compatible endpoint
 
