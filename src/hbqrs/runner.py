@@ -25,6 +25,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from jsonschema import Draft202012Validator
 
+from . import coverage_boundary
 from .core import (
     HBQError,
     VERDICTS,
@@ -3622,6 +3623,7 @@ def run_judge(
     response_json_policy: str | None = None,
     selector_policy: str | None = None,
     codex_model_catalog_path: str | Path | None = None,
+    coverage_threshold_policy: str | None = None,
 ) -> dict[str, Any]:
     """Judge one artifact against one bundle, checkpointing every batch.
 
@@ -3783,6 +3785,8 @@ def run_judge(
     from .selector_integrity import resolve_selector_policy, admit_bundle_selectors
     if prior_manifest is not None and not isinstance(prior_manifest.get("configuration"), Mapping):
         raise HBQError("Cannot resume: selector configuration is malformed")
+    coverage_threshold_policy = coverage_boundary.resolve_policy(
+        coverage_threshold_policy, prior_manifest.get("configuration") if prior_manifest is not None else None)
     selector_policy, record_selector_policy = resolve_selector_policy(
         selector_policy, prior_manifest.get("configuration") if prior_manifest is not None else None)
     admit_bundle_selectors(modules, bundle, selector_policy)
@@ -3963,6 +3967,8 @@ def run_judge(
         "questions_sha256": _sha256_bytes(_json_bytes(_question_payload(questions))),
         "compiled_bundle_sha256": _sha256_bytes(_json_bytes(compiled)),
     }
+    if coverage_threshold_policy == coverage_boundary.EXACT:
+        configuration["coverage_threshold"] = coverage_boundary.binding()
     if record_selector_policy:
         configuration["selector_policy"] = selector_policy
     if response_json_policy != RESPONSE_JSON_LEGACY_POLICY:
@@ -4615,6 +4621,8 @@ def run_judge(
         artifact_id=artifact_id,
         task_contract=task_contract,
     )
+    coverage_boundary.apply_policy(report, modules, bundle, task_contract=task_contract,
+                                   policy=coverage_threshold_policy)
     report["weight_profile"] = weight_audit
     _write_json(score_path, report)
     return {

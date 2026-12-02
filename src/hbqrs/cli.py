@@ -32,6 +32,7 @@ from .scoring_v2 import admitted_artifact_id, score_bundle as score_bundle_v2, v
 from .selector_integrity import COVERAGE, EXACT, HISTORICAL, POLICIES, admit_bundle_selectors, selector_integrity_errors
 from .pack import pack_book
 from .paths import book_root, bundles_path, prompts_dir, registry_path, schema_dir
+from . import coverage_boundary
 from .runner_v2 import run_judge
 from .html_config import render_workflow_configurator
 from .html_report import render_html_report, render_html_scorecard, write_workflow_html_exports
@@ -313,6 +314,8 @@ def _cmd_score(args: argparse.Namespace) -> int:
         artifact_id=admitted_artifact_id(args.artifact_id, task_contract, admission),
         task_contract=task_contract,
     )
+    coverage_boundary.apply_policy(report, modules, bundle, task_contract=task_contract,
+                                   policy=args.coverage_threshold_policy)
     if admission is not None:
         report["import_admission"] = admission
     if input_receipt is not None:
@@ -543,6 +546,7 @@ def _cmd_judge(args: argparse.Namespace) -> int:
         upgrade_legacy_normalization=args.upgrade_legacy_normalization,
         attempt_lifecycle_policy=args.attempt_lifecycle_policy,
         selector_policy=args.selector_policy,
+        coverage_threshold_policy=args.coverage_threshold_policy,
     )
     print(json.dumps(summary, ensure_ascii=False, indent=2))
     return 0
@@ -694,6 +698,8 @@ def build_parser() -> argparse.ArgumentParser:
         default=2,
         help="score report contract to emit (default: 2; use 1 to reconstruct score.json semantics)",
     )
+    score.add_argument("--coverage-threshold-policy", choices=coverage_boundary.POLICIES,
+                       default=coverage_boundary.HISTORICAL, help="opt in to exact decimal coverage comparison")
     score.add_argument("-o", "--output")
     score.add_argument("--format", choices=["json", "yaml"], default="json")
     score.set_defaults(func=_cmd_score)
@@ -865,6 +871,8 @@ def build_parser() -> argparse.ArgumentParser:
     )
     judge.add_argument("--weight-profile", help="strict scoring-weight profile JSON/YAML")
     judge.add_argument("--selector-policy", choices=POLICIES, default=None, help="new runs default to exact IDs; resume preserves the recorded policy")
+    judge.add_argument("--coverage-threshold-policy", choices=coverage_boundary.POLICIES, default=None,
+                       help="opt-in exact decimal coverage; resume preserves its recorded policy")
     judge.add_argument("--question-id", action="append", default=[], help="limit to a selected leaf; repeatable")
     judge.add_argument("--batch-size", type=int, default=12)
     judge.add_argument("--response-schema-mode", choices=["batch_question_ids_v1"], help="opt in to an exact per-batch question-ID response schema")

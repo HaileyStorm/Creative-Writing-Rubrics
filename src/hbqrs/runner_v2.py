@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Any, Mapping
 from uuid import uuid4
 
-from . import core
+from . import core, coverage_boundary
 from .runner import run_judge as run_judge_v1
 from .scoring_v2 import score_bundle, score_report_version
 from .weights import materialize_weight_profile
@@ -67,12 +67,16 @@ def persist_v2_descendant(
         if not isinstance(loaded_contract, Mapping):
             raise core.HBQError(f"Task contract must be an object: {task_contract_path}")
         task_contract = loaded_contract
+    run_path = directory / "run.json"
+    configuration = core.load_data(run_path)["configuration"] if run_path.is_file() else None
+    coverage_policy = coverage_boundary.resolve_policy(None, configuration)
     descendant = score_bundle(
         materialized_modules,
         materialized_bundle,
         core.load_verdicts(directory / "verdicts.jsonl"),
         artifact_id=str(parent["artifact_id"]),
         task_contract=task_contract,
+        coverage_threshold_policy=coverage_policy,
     )
     descendant["weight_profile"] = parent.get("weight_profile", weight_audit)
     descendant["parent_score_sha256"] = hashlib.sha256(parent_bytes).hexdigest()

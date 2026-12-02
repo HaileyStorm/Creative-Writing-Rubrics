@@ -547,3 +547,48 @@ Original bytes, strict JSON/item/tool checks, capture/replay and no-resend rules
 remain. V1–V6 sources and receipts remain unchanged: V7 cannot upgrade, repair,
 reclassify or resend any old V6 attempt. Use fresh inputs/attempt identities under
 the approved study; existing source-pinned runs require their original runner.
+
+
+### Exact decimal coverage decisions (opt in)
+
+New `score` and single-artifact `judge` runs can select
+`--coverage-threshold-policy decimal_coverage_v1`. The Python entry points are
+`scoring_v2.score_bundle(..., coverage_threshold_policy="decimal_coverage_v1")`
+and `runner.run_judge` / `runner_v2.run_judge` with the same keyword. The default
+`historical_float_v1` preserves the existing scorer and report bytes. The core
+scorer itself is unchanged.
+
+This policy fixes a boundary such as 33.3 assessed domain points out of 100 at a
+0.333 minimum: historical floating arithmetic can place coverage just below the
+minimum even while the report displays 0.333. The opt-in decision computes exact
+rational products and sums from the shortest decimal spellings of each finite
+float-converted scoring operand: domain points, leaf weight, each ancestor-group
+weight, component weight and minimum coverage. It uses the compiler's selected
+leaves and the scorer's effective states, including ladder enforcement. It does
+not use rounded report weights, a tolerance, or the four-place coverage display.
+Already-materialized weight-profile operands retain their materialized values;
+this does not recover the original lexical precision of JSON/YAML numbers or
+change profile materialization.
+
+Within each active domain, assessed weight is YES plus NO and applicable weight
+also includes CANNOT_ASSESS; NOT_APPLICABLE is excluded. Domain fractions are
+weighted by active domain points. The exact fraction is compared inclusively to
+the exact minimum. A `coverage_decision` object records both fractions, the
+policy, the comparison and the historical status. Only the threshold-dependent
+status changes: score values, displayed coverage, confidence, hard-gate priority
+and the absent-observed-score rule retain their existing behavior. An interval
+or displayed coverage alone is not evidence that the threshold was met.
+
+The runner binds this policy and its implementation-file hash in `run.json`,
+uses it in `score.json`, and retains it in the deterministic `score.v2.json`
+descendant. Resume with an omitted choice preserves the recorded choice; any
+explicit change or implementation drift is rejected. Missing historical fields
+mean historical arithmetic and remain absent. Existing runs cannot opt in on
+resume, and historical source-pinned runs still require their original runner.
+Use a separately configured new run or a separately named offline descendant
+when a new decision policy is needed; do not overwrite frozen historical results.
+A scoring-policy change alone never authorizes repeating an occupied or ambiguous
+provider request; reuse retained verdicts for an explicitly named offline descendant.
+This option currently covers direct scoring and single-artifact judging, not
+long-form hierarchy, response-bank admission or completion-envelope policies.
+It makes no change to judgments, evidence grounding or provider receipts.

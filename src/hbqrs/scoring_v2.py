@@ -11,7 +11,7 @@ from typing import Any, Mapping, Sequence
 
 from jsonschema import Draft202012Validator
 
-from . import core
+from . import core, coverage_boundary
 from .paths import schema_dir
 
 
@@ -324,6 +324,7 @@ def score_bundle(
     artifact_id: str | None = None,
     task_contract: Mapping[str, Any] | None = None,
     admission_policy: str = "historical_permissive_v1",
+    coverage_threshold_policy: str = coverage_boundary.HISTORICAL,
 ) -> dict[str, Any]:
     """Produce a v2 descendant while leaving v1 scoring and evidence unchanged."""
 
@@ -340,6 +341,8 @@ def score_bundle(
             task_contract=task_contract,
         )
     )
+    coverage_boundary.apply_policy(report, modules, bundle, task_contract=task_contract,
+                                   policy=coverage_threshold_policy)
     report["$schema"] = V2_SCHEMA
     report["report_version"] = 2
     if admission is not None:
