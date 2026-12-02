@@ -319,6 +319,7 @@ The normative boundaries are in [Judging](judging.md),
 [Benchmarking](benchmarking.md), the
 [leaf-decomposition policy](LEAF_DECOMPOSITION_POLICY.md), and the
 [full-leaf structural audit](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/b4ba4c5d2963040ffc6f26010de089e21331a0b4/evaluation-results/hbq-full-leaf-structural-audit-v1).
+The [frozen audit reproduction guide](FROZEN_AUDIT_REPRODUCTION.md) explains how to verify its historical inputs after the current registry has changed.
 
 ## Protocol-scoped chronology
 
