@@ -191,16 +191,19 @@ class FreshReplicateReceipt:
             raise RepeatabilityContractError("replicate_index must be a positive integer")
         _sha256(self.content_address_sha256, "content_address_sha256")
         _sha256(self.run_config_sha256, "run_config_sha256")
-        if not self.accepted_session_id_sha256:
-            raise RepeatabilityContractError("accepted session identities must be nonempty")
-        for index, session in enumerate(self.accepted_session_id_sha256):
+        sessions = self.accepted_session_id_sha256
+        if not isinstance(sessions, Sequence) or isinstance(sessions, (str, bytes, bytearray)) or not sessions:
+            raise RepeatabilityContractError("accepted session identities must be a nonempty ordered sequence")
+        sessions = tuple(sessions)
+        for index, session in enumerate(sessions):
             _sha256(session, f"accepted_session_id_sha256[{index}]")
-        if len(set(self.accepted_session_id_sha256)) != len(self.accepted_session_id_sha256):
+        if len(set(sessions)) != len(sessions):
             raise RepeatabilityContractError("accepted session identity was reused within one replicate")
         _sha256(self.run_receipt_sha256, "run_receipt_sha256")
         _finite_number(self.score, "score")
         if self.observation_kind != "fresh_replicate":
             raise RepeatabilityContractError("fresh receipt observation_kind is malformed")
+        object.__setattr__(self, "accepted_session_id_sha256", sessions)
 
     def as_dict(self) -> dict[str, Any]:
         return {

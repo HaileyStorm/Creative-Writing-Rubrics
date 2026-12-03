@@ -7,6 +7,7 @@ import pytest
 from jsonschema import Draft202012Validator
 
 from hbqrs.repeatability import (
+    FreshReplicateReceipt,
     RepeatabilityContractError,
     canonical_json_sha256,
     content_address,
@@ -125,6 +126,35 @@ def test_replicate_summary_requires_fresh_distinct_receipts_and_never_counts_ret
         summarize_replicate_group([rows[0], reused_session])
     with pytest.raises(RepeatabilityContractError, match="replicate indices"):
         summarize_replicate_group([rows[0], _fresh(address, 3, 91.0)])
+
+
+def test_direct_receipt_snapshots_mutable_sessions_without_changing_serialization() -> None:
+    sessions = [_hash("accepted-session-1"), _hash("accepted-session-2")]
+    fields = {
+        "replicate_group_id": "immutable-receipt",
+        "replicate_index": 1,
+        "content_address_sha256": _hash("content"),
+        "run_config_sha256": _hash("configuration"),
+        "run_receipt_sha256": _hash("run-receipt"),
+        "score": 79.0,
+    }
+    source = FreshReplicateReceipt(**fields, accepted_session_id_sha256=sessions)  # type: ignore[arg-type]
+    expected = {"format_version": 1, **fields, "accepted_session_id_sha256": list(sessions),
+                "observation_kind": "fresh_replicate"}
+    equivalent = FreshReplicateReceipt(**fields, accepted_session_id_sha256=tuple(sessions))
+    reuse = derived_reuse_receipt(
+        source=source, requested_content_address_sha256=fields["content_address_sha256"],
+        reuse_purpose="immutable-source-check",
+    )
+    before = source.receipt_sha256
+    assert source.as_dict() == equivalent.as_dict() == expected
+    assert before == equivalent.receipt_sha256 == canonical_json_sha256(expected)
+
+    sessions[0] = _hash("different-session")
+    sessions.append(_hash("another-session"))
+    assert isinstance(source.accepted_session_id_sha256, tuple)
+    assert source.as_dict() == expected
+    assert source.receipt_sha256 == reuse.source_receipt_sha256 == before
 
 
 def test_derived_reuse_is_bound_to_source_and_cannot_be_an_independent_observation() -> None:
