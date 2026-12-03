@@ -1,0 +1,108 @@
+{
+  "schema": "cwr_historical_state_retention_decomposition_protocol_v1",
+  "policy": "public_aggregate_only_state_composition_retention_v1",
+  "timing": "Retrospective descriptive method prepared after parent public findings were known; freeze source/protocol before new decomposition. Real analysis awaits independent review.",
+  "question": "How much of the observed difference in four-state repeat agreement between the two saved cohorts is arithmetically attributable to their state composition versus their within-state repeat retention?",
+  "inputs": {
+    "result.json": {
+      "bytes": 16349,
+      "sha256": "cfdf3819e97a5b1ed712b7ab245d7b16fd8aee202d6a065eefc0464aba6cf178"
+    },
+    "profile.json": {
+      "bytes": 4805,
+      "sha256": "f1f62383fcdc6e9727ac51216031493a03a6a5e2d90d7a40d348ce7ed50f8b71"
+    },
+    "execution.json": {
+      "bytes": 1508,
+      "sha256": "2ca97feb4598f023ad79ff18ac69317f852d23acbbee5c5c951634c3c6eab239"
+    },
+    "source.py": {
+      "bytes": 13511,
+      "sha256": "604ac6a59b1168d927480237419d3991edc5f365c1d008db133c482e85e11a3f"
+    }
+  },
+  "provenance": {
+    "publication_commit": "d5cb9203ed59718125827fd27adc426e14cac9c7",
+    "publication_checkout_head_at_inspection": "afb07c2ef2244507045408cc76489dc51f321591",
+    "package": "evaluation-results/hbq-historical-leaf-repeatability-v1",
+    "note": "Read four exact public files only. Never import/execute historical source.py or follow its private pins. profile.evidence_pins['source.py'] refers to earlier byte-checkpoint evidence; it is not the public metric producer pinned as source.py here and in result.source_sha256."
+  },
+  "cohorts": [
+    "original_rubric_v1_0_0",
+    "v8_rubric_v1_2_1"
+  ],
+  "states": [
+    "YES",
+    "NO",
+    "NOT_APPLICABLE",
+    "CANNOT_ASSESS"
+  ],
+  "geometry": {
+    "items": [
+      6,
+      5
+    ],
+    "prompt_groups": [
+      6,
+      4
+    ],
+    "repeats_per_item": 5,
+    "question_positions_per_item": 179,
+    "observed_runs": 55,
+    "item_question_subjects": 1969,
+    "raw_labels": 9845,
+    "derived_unordered_repeat_pairs": 19690
+  },
+  "definitions": {
+    "table": "C[s,t] counts one unordered pair of registered repeat indices with the earlier-index label on rows and later-index label on columns. Symmetrize endpoint counts; never interpret index as causal time.",
+    "endpoints": "e_s=sum_t(C[s,t]+C[t,s]); diagonal is counted twice. Every raw label appears in four derived pairs because all ten pairs of five repeats are retained.",
+    "prevalence": "p_s=e_s/(2P)=state_counts[s]/(5N), where P=10N. Verify both representations exactly against the saved state_fractions.",
+    "retention": "r_s=2*C[s,s]/e_s when e_s>0; otherwise null. This is symmetric repeat-pair endpoint retention, not a directional temporal transition or a correctness probability.",
+    "observed_identity": "Po=sum_s(p_s*r_s)=sum_s C[s,s]/P. An absent state's identity contribution is zero; no retention value is imputed.",
+    "parent_reconstruction": "Verify all integer margins, cross-tab totals, complete-five-repeat geometry, stored Po, Pe=sum_s p_s^2, kappa and subject/category partitions before new statistics.",
+    "comparison_orientation": "later cohort minus original cohort",
+    "symmetric_decomposition": "DeltaPo=sum_s((p_l-p_o)*(r_l+r_o)/2)+sum_s((r_l-r_o)*(p_l+p_o)/2). Report composition and retention components by state and total using exact Fraction arithmetic.",
+    "absent_state_rule": "If any of the four states is absent in either cohort, whole-comparison symmetric decomposition is undefined; retain observed difference and state-specific retention, report null decomposition, and do not choose a zero retention, collapse state or fit substitute.",
+    "per_item": "Report four state-retention values for each of the eleven existing opaque per-item ordinals as context only. Reconcile item margins/tables to their cohort. Do not add cohort and item rows as observations or pair items across different cohorts."
+  },
+  "frozen_choices": {
+    "refitting": false,
+    "state_collapsing": false,
+    "metric_selection_after_result": false,
+    "thresholds": false,
+    "score_recalibration": false,
+    "outcome_filtering": false,
+    "cohort_pooling": false,
+    "human_target_access": false,
+    "provider_calls": 0
+  },
+  "interpretation": {
+    "competing_descriptions": "A composition-dominated difference supports a prevalence explanation for raw agreement within this saved panel; a retention-dominated difference rejects a purely composition-only description. Components may oppose or cancel; no dominance threshold or causal attribution is selected.",
+    "dependence": "55 saved runs,9845 raw labels,19690 derived comparisons are different denominators. Ten pairs per subject share five outputs; subjects share questions/items/prompts. No new observations, independent votes, confidence interval or significance claim.",
+    "confounding": "Items and rubric versions change together; no causal version effect. State meanings and heterogeneity differ across leaves. No comparator four-state result is manufactured.",
+    "inherited_admission": "Original completed/reviewed public aggregate and independent saved-label readback are inherited. Native admission is not replayed; historical backend/tool provenance is not freshly authenticated.",
+    "excluded_claims": [
+      "human alignment or correctness",
+      "quality or superiority",
+      "current model repeatability",
+      "interendpoint comparison",
+      "candidate promotion",
+      "confirmation",
+      "score-effective rubric behavior"
+    ]
+  },
+  "output_contract": {
+    "fresh_direct_child_of_owned_stage": true,
+    "files": [
+      "report.json",
+      "protocol.json",
+      "analyze.py",
+      "terminal.json"
+    ],
+    "create_only": true,
+    "preserve_partial_output_on_failure": true,
+    "recheck_captured_input_and_implementation_bytes_before_write": true,
+    "raw_states_scores_or_ids_emitted": false,
+    "aggregate_state_counts_and_anonymous_item_ordinals_only": true
+  }
+}

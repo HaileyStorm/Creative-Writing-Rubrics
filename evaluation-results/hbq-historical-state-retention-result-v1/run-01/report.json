@@ -1,0 +1,909 @@
+{
+  "comparison": {
+    "absent_states": [],
+    "by_state": [
+      {
+        "composition": {
+          "denominator": 22573869000,
+          "numerator": -1593898493
+        },
+        "retention": {
+          "denominator": 22573869000,
+          "numerator": -246060997
+        },
+        "state": "YES"
+      },
+      {
+        "composition": {
+          "denominator": 191757723800,
+          "numerator": 17733857039
+        },
+        "retention": {
+          "denominator": 191757723800,
+          "numerator": 2823856479
+        },
+        "state": "NO"
+      },
+      {
+        "composition": {
+          "denominator": 228023625,
+          "numerator": 681752
+        },
+        "retention": {
+          "denominator": 76007875,
+          "numerator": 423841
+        },
+        "state": "NOT_APPLICABLE"
+      },
+      {
+        "composition": {
+          "denominator": 35800,
+          "numerator": -237
+        },
+        "retention": {
+          "denominator": 7160,
+          "numerator": -21
+        },
+        "state": "CANNOT_ASSESS"
+      }
+    ],
+    "composition_total": {
+      "denominator": 410744149829818473000,
+      "numerator": 7492849310391135901
+    },
+    "observed_difference": {
+      "denominator": 53700,
+      "numerator": 1327
+    },
+    "orientation": "later_minus_original",
+    "retention_total": {
+      "denominator": 410744149829818473000,
+      "numerator": 2657196999183707929
+    },
+    "status": "defined"
+  },
+  "denominator_note": "55 saved runs,9845 raw labels,19690 derived comparisons are different denominators. Ten pairs per subject share five outputs; subjects share questions/items/prompts. No new observations, independent votes, confidence interval or significance claim.",
+  "historical_source_executed": false,
+  "human_targets_opened": false,
+  "implementation_sha256": "b8763cb1ab8c75cc60d9cdbdc5d98a38565588089cf408bda03a6bb1097d6129",
+  "input_commitments": {
+    "execution.json": {
+      "bytes": 1508,
+      "sha256": "2ca97feb4598f023ad79ff18ac69317f852d23acbbee5c5c951634c3c6eab239"
+    },
+    "profile.json": {
+      "bytes": 4805,
+      "sha256": "f1f62383fcdc6e9727ac51216031493a03a6a5e2d90d7a40d348ce7ed50f8b71"
+    },
+    "result.json": {
+      "bytes": 16349,
+      "sha256": "cfdf3819e97a5b1ed712b7ab245d7b16fd8aee202d6a065eefc0464aba6cf178"
+    },
+    "source.py": {
+      "bytes": 13511,
+      "sha256": "604ac6a59b1168d927480237419d3991edc5f365c1d008db133c482e85e11a3f"
+    }
+  },
+  "interpretation": {
+    "competing_descriptions": "A composition-dominated difference supports a prevalence explanation for raw agreement within this saved panel; a retention-dominated difference rejects a purely composition-only description. Components may oppose or cancel; no dominance threshold or causal attribution is selected.",
+    "confounding": "Items and rubric versions change together; no causal version effect. State meanings and heterogeneity differ across leaves. No comparator four-state result is manufactured.",
+    "dependence": "55 saved runs,9845 raw labels,19690 derived comparisons are different denominators. Ten pairs per subject share five outputs; subjects share questions/items/prompts. No new observations, independent votes, confidence interval or significance claim.",
+    "excluded_claims": [
+      "human alignment or correctness",
+      "quality or superiority",
+      "current model repeatability",
+      "interendpoint comparison",
+      "candidate promotion",
+      "confirmation",
+      "score-effective rubric behavior"
+    ],
+    "inherited_admission": "Original completed/reviewed public aggregate and independent saved-label readback are inherited. Native admission is not replayed; historical backend/tool provenance is not freshly authenticated."
+  },
+  "native_admission_replayed": false,
+  "planned_parent_geometry": {
+    "item_question_subjects": 1969,
+    "items": 11,
+    "question_positions_per_run": 179,
+    "raw_labels": 9845,
+    "repeat_index_pair_comparisons": 19690,
+    "repetitions": 5,
+    "runs": 55
+  },
+  "policy": "public_aggregate_only_state_composition_retention_v1",
+  "promotion": false,
+  "protocol_sha256": "253a772ea291a3b86dd51a9935c669afd3e08b543e40c59f900e6dd7e9d27f70",
+  "provider_calls": 0,
+  "refitting": false,
+  "rows": [
+    {
+      "cohort": "original_rubric_v1_0_0",
+      "cohort_summary": {
+        "derived_repeat_pairs": 10740,
+        "observed_agreement": {
+          "denominator": 10740,
+          "numerator": 9457
+        },
+        "parent_kappa": {
+          "denominator": 15709858,
+          "numerator": 12265003
+        },
+        "parent_marginal_chance_agreement": {
+          "denominator": 14418450,
+          "numerator": 6563521
+        },
+        "prevalence": {
+          "CANNOT_ASSESS": {
+            "denominator": 895,
+            "numerator": 21
+          },
+          "NO": {
+            "denominator": 5370,
+            "numerator": 3329
+          },
+          "NOT_APPLICABLE": {
+            "denominator": 358,
+            "numerator": 43
+          },
+          "YES": {
+            "denominator": 537,
+            "numerator": 127
+          }
+        },
+        "raw_labels": 5370,
+        "state_retention": {
+          "CANNOT_ASSESS": {
+            "denominator": 84,
+            "numerator": 47
+          },
+          "NO": {
+            "denominator": 6658,
+            "numerator": 6135
+          },
+          "NOT_APPLICABLE": {
+            "denominator": 645,
+            "numerator": 542
+          },
+          "YES": {
+            "denominator": 2540,
+            "numerator": 2097
+          }
+        },
+        "subjects": 1074,
+        "symmetric_endpoint_counts": {
+          "CANNOT_ASSESS": 504,
+          "NO": 13316,
+          "NOT_APPLICABLE": 2580,
+          "YES": 5080
+        }
+      },
+      "items": 6,
+      "per_item_context_only": [
+        {
+          "derived_repeat_pairs": 1790,
+          "observed_agreement": {
+            "denominator": 1790,
+            "numerator": 1601
+          },
+          "ordinal": 1,
+          "parent_kappa": {
+            "denominator": 594976,
+            "numerator": 425821
+          },
+          "parent_marginal_chance_agreement": {
+            "denominator": 801025,
+            "numerator": 503537
+          },
+          "prevalence": {
+            "CANNOT_ASSESS": {
+              "denominator": 1,
+              "numerator": 0
+            },
+            "NO": {
+              "denominator": 179,
+              "numerator": 139
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 895,
+              "numerator": 84
+            },
+            "YES": {
+              "denominator": 895,
+              "numerator": 116
+            }
+          },
+          "raw_labels": 895,
+          "state_retention": {
+            "CANNOT_ASSESS": null,
+            "NO": {
+              "denominator": 695,
+              "numerator": 654
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 56,
+              "numerator": 47
+            },
+            "YES": {
+              "denominator": 29,
+              "numerator": 19
+            }
+          },
+          "subjects": 179,
+          "symmetric_endpoint_counts": {
+            "CANNOT_ASSESS": 0,
+            "NO": 2780,
+            "NOT_APPLICABLE": 336,
+            "YES": 464
+          }
+        },
+        {
+          "derived_repeat_pairs": 1790,
+          "observed_agreement": {
+            "denominator": 358,
+            "numerator": 313
+          },
+          "ordinal": 2,
+          "parent_kappa": {
+            "denominator": 811964,
+            "numerator": 610589
+          },
+          "parent_marginal_chance_agreement": {
+            "denominator": 801025,
+            "numerator": 395043
+          },
+          "prevalence": {
+            "CANNOT_ASSESS": {
+              "denominator": 179,
+              "numerator": 3
+            },
+            "NO": {
+              "denominator": 895,
+              "numerator": 593
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 179,
+              "numerator": 35
+            },
+            "YES": {
+              "denominator": 895,
+              "numerator": 112
+            }
+          },
+          "raw_labels": 895,
+          "state_retention": {
+            "CANNOT_ASSESS": {
+              "denominator": 15,
+              "numerator": 8
+            },
+            "NO": {
+              "denominator": 1186,
+              "numerator": 1101
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 350,
+              "numerator": 283
+            },
+            "YES": {
+              "denominator": 224,
+              "numerator": 165
+            }
+          },
+          "subjects": 179,
+          "symmetric_endpoint_counts": {
+            "CANNOT_ASSESS": 60,
+            "NO": 2372,
+            "NOT_APPLICABLE": 700,
+            "YES": 448
+          }
+        },
+        {
+          "derived_repeat_pairs": 1790,
+          "observed_agreement": {
+            "denominator": 1790,
+            "numerator": 1571
+          },
+          "ordinal": 3,
+          "parent_kappa": {
+            "denominator": 236284,
+            "numerator": 170949
+          },
+          "parent_marginal_chance_agreement": {
+            "denominator": 801025,
+            "numerator": 446599
+          },
+          "prevalence": {
+            "CANNOT_ASSESS": {
+              "denominator": 895,
+              "numerator": 33
+            },
+            "NO": {
+              "denominator": 179,
+              "numerator": 129
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 895,
+              "numerator": 54
+            },
+            "YES": {
+              "denominator": 895,
+              "numerator": 163
+            }
+          },
+          "raw_labels": 895,
+          "state_retention": {
+            "CANNOT_ASSESS": {
+              "denominator": 33,
+              "numerator": 17
+            },
+            "NO": {
+              "denominator": 645,
+              "numerator": 596
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 9,
+              "numerator": 7
+            },
+            "YES": {
+              "denominator": 326,
+              "numerator": 261
+            }
+          },
+          "subjects": 179,
+          "symmetric_endpoint_counts": {
+            "CANNOT_ASSESS": 132,
+            "NO": 2580,
+            "NOT_APPLICABLE": 216,
+            "YES": 652
+          }
+        },
+        {
+          "derived_repeat_pairs": 1790,
+          "observed_agreement": {
+            "denominator": 895,
+            "numerator": 757
+          },
+          "ordinal": 4,
+          "parent_kappa": {
+            "denominator": 200993,
+            "numerator": 139238
+          },
+          "parent_marginal_chance_agreement": {
+            "denominator": 801025,
+            "numerator": 399039
+          },
+          "prevalence": {
+            "CANNOT_ASSESS": {
+              "denominator": 895,
+              "numerator": 19
+            },
+            "NO": {
+              "denominator": 895,
+              "numerator": 599
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 895,
+              "numerator": 111
+            },
+            "YES": {
+              "denominator": 895,
+              "numerator": 166
+            }
+          },
+          "raw_labels": 895,
+          "state_retention": {
+            "CANNOT_ASSESS": {
+              "denominator": 19,
+              "numerator": 3
+            },
+            "NO": {
+              "denominator": 599,
+              "numerator": 543
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 111,
+              "numerator": 89
+            },
+            "YES": {
+              "denominator": 83,
+              "numerator": 61
+            }
+          },
+          "subjects": 179,
+          "symmetric_endpoint_counts": {
+            "CANNOT_ASSESS": 76,
+            "NO": 2396,
+            "NOT_APPLICABLE": 444,
+            "YES": 664
+          }
+        },
+        {
+          "derived_repeat_pairs": 1790,
+          "observed_agreement": {
+            "denominator": 1790,
+            "numerator": 1569
+          },
+          "ordinal": 5,
+          "parent_kappa": {
+            "denominator": 759884,
+            "numerator": 562089
+          },
+          "parent_marginal_chance_agreement": {
+            "denominator": 801025,
+            "numerator": 421083
+          },
+          "prevalence": {
+            "CANNOT_ASSESS": {
+              "denominator": 895,
+              "numerator": 21
+            },
+            "NO": {
+              "denominator": 895,
+              "numerator": 623
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 895,
+              "numerator": 103
+            },
+            "YES": {
+              "denominator": 895,
+              "numerator": 148
+            }
+          },
+          "raw_labels": 895,
+          "state_retention": {
+            "CANNOT_ASSESS": {
+              "denominator": 3,
+              "numerator": 1
+            },
+            "NO": {
+              "denominator": 1246,
+              "numerator": 1161
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 206,
+              "numerator": 175
+            },
+            "YES": {
+              "denominator": 296,
+              "numerator": 219
+            }
+          },
+          "subjects": 179,
+          "symmetric_endpoint_counts": {
+            "CANNOT_ASSESS": 84,
+            "NO": 2492,
+            "NOT_APPLICABLE": 412,
+            "YES": 592
+          }
+        },
+        {
+          "derived_repeat_pairs": 1790,
+          "observed_agreement": {
+            "denominator": 1790,
+            "numerator": 1637
+          },
+          "ordinal": 6,
+          "parent_kappa": {
+            "denominator": 872312,
+            "numerator": 735377
+          },
+          "parent_marginal_chance_agreement": {
+            "denominator": 801025,
+            "numerator": 364869
+          },
+          "prevalence": {
+            "CANNOT_ASSESS": {
+              "denominator": 895,
+              "numerator": 38
+            },
+            "NO": {
+              "denominator": 895,
+              "numerator": 174
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 895,
+              "numerator": 118
+            },
+            "YES": {
+              "denominator": 179,
+              "numerator": 113
+            }
+          },
+          "raw_labels": 895,
+          "state_retention": {
+            "CANNOT_ASSESS": {
+              "denominator": 76,
+              "numerator": 71
+            },
+            "NO": {
+              "denominator": 348,
+              "numerator": 287
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 236,
+              "numerator": 223
+            },
+            "YES": {
+              "denominator": 565,
+              "numerator": 528
+            }
+          },
+          "subjects": 179,
+          "symmetric_endpoint_counts": {
+            "CANNOT_ASSESS": 152,
+            "NO": 696,
+            "NOT_APPLICABLE": 472,
+            "YES": 2260
+          }
+        }
+      ],
+      "prompt_groups": 6
+    },
+    {
+      "cohort": "v8_rubric_v1_2_1",
+      "cohort_summary": {
+        "derived_repeat_pairs": 8950,
+        "observed_agreement": {
+          "denominator": 4475,
+          "numerator": 4051
+        },
+        "parent_kappa": {
+          "denominator": 2231071,
+          "numerator": 1756721
+        },
+        "parent_marginal_chance_agreement": {
+          "denominator": 20025625,
+          "numerator": 11101341
+        },
+        "prevalence": {
+          "CANNOT_ASSESS": {
+            "denominator": 4475,
+            "numerator": 42
+          },
+          "NO": {
+            "denominator": 4475,
+            "numerator": 3218
+          },
+          "NOT_APPLICABLE": {
+            "denominator": 4475,
+            "numerator": 553
+          },
+          "YES": {
+            "denominator": 4475,
+            "numerator": 662
+          }
+        },
+        "raw_labels": 4475,
+        "state_retention": {
+          "CANNOT_ASSESS": {
+            "denominator": 21,
+            "numerator": 8
+          },
+          "NO": {
+            "denominator": 1609,
+            "numerator": 1518
+          },
+          "NOT_APPLICABLE": {
+            "denominator": 79,
+            "numerator": 70
+          },
+          "YES": {
+            "denominator": 662,
+            "numerator": 509
+          }
+        },
+        "subjects": 895,
+        "symmetric_endpoint_counts": {
+          "CANNOT_ASSESS": 168,
+          "NO": 12872,
+          "NOT_APPLICABLE": 2212,
+          "YES": 2648
+        }
+      },
+      "items": 5,
+      "per_item_context_only": [
+        {
+          "derived_repeat_pairs": 1790,
+          "observed_agreement": {
+            "denominator": 895,
+            "numerator": 844
+          },
+          "ordinal": 1,
+          "parent_kappa": {
+            "denominator": 267292,
+            "numerator": 221647
+          },
+          "parent_marginal_chance_agreement": {
+            "denominator": 801025,
+            "numerator": 533733
+          },
+          "prevalence": {
+            "CANNOT_ASSESS": {
+              "denominator": 895,
+              "numerator": 2
+            },
+            "NO": {
+              "denominator": 179,
+              "numerator": 144
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 179,
+              "numerator": 20
+            },
+            "YES": {
+              "denominator": 895,
+              "numerator": 73
+            }
+          },
+          "raw_labels": 895,
+          "state_retention": {
+            "CANNOT_ASSESS": {
+              "denominator": 4,
+              "numerator": 1
+            },
+            "NO": {
+              "denominator": 720,
+              "numerator": 697
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 200,
+              "numerator": 191
+            },
+            "YES": {
+              "denominator": 73,
+              "numerator": 51
+            }
+          },
+          "subjects": 179,
+          "symmetric_endpoint_counts": {
+            "CANNOT_ASSESS": 8,
+            "NO": 2880,
+            "NOT_APPLICABLE": 400,
+            "YES": 292
+          }
+        },
+        {
+          "derived_repeat_pairs": 1790,
+          "observed_agreement": {
+            "denominator": 358,
+            "numerator": 323
+          },
+          "ordinal": 2,
+          "parent_kappa": {
+            "denominator": 102176,
+            "numerator": 79801
+          },
+          "parent_marginal_chance_agreement": {
+            "denominator": 801025,
+            "numerator": 443409
+          },
+          "prevalence": {
+            "CANNOT_ASSESS": {
+              "denominator": 895,
+              "numerator": 8
+            },
+            "NO": {
+              "denominator": 895,
+              "numerator": 643
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 179,
+              "numerator": 26
+            },
+            "YES": {
+              "denominator": 895,
+              "numerator": 114
+            }
+          },
+          "raw_labels": 895,
+          "state_retention": {
+            "CANNOT_ASSESS": {
+              "denominator": 16,
+              "numerator": 7
+            },
+            "NO": {
+              "denominator": 1286,
+              "numerator": 1209
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 260,
+              "numerator": 227
+            },
+            "YES": {
+              "denominator": 57,
+              "numerator": 43
+            }
+          },
+          "subjects": 179,
+          "symmetric_endpoint_counts": {
+            "CANNOT_ASSESS": 32,
+            "NO": 2572,
+            "NOT_APPLICABLE": 520,
+            "YES": 456
+          }
+        },
+        {
+          "derived_repeat_pairs": 1790,
+          "observed_agreement": {
+            "denominator": 179,
+            "numerator": 166
+          },
+          "ordinal": 3,
+          "parent_kappa": {
+            "denominator": 221356,
+            "numerator": 163181
+          },
+          "parent_marginal_chance_agreement": {
+            "denominator": 801025,
+            "numerator": 579669
+          },
+          "prevalence": {
+            "CANNOT_ASSESS": {
+              "denominator": 895,
+              "numerator": 16
+            },
+            "NO": {
+              "denominator": 895,
+              "numerator": 756
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 895,
+              "numerator": 74
+            },
+            "YES": {
+              "denominator": 895,
+              "numerator": 49
+            }
+          },
+          "raw_labels": 895,
+          "state_retention": {
+            "CANNOT_ASSESS": {
+              "denominator": 32,
+              "numerator": 11
+            },
+            "NO": {
+              "denominator": 1512,
+              "numerator": 1459
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 37,
+              "numerator": 31
+            },
+            "YES": {
+              "denominator": 49,
+              "numerator": 33
+            }
+          },
+          "subjects": 179,
+          "symmetric_endpoint_counts": {
+            "CANNOT_ASSESS": 64,
+            "NO": 3024,
+            "NOT_APPLICABLE": 296,
+            "YES": 196
+          }
+        },
+        {
+          "derived_repeat_pairs": 1790,
+          "observed_agreement": {
+            "denominator": 895,
+            "numerator": 796
+          },
+          "ordinal": 4,
+          "parent_kappa": {
+            "denominator": 349972,
+            "numerator": 261367
+          },
+          "parent_marginal_chance_agreement": {
+            "denominator": 801025,
+            "numerator": 451053
+          },
+          "prevalence": {
+            "CANNOT_ASSESS": {
+              "denominator": 179,
+              "numerator": 2
+            },
+            "NO": {
+              "denominator": 179,
+              "numerator": 130
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 895,
+              "numerator": 97
+            },
+            "YES": {
+              "denominator": 895,
+              "numerator": 138
+            }
+          },
+          "raw_labels": 895,
+          "state_retention": {
+            "CANNOT_ASSESS": {
+              "denominator": 20,
+              "numerator": 3
+            },
+            "NO": {
+              "denominator": 1300,
+              "numerator": 1219
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 194,
+              "numerator": 165
+            },
+            "YES": {
+              "denominator": 276,
+              "numerator": 205
+            }
+          },
+          "subjects": 179,
+          "symmetric_endpoint_counts": {
+            "CANNOT_ASSESS": 40,
+            "NO": 2600,
+            "NOT_APPLICABLE": 388,
+            "YES": 552
+          }
+        },
+        {
+          "derived_repeat_pairs": 1790,
+          "observed_agreement": {
+            "denominator": 1790,
+            "numerator": 1547
+          },
+          "ordinal": 5,
+          "parent_kappa": {
+            "denominator": 197336,
+            "numerator": 153839
+          },
+          "parent_marginal_chance_agreement": {
+            "denominator": 160205,
+            "numerator": 61537
+          },
+          "prevalence": {
+            "CANNOT_ASSESS": {
+              "denominator": 895,
+              "numerator": 6
+            },
+            "NO": {
+              "denominator": 895,
+              "numerator": 449
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 895,
+              "numerator": 152
+            },
+            "YES": {
+              "denominator": 895,
+              "numerator": 288
+            }
+          },
+          "raw_labels": 895,
+          "state_retention": {
+            "CANNOT_ASSESS": {
+              "denominator": 6,
+              "numerator": 5
+            },
+            "NO": {
+              "denominator": 898,
+              "numerator": 791
+            },
+            "NOT_APPLICABLE": {
+              "denominator": 304,
+              "numerator": 273
+            },
+            "YES": {
+              "denominator": 576,
+              "numerator": 473
+            }
+          },
+          "subjects": 179,
+          "symmetric_endpoint_counts": {
+            "CANNOT_ASSESS": 24,
+            "NO": 1796,
+            "NOT_APPLICABLE": 608,
+            "YES": 1152
+          }
+        }
+      ],
+      "prompt_groups": 4
+    }
+  ],
+  "schema": "cwr_public_state_retention_decomposition_report_v1"
+}

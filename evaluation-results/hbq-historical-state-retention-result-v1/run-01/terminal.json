@@ -1,0 +1,40 @@
+{
+  "files": {
+    "analyze.py": {
+      "bytes": 15251,
+      "sha256": "b8763cb1ab8c75cc60d9cdbdc5d98a38565588089cf408bda03a6bb1097d6129"
+    },
+    "protocol.json": {
+      "bytes": 6040,
+      "sha256": "253a772ea291a3b86dd51a9935c669afd3e08b543e40c59f900e6dd7e9d27f70"
+    },
+    "report.json": {
+      "bytes": 24830,
+      "sha256": "86a8d185810be62d59f17addece0ab0ebdb6e3514ec9d6d2d857a9c7097b45b6"
+    }
+  },
+  "historical_source_executed": false,
+  "human_targets_opened": false,
+  "input_commitments": {
+    "execution.json": {
+      "bytes": 1508,
+      "sha256": "2ca97feb4598f023ad79ff18ac69317f852d23acbbee5c5c951634c3c6eab239"
+    },
+    "profile.json": {
+      "bytes": 4805,
+      "sha256": "f1f62383fcdc6e9727ac51216031493a03a6a5e2d90d7a40d348ce7ed50f8b71"
+    },
+    "result.json": {
+      "bytes": 16349,
+      "sha256": "cfdf3819e97a5b1ed712b7ab245d7b16fd8aee202d6a065eefc0464aba6cf178"
+    },
+    "source.py": {
+      "bytes": 13511,
+      "sha256": "604ac6a59b1168d927480237419d3991edc5f365c1d008db133c482e85e11a3f"
+    }
+  },
+  "provider_calls": 0,
+  "schema": "cwr_public_state_retention_terminal_v1",
+  "scope": "Public aggregate arithmetic only; no atomic input snapshot or native replay.",
+  "status": "completed"
+}

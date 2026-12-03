@@ -1,0 +1,67 @@
+{
+  "files": {
+    "METHOD.md": {
+      "bytes": 5872,
+      "sha256": "a827404658b6e37ba5263f2d9e398e18886892504baedcb687d008e405e9719e"
+    },
+    "README.md": {
+      "bytes": 5644,
+      "sha256": "f6e02d0f2f63f7e07baf58e1294f0a29013d59331952b962359aeb9ae066952c"
+    },
+    "analyze.py": {
+      "bytes": 15251,
+      "sha256": "b8763cb1ab8c75cc60d9cdbdc5d98a38565588089cf408bda03a6bb1097d6129"
+    },
+    "protocol.json": {
+      "bytes": 6040,
+      "sha256": "253a772ea291a3b86dd51a9935c669afd3e08b543e40c59f900e6dd7e9d27f70"
+    },
+    "run-01/analyze.py": {
+      "bytes": 15251,
+      "sha256": "b8763cb1ab8c75cc60d9cdbdc5d98a38565588089cf408bda03a6bb1097d6129"
+    },
+    "run-01/protocol.json": {
+      "bytes": 6040,
+      "sha256": "253a772ea291a3b86dd51a9935c669afd3e08b543e40c59f900e6dd7e9d27f70"
+    },
+    "run-01/report.json": {
+      "bytes": 24830,
+      "sha256": "86a8d185810be62d59f17addece0ab0ebdb6e3514ec9d6d2d857a9c7097b45b6"
+    },
+    "run-01/terminal.json": {
+      "bytes": 1245,
+      "sha256": "cc8d37cce0e0f0d37bf5946485c0defb256c052816d668d673f4d61613eeabcd"
+    },
+    "test_invented.py": {
+      "bytes": 5201,
+      "sha256": "da48527be94d5ebd585e33fa6b2d4032c27e09dfa94d8c95518fbe3f8f26222a"
+    },
+    "verify_aggregate.py": {
+      "bytes": 5207,
+      "sha256": "368922823d9fc248b6f24d02c7b3ad80e002388449cbd02f012c9d031187d75e"
+    }
+  },
+  "method_publication_commit": "29396e6ed10763aca72f1c2bae41840d1f16e590",
+  "parent_publication_commit": "d5cb9203ed59718125827fd27adc426e14cac9c7",
+  "public_parent_inputs": {
+    "execution.json": {
+      "bytes": 1508,
+      "sha256": "2ca97feb4598f023ad79ff18ac69317f852d23acbbee5c5c951634c3c6eab239"
+    },
+    "profile.json": {
+      "bytes": 4805,
+      "sha256": "f1f62383fcdc6e9727ac51216031493a03a6a5e2d90d7a40d348ce7ed50f8b71"
+    },
+    "result.json": {
+      "bytes": 16349,
+      "sha256": "cfdf3819e97a5b1ed712b7ab245d7b16fd8aee202d6a065eefc0464aba6cf178"
+    },
+    "source.py": {
+      "bytes": 13511,
+      "sha256": "604ac6a59b1168d927480237419d3991edc5f365c1d008db133c482e85e11a3f"
+    }
+  },
+  "publication_status": "candidate_not_pushed",
+  "schema": "cwr_public_historical_state_decomposition_result_candidate_v1",
+  "scope": "Only public-parent-derived aggregate arithmetic and reproducible code; no private receipt or locator."
+}
