@@ -1,0 +1,156 @@
+{
+  "planned_story_test_cells": 504,
+  "pooled_confusion": {
+    "NN": 293,
+    "NY": 124,
+    "YN": 41,
+    "YY": 32
+  },
+  "schema": "ttcw14_saved_majority_confusion_projection_v1",
+  "scope": "Aggregate counts only; no per-story targets, predictions, identities, private locations or nested source commitments.",
+  "source_report_sha256": "f90d4368f44aed2d97243afa6294c294956a3654333e40b23331e6e5ca7e4130",
+  "source_terminal_sha256": "e6750afede5937a78c1ad8c345f15890079ab199dca567ebd50469fb347560da",
+  "tests": [
+    {
+      "confusion": {
+        "NN": 16,
+        "NY": 15,
+        "YN": 1,
+        "YY": 3
+      },
+      "test": 1,
+      "unassessed": 1
+    },
+    {
+      "confusion": {
+        "NN": 21,
+        "NY": 3,
+        "YN": 6,
+        "YY": 5
+      },
+      "test": 2,
+      "unassessed": 1
+    },
+    {
+      "confusion": {
+        "NN": 18,
+        "NY": 4,
+        "YN": 10,
+        "YY": 3
+      },
+      "test": 3,
+      "unassessed": 1
+    },
+    {
+      "confusion": {
+        "NN": 19,
+        "NY": 1,
+        "YN": 13,
+        "YY": 2
+      },
+      "test": 4,
+      "unassessed": 1
+    },
+    {
+      "confusion": {
+        "NN": 26,
+        "NY": 7,
+        "YN": 2,
+        "YY": 0
+      },
+      "test": 5,
+      "unassessed": 1
+    },
+    {
+      "confusion": {
+        "NN": 17,
+        "NY": 15,
+        "YN": 1,
+        "YY": 2
+      },
+      "test": 6,
+      "unassessed": 1
+    },
+    {
+      "confusion": {
+        "NN": 20,
+        "NY": 12,
+        "YN": 1,
+        "YY": 2
+      },
+      "test": 7,
+      "unassessed": 1
+    },
+    {
+      "confusion": {
+        "NN": 27,
+        "NY": 6,
+        "YN": 2,
+        "YY": 0
+      },
+      "test": 8,
+      "unassessed": 1
+    },
+    {
+      "confusion": {
+        "NN": 31,
+        "NY": 0,
+        "YN": 4,
+        "YY": 0
+      },
+      "test": 9,
+      "unassessed": 1
+    },
+    {
+      "confusion": {
+        "NN": 33,
+        "NY": 2,
+        "YN": 0,
+        "YY": 0
+      },
+      "test": 10,
+      "unassessed": 1
+    },
+    {
+      "confusion": {
+        "NN": 29,
+        "NY": 4,
+        "YN": 1,
+        "YY": 1
+      },
+      "test": 11,
+      "unassessed": 1
+    },
+    {
+      "confusion": {
+        "NN": 3,
+        "NY": 31,
+        "YN": 0,
+        "YY": 1
+      },
+      "test": 12,
+      "unassessed": 1
+    },
+    {
+      "confusion": {
+        "NN": 1,
+        "NY": 21,
+        "YN": 0,
+        "YY": 13
+      },
+      "test": 13,
+      "unassessed": 1
+    },
+    {
+      "confusion": {
+        "NN": 32,
+        "NY": 3,
+        "YN": 0,
+        "YY": 0
+      },
+      "test": 14,
+      "unassessed": 1
+    }
+  ],
+  "unit": "expert-majority story/test cell; retrospective assessed intersection"
+}

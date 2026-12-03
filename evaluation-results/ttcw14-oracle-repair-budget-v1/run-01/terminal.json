@@ -1,0 +1,21 @@
+{
+  "files": {
+    "analyze.py": {
+      "bytes": 8373,
+      "sha256": "784def78b54ac56c5f6acd66a9dbc02db255d5465081960b7ddfa9d91375dd92"
+    },
+    "input-projection.json": {
+      "bytes": 2717,
+      "sha256": "dc673d9b069a8b557b9f1e511fbf80f1574ff50d8f68b688f4cf3b544114bc4e"
+    },
+    "report.json": {
+      "bytes": 14216,
+      "sha256": "e77db9bfcbaf843af63f4c527c7b528f64d26ec2fdd77a6ed2adf64511e3c98a"
+    }
+  },
+  "provider_calls": 0,
+  "schema": "ttcw14_oracle_frontier_terminal_v1",
+  "scope": "Saved aggregate arithmetic only; no native replay or independent scientific sample.",
+  "status": "completed",
+  "target_records_opened": false
+}

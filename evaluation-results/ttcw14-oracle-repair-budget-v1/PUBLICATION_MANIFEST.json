@@ -1,0 +1,41 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 6145,
+      "sha256": "535c93155a18436134b64cae3637a290daabfd43580c86012989157dbcda484d"
+    },
+    "analyze.py": {
+      "bytes": 8373,
+      "sha256": "784def78b54ac56c5f6acd66a9dbc02db255d5465081960b7ddfa9d91375dd92"
+    },
+    "input-projection.json": {
+      "bytes": 2717,
+      "sha256": "dc673d9b069a8b557b9f1e511fbf80f1574ff50d8f68b688f4cf3b544114bc4e"
+    },
+    "run-01/analyze.py": {
+      "bytes": 8373,
+      "sha256": "784def78b54ac56c5f6acd66a9dbc02db255d5465081960b7ddfa9d91375dd92"
+    },
+    "run-01/input-projection.json": {
+      "bytes": 2717,
+      "sha256": "dc673d9b069a8b557b9f1e511fbf80f1574ff50d8f68b688f4cf3b544114bc4e"
+    },
+    "run-01/report.json": {
+      "bytes": 14216,
+      "sha256": "e77db9bfcbaf843af63f4c527c7b528f64d26ec2fdd77a6ed2adf64511e3c98a"
+    },
+    "run-01/terminal.json": {
+      "bytes": 656,
+      "sha256": "fb07dac101dd026cc1f989f3d6820d21cc7c64e211cb41a71f24a438c1365cac"
+    },
+    "verify_frontier.py": {
+      "bytes": 4882,
+      "sha256": "601bab2ee254dd2d75a0023aa0bde376085102156cd9014fb27cd6b5b03847f4"
+    }
+  },
+  "publication_status": "candidate_not_pushed",
+  "schema": "ttcw14_oracle_repair_budget_publication_candidate_v1",
+  "scope": "Aggregate counts and arithmetic only; no private source records, locations or nested source commitments.",
+  "source_aggregate_sha256": "f90d4368f44aed2d97243afa6294c294956a3654333e40b23331e6e5ca7e4130",
+  "source_terminal_sha256": "e6750afede5937a78c1ad8c345f15890079ab199dca567ebd50469fb347560da"
+}

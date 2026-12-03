@@ -1,0 +1,588 @@
+{
+  "all_planned_accuracy": null,
+  "all_planned_accuracy_reason": "The fourteen unassessed cells stay missing, not errors or imputed outcomes.",
+  "assessed_story_test_cells": 490,
+  "constant_controls": {
+    "always_NO": {
+      "assessed_accuracy": {
+        "denominator": 490,
+        "numerator": 417
+      },
+      "assessed_correct": 417
+    },
+    "always_YES": {
+      "assessed_accuracy": {
+        "denominator": 490,
+        "numerator": 73
+      },
+      "assessed_correct": 73
+    }
+  },
+  "focused_tests_12_13": {
+    "assessed_accuracy_ceiling": {
+      "denominator": 490,
+      "numerator": 377
+    },
+    "assessed_correct_ceiling": 377,
+    "ceiling_minus_always_NO": {
+      "denominator": 49,
+      "numerator": -4
+    },
+    "correctable_observed_errors": 52,
+    "tests": [
+      12,
+      13
+    ]
+  },
+  "frontier": [
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 98,
+        "numerator": 65
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 245,
+        "numerator": -46
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 35,
+        "numerator": 18
+      },
+      "maximum_corrected_observed_errors": 0,
+      "maximum_observed_correct": 325,
+      "one_outcome_informed_maximizing_set": [],
+      "perfectly_repaired_tests": 0
+    },
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 245,
+        "numerator": 178
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 490,
+        "numerator": -61
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 490,
+        "numerator": 283
+      },
+      "maximum_corrected_observed_errors": 31,
+      "maximum_observed_correct": 356,
+      "one_outcome_informed_maximizing_set": [
+        12
+      ],
+      "perfectly_repaired_tests": 1
+    },
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 490,
+        "numerator": 377
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 49,
+        "numerator": -4
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 245,
+        "numerator": 152
+      },
+      "maximum_corrected_observed_errors": 52,
+      "maximum_observed_correct": 377,
+      "one_outcome_informed_maximizing_set": [
+        12,
+        13
+      ],
+      "perfectly_repaired_tests": 2
+    },
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 490,
+        "numerator": 393
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 245,
+        "numerator": -12
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 49,
+        "numerator": 32
+      },
+      "maximum_corrected_observed_errors": 68,
+      "maximum_observed_correct": 393,
+      "one_outcome_informed_maximizing_set": [
+        1,
+        12,
+        13
+      ],
+      "perfectly_repaired_tests": 3
+    },
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 490,
+        "numerator": 409
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 245,
+        "numerator": -4
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 35,
+        "numerator": 24
+      },
+      "maximum_corrected_observed_errors": 84,
+      "maximum_observed_correct": 409,
+      "one_outcome_informed_maximizing_set": [
+        1,
+        6,
+        12,
+        13
+      ],
+      "perfectly_repaired_tests": 4
+    },
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 490,
+        "numerator": 423
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 245,
+        "numerator": 3
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 7,
+        "numerator": 5
+      },
+      "maximum_corrected_observed_errors": 98,
+      "maximum_observed_correct": 423,
+      "one_outcome_informed_maximizing_set": [
+        1,
+        3,
+        6,
+        12,
+        13
+      ],
+      "perfectly_repaired_tests": 5
+    },
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 490,
+        "numerator": 437
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 49,
+        "numerator": 2
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 35,
+        "numerator": 26
+      },
+      "maximum_corrected_observed_errors": 112,
+      "maximum_observed_correct": 437,
+      "one_outcome_informed_maximizing_set": [
+        1,
+        3,
+        4,
+        6,
+        12,
+        13
+      ],
+      "perfectly_repaired_tests": 6
+    },
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 49,
+        "numerator": 45
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 490,
+        "numerator": 33
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 490,
+        "numerator": 377
+      },
+      "maximum_corrected_observed_errors": 125,
+      "maximum_observed_correct": 450,
+      "one_outcome_informed_maximizing_set": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        12,
+        13
+      ],
+      "perfectly_repaired_tests": 7
+    },
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 490,
+        "numerator": 459
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 35,
+        "numerator": 3
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 245,
+        "numerator": 193
+      },
+      "maximum_corrected_observed_errors": 134,
+      "maximum_observed_correct": 459,
+      "one_outcome_informed_maximizing_set": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        12,
+        13
+      ],
+      "perfectly_repaired_tests": 8
+    },
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 245,
+        "numerator": 234
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 490,
+        "numerator": 51
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 98,
+        "numerator": 79
+      },
+      "maximum_corrected_observed_errors": 143,
+      "maximum_observed_correct": 468,
+      "one_outcome_informed_maximizing_set": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13
+      ],
+      "perfectly_repaired_tests": 9
+    },
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 35,
+        "numerator": 34
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 490,
+        "numerator": 59
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 490,
+        "numerator": 403
+      },
+      "maximum_corrected_observed_errors": 151,
+      "maximum_observed_correct": 476,
+      "one_outcome_informed_maximizing_set": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        12,
+        13
+      ],
+      "perfectly_repaired_tests": 10
+    },
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 490,
+        "numerator": 481
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 245,
+        "numerator": 32
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 245,
+        "numerator": 204
+      },
+      "maximum_corrected_observed_errors": 156,
+      "maximum_observed_correct": 481,
+      "one_outcome_informed_maximizing_set": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "perfectly_repaired_tests": 11
+    },
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 98,
+        "numerator": 97
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 245,
+        "numerator": 34
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 245,
+        "numerator": 206
+      },
+      "maximum_corrected_observed_errors": 160,
+      "maximum_observed_correct": 485,
+      "one_outcome_informed_maximizing_set": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13
+      ],
+      "perfectly_repaired_tests": 12
+    },
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 245,
+        "numerator": 244
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 490,
+        "numerator": 71
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 98,
+        "numerator": 83
+      },
+      "maximum_corrected_observed_errors": 163,
+      "maximum_observed_correct": 488,
+      "one_outcome_informed_maximizing_set": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14
+      ],
+      "perfectly_repaired_tests": 13
+    },
+    {
+      "assessed_accuracy_ceiling": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "ceiling_minus_always_NO": {
+        "denominator": 490,
+        "numerator": 73
+      },
+      "ceiling_minus_always_YES": {
+        "denominator": 490,
+        "numerator": 417
+      },
+      "maximum_corrected_observed_errors": 165,
+      "maximum_observed_correct": 490,
+      "one_outcome_informed_maximizing_set": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "perfectly_repaired_tests": 14
+    }
+  ],
+  "implementation_sha256": "784def78b54ac56c5f6acd66a9dbc02db255d5465081960b7ddfa9d91375dd92",
+  "input_projection_sha256": "dc673d9b069a8b557b9f1e511fbf80f1574ff50d8f68b688f4cf3b544114bc4e",
+  "interpretation": [
+    "The curve is an optimistic upper bound, not observed repair performance, an attainable forecast, or a prospective mechanism effect.",
+    "Maximizing sets use exposed error totals; they are not selected or recommended prospective candidates.",
+    "Constant controls stay fixed over the same assessed cells; no per-test majority control is fitted.",
+    "All fourteen tests remain, including single-reference-class tests; no macro balanced-accuracy estimate is supplied.",
+    "Shared stories, twelve plots, tests and assessor codes create dependence. No independent-vote, confidence, causal, population or promotion claim.",
+    "This is the historical TTCW14 concise-evidence comparator, not full CWR or current-model validation.",
+    "A repair may introduce new errors or alter applicability; either would fall outside this optimistic error-correction model.",
+    "Individual-ballot repairs are excluded: one shared binary decision cannot necessarily satisfy disagreeing assessors simultaneously."
+  ],
+  "minimum_oracle_budget_to_strictly_exceed_always_NO": 5,
+  "native_admission_replayed": false,
+  "observed_model": {
+    "assessed_accuracy": {
+      "denominator": 98,
+      "numerator": 65
+    },
+    "assessed_correct": 325
+  },
+  "oracle_definition": "Perfectly correct every observed model error on any k chosen tests, preserve every originally correct decision, leave all other tests and every denominator unchanged. Maximize over all fourteen-test subsets of cardinality k.",
+  "per_test_aggregate": [
+    {
+      "assessed": 35,
+      "false_negative": 1,
+      "false_positive": 15,
+      "observed_correct": 19,
+      "observed_errors": 16,
+      "test": 1,
+      "unassessed": 1
+    },
+    {
+      "assessed": 35,
+      "false_negative": 6,
+      "false_positive": 3,
+      "observed_correct": 26,
+      "observed_errors": 9,
+      "test": 2,
+      "unassessed": 1
+    },
+    {
+      "assessed": 35,
+      "false_negative": 10,
+      "false_positive": 4,
+      "observed_correct": 21,
+      "observed_errors": 14,
+      "test": 3,
+      "unassessed": 1
+    },
+    {
+      "assessed": 35,
+      "false_negative": 13,
+      "false_positive": 1,
+      "observed_correct": 21,
+      "observed_errors": 14,
+      "test": 4,
+      "unassessed": 1
+    },
+    {
+      "assessed": 35,
+      "false_negative": 2,
+      "false_positive": 7,
+      "observed_correct": 26,
+      "observed_errors": 9,
+      "test": 5,
+      "unassessed": 1
+    },
+    {
+      "assessed": 35,
+      "false_negative": 1,
+      "false_positive": 15,
+      "observed_correct": 19,
+      "observed_errors": 16,
+      "test": 6,
+      "unassessed": 1
+    },
+    {
+      "assessed": 35,
+      "false_negative": 1,
+      "false_positive": 12,
+      "observed_correct": 22,
+      "observed_errors": 13,
+      "test": 7,
+      "unassessed": 1
+    },
+    {
+      "assessed": 35,
+      "false_negative": 2,
+      "false_positive": 6,
+      "observed_correct": 27,
+      "observed_errors": 8,
+      "test": 8,
+      "unassessed": 1
+    },
+    {
+      "assessed": 35,
+      "false_negative": 4,
+      "false_positive": 0,
+      "observed_correct": 31,
+      "observed_errors": 4,
+      "test": 9,
+      "unassessed": 1
+    },
+    {
+      "assessed": 35,
+      "false_negative": 0,
+      "false_positive": 2,
+      "observed_correct": 33,
+      "observed_errors": 2,
+      "test": 10,
+      "unassessed": 1
+    },
+    {
+      "assessed": 35,
+      "false_negative": 1,
+      "false_positive": 4,
+      "observed_correct": 30,
+      "observed_errors": 5,
+      "test": 11,
+      "unassessed": 1
+    },
+    {
+      "assessed": 35,
+      "false_negative": 0,
+      "false_positive": 31,
+      "observed_correct": 4,
+      "observed_errors": 31,
+      "test": 12,
+      "unassessed": 1
+    },
+    {
+      "assessed": 35,
+      "false_negative": 0,
+      "false_positive": 21,
+      "observed_correct": 14,
+      "observed_errors": 21,
+      "test": 13,
+      "unassessed": 1
+    },
+    {
+      "assessed": 35,
+      "false_negative": 0,
+      "false_positive": 3,
+      "observed_correct": 32,
+      "observed_errors": 3,
+      "test": 14,
+      "unassessed": 1
+    }
+  ],
+  "planned_story_test_cells": 504,
+  "planned_tests": 14,
+  "provider_calls": 0,
+  "schema": "ttcw14_finite_oracle_repair_budget_frontier_v1",
+  "source_aggregate_sha256": "f90d4368f44aed2d97243afa6294c294956a3654333e40b23331e6e5ca7e4130",
+  "source_terminal_sha256": "e6750afede5937a78c1ad8c345f15890079ab199dca567ebd50469fb347560da",
+  "target_records_opened": false,
+  "timing": "Outcome-informed retrospective upper bound; not preregistered candidate selection.",
+  "unassessed_story_test_cells": 14,
+  "unit": "Expert-majority story/test cell; no individual-ballot oracle is asserted."
+}
