@@ -210,6 +210,28 @@ def _response(commitment: dict[str, object], order: str, winner: str, number: in
     )
 
 
+def test_paired_validation_snapshots_nested_response_inputs() -> None:
+    commitment = _commit()
+    ab = _response(commitment, "AB", "FIRST", 1)
+    ba = _response(commitment, "BA", "SECOND", 2)
+    expected = {
+        "commitment_sha256": commitment["commitment_sha256"],
+        "responses": [ab | {"normalized_artifact_winner": "A"},
+                      ba | {"normalized_artifact_winner": "A"}],
+        "agreement_classification": "agreement_artifact_a",
+    }
+    before = canonical_json_sha256(expected)
+    result = validate_paired_comparison(commitment, [ba, ab])
+    assert canonical_json_sha256(result) == before
+
+    for response in (ab, ba):
+        response["model_output"]["winner"] = "TIE"
+        response["accepted_session_id_sha256"].append(_hash("later-session"))
+    assert canonical_json_sha256(result) == before
+    assert result["agreement_classification"] == "agreement_artifact_a"
+    assert all(row["normalized_artifact_winner"] == "A" for row in result["responses"])
+
+
 def test_paired_input_rejects_unsupported_version_and_malformed_values() -> None:
     commitment = _commit()
     ab, ba = _response(commitment, "AB", "FIRST", 1), _response(commitment, "BA", "SECOND", 2)

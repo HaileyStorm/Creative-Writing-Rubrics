@@ -562,6 +562,8 @@ def validate_paired_comparison(
             raise RepeatabilityContractError("paired response receipt does not bind its envelope")
         accepted.append({
             **response,
+            "model_output": dict(model_output),
+            "accepted_session_id_sha256": list(sessions),
             "normalized_artifact_winner": _artifact_winner(response["presentation_order"], model_output["winner"]),
         })
     if {row["presentation_order"] for row in accepted} != {"AB", "BA"}:
