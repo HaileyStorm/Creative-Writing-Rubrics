@@ -94,11 +94,42 @@ def test_real_score_cli_v4_rejects_duplicate_and_accepts_unique(invented, tmp_pa
     assert conflict.value.code == 2
 
 
-def test_older_completion_contracts_reject_v4_instead_of_downgrading(invented):
+def test_v4_completion_rejects_duplicate_and_matches_v3_on_unique_bank(invented):
     modules, bundle, records, contract, _registry, _bundles = invented
-    with pytest.raises(ValueError, match="strict import policy"):
-        scoring_completion_envelope.completion_envelope(modules, bundle, records, artifact_id="synthetic", admission_policy="strict_import_v4")
-    with pytest.raises(ValueError, match="unsupported admission policy"):
-        scoring_grouped_completion.grouped_completion_envelope(modules, bundle, records, "synthetic", contract, admission_policy="strict_import_v4")
-    with pytest.raises(ValueError, match="strict import policy"):
-        completion_readiness.readiness(modules, bundle, records, artifact_id="synthetic", admission_policy="strict_import_v4")
+    records[0]["verdict"] = "CANNOT_ASSESS"
+    before = deepcopy((modules, bundle, records, contract))
+    def finite(policy, selected=bundle):
+        return scoring_completion_envelope.completion_envelope(
+            modules, selected, records, artifact_id="synthetic", task_contract=contract, admission_policy=policy)
+    def grouped(policy, selected=bundle):
+        return scoring_grouped_completion.grouped_completion_envelope(
+            modules, selected, records, "synthetic", contract, admission_policy=policy)
+    old, new = finite("strict_import_v3"), finite("strict_import_v4")
+    old_admission, new_admission = old.pop("admission"), new.pop("admission")
+    assert old == new and old_admission["policy"] == "strict_import_v3"
+    assert new_admission["policy"] == "strict_import_v4" and new_admission["compiled_questions"] == 7
+    old_group, new_group = grouped("strict_import_v3"), grouped("strict_import_v4")
+    old_group.pop("admission")
+    assert new_group.pop("admission")["policy"] == "strict_import_v4"
+    assert old_group == new_group
+    assert (new_group["lower"], new_group["upper"]) == tuple(new["numeric_completion_bounds"][k] for k in ("lower", "upper"))
+    ready = completion_readiness.readiness(modules, bundle, records, artifact_id="synthetic", task_contract=contract,
+                                            admission_policy="strict_import_v4", threshold=50)
+    assert ready["completion_envelope"]["admission"]["policy"] == "strict_import_v4"
+    assert ready["completion_readiness"]["bounds"] == new["numeric_completion_bounds"]
+    for function in (finite, grouped):
+        with pytest.raises(core.HBQError, match="strict_import_v4: duplicate compiled criterion IDs"):
+            function("strict_import_v4", overlapping(bundle))
+    with pytest.raises(core.HBQError, match="strict_import_v4: duplicate compiled criterion IDs"):
+        completion_readiness.readiness(modules, overlapping(bundle), records, artifact_id="synthetic",
+                                       task_contract=contract, admission_policy="strict_import_v4")
+    with pytest.raises(core.HBQError, match="task contract violates"):
+        scoring_completion_envelope.completion_envelope(modules, bundle, records, artifact_id="synthetic",
+                                                         task_contract=dict(contract, extra=True), admission_policy="strict_import_v4")
+    with pytest.raises(core.HBQError, match="task contract violates"):
+        scoring_grouped_completion.grouped_completion_envelope(modules, bundle, records, "synthetic",
+                                                               dict(contract, extra=True), admission_policy="strict_import_v4")
+    with pytest.raises(core.HBQError, match="Task contract violates"):
+        completion_readiness.readiness(modules, bundle, records, artifact_id="synthetic",
+                                       task_contract=dict(contract, extra=True), admission_policy="strict_import_v4")
+    assert (modules, bundle, records, contract) == before

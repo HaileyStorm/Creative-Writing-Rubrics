@@ -252,8 +252,9 @@ reports. Structured-file parsing remains a separate opt-in policy.
 Existing defaults, `historical_permissive_v1` and `strict_import_v1`–`v3` retain
 their prior behavior and receipt shapes, including historical duplicate-compiled
 selection handling. This policy does not relabel old imports or frozen runs.
-Finite/grouped completion and completion-readiness helpers retain their existing
-v1–v3 contracts and explicitly reject v4; they do not downgrade it. The supplied
+Finite/grouped completion and completion-readiness helpers also accept an explicit
+v4 selection, retaining the v4 admission receipt and duplicate-ID rejection.
+Their existing v1–v3 behavior remains unchanged. The supplied
 response-bank API still names v3 internally under its existing versioned receipt
 contract. V4 is not automatically substituted there. Duplicate-ID rejection is
 structural admission, not quotation grounding, native authenticity or semantic

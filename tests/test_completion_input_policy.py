@@ -31,7 +31,7 @@ def files(tmp_path, modules, bundles):
     return verdict_path, contract_path
 
 
-@pytest.mark.parametrize('admission', ['strict_import_v1', 'strict_import_v2'])
+@pytest.mark.parametrize('admission', ['strict_import_v1', 'strict_import_v2', 'strict_import_v4'])
 def test_strict_file_policy_preserves_valid_results_and_binds_bytes(files, admission, capsys):
     verdict, contract = files
     args = ['prose.scene', str(verdict), '--artifact-id', 'synthetic', '--max-cases', '1',
@@ -42,6 +42,7 @@ def test_strict_file_policy_preserves_valid_results_and_binds_bytes(files, admis
     strict = json.loads(capsys.readouterr().out)
     assert strict.pop('input_parsing_policy') == POLICY
     assert strict == legacy
+    assert strict['admission']['policy'] == admission
     assert strict['input_file_sha256'] == {
         'verdicts': hashlib.sha256(verdict.read_bytes()).hexdigest(),
         'task_contract': hashlib.sha256(contract.read_bytes()).hexdigest()}

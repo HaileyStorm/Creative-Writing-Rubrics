@@ -28,7 +28,7 @@ def _digest(value):
 def grouped_completion_envelope(modules, bundle, verdicts, artifact, contract, *, admission_policy='strict_import_v2'):
     if hashlib.sha256(Path(core.__file__).read_bytes()).hexdigest() != CORE_SHA256:
         raise ValueError('unsupported core implementation')
-    require(admission_policy in ('strict_import_v2', 'strict_import_v3'), 'unsupported admission policy')
+    require(admission_policy in ('strict_import_v2', 'strict_import_v3', 'strict_import_v4'), 'unsupported admission policy')
     before = _digest((modules, bundle, verdicts, artifact, contract))
     admission = scoring_v2.validate_import_admission(modules, bundle, verdicts, artifact_id=artifact,
                                                       task_contract=contract, admission_policy=admission_policy)
@@ -119,6 +119,6 @@ def grouped_completion_envelope(modules, bundle, verdicts, artifact, contract, *
             'group_assignments_checked': group_work, 'estimated_work_units': estimated * len(selected),
             'maximum_work_units': MAX_WORK_UNITS, 'full_assignments': 3 ** len(all_unknown),
             'fixed_domain_assessment': True, 'fixed_valid_gates': True, 'cross_domain_ladders': False}
-    if admission_policy == 'strict_import_v3':
+    if admission_policy in ('strict_import_v3', 'strict_import_v4'):
         result['admission'] = admission
     return result
