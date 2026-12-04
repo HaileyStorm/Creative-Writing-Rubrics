@@ -1,0 +1,11 @@
+{
+  "status": "PUBLICATION_DRAFT_NOT_PUBLISHED",
+  "date": "2026-12-04",
+  "scope": "Aggregate methodology/findings and arithmetic reproduction only; no raw study materials or human gold.",
+  "publication_authorized_by_this_package": false,
+  "files": {
+    "README.md": {"bytes": 9197, "sha256": "7a555c892f28263352ca08098ff4cefc804c9a32242bc11b61fd1dbba20259c9"},
+    "aggregate-counts.json": {"bytes": 2069, "sha256": "d0918113b001477f293a32307577d889f756063d13965f95958be46f6176843f"},
+    "recalculate.py": {"bytes": 4340, "sha256": "64441e344dc3719959afb21f4fc7224416072c4978afa795cd2ea71662d8241a"}
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "status": "DRAFT_OBSERVED_AGGREGATES_NOT_HUMAN_GOLD",
+  "mechanical_independent_recount": "PASSED_ARTIFACT_AND_ARITHMETIC_SCOPE_ONLY",
+  "semantic_audit_complete": false,
+  "planned_responses": 32,
+  "admitted_responses": 28,
+  "unavailable_responses": 4,
+  "planned_slots": 448,
+  "available_slots": 392,
+  "planned_slots_per_arm": 224,
+  "available_slots_per_arm": 196,
+  "planned_matched_test_pairs": 224,
+  "unavailable_matched_test_pairs": 28,
+  "planned_repeat_pairs_per_arm": 112,
+  "unavailable_repeat_pairs_per_arm": 14,
+  "verdict_counts": {
+    "historical": {"YES": 117, "NO": 66, "CANNOT_ASSESS": 13, "MISSING": 28},
+    "candidate": {"YES": 105, "NO": 62, "CANNOT_ASSESS": 29, "MISSING": 28}
+  },
+  "paired_transitions_historical_to_candidate": {
+    "YES": {"YES": 93, "NO": 6, "CANNOT_ASSESS": 18},
+    "NO": {"YES": 7, "NO": 52, "CANNOT_ASSESS": 7},
+    "CANNOT_ASSESS": {"YES": 5, "NO": 4, "CANNOT_ASSESS": 4}
+  },
+  "repeat_transitions_repeat1_to_repeat2": {
+    "historical": {
+      "YES": {"YES": 53, "NO": 4, "CANNOT_ASSESS": 2},
+      "NO": {"YES": 3, "NO": 27, "CANNOT_ASSESS": 2},
+      "CANNOT_ASSESS": {"YES": 2, "NO": 3, "CANNOT_ASSESS": 2}
+    },
+    "candidate": {
+      "YES": {"YES": 47, "NO": 4, "CANNOT_ASSESS": 2},
+      "NO": {"YES": 3, "NO": 27, "CANNOT_ASSESS": 1},
+      "CANNOT_ASSESS": {"YES": 2, "NO": 0, "CANNOT_ASSESS": 12}
+    }
+  },
+  "repeat_agreement_by_available_variant": [
+    {"variant": "Duration B", "historical": 10, "candidate": 12, "denominator": 14},
+    {"variant": "Figurative wording A", "historical": 13, "candidate": 13, "denominator": 14},
+    {"variant": "Figurative wording B", "historical": 12, "candidate": 14, "denominator": 14},
+    {"variant": "Sensory detail A", "historical": 12, "candidate": 11, "denominator": 14},
+    {"variant": "Sensory detail B", "historical": 13, "candidate": 14, "denominator": 14},
+    {"variant": "Presentation A", "historical": 12, "candidate": 12, "denominator": 14},
+    {"variant": "Presentation B", "historical": 10, "candidate": 10, "denominator": 14}
+  ]
+}
