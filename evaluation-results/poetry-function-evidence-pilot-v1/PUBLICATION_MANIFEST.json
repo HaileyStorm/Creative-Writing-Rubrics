@@ -1,0 +1,47 @@
+{
+  "clinical_provenance_claimed": false,
+  "data_origin": "New AI-authored synthetic diagnostic under the project-authorized controlled-variant workflow; no external corpus or human records.",
+  "files": {
+    "README.md": {
+      "bytes": 5164,
+      "sha256": "45a12a57d9fea845bc515cd32644db38ae1f39b380d8233fe6c72bb698e38666"
+    },
+    "pilot/CONTRACT.md": {
+      "bytes": 9814,
+      "sha256": "0d91d335d6c621b04a8803683cc7f0f22d67be56aa446a3342060eaaeeac96bd"
+    },
+    "pilot/MANIFEST.json": {
+      "bytes": 888,
+      "sha256": "c2c0c9ea54d393ac267b4645c45eff620c94bd158d9d10e50296418d146322fa"
+    },
+    "pilot/plan.json": {
+      "bytes": 65181,
+      "sha256": "e5720bb2ac8071b25f2b692a56cf7d0ae860f8e4246d736aa9651d94713365f8"
+    },
+    "pilot/prepare.py": {
+      "bytes": 9922,
+      "sha256": "d309730fa778f39a52ed2917ec814372648ead6448d3e2b516085077762dfdf3"
+    },
+    "pilot/response-schema.json": {
+      "bytes": 2223,
+      "sha256": "68d66f6e833006114359248132c14837d9b75c4db4fc3cbca75a2a91aadd138d"
+    },
+    "pilot/stimuli.json": {
+      "bytes": 1868,
+      "sha256": "756685981cd59ce58c5a4cffd6bd4c162e438b3500f3c428153237ee20775add"
+    },
+    "test_acceptance.py": {
+      "bytes": 4981,
+      "sha256": "8593463a0fc4192031fd8cd5e15542f9944df9abaf965f60220086f0869a6086"
+    },
+    "validate_response.py": {
+      "bytes": 8717,
+      "sha256": "886b4eea60393e4d98bd41aee49cdfd60b9d4965453d5ae160049fd7e96bff8c"
+    }
+  },
+  "human_labels_included": false,
+  "provider_qualification": false,
+  "reviewed_revision": 2,
+  "schema": "cwr_poetry_function_prospective_publication_candidate_v1",
+  "status": "PROSPECTIVE_PREPARATION_ONLY_NO_RESULTS_NO_ACTIVATION"
+}

@@ -1,0 +1,37 @@
+{
+  "families": [
+    {
+      "a": "The latch clicks.\nWe wait.\nThe clock clicks.\nWe wait.\nHer key turns once.\nThe room exhales.",
+      "b": "The latch\nclicks. We wait. The clock\nclicks. We wait. Her key\nturns once. The room exhales.",
+      "control": false,
+      "hypothesis": "Lexical recurrence is identical; any functional distinction must concern its presentation or a supported reading, not a new sound pattern.",
+      "id": "f01",
+      "role": "recurrence and closure presentation"
+    },
+    {
+      "a": "I carry the box\npast the room\nwhere he taught me\nto leave things open.",
+      "b": "I carry\nthe box past the room where\nhe taught me to leave\nthings open.",
+      "control": false,
+      "hypothesis": "Different break locations invite different emphasis; neither form is designated better and biographical intent is not supplied.",
+      "id": "f02",
+      "role": "delayed syntactic completion"
+    },
+    {
+      "a": "One cup\nis still warm.\nShe moves the other\ninto the cupboard.",
+      "b": "One cup is still\nwarm. She moves\nthe other into\nthe cupboard.",
+      "control": true,
+      "hypothesis": "Absence of conspicuous ornament does not force failure; neither grief nor a relationship history is a stated fact. A restrained effect may be a qualified reading.",
+      "id": "f03",
+      "role": "quietness control"
+    },
+    {
+      "a": "After the visitor\nleaves,\nthe gate\nkeeps moving.",
+      "b": "After\nthe visitor leaves, the gate keeps\nmoving.",
+      "control": true,
+      "hypothesis": "The cause of movement is unstated. Wind, touch or symbolic continuation must not be asserted as supplied fact; ambiguity may remain functional or uncertain.",
+      "id": "f04",
+      "role": "ambiguity and uncertainty control"
+    }
+  ],
+  "origin": "New AI-authored pilot text; no external corpus or human labels"
+}

@@ -1,0 +1,104 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "form.poetry.general_poetry.lineation": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence_quotes": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3,
+          "minItems": 1,
+          "type": "array"
+        },
+        "explanation": {
+          "type": "string"
+        },
+        "verdict": {
+          "enum": [
+            "YES",
+            "NO",
+            "NOT_APPLICABLE",
+            "CANNOT_ASSESS"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "verdict",
+        "evidence_quotes",
+        "explanation"
+      ],
+      "type": "object"
+    },
+    "form.poetry.general_poetry.rhythm": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence_quotes": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3,
+          "minItems": 1,
+          "type": "array"
+        },
+        "explanation": {
+          "type": "string"
+        },
+        "verdict": {
+          "enum": [
+            "YES",
+            "NO",
+            "NOT_APPLICABLE",
+            "CANNOT_ASSESS"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "verdict",
+        "evidence_quotes",
+        "explanation"
+      ],
+      "type": "object"
+    },
+    "form.poetry.general_poetry.sound": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence_quotes": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3,
+          "minItems": 1,
+          "type": "array"
+        },
+        "explanation": {
+          "type": "string"
+        },
+        "verdict": {
+          "enum": [
+            "YES",
+            "NO",
+            "NOT_APPLICABLE",
+            "CANNOT_ASSESS"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "verdict",
+        "evidence_quotes",
+        "explanation"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "form.poetry.general_poetry.sound",
+    "form.poetry.general_poetry.rhythm",
+    "form.poetry.general_poetry.lineation"
+  ],
+  "type": "object"
+}

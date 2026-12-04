@@ -1,0 +1,28 @@
+{
+  "files": {
+    "CONTRACT.md": {
+      "bytes": 9814,
+      "sha256": "0d91d335d6c621b04a8803683cc7f0f22d67be56aa446a3342060eaaeeac96bd"
+    },
+    "plan.json": {
+      "bytes": 65181,
+      "sha256": "e5720bb2ac8071b25f2b692a56cf7d0ae860f8e4246d736aa9651d94713365f8"
+    },
+    "prepare.py": {
+      "bytes": 9922,
+      "sha256": "d309730fa778f39a52ed2917ec814372648ead6448d3e2b516085077762dfdf3"
+    },
+    "response-schema.json": {
+      "bytes": 2223,
+      "sha256": "68d66f6e833006114359248132c14837d9b75c4db4fc3cbca75a2a91aadd138d"
+    },
+    "stimuli.json": {
+      "bytes": 1868,
+      "sha256": "756685981cd59ce58c5a4cffd6bd4c162e438b3500f3c428153237ee20775add"
+    }
+  },
+  "native_adapter_qualified": false,
+  "provider_calls": 0,
+  "source_registry_sha256": "ea3a62183cae49b9d56f2254ed852d8139de369e38101a17f7fc31e8e0bba206",
+  "status": "PREPARATION_ONLY_NO_DISPATCH"
+}
