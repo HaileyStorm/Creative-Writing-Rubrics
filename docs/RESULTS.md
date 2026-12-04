@@ -6,6 +6,10 @@ prompt, batch geometry, and evidence boundary. `Positive` means a declared
 product test succeeded; `Negative` means a proposed claim or treatment failed;
 `Bounded` means the result is useful but does not support a broader promotion.
 
+## Synthetic comparator stress test
+
+The [synthetic TTCW procedure-products stress test](../evaluation-results/ttcw-procedure-products-synthetic-stress-v1/README.md) compares 28 of 32 planned responses. The candidate retained 93 of 117 historical YES decisions and abstained more often; the small, dependent panel has no human reference and does not establish a quality improvement.
+
 ## October Sol comparisons and selected repeats
 
 The completed October collections add contemporary expert and reader comparisons
