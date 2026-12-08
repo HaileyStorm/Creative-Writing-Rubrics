@@ -40,7 +40,7 @@ from .core import (
 )
 from .paths import prompts_dir, schema_dir
 from .weights import materialize_weight_profile
-from . import codex_receipts, codex_receipts_v2, codex_receipts_v3, codex_receipts_v4, codex_receipts_v5, codex_receipts_v6, codex_receipts_v7
+from . import codex_receipts, codex_receipts_v2, codex_receipts_v3, codex_receipts_v4, codex_receipts_v5, codex_receipts_v6, codex_receipts_v7, codex_receipts_v8
 
 
 MAX_RESPONSE_BYTES = 16 * 1024 * 1024
@@ -549,6 +549,8 @@ def _codex_receipt_reader(policy: str):
         return codex_receipts_v6
     if policy == codex_receipts_v7.POLICY:
         return codex_receipts_v7
+    if policy == codex_receipts_v8.POLICY:
+        return codex_receipts_v8
     raise HBQError("Unknown Codex receipt policy")
 
 
@@ -575,15 +577,15 @@ def _call_codex(
             raise HBQError("Native Codex receipt policy requires an explicit CODEX_HOME")
         receipt_home = Path(os.environ["CODEX_HOME"]).resolve()
         capture_jsonl_events = True
-    if receipt_reader is codex_receipts_v7:
+    if receipt_reader in {codex_receipts_v7, codex_receipts_v8}:
         try:
-            observed_instructions = codex_receipts_v7.instruction_source_binding(receipt_home)
+            observed_instructions = receipt_reader.instruction_source_binding(receipt_home)
             if codex_instruction_binding is None or _json_bytes(observed_instructions) != _json_bytes(codex_instruction_binding):
                 raise ValueError('Global instruction binding changed before native launch')
         except (OSError, ValueError) as exc:
             raise HBQError(f'Invalid augmented instruction source: {exc}') from exc
     elif codex_instruction_binding is not None:
-        raise HBQError('Instruction source binding applies only to V7')
+        raise HBQError('Instruction source binding applies only to augmented policies')
     message_path = output_dir / "responses" / f"batch-{batch_number:04d}.attempt-{attempt_number:04d}.message.json"
     if message_path.exists():
         raise HBQError(f"Codex attempt output path already exists: {message_path.name}")
@@ -661,7 +663,7 @@ def _call_codex(
     ]
     if receipt_reader is codex_receipts_v4:
         arguments[1:1] = codex_receipts_v4.LAUNCH_ARGUMENTS
-    elif receipt_reader in {codex_receipts_v5, codex_receipts_v6, codex_receipts_v7}:
+    elif receipt_reader in {codex_receipts_v5, codex_receipts_v6, codex_receipts_v7, codex_receipts_v8}:
         try:
             arguments[1:1] = receipt_reader.launch_arguments(output_dir)
         except (OSError, ValueError) as exc:
@@ -708,16 +710,16 @@ def _call_codex(
         command = _command_argv(executable, arguments)
         if before_provider_attempt is not None:
             before_provider_attempt()
-        if receipt_reader is codex_receipts_v7:
+        if receipt_reader in {codex_receipts_v7, codex_receipts_v8}:
             try:
                 if Path(os.environ.get('CODEX_HOME', '')).resolve() != receipt_home:
                     raise ValueError('Selected Codex home changed')
-                observed_instructions = codex_receipts_v7.instruction_source_binding(receipt_home)
+                observed_instructions = receipt_reader.instruction_source_binding(receipt_home)
                 if _json_bytes(observed_instructions) != _json_bytes(codex_instruction_binding):
                     raise ValueError('Global instructions changed')
             except (OSError, ValueError) as exc:
                 raise HBQError(f'Augmented instruction source differs before dispatch: {exc}') from exc
-        if receipt_reader in {codex_receipts_v5, codex_receipts_v6, codex_receipts_v7}:
+        if receipt_reader in {codex_receipts_v5, codex_receipts_v6, codex_receipts_v7, codex_receipts_v8}:
             try:
                 receipt_reader.frozen_catalog(output_dir)
             except (OSError, ValueError) as exc:
@@ -3654,7 +3656,7 @@ def run_judge(
         raise HBQError("provider must be 'openai', 'codex', 'grok', or 'nous'")
     catalog_raw = None
     catalog_source = None
-    if codex_receipt_policy in {codex_receipts_v5.POLICY, codex_receipts_v6.POLICY, codex_receipts_v7.POLICY}:
+    if codex_receipt_policy in {codex_receipts_v5.POLICY, codex_receipts_v6.POLICY, codex_receipts_v7.POLICY, codex_receipts_v8.POLICY}:
         if codex_model_catalog_path is None or model != 'gpt-6.1-sol' or reasoning != 'high':
             raise HBQError('Catalog policies require the qualified catalog path and gpt-6.1-sol/high')
         catalog_source = Path(codex_model_catalog_path).resolve()
@@ -3666,7 +3668,7 @@ def run_judge(
         raise HBQError('codex_model_catalog_path requires a catalog receipt policy')
     codex_binding = None
     if codex_receipt_policy is not None:
-        if (codex_receipt_policy not in {codex_receipts.POLICY, codex_receipts_v2.POLICY, codex_receipts_v3.POLICY, codex_receipts_v4.POLICY, codex_receipts_v5.POLICY, codex_receipts_v6.POLICY, codex_receipts_v7.POLICY} or provider != "codex"
+        if (codex_receipt_policy not in {codex_receipts.POLICY, codex_receipts_v2.POLICY, codex_receipts_v3.POLICY, codex_receipts_v4.POLICY, codex_receipts_v5.POLICY, codex_receipts_v6.POLICY, codex_receipts_v7.POLICY, codex_receipts_v8.POLICY} or provider != "codex"
                 or batch_attempts != 1 or attempt_lifecycle_policy != ATTEMPT_LIFECYCLE_POLICY
                 or response_schema_mode != "batch_question_ids_v1"):
             raise HBQError("Native Codex receipt policy requires codex, one attempt, terminal_sidecar_v1 and batch_question_ids_v1")
@@ -3679,9 +3681,9 @@ def run_judge(
         codex_binding['model_catalog'] = {'source_path': str(catalog_source),
             'path': codex_receipts_v5.CATALOG_FILE, 'bytes': len(catalog_raw),
             'sha256': codex_receipts_v5.CATALOG_SHA256, 'profile': codex_receipts_v5.PROFILE}
-    if codex_receipt_policy == codex_receipts_v7.POLICY:
+    if codex_receipt_policy in {codex_receipts_v7.POLICY, codex_receipts_v8.POLICY}:
         try:
-            codex_binding['global_instructions'] = codex_receipts_v7.instruction_source_binding(
+            codex_binding['global_instructions'] = _codex_receipt_reader(codex_receipt_policy).instruction_source_binding(
                 Path(os.environ['CODEX_HOME']).resolve())
         except (OSError, ValueError) as exc:
             raise HBQError(f'Invalid augmented instruction source: {exc}') from exc
@@ -4345,7 +4347,7 @@ def run_judge(
                         attempt_number=codex_message_attempt,
                         **({"codex_receipt_policy": codex_receipt_policy} if codex_receipt_policy is not None else {}),
                         **({'codex_instruction_binding': codex_binding['global_instructions']}
-                           if codex_receipt_policy == codex_receipts_v7.POLICY else {}),
+                           if codex_receipt_policy in {codex_receipts_v7.POLICY, codex_receipts_v8.POLICY} else {}),
                     )
                 elif provider == "grok" and grok_transport is not None:
                     try:

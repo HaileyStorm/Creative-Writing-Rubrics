@@ -549,6 +549,17 @@ remain. V1–V6 sources and receipts remain unchanged: V7 cannot upgrade, repair
 reclassify or resend any old V6 attempt. Use fresh inputs/attempt identities under
 the approved study; existing source-pinned runs require their original runner.
 
+`codex_native_rollout_agents_observed_v8` is a separate policy for new runs.
+It records the selected global instruction file and native wrapper at the start
+of a run, rather than requiring V7's historical hash. It verifies the recorded
+source before dispatch and checks the native rollout against that source during
+capture. Receipts retain the observed instruction and environment hashes; replay
+uses the retained rollout, so a later instruction update does not rewrite the
+earlier condition. This is still an augmented condition: report changes in
+instructions when comparing runs. V8 does not change old receipts or authorize
+retrying a previous attempt. Source binding does not attest the provider's
+backend model or prove the full tool inventory.
+
 
 ### Exact decimal coverage decisions (opt in)
 
