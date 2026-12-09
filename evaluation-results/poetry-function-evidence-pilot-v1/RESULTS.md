@@ -51,6 +51,16 @@ arm. Reviewers marked all four specified semantic flags absent in all 96 slots.
 These flag findings and the per-slot categories are reviewer interpretations,
 not independently verified facts.
 
+In the 48 matched baseline-to-candidate slots, 45 were YES in both arms,
+two changed from YES to CANNOT_ASSESS, and one was CANNOT_ASSESS in both.
+Across the 24 matched repeat pairs per arm, state agreement was 23/24 in each
+arm. Across the 24 line-break-variant pairs per arm, state agreement was 23/24
+for the baseline and 21/24 for the candidate. These are descriptive state
+comparisons: the same four poem families recur, the line-break intervention can
+legitimately affect reading, and a matching state does not establish matching
+explanations or correctness. No confidence interval or independent-trials
+interpretation follows.
+
 Three further agents independently examined the unresolved sound slots without
 the original reviews or arm mapping. Each identified an actual repeated sound
 and a plausible, qualified functional reading; none identified a definite
@@ -72,6 +82,8 @@ directory. The aggregate summary of masked reviews has SHA-256
 `5814bf6427b117739d0897f49a8532c23be00fc433b38b06c859bcb4e35498cf`;
 the local receipt/quotation verification has SHA-256
 `ec3a8be8f717f468fdb436c97f45ab3c08fc2b26cce712d4252558b5fd1a1d3e`.
+The local state cross-tab has SHA-256
+`9d99a66e40fdd6bbb243f9b57c85241b910b5aa18dfed0eba9e8ca9fd0419778`.
 The actual responses, per-claim reviews and native receipts remain local; these
 hashes are commitments, not a public reproduction package or independent proof
 of the reported judgments.
