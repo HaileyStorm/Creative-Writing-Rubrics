@@ -13104,7 +13104,7 @@
       "version": "1.2.1"
     },
     "bundle_id": "prose.flash",
-    "version": 1,
+    "version": 2,
     "title": "Flash fiction / drabble",
     "description": "Flash fiction / drabble-specific composition of the short-form prose rubric.",
     "artifact_types": [
@@ -13114,7 +13114,9 @@
       "story"
     ],
     "profile": {
-      "form_profile": "flash_fiction"
+      "form_profile": "flash_fiction",
+      "module": "form.prose.flash_fiction_drabble",
+      "profile": "flash_fiction"
     },
     "module_ids": [
       "core.task_and_brief_fidelity",

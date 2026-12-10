@@ -232,3 +232,5 @@ The workflow directory contains public-facing `report.json`, `report.md`, `local
 ## Curtal and stretched sonnets
 
 Use `poetry.sonnet.curtal` or `poetry.sonnet.stretched` only when that form is selected for the task. The former describes the ten-and-a-half-line curtal form; the latter covers the stretched-sonnet tradition of sixteen or more lines. These are distinct scoring contracts: they replace the standard fourteen-line gate and pressure criterion with variant-specific questions. They are not automatically inferred from source labels, and their scores are not established as comparable to standard-sonnet scores. See the [Poetry Foundation sonnet glossary](https://www.poetryfoundation.org/education/glossary/sonnet).
+
+The `prose.flash` bundle selects the flash-fiction profile: its 300–1,500-word range is recommended guidance, not an exact hard limit. An explicitly binding task requirement takes precedence; the separate drabble profile defines an exact 100-word form.

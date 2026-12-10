@@ -922,7 +922,7 @@ Category summary:
 
 ### `prose.flash` — Flash fiction / drabble
 Flash fiction / drabble-specific composition of the short-form prose rubric.
-Profile: `{"form_profile": "flash_fiction"}`
+Profile: `{"form_profile": "flash_fiction", "module": "form.prose.flash_fiction_drabble", "profile": "flash_fiction"}`
 
 Category summary:
 - **Task and scope — 8 points:** Task and brief fidelity, Length and scope fit, Audience and purpose fit, Flash fiction / drabble
