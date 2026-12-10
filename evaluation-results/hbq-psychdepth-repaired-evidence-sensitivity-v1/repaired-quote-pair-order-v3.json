@@ -1,0 +1,29 @@
+{
+  "all_pairs": {
+    "evaluable": 1275,
+    "involving_changed_case": 534,
+    "planned_pairs": 1275,
+    "reversal_comparison_INCOMPARABLE_report_scoring_context_differs": 8,
+    "reversal_original_bounds_overlap_or_touch": 8,
+    "same_order_or_tie": 1267,
+    "strict_reversal": 8
+  },
+  "cases": 51,
+  "limitations": "Post-hoc hypothetical recoding does not prove any original judgment wrong or unsupported. Pairwise orders use rounded saved point scores; selected stories and pairs are dependent. This is not a prospective experiment, a human-alignment analysis, or evidence of a population effect. Saved results remain unchanged.",
+  "policy": "repaired_quote_pair_order_sensitivity_v3",
+  "same_premise_pairs": {
+    "evaluable": 110,
+    "involving_changed_case": 50,
+    "planned_pairs": 110,
+    "reversal_comparison_INCOMPARABLE_report_scoring_context_differs": 1,
+    "reversal_original_bounds_overlap_or_touch": 1,
+    "same_order_or_tie": 109,
+    "strict_reversal": 1
+  },
+  "source_pins": {
+    "comparison_source_sha256": "432435a66c47bf55837b9ffb36f6b61cc1d4227c6b1f8338a58a8d554099c9a5",
+    "prediction_manifest_sha256": "8e0bb85e7cdf1d5872ecfdbd83153ab4a037e18956ec8c592d87b3a993988cc3",
+    "prior_sensitivity_sha256": "eb5bfb494f21b20c5b62dd0651ae95371ce8c8a893d0c37c8045ffb0d3019384",
+    "queue_sha256": "01d42a591297d1826e0ea8fe5be4538df0f863639a2323db5ebba23a746c8736"
+  }
+}
