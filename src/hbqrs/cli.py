@@ -29,7 +29,7 @@ from .core import (
     write_data,
 )
 from .scoring_v2 import admitted_artifact_id, score_bundle as score_bundle_v2, validate_import_admission
-from .selector_integrity import COVERAGE, EXACT, HISTORICAL, POLICIES, UNIQUE, admit_bundle_selectors, selector_integrity_errors
+from .selector_integrity import COVERAGE, HISTORICAL, POLICIES, UNIQUE, UNIQUE_EXACT, admit_bundle_selectors, selector_integrity_errors
 from .pack import pack_book
 from .paths import book_root, bundles_path, prompts_dir, registry_path, schema_dir
 from . import coverage_boundary
@@ -386,7 +386,9 @@ def _cmd_show(args: argparse.Namespace) -> int:
 def _cmd_export(args: argparse.Namespace) -> int:
     modules, bundles = _load_registry(args)
     if args.bundle_id:
-        compiled = compile_bundle(modules, resolve_bundle(bundles, args.bundle_id))
+        bundle = resolve_bundle(bundles, args.bundle_id)
+        admit_bundle_selectors(modules, bundle, args.selector_policy)
+        compiled = compile_bundle(modules, bundle)
         rows = []
         for item in compiled_questions(compiled):
             question = dict(item["question"])
@@ -444,6 +446,7 @@ def _cmd_render_judge(args: argparse.Namespace) -> int:
     modules, bundles = _load_registry(args)
     task_contract = _load_task_contract(args.task_contract)
     bundle = resolve_bundle(bundles, args.bundle_id)
+    admit_bundle_selectors(modules, bundle, args.selector_policy)
     compiled = compile_bundle(
         modules,
         bundle,
@@ -663,7 +666,7 @@ def build_parser() -> argparse.ArgumentParser:
     validate.add_argument("--bundle-schema", default=str(schema_dir() / "hbq_bundle.schema.json"))
     validate.add_argument("-o", "--output")
     validate.add_argument("--format", choices=["json", "yaml"], default="json")
-    validate.add_argument("--selector-policy", choices=POLICIES, default=EXACT)
+    validate.add_argument("--selector-policy", choices=POLICIES, default=UNIQUE_EXACT)
     validate.set_defaults(func=_cmd_validate)
 
     compile_parser = subparsers.add_parser("compile", help="compile one bundle into a flat judge packet")
@@ -672,7 +675,7 @@ def build_parser() -> argparse.ArgumentParser:
     compile_parser.add_argument("--weight-profile", help="strict scoring-weight profile JSON/YAML")
     compile_parser.add_argument("-o", "--output")
     compile_parser.add_argument("--format", choices=["json", "yaml"], default="json")
-    compile_parser.add_argument("--selector-policy", choices=POLICIES, default=EXACT)
+    compile_parser.add_argument("--selector-policy", choices=POLICIES, default=UNIQUE_EXACT)
     compile_parser.set_defaults(func=_cmd_compile)
 
     score = subparsers.add_parser("score", help="aggregate verdicts under one bundle")
@@ -726,6 +729,7 @@ def build_parser() -> argparse.ArgumentParser:
     export = subparsers.add_parser("export", help="export flattened questions as JSONL")
     export.add_argument("what", choices=["questions"])
     export.add_argument("--bundle", dest="bundle_id", help="limit export to one compiled bundle")
+    export.add_argument("--selector-policy", choices=POLICIES, default=UNIQUE_EXACT, help="selector policy when exporting a compiled bundle")
     export.add_argument("-o", "--output")
     export.set_defaults(func=_cmd_export)
 
@@ -734,6 +738,7 @@ def build_parser() -> argparse.ArgumentParser:
         help="render the exact current judge prompt, with optional artifact, contexts, and task contract",
     )
     render.add_argument("--bundle", dest="bundle_id", required=True)
+    render.add_argument("--selector-policy", choices=POLICIES, default=UNIQUE_EXACT)
     render.add_argument("--artifact", help="path to the draft or other artifact text")
     render.add_argument("--artifact-id", help="artifact ID; defaults to the artifact filename stem")
     render.add_argument("--context", action="append", default=[], help="additional UTF-8 context file; repeatable")
@@ -877,7 +882,7 @@ def build_parser() -> argparse.ArgumentParser:
         help="reviewed v1 JSON compatibility decision bound to this task contract and bundle",
     )
     judge.add_argument("--weight-profile", help="strict scoring-weight profile JSON/YAML")
-    judge.add_argument("--selector-policy", choices=POLICIES, default=None, help="new runs default to exact IDs; resume preserves the recorded policy")
+    judge.add_argument("--selector-policy", choices=POLICIES, default=None, help="new runs reject duplicate definitions; resume preserves the recorded policy")
     judge.add_argument("--coverage-threshold-policy", choices=coverage_boundary.POLICIES, default=None,
                        help="opt-in exact decimal coverage; resume preserves its recorded policy")
     judge.add_argument("--question-id", action="append", default=[], help="limit to a selected leaf; repeatable")
@@ -1050,7 +1055,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     longform.add_argument("--allow-remote", action="store_true")
     longform.add_argument("--resume", action="store_true")
-    longform.add_argument("--selector-policy", choices=POLICIES, default=None, help="new workflows default to exact IDs; resume preserves the recorded policy")
+    longform.add_argument("--selector-policy", choices=POLICIES, default=None, help="new workflows reject duplicate definitions; resume preserves the recorded policy")
     longform.add_argument(
         "--upgrade-legacy-normalization",
         action="store_true",

@@ -293,7 +293,7 @@ schema hash in the admission receipt. `strict_import_v1` and `strict_import_v2`
 retain their historical verdict-admission behavior for reproducibility. This
 checks structure, not whether evidence or quotations are grounded in the source.
 
-For pre-judging and offline response validation, the opt-in `exact_selector_unique_definitions_v3` selector policy enforces the same question-definition uniqueness before compilation, as well as the v2 explicit-selector coverage checks. The offline response-bank API emits a separately identified `supplied_complete_response_bank_v4` receipt and binds the selector policy in its input digest. Existing selector policies, defaults, and resume semantics remain unchanged. This checks supplied definitions, not their authenticity or literary correctness.
+For pre-judging and offline response validation, the opt-in `exact_selector_unique_definitions_v3` selector policy enforces the same question-definition uniqueness before compilation, as well as the v2 explicit-selector coverage checks. The offline response-bank API emits a separately identified `supplied_complete_response_bank_v4` receipt and binds the selector policy in its input digest. Existing selector policies and resume semantics remain unchanged. This checks supplied definitions, not their authenticity or literary correctness.
 
 For new direct score imports, `strict_import_v6` additionally rejects duplicate question IDs across all supplied rubric modules before compilation. This prevents distinct hard gates or supplemental questions with the same ID from being silently collapsed by the historical compiler. Repeated selection of the same question from one unique module definition remains permitted; normal duplicate-scored-question rules still apply. The check does not authenticate definitions or assess whether a question is appropriate. Earlier policies retain their original behavior.
 
@@ -480,16 +480,20 @@ compiled order within each role. Verdicts inside a response may arrive in any
 order and are returned in request order. Use raw text rather than parsed objects
 so duplicate JSON keys remain detectable.
 
-New runs, CLI validation and compilation, and this API reject unknown question
-or group selector IDs by default (`exact_selector_ids_v1`). The lower-level
+New runs, CLI validation, compilation, bundle export and judge-prompt rendering,
+and this API reject unknown question
+or group selector IDs and duplicate question definitions by default
+(`exact_selector_unique_definitions_v4`). This default preserves normal
+intersection semantics; unlike v3, it does not require every explicit ID to
+survive a group filter. The lower-level
 historical core remains permissive. Existing runs retain their recorded policy;
 older runs without a policy resume with `historical_permissive_v1`. Explicit
 historical mode preserves that behavior and must not be described as strict
 selector validation. Native runs pinned to older runtime bytes require their
 original runtime; this policy does not migrate those receipts.
 Within a component, nonempty `include_question_ids` and `include_group_ids`
-are intersected: a question must satisfy both filters. The default exact-ID
-policy checks that each name exists in the owning module; it does not promise
+are intersected: a question must satisfy both filters. The default policy
+checks each name and global question-ID uniqueness; it does not promise
 that every listed question survives the group filter. Offline `membership_complete`
 also refers to the compiled bank, not to every question named before filtering.
 
@@ -498,7 +502,8 @@ opt in to `exact_selector_coverage_v2`. It rejects a question excluded by that
 component's group filter before judging or offline response parsing. It keeps
 group-only expansion, empty filters and intersection semantics unchanged. New
 runs may select it through `--selector-policy` and the offline API through
-`selector_policy`; the default remains `exact_selector_ids_v1`. This policy
+`selector_policy`; the new-run default is `exact_selector_unique_definitions_v4`.
+The opt-in coverage policy
 records a distinct `supplied_complete_response_bank_v3` receipt and input digest.
 Existing runs retain their original policy and cannot be upgraded on resume.
 It checks declared selector coverage, not native provenance, correctness or
@@ -507,8 +512,10 @@ whether the chosen questions are sufficient for the intended evaluation.
 For the frozen execution contract required by independent run verification,
 copy the recorded policy as described in [Judging](judging.md).
 
-Offline validation now emits a `supplied_complete_response_bank_v2` receipt
-whose input digest includes the selector policy. To reproduce a prior v1 receipt
+Offline validation defaults to a `supplied_complete_response_bank_v5` receipt
+whose input digest includes the selector policy. Pass `exact_selector_ids_v1`
+explicitly to reproduce the prior v2 receipt and digest. To reproduce a
+prior v1 receipt
 and digest, pass `selector_policy="historical_permissive_v1"` explicitly. That
 option also retains historical permissive selector handling.
 

@@ -8,7 +8,8 @@ HISTORICAL = 'historical_permissive_v1'
 EXACT = 'exact_selector_ids_v1'
 COVERAGE = 'exact_selector_coverage_v2'
 UNIQUE = 'exact_selector_unique_definitions_v3'
-POLICIES = (HISTORICAL, EXACT, COVERAGE, UNIQUE)
+UNIQUE_EXACT = 'exact_selector_unique_definitions_v4'
+POLICIES = (HISTORICAL, EXACT, COVERAGE, UNIQUE, UNIQUE_EXACT)
 
 
 def resolve_selector_policy(requested: str | None, prior_configuration: Mapping[str, Any] | None = None) -> tuple[str, bool]:
@@ -20,7 +21,7 @@ def resolve_selector_policy(requested: str | None, prior_configuration: Mapping[
     if requested is not None and (not isinstance(requested, str) or requested not in POLICIES):
         raise core.HBQError('Unsupported selector policy')
     if prior_configuration is None:
-        return requested or EXACT, True
+        return requested or UNIQUE_EXACT, True
     if not isinstance(prior_configuration, Mapping):
         raise core.HBQError('Cannot resume: selector configuration is malformed')
     recorded = 'selector_policy' in prior_configuration
@@ -111,9 +112,9 @@ def require_unique_question_ids(modules: Sequence[dict[str, Any]], *, policy: st
 def admit_bundle_selectors(modules: Sequence[dict[str, Any]], bundle: Mapping[str, Any], policy: str) -> None:
     if policy not in POLICIES:
         raise core.HBQError('Unsupported selector policy')
-    if policy == UNIQUE:
+    if policy in (UNIQUE, UNIQUE_EXACT):
         require_unique_question_ids(modules, policy=policy)
-    if policy in (EXACT, COVERAGE, UNIQUE):
+    if policy in (EXACT, COVERAGE, UNIQUE, UNIQUE_EXACT):
         errors = selector_integrity_errors(modules, [bundle], require_coverage=policy in (COVERAGE, UNIQUE))
         if errors:
             raise core.HBQError('; '.join(errors))

@@ -15,7 +15,7 @@ from jsonschema import Draft202012Validator
 
 from hbqrs import core, runner, scoring_v2
 from hbqrs.strict_input import _check_tree
-from hbqrs.selector_integrity import COVERAGE, HISTORICAL, UNIQUE, admit_bundle_selectors, resolve_selector_policy
+from hbqrs.selector_integrity import COVERAGE, HISTORICAL, UNIQUE, UNIQUE_EXACT, admit_bundle_selectors, resolve_selector_policy
 
 __all__ = ["ResponseBankValidationError", "validate_response_bank", "diagnose_placeholder_notes"]
 
@@ -98,7 +98,7 @@ def validate_response_bank(
     Flattened request IDs must equal the complete role-ordered compiled bank;
     response verdict order may differ and is normalized to request order.
 
-    New calls default to exact_selector_ids_v1 admission and a versioned v2
+    New calls default to exact_selector_unique_definitions_v4 admission and a v5
     receipt whose supplied-input digest binds that selector policy. Explicit
     historical_permissive_v1 preserves the original v1 receipt and digest.
     Opt-in exact_selector_coverage_v2 also rejects explicit questions removed
@@ -236,7 +236,8 @@ def validate_response_bank(
         "supplied_inputs_sha256": input_digest, "supplied_source_bindings": source_bindings, "batches": receipts,
         "native_provenance": None, "quality_verified": False, "score": None, "repairs": []}
     if resolved_selector_policy != HISTORICAL:
-        result["policy"] = ("supplied_complete_response_bank_v4" if resolved_selector_policy == UNIQUE
+        result["policy"] = ("supplied_complete_response_bank_v5" if resolved_selector_policy == UNIQUE_EXACT
+                            else "supplied_complete_response_bank_v4" if resolved_selector_policy == UNIQUE
                             else "supplied_complete_response_bank_v3" if resolved_selector_policy == COVERAGE
                             else "supplied_complete_response_bank_v2")
         result["selector_policy"] = resolved_selector_policy
