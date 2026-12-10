@@ -1,0 +1,16 @@
+{
+  "cases": 51,
+  "counts": {
+    "both_saved": 110,
+    "incomparable_applicability_differs": 109,
+    "incomparable_report_scoring_context_differs": 109,
+    "missing_one_or_both": 48,
+    "numeric_overlap_or_touch": 6,
+    "numeric_separated": 104,
+    "planned": 158,
+    "strict_INCOMPARABLE": 109,
+    "strict_LEFT_ABOVE": 1
+  },
+  "limitations": "Model-only descriptive coverage on a selected snapshot; earlier-runtime and partial cases are not included. Numerical historical bounds are not guaranteed completion envelopes, statistical intervals, human preferences or validation. Strict compatibility checks report-visible structure only; no full-context attestation is supplied. Pairs share stories and premises.",
+  "policy": "psychdepth_historical_interval_pair_coverage_v2"
+}

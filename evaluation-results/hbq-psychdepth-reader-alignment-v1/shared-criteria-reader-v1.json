@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "decisive_reader_slots": 568,
+    "human_ties": 32,
+    "pairs": 120,
+    "shared_order_opposite_direction": 10,
+    "shared_order_same_direction": 110
+  },
+  "credit_sums": {
+    "canonical": "312",
+    "shared": "313"
+  },
+  "limitation": "Exploratory post-result sensitivity on already-opened references; common YES/NO leaves vary by pair and rounded weights, exclusions and missingness matter. Shared readers/premises are dependent. Neither score ordering is a prospectively validated or promoted rubric.",
+  "mean_credit": {
+    "canonical": 0.5492957746478874,
+    "shared": 0.551056338028169
+  },
+  "schema": "psychdepth_shared_criteria_reader_v1",
+  "stories": 53
+}
