@@ -11,6 +11,7 @@ def main():
     p.add_argument('--direction')
     p.add_argument('--scalar-diagnostics')
     p.add_argument('--ranking-disagreement')
+    p.add_argument('--premise-nontie')
     p.add_argument('--common-bank')
     p.add_argument('--evidence-census')
     p.add_argument('--quote-sensitivity')
@@ -66,6 +67,14 @@ def main():
         out['strict_nontie_sensitivity']={'pairs':79,'reader_slots':slots-ties,
             'cwr_agreements':cwr,'pds_agreements':pds,
             'cwr_rate':cwr/(slots-ties),'pds_rate':pds/(slots-ties)}
+    if args.premise_nontie:
+        raw=Path(args.premise_nontie).read_bytes()
+        if hashlib.sha256(raw).hexdigest()!='66cc0897e669cc816efb93f887464eaac1d427fd182efe7c01f6ea735e7052fb':
+            raise ValueError('Premise non-tie sensitivity hash differs')
+        x=json.loads(raw)
+        if (x['stories'],x['premises'],x['strict_reader_slots'])!=(51,10,371):
+            raise ValueError('Unexpected premise sensitivity cohort')
+        out['premise_nontie_sensitivity']=x
     if args.scalar_diagnostics:
         raw=Path(args.scalar_diagnostics).read_bytes()
         if hashlib.sha256(raw).hexdigest()!='ed61cf1c8bd8cb922083a026a9e06b4cfe0dd165531957dab1706308cefdbc0a':
