@@ -325,6 +325,14 @@ an explicit `admission_policy="strict_import_v3"` (or later); the API's legacy
 default remains v1. Both methods operate on mechanical substitutions, not new
 judgments or statistical confidence intervals.
 
+For a bank with omitted selected criteria, `--completion-method grouped_omitted`
+uses the same grouped guards and treats each omission as `CANNOT_ASSESS`
+inside the scorer only. It records a separate policy and the original input
+binding; the synthetic placeholders are not admitted judgments or evidence.
+The ordinary `grouped` and default finite methods retain their prior behavior.
+Omitted hard gates or any other unsupported grouped condition still prevent a
+result; this method does not establish provider authenticity or validity.
+
 Given `modules`, `bundle` and an original bank `left_verdicts` whose artifact ID
 is `left`, inspect an inclusive threshold (`score >= 40`):
 

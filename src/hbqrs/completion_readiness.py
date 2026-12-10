@@ -13,11 +13,12 @@ from typing import Any, Mapping, Sequence
 
 from jsonschema import Draft202012Validator
 
-from . import core, decision_readiness, scoring_completion_envelope, scoring_grouped_completion
+from . import core, decision_readiness, scoring_completion_envelope, scoring_grouped_completion, grouped_omitted_completion
 from .paths import schema_dir
 
 POLICY = "finite_completion_decision_readiness_v1"
 GROUPED_POLICY = "grouped_completion_decision_readiness_v1"
+OMITTED_POLICY = "grouped_omitted_completion_decision_readiness_v1"
 MAX_CASES = scoring_completion_envelope.MAX_CASES
 
 
@@ -41,6 +42,11 @@ def _compute(modules, bundle, verdicts, *, artifact_id, task_contract, admission
         if max_cases != MAX_CASES:
             raise ValueError("max_cases applies only to finite completion")
         envelope = scoring_grouped_completion.grouped_completion_envelope(
+            modules, bundle, verdicts, artifact_id, task_contract, admission_policy=admission_policy)
+    elif completion_method == "grouped_omitted":
+        if max_cases != MAX_CASES:
+            raise ValueError("max_cases applies only to finite completion")
+        envelope = grouped_omitted_completion.grouped_omitted_envelope(
             modules, bundle, verdicts, artifact_id, task_contract, admission_policy=admission_policy)
     else:
         raise ValueError("unknown completion method")
@@ -91,7 +97,7 @@ def readiness(
     relation = None if threshold is None else (
         "UNAVAILABLE" if reason else "ROBUSTLY_MEETS" if bounds["lower"] >= threshold
         else "ROBUSTLY_BELOW" if bounds["upper"] < threshold else "UNRESOLVED")
-    return {"policy": POLICY if completion_method == "finite" else GROUPED_POLICY, "historical_report": report,
+    return {"policy": POLICY if completion_method == "finite" else OMITTED_POLICY if completion_method == "grouped_omitted" else GROUPED_POLICY, "historical_report": report,
             "historical_readiness": decision_readiness.decision_readiness(report, threshold=threshold),
             "completion_envelope": envelope,
             "completion_readiness": {"status": "UNAVAILABLE" if reason else "AVAILABLE",
@@ -133,7 +139,7 @@ def comparison(
         relation, reason = "LEFT_ABOVE", "strictly_separated_completion_ranges"
     elif b["bounds"]["lower"] > a["bounds"]["upper"]:
         relation, reason = "RIGHT_ABOVE", "strictly_separated_completion_ranges"
-    return {"policy": POLICY if completion_method == "finite" else GROUPED_POLICY, "left": left, "right": right, "historical_comparison": legacy,
+    return {"policy": POLICY if completion_method == "finite" else OMITTED_POLICY if completion_method == "grouped_omitted" else GROUPED_POLICY, "left": left, "right": right, "historical_comparison": legacy,
             "completion_comparison": {"relation": relation, "reason": reason,
                                       "full_context_provenance_established": False}}
 
@@ -156,13 +162,13 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--admission-policy", choices=("strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5"), default="strict_import_v5")
     parser.add_argument("--input-policy", choices=("historical_v1", STRICT_INPUT_POLICY), default=STRICT_INPUT_POLICY)
     parser.add_argument("--max-cases", type=int)
-    parser.add_argument("--completion-method", choices=("finite", "grouped"), default="finite")
+    parser.add_argument("--completion-method", choices=("finite", "grouped", "grouped_omitted"), default="finite")
     args = parser.parse_args(argv)
     if bool(args.compare) != bool(args.compare_artifact_id):
         parser.error("--compare and --compare-artifact-id must be supplied together")
     if args.compare and args.threshold is not None:
         parser.error("--threshold applies to one bank; omit it when comparing")
-    if args.completion_method == "grouped" and args.max_cases is not None:
+    if args.completion_method in ("grouped", "grouped_omitted") and args.max_cases is not None:
         parser.error("--max-cases applies only to finite completion")
 
     def read_input(path):
