@@ -10,6 +10,7 @@ def main():
     for name in PINS:p.add_argument('--'+name,required=True)
     p.add_argument('--direction')
     p.add_argument('--scalar-diagnostics')
+    p.add_argument('--ranking-disagreement')
     p.add_argument('--evidence-census')
     p.add_argument('--quote-sensitivity')
     p.add_argument('--quote-order')
@@ -35,6 +36,13 @@ def main():
         x=json.loads(raw)
         if x['stories']!=51 or x['within_premise_pairs']!=110:raise ValueError('Unexpected direction cohort')
         out['prediction_direction']={k:x[k] for k in ('length_pds_spearman','buckets','credit')}
+    if args.ranking_disagreement:
+        raw=Path(args.ranking_disagreement).read_bytes()
+        if hashlib.sha256(raw).hexdigest()!='6207f472d00637965f09fc8f5fb9c0cdf389c62cbf842f494afa2cc655c611ab':
+            raise ValueError('Ranking disagreement hash differs')
+        x=json.loads(raw)
+        if x['stories']!=51 or x['same_premise_pairs']!=110:raise ValueError('Unexpected ranking cohort')
+        out['ranking_disagreement']={k:x[k] for k in ('stories','same_premise_pairs','readers','equal_premise_credit','buckets')}
     if args.scalar_diagnostics:
         raw=Path(args.scalar_diagnostics).read_bytes()
         if hashlib.sha256(raw).hexdigest()!='ed61cf1c8bd8cb922083a026a9e06b4cfe0dd165531957dab1706308cefdbc0a':
