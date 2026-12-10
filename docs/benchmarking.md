@@ -55,6 +55,14 @@ A model name is not a reproducible judge. Record the exact checkpoint or revisio
 
 Sampler settings belong to the task. A sampler that helps drafting may hurt grading or exact evidence transfer, so do not carry a creative-generation profile into judging without a separate calibration result. Model confidence is also diagnostic until it is calibrated against repeated decisions and external labels; it does not change canonical score or coverage by default.
 
+For repeatability, report the paired denominator and each run's verdict counts
+alongside raw agreement. When one verdict dominates, compare agreement with a
+constant-verdict baseline; high agreement can otherwise be uninformative. Keep
+`CANNOT_ASSESS` and `NOT_APPLICABLE` distinct from `NO`. Chance-adjusted measures
+can also be unstable with concentrated verdicts or small samples. Repeated
+criteria, texts, and judges are dependent observations, and repeatability alone
+does not establish accuracy or agreement with human readers.
+
 The experimental `hbqrs.repeatability.paired_response_envelope` rejects duplicate
 JSON object keys by default, including differently escaped spellings of the
 same key. Historical raw responses can be reconstructed with the explicit
