@@ -118,7 +118,7 @@ def _configuration(
     binary_prompt = "\n\n".join(str(item["text"]).strip() for item in prompt_records)
     task_context = (
         runner._task_contract_judge_context(task)
-        if task is not None and prompt_rendering_version == runner.PROMPT_RENDERING_VERSION
+        if task is not None and prompt_rendering_version in {runner.PROMPT_RENDERING_VERSION, runner.PROFILE_PROMPT_RENDERING_VERSION}
         else None
     )
     configuration = {
@@ -163,7 +163,15 @@ def _configuration(
         )
         configuration["response_schema_mode"] = execution["response_schema_mode"]
         configuration["batch_response_schemas"] = batch_schema_records
-    if prompt_rendering_version == runner.PROMPT_RENDERING_VERSION:
+    if prompt_rendering_version == runner.PROFILE_PROMPT_RENDERING_VERSION:
+        profile_context = runner._bundle_profile_judge_context(bundle, modules)
+        if profile_context is None:
+            raise core.HBQError("Profile-aware run requires a declared bundle profile")
+        configuration["profile_judge_context"] = {
+            "policy": "bound_bundle_profile_context_v1",
+            "sha256": hashlib.sha256(runner._json_bytes(profile_context)).hexdigest(),
+        }
+    if prompt_rendering_version in {runner.PROMPT_RENDERING_VERSION, runner.PROFILE_PROMPT_RENDERING_VERSION}:
         configuration.update(
             {
                 "task_contract_judge_context": runner._task_contract_judge_context_record(task_context),
@@ -362,11 +370,19 @@ def verify_binary_run(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[st
     compiled = core.compile_bundle(materialized_modules, materialized_bundle, task_contract=task)
     role_order = {"hard_gate": 0, "domain": 1, "penalty": 2, "supplemental": 3}
     questions = sorted(core.compiled_questions(compiled), key=lambda item: role_order.get(str(item.get("role")), 99))
+    recorded_configuration = manifest.get("configuration")
+    if not isinstance(recorded_configuration, Mapping):
+        raise core.HBQError("Run configuration is malformed")
     prompt_rendering_version = (
-        runner.PROMPT_RENDERING_VERSION
+        recorded_configuration.get("prompt_rendering_version")
         if manifest_format_version in {4, 5}
         else runner.LEGACY_PROMPT_RENDERING_VERSION
     )
+    if type(prompt_rendering_version) is not int or prompt_rendering_version not in {
+        runner.LEGACY_PROMPT_RENDERING_VERSION, runner.PROMPT_RENDERING_VERSION,
+        runner.PROFILE_PROMPT_RENDERING_VERSION,
+    } or (manifest_format_version in {4, 5} and prompt_rendering_version == runner.LEGACY_PROMPT_RENDERING_VERSION):
+        raise core.HBQError("Unsupported frozen prompt rendering version")
     scope_compatibility = (
         _scope_compatibility(
             frozen,
@@ -441,7 +457,20 @@ def verify_binary_run(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[st
             prompt = gzip.decompress(prompt_path.read_bytes()).decode("utf-8")
         except (OSError, UnicodeDecodeError) as exc:
             raise core.HBQError(f"Cannot read exact frozen batch prompt: {prompt_path.name}") from exc
-        expected_prompt = runner._render_prompt(binary_prompt=binary_prompt, artifact={"name": artifact.name, "text": artifact_text}, contexts=[{"name": path.name, "text": text} for path, text in zip(context_paths, context_texts)], bundle_id=execution["bundle_id"], artifact_id=execution["artifact_id"], questions=batch_questions, task_contract_context=(runner._task_contract_judge_context(task) if task is not None and prompt_rendering_version == runner.PROMPT_RENDERING_VERSION else None), prompt_rendering_version=prompt_rendering_version)
+        expected_prompt = runner._render_prompt(
+            binary_prompt=binary_prompt, artifact={"name": artifact.name, "text": artifact_text},
+            contexts=[{"name": path.name, "text": text} for path, text in zip(context_paths, context_texts)],
+            bundle_id=execution["bundle_id"], artifact_id=execution["artifact_id"], questions=batch_questions,
+            task_contract_context=(
+                runner._task_contract_judge_context(task)
+                if task is not None and prompt_rendering_version != runner.LEGACY_PROMPT_RENDERING_VERSION else None
+            ),
+            profile_judge_context=(
+                runner._bundle_profile_judge_context(materialized_bundle, materialized_modules)
+                if prompt_rendering_version == runner.PROFILE_PROMPT_RENDERING_VERSION else None
+            ),
+            prompt_rendering_version=prompt_rendering_version,
+        )
         if record.get("batch") != batch or record.get("question_ids") != expected_ids or prompt != expected_prompt:
             raise core.HBQError("Checkpoint does not bind the exact frozen batch slice and prompt bytes")
         prompt_commitments.append(_relative_commitment(directory, prompt_path))

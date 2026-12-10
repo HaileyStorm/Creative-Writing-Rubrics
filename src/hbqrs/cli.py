@@ -487,6 +487,7 @@ def _cmd_render_judge(args: argparse.Namespace) -> int:
     prompt_parts = [_read_prompt("BINARY_EVALUATION_PROMPT.md")]
     if args.strict_ai:
         prompt_parts.insert(0, _read_prompt("JUDGE_PREFIX.md"))
+    profile_context = runner._bundle_profile_judge_context(bundle, modules)
     text = runner._render_prompt(
         binary_prompt="\n\n".join(prompt_parts),
         artifact=artifact,
@@ -497,6 +498,8 @@ def _cmd_render_judge(args: argparse.Namespace) -> int:
         task_contract_context=(
             runner._task_contract_judge_context(task_contract) if task_contract is not None else None
         ),
+        profile_judge_context=profile_context,
+        prompt_rendering_version=(runner.PROFILE_PROMPT_RENDERING_VERSION if profile_context else runner.PROMPT_RENDERING_VERSION),
         provider=args.provider,
         model=args.model,
     )

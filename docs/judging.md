@@ -130,6 +130,8 @@ A selected-question run writes `diagnostic.json` with status `DIAGNOSTIC_SUBSET`
 
 Use `--dry-run` to write the manifest and print the disclosure without contacting the provider. A dry run can later be continued with `--resume` and the same settings.
 
+New runs of bundles with a declared profile include that profile in the judge prompt as untrusted evaluation data. When the profile names a module and a known profile, the selected module-specific rules and shared profile metadata are included; unresolved module profiles are marked unavailable. The disclosure shows the context and its hash, and the run configuration binds that hash. Existing runs retain their recorded prompt behavior on resume; they are not silently upgraded. This supplies the selected rules to the judge, but does not establish correct interpretation or override an explicit task.
+
 ## Run directory
 
 Keep private run directories outside a public source checkout. The chosen output directory contains:
