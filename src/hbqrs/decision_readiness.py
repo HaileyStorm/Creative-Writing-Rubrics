@@ -183,6 +183,24 @@ def _structure(report: Mapping[str, Any]) -> dict[str, Any]:
     }
 
 
+def comparison_visible_differences(left: Mapping[str, Any], right: Mapping[str, Any]) -> dict[str, Any]:
+    """Describe differing report-visible structures without changing comparison results.
+
+    Field names are coarse: ``domains`` includes question membership, weight
+    and applicability. Contract or question content is not returned. Matching
+    fields do not establish matching prompts, judge, source or provenance.
+    """
+    decision_readiness(left)
+    decision_readiness(right)
+    a, b = _structure(left), _structure(right)
+    fields = [name for name in ("standard", "bundle_id", "bundle_version", "minimum_coverage",
+                                "task_contract", "domains", "penalties", "hard_gates")
+              if a[name] != b[name]]
+    fields.extend(name for name in ("scoring_policy", "scoring_context") if left.get(name) != right.get(name))
+    return {"policy": "visible_comparison_differences_v1", "left_bundle_id": left["bundle_id"],
+            "right_bundle_id": right["bundle_id"], "different_fields": fields}
+
+
 def interval_comparison(
     left: Mapping[str, Any], right: Mapping[str, Any], *,
     comparison_context_sha256: str | None = None,
@@ -242,6 +260,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("report", type=Path)
     parser.add_argument("--compare", type=Path)
+    parser.add_argument("--explain", action="store_true", help="Describe differing report-visible fields with --compare")
     parser.add_argument("--threshold", type=float)
     parser.add_argument("--comparison-context-sha256", help="Caller attests both reports share this frozen context")
     args = parser.parse_args(argv)
@@ -260,6 +279,10 @@ def main(argv: Sequence[str] | None = None) -> int:
             output["comparison"] = interval_comparison(
                 report, other, comparison_context_sha256=args.comparison_context_sha256,
             )
+            if args.explain:
+                output["comparison_visible_differences"] = comparison_visible_differences(report, other)
+        elif args.explain:
+            raise HBQError("--explain requires --compare")
         elif args.comparison_context_sha256:
             raise HBQError("--comparison-context-sha256 requires --compare")
     except (OSError, ValueError, HBQError) as error:

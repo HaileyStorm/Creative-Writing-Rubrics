@@ -234,6 +234,13 @@ judge, prompt or source conditions. Dynamic task contracts additionally require
 `--comparison-context-sha256` with a caller-verified shared frozen-context digest;
 the tool records that attestation without independently verifying it.
 
+To inspect which report-visible fields differ, add `--explain` alongside
+`--compare`. The optional explanation lists both bundle IDs and differing
+field names, including `task_contract`, `domains`, `penalties` and `hard_gates`
+when applicable. It does not print contract or criterion text, change the
+comparison decision, or prove why a field differs. Matching visible fields do
+not establish matching prompts, judge, source, or provenance.
+
 These bounds measure sensitivity to unassessed rubric verdicts. They are not
 statistical confidence intervals, human-agreement evidence or permission to
 promote a rubric candidate.
