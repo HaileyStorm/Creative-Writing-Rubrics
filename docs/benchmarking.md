@@ -629,3 +629,17 @@ provider request; reuse retained verdicts for an explicitly named offline descen
 This option currently covers direct scoring and single-artifact judging, not
 long-form hierarchy, response-bank admission or completion-envelope policies.
 It makes no change to judgments, evidence grounding or provider receipts.
+
+## Opt-in pairwise order dispositions
+
+`hbqrs.pairwise_order_v1.reconcile_pairwise_orders(forward, reverse)` preserves
+the displayed choices from A/B and B/A presentations and maps them to the
+original A/B frame. A/B means `ORIGINAL_A`; B/A means `ORIGINAL_B`; two ties
+mean `TIE`. One or two `CANNOT_ASSESS` responses give `CA_MIXED` or `CA_BOTH`;
+other complete disagreements give `ORDER_DISCORDANT`. An unavailable order
+uses `None` and yields `MISSING_ONE` or `MISSING_BOTH`. Raw order choices are
+retained, so an abstention paired with a missing result is not lost.
+
+This opt-in policy does not validate native provenance or establish accuracy.
+It does not change historical analyses that used other reconciliation rules;
+select it explicitly in new studies and keep their results separate.
