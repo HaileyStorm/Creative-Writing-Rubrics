@@ -293,7 +293,9 @@ schema hash in the admission receipt. `strict_import_v1` and `strict_import_v2`
 retain their historical verdict-admission behavior for reproducibility. This
 checks structure, not whether evidence or quotations are grounded in the source.
 
-For new direct score imports, `strict_import_v5` validates every supplied rubric module and the bundle against their shipped schemas before compilation. It rejects, for example, a Boolean or string where a numeric component weight is required. Its receipt binds both schema hashes. It retains v4 artifact, task, verdict and duplicate-ID checks; it does not ground evidence or authenticate inputs. Use it through the score API/CLI and the supported ladder and completion helpers. Existing policies and receipts are unchanged.
+For new direct score imports, `strict_import_v6` additionally rejects duplicate question IDs across all supplied rubric modules before compilation. This prevents distinct hard gates or supplemental questions with the same ID from being silently collapsed by the historical compiler. Repeated selection of the same question from one unique module definition remains permitted; normal duplicate-scored-question rules still apply. The check does not authenticate definitions or assess whether a question is appropriate. Earlier policies retain their original behavior.
+
+`strict_import_v5` validates every supplied rubric module and the bundle against their shipped schemas before compilation. It rejects, for example, a Boolean or string where a numeric component weight is required. Its receipt binds both schema hashes. It retains v4 artifact, task, verdict and duplicate-ID checks; it does not ground evidence or authenticate inputs. Use it through the score API/CLI and the supported ladder and completion helpers. Existing policies and receipts are unchanged.
 
 For historical imports requiring its original definition behavior, use `strict_import_v4`. It retains v3's task
 contract, verdict and artifact-identity checks and rejects any duplicate criterion

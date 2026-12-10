@@ -28,7 +28,7 @@ def _threshold(value: float | None) -> None:
 
 
 def _compute(modules, bundle, verdicts, *, artifact_id, task_contract, admission_policy, max_cases, completion_method):
-    if task_contract is not None and admission_policy in ("strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5"):
+    if task_contract is not None and admission_policy in ("strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"):
         schema = json.loads((schema_dir() / core.task_contract_schema_name(task_contract)).read_bytes())
         error = next(Draft202012Validator(schema).iter_errors(task_contract), None)
         if error is not None:
@@ -159,7 +159,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--compare", type=Path)
     parser.add_argument("--compare-artifact-id")
     parser.add_argument("--task-contract", type=Path)
-    parser.add_argument("--admission-policy", choices=("strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5"), default="strict_import_v5")
+    parser.add_argument("--admission-policy", choices=("strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"), default="strict_import_v5")
     parser.add_argument("--input-policy", choices=("historical_v1", STRICT_INPUT_POLICY), default=STRICT_INPUT_POLICY)
     parser.add_argument("--max-cases", type=int)
     parser.add_argument("--completion-method", choices=("finite", "grouped", "grouped_omitted"), default="finite")

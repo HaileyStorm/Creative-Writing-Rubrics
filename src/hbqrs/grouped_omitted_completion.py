@@ -23,7 +23,7 @@ def grouped_omitted_envelope(modules, bundle, verdicts, artifact_id, task_contra
     Other grouped fixed-gate, fixed-domain and work guards remain in force.
     Original and scorer-only completed inputs are bound separately.
     """
-    if admission_policy not in ('strict_import_v2', 'strict_import_v3', 'strict_import_v4', 'strict_import_v5'):
+    if admission_policy not in ('strict_import_v2', 'strict_import_v3', 'strict_import_v4', 'strict_import_v5', 'strict_import_v6'):
         raise ValueError('strict import v2 or later is required')
     if type(artifact_id) is not str or not artifact_id.strip():
         raise ValueError('a nonblank artifact_id is required')
