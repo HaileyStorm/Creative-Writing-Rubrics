@@ -482,6 +482,8 @@ def _cmd_render_judge(args: argparse.Namespace) -> int:
         else {"name": "render-only", "text": ""}
     )
     contexts = [runner._read_text_record(Path(path)) for path in args.context]
+    for record in [artifact, *contexts]:
+        runner._warn_control_characters(record)
     prompt_parts = [_read_prompt("BINARY_EVALUATION_PROMPT.md")]
     if args.strict_ai:
         prompt_parts.insert(0, _read_prompt("JUDGE_PREFIX.md"))

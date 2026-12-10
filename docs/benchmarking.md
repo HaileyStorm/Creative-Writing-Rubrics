@@ -1,5 +1,12 @@
 # Benchmarking with HBQ-RS
 
+When judging or rendering prompts, a warning on stderr identifies artifacts or
+contexts containing control characters other than tabs and line endings. These
+can be intentional or can indicate an encoding or rendering problem; check the
+source and intended presentation. The warning does not block a run, establish
+the correct encoding, or alter input text or scores. Preserve frozen historical
+inputs and requests rather than silently repairing or rerunning them.
+
 Use the stack as a *structured* judge, not as a single scalar disguised as truth.
 
 ## Read a score report

@@ -194,6 +194,18 @@ def _read_text_record(path: Path) -> dict[str, Any]:
     }
 
 
+def _warn_control_characters(record: Mapping[str, Any]) -> None:
+    """Flag uncommon controls without changing or diagnosing the input."""
+    text = record["text"]
+    count = sum(1 for char in text if (ord(char) < 32 and char not in "\t\n\r") or 127 <= ord(char) <= 159)
+    if count:
+        print(
+            f"Warning: {record['name']} contains {count} control character(s) other than tab/newline. "
+            "Check the source encoding and intended text; the input was not changed.",
+            file=sys.stderr,
+        )
+
+
 def _response_schema() -> dict[str, Any]:
     return load_data(schema_dir() / "hbq_judge_response.schema.json")
 
@@ -3763,6 +3775,8 @@ def run_judge(
 
     artifact = _read_text_record(Path(artifact_path))
     contexts = [_read_text_record(Path(path)) for path in context_paths]
+    for record in [artifact, *contexts]:
+        _warn_control_characters(record)
     task_contract: dict[str, Any] | None = None
     task_contract_record: dict[str, Any] | None = None
     if task_contract_path is not None:
