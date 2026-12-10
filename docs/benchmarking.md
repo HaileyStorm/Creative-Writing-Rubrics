@@ -645,3 +645,16 @@ retained, so an abstention paired with a missing result is not lost.
 This opt-in policy does not validate native provenance or establish accuracy.
 It does not change historical analyses that used other reconciliation rules;
 select it explicitly in new studies and keep their results separate.
+
+## Summarize evidence repairs
+
+`python -m hbqrs.evidence_repair_summary RUN_DIR` reports the number of saved
+non-verbatim quotation claims converted to summaries, grouped by question.
+It follows consecutive saved batch checkpoint hashes and identifies batches
+without an audit as unknown. Supply `--expected-head SHA256` to compare the
+last inspected checkpoint with a separately retained hash.
+
+This is a read-only summary of checkpoint declarations, not full run or
+provider verification. It does not establish that a summary supports the
+verdict or that a repaired quote makes the verdict wrong. A partial run may
+have further batches, and no historical score or evidence is changed.
