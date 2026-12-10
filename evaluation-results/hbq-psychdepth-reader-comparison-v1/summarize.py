@@ -8,6 +8,7 @@ def ratio(x):return x['numerator']/x['denominator']
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in PINS:p.add_argument('--'+name,required=True)
+    p.add_argument('--premise-bootstrap')
     p.add_argument('--direction')
     p.add_argument('--scalar-diagnostics')
     p.add_argument('--ranking-disagreement')
@@ -31,6 +32,14 @@ def main():
          'planned_panel_completion_bounds':[ratio(q['lower']),ratio(q['upper'])],
          'control_stories':c['completed_stories'],'control_pairs':c['same_premise_pairs'],
          'control_reader_slots':c['reader_slots'],'methods':c['methods']}
+    if args.premise_bootstrap:
+        raw=Path(args.premise_bootstrap).read_bytes()
+        if hashlib.sha256(raw).hexdigest()!='9de46720c3be07a2e67744d69f1456749f8332cfe655371dad87c2b1e0aef6a2':
+            raise ValueError('Premise bootstrap hash differs')
+        x=json.loads(raw)
+        if (x['matched_stories'],x['premises'],x['pairs'],x['reader_slots'])!=(53,10,120,600):
+            raise ValueError('Unexpected bootstrap cohort')
+        out['premise_bootstrap_conditional']={k:x[k] for k in ('observed_equal_premise_contrast_pds_minus_cwr','percentile_interval_2_5_97_5','ordered_bootstrap_samples')}
     if args.direction:
         raw=Path(args.direction).read_bytes()
         if hashlib.sha256(raw).hexdigest()!='76a24d0d8cce3f50537988709bac18185d259eafc3307c551253e38437001d6a':
