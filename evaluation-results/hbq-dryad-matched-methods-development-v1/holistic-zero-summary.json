@@ -1,0 +1,46 @@
+{
+  "alternative_scored": 30,
+  "axes": {
+    "enjoyed": {
+      "baseline_pair_credit": {
+        "credit": 0.632183908045977,
+        "pairs": 435,
+        "ties": 4
+      },
+      "baseline_rho": 0.3772535428287276,
+      "common_scored": 30,
+      "holistic_zero_pair_credit": {
+        "credit": 0.6367816091954023,
+        "pairs": 435,
+        "ties": 4
+      },
+      "holistic_zero_rho": 0.3870465551499453
+    },
+    "well_written": {
+      "baseline_pair_credit": {
+        "credit": 0.6126436781609196,
+        "pairs": 435,
+        "ties": 5
+      },
+      "baseline_rho": 0.3419413051091544,
+      "common_scored": 30,
+      "holistic_zero_pair_credit": {
+        "credit": 0.6172413793103448,
+        "pairs": 435,
+        "ties": 5
+      },
+      "holistic_zero_rho": 0.3550757693028003
+    }
+  },
+  "baseline_scored": 30,
+  "common_scored": 30,
+  "policy": "dryad_holistic_zero_public_projection_v1",
+  "score_delta": {
+    "max": 4.621600000000001,
+    "mean": 2.6314833333333327,
+    "min": 1.3081999999999994
+  },
+  "source_aggregate_sha256": "c81153074d0605d01e3865459faf1f40c8fd5c57500a2cd3e185d726f79ad0b3",
+  "stories": 30,
+  "strict_pair_reversals": 2
+}

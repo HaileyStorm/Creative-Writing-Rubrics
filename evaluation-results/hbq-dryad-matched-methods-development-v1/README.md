@@ -67,3 +67,23 @@ python -I -B project_reachability.py --input <dryad-grok100-ladder-reachability-
 ```
 
 This projection is not a raw-verdict or native-execution replay.
+## Post-hoc holistic-domain weight sensitivity
+
+On the same previously selected 30 Sol development stories, a separate sensitivity sets the eight-point holistic domain's weight to zero and proportionally rescales the remaining domain weights to 100. Saved verdict states and penalty caps remain fixed. This is a whole-domain weight redistribution, not a single-criterion ablation, a changed judge response, or a way to remove questions from collection.
+
+All 30 baseline and alternative scores remained scored. Baseline scores and coverage reproduced the saved values. Alternative scores were 1.3082 to 4.6216 points higher, averaging +2.6315; two of the 435 story pairs reversed strict score order.
+
+| Reader axis | Baseline Spearman | Zero-weight Spearman | Baseline pair credit | Zero-weight pair credit |
+| --- | ---: | ---: | ---: | ---: |
+| Well written | 0.3419 | 0.3551 | 0.6126 | 0.6172 |
+| Enjoyed | 0.3773 | 0.3870 | 0.6322 | 0.6368 |
+
+Pair credit compares scores with pooled reader means, with half credit for ties. These 435 pairs share stories and readers. Domain selection followed observed threshold compression, and the 30-story cohort was selected after historical results. Small increases in these descriptive values do not establish improved human alignment, significance, causality, an expert judgment, a human ceiling or grounds for promotion. The replay uses saved states with synthetic confidence, evidence and notes on the pinned current scorer; it does not authenticate the historical execution.
+
+`holistic-zero-summary.json` is an anonymous projection of the retained aggregate. Given that aggregate, reproduce it with:
+
+```text
+python -I -B project_holistic_zero.py --input <dryad-holistic-zero-v1.json> --output <new-holistic-summary.json>
+```
+
+This reproduces an aggregate, not the original bank replay or human data.
