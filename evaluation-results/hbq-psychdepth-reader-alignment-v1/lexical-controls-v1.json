@@ -1,0 +1,37 @@
+{
+  "completed_stories": 51,
+  "credit": "1 same direction, 0 opposite, 0.5 if either prediction or human comparison ties.",
+  "limitations": "Post-hoc selected 51 of 61 stories and five shared readers; same premises, stories and reader pairs recur. TTR is length-dependent. Encoding controls may affect tokenization. No inference of causal effect, superiority, human validation, new grading or confirmation.",
+  "methods": {
+    "cwr": {
+      "equal_premise_credit": 0.5456666666666666,
+      "pooled_pair_reader_credit": 0.5372727272727272,
+      "pooled_spearman_against_reader_mean": 0.08098504630636964,
+      "predicted_tied_pair_reader_slots": 0
+    },
+    "pds": {
+      "equal_premise_credit": 0.603,
+      "pooled_pair_reader_credit": 0.6409090909090909,
+      "pooled_spearman_against_reader_mean": 0.5024524546475678,
+      "predicted_tied_pair_reader_slots": 155
+    },
+    "ttr": {
+      "equal_premise_credit": 0.49166666666666664,
+      "pooled_pair_reader_credit": 0.47909090909090907,
+      "pooled_spearman_against_reader_mean": -0.017835722886925455,
+      "predicted_tied_pair_reader_slots": 0
+    },
+    "words": {
+      "equal_premise_credit": 0.5943333333333334,
+      "pooled_pair_reader_credit": 0.6027272727272728,
+      "pooled_spearman_against_reader_mean": 0.4999547516547269,
+      "predicted_tied_pair_reader_slots": 0
+    }
+  },
+  "policy": "psychdepth_lexical_controls_v1",
+  "premises_with_pairs": 10,
+  "reader_slots": 550,
+  "same_premise_pairs": 110,
+  "ttr_definition": "Unique casefolded regex tokens / total tokens; higher predicts higher quality.",
+  "word_definition": "Unicode regex \\w+ after casefold; larger count predicts higher quality."
+}

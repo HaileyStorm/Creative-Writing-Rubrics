@@ -1,0 +1,53 @@
+{
+  "conditional_equal_premise_pds_minus_cwr": {
+    "denominator": 2625,
+    "numerator": 146
+  },
+  "denominators": {
+    "pair_reader_slots": 790,
+    "pairs": 158,
+    "premises": 10,
+    "readers": 5,
+    "stories": 61
+  },
+  "limitations": "A fixed selected nonexpert panel with shared readers and premises; completion bounds are not confidence intervals. The source aggregate and local prediction/reference records are not included, and this projection does not authenticate their provenance or establish superiority.",
+  "missing_data_completion_lower": {
+    "denominator": 3500,
+    "numerator": -611
+  },
+  "missing_data_completion_upper": {
+    "denominator": 3500,
+    "numerator": 1049
+  },
+  "planned_full_panel_point": null,
+  "premises_represented": 10,
+  "schema": "psychdepth_public_primary_summary_v1",
+  "secondary_majority": {
+    "conditional_on_strict_majority": {
+      "cwr": {
+        "agrees": 72,
+        "opposes": 45,
+        "ties": 0,
+        "unavailable": 32
+      },
+      "pds": {
+        "agrees": 64,
+        "opposes": 15,
+        "ties": 33,
+        "unavailable": 37
+      }
+    },
+    "majority_states": {
+      "missing": 0,
+      "strict_majority": 149,
+      "unresolved": 9
+    },
+    "planned_pairs": 158
+  },
+  "slot_counts": {
+    "common_known": 600,
+    "not_common_known": 190,
+    "planned": 790
+  },
+  "source_aggregate_sha256": "179325e9388bc9b745d6945bb83779e436beb91dee05f4f81d0ff9f26f03541d"
+}
