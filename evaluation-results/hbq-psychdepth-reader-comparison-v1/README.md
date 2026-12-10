@@ -27,6 +27,8 @@ In the same 51-story current-runtime subset, CWR used 51 distinct scores on its 
 
 On these same pairs, CWR and PDS ranked in the same direction 44 times and in opposite directions 35 times; the remaining 31 were PDS ties. On the opposite-direction pairs, pooled reader agreement credit was 0.354 for CWR and 0.646 for PDS across 175 dependent reader comparisons. On the tied PDS pairs, CWR received 0.461 and PDS received the tie credit of 0.5 across 155 comparisons. These post-hoc subsets are defined by the observed predictions and are not the equal-premise primary analysis.
 
+Excluding all 31 PDS-tied pairs leaves 79 pairs. Excluding an additional 24 reader ties leaves 371 reader comparisons; CWR agrees on 212 (0.571) and the PDS adaptation on 263 (0.709). This pooled, post-hoc subset is selected by the comparator’s observed tie status, not the equal-premise primary; readers and premises recur. The contrast therefore does not establish general superiority or a causal effect of tie handling.
+
 These are availability-selected development results, not evidence of accuracy or superiority. Different native scales and score construction affect resolution; more distinct scores alone do not establish better discrimination against reader judgments.
 
 ## Fixed common-criteria sensitivity

@@ -51,6 +51,21 @@ def main():
         x=json.loads(raw)
         if x['stories']!=51 or x['same_premise_pairs']!=110:raise ValueError('Unexpected ranking cohort')
         out['ranking_disagreement']={k:x[k] for k in ('stories','same_premise_pairs','readers','equal_premise_credit','buckets')}
+        included=[x['buckets'][name] for name in ('same_direction','opposite_direction')]
+        slots=sum(b['reader_slots'] for b in included);ties=sum(b['reader_tied_slots'] for b in included)
+        def strict_agreements(arm):
+            units=0
+            for b in included:
+                value=b[arm+'_credit']*b['reader_slots']*2; rounded=round(value)
+                if abs(value-rounded)>1e-8:raise ValueError('Non-reconstructible pair credit')
+                units+=rounded
+            if (units-ties)%2:raise ValueError('Non-integral strict agreement')
+            return (units-ties)//2
+        if (sum(b['pairs'] for b in included),slots,ties)!=(79,395,24):raise ValueError('Unexpected non-tie accounting')
+        cwr,pds=(strict_agreements(arm) for arm in ('cwr','pds'))
+        out['strict_nontie_sensitivity']={'pairs':79,'reader_slots':slots-ties,
+            'cwr_agreements':cwr,'pds_agreements':pds,
+            'cwr_rate':cwr/(slots-ties),'pds_rate':pds/(slots-ties)}
     if args.scalar_diagnostics:
         raw=Path(args.scalar_diagnostics).read_bytes()
         if hashlib.sha256(raw).hexdigest()!='ed61cf1c8bd8cb922083a026a9e06b4cfe0dd165531957dab1706308cefdbc0a':
