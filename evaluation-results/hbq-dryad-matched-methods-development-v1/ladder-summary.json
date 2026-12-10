@@ -1,0 +1,50 @@
+{
+  "axes": {
+    "enjoyed": {
+      "baseline_pair_credit": {
+        "credit": 0.632183908045977,
+        "pairs": 435,
+        "ties_in_either_order": 4
+      },
+      "baseline_rho": 0.3772535428287276,
+      "candidate_pair_credit": {
+        "credit": 0.632183908045977,
+        "pairs": 435,
+        "ties_in_either_order": 4
+      },
+      "candidate_rho": 0.3772535428287276,
+      "common_scored": 30
+    },
+    "well_written": {
+      "baseline_pair_credit": {
+        "credit": 0.6126436781609196,
+        "pairs": 435,
+        "ties_in_either_order": 5
+      },
+      "baseline_rho": 0.3419413051091544,
+      "candidate_pair_credit": {
+        "credit": 0.6126436781609196,
+        "pairs": 435,
+        "ties_in_either_order": 5
+      },
+      "candidate_rho": 0.3419413051091544,
+      "common_scored": 30
+    }
+  },
+  "common_score_difference": {
+    "count": 30,
+    "lower": 0.0,
+    "mean": 0.0,
+    "unchanged": 30,
+    "upper": 0.0
+  },
+  "dev_stories": 30,
+  "policy": "dryad_ladder_development_public_projection_v1",
+  "projected_state_changes": {},
+  "source_aggregate_sha256": "b8e51f94851165d60688ef157041c0dac6801cba229d16ba5e67373b2c87a6b5",
+  "statuses": {
+    "baseline_SCORED": 30,
+    "candidate_SCORED": 30
+  },
+  "stories_with_changes": 0
+}

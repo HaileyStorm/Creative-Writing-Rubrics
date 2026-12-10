@@ -31,3 +31,18 @@ python -I -B project.py --matched <dryad-oregon-match-v1.json> --sensitivity <dr
 ```
 
 The public summary contains no story text, story identifiers, individual ratings, model responses, credentials or account details. The source aggregate hashes are recorded in `summary.json`. For the earlier full-30 Sol-only development result and its reference-data caveats, see [that report](../hbq-dryad-sol-dev30-development-20261023/README.md); for the saved-state census limits, see [Census F](../hbq-census-native-f-v1/README.md).
+## Frozen ladder projection on the full Sol DEV30
+
+A separate state-only replay applied the frozen ladder alternative to all 30 saved Sol development verdict banks on a pinned current scoring runtime. The baseline reproduced every saved score and coverage value, and all 30 baseline and projected reports were scored. The projection changed **zero verdict states and zero scores**; its correlations and pair credits therefore equal the baseline values on this cohort. This is a negative activation result, not evidence that the alternative improves alignment.
+
+A separate direct tally found four threshold criteria in one compiled module. Their ordered saved vectors were YES/NO/NO/NO in 25 stories, NO/NO/NO/NO in three, YES/YES/YES/NO in one, and YES/YES/NO/NO in one. None contains the lower-threshold conflict that the projection changes.
+
+The replay supplied synthetic artifact and bundle identities, confidence, notes and minimum typed-evidence placeholders to satisfy the current bridge's structural admission. Those placeholders are **not** historical evidence or proof of native admission. The frozen projection was evaluated on a separately identified current runtime, not an authenticated historical executable. These selected, previously exposed development data cannot establish independent confirmation, a human ceiling or candidate promotion.
+
+`ladder-summary.json` contains the aggregate projection; `project_ladder.py` regenerates it from the retained aggregate, which is not distributed here:
+
+```text
+python -I -B project_ladder.py --input <dryad-sol-ladder-current-v1.json> --output <new-ladder-summary.json>
+```
+
+The projection reproduces an aggregate, not the original verdict banks, direct vector tally or historical execution.
