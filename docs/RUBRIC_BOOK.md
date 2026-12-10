@@ -719,6 +719,7 @@ Category summary:
 
 ### `poetry.sestina` — Sestina
 General poetry craft plus the sestina form rubric.
+Profile: traditional sestina; first-stanza end-words 1–6 recur in the order 123456, 615243, 364125, 532614, 451362, 246531. Envoi placements may vary.
 
 Category summary:
 - **Task and scope — 8 points:** Task and brief fidelity, Length and scope fit

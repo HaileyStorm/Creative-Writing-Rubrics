@@ -3,7 +3,7 @@ standard:
   id: HBQ-RS
   version: 1.2.1
 bundle_id: poetry.sestina
-version: 1
+version: 2
 title: Sestina
 description: General poetry craft plus the sestina form rubric.
 artifact_types:
@@ -11,7 +11,18 @@ artifact_types:
 valid_scopes:
 - poem
 - poem
-profile: {}
+profile:
+  module: form.poetry.sestina
+  profile: traditional
+  end_word_numbering: Number the first stanza end-words 1 through 6 in order.
+  stanza_end_word_order:
+  - '123456'
+  - '615243'
+  - '364125'
+  - '532614'
+  - '451362'
+  - '246531'
+  envoi: Use all six end-words according to the selected convention; envoi placements vary.
 module_ids:
 - core.task_and_brief_fidelity
 - core.length_and_scope_fit
