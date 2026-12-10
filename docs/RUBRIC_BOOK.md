@@ -834,6 +834,7 @@ Category summary:
 
 ### `poetry.villanelle` — Villanelle
 General poetry craft plus the villanelle form rubric.
+Profile: traditional villanelle; the opening first and third lines alternate as refrains and end the final quatrain.
 
 Category summary:
 - **Task and scope — 8 points:** Task and brief fidelity, Length and scope fit

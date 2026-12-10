@@ -236,3 +236,5 @@ Use `poetry.sonnet.curtal` or `poetry.sonnet.stretched` only when that form is s
 The `prose.flash` bundle selects the flash-fiction profile: its 300–1,500-word range is recommended guidance, not an exact hard limit. An explicitly binding task requirement takes precedence; the separate drabble profile defines an exact 100-word form.
 
 The `poetry.sestina` bundle provides its traditional end-word permutation as profile context, with variable envoi placement. A supplied task can specify the envoi convention; alternative six-stanza patterns are outside this traditional bundle. See the [Academy of American Poets sestina glossary](https://poets.org/glossary/sestina).
+
+The `poetry.villanelle` bundle supplies the traditional two-refrain and two-rhyme pattern as judge context. A1 and A2 are the first and third lines of the opening tercet; the refrains alternate and close the final quatrain. See the [Academy of American Poets villanelle glossary](https://poets.org/glossary/villanelle).

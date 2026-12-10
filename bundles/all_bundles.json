@@ -11717,7 +11717,7 @@
       "version": "1.2.1"
     },
     "bundle_id": "poetry.villanelle",
-    "version": 1,
+    "version": 2,
     "title": "Villanelle",
     "description": "General poetry craft plus the villanelle form rubric.",
     "artifact_types": [
@@ -11727,7 +11727,12 @@
       "poem",
       "poem"
     ],
-    "profile": {},
+    "profile": {
+      "module": "form.poetry.villanelle",
+      "profile": "traditional",
+      "refrain_scheme": "A1 b A2 / a b A1 / a b A2 / a b A1 / a b A2 / a b A1 A2",
+      "refrain_key": "A1 and A2 are the first and third lines of the opening tercet; a and b denote the two rhyme families."
+    },
     "module_ids": [
       "core.task_and_brief_fidelity",
       "core.length_and_scope_fit",
