@@ -443,9 +443,10 @@ def _read_prompt(name: str) -> str:
 def _cmd_render_judge(args: argparse.Namespace) -> int:
     modules, bundles = _load_registry(args)
     task_contract = _load_task_contract(args.task_contract)
+    bundle = resolve_bundle(bundles, args.bundle_id)
     compiled = compile_bundle(
         modules,
-        resolve_bundle(bundles, args.bundle_id),
+        bundle,
         task_contract=task_contract,
     )
     role_order = {"hard_gate": 0, "domain": 1, "penalty": 2, "supplemental": 3}
@@ -471,6 +472,7 @@ def _cmd_render_judge(args: argparse.Namespace) -> int:
             bundle_id=args.bundle_id,
             scope_compatibility_override_path=args.scope_compatibility_override,
             longform_scope_compatibility_proof=None,
+            bundle_metadata=bundle,
         )
     elif args.scope_compatibility_override:
         raise HBQError("Scope compatibility override requires --task-contract")

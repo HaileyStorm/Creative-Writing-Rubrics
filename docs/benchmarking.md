@@ -145,7 +145,9 @@ offline run verifier on each run. It checks the shared task, context, scoring
 configuration and scope-decision contents before reporting point order; changed
 applicability, reused sessions and incompatible runs are kept separate. It also
 reports the historical interval comparison, which has a different meaning from
-point order. Its `interval_bounds_kind` identifies those historical bounds and
+point order. Two declared bundle matches use the distinct
+`verified_binary_pair_point_order_declared_scope_v2` policy; reviewed-override
+pairs retain v1, and mixed scope modes are incomparable. Its `interval_bounds_kind` identifies those historical bounds and
 `interval_completion_envelope_guaranteed` is false: even strictly separated
 historical intervals do not establish an order over every resolved verdict bank.
 For separately bound direct-run task contracts, the optional

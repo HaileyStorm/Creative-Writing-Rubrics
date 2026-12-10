@@ -217,6 +217,18 @@ def _scope_compatibility(
             bundles_path=bundles_path,
             context_paths=context_paths,
         )
+    if frozen.get("scope_compatibility_override") is None:
+        contract_record = _manifest_record(task_contract_path)
+        contract_record["contract_id"] = task.get("contract_id")
+        return runner._scope_compatibility(
+            task_contract=task,
+            task_contract_record=contract_record,
+            artifact_id=artifact_id,
+            bundle_id=bundle_id,
+            scope_compatibility_override_path=None,
+            longform_scope_compatibility_proof=None,
+            bundles_path=bundles_path,
+        )
     override_path = _bound_file(
         frozen.get("scope_compatibility_override"), label="scope compatibility override"
     )

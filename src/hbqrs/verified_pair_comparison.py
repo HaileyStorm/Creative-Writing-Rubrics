@@ -15,6 +15,7 @@ from typing import Any, Mapping
 from . import core, decision_readiness, run_verify
 
 POLICY = 'verified_binary_pair_point_order_v1'
+DECLARED_POLICY = 'verified_binary_pair_point_order_declared_scope_v2'
 
 
 def _canonical(value: Any) -> bytes:
@@ -57,8 +58,8 @@ def _binding_signature(binding: Mapping[str, Any]) -> dict[str, Any]:
 
 def _side(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[str, Any]:
     frozen = deepcopy(dict(frozen))
-    if frozen.get('task_contract') is None or frozen.get('scope_compatibility_override') is None:
-        raise core.HBQError('Pair comparison requires a task contract and reviewed scope override for each run')
+    if frozen.get('task_contract') is None:
+        raise core.HBQError('Pair comparison requires a task contract for each run')
     if frozen.get('longform_scope_compatibility_proof') is not None:
         raise core.HBQError('Long-form scope proofs are not supported by this pair policy')
     directory = Path(run_dir).resolve()
@@ -66,20 +67,31 @@ def _side(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[str, Any]:
     manifest = _load_verified_json(directory / 'run.json', verified['run_sha256'])
     report = _load_verified_json(directory / 'score.v2.json', verified['score_v2_sha256'])
     task = _bound_data(frozen['task_contract'], 'task contract')
-    override = _bound_data(frozen['scope_compatibility_override'], 'scope compatibility override')
     artifact_id = frozen['execution']['artifact_id']
-    if task.get('artifact_id') != artifact_id or override.get('artifact_id') != artifact_id:
+    if task.get('artifact_id') != artifact_id:
         raise core.HBQError('Pair artifact binding differs')
     task_common = deepcopy(task)
     del task_common['artifact_id']
-    override_common = deepcopy(override)
-    del override_common['artifact_id']
-    del override_common['task_contract_sha256']
     configuration = manifest['configuration']
-    if configuration['scope_compatibility'].get('mode') != 'reviewed_override':
+    scope = configuration['scope_compatibility']
+    mode = scope.get('mode') if isinstance(scope, Mapping) else None
+    if mode == 'reviewed_override':
+        override = _bound_data(frozen.get('scope_compatibility_override'), 'scope compatibility override')
+        if override.get('artifact_id') != artifact_id:
+            raise core.HBQError('Pair artifact binding differs')
+        scope_common = deepcopy(override)
+        del scope_common['artifact_id']
+        del scope_common['task_contract_sha256']
+    elif mode == 'declared_bundle_match_v1':
+        if frozen.get('scope_compatibility_override') is not None or scope.get('artifact_id') != artifact_id:
+            raise core.HBQError('Pair declared-scope binding differs')
+        scope_common = deepcopy(dict(scope))
+        del scope_common['artifact_id']
+        del scope_common['task_contract_sha256']
+    else:
         raise core.HBQError('Unsupported pair scope compatibility mode')
     return {'artifact_id': artifact_id, 'artifact_name': configuration['artifact']['name'],
-            'task': task_common, 'scope': override_common,
+            'task': task_common, 'scope': scope_common, 'scope_mode': mode,
             'configuration': _common_configuration(configuration),
             'frozen_bindings': {key: _binding_signature(frozen[key]) for key in
                                 ('registry', 'bundles', 'response_schema', 'score_v1_schema', 'score_v2_schema')},
@@ -96,12 +108,14 @@ def compare_verified_binary_runs(
 
     Run verification checks saved response and prompt consistency. It does not
     independently authenticate provider sessions, historical settings, review,
-    or a judgment's correctness. This policy supports reviewed direct-run scope
-    overrides only; other scope modes remain unsupported. Its interval relation
+    or a judgment's correctness. This supports matching declared bundle scopes
+    and reviewed direct-run overrides; long-form scope proofs remain unsupported.
+    An automatic declared match is recorded under a distinct v2 policy. Its interval relation
     uses historical score bounds, which need not contain every resolved score.
     """
     left, right = _side(left_run, left_frozen), _side(right_run, right_frozen)
-    result = {'policy': POLICY, 'left_artifact_id': left['artifact_id'], 'right_artifact_id': right['artifact_id'],
+    policy = POLICY if left['scope_mode'] == right['scope_mode'] == 'reviewed_override' else DECLARED_POLICY
+    result = {'policy': policy, 'left_artifact_id': left['artifact_id'], 'right_artifact_id': right['artifact_id'],
               'left_run_sha256': left['run_sha256'], 'right_run_sha256': right['run_sha256'],
               'left_score_sha256': left['score_sha256'], 'right_score_sha256': right['score_sha256'],
               'provider_identity_authenticated': False, 'human_review_authenticated': False,

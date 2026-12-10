@@ -2034,6 +2034,7 @@ def _scope_compatibility(
     registry_path: str | Path | None = None,
     bundles_path: str | Path | None = None,
     context_paths: Sequence[Path] = (),
+    bundle_metadata: Mapping[str, Any] | None = None,
 ) -> dict[str, Any] | None:
     if task_contract is None:
         if scope_compatibility_override_path is not None or longform_scope_compatibility_proof is not None:
@@ -2073,10 +2074,34 @@ def _scope_compatibility(
         if dict(longform_scope_compatibility_proof) != expected:
             raise HBQError("Long-form scope compatibility proof does not bind this runner invocation")
         return expected
-    raise HBQError(
-        "Task-contract bundle compatibility is unproven; supply a reviewed scope compatibility override "
-        "or use the validated long-form workflow"
-    )
+    if bundle_metadata is None and bundles_path is not None:
+        bundle_metadata = resolve_bundle(load_bundles(bundles_path), bundle_id)
+    context = task_contract.get("context")
+    artifact_kind = context.get("artifact_kind") if isinstance(context, Mapping) else None
+    scope = context.get("declared_scope") if isinstance(context, Mapping) else None
+    types = bundle_metadata.get("artifact_types") if isinstance(bundle_metadata, Mapping) else None
+    scopes = bundle_metadata.get("valid_scopes") if isinstance(bundle_metadata, Mapping) else None
+    if (
+        not isinstance(bundle_metadata, Mapping) or bundle_metadata.get("bundle_id") != bundle_id
+        or task_contract.get("artifact_id") != artifact_id
+        or not isinstance(artifact_kind, str) or not isinstance(scope, str)
+        or not isinstance(types, list) or not types or not all(isinstance(x, str) and x for x in types)
+        or not isinstance(scopes, list) or not scopes or not all(isinstance(x, str) and x for x in scopes)
+        or (artifact_kind not in types and "any" not in types)
+        or (scope not in scopes and "any" not in scopes)
+    ):
+        raise HBQError(
+            "Task-contract artifact type or scope does not match the bundle declaration; "
+            "supply a reviewed scope override if the mismatch is intentional"
+        )
+    declaration = {"bundle_id": bundle_id, "artifact_types": types, "valid_scopes": scopes}
+    return {
+        "mode": "declared_bundle_match_v1", "format_version": 1,
+        "artifact_id": artifact_id, "bundle_id": bundle_id,
+        "task_contract_sha256": task_contract_record.get("sha256"),
+        "artifact_kind": artifact_kind, "declared_scope": scope,
+        "bundle_declaration_sha256": _sha256_bytes(_json_bytes(declaration)),
+    }
 
 
 def _render_prompt(
@@ -3835,6 +3860,7 @@ def run_judge(
             registry_path=registry,
             bundles_path=bundles,
             context_paths=tuple(Path(path) for path in context_paths),
+            bundle_metadata=bundle,
         )
     )
     modules, bundle, weight_audit = materialize_weight_profile(
