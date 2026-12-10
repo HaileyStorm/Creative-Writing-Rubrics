@@ -1,0 +1,26 @@
+# Reader agreement on a short-fiction development panel
+
+On available comparisons, an adapted single-model psychological-depth judge agreed with readers slightly more often than CWR. The difference is **not conclusive**: missing model results permit a full-panel difference in either direction.
+
+The selected development panel contains 61 model-written stories from ten premises in the [PsychDepth dataset](https://github.com/PlusLabNLP/psychdepth/tree/dcdbb4fa2ae63fc347cd0164c9603dd2461380fa). Five selected undergraduate readers rated the stories on five dimensions. These are informed nonexpert readers, not an independent professional expert panel. CWR and the comparator used Sol/high on the current account; the single-response comparator is an adaptation, not a reproduction of the original multi-persona evaluator. The saved local checks do not authenticate the provider backend or physical transmission count.
+
+For each pair of stories sharing a premise, we compare each method's ordering with each reader's average of the five ratings. Agreement receives 1, disagreement 0, and a tie on either side 0.5. We average PDS-minus-CWR within each premise and then weight premises equally.
+
+| Primary quantity | Result |
+| --- | ---: |
+| Planned pair-reader slots | 790 |
+| Slots available for both methods and reader | 600 |
+| Available comparison: adapted PDS minus CWR | +0.0556 |
+| Full-panel missing-outcome completion bounds | −0.1746 to +0.2997 |
+
+Those bounds assign unknown credits their possible extremes under the fixed planned weights. They are not confidence intervals. The available comparison is conditional on which results exist; the full-panel point is unavailable. The same readers and premises recur, so pair-reader slots are not independent observations. Previously exposed premise groups were excluded, but an unmapped public example and prior semantic overlap remain unresolved. This is development evidence, not unused confirmation.
+
+## Post-hoc simple controls
+
+On the 51 stories scored under the same current runtime, the exploratory equal-premise reader-agreement credits were 0.546 for CWR, 0.603 for the PDS adaptation, and 0.594 for casefolded word count. The corresponding pooled Spearman correlations with the five-reader mean were 0.081, 0.502, and 0.500. These are not the original 53-story matched comparison: the controls use 110 same-premise pairs and 550 dependent reader slots. They were chosen after outcomes were visible; source-encoding uncertainty may affect tokenization. Similar association with length does not prove that length caused a preference or that the methods always agree.
+
+Seven stories have incomplete held CWR attempts, and one additional story has CWR but no PDS result. Missing outcomes remain missing. This report does not establish a method's general superiority, human validation, provider settlement, or grounds to promote a rubric candidate.
+
+## Reproduction
+
+`summarize.py --primary <psychdepth-reader-aggregate-final-v1.json> --controls <lexical-controls-v1.json>` verifies the exact hashes of the two retained local aggregate records and extracts the numbers above. Those aggregates, story text, individual ratings and individual model responses remain local. The script does not independently reconstruct the original source-to-rating joins or authenticate model calls. The upstream repository's MIT license and the rights of underlying third-party story material are separate matters; no source data are redistributed here.
