@@ -11,6 +11,7 @@ def main():
     p.add_argument('--direction')
     p.add_argument('--scalar-diagnostics')
     p.add_argument('--ranking-disagreement')
+    p.add_argument('--common-bank')
     p.add_argument('--evidence-census')
     p.add_argument('--quote-sensitivity')
     p.add_argument('--quote-order')
@@ -36,6 +37,13 @@ def main():
         x=json.loads(raw)
         if x['stories']!=51 or x['within_premise_pairs']!=110:raise ValueError('Unexpected direction cohort')
         out['prediction_direction']={k:x[k] for k in ('length_pds_spearman','buckets','credit')}
+    if args.common_bank:
+        raw=Path(args.common_bank).read_bytes()
+        if hashlib.sha256(raw).hexdigest()!='3b29a4f808c7b3042d53f62fb9d98b901a0748d31fd6d2e38564ada6e0a461b9':
+            raise ValueError('Common-bank sensitivity hash differs')
+        x=json.loads(raw)
+        if x['stories']!=51 or x['same_premise_pairs']!=110:raise ValueError('Unexpected common-bank cohort')
+        out['common_bank']={k:x[k] for k in ('stories','same_premise_pairs','domains','globally_assessed_positive_criteria','same_premise_order_comparison_to_canonical_final','equal_premise_reader_credit')}
     if args.ranking_disagreement:
         raw=Path(args.ranking_disagreement).read_bytes()
         if hashlib.sha256(raw).hexdigest()!='6207f472d00637965f09fc8f5fb9c0cdf389c62cbf842f494afa2cc655c611ab':
