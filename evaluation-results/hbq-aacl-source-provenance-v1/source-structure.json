@@ -1,8 +1,8 @@
 {
   "actual_deployed_survey_or_display_verified": false,
-  "human_csv_or_raw_export_read": false,
+  "checker_reads_human_csv_or_raw_export": false,
   "literal_stories": 12,
-  "policy": "aacl_published_source_structure_v2",
+  "policy": "aacl_published_source_structure_v3",
   "source_ids_match_published_topic_tone_join": true,
   "source_sha256": {
     "join": "5693a046cf3d56ce055b536f5bcd767a3c25d65d9a0a0e1b6ae1b9eac3100fa3",

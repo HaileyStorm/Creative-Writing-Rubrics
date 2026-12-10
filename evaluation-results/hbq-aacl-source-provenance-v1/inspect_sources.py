@@ -90,7 +90,7 @@ def inspect(stories_raw, join_raw, survey_raw):
     answer_ids = [str(i) for i in range(1, 8)]
     if list(q8['Answers']) != answer_ids or [q8['Answers'][i]['Display'] for i in ('1', '7')] != ['Strongly disagree', 'Strongly agree']:
         raise ValueError('Survey response labels differ')
-    return {'policy': 'aacl_published_source_structure_v2', 'source_sha256': PINS,
+    return {'policy': 'aacl_published_source_structure_v3', 'source_sha256': PINS,
             'literal_stories': 12, 'unique_story_ids': len(ids), 'unique_story_texts': len(hashes),
             'topic_count': len(groups), 'story_counts_per_topic': sorted(groups.values()),
             'source_ids_match_published_topic_tone_join': True,
@@ -100,7 +100,7 @@ def inspect(stories_raw, join_raw, survey_raw):
             'survey_source_whitespace_html_normalized_matches': sum(normalized(a) == normalized(b) for a, b in paired),
             'survey_answer_id_range': [1, 7], 'survey_answer_endpoints': ['Strongly disagree', 'Strongly agree'],
             'survey_explicit_recode_values': 'RecodeValues' in q8,
-            'actual_deployed_survey_or_display_verified': False, 'human_csv_or_raw_export_read': False}
+            'actual_deployed_survey_or_display_verified': False, 'checker_reads_human_csv_or_raw_export': False}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
