@@ -1,0 +1,67 @@
+{
+  "cases": 49,
+  "enumerated_completions": 22539,
+  "groups": [
+    {
+      "cases": 4,
+      "enumerated_completions": 12,
+      "lower_equal": 4,
+      "unassessed_criteria": 1,
+      "upper_equal": 4
+    },
+    {
+      "cases": 10,
+      "enumerated_completions": 90,
+      "lower_equal": 10,
+      "unassessed_criteria": 2,
+      "upper_equal": 10
+    },
+    {
+      "cases": 9,
+      "enumerated_completions": 243,
+      "lower_equal": 9,
+      "unassessed_criteria": 3,
+      "upper_equal": 9
+    },
+    {
+      "cases": 10,
+      "enumerated_completions": 810,
+      "lower_equal": 10,
+      "unassessed_criteria": 4,
+      "upper_equal": 10
+    },
+    {
+      "cases": 4,
+      "enumerated_completions": 972,
+      "lower_equal": 4,
+      "unassessed_criteria": 5,
+      "upper_equal": 4
+    },
+    {
+      "cases": 7,
+      "enumerated_completions": 5103,
+      "lower_equal": 7,
+      "unassessed_criteria": 6,
+      "upper_equal": 7
+    },
+    {
+      "cases": 4,
+      "enumerated_completions": 8748,
+      "lower_equal": 4,
+      "unassessed_criteria": 7,
+      "upper_equal": 4
+    },
+    {
+      "cases": 1,
+      "enumerated_completions": 6561,
+      "lower_equal": 1,
+      "unassessed_criteria": 8,
+      "upper_equal": 1
+    }
+  ],
+  "limitations": "Finite scorer substitutions on retained selected development reports, not new judgments, confidence intervals, human validation, provider authentication, or a general guarantee.",
+  "lower_equal": 49,
+  "policy": "psychdepth_fixed_verdict_completion_summary_v1",
+  "source_inventory_sha256": "8e0bb85e7cdf1d5872ecfdbd83153ab4a037e18956ec8c592d87b3a993988cc3",
+  "upper_equal": 49
+}

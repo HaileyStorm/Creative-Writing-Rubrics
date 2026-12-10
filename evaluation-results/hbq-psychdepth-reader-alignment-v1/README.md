@@ -36,6 +36,8 @@ A source-encoding concern limits interpretation. Nineteen of those 51 frozen sto
 
 For a separate assessment of non-verbatim quotation repairs and score sensitivity, see the [evidence-repair report](../hbq-psychdepth-repaired-evidence-sensitivity-v1/README.md).
 
+**Finite scorer check.** For 49 of the 51 current-runtime CWR reports, one to eight score- or status-affecting criteria were unassessed. Across 22,539 fixed-verdict NO/YES/NOT_APPLICABLE substitutions, the minimum and maximum recomputed scores matched each report's saved lower and upper bounds at reported precision. Two reports had no such unassessed criteria and were not part of that enumeration. This selected development result does not establish a general guarantee: a separate counterexample remains. Substitutions are mechanical scorer possibilities, not new judgments or confidence intervals. [Aggregate](completion-sensitivity-v1.json). With the retained private aggregates available, `completion_sensitivity_v1.py PRIVATE_INPUT_DIR NEW_OUTPUT.json` verifies their hashes and reproduces this projection without publishing case-level scores; it does not rerun the scorer or authenticate the original provider execution.
+
 ## Evidence and limits
 
 The [primary aggregate](public-primary-v1.json) records exact fractions and denominators. [Matched-reader associations](matched-reader-association-final.json), [lexical controls](lexical-controls-v1.json), and the [encoding diagnostic](encoding-mechanics-v1.json) are aggregate-only records. They contain no story text, prompts, individual reader ratings or individual predictions.
