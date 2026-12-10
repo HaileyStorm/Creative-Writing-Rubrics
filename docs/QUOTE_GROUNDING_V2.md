@@ -52,3 +52,21 @@ Use the original policy for frozen results. A result produced under a newly
 selected grounding policy needs its own version and a clear account of when
 that policy was selected. This helper supplies no human validation, alignment
 gain or authority to change a study's acceptance rules.
+
+## Exact literal offsets
+
+V2's `matches` describe matches after collapsing whitespace runs. A returned
+span includes each entire source whitespace run, so it need not be the location
+of a literal substring even when `literal_raw_substring_found` is true. For
+example, in `x  a`, a query of ` a` has a literal span at codepoints `[2, 4)`;
+the V2 normalized span is `[1, 4)` and contains two spaces.
+
+For callers that need literal locations as well, opt in to
+`hbqrs.quote_grounding_v3.ground_hbq_quote`. It preserves V2's normalized
+`matches` and adds `literal_matches`, `literal_match_count`, and
+`literal_span_status`. Every exact occurrence is returned, including overlapping
+occurrences and occurrences in both permitted scopes, with zero-based half-open
+codepoint and UTF-8 byte offsets. Blank quotes remain rejected. The policy is
+`hbq_unicode_whitespace_and_literal_offsets_v3`; its results are distinct from
+V2 results. Neither policy chooses an intended occurrence, establishes semantic
+support, changes an old receipt or modifies scoring/admission defaults.
