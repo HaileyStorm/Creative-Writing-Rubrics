@@ -60,6 +60,18 @@ class ResponseBankValidationTests(unittest.TestCase):
         self.assertNotIn("invented lantern", str(captured.exception))
         self.assertTrue(captured.exception.__suppress_context__)
 
+    def test_deep_rubric_group_has_typed_rejection(self):
+        module = deepcopy(self.modules[0])
+        node = module["tree"][0]
+        for index in range(120):
+            node = {"id": f"invented.group.{index}", "type": "group", "title": "Invented",
+                    "score_mode": "weighted_mean", "weight": 1, "children": [node]}
+        module["tree"] = [node]
+        with self.assertRaises(ResponseBankValidationError) as captured:
+            self.validate([], modules=[module])
+        self.assertEqual(captured.exception.failure_type, "BANK_DEFINITION_OR_TASK")
+        self.assertTrue(captured.exception.__suppress_context__)
+
     def test_complete_dynamic_bank_retains_abstentions_without_provenance(self):
         task = deepcopy(self.task)
         task["contract_version"] = 2

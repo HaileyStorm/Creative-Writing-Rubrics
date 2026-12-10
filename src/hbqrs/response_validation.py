@@ -121,8 +121,14 @@ def validate_response_bank(
     module_schema = core.load_data(runner.schema_dir() / "hbq_rubric.schema.json")
     bundle_schema = core.load_data(runner.schema_dir() / "hbq_bundle.schema.json")
     module_validator = Draft202012Validator(module_schema)
-    if (not all(module_validator.is_valid(record) for record in modules)
-            or not Draft202012Validator(bundle_schema).is_valid(bundle)):
+    try:
+        definitions_valid = (all(module_validator.is_valid(record) for record in modules)
+                             and Draft202012Validator(bundle_schema).is_valid(bundle))
+    except RecursionError:
+        # Deep recursive rubric groups can exhaust the schema validator even
+        # when the JSON-compatible snapshot succeeded. Keep rejection typed.
+        _reject("BANK_DEFINITION_OR_TASK")
+    if not definitions_valid:
         _reject("BANK_DEFINITION_OR_TASK")
     try:
         admit_bundle_selectors(modules, bundle, resolved_selector_policy)
@@ -138,7 +144,7 @@ def validate_response_bank(
         # compiler's float-based weight representation. Classify this numeric
         # definition failure here; do not hide unrelated AttributeError bugs.
         _reject("BANK_DEFINITION_OR_TASK")
-    except (core.HBQError, KeyError, TypeError, ValueError):
+    except (core.HBQError, KeyError, TypeError, ValueError, RecursionError):
         _reject("BANK_DEFINITION_OR_TASK")
     if not expected or any(type(qid) is not str or not qid for qid in expected) or len(set(expected)) != len(expected):
         _reject("BANK_DEFINITION_OR_TASK")
