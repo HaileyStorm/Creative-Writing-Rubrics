@@ -8,6 +8,7 @@ def ratio(x):return x['numerator']/x['denominator']
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in PINS:p.add_argument('--'+name,required=True)
+    p.add_argument('--direction')
     args=p.parse_args();data={}
     for name,expected in PINS.items():
         raw=Path(getattr(args,name)).read_bytes()
@@ -23,5 +24,12 @@ def main():
          'planned_panel_completion_bounds':[ratio(q['lower']),ratio(q['upper'])],
          'control_stories':c['completed_stories'],'control_pairs':c['same_premise_pairs'],
          'control_reader_slots':c['reader_slots'],'methods':c['methods']}
+    if args.direction:
+        raw=Path(args.direction).read_bytes()
+        if hashlib.sha256(raw).hexdigest()!='76a24d0d8cce3f50537988709bac18185d259eafc3307c551253e38437001d6a':
+            raise ValueError('direction hash differs')
+        x=json.loads(raw)
+        if x['stories']!=51 or x['within_premise_pairs']!=110:raise ValueError('Unexpected direction cohort')
+        out['prediction_direction']={k:x[k] for k in ('length_pds_spearman','buckets','credit')}
     print(json.dumps(out,sort_keys=True,indent=2,allow_nan=False))
 if __name__=='__main__':main()
