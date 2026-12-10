@@ -15,7 +15,7 @@ from jsonschema import Draft202012Validator
 
 from hbqrs import core, runner, scoring_v2
 from hbqrs.strict_input import _check_tree
-from hbqrs.selector_integrity import COVERAGE, HISTORICAL, admit_bundle_selectors, resolve_selector_policy
+from hbqrs.selector_integrity import COVERAGE, HISTORICAL, UNIQUE, admit_bundle_selectors, resolve_selector_policy
 
 __all__ = ["ResponseBankValidationError", "validate_response_bank", "diagnose_placeholder_notes"]
 
@@ -236,7 +236,8 @@ def validate_response_bank(
         "supplied_inputs_sha256": input_digest, "supplied_source_bindings": source_bindings, "batches": receipts,
         "native_provenance": None, "quality_verified": False, "score": None, "repairs": []}
     if resolved_selector_policy != HISTORICAL:
-        result["policy"] = ("supplied_complete_response_bank_v3" if resolved_selector_policy == COVERAGE
+        result["policy"] = ("supplied_complete_response_bank_v4" if resolved_selector_policy == UNIQUE
+                            else "supplied_complete_response_bank_v3" if resolved_selector_policy == COVERAGE
                             else "supplied_complete_response_bank_v2")
         result["selector_policy"] = resolved_selector_policy
     return result

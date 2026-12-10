@@ -7,7 +7,8 @@ from . import core
 HISTORICAL = 'historical_permissive_v1'
 EXACT = 'exact_selector_ids_v1'
 COVERAGE = 'exact_selector_coverage_v2'
-POLICIES = (HISTORICAL, EXACT, COVERAGE)
+UNIQUE = 'exact_selector_unique_definitions_v3'
+POLICIES = (HISTORICAL, EXACT, COVERAGE, UNIQUE)
 
 
 def resolve_selector_policy(requested: str | None, prior_configuration: Mapping[str, Any] | None = None) -> tuple[str, bool]:
@@ -91,11 +92,29 @@ def selector_integrity_errors(modules: Sequence[dict[str, Any]], bundles: Sequen
     return [error for bundle in bundles for error in _bundle_errors(module_by_id, bundle, require_coverage=require_coverage)]
 
 
+def require_unique_question_ids(modules: Sequence[dict[str, Any]], *, policy: str) -> None:
+    """Reject duplicate definitions before the compiler can collapse them."""
+    owners: dict[str, str] = {}
+    for module in modules:
+        module_id = module.get('module_id')
+        if not isinstance(module_id, str) or not module_id:
+            raise core.HBQError(f'{policy}: rubric module needs an ID')
+        for leaf, _, _ in core.walk_tree(module.get('tree', [])):
+            qid = leaf.get('id')
+            if not isinstance(qid, str) or not qid:
+                raise core.HBQError(f'{policy}: rubric question needs an ID')
+            if qid in owners:
+                raise core.HBQError(f'{policy}: duplicate rubric question ID {qid} in {owners[qid]} and {module_id}')
+            owners[qid] = module_id
+
+
 def admit_bundle_selectors(modules: Sequence[dict[str, Any]], bundle: Mapping[str, Any], policy: str) -> None:
     if policy not in POLICIES:
         raise core.HBQError('Unsupported selector policy')
-    if policy in (EXACT, COVERAGE):
-        errors = selector_integrity_errors(modules, [bundle], require_coverage=policy == COVERAGE)
+    if policy == UNIQUE:
+        require_unique_question_ids(modules, policy=policy)
+    if policy in (EXACT, COVERAGE, UNIQUE):
+        errors = selector_integrity_errors(modules, [bundle], require_coverage=policy in (COVERAGE, UNIQUE))
         if errors:
             raise core.HBQError('; '.join(errors))
 

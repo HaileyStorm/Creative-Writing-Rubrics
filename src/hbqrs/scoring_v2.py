@@ -65,17 +65,8 @@ def validate_import_admission(
         if not valid:
             raise core.HBQError(f"{admission_policy}: rubric or bundle violates its schema")
     if admission_policy == "strict_import_v6":
-        owners: dict[str, str] = {}
-        for module in modules:
-            module_id = module["module_id"]
-            for leaf, _, _ in core.walk_tree(module.get("tree", [])):
-                qid = leaf["id"]
-                if qid in owners:
-                    raise core.HBQError(
-                        f"{admission_policy}: duplicate rubric question ID {qid} "
-                        f"in {owners[qid]} and {module_id}"
-                    )
-                owners[qid] = module_id
+        from .selector_integrity import require_unique_question_ids
+        require_unique_question_ids(modules, policy=admission_policy)
     contract_schema_bytes = None
     if admission_policy in {"strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"} and task_contract is not None:
         contract_schema_bytes = (schema_dir() / core.task_contract_schema_name(task_contract)).read_bytes()
