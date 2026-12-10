@@ -1,0 +1,156 @@
+{
+  "excluded_provisional_grok_stories": 18,
+  "four_way": {
+    "enjoyed": {
+      "grok_reconstruction": {
+        "pair_credit": {
+          "credit": 0.7555555555555555,
+          "ties_in_either_order": 0
+        },
+        "spearman": 0.6484848484848484
+      },
+      "historical_sol": {
+        "pair_credit": {
+          "credit": 0.6666666666666666,
+          "ties_in_either_order": 0
+        },
+        "spearman": 0.4303030303030303
+      },
+      "later_hbq": {
+        "pair_credit": {
+          "credit": 0.5333333333333333,
+          "ties_in_either_order": 0
+        },
+        "spearman": 0.04242424242424243
+      },
+      "oregon": {
+        "pair_credit": {
+          "credit": 0.6,
+          "ties_in_either_order": 4
+        },
+        "spearman": 0.3015741528993652
+      }
+    },
+    "well_written": {
+      "grok_reconstruction": {
+        "pair_credit": {
+          "credit": 0.6333333333333333,
+          "ties_in_either_order": 1
+        },
+        "spearman": 0.38905954795524134
+      },
+      "historical_sol": {
+        "pair_credit": {
+          "credit": 0.5888888888888889,
+          "ties_in_either_order": 1
+        },
+        "spearman": 0.32218993815043423
+      },
+      "later_hbq": {
+        "pair_credit": {
+          "credit": 0.45555555555555555,
+          "ties_in_either_order": 1
+        },
+        "spearman": -0.18845071854082002
+      },
+      "oregon": {
+        "pair_credit": {
+          "credit": 0.5666666666666667,
+          "ties_in_either_order": 5
+        },
+        "spearman": 0.22532581423568762
+      }
+    }
+  },
+  "four_way_pairs": 45,
+  "four_way_stories": 10,
+  "leave_one_out": {
+    "enjoyed": {
+      "grok_minus_sol_pair_credit": {
+        "maximum": 0.09090909090909083,
+        "minimum": -0.018181818181818188,
+        "negative": 1,
+        "positive": 11,
+        "zero": 0
+      },
+      "grok_minus_sol_rho": {
+        "maximum": 0.20045610093441024,
+        "minimum": -0.054545454545454564,
+        "negative": 1,
+        "positive": 11,
+        "zero": 0
+      }
+    },
+    "well_written": {
+      "grok_minus_sol_pair_credit": {
+        "maximum": 0.09090909090909083,
+        "minimum": -0.05454545454545445,
+        "negative": 1,
+        "positive": 11,
+        "zero": 0
+      },
+      "grok_minus_sol_rho": {
+        "maximum": 0.18223281903128208,
+        "minimum": -0.18223281903128208,
+        "negative": 1,
+        "positive": 11,
+        "zero": 0
+      }
+    }
+  },
+  "policy": "dryad_matched_development_public_projection_v1",
+  "source_aggregates_sha256": {
+    "matched": "970187b33e32f657ea866424af29a3ccdfbfe1f5615e4f138507a9efe7bad495",
+    "sensitivity": "a4d2b4c557c7c443daa85e8fe102be555d613bfb7ef3dff4908cb2751b2e2139"
+  },
+  "three_way": {
+    "enjoyed": {
+      "grok_reconstruction": {
+        "pair_credit": {
+          "credit": 0.7348484848484849,
+          "ties_in_either_order": 1
+        },
+        "spearman": 0.6409817185295867
+      },
+      "historical_sol": {
+        "pair_credit": {
+          "credit": 0.6742424242424242,
+          "ties_in_either_order": 1
+        },
+        "spearman": 0.49737379252022584
+      },
+      "oregon": {
+        "pair_credit": {
+          "credit": 0.6590909090909091,
+          "ties_in_either_order": 5
+        },
+        "spearman": 0.4637349731401366
+      }
+    },
+    "well_written": {
+      "grok_reconstruction": {
+        "pair_credit": {
+          "credit": 0.6742424242424242,
+          "ties_in_either_order": 1
+        },
+        "spearman": 0.507881689545301
+      },
+      "historical_sol": {
+        "pair_credit": {
+          "credit": 0.6439393939393939,
+          "ties_in_either_order": 1
+        },
+        "spearman": 0.45534220441992507
+      },
+      "oregon": {
+        "pair_credit": {
+          "credit": 0.6666666666666666,
+          "ties_in_either_order": 6
+        },
+        "spearman": 0.47966480046174437
+      }
+    }
+  },
+  "three_way_pairs": 66,
+  "three_way_stories": 12
+}
