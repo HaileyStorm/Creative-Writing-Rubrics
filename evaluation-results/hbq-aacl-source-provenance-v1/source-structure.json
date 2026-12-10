@@ -1,0 +1,35 @@
+{
+  "actual_deployed_survey_or_display_verified": false,
+  "human_csv_or_raw_export_read": false,
+  "literal_stories": 12,
+  "policy": "aacl_published_source_structure_v2",
+  "source_ids_match_published_topic_tone_join": true,
+  "source_sha256": {
+    "join": "5693a046cf3d56ce055b536f5bcd767a3c25d65d9a0a0e1b6ae1b9eac3100fa3",
+    "stories": "8eb6039a3d17016bcabcdb8c15cb839c41513ab18e32832d0c70ffcf67f579f9",
+    "survey": "70306b1832fe9e91dc62877ba79013670d90a005a424e24bc7643884c4b96b29"
+  },
+  "story_counts_per_topic": [
+    4,
+    4,
+    4
+  ],
+  "survey_answer_endpoints": [
+    "Strongly disagree",
+    "Strongly agree"
+  ],
+  "survey_answer_id_range": [
+    1,
+    7
+  ],
+  "survey_displays_piped_story_field": true,
+  "survey_embedded_story_values": 12,
+  "survey_explicit_recode_values": false,
+  "survey_initial_creativity_choice_id": 2,
+  "survey_source_exact_text_matches": 1,
+  "survey_source_whitespace_html_normalized_matches": 2,
+  "topic_count": 3,
+  "unique_story_ids": 12,
+  "unique_story_texts": 12,
+  "unique_topic_tone_pairs": 12
+}

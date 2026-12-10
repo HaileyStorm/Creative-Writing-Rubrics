@@ -1,0 +1,19 @@
+# AACL human-study source inventory
+
+The published source for [Sathya, Huang and Cheng's 2026 human-versus-model creativity study](https://aclanthology.org/2026.aacl-long.203/) contains twelve distinct literal story texts in its [study 1 story module](https://github.com/ku-nlp/creativity-evaluation-artifact/blob/120c47958bd4941e8d6abd6995dc858b53515788/study1_human/generation/stories.py). This corrects the earlier CWR lead that had located only a possible generation script. The literal source records have three topics and four tones per topic; each story ID agrees with the topic-and-tone key constructed by the authors' [published analysis](https://github.com/ku-nlp/creativity-evaluation-artifact/blob/120c47958bd4941e8d6abd6995dc858b53515788/study1_human/analysis/phase1a_human_vs_llm.py).
+
+The [survey definition](https://github.com/ku-nlp/creativity-evaluation-artifact/blob/120c47958bd4941e8d6abd6995dc858b53515788/study1_human/survey_instrument.qsf) displays a piped `STORY` field and contains twelve embedded topic, tone and story values. Each embedded topic/tone pair maps to one literal source record. Only one story value is byte-for-byte identical to its paired source text; two match after HTML unescaping and whitespace normalization. The other ten differ even under that normalization. These are source-file comparisons, not proof of what a deployed survey rendered or what any participant saw. The embedded survey texts are the more directly relevant inputs for a future study of this instrument, and their exact bytes should not be silently replaced with the separate source versions.
+
+The first-pass creativity item has answer IDs 1–7, with endpoint labels ranging from strongly disagree to strongly agree and no explicit `RecodeValues` in that question. This observation does not independently establish how the shared human CSV was produced or recoded. The published model rating script imports `shared_stories`, a path distinct from the provided `generation/stories.py`, so its historical executed bytes are also not established here.
+
+This is a source lead, not a completed CWR comparison or authenticated story-to-human-rating join. The authors describe 115 retained raters, each rating one of 12 AI-generated stories, approximately 9–10 ratings per story; the ratings concern creativity and related dimensions, not automatically overall writing quality. One-person-one-story assignment does not provide within-person story rankings. The study's abstract and aggregate findings have already been exposed during CWR development, including a published aggregate human/model correlation; this source must not be described as wholly untouched or as independent confirmation. No individual human rating or source story text is included in this report.
+
+## Reproduce the structural check
+
+Obtain the three source files from the fixed repository revision linked above: `study1_human/generation/stories.py`, `study1_human/analysis/phase1a_human_vs_llm.py`, and `study1_human/survey_instrument.qsf`. Then run:
+
+```text
+python inspect_sources.py --stories PATH_TO_STORIES_PY --join PATH_TO_ANALYSIS_PY --survey PATH_TO_SURVEY_QSF --output NEW_OUTPUT.json
+```
+
+The checker verifies all three SHA-256 hashes before inspecting source structure, writes a new aggregate file, and does not read the human CSV or call a model. `source-structure.json` is the retained result. The source [data license](https://github.com/ku-nlp/creativity-evaluation-artifact/blob/120c47958bd4941e8d6abd6995dc858b53515788/DATA_LICENSE.md) is CC BY 4.0; the repository's code license is separate. Future work must distinguish these static survey values from the deployed presentation, resolve the rating-export interpretation where possible, freeze any new evaluation before accessing individual references, and report these limitations.
