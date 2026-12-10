@@ -1,0 +1,16 @@
+{
+  "banks_with_potential_changes": 0,
+  "policy": "dryad_grok100_ladder_reachability_public_v1",
+  "positions": 2300,
+  "potential_changes_by_reason": {},
+  "saved_passes": 100,
+  "source_aggregate_sha256": "4f85142cecd0556563b9d733951568ef3a454eb614dc309e9fdc43ad649e59cb",
+  "threshold_patterns": {
+    "CANNOT_ASSESS/CANNOT_ASSESS/CANNOT_ASSESS/CANNOT_ASSESS": 9,
+    "NO/NO/NO/NO": 11,
+    "YES/NO/NO/NO": 78,
+    "YES/YES/NO/NO": 1,
+    "YES/YES/YES/YES": 1
+  },
+  "threshold_questions_per_pass": 4
+}

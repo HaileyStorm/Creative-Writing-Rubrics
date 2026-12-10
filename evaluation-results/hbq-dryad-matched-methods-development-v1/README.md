@@ -46,3 +46,24 @@ python -I -B project_ladder.py --input <dryad-sol-ladder-current-v1.json> --outp
 ```
 
 The projection reproduces an aggregate, not the original verdict banks, direct vector tally or historical execution.
+## Historical Grok-labeled state census
+
+A separate scan used the retained native-F census for 100 historical Grok-labeled pass banks, with 178 stored criterion states per bank. It found four threshold states per bank and no case where a higher threshold was YES after a lower NO or unavailable state. The frozen ladder projection therefore has no state to change in this census.
+
+| Ordered threshold states | Saved banks |
+| --- | ---: |
+| YES / NO / NO / NO | 78 |
+| NO / NO / NO / NO | 11 |
+| CANNOT_ASSESS / CANNOT_ASSESS / CANNOT_ASSESS / CANNOT_ASSESS | 9 |
+| YES / YES / NO / NO | 1 |
+| YES / YES / YES / YES | 1 |
+
+The nine unavailable banks remain unavailable; they are not new failures or votes. The scan binds saved state banks to the prior parity inventory and the threshold definitions to the historical rubric comparison. It is not a new scorer replay or provider authentication. The 100-pass census overlaps earlier Dryad analyses and must not be counted as an independent cohort. Its historical retained, adopted and uncertain dispositions remain unchanged.
+
+`reachability-summary.json` projects the anonymous census aggregate. With the retained aggregate, reproduce it using:
+
+```text
+python -I -B project_reachability.py --input <dryad-grok100-ladder-reachability-v1.json> --output <new-reachability-summary.json>
+```
+
+This projection is not a raw-verdict or native-execution replay.
