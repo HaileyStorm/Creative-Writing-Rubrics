@@ -49,3 +49,19 @@ The [primary aggregate](public-primary-v1.json) records exact fractions and deno
 The existing [portable primary calculator](../psychdepth-primary-portable-v1/README.md) defines the arithmetic for caller-supplied panel inputs. A local CLI run against the retained admitted panel reproduced the primary difference and completion bounds, and a separately written check reproduced the 600/790 count and primary bounds. `derive_public_primary.py` projects the retained aggregate to the public primary JSON; with the private study tree available, set `CWR_PRIVATE_STUDY` to that directory and run it from a new empty output directory. The retained per-story inputs and receipts are not included, so the public aggregate and code alone do not independently reproduce or authenticate the original observations. With the same environment variable set, `holistic_threshold_patterns_v1.py` reproduces the CWR threshold-pattern aggregate in a new empty directory; it reads saved verdicts and final checkpoint bindings, not human ratings. The PDS dimension aggregate is retained as an observed summary rather than a complete independently reproducible public dataset.
 
 The results describe this selected panel, not an expert confirmation or general-population estimate. Shared premises, readers and stories, exposure, missing predictions, differing evaluator constructs, and potentially different effective contexts limit interpretation. The planned ladder-policy secondary was not compatibility-bound before reference opening and is unavailable. No candidate or canonical baseline is promoted by this report.
+
+## Post-hoc holistic-domain sensitivity
+
+A separate retrospective analysis applied the same hypothetical weight change used in the [Dryad development analysis](../hbq-dryad-matched-methods-development-v1/README.md#post-hoc-holistic-domain-weight-sensitivity): set the eight-point holistic domain to zero and proportionally rescale the other domain weights to 100. Verdicts and penalty caps remain fixed, and all questions remain present. This is a whole-domain redistribution, not a change in judge responses.
+
+On 51 completed current-runtime cases across ten premises, both versions stayed scored. Among 110 within-premise pairs, no strict ordering reversed and no tie was created or resolved. Equal-premise directional credit across 550 pair-reader slots was **0.545667 for both versions**. Pooled Spearman with the five-reader mean composite changed from 0.080985 to 0.085467; that pooled measure includes cross-premise comparisons, whereas the unchanged pair-credit measure uses only within-premise comparisons.
+
+These are previously analyzed development cases and reader ratings, selected from the planned 61. The weight change followed observed threshold compression and the Dryad result; readers, stories and premises recur. This is not independent confirmation, evidence of a better rubric, a causal result, a human ceiling or a reason to promote the alternative. The analysis checked saved checkpoint bindings and replayed scores on the current source; it does not authenticate historical provider identity or establish remote settlement.
+
+`holistic-sensitivity-summary.json` contains anonymous aggregate results. With the retained aggregate, reproduce the projection using:
+
+```text
+python -I -B project_holistic_sensitivity.py --input <holistic-zero-reader-v1.json> --output <new-summary.json>
+```
+
+This projects a retained aggregate; it does not reproduce the original verdicts, reader inputs or provider execution.

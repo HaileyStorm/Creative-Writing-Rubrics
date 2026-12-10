@@ -1,0 +1,25 @@
+{
+  "cases": 51,
+  "equal_premise_credit": {
+    "difference": 0.0,
+    "original": 0.5456666666666666,
+    "without_holistic": 0.5456666666666666
+  },
+  "pairs": {
+    "pairs": 110,
+    "reader_slots": 550,
+    "strict_reversals": 0,
+    "ties_created": 0,
+    "ties_resolved": 0
+  },
+  "policy": "psychdepth_holistic_zero_public_projection_v1",
+  "pooled_spearman_reader_mean": {
+    "original": 0.08098504630636964,
+    "without_holistic": 0.08546661119420117
+  },
+  "premises": 10,
+  "source_aggregate_sha256": "34d2ae5563101090ab02edf5453d2bd42a7a0e505601f388e6810cac69a80dc9",
+  "status_transitions": {
+    "SCORED->SCORED": 51
+  }
+}
