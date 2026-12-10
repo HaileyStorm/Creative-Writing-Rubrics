@@ -21,13 +21,15 @@ CWR's scale is 0–100. The comparator's scale is 1–7; its top-10% rate uses t
 
 A post-hoc resampling of poems and participant files yielded a comparator-minus-CWR Spearman-difference percentile range of **−0.250 to +1.379**, conditional on the 2,590 of 3,000 replicates in which both correlations were defined. At least one correlation was undefined in the other 410. This is a sensitivity description on selected, previously exposed material; it is not a prospective confirmation, a guarantee of coverage, or a reliable population confidence interval.
 
+In a separate leave-one-poem-out sensitivity, the comparator-minus-CWR Spearman difference remained positive in all 11 deletions, ranging from **+0.284 to +0.824**. CWR's own correlation ranged from −0.406 to +0.058, so its sign changed. This addresses single-poem influence only; the crossed resampling above includes negative differences and undefined replicates. Neither analysis is a population confidence interval or independent confirmation.
+
 A separate post-hoc casefolded type/token-ratio control had Spearman +0.270 against the reader mean, and word count had −0.034. Type/token ratio depends on length, and neither control was prospectively selected. These observations do not show a causal mechanism or validate any method.
 
 The results depend on a small, selected and exposed sample, shared readers, missingness, differently constructed evaluators and local receipt interpretation. They support further matched studies rather than a rubric promotion. No reader, poem or model-output row is published here. The comparison of four holistic thresholds with a separate fiction cohort is [reported separately](../hbq-crossform-thresholds-v1/README.md).
 
 ## Reproduction
 
-`summarize.py` verifies the hashes of four retained aggregate reports and projects the values used here. Those aggregates and the underlying predictions and human ratings remain local, so the public files alone cannot independently reproduce the analysis or establish its provenance. Given the local files, run:
+`summarize.py` verifies the hashes of four retained aggregate reports and projects the values used here. An optional `--leave-one-out <leave-one-poem-out-v1.json>` includes the additional sensitivity. Those aggregates and the underlying predictions and human ratings remain local, so the public files alone cannot independently reproduce the analysis or establish its provenance. Given the local files, run:
 
 ```text
 python summarize.py --analysis analysis-02-blocks.json --resampling crossed-resampling-v2.json --pairs pairwise-reader-agreement-v1.json --controls lexical-controls-v1.json

@@ -16,6 +16,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in PINS:
         parser.add_argument('--' + name, required=True)
+    parser.add_argument('--leave-one-out')
     args = parser.parse_args()
     data = {}
     for name, expected in PINS.items():
@@ -33,6 +34,14 @@ def main():
               'resampling': {k: r[k] for k in ('attempted', 'defined', 'undefined', 'percentile_2_5_97_5')},
               'controls': {k: {'spearman_to_reader_mean': c['arms'][k]['spearman_to_reader_mean']}
                            for k in ('casefolded_type_token_ratio', 'word_count')}}
+    if args.leave_one_out:
+        raw = Path(args.leave_one_out).read_bytes()
+        if hashlib.sha256(raw).hexdigest() != 'bb374b971f1d36013f6606485bb7448739de61a9bd4155b29fe25d63632afbc1':
+            raise ValueError('leave-one-out source hash differs')
+        data = json.loads(raw)
+        if data['cohort'] != 11 or data['defined'] != 11:
+            raise ValueError('leave-one-out cohort differs')
+        output['leave_one_poem_out'] = {key: data[key] for key in ('defined', 'undefined', 'cwr_rho_range', 'comparator_rho_range', 'comparator_minus_cwr_range', 'difference_positive', 'difference_zero', 'difference_negative')}
     print(json.dumps(output, sort_keys=True, indent=2, allow_nan=False))
 
 
