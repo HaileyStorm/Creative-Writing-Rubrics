@@ -1,6 +1,6 @@
 """Opt-in bank-based completion diagnostics; historical semantics unchanged.
 
-Always recompute the historical report and finite completion envelope from raw
+Always recompute the historical report and a completion envelope from raw
 verdict banks. Caller-supplied reports or numeric intervals are not accepted.
 This is fixed-verdict scorer sensitivity, not evidence admission for synthetic
 replacements, confidence, human alignment, promotion or execution authority.
@@ -13,10 +13,11 @@ from typing import Any, Mapping, Sequence
 
 from jsonschema import Draft202012Validator
 
-from . import core, decision_readiness, scoring_completion_envelope
+from . import core, decision_readiness, scoring_completion_envelope, scoring_grouped_completion
 from .paths import schema_dir
 
 POLICY = "finite_completion_decision_readiness_v1"
+GROUPED_POLICY = "grouped_completion_decision_readiness_v1"
 MAX_CASES = scoring_completion_envelope.MAX_CASES
 
 
@@ -25,16 +26,24 @@ def _threshold(value: float | None) -> None:
         raise ValueError("threshold must be a finite number from 0 through 100")
 
 
-def _compute(modules, bundle, verdicts, *, artifact_id, task_contract, admission_policy, max_cases):
+def _compute(modules, bundle, verdicts, *, artifact_id, task_contract, admission_policy, max_cases, completion_method):
     if task_contract is not None and admission_policy in ("strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5"):
         schema = json.loads((schema_dir() / core.task_contract_schema_name(task_contract)).read_bytes())
         error = next(Draft202012Validator(schema).iter_errors(task_contract), None)
         if error is not None:
             location = ".".join(map(str, error.absolute_path)) or "contract"
             raise core.HBQError(f"Task contract violates its strict schema at {location}: {error.message}")
-    envelope = scoring_completion_envelope.completion_envelope(
-        modules, bundle, verdicts, artifact_id=artifact_id, task_contract=task_contract,
-        admission_policy=admission_policy, max_cases=max_cases)
+    if completion_method == "finite":
+        envelope = scoring_completion_envelope.completion_envelope(
+            modules, bundle, verdicts, artifact_id=artifact_id, task_contract=task_contract,
+            admission_policy=admission_policy, max_cases=max_cases)
+    elif completion_method == "grouped":
+        if max_cases != MAX_CASES:
+            raise ValueError("max_cases applies only to finite completion")
+        envelope = scoring_grouped_completion.grouped_completion_envelope(
+            modules, bundle, verdicts, artifact_id, task_contract, admission_policy=admission_policy)
+    else:
+        raise ValueError("unknown completion method")
     historical = core.score_bundle(modules, bundle, verdicts, artifact_id=artifact_id,
                                           task_contract=task_contract)
     reason = None
@@ -42,11 +51,12 @@ def _compute(modules, bundle, verdicts, *, artifact_id, task_contract, admission
         reason = "historical_hard_gate_invalid_or_unresolved"
     elif historical["status"] != "SCORED":
         reason = "historical_status_not_scored"
-    elif envelope["status"] != "ENUMERATED_FIXED_VERDICT_COMPLETIONS":
+    elif completion_method == "finite" and envelope["status"] != "ENUMERATED_FIXED_VERDICT_COMPLETIONS":
         reason = envelope["status"]
-    elif envelope.get("non_scored_completions") != 0:
+    elif completion_method == "finite" and envelope.get("non_scored_completions") != 0:
         reason = "non_scored_completion"
-    bounds = envelope["numeric_completion_bounds"]
+    bounds = (envelope["numeric_completion_bounds"] if completion_method == "finite"
+              else {"lower": envelope["lower"], "upper": envelope["upper"]})
     if reason is None and (type(bounds) is not dict or set(bounds) != {"lower", "upper"}
                           or any(type(bounds[k]) not in (int, float) or not math.isfinite(bounds[k])
                                  or not 0 <= bounds[k] <= 100 for k in ("lower", "upper"))
@@ -60,24 +70,28 @@ def readiness(
     artifact_id: str, threshold: float | None = None,
     task_contract: Mapping[str, Any] | None = None,
     admission_policy: str = "strict_import_v1", max_cases: int = MAX_CASES,
+    completion_method: str = "finite",
 ) -> dict[str, Any]:
     """Recompute an inclusive threshold relation from original verdict records.
 
-    The existing exact enumerator strictly admits the bank and permits at most
+    By default, the existing exact enumerator strictly admits the bank and permits at most
     MAX_CASES (19683) finite replacements per bank; callers may lower this cap.
     Unsupported inputs raise rather than emit a usable relation. Historical
     invalid/unresolved gates, non-SCORED reports, exceeded caps, and non-SCORED
-    completions withhold numeric decision bounds. No report or interval input is
-    accepted. Returned historical report/readiness retain their old semantics.
+    completions withhold numeric decision bounds. The opt-in ``grouped`` method
+    requires its fixed-domain and gate guards and strict v2 or newer admission;
+    it uses its own work limits and raises when unsupported. ``max_cases`` only
+    controls the finite method. No report or interval input is accepted.
+    Returned historical report/readiness retain their old semantics.
     """
     _threshold(threshold)
     report, envelope, bounds, reason = _compute(
         modules, bundle, verdicts, artifact_id=artifact_id, task_contract=task_contract,
-        admission_policy=admission_policy, max_cases=max_cases)
+        admission_policy=admission_policy, max_cases=max_cases, completion_method=completion_method)
     relation = None if threshold is None else (
         "UNAVAILABLE" if reason else "ROBUSTLY_MEETS" if bounds["lower"] >= threshold
         else "ROBUSTLY_BELOW" if bounds["upper"] < threshold else "UNRESOLVED")
-    return {"policy": POLICY, "historical_report": report,
+    return {"policy": POLICY if completion_method == "finite" else GROUPED_POLICY, "historical_report": report,
             "historical_readiness": decision_readiness.decision_readiness(report, threshold=threshold),
             "completion_envelope": envelope,
             "completion_readiness": {"status": "UNAVAILABLE" if reason else "AVAILABLE",
@@ -92,17 +106,20 @@ def comparison(
     left_artifact_id: str, right_artifact_id: str,
     task_contract: Mapping[str, Any] | None = None,
     admission_policy: str = "strict_import_v1", max_cases: int = MAX_CASES,
+    completion_method: str = "finite",
 ) -> dict[str, Any]:
     """Strictly separate recomputed ranges under shared supplied scorer inputs.
 
     Keep historical report-visible compatibility requirements. Dynamic task
     contexts are withheld because historical comparison needs a further context
     attestation; this API does not accept that attestation as proof.
-    The cap applies separately to each bank (at most 2 * MAX_CASES combined).
+    The finite cap applies separately to each bank (at most 2 * MAX_CASES combined).
+    The optional grouped method uses its own per-bank limits and guards.
     Independent bank completions cover a Cartesian product, not shared latent
     evidence or a model/human preference claim. Touching endpoints do not rank.
     """
-    args = dict(task_contract=task_contract, admission_policy=admission_policy, max_cases=max_cases)
+    args = dict(task_contract=task_contract, admission_policy=admission_policy, max_cases=max_cases,
+                completion_method=completion_method)
     left = readiness(modules, bundle, left_verdicts, artifact_id=left_artifact_id, **args)
     right = readiness(modules, bundle, right_verdicts, artifact_id=right_artifact_id, **args)
     legacy = decision_readiness.interval_comparison(left["historical_report"], right["historical_report"])
@@ -116,7 +133,7 @@ def comparison(
         relation, reason = "LEFT_ABOVE", "strictly_separated_completion_ranges"
     elif b["bounds"]["lower"] > a["bounds"]["upper"]:
         relation, reason = "RIGHT_ABOVE", "strictly_separated_completion_ranges"
-    return {"policy": POLICY, "left": left, "right": right, "historical_comparison": legacy,
+    return {"policy": POLICY if completion_method == "finite" else GROUPED_POLICY, "left": left, "right": right, "historical_comparison": legacy,
             "completion_comparison": {"relation": relation, "reason": reason,
                                       "full_context_provenance_established": False}}
 
@@ -138,12 +155,15 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--task-contract", type=Path)
     parser.add_argument("--admission-policy", choices=("strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5"), default="strict_import_v5")
     parser.add_argument("--input-policy", choices=("historical_v1", STRICT_INPUT_POLICY), default=STRICT_INPUT_POLICY)
-    parser.add_argument("--max-cases", type=int, default=MAX_CASES)
+    parser.add_argument("--max-cases", type=int)
+    parser.add_argument("--completion-method", choices=("finite", "grouped"), default="finite")
     args = parser.parse_args(argv)
     if bool(args.compare) != bool(args.compare_artifact_id):
         parser.error("--compare and --compare-artifact-id must be supplied together")
     if args.compare and args.threshold is not None:
         parser.error("--threshold applies to one bank; omit it when comparing")
+    if args.completion_method == "grouped" and args.max_cases is not None:
+        parser.error("--max-cases applies only to finite completion")
 
     def read_input(path):
         if args.input_policy == "historical_v1":
@@ -156,7 +176,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     contract, contract_hash = read_input(args.task_contract) if args.task_contract else (None, None)
     modules = core.load_modules(registry_path())
     bundle = core.resolve_bundle(core.load_bundles(bundles_path()), args.bundle)
-    options = dict(task_contract=contract, admission_policy=args.admission_policy, max_cases=args.max_cases)
+    options = dict(task_contract=contract, admission_policy=args.admission_policy,
+                   max_cases=MAX_CASES if args.max_cases is None else args.max_cases,
+                   completion_method=args.completion_method)
     other_hash = None
     if args.compare:
         other, other_hash = read_input(args.compare)

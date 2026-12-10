@@ -312,6 +312,19 @@ parsing policy are included in the output. `--max-cases` limits enumeration;
 exceeding it withholds completion bounds. These results retain the fixed-verdict,
 context and evidence limitations below; they do not change historical scores.
 
+For banks supported by the guarded grouped API, add
+`--completion-method grouped` to use grouped extrema in the same command,
+including comparisons. This emits `grouped_completion_decision_readiness_v1`
+and the grouped envelope's own work accounting; it does not change the finite
+default or silently fall back to a different method. Grouped completion requires
+strict v2 or newer admission, fixed valid gates, an assessed question in each
+scored domain and no ladder spanning domains; unsupported banks raise an error.
+Its own work limits apply, and `--max-cases` is rejected because it controls
+only finite enumeration. In Python, supply `completion_method="grouped"` and
+an explicit `admission_policy="strict_import_v3"` (or later); the API's legacy
+default remains v1. Both methods operate on mechanical substitutions, not new
+judgments or statistical confidence intervals.
+
 Given `modules`, `bundle` and an original bank `left_verdicts` whose artifact ID
 is `left`, inspect an inclusive threshold (`score >= 40`):
 
