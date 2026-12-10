@@ -223,6 +223,22 @@ endpoints can also conceal a narrower unrounded interval. Treat results near
 a rounding boundary as display-precision decisions, not proof of an unrounded
 threshold or separation. The rounded bounds do not retain the lost precision.
 
+For an opt-in conservative view, add `--rounding-aware` to the readiness
+command. It returns `rounding_aware_readiness` alongside the unchanged default
+result; with `--compare` it also returns `rounding_aware_comparison`. The API
+functions are `rounding_aware_readiness` and `rounding_aware_comparison`. They
+expand each reported endpoint by half of the four-decimal rounding unit, with
+outward floating-point rounding. The conservative enclosure may extend slightly
+outside the nominal score range.
+They assume the final bounds were produced by the CWR scorer's four-decimal
+rounding and reject bounds with more than four decimal places. The caller must
+establish that provenance; this option cannot authenticate a report or recover
+lost precision. A threshold near the enclosure is `UNRESOLVED`; a comparison
+whose enclosures overlap or touch is `INCONCLUSIVE`. The comparison retains
+all existing compatibility and eligibility checks. Existing results and
+policies are unchanged, and other historical limitations, including ladder
+interaction, still apply.
+
 For a historical report affected by the ladder limitation above, a separated
 bound or threshold result is not a guaranteed conclusion about every possible
 resolution of the unassessed verdicts.

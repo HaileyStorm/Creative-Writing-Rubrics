@@ -256,12 +256,67 @@ def interval_comparison(
     return result
 
 
+
+def _rounding_interval(report: Mapping[str, Any]) -> dict[str, float] | None:
+    """Conservatively reverse four-place score rounding, assuming scorer provenance."""
+    bounds = report["final_score"]
+    lower, upper = bounds["lower"], bounds["upper"]
+    if lower is None:
+        return None
+    for value in (lower, upper):
+        if round(value, 4) != value:
+            raise HBQError("rounding-aware mode requires four-decimal scorer bounds")
+    # One outward ULP protects the enclosure from floating-point subtraction.
+    low = math.nextafter(float(lower) - 0.00005, -math.inf)
+    high = math.nextafter(float(upper) + 0.00005, math.inf)
+    return {"lower": low, "upper": high}
+
+
+def rounding_aware_readiness(report: Mapping[str, Any], *, threshold: float | None = None) -> dict[str, Any]:
+    """Opt-in enclosure, conditional on final bounds being rounded by the CWR scorer.
+
+    This cannot verify the report's producer, recover lost precision or resolve
+    other uncertainty in a scoring interval.
+    """
+    saved = decision_readiness(report, threshold=threshold)
+    interval = _rounding_interval(report)
+    relation = None
+    if threshold is not None:
+        value = _number(threshold, "threshold", high=100)
+        relation = ("UNAVAILABLE" if interval is None else
+                    "ROBUSTLY_MEETS" if interval["lower"] >= value else
+                    "ROBUSTLY_BELOW" if interval["upper"] < value else "UNRESOLVED")
+    return {"policy": "four_decimal_rounding_enclosure_v1",
+            "assumption": "final_bounds_rounded_to_four_decimals_by_cwr_scorer",
+            "unrounded_interval_enclosure": interval,
+            "threshold_relation": relation,
+            "reported_readiness": saved}
+
+
+def rounding_aware_comparison(left: Mapping[str, Any], right: Mapping[str, Any], *,
+                              comparison_context_sha256: str | None = None) -> dict[str, Any]:
+    """Conservatively compare reported bounds, preserving all historical gates."""
+    saved = interval_comparison(left, right, comparison_context_sha256=comparison_context_sha256)
+    a, b = _rounding_interval(left), _rounding_interval(right)
+    relation, reason = saved["relation"], saved["reason"]
+    if relation in {"LEFT_ABOVE", "RIGHT_ABOVE"}:
+        separated = (a["lower"] > b["upper"] if relation == "LEFT_ABOVE"
+                     else b["lower"] > a["upper"])
+        if not separated:
+            relation, reason = "INCONCLUSIVE", "rounding_enclosures_overlap_or_touch"
+    return {"policy": "four_decimal_rounding_comparison_v1",
+            "assumption": "final_bounds_rounded_to_four_decimals_by_cwr_scorer",
+            "left_unrounded_interval_enclosure": a, "right_unrounded_interval_enclosure": b,
+            "relation": relation, "reason": reason, "reported_comparison": saved}
+
+
 def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("report", type=Path)
     parser.add_argument("--compare", type=Path)
     parser.add_argument("--explain", action="store_true", help="Describe differing report-visible fields with --compare")
     parser.add_argument("--threshold", type=float)
+    parser.add_argument("--rounding-aware", action="store_true", help="Add conservative four-decimal rounding enclosures")
     parser.add_argument("--comparison-context-sha256", help="Caller attests both reports share this frozen context")
     args = parser.parse_args(argv)
     try:
@@ -271,6 +326,8 @@ def main(argv: Sequence[str] | None = None) -> int:
             "report_sha256": hashlib.sha256(report_bytes).hexdigest(),
             "readiness": decision_readiness(report, threshold=args.threshold),
         }
+        if args.rounding_aware:
+            output["rounding_aware_readiness"] = rounding_aware_readiness(report, threshold=args.threshold)
         if args.compare:
             other_bytes = args.compare.read_bytes()
             other = json.loads(other_bytes)
@@ -279,6 +336,10 @@ def main(argv: Sequence[str] | None = None) -> int:
             output["comparison"] = interval_comparison(
                 report, other, comparison_context_sha256=args.comparison_context_sha256,
             )
+            if args.rounding_aware:
+                output["rounding_aware_comparison"] = rounding_aware_comparison(
+                    report, other, comparison_context_sha256=args.comparison_context_sha256,
+                )
             if args.explain:
                 output["comparison_visible_differences"] = comparison_visible_differences(report, other)
         elif args.explain:
