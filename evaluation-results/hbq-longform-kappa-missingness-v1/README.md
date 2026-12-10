@@ -13,6 +13,10 @@ bound for completions consistent with those one-sided observations, not an
 assertion that its endpoints are actually attainable. It does not replace the
 observed statistic or assign labels to missing cases.
 
+A [later analysis](../hbq-longform-one-sided-kappa-v1/README.md) uses the
+retained one-sided states and obtains the narrower completion range
+0.5628–0.8359. The original relaxed range remains valid as an outer bound.
+
 The earlier and later passes used different historical runtime and transport
 arrangements. Leaves share packets and one work. The result is not controlled
 repeatability, human alignment, a confidence interval, a whole-work score or
