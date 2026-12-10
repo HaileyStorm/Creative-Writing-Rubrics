@@ -718,6 +718,20 @@ Category summary:
 - **Holistic artistic success — 4 points:** Holistic artistic success
 - Penalties: Purple prose penalty ≤ 4, Repetition penalty ≤ 6, Unflagged incomplete artifact penalty ≤ 8
 
+### `poetry.rondeau.fifteen_line` — Fifteen-line rondeau
+General poetry craft plus the fifteen-line, short-refrain rondeau convention.
+Profile: 15 lines in 5/4/6 stanzas, with a shortened opening refrain ending the last two stanzas.
+
+Category summary:
+- **Task and scope — 8 points:** Task and brief fidelity, Length and scope fit
+- **General poetic craft — 38 points:** General poetry
+- **Form-specific craft — 26 points:** Rondeau
+- **Freshness and idiosyncrasy — 12 points:** Freshness and non-genericness
+- **Emotional and intellectual effect — 8 points:** Emotional and intellectual effect
+- **Presentation — 4 points:** Mechanics and presentation
+- **Holistic artistic success — 4 points:** Holistic artistic success
+- Penalties: Purple prose penalty ≤ 4, Repetition penalty ≤ 6, Unflagged incomplete artifact penalty ≤ 8
+
 ### `poetry.sestina` — Sestina
 General poetry craft plus the sestina form rubric.
 Profile: traditional sestina; first-stanza end-words 1–6 recur in the order 123456, 615243, 364125, 532614, 451362, 246531. Envoi placements may vary.
