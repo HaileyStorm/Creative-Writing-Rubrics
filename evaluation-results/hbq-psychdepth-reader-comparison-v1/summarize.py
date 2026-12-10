@@ -9,6 +9,9 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in PINS:p.add_argument('--'+name,required=True)
     p.add_argument('--direction')
+    p.add_argument('--evidence-census')
+    p.add_argument('--quote-sensitivity')
+    p.add_argument('--quote-order')
     args=p.parse_args();data={}
     for name,expected in PINS.items():
         raw=Path(getattr(args,name)).read_bytes()
@@ -31,5 +34,24 @@ def main():
         x=json.loads(raw)
         if x['stories']!=51 or x['within_premise_pairs']!=110:raise ValueError('Unexpected direction cohort')
         out['prediction_direction']={k:x[k] for k in ('length_pds_spearman','buckets','credit')}
+    paths=(args.evidence_census,args.quote_sensitivity,args.quote_order)
+    if any(paths):
+        if not all(paths):raise ValueError('Supply all three normalization records')
+        pins=('8fa3c0ce5bebfa0ff7624fbcc34b41a014c643eb779aa97a88d86ae75d1b9f69',
+              'eb5bfb494f21b20c5b62dd0651ae95371ce8c8a893d0c37c8045ffb0d3019384',
+              '9b44b798201c866b07f3154ac9b4cdf92e906c22fd47e892465d329cf97f52b0')
+        records=[]
+        for path,expected in zip(paths,pins):
+            raw=Path(path).read_bytes()
+            if hashlib.sha256(raw).hexdigest()!=expected:raise ValueError('Normalization record hash differs')
+            records.append(json.loads(raw))
+        census,sensitivity,order=records
+        if (census['counts']['cases']!=51 or sensitivity['planned_cases']!=51
+                or order['cases']!=51 or order['source_pins']['prior_sensitivity_sha256']!=pins[1]):
+            raise ValueError('Unexpected normalization cohort or binding')
+        out['normalization_sensitivity']={
+            'cases':51,'quote_to_summary_repairs':census['counts']['quote_to_summary_repairs'],
+            'affected_cases':sensitivity['affected_cases'],'directions':sensitivity['directions'],
+            'all_pairs':order['all_pairs'],'same_premise_pairs':order['same_premise_pairs']}
     print(json.dumps(out,sort_keys=True,indent=2,allow_nan=False))
 if __name__=='__main__':main()
