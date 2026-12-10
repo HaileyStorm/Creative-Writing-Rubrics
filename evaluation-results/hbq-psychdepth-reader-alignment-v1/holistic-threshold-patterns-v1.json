@@ -1,0 +1,16 @@
+{
+  "cases": 51,
+  "limitations": "Selected previously completed development cases with shared sources and readers. These are saved model verdict patterns, not evidence of literary correctness, original provider authenticity, independent trials, human agreement or general performance. No input or original result was changed.",
+  "manifest_sha256": "8e0bb85e7cdf1d5872ecfdbd83153ab4a037e18956ec8c592d87b3a993988cc3",
+  "patterns": {
+    "NO/NO/NO/NO": 2,
+    "YES/NO/NO/NO": 49
+  },
+  "policy": "psychdepth_holistic_threshold_patterns_v1",
+  "question_ids_in_order": [
+    "core.holistic_artistic_success.threshold_1_functional",
+    "core.holistic_artistic_success.threshold_2_effective",
+    "core.holistic_artistic_success.threshold_3_keepworthy",
+    "core.holistic_artistic_success.threshold_4_exceptional"
+  ]
+}

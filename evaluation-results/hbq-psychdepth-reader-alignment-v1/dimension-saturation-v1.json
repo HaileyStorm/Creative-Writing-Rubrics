@@ -1,0 +1,140 @@
+{
+  "cwr_0_to_100": {
+    "at_or_above_95": 0,
+    "at_or_below_5": 0
+  },
+  "human_ratings_per_dimension": 265,
+  "limitations": "Post-hoc selected complete-case descriptive analysis, not the frozen primary; five shared readers and repeated premises/pairs are dependent. PDS is a single-model adaptation and its labels do not establish identical construct interpretation. Endpoint frequencies do not prove rater bias, measurement validity, superiority or prospective confirmation. Previously opened references only; no provider or new ratings.",
+  "matched_stories": 53,
+  "pds_and_readers_1_to_5": {
+    "authenticity": {
+      "mean_reader_ceiling_cases": 0,
+      "mean_reader_floor_cases": 0,
+      "model_ceiling_count": 0,
+      "model_distribution": {
+        "1": 1,
+        "2": 49,
+        "3": 3,
+        "4": 0,
+        "5": 0
+      },
+      "model_floor_count": 1,
+      "model_ties_among_120_same_premise_pairs": 100,
+      "pooled_model_to_reader_mean_spearman": 0.2947510574298037,
+      "reader_ceiling_count": 35,
+      "reader_distribution": {
+        "1": 38,
+        "2": 58,
+        "3": 48,
+        "4": 86,
+        "5": 35
+      },
+      "reader_floor_count": 38,
+      "reader_mean_ties_among_120_same_premise_pairs": 10
+    },
+    "emotion_provoking": {
+      "mean_reader_ceiling_cases": 0,
+      "mean_reader_floor_cases": 0,
+      "model_ceiling_count": 0,
+      "model_distribution": {
+        "1": 9,
+        "2": 44,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "model_floor_count": 9,
+      "model_ties_among_120_same_premise_pairs": 90,
+      "pooled_model_to_reader_mean_spearman": 0.20482950767666766,
+      "reader_ceiling_count": 23,
+      "reader_distribution": {
+        "1": 59,
+        "2": 61,
+        "3": 51,
+        "4": 71,
+        "5": 23
+      },
+      "reader_floor_count": 59,
+      "reader_mean_ties_among_120_same_premise_pairs": 11
+    },
+    "empathy": {
+      "mean_reader_ceiling_cases": 0,
+      "mean_reader_floor_cases": 0,
+      "model_ceiling_count": 0,
+      "model_distribution": {
+        "1": 4,
+        "2": 43,
+        "3": 6,
+        "4": 0,
+        "5": 0
+      },
+      "model_floor_count": 4,
+      "model_ties_among_120_same_premise_pairs": 86,
+      "pooled_model_to_reader_mean_spearman": 0.48162469409171527,
+      "reader_ceiling_count": 23,
+      "reader_distribution": {
+        "1": 47,
+        "2": 60,
+        "3": 59,
+        "4": 76,
+        "5": 23
+      },
+      "reader_floor_count": 47,
+      "reader_mean_ties_among_120_same_premise_pairs": 8
+    },
+    "engagement": {
+      "mean_reader_ceiling_cases": 0,
+      "mean_reader_floor_cases": 0,
+      "model_ceiling_count": 0,
+      "model_distribution": {
+        "1": 1,
+        "2": 52,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "model_floor_count": 1,
+      "model_ties_among_120_same_premise_pairs": 114,
+      "pooled_model_to_reader_mean_spearman": 0.10009212778044446,
+      "reader_ceiling_count": 39,
+      "reader_distribution": {
+        "1": 50,
+        "2": 58,
+        "3": 43,
+        "4": 75,
+        "5": 39
+      },
+      "reader_floor_count": 50,
+      "reader_mean_ties_among_120_same_premise_pairs": 4
+    },
+    "narrative_complexity": {
+      "mean_reader_ceiling_cases": 1,
+      "mean_reader_floor_cases": 0,
+      "model_ceiling_count": 0,
+      "model_distribution": {
+        "1": 38,
+        "2": 15,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "model_floor_count": 38,
+      "model_ties_among_120_same_premise_pairs": 62,
+      "pooled_model_to_reader_mean_spearman": 0.4398873309088096,
+      "reader_ceiling_count": 28,
+      "reader_distribution": {
+        "1": 58,
+        "2": 56,
+        "3": 60,
+        "4": 63,
+        "5": 28
+      },
+      "reader_floor_count": 58,
+      "reader_mean_ties_among_120_same_premise_pairs": 9
+    }
+  },
+  "planned_stories": 61,
+  "policy": "psychdepth_dimension_saturation_v1",
+  "readers_per_story": 5,
+  "same_premise_pairs": 120
+}
