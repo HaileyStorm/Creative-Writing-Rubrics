@@ -1,0 +1,176 @@
+{
+  "cases": 100,
+  "definition": "Known-word proxy is 1 minus the table unknown-word value, so higher indicates fewer unknown words; source-centered Pearson subtracts each source group mean from both variables. Within-source pair credit excludes human ties and gives model ties half credit.",
+  "limits": [
+    "Post-hoc descriptive analysis of exposed published data, not independent confirmation or CWR evaluation.",
+    "One expert supplied overall impression; poems and scores may share generators, prompts and author context.",
+    "Undefined correlations remain null. Source grouping is observational, not a causal control.",
+    "Source table, not historical annotator presentation or individual scorer provenance, is verified."
+  ],
+  "methods": [
+    "ChatGPT-Semantics",
+    "Known-word proxy (1 - Rules-Unknown-words)"
+  ],
+  "policy": "edupo_source_group_descriptive_v2",
+  "pooled_pearson": {
+    "ChatGPT-Semantics": 0.5861077560767334,
+    "Known-word proxy (1 - Rules-Unknown-words)": 0.5436322230421731
+  },
+  "pooled_within_source_pair_credit": {
+    "ChatGPT-Semantics": {
+      "agree": 281,
+      "half_tie_credit": 0.6259150805270863,
+      "model_ties": 293,
+      "reference_ties": 267,
+      "reverse": 109,
+      "strict_reference_pairs": 683
+    },
+    "Known-word proxy (1 - Rules-Unknown-words)": {
+      "agree": 347,
+      "half_tie_credit": 0.5915080527086384,
+      "model_ties": 114,
+      "reference_ties": 267,
+      "reverse": 222,
+      "strict_reference_pairs": 683
+    }
+  },
+  "reference": "Human-Overall-Imp",
+  "source_blob_git_sha1": "a196f9124590f9dbf144ed86746045b80713b22a",
+  "source_centered_pearson": {
+    "ChatGPT-Semantics": 0.3358695072665096,
+    "Known-word proxy (1 - Rules-Unknown-words)": 0.19113047226974636
+  },
+  "source_groups": {
+    "ccv": 20,
+    "chatgpt": 20,
+    "tm16_40000": 20,
+    "tm16_7500": 20,
+    "tm4": 20
+  },
+  "within_source": {
+    "ChatGPT-Semantics": {
+      "ccv": {
+        "n": 20,
+        "pair_credit": {
+          "agree": 13,
+          "half_tie_credit": 0.4330357142857143,
+          "model_ties": 71,
+          "reference_ties": 78,
+          "reverse": 28,
+          "strict_reference_pairs": 112
+        },
+        "pearson": -0.14199045856176626
+      },
+      "chatgpt": {
+        "n": 20,
+        "pair_credit": {
+          "agree": 35,
+          "half_tie_credit": 0.6324786324786325,
+          "model_ties": 78,
+          "reference_ties": 73,
+          "reverse": 4,
+          "strict_reference_pairs": 117
+        },
+        "pearson": 0.3257994036161639
+      },
+      "tm16_40000": {
+        "n": 20,
+        "pair_credit": {
+          "agree": 82,
+          "half_tie_credit": 0.6666666666666666,
+          "model_ties": 44,
+          "reference_ties": 34,
+          "reverse": 30,
+          "strict_reference_pairs": 156
+        },
+        "pearson": 0.35996279274869647
+      },
+      "tm16_7500": {
+        "n": 20,
+        "pair_credit": {
+          "agree": 77,
+          "half_tie_credit": 0.6666666666666666,
+          "model_ties": 46,
+          "reference_ties": 40,
+          "reverse": 27,
+          "strict_reference_pairs": 150
+        },
+        "pearson": 0.3659178547881945
+      },
+      "tm4": {
+        "n": 20,
+        "pair_credit": {
+          "agree": 74,
+          "half_tie_credit": 0.6824324324324325,
+          "model_ties": 54,
+          "reference_ties": 42,
+          "reverse": 20,
+          "strict_reference_pairs": 148
+        },
+        "pearson": 0.4907818120649516
+      }
+    },
+    "Known-word proxy (1 - Rules-Unknown-words)": {
+      "ccv": {
+        "n": 20,
+        "pair_credit": {
+          "agree": 73,
+          "half_tie_credit": 0.7366071428571429,
+          "model_ties": 19,
+          "reference_ties": 78,
+          "reverse": 20,
+          "strict_reference_pairs": 112
+        },
+        "pearson": 0.5034585118077548
+      },
+      "chatgpt": {
+        "n": 20,
+        "pair_credit": {
+          "agree": 13,
+          "half_tie_credit": 0.4829059829059829,
+          "model_ties": 87,
+          "reference_ties": 73,
+          "reverse": 17,
+          "strict_reference_pairs": 117
+        },
+        "pearson": -0.01895695537245325
+      },
+      "tm16_40000": {
+        "n": 20,
+        "pair_credit": {
+          "agree": 83,
+          "half_tie_credit": 0.5352564102564102,
+          "model_ties": 1,
+          "reference_ties": 34,
+          "reverse": 72,
+          "strict_reference_pairs": 156
+        },
+        "pearson": -0.014669965271435789
+      },
+      "tm16_7500": {
+        "n": 20,
+        "pair_credit": {
+          "agree": 79,
+          "half_tie_credit": 0.55,
+          "model_ties": 7,
+          "reference_ties": 40,
+          "reverse": 64,
+          "strict_reference_pairs": 150
+        },
+        "pearson": 0.19600577691893492
+      },
+      "tm4": {
+        "n": 20,
+        "pair_credit": {
+          "agree": 99,
+          "half_tie_credit": 0.668918918918919,
+          "model_ties": 0,
+          "reference_ties": 42,
+          "reverse": 49,
+          "strict_reference_pairs": 148
+        },
+        "pearson": 0.3304191506649969
+      }
+    }
+  }
+}
