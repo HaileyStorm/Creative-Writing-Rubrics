@@ -119,3 +119,59 @@ def comparison(
     return {"policy": POLICY, "left": left, "right": right, "historical_comparison": legacy,
             "completion_comparison": {"relation": relation, "reason": reason,
                                       "full_context_provenance_established": False}}
+
+
+def main(argv: Sequence[str] | None = None) -> int:
+    """Evaluate saved verdict banks through the completion-aware API."""
+    import argparse
+    from pathlib import Path
+    from .paths import bundles_path, registry_path
+    from .strict_input import POLICY as STRICT_INPUT_POLICY, load_structured_input
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("bundle")
+    parser.add_argument("verdicts", type=Path)
+    parser.add_argument("--artifact-id", required=True)
+    parser.add_argument("--threshold", type=float)
+    parser.add_argument("--compare", type=Path)
+    parser.add_argument("--compare-artifact-id")
+    parser.add_argument("--task-contract", type=Path)
+    parser.add_argument("--admission-policy", choices=("strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5"), default="strict_import_v5")
+    parser.add_argument("--input-policy", choices=("historical_v1", STRICT_INPUT_POLICY), default=STRICT_INPUT_POLICY)
+    parser.add_argument("--max-cases", type=int, default=MAX_CASES)
+    args = parser.parse_args(argv)
+    if bool(args.compare) != bool(args.compare_artifact_id):
+        parser.error("--compare and --compare-artifact-id must be supplied together")
+    if args.compare and args.threshold is not None:
+        parser.error("--threshold applies to one bank; omit it when comparing")
+
+    def read_input(path):
+        if args.input_policy == "historical_v1":
+            return scoring_completion_envelope._read_input(path)
+        value, receipt = load_structured_input(path)
+        return value, receipt["sha256"]
+
+    data, input_hash = read_input(args.verdicts)
+    verdicts = core._normalize_verdict_records(data, reject_conflicting_compact_ids=True)
+    contract, contract_hash = read_input(args.task_contract) if args.task_contract else (None, None)
+    modules = core.load_modules(registry_path())
+    bundle = core.resolve_bundle(core.load_bundles(bundles_path()), args.bundle)
+    options = dict(task_contract=contract, admission_policy=args.admission_policy, max_cases=args.max_cases)
+    other_hash = None
+    if args.compare:
+        other, other_hash = read_input(args.compare)
+        other = core._normalize_verdict_records(other, reject_conflicting_compact_ids=True)
+        result = comparison(modules, bundle, verdicts, other, left_artifact_id=args.artifact_id,
+                            right_artifact_id=args.compare_artifact_id, **options)
+    else:
+        result = readiness(modules, bundle, verdicts, artifact_id=args.artifact_id,
+                           threshold=args.threshold, **options)
+    result["input_file_sha256"] = {"verdicts": input_hash, "comparison_verdicts": other_hash,
+                                   "task_contract": contract_hash}
+    result["input_parsing_policy"] = args.input_policy
+    print(json.dumps(result, sort_keys=True, indent=2, allow_nan=False))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

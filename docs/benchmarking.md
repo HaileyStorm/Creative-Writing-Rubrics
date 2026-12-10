@@ -298,6 +298,20 @@ Low-level historical compilation preserves legacy behavior for other version
 values; schema-validated entrypoints, including `strict_import_v3`, reject
 invalid or missing versions.
 
+For a saved verdict bank, the command-line entry point uses the same API and
+defaults to strict structured input and `strict_import_v5` admission:
+
+```bash
+python -m hbqrs.completion_readiness prose.short_story verdicts.json --artifact-id STORY_ID --threshold 40
+```
+
+Add `--compare other-verdicts.json --compare-artifact-id OTHER_ID` to compare
+two banks instead of specifying a threshold. Both bank files are read from the
+same supplied bundle and task contract. Exact source-file hashes and the input
+parsing policy are included in the output. `--max-cases` limits enumeration;
+exceeding it withholds completion bounds. These results retain the fixed-verdict,
+context and evidence limitations below; they do not change historical scores.
+
 Given `modules`, `bundle` and an original bank `left_verdicts` whose artifact ID
 is `left`, inspect an inclusive threshold (`score >= 40`):
 
