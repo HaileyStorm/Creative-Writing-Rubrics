@@ -228,3 +228,7 @@ In `review` mode, every job reaches `PLANNED` before the command returns; no gra
 The workflow directory contains public-facing `report.json`, `report.md`, `local-scores.svg`, and a concise summary; `--html-report` adds `report.html` and `scorecard.html`. Its `.private/` subtree retains source copies, prompts, maps, response checkpoints, exact evidence quotations, and the underlying score reports. Keep the entire directory private unless you deliberately sanitize an export.
 
 `cwr judge` automates binary verdict collection and scoring. Task-question generation and the optional open-review prompts remain separate steps because they answer different questions and must not silently rewrite the deterministic score.
+
+## Curtal and stretched sonnets
+
+Use `poetry.sonnet.curtal` or `poetry.sonnet.stretched` only when that form is selected for the task. The former describes the ten-and-a-half-line curtal form; the latter covers the stretched-sonnet tradition of sixteen or more lines. These are distinct scoring contracts: they replace the standard fourteen-line gate and pressure criterion with variant-specific questions. They are not automatically inferred from source labels, and their scores are not established as comparable to standard-sonnet scores. See the [Poetry Foundation sonnet glossary](https://www.poetryfoundation.org/education/glossary/sonnet).

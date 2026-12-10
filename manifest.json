@@ -5,9 +5,9 @@
     "version": "1.2.1"
   },
   "generated": "2026-08-25",
-  "module_count": 278,
-  "question_count": 2145,
-  "bundle_count": 85,
+  "module_count": 279,
+  "question_count": 2147,
+  "bundle_count": 87,
   "source_inventory_table_modules": 203,
   "notes": "Public extract of the HBQ-RS creative-writing rubric stack. Stable IDs are unchanged; human-facing two-role wording is neutralized."
 }

@@ -3479,6 +3479,14 @@
     "module_id": "form.poetry.sonnet",
     "question_id": "form.poetry.sonnet.no_padding"
   },
+  "form.poetry.sonnet_variant.line_shape": {
+    "module_id": "form.poetry.sonnet_variant",
+    "question_id": "form.poetry.sonnet_variant.line_shape"
+  },
+  "form.poetry.sonnet_variant.form_pressure": {
+    "module_id": "form.poetry.sonnet_variant",
+    "question_id": "form.poetry.sonnet_variant.form_pressure"
+  },
   "form.poetry.spoken_word_performance_poetry.oral_clarity": {
     "module_id": "form.poetry.spoken_word_performance_poetry",
     "question_id": "form.poetry.spoken_word_performance_poetry.oral_clarity"

@@ -1,0 +1,88 @@
+$schema: ../schema/hbq_rubric.schema.json
+standard:
+  id: HBQ-RS
+  version: 1.2.1
+module_id: form.poetry.sonnet_variant
+version: 1
+title: Curtal or stretched sonnet
+kind: artifact_form
+description: Assesses the line shape and expressive pressure of a selected nonstandard sonnet form.
+origin: user_inventory_refined
+owner_domains:
+- form.sonnet_variant
+artifact_types:
+- poetry
+valid_scopes:
+- line
+- stanza
+- poem
+- collection
+activation: Attach for an explicitly selected curtal or stretched sonnet profile.
+requires: []
+incompatible_with: []
+default_evidence_scope:
+  current_artifact: true
+  neighboring_units: 0
+  project_sources: when supplied
+tree:
+- id: form.poetry.sonnet_variant.architecture
+  type: group
+  title: Variant-specific architecture
+  score_mode: weighted_mean
+  weight: 1.0
+  children:
+  - id: form.poetry.sonnet_variant.line_shape
+    type: question
+    criterion_key: form.poetry.sonnet_variant.line_shape
+    text: Does the poem meet the selected variant's line-count and line-shape requirements?
+    pass_answer: 'YES'
+    weight: 2.5
+    question_type: hard_gate
+    severity: material
+    applies_when: The criterion is relevant to the requested artifact, scope, and operation.
+    evidence_policy:
+      required: true
+      minimum_references: 1
+      reference_style: artifact span, unit ID, timestamp, or source ID
+    tags: []
+  - id: form.poetry.sonnet_variant.form_pressure
+    type: question
+    criterion_key: form.poetry.sonnet_variant.form_pressure
+    text: Does the selected variant's architecture create useful pressure, compression, expectation, or argument?
+    pass_answer: 'YES'
+    weight: 2.0
+    question_type: scored
+    severity: material
+    applies_when: The criterion is relevant to the requested artifact, scope, and operation.
+    evidence_policy:
+      required: true
+      minimum_references: 1
+      reference_style: artifact span, unit ID, timestamp, or source ID
+    tags: []
+  tags: []
+modifier_actions: []
+research_basis:
+- cho_et_al_2026_bineval
+- zhang_et_al_2026_rubricbench
+- li_et_al_2026_poemetric
+- vaezi_rezaei_2018
+notes:
+- These opt-in variants preserve the existing sonnet module and do not establish human alignment or comparable score
+  distributions.
+- 'The selected profile is a task choice, not an inference from a dataset label. Reference: https://www.poetryfoundation.org/education/glossary/sonnet'
+source_description: Variant-specific line-shape and formal-pressure criteria; used with the shared sonnet module.
+profile_overrides:
+  default_profile: curtal
+  profiles:
+    curtal:
+      line_count: ten and a half metrical lines, often displayed as eleven; the final line is shortened
+      units: two tercets followed by four and a half lines
+      rhyme: traditionally ABC ABC followed by DEBDE; evaluate the declared variant
+      meter: traditionally six-stress lines with a shorter final line; use the declared treatment
+      volta: consider the rhetorical movement associated with the selected form
+    stretched:
+      line_count: sixteen or more lines in the stretched-sonnet tradition
+      units: as declared or evident in the poem; do not assume a single pattern
+      rhyme: as declared or evident in the poem; no single pattern is imposed
+      meter: as declared or evident in the poem; no single meter is imposed
+      volta: consider the rhetorical movement associated with the selected form

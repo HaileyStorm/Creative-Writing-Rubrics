@@ -9111,3 +9111,7 @@ Research-informed binary rubric for role-routing decision.
   _weight 1.5; scored; material; YES = pass._
 - `workflow.role_routing_decision.fallback` — **Is fallback behavior explicit when the preferred model is unavailable?**  
   _weight 1.5; scored; material; YES = pass._
+
+## Curtal and stretched sonnets
+
+Use `poetry.sonnet.curtal` or `poetry.sonnet.stretched` only when that form is selected for the task. The former describes the ten-and-a-half-line curtal form; the latter covers the stretched-sonnet tradition of sixteen or more lines. These are distinct scoring contracts: they replace the standard fourteen-line gate and pressure criterion with variant-specific questions. They are not automatically inferred from source labels, and their scores are not established as comparable to standard-sonnet scores. See the [Poetry Foundation sonnet glossary](https://www.poetryfoundation.org/education/glossary/sonnet).

@@ -109,6 +109,7 @@
   "Rondeau": "form.poetry.rondeau",
   "Sestina": "form.poetry.sestina",
   "Sonnet": "form.poetry.sonnet",
+  "Curtal or stretched sonnet": "form.poetry.sonnet_variant",
   "Spoken-word / performance poetry": "form.poetry.spoken_word_performance_poetry",
   "Tanka in English": "form.poetry.tanka_in_english",
   "Villanelle": "form.poetry.villanelle",
