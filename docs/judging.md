@@ -238,3 +238,5 @@ The `prose.flash` bundle selects the flash-fiction profile: its 300–1,500-word
 The `poetry.sestina` bundle provides its traditional end-word permutation as profile context, with variable envoi placement. A supplied task can specify the envoi convention; alternative six-stanza patterns are outside this traditional bundle. See the [Academy of American Poets sestina glossary](https://poets.org/glossary/sestina).
 
 The `poetry.villanelle` bundle supplies the traditional two-refrain and two-rhyme pattern as judge context. A1 and A2 are the first and third lines of the opening tercet; the refrains alternate and close the final quatrain. See the [Academy of American Poets villanelle glossary](https://poets.org/glossary/villanelle).
+
+The `poetry.ghazal` bundle supplies its traditional rhyme-and-refrain convention as judge context. The qafia is the rhyme immediately preceding the repeated radif; both occur in both opening lines and the second line of later couplets. See the [Academy of American Poets ghazal glossary](https://poets.org/glossary/ghazal).

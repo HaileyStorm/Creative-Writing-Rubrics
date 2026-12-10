@@ -5398,7 +5398,7 @@
     id: HBQ-RS
     version: 1.2.1
   bundle_id: poetry.ghazal
-  version: 1
+  version: 2
   title: Ghazal
   description: General poetry craft plus the ghazal form rubric.
   artifact_types:
@@ -5406,7 +5406,11 @@
   valid_scopes:
   - poem
   - poem
-  profile: {}
+  profile:
+    module: form.poetry.ghazal
+    profile: traditional
+    refrain_scheme: In the opening couplet both lines end with qafia followed by radif; later couplets use that pattern at the end of the second line.
+    refrain_key: The radif is a repeated word or phrase; the qafia is the rhyming element immediately before it.
   module_ids:
   - core.task_and_brief_fidelity
   - core.length_and_scope_fit

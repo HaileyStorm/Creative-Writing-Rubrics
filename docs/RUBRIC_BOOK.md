@@ -585,6 +585,7 @@ Category summary:
 
 ### `poetry.ghazal` — Ghazal
 General poetry craft plus the ghazal form rubric.
+Profile: traditional ghazal; both opening lines and later second lines use the qafia followed by the radif.
 
 Category summary:
 - **Task and scope — 8 points:** Task and brief fidelity, Length and scope fit
