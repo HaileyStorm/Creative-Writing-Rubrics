@@ -9,6 +9,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in PINS:p.add_argument('--'+name,required=True)
     p.add_argument('--direction')
+    p.add_argument('--scalar-diagnostics')
     p.add_argument('--evidence-census')
     p.add_argument('--quote-sensitivity')
     p.add_argument('--quote-order')
@@ -34,6 +35,14 @@ def main():
         x=json.loads(raw)
         if x['stories']!=51 or x['within_premise_pairs']!=110:raise ValueError('Unexpected direction cohort')
         out['prediction_direction']={k:x[k] for k in ('length_pds_spearman','buckets','credit')}
+    if args.scalar_diagnostics:
+        raw=Path(args.scalar_diagnostics).read_bytes()
+        if hashlib.sha256(raw).hexdigest()!='ed61cf1c8bd8cb922083a026a9e06b4cfe0dd165531957dab1706308cefdbc0a':
+            raise ValueError('Scalar diagnostics hash differs')
+        x=json.loads(raw)
+        if x['selected_stories']!=51 or x['within_premise_pairs']!=110:
+            raise ValueError('Unexpected scalar cohort')
+        out['scalar_diagnostics']={k:x[k] for k in ('selected_stories','within_premise_pairs','arms')}
     paths=(args.evidence_census,args.quote_sensitivity,args.quote_order)
     if any(paths):
         if not all(paths):raise ValueError('Supply all three normalization records')
