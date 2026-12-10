@@ -10,6 +10,8 @@ product test succeeded; `Negative` means a proposed claim or treatment failed;
 
 The [synthetic TTCW procedure-products stress test](../evaluation-results/ttcw-procedure-products-synthetic-stress-v1/README.md) compares 28 of 32 planned responses. The candidate retained 93 of 117 historical YES decisions and abstained more often; the small, dependent panel has no human reference and does not establish a quality improvement.
 
+A [repeat-prevalence sensitivity](../evaluation-results/ttcw-repeat-prevalence-sensitivity-v1/README.md) reproduces nominal kappa from the disclosed repeat tables; the candidate has more matching abstentions and fewer matching assessed judgments. Neither agreement nor kappa establishes accuracy.
+
 ## October Sol comparisons and selected repeats
 
 The completed October collections add contemporary expert and reader comparisons
