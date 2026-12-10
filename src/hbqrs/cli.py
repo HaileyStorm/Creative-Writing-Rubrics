@@ -297,7 +297,7 @@ def _cmd_score(args: argparse.Namespace) -> int:
         verdicts = _normalize_verdict_records(value, reject_conflicting_compact_ids=True)
     else:
         verdicts = load_verdicts(
-            args.verdicts, reject_conflicting_compact_ids=args.admission_policy in {"strict_import_v2", "strict_import_v3", "strict_import_v4"}
+            args.verdicts, reject_conflicting_compact_ids=args.admission_policy in {"strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5"}
         )
     contract_loader = (lambda path: read_auxiliary(path, "task_contract")) if (
         args.auxiliary_input_policy == STRICT_VERDICT_INPUT_POLICY
@@ -690,9 +690,9 @@ def build_parser() -> argparse.ArgumentParser:
     )
     score.add_argument(
         "--admission-policy",
-        choices=("historical_permissive_v1", "strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4"),
+        choices=("historical_permissive_v1", "strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5"),
         default="historical_permissive_v1",
-        help="use strict_import_v4 for new normalized imports; rejects duplicate compiled criterion IDs and checks task-contract schema, structure and declared "
+        help="use strict_import_v5 for new normalized imports; validates rubric and bundle schemas, rejects duplicate compiled IDs and checks task-contract schema and declared "
         "evidence, not quotation grounding; default preserves historical replay",
     )
     score.add_argument(

@@ -262,7 +262,9 @@ schema hash in the admission receipt. `strict_import_v1` and `strict_import_v2`
 retain their historical verdict-admission behavior for reproducibility. This
 checks structure, not whether evidence or quotations are grounded in the source.
 
-For new direct score imports, opt into `strict_import_v4`. It retains v3's task
+For new direct score imports, `strict_import_v5` validates every supplied rubric module and the bundle against their shipped schemas before compilation. It rejects, for example, a Boolean or string where a numeric component weight is required. Its receipt binds both schema hashes. It retains v4 artifact, task, verdict and duplicate-ID checks; it does not ground evidence or authenticate inputs. Use it through the score API/CLI and the supported ladder and completion helpers. Existing policies and receipts are unchanged.
+
+For historical imports requiring its original definition behavior, use `strict_import_v4`. It retains v3's task
 contract, verdict and artifact-identity checks and rejects any duplicate criterion
 ID in the full compiled selection before building the admission lookup. This
 includes the same criterion selected in both a domain and a penalty role; a
