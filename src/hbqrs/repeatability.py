@@ -470,6 +470,8 @@ def paired_response_envelope(
         decoded = json.loads(raw_response.decode("utf-8"), object_pairs_hook=(
             unique_object if response_parse_policy == "unique_keys_v2" else None
         ))
+    except RecursionError as error:
+        raise RepeatabilityContractError("paired response JSON exceeds supported nesting depth") from error
     except (UnicodeDecodeError, json.JSONDecodeError) as error:
         raise RepeatabilityContractError("paired response bytes must be strict UTF-8 JSON") from error
     try:
