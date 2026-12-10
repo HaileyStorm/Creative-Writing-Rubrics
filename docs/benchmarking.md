@@ -396,6 +396,29 @@ intervals, calibrated model uncertainty, human-alignment evidence, promotion
 criteria or authority for unattended acceptance. Historical scoring and runtime
 defaults remain unchanged.
 
+## Review exact placeholder notes
+
+The optional `diagnose_placeholder_notes` helper flags a small set of exact
+placeholder or pending notes in normalized verdicts, including CANNOT_ASSESS
+and other states. Given a response-bank validation `result` as shown in the
+next section, it does not reject, modify, score, or reclassify a response:
+
+```python
+from hbqrs.response_validation import diagnose_placeholder_notes
+
+diagnostic = diagnose_placeholder_notes(result["normalized_verdicts"])
+print(diagnostic["finding_count"], diagnostic["findings"])
+```
+
+The findings contain the zero-based input index, question ID and verdict, not
+the note or source text. Matching ignores case, surrounding whitespace and
+trailing periods, and covers only `placeholder`, `pending`, and `placeholder
+while criteria are loaded`. A longer literary comment using “placeholder” is
+not flagged. A finding warrants review but does not prove a verdict wrong;
+absence of a finding does not establish quality or completeness. This separate
+diagnostic does not change existing validation receipts, historical results,
+runtime admission or retry behavior.
+
 ## Validate a supplied complete response bank offline
 
 `hbqrs.response_validation.validate_response_bank` checks raw JSON responses

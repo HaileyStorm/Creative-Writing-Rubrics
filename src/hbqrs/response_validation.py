@@ -17,7 +17,7 @@ from hbqrs import core, runner, scoring_v2
 from hbqrs.strict_input import _check_tree
 from hbqrs.selector_integrity import COVERAGE, HISTORICAL, admit_bundle_selectors, resolve_selector_policy
 
-__all__ = ["ResponseBankValidationError", "validate_response_bank"]
+__all__ = ["ResponseBankValidationError", "validate_response_bank", "diagnose_placeholder_notes"]
 
 
 class ResponseBankValidationError(core.HBQError):
@@ -30,6 +30,34 @@ class ResponseBankValidationError(core.HBQError):
         if batch_number is not None:
             message += " (batch " + str(batch_number) + ")"
         super().__init__(message)
+
+
+_EXACT_PLACEHOLDER_NOTES = frozenset({"placeholder", "pending", "placeholder while criteria are loaded"})
+
+
+def diagnose_placeholder_notes(verdicts: Sequence[Mapping[str, Any]]) -> dict[str, Any]:
+    """Identify a few exact placeholder notes without rejecting or changing a bank.
+
+    Pass normalized verdicts, for example ``result["normalized_verdicts"]`` from
+    :func:`validate_response_bank`. Findings are indicators for review, not
+    evidence that a judgment is wrong. No finding does not establish quality.
+    The result does not include the supplied note or source text.
+    """
+    if not isinstance(verdicts, (list, tuple)):
+        raise ValueError("Verdicts must be a list or tuple")
+    findings = []
+    for index, verdict in enumerate(verdicts):
+        if not isinstance(verdict, Mapping):
+            raise ValueError("Each verdict must be a mapping")
+        question_id, state, note = verdict.get("question_id"), verdict.get("verdict"), verdict.get("note")
+        if (not isinstance(question_id, str) or not question_id.strip()
+                or not isinstance(state, str) or state not in core.VERDICTS or not isinstance(note, str)):
+            raise ValueError("Each verdict needs a question ID, supported state and string note")
+        normalized = note.strip().casefold().rstrip(".").strip()
+        if normalized in _EXACT_PLACEHOLDER_NOTES:
+            findings.append({"index": index, "question_id": question_id, "verdict": state})
+    return {"policy": "exact_placeholder_notes_v1", "examined_count": len(verdicts),
+            "finding_count": len(findings), "findings": findings}
 
 
 def _reject(failure_type: str, *, batch_number: int | None = None) -> None:
