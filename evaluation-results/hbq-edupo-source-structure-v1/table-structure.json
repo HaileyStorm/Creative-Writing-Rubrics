@@ -1,0 +1,34 @@
+{
+  "limits": [
+    "Basename membership is not proof of authentic reader-facing bytes, source rights, model comparison, independence or prior nonexposure.",
+    "Complete numeric columns remove the illustrated missingness mispairing risk for within-table metric pairs, not all other analysis errors.",
+    "The source revision used for the published paper has not been established."
+  ],
+  "policy": "edupo_presence_and_basename_check_v1",
+  "same_filename_basename_order": true,
+  "scope": "Table bytes and numeric values were decoded in memory to test presence and finiteness; no individual ratings or poem IDs are output.",
+  "tables": {
+    "all.tsv": {
+      "equal_length_mismatched_mask_pairs": [],
+      "git_blob_sha1": "140f2eb4cddc5b105e31f936c58c1613781eed8e",
+      "matched_basenames": 100,
+      "metric_columns": 16,
+      "missing_or_non_numeric_counts": {},
+      "nonfinite_metric_slots": 0,
+      "rows": 100,
+      "unique_filename_basenames": 100,
+      "unique_matched_basenames": 100
+    },
+    "all5.tsv": {
+      "equal_length_mismatched_mask_pairs": [],
+      "git_blob_sha1": "a196f9124590f9dbf144ed86746045b80713b22a",
+      "matched_basenames": 100,
+      "metric_columns": 16,
+      "missing_or_non_numeric_counts": {},
+      "nonfinite_metric_slots": 0,
+      "rows": 100,
+      "unique_filename_basenames": 100,
+      "unique_matched_basenames": 100
+    }
+  }
+}
