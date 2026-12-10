@@ -1,0 +1,33 @@
+{
+  "affected_cases": 12,
+  "changed_verdicts": {
+    "NO": 11,
+    "YES": 1
+  },
+  "directions": {
+    "coverage_decrease": 12,
+    "decrease": 1,
+    "increase": 11,
+    "lower_decrease": 1,
+    "lower_unchanged": 11,
+    "upper_increase": 11,
+    "upper_unchanged": 1
+  },
+  "limitations": "Post-hoc hypothetical recoding of all sole-evidence repaired quotes; non-verbatim wording does not prove a verdict wrong or unsupported. Selected stories and criteria are dependent. This is not a prospective policy evaluation, new judgment, population estimate or human validation. Saved verdicts and scores remain unchanged.",
+  "observed_delta": {
+    "maximum": 0.5572,
+    "mean": 0.3622166666666667,
+    "minimum": -0.2489
+  },
+  "planned_cases": 51,
+  "policy": "repaired_quote_uncertainty_sensitivity_51_v1",
+  "source_pins": {
+    "bundle_file_sha256": "f723c79e7061cd4fbc8715010d4453760fd14f08c56ecb712756d5624b39ae75",
+    "core_sha256": "47b7c589f83969d3112bf9db0ba842eac5a63fe5efa8a19249ab44afc8901b3e",
+    "manifest_sha256": "8e0bb85e7cdf1d5872ecfdbd83153ab4a037e18956ec8c592d87b3a993988cc3",
+    "registry_sha256": "ea3a62183cae49b9d56f2254ed852d8139de369e38101a17f7fc31e8e0bba206"
+  },
+  "status_transitions": {
+    "SCORED->SCORED": 12
+  }
+}
