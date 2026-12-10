@@ -1,0 +1,74 @@
+{
+  "dimensions": 6,
+  "groups": 24,
+  "limits": [
+    "Post hoc rule and selected already-opened development data; not independent confirmation or prospective calibration.",
+    "Direct six-dimension outputs, not full CWR leaf scoring; no population or causal claim.",
+    "The original 25-group primary was not completed; historical exposure is uncertain.",
+    "No new model calls or human labels; no individual values or identifiers output."
+  ],
+  "mean_group_mae": {
+    "baseline": {
+      "decimal": 1.2719907407407407,
+      "denominator": 480000000000000000,
+      "numerator": 610555555555555559
+    },
+    "child20": {
+      "decimal": 0.896875,
+      "denominator": 720000000000000000,
+      "numerator": 645750000000000007
+    },
+    "fixed_three": {
+      "decimal": 0.8240740740740741,
+      "denominator": 720000000000000000,
+      "numerator": 593333333333333333
+    },
+    "shifted": {
+      "decimal": 0.75,
+      "denominator": 144000000000000000,
+      "numerator": 108000000000000001
+    }
+  },
+  "method": "equal dimensions within each story, equal stories within each group, equal 24 groups; exact fractions",
+  "rule": "baseline + 1 clipped to [1,5], chosen post hoc on earlier V11 development data",
+  "scalar_slots": 288,
+  "schema": "hanna_balanced24_fixed_shift_v1",
+  "shifted_vs": {
+    "baseline": {
+      "denominator": 24,
+      "losses": 3,
+      "shifted_minus_comparator": {
+        "decimal": -0.5219907407407407,
+        "denominator": 1440000000000000000,
+        "numerator": -751666666666666667
+      },
+      "ties": 1,
+      "wins": 20
+    },
+    "child20": {
+      "denominator": 24,
+      "losses": 4,
+      "shifted_minus_comparator": {
+        "decimal": -0.146875,
+        "denominator": 360000000000000000,
+        "numerator": -52875000000000001
+      },
+      "ties": 0,
+      "wins": 20
+    },
+    "fixed_three": {
+      "denominator": 24,
+      "losses": 10,
+      "shifted_minus_comparator": {
+        "decimal": -0.07407407407407407,
+        "denominator": 15000000000000000,
+        "numerator": -1111111111111111
+      },
+      "ties": 0,
+      "wins": 14
+    }
+  },
+  "source_aggregate_sha256": "de4aeb4676101158bcc2c1065e4b5decc36a008b1063ab6cb5310c5cbf2b467e",
+  "stories": 48,
+  "upper_clipped_slots": 0
+}
