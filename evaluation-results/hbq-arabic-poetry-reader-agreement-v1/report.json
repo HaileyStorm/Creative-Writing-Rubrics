@@ -1,0 +1,90 @@
+{
+  "excluded_pilot_prompt_groups": 5,
+  "results": {
+    "all": {
+      "cases": 125,
+      "dimensions": {
+        "overall": {
+          "n": 125,
+          "spearman": 0.9043215494911643,
+          "within_prompt_pairs": {
+            "A_tied": 2,
+            "B_tied": 52,
+            "both_tied": 4,
+            "concordant": 187,
+            "discordant": 5
+          },
+          "within_prompt_potential_pairs": 250
+        },
+        "quality": {
+          "n": 125,
+          "spearman": 0.922487028976029,
+          "within_prompt_pairs": {
+            "A_tied": 13,
+            "B_tied": 25,
+            "both_tied": 36,
+            "concordant": 176
+          },
+          "within_prompt_potential_pairs": 250
+        }
+      }
+    },
+    "fine_tuned": {
+      "cases": 75,
+      "dimensions": {
+        "overall": {
+          "n": 75,
+          "spearman": 0.6800600367764248,
+          "within_prompt_pairs": {
+            "B_tied": 47,
+            "both_tied": 2,
+            "concordant": 26
+          },
+          "within_prompt_potential_pairs": 75
+        },
+        "quality": {
+          "n": 75,
+          "spearman": 0.6257022309863493,
+          "within_prompt_pairs": {
+            "A_tied": 8,
+            "B_tied": 20,
+            "both_tied": 27,
+            "concordant": 20
+          },
+          "within_prompt_potential_pairs": 75
+        }
+      }
+    },
+    "hosted": {
+      "cases": 50,
+      "dimensions": {
+        "overall": {
+          "n": 50,
+          "spearman": 0.40084594842536214,
+          "within_prompt_pairs": {
+            "A_tied": 2,
+            "B_tied": 5,
+            "both_tied": 2,
+            "concordant": 11,
+            "discordant": 5
+          },
+          "within_prompt_potential_pairs": 25
+        },
+        "quality": {
+          "n": 50,
+          "spearman": 0.7308371419285429,
+          "within_prompt_pairs": {
+            "A_tied": 5,
+            "B_tied": 5,
+            "both_tied": 9,
+            "concordant": 6
+          },
+          "within_prompt_potential_pairs": 25
+        }
+      }
+    }
+  },
+  "retained_prompt_groups": 25,
+  "source_revision": "18a6479654a8cf86b52de29b92c85c00ca62b5a3"
+}
+
