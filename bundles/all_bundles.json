@@ -2235,7 +2235,7 @@
       "version": "1.2.1"
     },
     "bundle_id": "default.haiku",
-    "version": 1,
+    "version": 2,
     "title": "Default English haiku — contemporary",
     "description": "Contemporary English-haiku profile: three-line breath-length compression rather than mandatory seventeen syllables, while retaining seasonal field and cut/juxtaposition.",
     "artifact_types": [
@@ -2250,7 +2250,7 @@
       "module": "form.poetry.haiku_in_english",
       "profile": "contemporary_english_haiku",
       "seasonal_reference_scope": "whole_poem",
-      "multi_stanza": "each stanza 5-7-5; shared kigo only when explicitly enabled"
+      "multi_stanza": "each stanza remains haiku-sized; shared seasonal field may span the sequence"
     },
     "module_ids": [
       "core.task_and_brief_fidelity",
@@ -8118,7 +8118,7 @@
       "version": "1.2.1"
     },
     "bundle_id": "poetry.haiku.contemporary",
-    "version": 1,
+    "version": 2,
     "title": "English haiku — contemporary",
     "description": "Contemporary English-haiku profile: three-line breath-length compression rather than mandatory seventeen syllables, while retaining seasonal field and cut/juxtaposition.",
     "artifact_types": [
@@ -8133,7 +8133,7 @@
       "module": "form.poetry.haiku_in_english",
       "profile": "contemporary_english_haiku",
       "seasonal_reference_scope": "whole_poem",
-      "multi_stanza": "each stanza 5-7-5; shared kigo only when explicitly enabled"
+      "multi_stanza": "each stanza remains haiku-sized; shared seasonal field may span the sequence"
     },
     "module_ids": [
       "core.task_and_brief_fidelity",

@@ -188,7 +188,7 @@ Category summary:
 
 ### `default.haiku` — Default English haiku — contemporary
 Contemporary English-haiku profile: three-line breath-length compression rather than mandatory seventeen syllables, while retaining seasonal field and cut/juxtaposition.
-Profile: `{"module": "form.poetry.haiku_in_english", "profile": "contemporary_english_haiku", "seasonal_reference_scope": "whole_poem", "multi_stanza": "each stanza 5-7-5; shared kigo only when explicitly enabled"}`
+Profile: `{"module": "form.poetry.haiku_in_english", "profile": "contemporary_english_haiku", "seasonal_reference_scope": "whole_poem", "multi_stanza": "each stanza remains haiku-sized; shared seasonal field may span the sequence"}`
 
 Category summary:
 - **Task and declared profile — 8 points:** Task and brief fidelity, Length and scope fit
@@ -598,7 +598,7 @@ Category summary:
 
 ### `poetry.haiku.contemporary` — English haiku — contemporary
 Contemporary English-haiku profile: three-line breath-length compression rather than mandatory seventeen syllables, while retaining seasonal field and cut/juxtaposition.
-Profile: `{"module": "form.poetry.haiku_in_english", "profile": "contemporary_english_haiku", "seasonal_reference_scope": "whole_poem", "multi_stanza": "each stanza 5-7-5; shared kigo only when explicitly enabled"}`
+Profile: `{"module": "form.poetry.haiku_in_english", "profile": "contemporary_english_haiku", "seasonal_reference_scope": "whole_poem", "multi_stanza": "each stanza remains haiku-sized; shared seasonal field may span the sequence"}`
 
 Category summary:
 - **Task and declared profile — 8 points:** Task and brief fidelity, Length and scope fit
