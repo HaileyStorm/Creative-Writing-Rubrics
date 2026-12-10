@@ -28,7 +28,12 @@ records.
 
 `grounded` establishes a text match under this policy. It does not establish
 whether a judgment about lineation, paragraphing or literary quality is correct.
-The raw span retains the original layout for those assessments.
+The raw span retains the original layout for those assessments. Matching is
+substring-based, not token-based: for example, a query for `he` can match
+inside `the`. Even a unique match does not establish intended referent or
+semantic support. Callers that need word boundaries or a specific occurrence
+must apply and document those additional checks rather than choosing the first
+match implicitly.
 
 ## Historical compatibility and derived views
 
