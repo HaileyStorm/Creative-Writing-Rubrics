@@ -1,0 +1,64 @@
+{
+  "child20_group_mae_wins_ties_losses": {
+    "denominator": 24,
+    "losses": 3,
+    "ties": 0,
+    "wins": 21
+  },
+  "design": {
+    "dimensions": 6,
+    "excluded_original_first_group": true,
+    "model_cells": 96,
+    "prompt_groups": 24,
+    "reference_mean_slots_per_arm": 288,
+    "stories": 48,
+    "weights": "equal dimensions, stories within group, and groups"
+  },
+  "limitations": "Exposure-uncertain amended development panel; not the failed original primary or independent confirmation. Fixed three is a post-hoc constant, not a judge. Stored means retain original float rounding. Repeated stories, prompt groups, dimensions and annotators are dependent. No provider authenticity, physical send count, improvement in ranking or promotion is established.",
+  "mean_absolute_error": {
+    "baseline": {
+      "decimal": 1.2719907407407407,
+      "denominator": 480000000000000000,
+      "numerator": 610555555555555559
+    },
+    "child20": {
+      "decimal": 0.896875,
+      "denominator": 720000000000000000,
+      "numerator": 645750000000000007
+    },
+    "child20_minus_baseline": {
+      "decimal": -0.3751157407407407,
+      "denominator": 1440000000000000000,
+      "numerator": -540166666666666663
+    },
+    "constant_3": {
+      "decimal": 0.8240740740740741,
+      "denominator": 720000000000000000,
+      "numerator": 593333333333333333
+    },
+    "constant_3_minus_child20": {
+      "decimal": -0.07280092592592594,
+      "denominator": 360000000000000000,
+      "numerator": -26208333333333337
+    }
+  },
+  "posthoc_pair_ordering": {
+    "baseline": {
+      "agree": 11,
+      "model_tie_on_human_strict": 5,
+      "reverse": 8
+    },
+    "child20": {
+      "agree": 11,
+      "model_tie_on_human_strict": 0,
+      "reverse": 13
+    },
+    "reference_strict_pairs": 24
+  },
+  "schema": "hanna_balanced24_development_public_v1",
+  "source_aggregate_sha256": {
+    "fixed": "0d58e3381e2020bfd864e47e629d9f31bd028f9c2be70d8d27a8e8a3d31a6a48",
+    "ordering": "c177d0756c87f49c449889a9e6eb6a020716e3c5d255ee69a89f26d902b1efeb",
+    "primary": "c21a1aacac7e79c36a1868fab19b944717f1deed15de6d6fe970c01c7ae0b8fb"
+  }
+}

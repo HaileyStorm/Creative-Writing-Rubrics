@@ -1,0 +1,18 @@
+# HANNA balanced development comparison
+
+On 24 prompt groups and 48 stories, the child20 six-dimension judge had lower mean absolute error against existing human annotation means than the baseline (0.89688 versus 1.27199). A post-hoc constant score of 3 on every dimension had lower error still (0.82407). The constant is a simple numerical control, not a judge, and ties every pair.
+
+This is an amended development panel, not a fresh confirmation. The original 25-group primary did not complete; its first group remains excluded and its failure retained. The remaining 24 groups produced 96 baseline/candidate cells, two stories per prompt group and six dimensions per cell. The declared primary weights dimensions equally, the two stories equally within each group, then groups equally. Each human reference is a previously stored mean of three annotations. Both model arms reported coverage for all 288 dimension slots; coverage is not independently verified correctness.
+
+| Result | Baseline | Child20 | Constant 3 |
+| --- | ---: | ---: | ---: |
+| Equal-group mean absolute error | 1.27199 | 0.89688 | 0.82407 |
+| Same-prompt ordering agrees with human composite | 11/24 | 11/24 | 0/24 |
+| Same-prompt ordering reverses human composite | 8/24 | 13/24 | 0/24 |
+| Same-prompt ordering ties on strict human pairs | 5/24 | 0/24 | 24/24 |
+
+Child20 had lower group MAE in 21 groups and higher in three; this does not imply better ranking. The pair-order calculation is a separate post-hoc diagnostic using an equal-six-dimension story mean; it is not a separately collected human overall rating. The constant-three comparison is also post hoc and was not fitted during that computation. Its fixed value is not the midpoint of the declared 0–5 model scale.
+
+These direct six-dimension judge outputs are not the full canonical CWR leaf-bank score. The panel was amended after failure; earlier reference exposure and native provider authenticity are not independently established. Groups, stories, dimensions and annotators are dependent, and the stored reference means include prior floating-point rounding. The data do not establish independent confirmation, population performance, causal improvement, model superiority or candidate promotion.
+
+`aggregate.json` contains aggregate counts and exact ratios only. The public projection `project.py PRIVATE_STUDY_ROOT NEW_OUTPUT.json` verifies three retained aggregate hashes and checks their shared panel bindings and arithmetic. The private input aggregates and original study records are not included; the projection does not reread individual judgments, replay provider receipts or reproduce the original collection.

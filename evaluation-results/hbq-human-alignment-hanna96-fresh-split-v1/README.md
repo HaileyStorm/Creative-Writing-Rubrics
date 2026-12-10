@@ -1,5 +1,7 @@
 # HANNA96 Fresh Residual Split v1
 
+> **Later status (2026-12-10):** The unopened designation below describes the original split publication, not current availability. The future-confirmation groups were subsequently evaluated in the [Sol result](../hbq-human-alignment-optimizer-v10-fresh96-confirmation-sol-result-v1/README.md). Selected reference means from 24 of the 25 reserve groups were later used in an [amended development analysis](../hbq-hanna-balanced24-development-v1/README.md); the remaining group is not certified unused. The frozen manifest and private partition remain unchanged.
+
 This package exposes only a score-blind 32-item validation split from the 57 HANNA prompt groups not present in Fresh88. Sixteen validation groups are open. The remaining 16 future-confirmation and 25 reserve groups are locally held as `privately_frozen_unopened`: their source groups, stories, prompts, targets, and partition seed do not appear in this public projection.
 
 The source is the MIT-licensed `hanna_stories_annotations.csv` at upstream commit `282f27536a5d05ad4ce14298abcd70c45668fed2`, pinned to 13,219,167 bytes and SHA-256 `ef59054d27fa32def06cfdc57243b1dd09c7e71f40b6d9d43fecfbf60e59026b`. Its Git blob object ID is SHA-1 `2eec3bbf5b1363a998dbf73199228e4fe13405ca`; it is not labeled as SHA-256.
