@@ -215,6 +215,14 @@ The threshold convention is inclusive (`score >= threshold`). `ROBUSTLY_MEETS`
 means the lower bound meets it; `ROBUSTLY_BELOW` means the upper bound is below
 it. An interval spanning the threshold is `UNRESOLVED`. This is a scalar-bounds
 diagnostic: check eligibility and report status separately before acting.
+
+The scorer rounds final score bounds to four decimal places before this
+diagnostic reads them. Near a threshold, the rounded relation can differ from
+a comparison using the scorer's unrounded calculation; equal displayed
+endpoints can also conceal a narrower unrounded interval. Treat results near
+a rounding boundary as display-precision decisions, not proof of an unrounded
+threshold or separation. The rounded bounds do not retain the lost precision.
+
 For a historical report affected by the ladder limitation above, a separated
 bound or threshold result is not a guaranteed conclusion about every possible
 resolution of the unassessed verdicts.
