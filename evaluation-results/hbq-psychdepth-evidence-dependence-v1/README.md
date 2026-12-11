@@ -1,0 +1,9 @@
+# Quotation reuse in a PsychDepth development snapshot
+
+We examined the saved evidence for 9,078 verdicts across 51 previously analyzed short stories. The banks contain 11,685 exact-quotation items: 11,427 occur in the associated story and 258 occur only in its supplied context. None was absent from both. This is a literal occurrence check, not evidence that a quote supports its verdict. Summary-only evidence was not assessed.
+
+Within each story, those quotation items contain 3,473 distinct exact strings. Of these, 2,021 were attached to more than one criterion, including 1,643 attached to criteria in at least two positive scoring domains. Every one of the 51 stories had some cross-domain reuse. Most reused strings were more than short fragments: 1,838 had at least eight whitespace-delimited words. The most widely shared string appeared with 32 criteria across eight positive domains; it was 12 words long.
+
+This is a selected, previously exposed development cohort; stories and premises recur. A passage can legitimately support multiple criteria, and identical wording is not proof of redundant reasoning, an incorrect verdict, or inflated scores. Conversely, several leaf citations do not automatically constitute independent evidence. The count groups exact strings within a story, so it misses overlaps and paraphrases. Literal presence does not establish relevance, entailment, original model identity, human alignment, or release readiness. No model call or new human label was used.
+
+The [aggregate](summary.json) omits prose, quotations, individual verdicts and reader ratings. With the retained private aggregates, `project_summary.py REUSE DOMAINS OUTPUT` reproduces it; the public summary alone cannot reconstruct or authenticate the original verdicts. The [previous cohort analysis](../hbq-psychdepth-reader-alignment-v1/README.md) describes the comparison and its independent limitations.
