@@ -66,6 +66,16 @@ def _numbered_heading_identity(heading: str) -> tuple[str, str] | None:
     return ("chapter" if kind.startswith("chap") else kind, number)
 
 
+def _contents_heading_identity_v5(heading: str) -> tuple[str, str] | None:
+    numbered = _numbered_heading_identity(heading)
+    if numbered is not None:
+        return numbered
+    name = heading.casefold().rstrip(".").strip()
+    if name in {"prologue", "epilogue", "interlude", "afterword"}:
+        return ("standalone", name)
+    return None
+
+
 _SECTION_BREAK = re.compile(r"^\s*(?:\*{3,}|-{3,}|_{3,}|#{3,})\s*$")
 _GENERIC_GATE_TERMS = (
     "requested operation",
@@ -129,7 +139,7 @@ def _local_evaluation_metadata(kind: str, text: str) -> dict[str, Any]:
     }
 
 
-def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_version: int = 4) -> dict[str, Any]:
+def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_version: int = 5) -> dict[str, Any]:
     """Split source text into source-preserving deterministic units.
 
     Explicit chapter-like headings are preferred.  When none exist, section
@@ -144,9 +154,9 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
     if not isinstance(artifact_id, str) or not artifact_id:
         raise HBQError("artifact_id must be a non-empty string")
 
-    if type(segmentation_version) is not int or segmentation_version not in {2, 3, 4}:
+    if type(segmentation_version) is not int or segmentation_version not in {2, 3, 4, 5}:
         raise HBQError("Unsupported long-form segmentation version")
-    heading_pattern = {2: _CHAPTER_HEADING, 3: _CHAPTER_HEADING_V3, 4: _CHAPTER_HEADING_V4}[segmentation_version]
+    heading_pattern = {2: _CHAPTER_HEADING, 3: _CHAPTER_HEADING_V3, 4: _CHAPTER_HEADING_V4, 5: _CHAPTER_HEADING_V4}[segmentation_version]
 
     lines = text.splitlines(keepends=True)
     starts: list[int] = []
@@ -161,32 +171,82 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
             heading_ends[offset] = offset + len(line)
         offset += len(line)
 
-    if segmentation_version == 4 and len(starts) >= 3:
+    if segmentation_version in {4, 5} and len(starts) >= 3:
         # A compact list of headings followed by the same numbered headings
         # later is likely a table of contents. Preserve its text as front matter.
-        runs: list[list[int]] = []
-        run = [starts[0]]
-        identities = {_numbered_heading_identity(headings[starts[0]])}
-        for previous, current in zip(starts, starts[1:]):
-            line_end = heading_ends[previous]
-            identity = _numbered_heading_identity(headings[current])
-            if not text[line_end:current].strip() and (identity is None or identity not in identities):
-                run.append(current)
-                identities.add(identity)
-            else:
-                runs.append(run)
-                run = [current]
-                identities = {identity}
-        runs.append(run)
-        ignored: set[int] = set()
-        for run in runs:
-            if len(run) < 3:
-                continue
-            later = {_numbered_heading_identity(headings[pos]) for pos in starts if pos > run[-1]}
-            for pos in run:
-                identity = _numbered_heading_identity(headings[pos])
-                if identity is not None and identity in later:
-                    ignored.add(pos)
+        def has_contents_prefix(pos: int) -> bool:
+            if segmentation_version != 5:
+                return False
+            prefix = text[max(0, pos - 2000):pos].splitlines()
+            for index in range(len(prefix) - 1, -1, -1):
+                label = prefix[index].strip().lstrip("#").strip().casefold().rstrip(":")
+                if label in {"contents", "table of contents"}:
+                    intervening = [line for line in prefix[index + 1:] if line.strip()]
+                    return len(intervening) <= 4 and sum(len(line) for line in intervening) <= 600
+            return False
+
+        def wrapped_repeated_heading(previous: int, current: int) -> bool:
+            """Accept one repeated, immediately following wrapped title line."""
+            gap = text[heading_ends[previous]:current].splitlines()
+            lines = [line.strip() for line in gap if line.strip()]
+            identity = _numbered_heading_identity(headings[previous])
+            if (not gap or not gap[0].strip() or len(lines) != 1 or len(lines[0]) > 160
+                    or identity is None or headings[previous].endswith(('.', '!', '?'))):
+                return False
+            for pos in starts:
+                if pos <= current or _numbered_heading_identity(headings[pos]) != identity:
+                    continue
+                next_end = min((end for end in (text.find("\n", heading_ends[pos]),
+                                                  text.find("\r", heading_ends[pos])) if end != -1),
+                               default=len(text))
+                following = text[heading_ends[pos]:next_end].strip()
+                if headings[pos] == headings[previous] and following == lines[0]:
+                    return True
+            return False
+
+        def contents_entries(use_extended: bool) -> set[int]:
+            runs: list[list[int]] = []
+            run = [starts[0]]
+            extended = use_extended and has_contents_prefix(run[0])
+            identity_for = _contents_heading_identity_v5 if extended else _numbered_heading_identity
+            identities = {identity_for(headings[starts[0]])}
+            for previous, current in zip(starts, starts[1:]):
+                line_end = heading_ends[previous]
+                identity = identity_for(headings[current])
+                adjacent = not text[line_end:current].strip()
+                if extended and not adjacent:
+                    adjacent = wrapped_repeated_heading(previous, current)
+                if adjacent and (identity is None or identity not in identities):
+                    run.append(current)
+                    identities.add(identity)
+                else:
+                    runs.append(run)
+                    run = [current]
+                    extended = use_extended and has_contents_prefix(current)
+                    identity_for = _contents_heading_identity_v5 if extended else _numbered_heading_identity
+                    identities = {identity_for(headings[current])}
+            runs.append(run)
+            ignored: set[int] = set()
+            for run in runs:
+                if len(run) < 3:
+                    continue
+                extended = use_extended and has_contents_prefix(run[0])
+                identity_for = _contents_heading_identity_v5 if extended else _numbered_heading_identity
+                later = {identity_for(headings[pos]) for pos in starts if pos > run[-1]}
+                if extended and sum(
+                    _numbered_heading_identity(headings[pos]) in later
+                    for pos in run if _numbered_heading_identity(headings[pos]) is not None
+                ) < 3:
+                    continue
+                for pos in run:
+                    identity = identity_for(headings[pos])
+                    if identity is not None and identity in later:
+                        ignored.add(pos)
+            return ignored
+
+        ignored = contents_entries(False)
+        if segmentation_version == 5:
+            ignored |= contents_entries(True)
         starts = [pos for pos in starts if pos not in ignored]
         headings = {pos: heading for pos, heading in headings.items() if pos not in ignored}
 
