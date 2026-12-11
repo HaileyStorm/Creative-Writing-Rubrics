@@ -139,7 +139,7 @@ def _local_evaluation_metadata(kind: str, text: str) -> dict[str, Any]:
     }
 
 
-def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_version: int = 5) -> dict[str, Any]:
+def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_version: int = 6) -> dict[str, Any]:
     """Split source text into source-preserving deterministic units.
 
     Explicit chapter-like headings are preferred.  When none exist, section
@@ -154,9 +154,9 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
     if not isinstance(artifact_id, str) or not artifact_id:
         raise HBQError("artifact_id must be a non-empty string")
 
-    if type(segmentation_version) is not int or segmentation_version not in {2, 3, 4, 5}:
+    if type(segmentation_version) is not int or segmentation_version not in {2, 3, 4, 5, 6}:
         raise HBQError("Unsupported long-form segmentation version")
-    heading_pattern = {2: _CHAPTER_HEADING, 3: _CHAPTER_HEADING_V3, 4: _CHAPTER_HEADING_V4, 5: _CHAPTER_HEADING_V4}[segmentation_version]
+    heading_pattern = {2: _CHAPTER_HEADING, 3: _CHAPTER_HEADING_V3, 4: _CHAPTER_HEADING_V4, 5: _CHAPTER_HEADING_V4, 6: _CHAPTER_HEADING_V4}[segmentation_version]
 
     lines = text.splitlines(keepends=True)
     starts: list[int] = []
@@ -171,11 +171,11 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
             heading_ends[offset] = offset + len(line)
         offset += len(line)
 
-    if segmentation_version in {4, 5} and len(starts) >= 3:
+    if segmentation_version in {4, 5, 6} and len(starts) >= 3:
         # A compact list of headings followed by the same numbered headings
         # later is likely a table of contents. Preserve its text as front matter.
         def has_contents_prefix(pos: int) -> bool:
-            if segmentation_version != 5:
+            if segmentation_version not in {5, 6}:
                 return False
             prefix = text[max(0, pos - 2000):pos].splitlines()
             for index in range(len(prefix) - 1, -1, -1):
@@ -245,8 +245,49 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
             return ignored
 
         ignored = contents_entries(False)
-        if segmentation_version == 5:
+        if segmentation_version in {5, 6}:
             ignored |= contents_entries(True)
+        if segmentation_version == 6:
+            # Some contents lines put an unpunctuated title after the number.
+            # A hyphen in a number can make just those entries look like a
+            # regular heading. Match a whole explicit list against later,
+            # standalone body headings before suppressing those boundaries.
+            list_line = re.compile(r'^\s*(chapter|part)\s+([a-z]+(?:-[a-z]+)?|[0-9]+)(?:\s+.*)?\s*$', re.I)
+            body_line = re.compile(r'^\s*(chapter|part)\s+([a-z]+(?:-[a-z]+)?|[0-9]+)\.?\s*$', re.I)
+            offsets = []
+            cursor = 0
+            for line in lines:
+                offsets.append(cursor)
+                cursor += len(line)
+            for i, line in enumerate(lines):
+                if line.strip().lstrip('#').strip().casefold().rstrip(':') not in {'contents', 'table of contents'}:
+                    continue
+                entries = []
+                blank_lines = 0
+                for j in range(i + 1, len(lines)):
+                    if not lines[j].strip():
+                        blank_lines += 1
+                        if entries and blank_lines >= 2:
+                            break
+                        continue
+                    blank_lines = 0
+                    match = list_line.fullmatch(lines[j].rstrip('\r\n'))
+                    if not match:
+                        break
+                    entries.append((offsets[j], tuple(x.casefold() for x in match.groups())))
+                if len(entries) < 3:
+                    continue
+                after = entries[-1][0]
+                later = set()
+                for pos in starts:
+                    if pos <= after:
+                        continue
+                    match = body_line.fullmatch(headings[pos])
+                    if match:
+                        later.add(tuple(x.casefold() for x in match.groups()))
+                repeated = {identity for _, identity in entries if identity in later}
+                if len(repeated) >= 3:
+                    ignored.update(pos for pos, identity in entries if identity in repeated and pos in headings)
         starts = [pos for pos in starts if pos not in ignored]
         headings = {pos: heading for pos, heading in headings.items() if pos not in ignored}
 
