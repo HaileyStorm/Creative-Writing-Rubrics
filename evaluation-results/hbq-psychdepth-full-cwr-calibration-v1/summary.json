@@ -1,0 +1,59 @@
+{
+  "equal_premise_mae": {
+    "fitted": 0.5347395985046722,
+    "fixed_linear": 0.5317382933333333,
+    "fixed_three": 0.5235333333333333,
+    "train_mean": 0.5222540740740741
+  },
+  "equal_premise_mse": {
+    "fitted": 0.39606213226848086,
+    "fixed_linear": 0.42678732575264,
+    "fixed_three": 0.3699653333333333,
+    "train_mean": 0.3741018694101509
+  },
+  "fitted_vs_train_mean_premises": {
+    "losses": 5,
+    "ties": 1,
+    "wins": 4
+  },
+  "floor_ceiling": {
+    "cwr_at_least_99": 0,
+    "cwr_at_most_1": 0,
+    "cwr_exact_0": 0,
+    "cwr_exact_100": 0,
+    "fitted_at_least_4": 0,
+    "fitted_at_most_2": 0,
+    "fitted_exact_1": 0,
+    "fitted_exact_5": 0
+  },
+  "limitations": [
+    "Post-result development diagnostic, not independent confirmation.",
+    "Premises are held out, but readers and prior exposure are shared.",
+    "Reference is the mean of five reader composites, not a direct pairwise vote.",
+    "Linear fit minimizes training MSE; the mean-absolute error is a held-out descriptive measure.",
+    "Saved prediction bindings do not independently authenticate provider or native history."
+  ],
+  "pairwise": {
+    "fitted": {
+      "credits": 58.5,
+      "prediction_ties": 6
+    },
+    "fixed_linear": {
+      "credits": 61.5,
+      "prediction_ties": 0
+    },
+    "fixed_three": {
+      "credits": 55.0,
+      "prediction_ties": 110
+    },
+    "train_mean": {
+      "credits": 55.0,
+      "prediction_ties": 110
+    }
+  },
+  "premises": 10,
+  "schema": "psychdepth_full_cwr_group_calibration_v1",
+  "stories": 51,
+  "within_premise_pairs": 110,
+  "zero_slope_folds": 1
+}
