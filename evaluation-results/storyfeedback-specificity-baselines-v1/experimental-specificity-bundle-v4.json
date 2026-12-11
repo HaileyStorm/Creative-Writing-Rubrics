@@ -1,0 +1,64 @@
+{
+  "artifact_types": [
+    "any"
+  ],
+  "bundle_id": "experiment.storyfeedback_specificity_v4",
+  "coverage_policy": {
+    "below_threshold_status": "PROVISIONAL",
+    "minimum_weighted_coverage": 0.8,
+    "score_interval_required_when_unassessed": true,
+    "whole_work_claims_require_whole_work_evidence": true
+  },
+  "domains": [
+    {
+      "components": [
+        {
+          "module_id": "experiment.storyfeedback_specificity_v4",
+          "weight": 1.0
+        }
+      ],
+      "domain_id": "specificity",
+      "points": 100,
+      "title": "Story specificity"
+    }
+  ],
+  "hard_gate_policy": {
+    "cannot_assess_is_unresolved": true,
+    "hard_gates_are_reported_separately": true,
+    "no_is_invalid": true,
+    "not_applicable_requires_condition_or_reason": true
+  },
+  "judge_policy": {
+    "artifact_assumed_ai_generated": true,
+    "avoid_length_and_ornament_bias": true,
+    "brief_evidence_required": true,
+    "do_not_invent_defects": true,
+    "judge_execution_not_intent": true,
+    "no_glazing": true,
+    "pairwise_finalists": false,
+    "private_chain_of_thought_not_requested": true,
+    "strict_but_fair": true,
+    "verdict_states": [
+      "YES",
+      "NO",
+      "NOT_APPLICABLE",
+      "CANNOT_ASSESS"
+    ]
+  },
+  "module_ids": [
+    "experiment.storyfeedback_specificity_v4"
+  ],
+  "notes": [
+    "Research only; no canonical rubric or historical scoring change."
+  ],
+  "penalty_modules": [],
+  "standard": {
+    "id": "HBQ-RS",
+    "version": "1.2.1"
+  },
+  "title": "Experimental StoryFeedback specificity",
+  "valid_scopes": [
+    "operation"
+  ],
+  "version": 1
+}

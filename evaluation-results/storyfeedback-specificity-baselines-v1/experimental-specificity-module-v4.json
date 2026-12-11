@@ -1,0 +1,63 @@
+{
+  "$schema": "../../schema/hbq_rubric.schema.json",
+  "activation": "Attach only for research on a feedback suggestion and its supplied story.",
+  "artifact_types": [
+    "any"
+  ],
+  "default_evidence_scope": {
+    "current_artifact": true,
+    "neighboring_units": 0,
+    "project_sources": "when supplied"
+  },
+  "description": "Research-only specificity judgment for feedback about a supplied story.",
+  "incompatible_with": [],
+  "kind": "procedure",
+  "modifier_actions": [],
+  "module_id": "experiment.storyfeedback_specificity_v4",
+  "notes": [
+    "Research-only candidate, adapted to an existing human-reference question; not an official preset."
+  ],
+  "owner_domains": [
+    "procedure.open_ended_critique"
+  ],
+  "requires": [],
+  "source_description": "Experimental criterion adapted to the StoryFeedback specificity question.",
+  "standard": {
+    "id": "HBQ-RS",
+    "version": "1.2.1"
+  },
+  "title": "Experimental story-specific feedback",
+  "tree": [
+    {
+      "children": [
+        {
+          "applies_when": "The feedback contains a suggestion about the supplied story; otherwise use NOT_APPLICABLE. Use CANNOT_ASSESS when the supplied story or feedback is insufficient to judge specificity.",
+          "criterion_key": "experiment.storyfeedback_specificity_v4.specific_to_story",
+          "evidence_policy": {
+            "minimum_references": 1,
+            "reference_style": "artifact span, unit ID, timestamp, or source ID",
+            "required": true
+          },
+          "id": "experiment.storyfeedback_specificity_v4.specific_to_story",
+          "pass_answer": "YES",
+          "question_type": "scored",
+          "severity": "material",
+          "tags": [],
+          "text": "Independently of correctness or helpfulness, is the feedback specific to this supplied story rather than vague enough to apply unchanged to many other stories?",
+          "type": "question",
+          "weight": 1.0
+        }
+      ],
+      "id": "experiment.storyfeedback_specificity_v4.quality",
+      "score_mode": "weighted_mean",
+      "tags": [],
+      "title": "Story-specific feedback",
+      "type": "group",
+      "weight": 1.0
+    }
+  ],
+  "valid_scopes": [
+    "operation"
+  ],
+  "version": 1
+}
