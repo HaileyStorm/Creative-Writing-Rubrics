@@ -1138,6 +1138,18 @@ def score_bundle(
         weighted_coverage = sum((points / active_points) * (assessed / applicable)
                                 for points, passed, assessed, unassessed, applicable, confidence in normalization_terms
                                 if applicable > 0)
+    # Subnormal point-weighted coverage can lose the assessed share even
+    # when the normalization factor is finite. Normalize first in that case.
+    if active_points > 0 and any(
+        _underflowed_product(points, assessed / applicable)
+        for points, passed, assessed, unassessed, applicable, confidence in normalization_terms
+        if applicable > 0
+    ):
+        weighted_coverage = math.fsum(
+            (points / active_points) * (assessed / applicable)
+            for points, passed, assessed, unassessed, applicable, confidence in normalization_terms
+            if applicable > 0
+        )
     if observed_point_capacity > 0 and not math.isfinite(observed_factor):
         base_observed = 100.0 * sum((points / observed_point_capacity) * (passed / assessed)
                                     for points, passed, assessed, unassessed, applicable, confidence in normalization_terms
