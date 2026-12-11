@@ -12,7 +12,7 @@ from jsonschema import Draft202012Validator
 
 from . import core, runner, scoring_v2
 from .runner_v2 import _canonical_projection
-from .strict_input import _unique_object, load_structured_input
+from .strict_input import _check_tree, _reject_constant, _unique_object, load_structured_input
 from .weights import materialize_weight_profile
 
 
@@ -22,9 +22,11 @@ def _sha256(path: Path) -> str:
 
 def _json(path: Path) -> dict[str, Any]:
     try:
-        value = json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
-        raise core.HBQError(f"Invalid verifier JSON: {path}") from exc
+        value = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=_unique_object,
+                           parse_constant=_reject_constant)
+        _check_tree(value, set(), set())
+    except (OSError, UnicodeError, ValueError, RecursionError) as exc:
+        raise core.HBQError(f"Invalid verifier JSON: {exc}") from exc
     if not isinstance(value, dict):
         raise core.HBQError(f"Verifier JSON must be an object: {path}")
     return value

@@ -75,8 +75,8 @@ During replay the verifier distinguishes JSON booleans from numeric 0 and 1
 when comparing reconstructed configuration, checkpoint batch numbers, verdicts
 and score reports.
 Numerically equal integer and floating-point representations remain compatible.
-The verifier reads its locally generated `score.json` and `score.v2.json`
-using unique-key, finite JSON parsing. A previously accepted score file with
+The verifier reads its locally generated run manifest, inspected checkpoint
+objects, `score.json` and `score.v2.json` using unique-key, finite JSON parsing. A previously accepted score file with
 duplicate keys or non-finite values is rejected as ambiguous; this does not
 change the recorded model-response parsing policy or rewrite saved bytes. The verifier also rejects duplicate object keys in
 its generated `verdicts.jsonl` records; the historical policy for raw model
