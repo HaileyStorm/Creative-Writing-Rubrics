@@ -1,0 +1,106 @@
+{
+  "groups": 24,
+  "limitations": [
+    "Exploratory previously opened development panel; not prospective confirmation.",
+    "Prompt-group holdout does not isolate shared writers, raters or prior model exposure.",
+    "Direct six-dimension outputs, not full CWR.",
+    "Scalar-derived pairs are not direct human pairwise votes."
+  ],
+  "mean_group_mae": {
+    "baseline": 1.2719907407407407,
+    "child20": 0.896875,
+    "fixed_shift": 0.75,
+    "fixed_three": 0.8240740740740741,
+    "offset": 0.6359953703703703,
+    "train_median": 0.6296296296296297
+  },
+  "mean_group_mae_by_dimension": {
+    "Coherence": {
+      "baseline": 1.8888888888888888,
+      "child20": 1.0131944444444445,
+      "fixed_shift": 1.0763888888888888,
+      "fixed_three": 0.5069444444444444,
+      "offset": 0.5833333333333334,
+      "train_median": 0.5486111111111112
+    },
+    "Complexity": {
+      "baseline": 1.1909722222222223,
+      "child20": 0.8881944444444445,
+      "fixed_shift": 0.670138888888889,
+      "fixed_three": 0.861111111111111,
+      "offset": 0.6597222222222223,
+      "train_median": 0.6111111111111112
+    },
+    "Empathy": {
+      "baseline": 1.1180555555555556,
+      "child20": 0.7430555555555556,
+      "fixed_shift": 0.6805555555555556,
+      "fixed_three": 0.9375,
+      "offset": 0.6875,
+      "train_median": 0.6875000000000001
+    },
+    "Engagement": {
+      "baseline": 1.4409722222222223,
+      "child20": 1.0430555555555556,
+      "fixed_shift": 0.7395833333333334,
+      "fixed_three": 0.736111111111111,
+      "offset": 0.65625,
+      "train_median": 0.6666666666666665
+    },
+    "Relevance": {
+      "baseline": 1.2326388888888888,
+      "child20": 1.0590277777777777,
+      "fixed_shift": 0.6770833333333334,
+      "fixed_three": 0.7708333333333334,
+      "offset": 0.6354166666666666,
+      "train_median": 0.7569444444444443
+    },
+    "Surprise": {
+      "baseline": 0.7604166666666666,
+      "child20": 0.6347222222222222,
+      "fixed_shift": 0.65625,
+      "fixed_three": 1.1319444444444444,
+      "offset": 0.59375,
+      "train_median": 0.5069444444444444
+    }
+  },
+  "offset_vs_training_median": {
+    "losses": 13,
+    "ties": 0,
+    "wins": 11
+  },
+  "schema": "hanna_group_heldout_calibration_v1",
+  "stories": 48,
+  "within_group_direction": {
+    "baseline": {
+      "credits": 66.0,
+      "non_tied_reference_pairs": 118,
+      "prediction_ties": 56
+    },
+    "child20": {
+      "credits": 72.0,
+      "non_tied_reference_pairs": 118,
+      "prediction_ties": 28
+    },
+    "fixed_shift": {
+      "credits": 66.0,
+      "non_tied_reference_pairs": 118,
+      "prediction_ties": 56
+    },
+    "fixed_three": {
+      "credits": 59.0,
+      "non_tied_reference_pairs": 118,
+      "prediction_ties": 118
+    },
+    "offset": {
+      "credits": 66.0,
+      "non_tied_reference_pairs": 118,
+      "prediction_ties": 56
+    },
+    "train_median": {
+      "credits": 59.0,
+      "non_tied_reference_pairs": 118,
+      "prediction_ties": 118
+    }
+  }
+}
