@@ -22,3 +22,16 @@ A further fixed-rule comparison applies the previously selected V11 post-hoc cal
 `aggregate-shift.json` contains this aggregate-only comparison. `project-shift.py PRIVATE_AGGREGATE NEW_OUTPUT` verifies and projects the retained private aggregate; it does not reconstruct the original study or expose individual scores.
 
 The shift did not change the baseline's same-prompt ordering on this panel. The original scores were within [0,5], and no shifted score exceeded 5, so clipping changed none: every six-dimension story mean increased by exactly one. Consequently its ordering still agrees with the human composite on 11 of 24 pairs (8 reversed and 5 tied). The lower absolute error is an improvement on this panel's calibration metric; it does not demonstrate improved discrimination or ranking.
+
+The same comparison by dimension shows why the overall averages should not be treated as uniform improvement. The table reports equal-group mean absolute error; lower is better.
+
+| Dimension | Baseline | Baseline +1 | Child20 | Constant 3 |
+| --- | ---: | ---: | ---: | ---: |
+| Relevance | 1.2326 | 0.6771 | 1.0590 | 0.7708 |
+| Coherence | 1.8889 | 1.0764 | 1.0132 | 0.5069 |
+| Empathy | 1.1181 | 0.6806 | 0.7431 | 0.9375 |
+| Surprise | 0.7604 | 0.6562 | 0.6347 | 1.1319 |
+| Engagement | 1.4410 | 0.7396 | 1.0431 | 0.7361 |
+| Complexity | 1.1910 | 0.6701 | 0.8882 | 0.8611 |
+
+The shifted baseline has lower error than the constant on four dimensions, while the constant has lower error on coherence and slightly on engagement. Child20 has lower error than the shift on coherence and surprise. These post-hoc descriptive contrasts reuse the same 48 development stories and annotations; they are not independent tests, a human validation of the full CWR rubric, or a reason to promote a candidate. [Aggregate values and paired-group counts](aggregate-dimension-v1.json) retain exact ratios. The source-bound private analyzer has SHA-256 `3fa65e94727ecea409fbaa350a1af074d73ad30dc407f64ae2dbc820fa446b02` and recomputed the earlier four overall MAEs before producing this breakdown; it is not a replay of the original provider calls.

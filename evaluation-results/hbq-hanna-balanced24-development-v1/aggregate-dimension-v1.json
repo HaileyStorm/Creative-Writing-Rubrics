@@ -1,0 +1,369 @@
+{
+  "dimensions": {
+    "Coherence": {
+      "mean_group_mae": {
+        "baseline": {
+          "decimal": 1.8888888888888888,
+          "denominator": 480000000000000000,
+          "numerator": 906666666666666653
+        },
+        "child20": {
+          "decimal": 1.0131944444444445,
+          "denominator": 480000000000000000,
+          "numerator": 486333333333333331
+        },
+        "fixed_three": {
+          "decimal": 0.5069444444444444,
+          "denominator": 480000000000000000,
+          "numerator": 243333333333333347
+        },
+        "shifted": {
+          "decimal": 1.0763888888888888,
+          "denominator": 160000000000000000,
+          "numerator": 172222222222222219
+        }
+      },
+      "shifted_vs": {
+        "baseline": {
+          "denominator": 24,
+          "losses": 0,
+          "shifted_minus_comparator": {
+            "decimal": -0.8125,
+            "denominator": 120000000000000000,
+            "numerator": -97499999999999999
+          },
+          "ties": 2,
+          "wins": 22
+        },
+        "child20": {
+          "denominator": 24,
+          "losses": 10,
+          "shifted_minus_comparator": {
+            "decimal": 0.06319444444444443,
+            "denominator": 240000000000000000,
+            "numerator": 15166666666666663
+          },
+          "ties": 5,
+          "wins": 9
+        },
+        "fixed_three": {
+          "denominator": 24,
+          "losses": 20,
+          "shifted_minus_comparator": {
+            "decimal": 0.5694444444444444,
+            "denominator": 48000000000000000,
+            "numerator": 27333333333333331
+          },
+          "ties": 2,
+          "wins": 2
+        }
+      }
+    },
+    "Complexity": {
+      "mean_group_mae": {
+        "baseline": {
+          "decimal": 1.1909722222222223,
+          "denominator": 120000000000000000,
+          "numerator": 142916666666666671
+        },
+        "child20": {
+          "decimal": 0.8881944444444445,
+          "denominator": 9600000000000000,
+          "numerator": 8526666666666667
+        },
+        "fixed_three": {
+          "decimal": 0.861111111111111,
+          "denominator": 240000000000000000,
+          "numerator": 206666666666666663
+        },
+        "shifted": {
+          "decimal": 0.670138888888889,
+          "denominator": 12000000000000000,
+          "numerator": 8041666666666667
+        }
+      },
+      "shifted_vs": {
+        "baseline": {
+          "denominator": 24,
+          "losses": 2,
+          "shifted_minus_comparator": {
+            "decimal": -0.5208333333333334,
+            "denominator": 120000000000000000,
+            "numerator": -62500000000000001
+          },
+          "ties": 4,
+          "wins": 18
+        },
+        "child20": {
+          "denominator": 24,
+          "losses": 5,
+          "shifted_minus_comparator": {
+            "decimal": -0.21805555555555556,
+            "denominator": 16000000000000000,
+            "numerator": -3488888888888889
+          },
+          "ties": 5,
+          "wins": 14
+        },
+        "fixed_three": {
+          "denominator": 24,
+          "losses": 6,
+          "shifted_minus_comparator": {
+            "decimal": -0.19097222222222218,
+            "denominator": 240000000000000000,
+            "numerator": -45833333333333323
+          },
+          "ties": 1,
+          "wins": 17
+        }
+      }
+    },
+    "Empathy": {
+      "mean_group_mae": {
+        "baseline": {
+          "decimal": 1.1180555555555556,
+          "denominator": 80000000000000000,
+          "numerator": 89444444444444447
+        },
+        "child20": {
+          "decimal": 0.7430555555555556,
+          "denominator": 12000000000000000,
+          "numerator": 8916666666666667
+        },
+        "fixed_three": {
+          "decimal": 0.9375,
+          "denominator": 120000000000000000,
+          "numerator": 112499999999999999
+        },
+        "shifted": {
+          "decimal": 0.6805555555555556,
+          "denominator": 240000000000000000,
+          "numerator": 163333333333333337
+        }
+      },
+      "shifted_vs": {
+        "baseline": {
+          "denominator": 24,
+          "losses": 6,
+          "shifted_minus_comparator": {
+            "decimal": -0.4375,
+            "denominator": 60000000000000000,
+            "numerator": -26250000000000001
+          },
+          "ties": 2,
+          "wins": 16
+        },
+        "child20": {
+          "denominator": 24,
+          "losses": 8,
+          "shifted_minus_comparator": {
+            "decimal": -0.06250000000000001,
+            "denominator": 80000000000000000,
+            "numerator": -5000000000000001
+          },
+          "ties": 4,
+          "wins": 12
+        },
+        "fixed_three": {
+          "denominator": 24,
+          "losses": 3,
+          "shifted_minus_comparator": {
+            "decimal": -0.2569444444444444,
+            "denominator": 240000000000000000,
+            "numerator": -61666666666666661
+          },
+          "ties": 7,
+          "wins": 14
+        }
+      }
+    },
+    "Engagement": {
+      "mean_group_mae": {
+        "baseline": {
+          "decimal": 1.4409722222222223,
+          "denominator": 80000000000000000,
+          "numerator": 115277777777777777
+        },
+        "child20": {
+          "decimal": 1.0430555555555556,
+          "denominator": 240000000000000000,
+          "numerator": 250333333333333331
+        },
+        "fixed_three": {
+          "decimal": 0.736111111111111,
+          "denominator": 48000000000000000,
+          "numerator": 35333333333333333
+        },
+        "shifted": {
+          "decimal": 0.7395833333333334,
+          "denominator": 96,
+          "numerator": 71
+        }
+      },
+      "shifted_vs": {
+        "baseline": {
+          "denominator": 24,
+          "losses": 1,
+          "shifted_minus_comparator": {
+            "decimal": -0.7013888888888888,
+            "denominator": 240000000000000000,
+            "numerator": -168333333333333331
+          },
+          "ties": 4,
+          "wins": 19
+        },
+        "child20": {
+          "denominator": 24,
+          "losses": 3,
+          "shifted_minus_comparator": {
+            "decimal": -0.3034722222222222,
+            "denominator": 80000000000000000,
+            "numerator": -24277777777777777
+          },
+          "ties": 4,
+          "wins": 17
+        },
+        "fixed_three": {
+          "denominator": 24,
+          "losses": 10,
+          "shifted_minus_comparator": {
+            "decimal": 0.003472222222222229,
+            "denominator": 48000000000000000,
+            "numerator": 166666666666667
+          },
+          "ties": 3,
+          "wins": 11
+        }
+      }
+    },
+    "Relevance": {
+      "mean_group_mae": {
+        "baseline": {
+          "decimal": 1.2326388888888888,
+          "denominator": 160000000000000000,
+          "numerator": 197222222222222223
+        },
+        "child20": {
+          "decimal": 1.0590277777777777,
+          "denominator": 480000000000000000,
+          "numerator": 508333333333333339
+        },
+        "fixed_three": {
+          "decimal": 0.7708333333333334,
+          "denominator": 96000000000000000,
+          "numerator": 73999999999999999
+        },
+        "shifted": {
+          "decimal": 0.6770833333333334,
+          "denominator": 480000000000000000,
+          "numerator": 325000000000000009
+        }
+      },
+      "shifted_vs": {
+        "baseline": {
+          "denominator": 24,
+          "losses": 1,
+          "shifted_minus_comparator": {
+            "decimal": -0.5555555555555556,
+            "denominator": 24000000000000000,
+            "numerator": -13333333333333333
+          },
+          "ties": 5,
+          "wins": 18
+        },
+        "child20": {
+          "denominator": 24,
+          "losses": 4,
+          "shifted_minus_comparator": {
+            "decimal": -0.3819444444444444,
+            "denominator": 16000000000000000,
+            "numerator": -6111111111111111
+          },
+          "ties": 4,
+          "wins": 16
+        },
+        "fixed_three": {
+          "denominator": 24,
+          "losses": 9,
+          "shifted_minus_comparator": {
+            "decimal": -0.09374999999999997,
+            "denominator": 240000000000000000,
+            "numerator": -22499999999999993
+          },
+          "ties": 4,
+          "wins": 11
+        }
+      }
+    },
+    "Surprise": {
+      "mean_group_mae": {
+        "baseline": {
+          "decimal": 0.7604166666666666,
+          "denominator": 40000000000000000,
+          "numerator": 30416666666666667
+        },
+        "child20": {
+          "decimal": 0.6347222222222222,
+          "denominator": 240000000000000000,
+          "numerator": 152333333333333333
+        },
+        "fixed_three": {
+          "decimal": 1.1319444444444444,
+          "denominator": 240000000000000000,
+          "numerator": 271666666666666669
+        },
+        "shifted": {
+          "decimal": 0.65625,
+          "denominator": 32,
+          "numerator": 21
+        }
+      },
+      "shifted_vs": {
+        "baseline": {
+          "denominator": 24,
+          "losses": 9,
+          "shifted_minus_comparator": {
+            "decimal": -0.10416666666666667,
+            "denominator": 40000000000000000,
+            "numerator": -4166666666666667
+          },
+          "ties": 4,
+          "wins": 11
+        },
+        "child20": {
+          "denominator": 24,
+          "losses": 11,
+          "shifted_minus_comparator": {
+            "decimal": 0.021527777777777778,
+            "denominator": 240000000000000000,
+            "numerator": 5166666666666667
+          },
+          "ties": 3,
+          "wins": 10
+        },
+        "fixed_three": {
+          "denominator": 24,
+          "losses": 2,
+          "shifted_minus_comparator": {
+            "decimal": -0.4756944444444445,
+            "denominator": 240000000000000000,
+            "numerator": -114166666666666669
+          },
+          "ties": 4,
+          "wins": 18
+        }
+      }
+    }
+  },
+  "groups": 24,
+  "limitations": [
+    "Post-hoc analysis of already opened, exposure-uncertain development data; not independent confirmation.",
+    "Direct six-dimension scores, not canonical full CWR leaf scoring.",
+    "Same 48 stories, six dimensions and 24 prompt groups; dependencies preclude independent-observation claims.",
+    "Original 25-group primary incomplete; all finite scores retained even when coverage is false."
+  ],
+  "rule": "baseline + 1 clipped to [1,5], selected post hoc on prior development data",
+  "schema": "hanna_balanced24_shift_dimension_v1",
+  "source_aggregate_sha256": "de4aeb4676101158bcc2c1065e4b5decc36a008b1063ab6cb5310c5cbf2b467e",
+  "stories": 48
+}
