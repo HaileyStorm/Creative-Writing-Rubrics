@@ -1,0 +1,40 @@
+{
+  "cleaned_sha256": "53acb993f7fbe507646a35bd302c41a82d5f18b0058898792869e4f19e84b4f3",
+  "documented_id_slot_matches": {
+    "unmatched": 42159
+  },
+  "duplicate_text_groups": 0,
+  "excerpt_rows": 56,
+  "excerpt_sha256": "1413d9f643326a5fd663d44dae24269cafbdc4969949d205cc59f0b6026fe4d5",
+  "excerpt_texts_with_replacement_character": 0,
+  "golden_by_match_count": {
+    "false_3": 11090,
+    "true_0": 2963
+  },
+  "limits": [
+    "All CSV rows, including individual choices, comments, demographic fields and excerpt text, were decoded in process; only structural aggregates are retained here.",
+    "The initial inspection inadvertently printed the first rows, including excerpt text and a comparison record; this is prior exposure.",
+    "Flags and column positions follow released source, not independent validation of historic UI or dataset cleaning.",
+    "An exact text match supports repository-internal linkage, not author/source rights or provenance authenticity.",
+    "Multiple rows can share a unit, worker, excerpt or book and are not independent human samples."
+  ],
+  "matches_per_row": {
+    "0": 2963,
+    "3": 11090
+  },
+  "non_golden_text_joined_unit_count": 1680,
+  "policy": "literary_style_corpus3_text_join_v2",
+  "row_counts_by_golden_flag": {
+    "false": 11090,
+    "true": 2963
+  },
+  "unique_excerpt_ids": 56,
+  "unique_excerpt_texts": 56,
+  "unit_row_count_distribution": {
+    "5": 60,
+    "6": 560,
+    "7": 1050,
+    "8": 10
+  },
+  "units_with_multiple_ordered_triplets": 0
+}

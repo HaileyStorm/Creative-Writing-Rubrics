@@ -1,0 +1,25 @@
+{
+  "cleaned_archive_sha256": "53acb993f7fbe507646a35bd302c41a82d5f18b0058898792869e4f19e84b4f3",
+  "counts": {
+    "units_nonunanimous_majority": 1405,
+    "units_tied": 124,
+    "units_unanimous": 151
+  },
+  "equal_unit_mean_pair_agreement": 0.559807256235826,
+  "excerpt_sha256": "1413d9f643326a5fd663d44dae24269cafbdc4969949d205cc59f0b6026fe4d5",
+  "golden_rows_excluded": 2963,
+  "limits": [
+    "Released cleaned judgments only: filter and worker selection can bias the sample.",
+    "Repeated workers and excerpts make pairs and units dependent; no confidence interval or population inference.",
+    "Style similarity is not quality; two-choice agreement includes chance agreement and cannot establish accuracy.",
+    "Outcomes were read from previously exposed development data; no individual choice, text, comments or worker identity is output."
+  ],
+  "matching_within_unit_pairs": 17534,
+  "non_golden_rows": 11090,
+  "policy": "literary_style_corpus3_reader_agreement_v1",
+  "pooled_pair_agreement": 0.5596552824768593,
+  "source_join_sha256": "1931061caa7e6fe9f861bc1a46a3423237eec357cc421fb9a3ea0ddb305e32ee",
+  "units_included": 1680,
+  "units_total": 1680,
+  "within_unit_vote_pairs": 31330
+}
