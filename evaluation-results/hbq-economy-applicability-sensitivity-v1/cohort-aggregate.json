@@ -1,0 +1,39 @@
+{
+  "cannot_assess_coverage_shift": {
+    "count": 34,
+    "max": -0.0043,
+    "mean": -0.004521,
+    "min": -0.0046
+  },
+  "cases": 51,
+  "hypothetical_score_shifts_for_saved_not_applicable": {
+    "CANNOT_ASSESS": {
+      "count": 34,
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0
+    },
+    "YES": {
+      "count": 34,
+      "max": 0.4112,
+      "mean": 0.375824,
+      "min": 0.3162
+    }
+  },
+  "limitations": "Post-hoc selected complete development subset. Direct scorer probes retain original evidence and explanations; they are not admitted verdicts or proof that any saved state was wrong. No human references, new judgments, or provider calls. Reproduced saved numeric fields do not attest the historical binary or establish generalization.",
+  "policy": "saved_flattening_cohort_sensitivity_v1",
+  "saved_state_counts": {
+    "NO": 1,
+    "NOT_APPLICABLE": 34,
+    "YES": 16
+  },
+  "source_pins": {
+    "bundle_sha256": "f723c79e7061cd4fbc8715010d4453760fd14f08c56ecb712756d5624b39ae75",
+    "inventory_sha256": "8e0bb85e7cdf1d5872ecfdbd83153ab4a037e18956ec8c592d87b3a993988cc3",
+    "registry_sha256": "ea3a62183cae49b9d56f2254ed852d8139de369e38101a17f7fc31e8e0bba206",
+    "scorer_sha256": "47b7c589f83969d3112bf9db0ba842eac5a63fe5efa8a19249ab44afc8901b3e"
+  },
+  "status_transitions_across_both_alternatives": {
+    "SCORED->SCORED": 68
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "baseline": {
+    "active_nominal_points": 100.0,
+    "coverage": 0.9886,
+    "final_score": {
+      "lower": 57.5063,
+      "observed": 58.3928,
+      "upper": 58.6492
+    },
+    "inactive_points_reallocated": 0.0,
+    "status": "SCORED"
+  },
+  "bundle_sha256": "f723c79e7061cd4fbc8715010d4453760fd14f08c56ecb712756d5624b39ae75",
+  "case": 6,
+  "checkpoint_sha256": "28faf2ee247257efd774802b343a1635bd20ab85b698e19764a4fedbc2b0c29f",
+  "hypothetical": {
+    "CANNOT_ASSESS": {
+      "active_nominal_points": 100.0,
+      "coverage": 0.984,
+      "final_score": {
+        "lower": 57.4089,
+        "observed": 58.3928,
+        "upper": 59.0063
+      },
+      "inactive_points_reallocated": 0.0,
+      "status": "SCORED"
+    },
+    "YES": {
+      "active_nominal_points": 100.0,
+      "coverage": 0.9886,
+      "final_score": {
+        "lower": 57.8635,
+        "observed": 58.7499,
+        "upper": 59.0063
+      },
+      "inactive_points_reallocated": 0.0,
+      "status": "SCORED"
+    }
+  },
+  "limitations": "Hypothetical direct-score replay of one outcome-selected case, with original evidence and all other verdicts retained. It is not a new judgment, proof of an error, native authentication, human alignment or a proposed automatic recoding.",
+  "original_state": "NOT_APPLICABLE",
+  "policy": "single_leaf_applicability_sensitivity_v1",
+  "question_id": "core.economy_and_relevance.no_flattening",
+  "registry_sha256": "ea3a62183cae49b9d56f2254ed852d8139de369e38101a17f7fc31e8e0bba206",
+  "saved_score_sha256": "4e31cf0c47f9c3db929d82a87a10bfc054bd94a982f79030b7c1abbf10d28121",
+  "saved_verdicts_sha256": "2d1dae7157261e1df5905872f244ea69345a810003dd122d749686c5119184e0",
+  "scorer_sha256": "47b7c589f83969d3112bf9db0ba842eac5a63fe5efa8a19249ab44afc8901b3e"
+}
