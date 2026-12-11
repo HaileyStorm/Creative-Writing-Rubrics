@@ -1,0 +1,15 @@
+# Selected alignment and repeatability evidence
+
+The existing results do **not** yet establish a general alignment improvement or justify promoting a candidate. This register brings together four published development results with their different populations and limitations. It adds no judgments, human labels, model calls or new statistical estimates.
+
+| Evidence | Scope | Finding |
+| --- | --- | --- |
+| [Dryad matched methods](../hbq-dryad-matched-methods-development-v1/README.md) | 12 stories for three methods; a different 10-story subset for four | On the 12, correlations with pooled well-written means were 0.508 for a reconstructed Grok-labeled result, 0.455 for historical Sol and 0.480 for Oregon. Leaving out one story can reverse the Grok-minus-Sol difference. |
+| [Dryad frozen ladder](../hbq-dryad-matched-methods-development-v1/README.md) | 30 previously selected Sol development stories | The alternative changed no verdict states or scores. It did not exercise the intended mechanism in this cohort. |
+| [HF32 length baseline](../hbq-hf32-length-baseline-v1/README.md) | 19 matched works per reference axis, not necessarily the same 19 across axes | Word-count correlations were −0.406 with the expert reference and 0.174 with the reader reference; historical HBQ correlations were 0.293 and 0.390. These different constructs and cohorts are not a single leaderboard. |
+| [TTCW frozen ladder](../hbq-sol-ttcw-ladder-development-20261027/README.md) | 29 complete of 36 planned banks | The projection changed no banks. The candidate correlation was 0.686, versus 0.783 for an existing type/token-ratio control on the same 29 works. The original 33-shared-work rule remains unmet. |
+| [Historical repeatability](../hbq-multisample-repeatability-v1-completed-result-v1/README.md) | 11 items, six arms and five repetitions | HBQ's exact five-repeat leaf agreement was 0.787; pooled descriptive human-reference rho was −0.041. That pooled association mixes different items and rubric versions and is not a causal comparison. |
+
+The groups above overlap other project analyses; counts should not be summed into independent evidence. Human references differ across studies. Some historical scores are reconstructions, and repeated outputs and story pairs share underlying texts or raters. Short, selected and previously exposed cohorts do not establish generalization, independent confirmation, a human ceiling or a superior method. In particular, a zero-change ladder result is evidence that its trigger did not occur in that cohort, not proof that the mechanism can never help.
+
+With this repository checked out, `python evaluation-results/hbq-selected-evidence-register-v1/project.py .` verifies the five published aggregate hashes and emits the machine-readable register. It does not replay raw verdicts, source texts, human targets or native provider execution. The full program still needs its planned matched studies, prospective candidate evaluation, broader form coverage and appropriate release evidence.
