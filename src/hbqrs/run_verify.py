@@ -12,6 +12,7 @@ from jsonschema import Draft202012Validator
 
 from . import core, runner, scoring_v2
 from .runner_v2 import _canonical_projection
+from .strict_input import load_structured_input
 from .weights import materialize_weight_profile
 
 
@@ -26,6 +27,14 @@ def _json(path: Path) -> dict[str, Any]:
         raise core.HBQError(f"Invalid verifier JSON: {path}") from exc
     if not isinstance(value, dict):
         raise core.HBQError(f"Verifier JSON must be an object: {path}")
+    return value
+
+
+def _score_json(path: Path) -> dict[str, Any]:
+    """Read locally generated score JSON without ambiguous object keys."""
+    value, _ = load_structured_input(path)
+    if not isinstance(value, dict):
+        raise core.HBQError(f"Verifier score JSON must be an object: {path}")
     return value
 
 
@@ -499,11 +508,11 @@ def verify_binary_run(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[st
     parent = core.score_bundle(materialized_modules, materialized_bundle, persisted, artifact_id=execution["artifact_id"], task_contract=task)
     parent["weight_profile"] = weight_audit
     score_path = directory / "score.json"
-    if not _json_equivalent(_json(score_path), parent):
+    if not _json_equivalent(_score_json(score_path), parent):
         raise core.HBQError("score.json does not match deterministic v1 recomputation")
     _schema_errors(parent, _bound_file(frozen.get("score_v1_schema"), label="v1 score schema"))
     descendant_path = directory / "score.v2.json"
-    descendant = _json(descendant_path)
+    descendant = _score_json(descendant_path)
     expected_v2 = scoring_v2.score_bundle(materialized_modules, materialized_bundle, persisted, artifact_id=execution["artifact_id"], task_contract=task)
     expected_v2["weight_profile"] = weight_audit
     expected_v2["parent_score_sha256"] = _sha256(score_path)
