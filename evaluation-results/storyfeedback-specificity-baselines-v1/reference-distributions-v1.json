@@ -1,0 +1,80 @@
+{
+  "archive_sha256": "2f4bba59a6bd85a26607f33a855a7d1aaedff1db6901e09b73712c4e9e2fbcfd",
+  "dimensions": {
+    "correctness": {
+      "pairs": {
+        "different": 11,
+        "missing": 5,
+        "tie": 5
+      },
+      "records": {
+        "interior": 17,
+        "maximum": 18,
+        "minimum": 2,
+        "missing": 5
+      }
+    },
+    "error-detection": {
+      "pairs": {
+        "different": 9,
+        "missing": 5,
+        "tie": 7
+      },
+      "records": {
+        "interior": 15,
+        "maximum": 15,
+        "minimum": 7,
+        "missing": 5
+      }
+    },
+    "perfect-agree": {
+      "pairs": {
+        "different": 0,
+        "missing": 21,
+        "tie": 0
+      },
+      "records": {
+        "interior": 2,
+        "maximum": 0,
+        "minimum": 0,
+        "missing": 40
+      }
+    },
+    "relevance": {
+      "pairs": {
+        "different": 8,
+        "missing": 9,
+        "tie": 4
+      },
+      "records": {
+        "interior": 17,
+        "maximum": 3,
+        "minimum": 8,
+        "missing": 14
+      }
+    },
+    "specificity": {
+      "pairs": {
+        "different": 10,
+        "missing": 5,
+        "tie": 6
+      },
+      "records": {
+        "interior": 13,
+        "maximum": 19,
+        "minimum": 5,
+        "missing": 5
+      }
+    }
+  },
+  "limits": [
+    "Aggregates of existing human feedback ratings, not new judgments; record counts are not independent annotators.",
+    "Missingness and ties reflect the source annotation branching and available aggregate values; missing is not zero.",
+    "Perfect-agree applies only to relevant feedback, and relevance uses the uncorrupted original; do not compare unqualified conditions.",
+    "These development data and public examples were previously exposed; no CWR scores, inference, causal claim or promotion is established."
+  ],
+  "pairs": 21,
+  "plan_sha256": "a65662ad356cb2aff3e15445eb5d8e814cc2ab2afafc4c7cb7ea6ba4cae0b58f",
+  "policy": "storyfeedback_reference_distributions_v1",
+  "records": 42
+}
