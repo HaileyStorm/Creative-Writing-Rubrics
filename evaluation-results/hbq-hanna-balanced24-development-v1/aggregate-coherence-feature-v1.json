@@ -1,0 +1,44 @@
+{
+  "input_sha256": {
+    "prior_dimension_aggregate": "8dad9d41fb74d9e8eb63169da937cbca07d74b8c1816e9e021c0f62edf718251",
+    "public_metrics": "396b4a17884bc62fb1d7ff00c7426187b5d25e54220767966018345bba792ca7",
+    "public_texts": "d7f3bc84edca70a0c9f20a71b6a502e4167cbd0e7084a40cc0e91aee38a228c1"
+  },
+  "limitations": "Opened development panel, post-hoc comparison and direction; 24 prompts and shared raters/writers, prior exposure, differing contexts and unauthenticated saved metric execution. Direct rating arms are not full CWR scores. Similarity is not a calibrated quality score.",
+  "methods": {
+    "baseline": {
+      "prediction_ties": 15,
+      "spearman_reference": -0.03233860416230254,
+      "within_prompt_credit": 0.4375,
+      "within_prompt_credit_numerator": "21/2"
+    },
+    "child20": {
+      "prediction_ties": 4,
+      "spearman_reference": -0.15791377994918424,
+      "within_prompt_credit": 0.4375,
+      "within_prompt_credit_numerator": "21/2"
+    },
+    "feature": {
+      "prediction_ties": 0,
+      "spearman_reference": -0.293236735578747,
+      "within_prompt_credit": 0.4583333333333333,
+      "within_prompt_credit_numerator": "11"
+    },
+    "ttr": {
+      "prediction_ties": 0,
+      "spearman_reference": 0.39572885264438473,
+      "within_prompt_credit": 0.5833333333333334,
+      "within_prompt_credit_numerator": "14"
+    },
+    "words": {
+      "prediction_ties": 0,
+      "spearman_reference": 0.1587037312237355,
+      "within_prompt_credit": 0.5833333333333334,
+      "within_prompt_credit_numerator": "14"
+    }
+  },
+  "policy": "hanna_saved_coherence_comparison_v1",
+  "prompt_groups": 24,
+  "reference_ties": 6,
+  "stories": 48
+}

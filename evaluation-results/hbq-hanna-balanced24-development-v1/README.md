@@ -46,3 +46,20 @@ A post-hoc sensitivity resampled the same 24 prompt groups, with both stories an
 | Constant 3 | -0.0741 | [-0.2327, 0.0891] |
 
 The range against constant 3 includes differences in both directions. These are conditional, post-hoc Monte Carlo sensitivities for the observed groups, not population confidence intervals, probabilities of superiority, causal effects, or independent confirmation. Prompt groups are treated as exchangeable for this calculation; shared writers and annotators, nonrandom selection and prior exposure are not modeled. The calibration shift leaves ranking unchanged, as noted above. [Aggregate and calculation details](aggregate-bootstrap-v1.json); the source-bound private analyzer is identified by SHA-256 `bcd7190ecee71c841b0496890b2a7b96d11ccb0938e560faed8d0720edf5f346` and uses previously opened data that are not redistributed.
+
+
+## Saved coherence feature comparison
+
+For the same 48 stories, we matched an [author-provided text-feature inventory](https://github.com/grmarco/the-reader-is-the-metric) by exact text SHA-256. The fixed feature is mean embedding similarity between neighboring period-separated segments; higher similarity was treated as higher coherence. This is not a full quality score, and its historical computation is not independently authenticated. The comparison uses the already-opened human **coherence** mean, not the six-dimension composite above.
+
+| Method | Spearman with coherence reference | Within-prompt agreement credit | Prediction ties |
+| --- | ---: | ---: | ---: |
+| Direct baseline coherence rating | −0.032 | 0.438 | 15 |
+| Direct child20 coherence rating | −0.158 | 0.438 | 4 |
+| Saved adjacent-similarity feature | −0.293 | 0.458 | 0 |
+| Token count | 0.159 | 0.583 | 0 |
+| Raw type/token ratio | 0.396 | 0.583 | 0 |
+
+Each same-prompt pair gets one point for matching the human-mean order, zero for the opposite, and half a point for a tie in either order. Six of the 24 reference pairs are tied. The two direct arms are six-dimension model ratings, not full CWR leaf-bank scores; the text feature and lexical controls have different inputs and scales. This is a post-hoc comparison on the same previously opened, amended development panel; shared prompts and annotators, source exposure, derived metric provenance and context differences limit interpretation. It does not establish independent confirmation, causation, general superiority or a reason to promote a rubric candidate.
+
+[Aggregate values](aggregate-coherence-feature-v1.json) contain no individual texts or ratings. `project-coherence.py PRIVATE_AGGREGATE` verifies and projects the retained aggregate; it does not reconstruct the underlying data or authenticate the external metric's execution. The source-bound private analyzer has SHA-256 `2c0c94ed6cd4e23aa74caccd4c8d3e4dd8c1f225357405721c7b08cc5dd98bc2`; it verified the original 48-story panel and reproduced the prior coherence MAEs before calculating the matched comparison.
