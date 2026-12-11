@@ -1126,7 +1126,7 @@ def run_longform_judge(
         admit_bundle_selectors(modules, selector_bundle, selector_policy)
     artifact_id = artifact_id or source_path.stem
     segmentation_version = (selector_prior_configuration.get("segmentation_version", 2)
-                            if selector_prior_configuration is not None else 3)
+                            if selector_prior_configuration is not None else 4)
     segmentation = segment_longform(source["text"], artifact_id=artifact_id,
                                     segmentation_version=segmentation_version)
     eligible_unit_ids = [

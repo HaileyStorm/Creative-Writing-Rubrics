@@ -49,6 +49,23 @@ _CHAPTER_HEADING_V3 = re.compile(
     r"|(?:prologue|epilogue|interlude|afterword)(?:\s*[:.\-\u2014]\s*.+)?"
     r")(?:\s*)$", re.IGNORECASE,
 )
+# V4 additionally recognizes a terminal period, such as "CHAPTER II.".
+_CHAPTER_HEADING_V4 = re.compile(
+    _CHAPTER_HEADING_V3.pattern.replace(r"(?:\s*)$", r"\.?(?:\s*)$"), re.IGNORECASE
+)
+_NUMBERED_HEADING_ID = re.compile(
+    r"^(?:#{1,6}\s*)?(chapter|chap\.?|part|book)\s+([0-9]+|[a-z]+)", re.IGNORECASE
+)
+
+
+def _numbered_heading_identity(heading: str) -> tuple[str, str] | None:
+    match = _NUMBERED_HEADING_ID.match(heading)
+    if not match:
+        return None
+    kind, number = (part.casefold() for part in match.groups())
+    return ("chapter" if kind.startswith("chap") else kind, number)
+
+
 _SECTION_BREAK = re.compile(r"^\s*(?:\*{3,}|-{3,}|_{3,}|#{3,})\s*$")
 _GENERIC_GATE_TERMS = (
     "requested operation",
@@ -112,7 +129,7 @@ def _local_evaluation_metadata(kind: str, text: str) -> dict[str, Any]:
     }
 
 
-def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_version: int = 3) -> dict[str, Any]:
+def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_version: int = 4) -> dict[str, Any]:
     """Split source text into source-preserving deterministic units.
 
     Explicit chapter-like headings are preferred.  When none exist, section
@@ -127,20 +144,51 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
     if not isinstance(artifact_id, str) or not artifact_id:
         raise HBQError("artifact_id must be a non-empty string")
 
-    if type(segmentation_version) is not int or segmentation_version not in {2, 3}:
+    if type(segmentation_version) is not int or segmentation_version not in {2, 3, 4}:
         raise HBQError("Unsupported long-form segmentation version")
-    heading_pattern = _CHAPTER_HEADING if segmentation_version == 2 else _CHAPTER_HEADING_V3
+    heading_pattern = {2: _CHAPTER_HEADING, 3: _CHAPTER_HEADING_V3, 4: _CHAPTER_HEADING_V4}[segmentation_version]
 
     lines = text.splitlines(keepends=True)
     starts: list[int] = []
     headings: dict[int, str] = {}
+    heading_ends: dict[int, int] = {}
     offset = 0
     for line in lines:
         visible = line.rstrip("\r\n")
         if heading_pattern.fullmatch(visible.strip()):
             starts.append(offset)
             headings[offset] = visible.strip().lstrip("#").strip()
+            heading_ends[offset] = offset + len(line)
         offset += len(line)
+
+    if segmentation_version == 4 and len(starts) >= 3:
+        # A compact list of headings followed by the same numbered headings
+        # later is likely a table of contents. Preserve its text as front matter.
+        runs: list[list[int]] = []
+        run = [starts[0]]
+        identities = {_numbered_heading_identity(headings[starts[0]])}
+        for previous, current in zip(starts, starts[1:]):
+            line_end = heading_ends[previous]
+            identity = _numbered_heading_identity(headings[current])
+            if not text[line_end:current].strip() and (identity is None or identity not in identities):
+                run.append(current)
+                identities.add(identity)
+            else:
+                runs.append(run)
+                run = [current]
+                identities = {identity}
+        runs.append(run)
+        ignored: set[int] = set()
+        for run in runs:
+            if len(run) < 3:
+                continue
+            later = {_numbered_heading_identity(headings[pos]) for pos in starts if pos > run[-1]}
+            for pos in run:
+                identity = _numbered_heading_identity(headings[pos])
+                if identity is not None and identity in later:
+                    ignored.add(pos)
+        starts = [pos for pos in starts if pos not in ignored]
+        headings = {pos: heading for pos, heading in headings.items() if pos not in ignored}
 
     kinds: dict[int, str] = {}
     if starts:
