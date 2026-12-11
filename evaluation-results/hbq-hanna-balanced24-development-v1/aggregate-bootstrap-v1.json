@@ -1,0 +1,63 @@
+{
+  "contrasts": {
+    "baseline": {
+      "conditional_bootstrap_percentile_95": [
+        -0.6724537037037037,
+        -0.3587962962962963
+      ],
+      "conditional_resamples_nonnegative_fraction": 0.0,
+      "leave_one_group_out_range": [
+        -0.5700483091787439,
+        -0.501207729468599
+      ],
+      "losses": 3,
+      "shifted_minus_comparator_mean_group_mae": -0.5219907407407408,
+      "ties": 1,
+      "wins": 20
+    },
+    "child20": {
+      "conditional_bootstrap_percentile_95": [
+        -0.22974537037037038,
+        -0.05486111111111111
+      ],
+      "conditional_resamples_nonnegative_fraction": 0.0014,
+      "leave_one_group_out_range": [
+        -0.1786231884057971,
+        -0.13333333333333333
+      ],
+      "losses": 4,
+      "shifted_minus_comparator_mean_group_mae": -0.146875,
+      "ties": 0,
+      "wins": 20
+    },
+    "fixed_three": {
+      "conditional_bootstrap_percentile_95": [
+        -0.23265335648148144,
+        0.08912037037037035
+      ],
+      "conditional_resamples_nonnegative_fraction": 0.1801,
+      "leave_one_group_out_range": [
+        -0.12016908212560386,
+        -0.03079710144927536
+      ],
+      "losses": 10,
+      "shifted_minus_comparator_mean_group_mae": -0.07407407407407407,
+      "ties": 0,
+      "wins": 14
+    }
+  },
+  "dimensions": 6,
+  "draws": 20000,
+  "groups": 24,
+  "limitations": [
+    "Post-hoc rule and already-opened development panel; no independent validation or promotion.",
+    "Prompt groups are resampled as if exchangeable; shared writers, raters and nonrandom selection are not modeled.",
+    "Intervals are conditional descriptive Monte Carlo sensitivities, not population confidence, causal effects, p-values, or posterior probabilities.",
+    "Direct six-dimension scores, not full rubric scores; individual ratings and group results are not emitted."
+  ],
+  "policy": "hanna_balanced24_posthoc_paired_group_resampling_v1",
+  "seed": 20261211,
+  "source_aggregate_sha256": "de4aeb4676101158bcc2c1065e4b5decc36a008b1063ab6cb5310c5cbf2b467e",
+  "source_dimension_script_sha256": "3fa65e94727ecea409fbaa350a1af074d73ad30dc407f64ae2dbc820fa446b02",
+  "stories": 48
+}

@@ -35,3 +35,14 @@ The same comparison by dimension shows why the overall averages should not be tr
 | Complexity | 1.1910 | 0.6701 | 0.8882 | 0.8611 |
 
 The shifted baseline has lower error than the constant on four dimensions, while the constant has lower error on coherence and slightly on engagement. Child20 has lower error than the shift on coherence and surprise. These post-hoc descriptive contrasts reuse the same 48 development stories and annotations; they are not independent tests, a human validation of the full CWR rubric, or a reason to promote a candidate. [Aggregate values and paired-group counts](aggregate-dimension-v1.json) retain exact ratios. The source-bound private analyzer has SHA-256 `3fa65e94727ecea409fbaa350a1af074d73ad30dc407f64ae2dbc820fa446b02` and recomputed the earlier four overall MAEs before producing this breakdown; it is not a replay of the original provider calls.
+
+
+A post-hoc sensitivity resampled the same 24 prompt groups, with both stories and all six dimensions retained together. The table shows the mean paired difference in group MAE (shifted baseline minus comparator) and the 2.5th–97.5th percentile range from 20,000 resamples with seed 20261211. Negative values favor the shifted baseline on this error metric.
+
+| Comparator | Mean MAE difference | Conditional resampling range |
+| --- | ---: | ---: |
+| Baseline | -0.5220 | [-0.6725, -0.3588] |
+| Child20 | -0.1469 | [-0.2297, -0.0549] |
+| Constant 3 | -0.0741 | [-0.2327, 0.0891] |
+
+The range against constant 3 includes differences in both directions. These are conditional, post-hoc Monte Carlo sensitivities for the observed groups, not population confidence intervals, probabilities of superiority, causal effects, or independent confirmation. Prompt groups are treated as exchangeable for this calculation; shared writers and annotators, nonrandom selection and prior exposure are not modeled. The calibration shift leaves ranking unchanged, as noted above. [Aggregate and calculation details](aggregate-bootstrap-v1.json); the source-bound private analyzer is identified by SHA-256 `bcd7190ecee71c841b0496890b2a7b96d11ccb0938e560faed8d0720edf5f346` and uses previously opened data that are not redistributed.
