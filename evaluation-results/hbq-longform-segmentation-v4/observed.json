@@ -1,0 +1,38 @@
+[
+  {
+    "bytes": 1058204,
+    "detected_headings": 59,
+    "ebook": 1400,
+    "expected_body_chapters": 59,
+    "extra_heading_boundaries": 0,
+    "matched_body_chapters": 59,
+    "max_unit_characters": 31200,
+    "missed_body_chapters": 0,
+    "source_reconstructed": true,
+    "source_sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+  },
+  {
+    "bytes": 933709,
+    "detected_headings": 55,
+    "ebook": 158,
+    "expected_body_chapters": 55,
+    "extra_heading_boundaries": 0,
+    "matched_body_chapters": 55,
+    "max_unit_characters": 36257,
+    "missed_body_chapters": 0,
+    "source_reconstructed": true,
+    "source_sha256": "532b122b4e6a76cc556d6fdcd729b5892f5c4ce4a1b7060b9f832adfad8680dc"
+  },
+  {
+    "bytes": 693819,
+    "detected_headings": 34,
+    "ebook": 768,
+    "expected_body_chapters": 34,
+    "extra_heading_boundaries": 0,
+    "matched_body_chapters": 34,
+    "max_unit_characters": 38519,
+    "missed_body_chapters": 0,
+    "source_reconstructed": true,
+    "source_sha256": "e533fe750589f0421d5d744576315f5c2b9b0d69e981179ea0551bbf134c5e02"
+  }
+]
