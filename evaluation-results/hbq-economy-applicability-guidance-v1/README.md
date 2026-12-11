@@ -1,0 +1,20 @@
+# No-flattening applicability: source-first review
+
+This is a small, outcome-selected development review of `core.economy_and_relevance.no_flattening`, not new human judgments. The previously selected first differing pair had already been reviewed; this follow-up uses the next two non-overlapping same-premise pairs, cases 6/16 and 7/37. Two independent agent reviewers received source and context only, before seeing saved verdicts, and did not inspect human ratings. The controller compared their reports with the saved model verdicts afterward. The four cases and two pairs are not representative or independent trials.
+
+| Case | Saved state | Source-first reviewer observation | Interpretation |
+| --- | --- | --- | --- |
+| 6 | NOT_APPLICABLE | Repeated greetings and a recurring routine plausibly give recurrence a narrative function. | The saved explanation says no qualifying expansive mode is established; a functional recurring motif is an alternative reading that the explanation does not address. Recurrence alone does not establish deliberate intent or prove this judgment wrong. |
+| 16 | YES | Repeated exchanges and reflective pauses plausibly sustain a contemplative pace. | Broadly consistent with the saved note; the full literary judgment and whether material was flattened remain interpretive. |
+| 7 | NOT_APPLICABLE | Brisk dialogue and a list support a light presentation, with little sustained protected expressive mode. | The saved state is plausible; brief writing alone does not establish flattening. |
+| 37 | YES | Recurring deliberation plausibly produces a contemplative pace. | Broadly consistent with the saved explanation; an alternative reader could see some overlapping material as compressible. |
+
+## Research guidance for a future test
+
+Consider recurrence at the level of a discernible repeated element and its possible function, not only as an expansive or lyrical passage. Do not make every repeated word or ordinary structural motif automatically applicable. Where a protected feature is apparent, evaluate whether the available text supports a judgment about its treatment; where no relevant feature is apparent, NOT_APPLICABLE may be appropriate. Use CANNOT_ASSESS when the supplied scope or evidence genuinely prevents the judgment, rather than merely because interpretations differ. These are proposals for comparison, not changes to the canonical criterion or historical outputs.
+
+The question's term “deliberate” should be treated as a text-supported artistic reading, not proof of a writer's private intent. A single final draft also cannot establish that an actual revision removed material. Distinguish an observed feature or plausible effect from a counterfactual claim about an unseen version. Different readers may reasonably disagree about whether a recurrence is sufficiently salient or whether it improves pacing.
+
+The next useful evidence would be a separately specified, same-text comparison of current wording and proposed guidance, balanced for order and including examples with and without meaningful recurrence. Agent review can assess the proposed interpretation, but its results remain synthetic or model-based rather than human validation. No retrospective score correction, default change or promotion follows from these four cases.
+
+The source-only pair packets were hash-bound to the saved staged artifacts and context; their SHA-256 hashes are `fe9b2a78305a30805375978704e2c6d8d6e45a1ccff0e985bc2cbbc84ddcd682` and `898255f01ff946c60d58f107fce7638eb05091e03cdde9713e345ab67cee8efe`. The separately retained verdict projection SHA-256 is `6a105ee028b3f536c868678f845003692d9bb27ca4cc1d0e7c4d6f3f9ce8f56e`. Reviewers saw the current criterion wording; this follow-up did not independently reconstruct the exact original prompt. Source and evidence quotes remain private. Existing local score/checkpoint bindings were checked; these do not authenticate provider execution or establish what human readers saw. No new human reference, provider grading call, old request or reservation was accessed or changed.
