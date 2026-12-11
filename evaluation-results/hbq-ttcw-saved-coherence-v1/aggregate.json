@@ -1,0 +1,67 @@
+{
+  "cohorts": {
+    "HBQ_numeric_29": {
+      "methods": {
+        "coherence": {
+          "equal_plot_credit": 0.30303030303030304,
+          "pair_pooled_credit": 0.2608695652173913,
+          "prediction_ties": 0,
+          "spearman_expert_mean": -0.689223208363438
+        },
+        "hbq": {
+          "equal_plot_credit": 0.9393939393939394,
+          "pair_pooled_credit": 0.9130434782608695,
+          "prediction_ties": 0,
+          "spearman_expert_mean": 0.6862598695958416
+        },
+        "ttr": {
+          "equal_plot_credit": 0.8787878787878788,
+          "pair_pooled_credit": 0.9130434782608695,
+          "prediction_ties": 0,
+          "spearman_expert_mean": 0.7833092142346203
+        }
+      },
+      "pair_bearing_plots": 11,
+      "plots": 12,
+      "reference_ties": 0,
+      "stories": 29,
+      "within_plot_pairs": 23
+    },
+    "all_five_28": {
+      "methods": {
+        "coherence": {
+          "equal_plot_credit": 0.23333333333333334,
+          "pair_pooled_credit": 0.22727272727272727,
+          "prediction_ties": 0,
+          "spearman_expert_mean": -0.692994747014332
+        },
+        "hbq": {
+          "equal_plot_credit": 0.9333333333333333,
+          "pair_pooled_credit": 0.9090909090909091,
+          "prediction_ties": 0,
+          "spearman_expert_mean": 0.7119170412541377
+        },
+        "ttr": {
+          "equal_plot_credit": 0.8666666666666667,
+          "pair_pooled_credit": 0.9090909090909091,
+          "prediction_ties": 0,
+          "spearman_expert_mean": 0.7807503145032858
+        }
+      },
+      "pair_bearing_plots": 10,
+      "plots": 12,
+      "reference_ties": 0,
+      "stories": 28,
+      "within_plot_pairs": 22
+    }
+  },
+  "input_sha256": {
+    "prior": "4c68971294cdac2696cd39e4161c7cf02e764fe1741978661966aafd264aecf8",
+    "public_metrics": "bbf5239c2c892d9142a4aed57f9c56f4a971ac32f09ad3825ca76be4ce3d50cf",
+    "public_texts": "d06176cb51235a635381373570069adaacf128c2cbe712cfaa0a8cef3d9ebe4a"
+  },
+  "joined_prior_stories": 29,
+  "limitations": "Post-hoc selected overlapping cohorts; expert binary-criterion means rather than direct preference, shared plots/assessors, derived metric provenance and model context differ. Adjacent similarity is not overall quality. No independent validation, causality or superiority claim.",
+  "policy": "ttcw_precomputed_adjacent_coherence_v1",
+  "public_stories_and_metric_records": 48
+}

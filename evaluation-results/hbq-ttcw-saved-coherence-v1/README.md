@@ -1,0 +1,16 @@
+# A saved coherence feature on TTCW development stories
+
+This retrospective comparison joins 29 previously analyzed TTCW stories to the authors' [public text inventory](https://github.com/grmarco/the-reader-is-the-metric/blob/0dffad637c18724f562f09760d8acd928f247a9d/datasets/0_texts/ttcw_short_stories.json) and [saved text metrics](https://github.com/grmarco/the-reader-is-the-metric/blob/0dffad637c18724f562f09760d8acd928f247a9d/datasets/1_metrics/ttcw_short_stories_metrics.json). Each text matches the prior source by exact UTF-8 SHA-256; each public metric record matches the public text's ID and index. These derived records are not new stories or independently authenticated model runs.
+
+The selected field is the authors' `local_coherence_embeddings`. Their [source](https://github.com/grmarco/the-reader-is-the-metric/blob/0dffad637c18724f562f09760d8acd928f247a9d/0_2_compute_text_metrics/metrics/coherence.py) describes a mean of embedding similarities between neighboring period-separated text segments. Higher similarity was chosen as the higher-coherence direction before this comparison; it is not an overall-quality score. The implementation shown returns the mean without the repetition penalty mentioned in its docstring. We did not run the authors' models or fit weights.
+
+| Previously analyzed cohort | Stories | Spearman correlation with expert criterion mean: CWR | Raw type/token ratio | Adjacent similarity |
+| --- | ---: | ---: | ---: | ---: |
+| All five methods available | 28 | 0.712 | 0.781 | −0.693 |
+| CWR numeric | 29 | 0.686 | 0.783 | −0.689 |
+
+On the 28-story cohort, within-plot agreement with the expert-mean ordering was 20/22 for CWR, 20/22 for type/token ratio and 5/22 for adjacent similarity. Weighting the ten pair-bearing plots equally instead gives 0.933, 0.867 and 0.233. On the overlapping 29-story cohort, the corresponding pooled values were 21/23, 21/23 and 6/23; the 11-plot equal-weight credits were 0.939, 0.879 and 0.303. Each correct order earns one point, a tie on either side half a point. The expert mean summarizes binary rubric criteria; it is not a direct human pairwise preference.
+
+In a post-hoc descriptive check on the 28-story cohort, the saved adjacent-similarity feature correlates 0.562 with token count, −0.735 with raw type/token ratio and −0.650 with CWR score. These correlations do not establish why the expert association is negative. Stories, plots and assessors recur; the cohorts overlap and were selected after prior results. Different model contexts, incomplete shared-work coverage, tokenization and unverified historical metric production remain material limitations. This is not an independent confirmation, population estimate, causal explanation or evidence of general superiority.
+
+`aggregate.json` and `feature-sensitivity.json` contain the aggregate values. To reproduce, supply the retained private feature file as the first argument and a directory containing the two pinned public JSON files, named `ttcw-texts.json` and `ttcw-metrics.json`, as the second. `reproduce_features.py` also expects `ttcw-coherence-comparison-v1.json`, identical to `aggregate.json`, in that directory. Both scripts check input hashes and emit aggregate results only. The private source, individual story texts, scores and human references are not redistributed here.

@@ -1,0 +1,25 @@
+{
+  "cohorts": {
+    "HBQ_numeric_29": {
+      "coherence_rank_correlations": {
+        "hbq": -0.6374384236453202,
+        "ttr": -0.7354679802955665,
+        "words": 0.5295566502463054
+      },
+      "expert_rank_correlations_reproduced": true,
+      "stories": 29
+    },
+    "all_five_28": {
+      "coherence_rank_correlations": {
+        "hbq": -0.6502463054187192,
+        "ttr": -0.7345374931581828,
+        "words": 0.5615763546798029
+      },
+      "expert_rank_correlations_reproduced": true,
+      "stories": 28
+    }
+  },
+  "limits": "Descriptive post-hoc associations on overlapping selected stories; no causal or independent-validation inference.",
+  "policy": "ttcw_coherence_feature_sensitivity_v1",
+  "prior_aggregate_sha256": "d7517384275b64c334ddde041263020bd7e2c0ea0ed4687f27730befec17c772"
+}
