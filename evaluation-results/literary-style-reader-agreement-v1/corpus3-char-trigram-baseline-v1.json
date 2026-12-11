@@ -1,0 +1,34 @@
+{
+  "cleaned_archive_sha256": "53acb993f7fbe507646a35bd302c41a82d5f18b0058898792869e4f19e84b4f3",
+  "equal_triplet_vote_credit": 0.5308205782312925,
+  "excerpt_sha256": "1413d9f643326a5fd663d44dae24269cafbdc4969949d205cc59f0b6026fe4d5",
+  "human_majority_comparison": {
+    "agrees": 840,
+    "baseline_tied_triplets": 0,
+    "comparable_triplets": 1556,
+    "credit_half_for_baseline_ties": 0.5398457583547558,
+    "disagrees": 716,
+    "human_tied_triplets": 124
+  },
+  "limits": [
+    "Exploratory fixed baseline on previously exposed data; no training, tuning or claim of independent confirmation.",
+    "Character overlap can reflect subject matter and names as well as style; it is not the original paper's trained model.",
+    "Workers, excerpts, books and triplets recur; pooled votes and equal-triplet scores are dependent and include chance agreement.",
+    "Style similarity is not quality, author authenticity, revision utility or CWR performance.",
+    "Individual choices, texts, worker identities and notes are not projected."
+  ],
+  "method": "Casefold and collapse whitespace; count overlapping character trigrams including spaces, compare cosine similarities A-B versus A-C; higher wins; exact ties get half credit.",
+  "non_golden_rows": 11090,
+  "policy": "literary_style_char_trigram_baseline_v1",
+  "pooled_vote_credit": 0.5308385933273219,
+  "prediction_counts": {
+    "2": 834,
+    "3": 846
+  },
+  "source_reader_agreement_sha256": "814e06162118990e86539006a5e1b2573a46136cfd50bdbb61aaab79110a8e38",
+  "triplets": 1680,
+  "vote_agreement_counts": {
+    "agree": 5887,
+    "disagree": 5203
+  }
+}
