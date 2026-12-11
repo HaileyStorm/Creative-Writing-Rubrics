@@ -1,0 +1,34 @@
+{
+  "anchor_resampling_empirical_2_5_to_97_5": {
+    "baseline_vote_agreement": [
+      0.5165898200885995,
+      0.5448729500810957
+    ],
+    "reader_pair_agreement": [
+      0.5506349513311416,
+      0.569036064325816
+    ]
+  },
+  "anchors": 56,
+  "baseline_sha256": "5c5faef334a5c6da69773f2fccd500151682971ee02a279b4e81f744967824a7",
+  "draws": 10000,
+  "limits": [
+    "Post-hoc descriptive sensitivity, not a confidence interval or inferential guarantee: anchors are a selected finite set.",
+    "Resampling anchors retains within-anchor triplets but does not model candidate-excerpt reuse, repeated workers, books, filtering or population sampling.",
+    "Pooled marginal adjustment uses two position-coded categories and is not a calibrated chance model, accuracy, human ceiling or a population reliability estimate.",
+    "Reader-pair and baseline-vote statistics use different pair/row denominators and must not be compared as equal estimands.",
+    "No CWR score, new model call, human label, individual outcome, text or worker identity is published."
+  ],
+  "observed_baseline_vote_agreement": 0.5308385933273219,
+  "observed_reader_pair_agreement": 0.5596552824768593,
+  "policy": "literary_style_anchor_resampling_v2",
+  "pooled_category_counts": {
+    "2": 5899,
+    "3": 5191
+  },
+  "pooled_marginal_adjusted_pair_agreement": 0.11570643961759623,
+  "pooled_marginal_chance_agreement": 0.5020378556949819,
+  "reader_agreement_sha256": "814e06162118990e86539006a5e1b2573a46136cfd50bdbb61aaab79110a8e38",
+  "seed": 20261210,
+  "triplets_per_anchor": 30
+}
