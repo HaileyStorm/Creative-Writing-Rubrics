@@ -33,6 +33,12 @@ confirmation, method superiority or candidate promotion follows. The five
 incomplete HBQ banks and other unavailable method or reference values remain
 outside this complete-case analysis; it does not correct missingness.
 
+## Reader aggregation terminology
+
+The [source paper](https://arxiv.org/html/2411.02316) calls its nonexpert summary the median but parenthetically describes the most common rating, which is the mode and need not equal the median. The authors' [pinned analysis code](https://github.com/mismayil/creative-story-gen/blob/e0a187cd9a54c7a7772ace4c655526efd23bacea/human_eval/analysis/csg-human-eval-analysis.R) explicitly computes `median(..., na.rm = TRUE)` for creativity, originality, surprise and value. The retained CWR analysis likewise uses the statistical median of finite released nonexpert ratings. Thus its named aggregation matches the inspected source expression rather than the paper's parenthetical description.
+
+This source comparison does not verify that every released rating array contains the same cleaned observations used by that code, that the source code was the exact historical execution, or the numeric direction of the released export. R's missing-value handling and the CWR finite-value filter need not behave identically for all possible inputs. The HF32 results retain their original eligibility and interpretation; no ratings, correlations or historical results were changed.
+
 ## Reproduction
 
 `analyze.py` produces [aggregate.json](aggregate.json) using four private
