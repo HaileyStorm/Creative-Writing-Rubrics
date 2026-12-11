@@ -1,0 +1,85 @@
+{
+  "cases": 51,
+  "criteria": 178,
+  "criterion_lists": {
+    "all_51_ca": [],
+    "all_51_na": [
+      "core.length_and_scope_fit.explicit",
+      "core.task_and_brief_fidelity.length_hard",
+      "core.task_and_brief_fidelity.structure",
+      "core.voice_and_stylistic_identity.project_fidelity",
+      "penalty.repetition.long_range"
+    ],
+    "all_51_no": [
+      "core.economy_and_relevance.functional_repetition",
+      "core.economy_and_relevance.no_restatement",
+      "core.emotional_and_intellectual_effect.intended_effect",
+      "core.emotional_and_intellectual_effect.restraint",
+      "core.freshness_and_non_genericness.no_cliche",
+      "core.freshness_and_non_genericness.no_default_metaphors",
+      "core.freshness_and_non_genericness.no_emotion_summary",
+      "core.freshness_and_non_genericness.no_llm_phrasing",
+      "core.freshness_and_non_genericness.no_stock_beats",
+      "core.holistic_artistic_success.threshold_2_effective",
+      "core.holistic_artistic_success.threshold_3_keepworthy",
+      "core.holistic_artistic_success.threshold_4_exceptional",
+      "core.language_craft.diction",
+      "core.length_and_scope_fit.density",
+      "core.voice_and_stylistic_identity.distinctive",
+      "core.voice_and_stylistic_identity.ownership",
+      "craft.narrative.narrative_momentum.voice_pull",
+      "craft.narrative.theme_and_subtext.no_moral",
+      "form.prose.short_story.character_selectivity"
+    ],
+    "all_51_yes": [
+      "core.economy_and_relevance.detail_relevance",
+      "craft.narrative.point_of_view_and_focalization.ownership",
+      "craft.narrative.point_of_view_and_focalization.viewpoint",
+      "craft.narrative.scene_construction.objective",
+      "craft.narrative.scene_construction.purpose",
+      "craft.narrative.setting_and_atmosphere.no_inventory",
+      "form.prose.short_story.unity",
+      "penalty.purple_prose.metaphor",
+      "penalty.unflagged_incomplete.truncation"
+    ],
+    "no_only_with_at_least_40_assessed": [
+      "core.economy_and_relevance.functional_repetition",
+      "core.economy_and_relevance.no_restatement",
+      "core.emotional_and_intellectual_effect.intended_effect",
+      "core.emotional_and_intellectual_effect.restraint",
+      "core.freshness_and_non_genericness.no_cliche",
+      "core.freshness_and_non_genericness.no_default_metaphors",
+      "core.freshness_and_non_genericness.no_emotion_summary",
+      "core.freshness_and_non_genericness.no_llm_phrasing",
+      "core.freshness_and_non_genericness.no_stock_beats",
+      "core.holistic_artistic_success.threshold_2_effective",
+      "core.holistic_artistic_success.threshold_3_keepworthy",
+      "core.holistic_artistic_success.threshold_4_exceptional",
+      "core.language_craft.diction",
+      "core.length_and_scope_fit.density",
+      "core.voice_and_stylistic_identity.distinctive",
+      "core.voice_and_stylistic_identity.ownership",
+      "craft.narrative.narrative_momentum.voice_pull",
+      "craft.narrative.theme_and_subtext.no_moral",
+      "form.prose.short_story.character_selectivity"
+    ],
+    "yes_only_with_at_least_40_assessed": [
+      "core.economy_and_relevance.detail_relevance",
+      "craft.narrative.point_of_view_and_focalization.ownership",
+      "craft.narrative.point_of_view_and_focalization.viewpoint",
+      "craft.narrative.scene_construction.objective",
+      "craft.narrative.scene_construction.purpose",
+      "craft.narrative.setting_and_atmosphere.no_inventory",
+      "form.prose.short_story.unity",
+      "penalty.purple_prose.metaphor",
+      "penalty.unflagged_incomplete.truncation"
+    ]
+  },
+  "limits": [
+    "The 51 selected development cases share premises and prior exposure; they are not independent draws.",
+    "Conditional YES-only and NO-only counts exclude NA and CA from assessed cases; they do not imply truth or error.",
+    "No human reference, model output text, provider call or new label is included."
+  ],
+  "policy": "psychdepth_saturation_public_v1",
+  "private_aggregate_sha256": "a66c7a370e2627695ca8f8f1e23269f17b961bc4b99a6b055e271d17b3919587"
+}
