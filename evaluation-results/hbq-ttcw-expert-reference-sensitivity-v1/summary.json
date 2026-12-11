@@ -1,0 +1,71 @@
+{
+  "expert_agreement": {
+    "cells": 504,
+    "chance_agreement_from_pooled_prevalence": 0.6550567243358248,
+    "criteria_per_story": 14,
+    "pairwise_agreement": 0.7037037037037037,
+    "prevalence_adjusted_kappa": 0.14102892504343195,
+    "split_cells": 224,
+    "stories": 36,
+    "total_ballots": 1512,
+    "unanimous_cells": 280,
+    "yes_ballots": 335,
+    "yes_count_distribution": {
+      "0": 262,
+      "1": 167,
+      "2": 57,
+      "3": 18
+    }
+  },
+  "matched_sensitivity": {
+    "cases": {
+      "one_ballot": {
+        "categories": {
+          "robust": {
+            "credits": {
+              "hbq": 19.0,
+              "ttcw14": 14.5
+            },
+            "pairs": 21
+          },
+          "unresolved": {
+            "credits": {
+              "hbq": 1.0,
+              "ttcw14": 1.0
+            },
+            "pairs": 1
+          }
+        },
+        "original_reference_ties": 0,
+        "pairs": 22
+      },
+      "one_per_criterion": {
+        "categories": {
+          "robust": {
+            "credits": {
+              "hbq": 5.0,
+              "ttcw14": 4.5
+            },
+            "pairs": 5
+          },
+          "unresolved": {
+            "credits": {
+              "hbq": 15.0,
+              "ttcw14": 11.0
+            },
+            "pairs": 17
+          }
+        },
+        "original_reference_ties": 0,
+        "pairs": 22
+      }
+    },
+    "plots": 12,
+    "stories": 28
+  },
+  "policy": "ttcw_expert_reference_public_projection_v1",
+  "source_aggregate_sha256": {
+    "agreement": "f5ea3019dbccf585b995c9d857eacef93b1f3afe95fb82913f9289c7fc80c758",
+    "sensitivity": "055991f041d57872ba2c47f660b330d88b7279c9cadeb5ad81651abe8970f623"
+  }
+}
