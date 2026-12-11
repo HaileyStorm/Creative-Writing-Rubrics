@@ -1,0 +1,35 @@
+{
+  "calculator_sha256": "f1448073c56827697805314b1d511e4f45e004403bba805b7676a8d2cb819485",
+  "cases": 51,
+  "comparisons": {
+    "length_minus_ablation": {
+      "draws": 20000,
+      "fraction_nonpositive": 0.37865,
+      "lower_2_5": -0.08533333333333333,
+      "point": 0.014666666666666666,
+      "private_grid_sha256": "94e8e1bf087b8a890f67b1f6290436078c803c61d16e4c697b04eba2d3787693",
+      "seed": 20261210,
+      "upper_97_5": 0.11466666666666667
+    },
+    "pds_minus_ablation": {
+      "draws": 20000,
+      "fraction_nonpositive": 0.34195,
+      "lower_2_5": -0.10433333333333333,
+      "point": 0.023333333333333334,
+      "private_grid_sha256": "14306a73b7a55ac0fc716a433d5c34c37c1ccfecd55ba254261aa9ae0e556db1",
+      "seed": 20261210,
+      "upper_97_5": 0.142
+    }
+  },
+  "credits": {
+    "ablation": 0.5796666666666667,
+    "length": 0.5943333333333334,
+    "pds": 0.603
+  },
+  "limits": "Post-hoc reused nonrandom cohort and reader ratings; five shared readers and ten prompts, incomplete cases, source encoding and comparator context remain. Conditional resampling is not prospective confirmation or a population confidence guarantee.",
+  "policy": "psychdepth_mechanics_controls_crossed_v1",
+  "premises": 10,
+  "reader_pair_slots": 550,
+  "readers": 5,
+  "within_premise_pairs": 110
+}
