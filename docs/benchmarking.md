@@ -771,3 +771,5 @@ This is a read-only summary of checkpoint declarations, not full run or
 provider verification. It does not establish that a summary supports the
 verdict or that a repaired quote makes the verdict wrong. A partial run may
 have further batches, and no historical score or evidence is changed.
+
+Long-form segmentation version 3 recognizes numbered chapter, part and book headings (digits, Roman numerals, single letters and common number words) rather than arbitrary words following those prefixes. This avoids treating prose such as `book then. ...` as a heading, but custom named headings without a recognized number may require explicit editing or another structure. Prior version 2 workflows keep their recorded segmentation during resume and proof verification; their saved artifacts are not rewritten. New workflows record version 3. Segmentation remains a heuristic: inspect its units before judging.

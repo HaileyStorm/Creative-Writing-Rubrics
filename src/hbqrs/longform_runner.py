@@ -1125,7 +1125,10 @@ def run_longform_judge(
     for selector_bundle in available_bundles:
         admit_bundle_selectors(modules, selector_bundle, selector_policy)
     artifact_id = artifact_id or source_path.stem
-    segmentation = segment_longform(source["text"], artifact_id=artifact_id)
+    segmentation_version = (selector_prior_configuration.get("segmentation_version", 2)
+                            if selector_prior_configuration is not None else 3)
+    segmentation = segment_longform(source["text"], artifact_id=artifact_id,
+                                    segmentation_version=segmentation_version)
     eligible_unit_ids = [
         unit["unit_id"]
         for unit in segmentation["units"]
@@ -1423,6 +1426,8 @@ def run_longform_judge(
         "codex_bin": codex_bin if provider == "codex" else None,
         "strict_ai": strict_ai,
     }
+    if segmentation_version != 2:
+        configuration["segmentation_version"] = segmentation_version
     if record_selector_policy:
         configuration["selector_policy"] = selector_policy
     if response_json_policy != RESPONSE_JSON_LEGACY_POLICY:

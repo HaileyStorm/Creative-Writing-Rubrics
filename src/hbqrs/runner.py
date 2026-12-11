@@ -1865,7 +1865,11 @@ def _longform_plan_scope(
         validate_route_selection,
     )
 
-    segmentation = segment_longform(source_text, artifact_id=str(plan.get("artifact_id", "")))
+    saved_segmentation = plan.get("segmentation")
+    if not isinstance(saved_segmentation, Mapping):
+        raise HBQError("Long-form scope proof segmentation metadata is malformed")
+    segmentation = segment_longform(source_text, artifact_id=str(plan.get("artifact_id", "")),
+                                    segmentation_version=saved_segmentation.get("segmentation_version", 2))
     redacted_segmentation = _redacted_segmentation(segmentation)
     if plan.get("segmentation") != redacted_segmentation:
         raise HBQError("Long-form scope proof segmentation metadata does not match persisted source")

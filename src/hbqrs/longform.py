@@ -34,6 +34,21 @@ _CHAPTER_HEADING = re.compile(
     r")(?:\s*)$",
     re.IGNORECASE,
 )
+# Version 2 is retained for reconstruction of previously recorded workflows.
+_CHAPTER_HEADING_V3 = re.compile(
+    r"^(?:#{1,6}\s*)?(?:"
+    r"(?:chapter|chap\.?|part|book)\s+(?:[0-9]+|[ivxlcdm]+|[a-z]|"
+    r"one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|"
+    r"thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|"
+    r"thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|"
+    r"first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|"
+    r"eleventh|twelfth|thirteenth|fourteenth|fifteenth|sixteenth|"
+    r"seventeenth|eighteenth|nineteenth|twentieth|thirtieth|fortieth|"
+    r"fiftieth|sixtieth|seventieth|eightieth|ninetieth|hundredth)"
+    r"(?:\s*[:.\-\u2014]\s*.+)?"
+    r"|(?:prologue|epilogue|interlude|afterword)(?:\s*[:.\-\u2014]\s*.+)?"
+    r")(?:\s*)$", re.IGNORECASE,
+)
 _SECTION_BREAK = re.compile(r"^\s*(?:\*{3,}|-{3,}|_{3,}|#{3,})\s*$")
 _GENERIC_GATE_TERMS = (
     "requested operation",
@@ -97,7 +112,7 @@ def _local_evaluation_metadata(kind: str, text: str) -> dict[str, Any]:
     }
 
 
-def segment_longform(text: str, *, artifact_id: str = "artifact") -> dict[str, Any]:
+def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_version: int = 3) -> dict[str, Any]:
     """Split source text into source-preserving deterministic units.
 
     Explicit chapter-like headings are preferred.  When none exist, section
@@ -112,13 +127,17 @@ def segment_longform(text: str, *, artifact_id: str = "artifact") -> dict[str, A
     if not isinstance(artifact_id, str) or not artifact_id:
         raise HBQError("artifact_id must be a non-empty string")
 
+    if type(segmentation_version) is not int or segmentation_version not in {2, 3}:
+        raise HBQError("Unsupported long-form segmentation version")
+    heading_pattern = _CHAPTER_HEADING if segmentation_version == 2 else _CHAPTER_HEADING_V3
+
     lines = text.splitlines(keepends=True)
     starts: list[int] = []
     headings: dict[int, str] = {}
     offset = 0
     for line in lines:
         visible = line.rstrip("\r\n")
-        if _CHAPTER_HEADING.fullmatch(visible.strip()):
+        if heading_pattern.fullmatch(visible.strip()):
             starts.append(offset)
             headings[offset] = visible.strip().lstrip("#").strip()
         offset += len(line)
@@ -172,7 +191,7 @@ def segment_longform(text: str, *, artifact_id: str = "artifact") -> dict[str, A
     if "".join(unit["text"] for unit in units) != text:
         raise HBQError("Internal segmentation error: units do not reconstruct the source")
     return {
-        "segmentation_version": 2,
+        "segmentation_version": segmentation_version,
         "artifact_id": artifact_id,
         "source_sha256": _sha256_text(text),
         "char_count": len(text),
