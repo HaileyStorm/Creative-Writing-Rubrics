@@ -418,6 +418,19 @@ error. Strict import admission checks structure and declared evidence; it does
 not ground references against source text or admit synthetic replacements as
 new judgments.
 
+Completion extrema are computed from the scorer's four-decimal displayed scores.
+Thus a `ROBUSTLY_MEETS`, `ROBUSTLY_BELOW`, or strict separation relation is a
+display-precision decision and can differ from one based on unrounded scores
+near a rounding boundary. Add `--rounding-aware` to this command, or pass
+`rounding_aware=True` to `readiness` or `comparison`, to retain the original
+output and add a conservative enclosure and relation. It expands each completion
+endpoint by half a four-decimal unit plus outward floating-point rounding;
+overlap becomes unresolved or inconclusive. This assumes the completion scores
+were produced by the pinned CWR scorer and does not recover precision, address
+other model or scorer uncertainty, or improve an unavailable completion result.
+The finite, grouped and grouped-omitted methods keep their existing guards and
+limits. The original default and its historical meaning are unchanged.
+
 The output retains `historical_report`, `historical_readiness` and, for pairs,
 `historical_comparison` separately with their existing meanings. Pair comparison
 keeps the existing report-visible compatibility checks, including scoring

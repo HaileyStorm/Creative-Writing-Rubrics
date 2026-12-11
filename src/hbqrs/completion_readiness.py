@@ -76,7 +76,7 @@ def readiness(
     artifact_id: str, threshold: float | None = None,
     task_contract: Mapping[str, Any] | None = None,
     admission_policy: str = "strict_import_v1", max_cases: int = MAX_CASES,
-    completion_method: str = "finite",
+    completion_method: str = "finite", rounding_aware: bool = False,
 ) -> dict[str, Any]:
     """Recompute an inclusive threshold relation from original verdict records.
 
@@ -88,22 +88,37 @@ def readiness(
     requires its fixed-domain and gate guards and strict v2 or newer admission;
     it uses its own work limits and raises when unsupported. ``max_cases`` only
     controls the finite method. No report or interval input is accepted.
-    Returned historical report/readiness retain their old semantics.
+    Returned historical report/readiness retain their old semantics. Opt-in
+    rounding_aware adds an enclosure for four-decimal completion endpoints.
     """
     _threshold(threshold)
+    if type(rounding_aware) is not bool:
+        raise ValueError("rounding_aware must be a boolean")
     report, envelope, bounds, reason = _compute(
         modules, bundle, verdicts, artifact_id=artifact_id, task_contract=task_contract,
         admission_policy=admission_policy, max_cases=max_cases, completion_method=completion_method)
     relation = None if threshold is None else (
         "UNAVAILABLE" if reason else "ROBUSTLY_MEETS" if bounds["lower"] >= threshold
         else "ROBUSTLY_BELOW" if bounds["upper"] < threshold else "UNRESOLVED")
-    return {"policy": POLICY if completion_method == "finite" else OMITTED_POLICY if completion_method == "grouped_omitted" else GROUPED_POLICY, "historical_report": report,
+    result = {"policy": POLICY if completion_method == "finite" else OMITTED_POLICY if completion_method == "grouped_omitted" else GROUPED_POLICY, "historical_report": report,
             "historical_readiness": decision_readiness.decision_readiness(report, threshold=threshold),
             "completion_envelope": envelope,
             "completion_readiness": {"status": "UNAVAILABLE" if reason else "AVAILABLE",
                                      "reason": reason, "bounds": bounds,
                                      "threshold": threshold, "relation": relation,
                                      "convention": "score >= threshold"}}
+    if rounding_aware:
+        enclosure = None if bounds is None else decision_readiness._rounding_interval({"final_score": bounds})
+        guarded = None if threshold is None else (
+            "UNAVAILABLE" if enclosure is None else
+            "ROBUSTLY_MEETS" if enclosure["lower"] >= threshold else
+            "ROBUSTLY_BELOW" if enclosure["upper"] < threshold else "UNRESOLVED")
+        result["rounding_aware_completion_readiness"] = {
+            "policy": "four_decimal_completion_enclosure_v1",
+            "assumption": "completion_scores_rounded_to_four_decimals_by_cwr_scorer",
+            "unrounded_interval_enclosure": enclosure, "threshold_relation": guarded,
+        }
+    return result
 
 
 def comparison(
@@ -112,7 +127,7 @@ def comparison(
     left_artifact_id: str, right_artifact_id: str,
     task_contract: Mapping[str, Any] | None = None,
     admission_policy: str = "strict_import_v1", max_cases: int = MAX_CASES,
-    completion_method: str = "finite",
+    completion_method: str = "finite", rounding_aware: bool = False,
 ) -> dict[str, Any]:
     """Strictly separate recomputed ranges under shared supplied scorer inputs.
 
@@ -123,9 +138,11 @@ def comparison(
     The optional grouped method uses its own per-bank limits and guards.
     Independent bank completions cover a Cartesian product, not shared latent
     evidence or a model/human preference claim. Touching endpoints do not rank.
+    Opt-in rounding_aware adds a conservative comparison without changing the
+    original rounded-score relation.
     """
     args = dict(task_contract=task_contract, admission_policy=admission_policy, max_cases=max_cases,
-                completion_method=completion_method)
+                completion_method=completion_method, rounding_aware=rounding_aware)
     left = readiness(modules, bundle, left_verdicts, artifact_id=left_artifact_id, **args)
     right = readiness(modules, bundle, right_verdicts, artifact_id=right_artifact_id, **args)
     legacy = decision_readiness.interval_comparison(left["historical_report"], right["historical_report"])
@@ -139,9 +156,22 @@ def comparison(
         relation, reason = "LEFT_ABOVE", "strictly_separated_completion_ranges"
     elif b["bounds"]["lower"] > a["bounds"]["upper"]:
         relation, reason = "RIGHT_ABOVE", "strictly_separated_completion_ranges"
-    return {"policy": POLICY if completion_method == "finite" else OMITTED_POLICY if completion_method == "grouped_omitted" else GROUPED_POLICY, "left": left, "right": right, "historical_comparison": legacy,
+    result = {"policy": POLICY if completion_method == "finite" else OMITTED_POLICY if completion_method == "grouped_omitted" else GROUPED_POLICY, "left": left, "right": right, "historical_comparison": legacy,
             "completion_comparison": {"relation": relation, "reason": reason,
                                       "full_context_provenance_established": False}}
+    if rounding_aware:
+        ar = left["rounding_aware_completion_readiness"]["unrounded_interval_enclosure"]
+        br = right["rounding_aware_completion_readiness"]["unrounded_interval_enclosure"]
+        guarded, guarded_reason = relation, reason
+        if guarded in ("LEFT_ABOVE", "RIGHT_ABOVE"):
+            separated = ar["lower"] > br["upper"] if guarded == "LEFT_ABOVE" else br["lower"] > ar["upper"]
+            if not separated:
+                guarded, guarded_reason = "INCONCLUSIVE", "rounding_enclosures_overlap_or_touch"
+        result["rounding_aware_completion_comparison"] = {
+            "policy": "four_decimal_completion_comparison_v1", "relation": guarded,
+            "reason": guarded_reason,
+        }
+    return result
 
 
 def main(argv: Sequence[str] | None = None) -> int:
@@ -163,6 +193,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--input-policy", choices=("historical_v1", STRICT_INPUT_POLICY), default=STRICT_INPUT_POLICY)
     parser.add_argument("--max-cases", type=int)
     parser.add_argument("--completion-method", choices=("finite", "grouped", "grouped_omitted"), default="finite")
+    parser.add_argument("--rounding-aware", action="store_true", help="Add conservative four-decimal completion enclosures")
     args = parser.parse_args(argv)
     if bool(args.compare) != bool(args.compare_artifact_id):
         parser.error("--compare and --compare-artifact-id must be supplied together")
@@ -184,7 +215,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     bundle = core.resolve_bundle(core.load_bundles(bundles_path()), args.bundle)
     options = dict(task_contract=contract, admission_policy=args.admission_policy,
                    max_cases=MAX_CASES if args.max_cases is None else args.max_cases,
-                   completion_method=args.completion_method)
+                   completion_method=args.completion_method, rounding_aware=args.rounding_aware)
     other_hash = None
     if args.compare:
         other, other_hash = read_input(args.compare)
