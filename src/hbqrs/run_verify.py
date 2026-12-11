@@ -51,6 +51,24 @@ def _canonical(value: Any) -> bytes:
     return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
 
 
+def _json_equivalent(left: Any, right: Any) -> bool:
+    """Compare JSON values without treating booleans as numeric 0 or 1.
+
+    JSON integers and floats retain their historical numeric equality.
+    """
+    if isinstance(left, bool) or isinstance(right, bool):
+        return type(left) is bool and type(right) is bool and left == right
+    if isinstance(left, dict) and isinstance(right, dict):
+        return left.keys() == right.keys() and all(
+            _json_equivalent(left[key], right[key]) for key in left
+        )
+    if isinstance(left, list) and isinstance(right, list):
+        return len(left) == len(right) and all(
+            _json_equivalent(a, b) for a, b in zip(left, right)
+        )
+    return left == right
+
+
 def _manifest_record(path: Path) -> dict[str, Any]:
     return runner._manifest_inputs([runner._read_text_record(path)])[0]
 
@@ -412,7 +430,7 @@ def verify_binary_run(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[st
     configuration = manifest.get("configuration")
     if not isinstance(configuration, Mapping) or manifest.get("config_sha256") != hashlib.sha256(runner._json_bytes(configuration)).hexdigest():
         raise core.HBQError("Run manifest configuration binding is invalid")
-    if dict(configuration) != expected_configuration:
+    if not _json_equivalent(dict(configuration), expected_configuration):
         raise core.HBQError("Run configuration does not independently match its frozen inputs")
     response_schema_mode = execution.get("response_schema_mode")
     if response_schema_mode is not None:
@@ -471,17 +489,17 @@ def verify_binary_run(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[st
             ),
             prompt_rendering_version=prompt_rendering_version,
         )
-        if record.get("batch") != batch or record.get("question_ids") != expected_ids or prompt != expected_prompt:
+        if not _json_equivalent(record.get("batch"), batch) or record.get("question_ids") != expected_ids or prompt != expected_prompt:
             raise core.HBQError("Checkpoint does not bind the exact frozen batch slice and prompt bytes")
         prompt_commitments.append(_relative_commitment(directory, prompt_path))
     verdicts, checkpoint_count, chain_head = runner._load_checkpoints(directory, artifact_text=artifact_text, context_texts=context_texts, batch_attempts=execution["batch_attempts"], normalization_policy=runner.EVIDENCE_NORMALIZATION_POLICY, response_json_policy=execution.get("response_json_policy", runner.RESPONSE_JSON_LEGACY_POLICY))
     persisted = core.load_verdicts(directory / "verdicts.jsonl")
-    if verdicts != persisted:
+    if not _json_equivalent(verdicts, persisted):
         raise core.HBQError("Checkpoint verdicts do not match verdicts.jsonl")
     parent = core.score_bundle(materialized_modules, materialized_bundle, persisted, artifact_id=execution["artifact_id"], task_contract=task)
     parent["weight_profile"] = weight_audit
     score_path = directory / "score.json"
-    if _json(score_path) != parent:
+    if not _json_equivalent(_json(score_path), parent):
         raise core.HBQError("score.json does not match deterministic v1 recomputation")
     _schema_errors(parent, _bound_file(frozen.get("score_v1_schema"), label="v1 score schema"))
     descendant_path = directory / "score.v2.json"
@@ -489,7 +507,9 @@ def verify_binary_run(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[st
     expected_v2 = scoring_v2.score_bundle(materialized_modules, materialized_bundle, persisted, artifact_id=execution["artifact_id"], task_contract=task)
     expected_v2["weight_profile"] = weight_audit
     expected_v2["parent_score_sha256"] = _sha256(score_path)
-    if descendant != expected_v2 or _canonical_projection(descendant) != _canonical_projection(parent):
+    if not _json_equivalent(descendant, expected_v2) or not _json_equivalent(
+        _canonical_projection(descendant), _canonical_projection(parent)
+    ):
         raise core.HBQError("score.v2.json has invalid parent hash or canonical parity")
     _schema_errors(descendant, _bound_file(frozen.get("score_v2_schema"), label="v2 score schema"))
     sessions, rejected, provider_artifacts = _provider_sessions(directory, expected=dict(expected_provider), checkpoint_paths=checkpoint_paths)

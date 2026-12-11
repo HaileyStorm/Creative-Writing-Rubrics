@@ -71,6 +71,10 @@ older run whose
 configuration has no selector policy, leave the frozen field absent: the
 verifier interprets that absence as historical permissive selection. An absent
 field does not match a new run that records the exact policy.
+During replay the verifier distinguishes JSON booleans from numeric 0 and 1
+when comparing reconstructed configuration, checkpoint batch numbers, verdicts
+and score reports.
+Numerically equal integer and floating-point representations remain compatible.
 Neither the manifest nor this check authenticates a provider response by itself.
 New long-form workflows bind the same policy across route, map, synthesis and
 binary judging passes. A prior workflow keeps its recorded policy, including
