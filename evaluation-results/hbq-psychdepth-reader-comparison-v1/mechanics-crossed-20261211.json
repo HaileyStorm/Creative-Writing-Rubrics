@@ -1,0 +1,22 @@
+{
+  "calculator_sha256": "f1448073c56827697805314b1d511e4f45e004403bba805b7676a8d2cb819485",
+  "cases": 51,
+  "comparison": "post-hoc removal of mechanics versus original CWR; paired equal-premise reader-agreement credit",
+  "draws": 20000,
+  "fraction_nonpositive": 0.0615,
+  "limits": "Retrospective selection and reused verdicts; selected nonrandom cohort, repeated readers and prompts, missing predictions and possible encoding effects. Conditional sensitivity, not prospective validation or population confidence guarantee.",
+  "lower_2_5": -0.008,
+  "original_analysis_sha256": "3939d574ae3fcf2b2923e2967847b5ffdd07d802c144df4d7dbba8674c05857f",
+  "original_credit": 0.5456666666666666,
+  "point": 0.034,
+  "premises": 10,
+  "private_grid_sha256": "8dfce4bb2540a4959f4b06d26d73d65fcba50e7ea1e58accbb9b745e4bf0af8f",
+  "reader_pair_slots": 550,
+  "readers": 5,
+  "recount_sha256": "beddd098505e08469ab2ac59d597c642a69a845fcc9386ec7c95af7dca39ca75",
+  "seed": 20261210,
+  "strict_order_reversals": 12,
+  "upper_97_5": 0.08133333333333333,
+  "within_premise_pairs": 110,
+  "without_mechanics_credit": 0.5796666666666667
+}
