@@ -15,4 +15,12 @@ None of the 51 saved CWR scores is at 0 or 100, within one point of those endpoi
 
 The panel, model outputs and analytical question are previously explored. The same readers and potentially other dependencies cross premise folds; missing cases and prior source/encoding limitations remain. This does not establish independent generalization, a validated calibration, causal improvement, or a reason to change the canonical scorer. It also does not authenticate the original provider or native execution.
 
-`summary.json` contains aggregate results only. `project.py` checks and copies a pinned retained aggregate and reconciles the accounting; individual reference values and predictions are not distributed. The projection does not independently rerun the original fitting or authenticate the saved results.
+`summary.json` contains aggregate results only. `project.py` checks and copies a pinned retained aggregate and reconciles the accounting. `calibrate.py` performs the underlying group-held-out calculation on a caller-provided panel and was checked against the retained 51-case inputs: its aggregate errors, fold outcomes and pair counts match this report. Individual reference values and predictions are not distributed. Neither script authenticates the saved model calls or establishes that the chosen groups are independent.
+
+For a new analysis, supply a JSON object with a `rows` array. Each row contains a unique string `id`, a string `group`, a `score` between 0 and 100, and a `target` in the declared reference range. Numbers can be JSON numbers or exact fraction strings. For example, `{"rows": [{"id": "example-1", "group": "prompt-A", "score": 62, "target": "7/2"}]}` illustrates one row; analysis requires at least two groups. Run:
+
+```text
+python -I -B calibrate.py --input <private-panel.json> --output <new-aggregate.json> --target-min 1 --target-max 5
+```
+
+The tool writes aggregate data to a new file and does not publish its input. For a different reference range, set the target bounds explicitly. Its fixed linear comparator maps 0–100 to that range, and its fixed constant is the range midpoint. Choose groups and reference exposure appropriate to the intended analysis; passing the input checks does not establish validity, independence, privacy, or permission to use the data.
