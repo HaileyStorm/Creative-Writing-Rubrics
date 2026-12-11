@@ -87,3 +87,21 @@ python -I -B project_holistic_zero.py --input <dryad-holistic-zero-v1.json> --ou
 ```
 
 This reproduces an aggregate, not the original bank replay or human data.
+
+## Within-reader ordering on the selected development stories
+
+The pooled-mean comparisons above can mix readers who rated different stories. A separate descriptive analysis compares a reader's two scalar ratings only when the same source evaluator ID rated both stories. These are derived orderings, not direct pairwise-preference votes, and story pairs may cross prompts or conditions.
+
+Among 435 possible pairs in the previously selected 30-story Sol development set, 75 share at least one source evaluator ID. Sixty-nine IDs supply 87 reader-specific comparisons. Excluding reader ties, the saved Sol ordering agrees on 38 of 70 comparisons for **well written** and 38 of 75 for **enjoyed**. Averaging credit equally across the 56 and 59 IDs with strict comparisons gives 0.552 and 0.523, respectively. A tied model ordering would receive half credit; there were none in these strict comparisons.
+
+The earlier matched 12-story subset is part of the same 30, not an independent panel. Ten of its 66 story pairs share a reader, giving 11 reader-specific comparisons. On strict comparisons, both Sol and the Grok state reconstruction receive 7/8 agreement for well written and 5/11 for enjoyed. Equal aggregate credits do not imply identical individual errors.
+
+These are post-hoc selected development data. Stories and readers recur; evaluator IDs are source identifiers rather than independently authenticated people. The observations do not establish a human ceiling, population reliability, direct preference, causal effect, superiority or prospective validation. The original model/provider/context limitations and the Grok reconstruction caveat still apply. No new grading or human labels were collected.
+
+`same-reader-summary.json` contains the anonymous aggregate. To reproduce this projection from the retained aggregate, which is not distributed here:
+
+```text
+python -I -B project_same_reader.py --input <dryad-reader30-v1.json> --output <new-same-reader-summary.json>
+```
+
+The projection checks source and arithmetic; it does not reopen original ratings or independently authenticate the historical collection.

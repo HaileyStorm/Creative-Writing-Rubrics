@@ -1,0 +1,72 @@
+{
+  "axes": {
+    "enjoyed": {
+      "dev30": {
+        "agree": 38,
+        "ballots": 87,
+        "equal_reader_strict_credit": 0.5231638418079096,
+        "human_ties": 12,
+        "model_ties_on_strict": 0,
+        "pooled_strict_credit": 0.5066666666666667,
+        "readers_with_strict_pairs": 59,
+        "reverse": 37,
+        "strict_human": 75
+      },
+      "paired_dev12": {
+        "ballots": 11,
+        "equal_reader_strict_credit": {
+          "grok": 0.45454545454545453,
+          "sol": 0.45454545454545453
+        },
+        "human_ties": 0,
+        "pooled_strict_credit": {
+          "grok": 0.45454545454545453,
+          "sol": 0.45454545454545453
+        },
+        "readers_with_strict_pairs": 11,
+        "strict_human": 11
+      }
+    },
+    "well_written": {
+      "dev30": {
+        "agree": 38,
+        "ballots": 87,
+        "equal_reader_strict_credit": 0.5523809523809524,
+        "human_ties": 17,
+        "model_ties_on_strict": 0,
+        "pooled_strict_credit": 0.5428571428571428,
+        "readers_with_strict_pairs": 56,
+        "reverse": 32,
+        "strict_human": 70
+      },
+      "paired_dev12": {
+        "ballots": 11,
+        "equal_reader_strict_credit": {
+          "grok": 0.875,
+          "sol": 0.875
+        },
+        "human_ties": 3,
+        "pooled_strict_credit": {
+          "grok": 0.875,
+          "sol": 0.875
+        },
+        "readers_with_strict_pairs": 8,
+        "strict_human": 8
+      }
+    }
+  },
+  "dev30": {
+    "distinct_story_pairs_with_shared_reader": 75,
+    "possible_story_pairs": 435,
+    "readers_with_any_pair": 69,
+    "stories": 30
+  },
+  "paired_dev12": {
+    "distinct_story_pairs_with_shared_reader": 10,
+    "possible_story_pairs": 66,
+    "readers_with_any_pair": 11,
+    "selected_stories": 12
+  },
+  "policy": "dryad_same_reader_public_projection_v1",
+  "source_aggregate_sha256": "12e93e0655344b203981397c38ef66ff3f59122795b6e5a85ab6d18b63f6b7c2"
+}
