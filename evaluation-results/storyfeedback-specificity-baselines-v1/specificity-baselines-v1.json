@@ -1,0 +1,36 @@
+{
+  "analysis": "storyfeedback_specificity_baselines_v1",
+  "archive_sha256": "2f4bba59a6bd85a26607f33a855a7d1aaedff1db6901e09b73712c4e9e2fbcfd",
+  "definition": "Human specificity is the released 0\u20131 aggregate. Baselines favor longer feedback or higher fraction of its unique ASCII-casefolded word trigrams found in the matching story; fewer than three tokens makes the trigram baseline undefined.",
+  "limitations": [
+    "Exploratory development only with 21 selected stories and prior dataset exposure; no uncertainty estimate or population inference.",
+    "Human ties and missing values are excluded; paired results are not independent annotators or qualified-expert validation.",
+    "Lexical overlap is a crude proxy, not the paper's original metric, semantic correctness, CWR output or grounding validation.",
+    "Both values of a pair refer to the same story, prompt and shot condition but different feedback; counts are not independent human votes.",
+    "No CWR prediction, new human label, or provider request is used."
+  ],
+  "metrics": {
+    "feedback_token_count": {
+      "baseline_tie": 2,
+      "baseline_undefined": 0,
+      "comparable_non_tied_human_pairs": 10,
+      "concordant": 6,
+      "discordant": 2,
+      "human_missing": 5,
+      "human_tie": 6,
+      "pair_credit_half_for_baseline_ties": 0.7
+    },
+    "fraction_feedback_unique_trigrams_in_story": {
+      "baseline_tie": 7,
+      "baseline_undefined": 0,
+      "comparable_non_tied_human_pairs": 10,
+      "concordant": 3,
+      "discordant": 0,
+      "human_missing": 5,
+      "human_tie": 6,
+      "pair_credit_half_for_baseline_ties": 0.65
+    }
+  },
+  "plan_sha256": "a65662ad356cb2aff3e15445eb5d8e814cc2ab2afafc4c7cb7ea6ba4cae0b58f",
+  "selected_pairs": 21
+}

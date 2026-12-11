@@ -1,0 +1,14 @@
+# StoryFeedback: simple specificity baselines on matched pairs
+
+This exploratory development analysis sets a simple reference for a possible evaluation of CWR's critique questions. It does not contain CWR predictions. Existing [StoryFeedback](https://github.com/google-deepmind/igen/tree/c4a89ac6d8803df461be3a306868604b340dfb96) human ratings assess the generated feedback, not the quality of the story or a new critique. The [original paper](https://aclanthology.org/2025.acl-long.1254/) defines specificity as whether feedback is specific to the story, regardless of accuracy or helpfulness. CWR's evidence criterion asks a different, stronger question and should not be presented as the same construct.
+
+From the released data we selected pairs under the same story, corruption, one-sentence prompt, and zero-shot condition, with two different generating model labels. We excluded the README's example story 209 and retained one deterministically selected pair per seed story: 21 pairs. Among these, five pairs lack at least one specificity aggregate and six more have equal human aggregates. For the ten remaining pairs:
+
+| Baseline | Concordant | Tied | Discordant | Credit, ties half |
+|---|---:|---:|---:|---:|
+| Longer feedback | 6 | 2 | 2 | 0.70 |
+| Higher fraction of feedback trigrams found in story | 3 | 7 | 0 | 0.65 |
+
+The lexical baseline uses unique case-folded ASCII word trigrams; it is our deliberately simple proxy, not the paper's metric. These are ten selected, non-tied human-reference comparisons, not ten independent annotators. Missingness and ties can change the interpretation; no population inference, independent confirmation, CWR performance, or model superiority follows. The data and some examples and aggregate results were previously exposed. The human rating rows were decoded in memory for source inventory before the plan was selected, but numerical values were not selected or used for that plan. The original paper discusses the subjectivity of feedback and the limitations of induced story corruption.
+
+To reproduce, download `data.zip` from the pinned repository commit into this directory and check SHA-256 `2f4bba59a6bd85a26607f33a855a7d1aaedff1db6901e09b73712c4e9e2fbcfd`. Run `python freeze_matched_feedback_v1.py` then `python specificity_baselines_v1.py`; both create their outputs exclusively and verify the archive and plan hashes. The first output contains source identifiers and hashes, and the second contains only aggregate metrics. Do not commit the downloaded archive, generated plan, raw text, or individual ratings without an appropriate rights and privacy review. The repository declares its non-code materials CC BY 4.0; cite Rashkin, Clark, Huot and Lapata (ACL 2025) and preserve the source attribution. This analysis relies on the released records; it cannot independently prove the original annotator display or the annotators' professional expertise.
