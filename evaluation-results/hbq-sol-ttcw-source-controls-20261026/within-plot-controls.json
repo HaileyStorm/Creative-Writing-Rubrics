@@ -1,0 +1,56 @@
+{
+  "cohorts": {
+    "HBQ_numeric_29": {
+      "methods": {
+        "hbq": {
+          "equal_plot_credit": 0.9393939393939394,
+          "pair_pooled_credit": 0.9130434782608695,
+          "prediction_ties": 0
+        },
+        "ttr": {
+          "equal_plot_credit": 0.8787878787878788,
+          "pair_pooled_credit": 0.9130434782608695,
+          "prediction_ties": 0
+        }
+      },
+      "pair_bearing_plots": 11,
+      "plots_total": 12,
+      "prediction_direction_counts": {
+        "either_tied": 0,
+        "opposite": 4,
+        "same": 19
+      },
+      "reference_ties": 0,
+      "stories": 29,
+      "within_plot_pairs": 23
+    },
+    "all_five_28": {
+      "methods": {
+        "hbq": {
+          "equal_plot_credit": 0.9333333333333333,
+          "pair_pooled_credit": 0.9090909090909091,
+          "prediction_ties": 0
+        },
+        "ttr": {
+          "equal_plot_credit": 0.8666666666666667,
+          "pair_pooled_credit": 0.9090909090909091,
+          "prediction_ties": 0
+        }
+      },
+      "pair_bearing_plots": 10,
+      "plots_total": 12,
+      "prediction_direction_counts": {
+        "either_tied": 0,
+        "opposite": 4,
+        "same": 18
+      },
+      "reference_ties": 0,
+      "stories": 28,
+      "within_plot_pairs": 22
+    }
+  },
+  "credit": "1 for matching reference direction, 0 for opposite, 0.5 for either tie; higher TTR treated as higher score, consistent with prior control.",
+  "limitations": "Retrospective selected development cohorts; plot and assessor dependence and missing works remain. Expert means derive from binary criteria, not direct pairwise preference. No causal, population, precision or superiority claim.",
+  "policy": "ttcw_within_plot_controls_v1",
+  "source_sha256": "4c68971294cdac2696cd39e4161c7cf02e764fe1741978661966aafd264aecf8"
+}

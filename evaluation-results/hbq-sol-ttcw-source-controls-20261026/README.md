@@ -38,3 +38,16 @@ The same 28- and 29-work cohorts were matched by exact UTF-8 source-text hash to
 Values are Spearman rank correlations with the existing expert means. The HBQ associations reproduce the previously saved numbers; an independent rank calculation reproduced all six correlations. These two controls show weaker associations in this selected dataset than the previously reported raw TTR control, which remains numerically stronger than HBQ. Different features probe different constructs; reading ease has no predetermined desirable direction. These results do not demonstrate quality, a causal effect, statistically reliable differences, method superiority, human validation or independent confirmation. The two cohorts overlap, are selected from the same 12 plots, and are not independent replications. The author-computed metrics were not independently rerun; the inspected source implementations are not an attestation of the saved runtime.
 
 [readability-controls.json](readability-controls.json) contains aggregate results only. `reproduce-readability.py --texts <file> --metrics <file> --features <private-features.json>` checks exact source hashes and writes the aggregate JSON to stdout. The text and metric inputs are public upstream; the existing original cohort feature and expert file is retained privately and is not redistributed. No new judgments, grading calls, scores, or human labels were produced.
+
+## Within-plot comparisons
+
+As a post-result sensitivity check, we compared only works sharing the same plot, using the existing fixed expert means and the previously specified higher-is-higher TTR control. Each prediction earns one credit for matching the expert-mean ordering, zero for the reverse, and half for a tie on either side.
+
+| Cohort | Pair-bearing plots | Pairs | HBQ pooled credit | TTR pooled credit | HBQ equal-plot credit | TTR equal-plot credit |
+|---|---:|---:|---:|---:|---:|---:|
+| All-five 28 | 10 of 12 | 22 | 20/22 (0.9091) | 20/22 (0.9091) | 0.9333 | 0.8667 |
+| HBQ numeric 29 | 11 of 12 | 23 | 21/23 (0.9130) | 21/23 (0.9130) | 0.9394 | 0.8788 |
+
+For the 28-work cohort the methods choose the same direction on 18 pairs and opposite directions on four; neither predicted ties and the derived expert means did not tie. Their identical pooled totals therefore mask different errors. Equal-plot weighting differs because plots contribute different numbers of available pairs. The two cohorts overlap and these are dependent, availability-selected stories and shared assessors; expert directions come from criteria-based means, not direct reader preferences. This is not a causal adjustment, independent replication, confidence interval, superiority claim or evidence for promotion. The original shared-33-work threshold is unmet.
+
+[within-plot-controls.json](within-plot-controls.json) contains aggregate output. `reproduce-within-plot.py --features <private-features.json>` checks the retained private source hash and emits the result; neither texts nor individual targets are published.
