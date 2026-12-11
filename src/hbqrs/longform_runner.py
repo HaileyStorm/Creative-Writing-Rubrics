@@ -72,6 +72,7 @@ from .runner import (
     _parse_model_json,
     _openai_content,
     _read_text_record,
+    _warn_control_characters,
     _sha256_bytes,
     _redacted_segmentation,
     _validate_provider_artifacts,
@@ -1107,6 +1108,8 @@ def run_longform_judge(
     source_path = Path(artifact_path)
     source = _read_text_record(source_path)
     briefs = [_read_text_record(Path(path)) for path in brief_paths]
+    for record in (source, *briefs):
+        _warn_control_characters(record)
     registry_path = Path(registry)
     bundles_path = Path(bundles)
     registry_record = _read_text_record(registry_path)
