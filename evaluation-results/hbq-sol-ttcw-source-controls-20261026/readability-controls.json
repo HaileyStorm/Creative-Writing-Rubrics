@@ -1,0 +1,39 @@
+{
+  "cohorts": {
+    "HBQ_numeric_29": {
+      "expert_spearman": {
+        "flesch": 0.1076945042301451,
+        "hbq": 0.6862598695958416,
+        "sentence_length": 0.22644847082381675
+      },
+      "feature_hbq_spearman": {
+        "flesch": 0.18920917056106507,
+        "sentence_length": 0.3561576354679803
+      },
+      "plots": 12,
+      "stories": 29
+    },
+    "all_five_28": {
+      "expert_spearman": {
+        "flesch": 0.1018926727065528,
+        "hbq": 0.7119170412541377,
+        "sentence_length": 0.23913392140739909
+      },
+      "feature_hbq_spearman": {
+        "flesch": 0.1683317382672131,
+        "sentence_length": 0.3492063492063492
+      },
+      "plots": 12,
+      "stories": 28
+    }
+  },
+  "direction": "Raw higher-feature association; no preference direction or sign reversal selected.",
+  "limitations": "Retrospective selected and plot-clustered development data. Author metrics were not independently recomputed; correlation does not establish quality, causal effects, precision or superiority.",
+  "matched_source_stories": 29,
+  "policy": "ttcw_saved_readability_comparison_v1",
+  "source_sha256": {
+    "private-features.json": "4c68971294cdac2696cd39e4161c7cf02e764fe1741978661966aafd264aecf8",
+    "ttcw-metrics.source.json": "bbf5239c2c892d9142a4aed57f9c56f4a971ac32f09ad3825ca76be4ce3d50cf",
+    "ttcw-texts.source.json": "d06176cb51235a635381373570069adaacf128c2cbe712cfaa0a8cef3d9ebe4a"
+  }
+}

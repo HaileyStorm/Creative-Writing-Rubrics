@@ -25,3 +25,16 @@ Each control/expert association and HBQ/control association is newly calculated.
 The original33-shared-work rule is unmet; availability selection and within12-plot dependence remain. No bootstrap or new confidence interval is estimated. Universal full36 missing-outcome bounds[-1,1] for correlations and[-2,2] for differences are not confidence intervals or tight identified bounds. Existing expert means are42 binary ballots per story, not42 independent experts or direct preference votes. No unused confirmation or new labels are opened.
 
 See the [initial development report](../hbq-sol-ttcw-initial-development-20261026/README.md) for separate saved comparisons. This analysis performs no provider, native, scorer or live-journal operations. Public candidates report.json and this README contain no source text, quotations, individual targets, story/native identities or local paths. The private join is retained separately. Source generation had a pre-execution syntax failure recorded in freeze.json; the authorized actual analysis is attempted once.
+
+## Additional saved readability controls (development)
+
+The same 28- and 29-work cohorts were matched by exact UTF-8 source-text hash to 29 unique records in the authors' [processed TTCW texts](https://github.com/grmarco/the-reader-is-the-metric/blob/0dffad637c18724f562f09760d8acd928f247a9d/datasets/0_texts/ttcw_short_stories.json) and to their [saved metrics](https://github.com/grmarco/the-reader-is-the-metric/blob/0dffad637c18724f562f09760d8acd928f247a9d/datasets/1_metrics/ttcw_short_stories_metrics.json) by story ID and index. We selected Flesch reading ease and mean sentence length before inspecting their associations, following the separate synopsis-input preparation; raw feature direction is retained.
+
+| Cohort | Cached HBQ vs. expert | Flesch vs. expert | Sentence length vs. expert |
+|---|---:|---:|---:|
+| All-five 28, 12 plots | 0.711917 | 0.101893 | 0.239134 |
+| HBQ numeric 29, 12 plots | 0.686260 | 0.107695 | 0.226448 |
+
+Values are Spearman rank correlations with the existing expert means. The HBQ associations reproduce the previously saved numbers; an independent rank calculation reproduced all six correlations. These two controls show weaker associations in this selected dataset than the previously reported raw TTR control, which remains numerically stronger than HBQ. Different features probe different constructs; reading ease has no predetermined desirable direction. These results do not demonstrate quality, a causal effect, statistically reliable differences, method superiority, human validation or independent confirmation. The two cohorts overlap, are selected from the same 12 plots, and are not independent replications. The author-computed metrics were not independently rerun; the inspected source implementations are not an attestation of the saved runtime.
+
+[readability-controls.json](readability-controls.json) contains aggregate results only. `reproduce-readability.py --texts <file> --metrics <file> --features <private-features.json>` checks exact source hashes and writes the aggregate JSON to stdout. The text and metric inputs are public upstream; the existing original cohort feature and expert file is retained privately and is not redistributed. No new judgments, grading calls, scores, or human labels were produced.
