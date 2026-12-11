@@ -22,11 +22,11 @@ new meanings because a criterion, bundle, or renderer changed later.
 The public package therefore distinguishes authored inputs from generated
 registries and documentation, and distinguishes current functionality from
 historical source provenance. The historical public inventory remains a
-277-module, 2,139-leaf, 85-bundle reference. The current standard is **HBQ-RS
-1.2.1**, with **278 modules, 2,145 leaves, and 85 bundles**. Current CWR
-runtime releases 1.2.2 and 1.2.3 repaired delivery and execution machinery;
-**CWR 1.2.3 distributes the unchanged HBQ-RS 1.2.1 standard**, rather than a
-new rubric version.
+277-module, 2,139-leaf, 85-bundle reference. The audited **HBQ-RS 1.2.1**
+inventory contained **278 modules, 2,145 leaves, and 85 bundles**. CWR runtime
+releases 1.2.2 and 1.2.3 repaired delivery and execution machinery; **CWR 1.2.3
+distributed the unchanged HBQ-RS 1.2.1 standard**, rather than a new rubric
+version. Later catalog additions are reflected in the current registry and README.
 
 That distinction is practical. A saved result binds its selected stable IDs,
 question text and hash, scope, evidence policy, aggregation, and runtime

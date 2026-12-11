@@ -1,9 +1,10 @@
 # Leaf decomposition policy
 
-HBQ-RS has 278 modules, 2,145 leaves, and 85 bundles. A structural audit and
-Sol High adjudication found useful *candidates* for refinement, not validated
-leaf failures. This policy turns disputed binary verdicts into bounded
-maintenance work without treating a single disagreement as proof that a
+The structural audit covered the then-current 278 modules, 2,145 leaves, and
+85 bundles. That audit and Sol High adjudication found useful *candidates* for
+refinement, not validated leaf failures. This policy turns disputed binary
+verdicts into bounded maintenance work without treating a single disagreement
+as proof that a
 criterion should be split.
 
 ## The rule

@@ -11,8 +11,8 @@ This application and evidence release adds opt-in import admission,
 decision-readiness tools and bounded alignment diagnostics. Study packages
 retain their own frozen runtime pins.
 
-The current HBQ-RS content contains **278 modules**, **2,145 atomic leaves**,
-and **85 bundle presets**. A judge answers one yes/no leaf at a time;
+The current HBQ-RS catalog contains **279 modules**, **2,147 atomic leaves**,
+and **88 bundle presets**. A judge answers one yes/no leaf at a time;
 aggregation is code, not another model call. Stable module, question, criterion,
 and bundle IDs are the public contract.
 
