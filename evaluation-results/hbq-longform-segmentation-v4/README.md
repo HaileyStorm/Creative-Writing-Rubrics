@@ -17,3 +17,17 @@ python reproduce.py PATH_TO_SOURCE_DIRECTORY
 ```
 
 The script verifies the saved input hashes and prints aggregate boundary and reconstruction counts; it does not print or redistribute the books. Updated upstream files may have different hashes and should be evaluated separately. The three texts remain subject to the Gutenberg terms for the user's location.
+
+## Preparing a Gutenberg input
+
+The full downloaded Gutenberg file also contains distribution material. On the exact *Sense and Sensibility* edition checked here, sending that complete file to the long-form workflow made the Gutenberg header part of an eligible front-matter unit and appended the Gutenberg license footer to the final chapter. The scorer does not automatically distinguish those additions from the artifact to evaluate.
+
+For files with exactly one standard Gutenberg ebook start marker and one end marker, the optional helper creates a **new** UTF-8 file containing precisely the original bytes between those marker lines:
+
+```shell
+python extract_gutenberg_body.py pg161.txt pg161-body.txt
+```
+
+The helper refuses to overwrite an existing file or extract an ambiguous, empty or non-UTF-8 body. It prints the original and extracted SHA-256 hashes and the byte offsets so the derived input can be traced to its source. Keep the complete original file and comply with the edition's license and local terms. Marker formats that differ from the supported form require separate inspection.
+
+On the pinned *Sense and Sensibility* file, a real provider-free long-form dry run of the extracted body retained all 50 chapter headings. The last chapter became 14,777 characters instead of 32,979 with the distribution footer. This preparation preserves all bytes between the markers, including the book's own front matter and table of contents; those can still be eligible for scoring and should be reviewed for the intended task. It does not claim to remove all non-literary content or change the segmenter's historical behavior.
