@@ -12,7 +12,7 @@ from jsonschema import Draft202012Validator
 
 from . import core, runner, scoring_v2
 from .runner_v2 import _canonical_projection
-from .strict_input import load_structured_input
+from .strict_input import _unique_object, load_structured_input
 from .weights import materialize_weight_profile
 
 
@@ -36,6 +36,16 @@ def _score_json(path: Path) -> dict[str, Any]:
     if not isinstance(value, dict):
         raise core.HBQError(f"Verifier score JSON must be an object: {path}")
     return value
+
+
+def _verdicts_jsonl(path: Path) -> list[dict[str, Any]]:
+    """Read saved verdicts without allowing ambiguous object keys."""
+    try:
+        lines = path.read_text(encoding="utf-8").splitlines()
+        records = [json.loads(line, object_pairs_hook=_unique_object) for line in lines if line.strip()]
+    except (OSError, UnicodeError, ValueError, RecursionError) as exc:
+        raise core.HBQError(f"Invalid verifier verdict JSONL: {path}") from exc
+    return core._normalize_verdict_records(records)
 
 
 def _bound_file(value: Any, *, label: str) -> Path:
@@ -502,7 +512,7 @@ def verify_binary_run(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[st
             raise core.HBQError("Checkpoint does not bind the exact frozen batch slice and prompt bytes")
         prompt_commitments.append(_relative_commitment(directory, prompt_path))
     verdicts, checkpoint_count, chain_head = runner._load_checkpoints(directory, artifact_text=artifact_text, context_texts=context_texts, batch_attempts=execution["batch_attempts"], normalization_policy=runner.EVIDENCE_NORMALIZATION_POLICY, response_json_policy=execution.get("response_json_policy", runner.RESPONSE_JSON_LEGACY_POLICY))
-    persisted = core.load_verdicts(directory / "verdicts.jsonl")
+    persisted = _verdicts_jsonl(directory / "verdicts.jsonl")
     if not _json_equivalent(verdicts, persisted):
         raise core.HBQError("Checkpoint verdicts do not match verdicts.jsonl")
     parent = core.score_bundle(materialized_modules, materialized_bundle, persisted, artifact_id=execution["artifact_id"], task_contract=task)
