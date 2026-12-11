@@ -1,0 +1,186 @@
+{
+  "cases": 51,
+  "limitations": [
+    "Prior-exposed, selected 51-case development snapshot; counts are report-visible states, not verified errors.",
+    "Pairs share stories and premises and overlap across criteria, so counts are not independent.",
+    "Reasons for applicability are not independently assessed; no human outcomes, CWR improvement, causal or promotion claims."
+  ],
+  "most_frequent_differences": [
+    {
+      "case_states": {
+        "NO": 1,
+        "NOT_APPLICABLE": 34,
+        "YES": 16
+      },
+      "domain_or_penalty": "fresh",
+      "other_states": {
+        "NO": 2,
+        "YES": 54
+      },
+      "pairs": 56,
+      "question_id": "core.economy_and_relevance.no_flattening",
+      "role": "domain"
+    },
+    {
+      "case_states": {
+        "NO": 1,
+        "NOT_APPLICABLE": 30,
+        "YES": 20
+      },
+      "domain_or_penalty": "character",
+      "other_states": {
+        "NO": 5,
+        "YES": 42
+      },
+      "pairs": 47,
+      "question_id": "craft.narrative.point_of_view_and_focalization.reliability",
+      "role": "domain"
+    },
+    {
+      "case_states": {
+        "NO": 1,
+        "NOT_APPLICABLE": 34,
+        "YES": 16
+      },
+      "domain_or_penalty": "character",
+      "other_states": {
+        "NO": 4,
+        "YES": 42
+      },
+      "pairs": 46,
+      "question_id": "craft.narrative.point_of_view_and_focalization.shift_intent",
+      "role": "domain"
+    },
+    {
+      "case_states": {
+        "NO": 16,
+        "NOT_APPLICABLE": 35
+      },
+      "domain_or_penalty": "effect",
+      "other_states": {
+        "NO": 44
+      },
+      "pairs": 44,
+      "question_id": "craft.narrative.theme_and_subtext.open_questions",
+      "role": "domain"
+    },
+    {
+      "case_states": {
+        "CANNOT_ASSESS": 1,
+        "NO": 7,
+        "NOT_APPLICABLE": 24,
+        "YES": 19
+      },
+      "domain_or_penalty": "language",
+      "other_states": {
+        "CANNOT_ASSESS": 4,
+        "NO": 8,
+        "YES": 31
+      },
+      "pairs": 43,
+      "question_id": "craft.narrative.dialogue.rhythm",
+      "role": "domain"
+    },
+    {
+      "case_states": {
+        "NO": 2,
+        "NOT_APPLICABLE": 39,
+        "YES": 10
+      },
+      "domain_or_penalty": "movement",
+      "other_states": {
+        "NO": 6,
+        "YES": 37
+      },
+      "pairs": 43,
+      "question_id": "craft.narrative.scene_construction.context_fit",
+      "role": "domain"
+    },
+    {
+      "case_states": {
+        "NO": 3,
+        "NOT_APPLICABLE": 27,
+        "YES": 21
+      },
+      "domain_or_penalty": "language",
+      "other_states": {
+        "NO": 9,
+        "YES": 33
+      },
+      "pairs": 42,
+      "question_id": "craft.narrative.dialogue.listening",
+      "role": "domain"
+    },
+    {
+      "case_states": {
+        "NO": 6,
+        "NOT_APPLICABLE": 37,
+        "YES": 8
+      },
+      "domain_or_penalty": "character",
+      "other_states": {
+        "NO": 19,
+        "YES": 20
+      },
+      "pairs": 39,
+      "question_id": "craft.narrative.characterization.canon",
+      "role": "domain"
+    },
+    {
+      "case_states": {
+        "NO": 3,
+        "NOT_APPLICABLE": 20,
+        "YES": 28
+      },
+      "domain_or_penalty": "language",
+      "other_states": {
+        "NO": 2,
+        "YES": 37
+      },
+      "pairs": 39,
+      "question_id": "craft.narrative.dialogue.action_balance",
+      "role": "domain"
+    },
+    {
+      "case_states": {
+        "CANNOT_ASSESS": 3,
+        "NO": 13,
+        "NOT_APPLICABLE": 23,
+        "YES": 12
+      },
+      "domain_or_penalty": "language",
+      "other_states": {
+        "CANNOT_ASSESS": 8,
+        "NO": 23,
+        "YES": 8
+      },
+      "pairs": 39,
+      "question_id": "craft.narrative.dialogue.voice_distinction",
+      "role": "domain"
+    }
+  ],
+  "pair_difference_count_distribution": {
+    "0": 1,
+    "1": 7,
+    "10": 4,
+    "11": 3,
+    "12": 5,
+    "13": 8,
+    "14": 7,
+    "15": 5,
+    "16": 3,
+    "17": 2,
+    "19": 1,
+    "2": 7,
+    "3": 10,
+    "4": 9,
+    "5": 14,
+    "6": 6,
+    "7": 13,
+    "8": 5
+  },
+  "pairs_with_applicability_difference": 109,
+  "policy": "psychdepth_applicability_public_summary_v1",
+  "same_premise_pairs": 110,
+  "source_sha256": "b09de7b9da81ce29f9424f52a9bcdeb52d319f8f60dce0fb42b7722ddca7f377"
+}

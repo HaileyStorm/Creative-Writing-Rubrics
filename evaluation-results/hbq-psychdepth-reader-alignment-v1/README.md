@@ -65,3 +65,8 @@ python -I -B project_holistic_sensitivity.py --input <holistic-zero-reader-v1.js
 ```
 
 This projects a retained aggregate; it does not reproduce the original verdicts, reader inputs or provider execution.
+## Which applicability decisions differ?
+
+We inspected the same 51 saved current-runtime score reports behind the 110 same-premise pairs. In 109 pairs at least one domain or penalty question was marked `NOT_APPLICABLE` for one story and otherwise for the other. The number of differing criteria per pair ranged from zero to 19. The criterion with the most differences was `core.economy_and_relevance.no_flattening`: 56 pairs, of which 54 were `NOT_APPLICABLE` versus `YES` and two were `NOT_APPLICABLE` versus `NO`. Across the 51 individual score reports that criterion was `NOT_APPLICABLE` 34 times, `YES` 16 times and `NO` once. The open-questions theme criterion differed in 44 pairs, always `NOT_APPLICABLE` versus `NO` in this cohort; across individual reports it was `NOT_APPLICABLE` 35 times and `NO` 16 times.
+
+These counts help prioritize semantic review; they do not establish an incorrect applicability decision. Different stories can legitimately have different applicable criteria. The pairs share stories and premises, and criteria overlap, so these are not independent observations. This is a selected, previously exposed development subset with missing cases, not evidence that an intervention improves human alignment. The [aggregate summary](applicability-public-summary-v1.json) includes the ten most frequent differences. `project_applicability.py` regenerates that summary from the retained private source-bound census; it does not independently reconstruct the score reports from the public projection.
