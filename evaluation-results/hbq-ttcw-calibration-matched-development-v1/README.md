@@ -31,6 +31,15 @@ paragraph, and the original process exit was unavailable even though all eight
 saved response receipts were independently checked. No human reference ratings
 were used.
 
+An independent agent, shown the stories and original criteria without either
+saved set of verdicts, agreed with the calibrated arm on all four criterion-09
+judgments and with the original arm on two. On criterion 11 it agreed with
+both arms on three of four; its differing NO was low-confidence while both
+arms abstained. All eight cited text fragments appeared in the pinned inputs.
+The agent also saw the stories' design notes; prior model exposure and error
+independence are unknown. This single post-result agent review is not a human
+reference, a measure of accuracy, or independent confirmation.
+
 `calibration-matched-summary-v1.json` contains the aggregate transition table.
 `analyze_saved_calibration_v1.py` reproduces it from the separately retained
 private request manifests and verified responses when those inputs are made
