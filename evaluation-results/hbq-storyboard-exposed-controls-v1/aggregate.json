@@ -1,0 +1,28 @@
+{
+  "complete_rows": 46,
+  "excluded_incomplete_or_invalid": 1,
+  "limitations": [
+    "One already exposed picture group; selected pilot cases excluded.",
+    "Source-reported predictor and rater fields, not independently authenticated.",
+    "Pairs share stories and raters; not independent votes or confidence intervals.",
+    "No CWR outputs are available for this cohort; DSI was developed on related data.",
+    "Human criterion is creativity under the original picture task, not general literary quality.",
+    "Post-hoc development description, not independent confirmation or a fitted model."
+  ],
+  "methods": {
+    "source_dsi": {
+      "pair_credit": 0.6044071353620147,
+      "prediction_ties": 0,
+      "spearman": 0.2732299152105138
+    },
+    "source_word_count": {
+      "pair_credit": 0.8247639034627492,
+      "prediction_ties": 0,
+      "spearman": 0.7846602693225013
+    }
+  },
+  "policy": "storyboard_exposed_group_controls_v1",
+  "preview_rows": 47,
+  "reference_tied_pairs": 82,
+  "strict_reference_pairs": 953
+}
