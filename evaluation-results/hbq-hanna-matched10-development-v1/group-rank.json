@@ -1,0 +1,42 @@
+{
+  "completed_prompt_groups": 7,
+  "completed_stories": 10,
+  "limits": [
+    "Previously exposed development data; availability-selected with one entire prompt group missing.",
+    "Seven group means are not seven independent raters, and shared stories and raters create dependencies.",
+    "CWR and compact overall scores differ in framing and construct from each human reference dimension.",
+    "Group-mean correlation is not within-prompt ranking and is distinct from item-level correlation or error.",
+    "No causal, population, independent-confirmation, provider-authentication or promotion inference."
+  ],
+  "planned_prompt_groups": 8,
+  "planned_stories": 12,
+  "policy": "hanna_matched10_group_rank_public_projection_v1",
+  "reference_dimensions": 6,
+  "source_aggregate_sha256": "fce311fab7e91e0abf7377bd8b431268d14e9a56d57056e78556c4391860e26d",
+  "spearman_on_group_mean_scores": {
+    "Coherence": {
+      "compact": 0.0,
+      "cwr": -0.180187
+    },
+    "Complexity": {
+      "compact": -0.20787,
+      "cwr": -0.436436
+    },
+    "Empathy": {
+      "compact": -0.205971,
+      "cwr": -0.43245
+    },
+    "Engagement": {
+      "compact": -0.617914,
+      "cwr": -0.630656
+    },
+    "Relevance": {
+      "compact": -0.617914,
+      "cwr": -0.252262
+    },
+    "Surprise": {
+      "compact": -0.617914,
+      "cwr": -0.630656
+    }
+  }
+}

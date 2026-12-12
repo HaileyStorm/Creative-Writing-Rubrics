@@ -25,6 +25,37 @@ individual human dimensions measure different constructs, and the compact
 prompt's finished-adult-fiction framing differs from CWR's stage-unspecified
 framing. Linear rescaling is not calibration or proof of construct equivalence.
 
+## Ranking across prompt-group means
+
+The existing analysis also averaged model scores and human references within
+each of the seven completed prompt groups and computed Spearman rank
+correlation across those seven group means. These are group-level associations,
+not within-prompt ranking or the item-weighted errors above. Ties use average
+ranks. The midpoint has no correlation because its predictions are constant.
+
+| Human reference dimension | CWR overall | Compact overall |
+| --- | ---: | ---: |
+| Coherence | −0.180 | 0.000 |
+| Complexity | −0.436 | −0.208 |
+| Empathy | −0.432 | −0.206 |
+| Engagement | −0.631 | −0.618 |
+| Relevance | −0.252 | −0.618 |
+| Surprise | −0.631 | −0.618 |
+
+All six saved CWR associations were negative; compact was zero or negative.
+The six dimensions share the same small set of groups and readers, so they are
+not independent replications. These exploratory estimates have no confidence
+interval here, and neither their direction nor the pointwise differences
+establishes a population effect, accuracy ranking, or a cause. The underlying
+overall judgments and human dimensions have different constructs and framing.
+`group-rank.json` and `project_group_rank.py` retain the six aggregate rows and
+source hash. To regenerate them, run `python project_group_rank.py --source
+<retained-completed-analysis-v1.json>` with the authorized retained source.
+This projects existing results without opening stories or individual ratings;
+it does not recompute or authenticate the original model judgments.
+
+## Native score distributions
+
 On their native scales, all ten CWR values were distinct, ranging from 5.5431
 to 39.9209 on 0–100; none was within 5% of either endpoint. Nine of the ten
 compact scores were exactly 1 on a 1–5 scale, with one score of 2; 36 of the
