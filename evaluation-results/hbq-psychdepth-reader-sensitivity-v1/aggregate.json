@@ -1,0 +1,23 @@
+{
+  "baseline_equal_premise_credit": 0.5456666666666666,
+  "cases": 51,
+  "leave_one_reader_out_difference_range": [
+    0.02666666666666667,
+    0.04
+  ],
+  "limitations": [
+    "Post-hoc selected development sample; readers and premises are shared, not independent.",
+    "Weights were selected after examining these data; no causal or prospective improvement is established.",
+    "This projection retains verdicts and penalties and does not authenticate historical provider execution."
+  ],
+  "omitted_equal_premise_credit": 0.5796666666666667,
+  "original_aggregate_sha256": "ab453788829a204e6e76563678f4d7ac4648aa241f969cf74597085eabbf334d",
+  "overall_difference": 0.034,
+  "pair_reader_slots": 550,
+  "policy": "psychdepth_mechanics_reader_sensitivity_public_v1",
+  "premises": 10,
+  "readers": 5,
+  "readers_improved": 5,
+  "readers_unchanged": 0,
+  "readers_worsened": 0
+}
