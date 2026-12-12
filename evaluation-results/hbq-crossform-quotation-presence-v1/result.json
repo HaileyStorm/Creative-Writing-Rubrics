@@ -1,0 +1,204 @@
+{
+  "by_criterion": {
+    "core.emotional_and_intellectual_effect.intended_effect": {
+      "fiction": {
+        "quote_fields": 91,
+        "records": 51,
+        "records_with_any_quote_missing_original_sources": 0,
+        "records_with_any_quote_missing_presented_sources": 0,
+        "records_with_not_verbatim_audit": 0,
+        "records_with_quote": 51,
+        "records_with_quote_only_in_context": 1,
+        "records_without_quote": 0,
+        "records_without_quote_with_not_verbatim_audit": 0,
+        "records_without_quote_with_summary": 0
+      },
+      "poetry": {
+        "quote_fields": 6,
+        "records": 11,
+        "records_with_any_quote_missing_original_sources": 0,
+        "records_with_any_quote_missing_presented_sources": 0,
+        "records_with_not_verbatim_audit": 0,
+        "records_with_quote": 5,
+        "records_with_quote_only_in_context": 0,
+        "records_without_quote": 6,
+        "records_without_quote_with_not_verbatim_audit": 0,
+        "records_without_quote_with_summary": 6
+      }
+    },
+    "core.emotional_and_intellectual_effect.restraint": {
+      "fiction": {
+        "quote_fields": 93,
+        "records": 51,
+        "records_with_any_quote_missing_original_sources": 0,
+        "records_with_any_quote_missing_presented_sources": 0,
+        "records_with_not_verbatim_audit": 0,
+        "records_with_quote": 51,
+        "records_with_quote_only_in_context": 0,
+        "records_without_quote": 0,
+        "records_without_quote_with_not_verbatim_audit": 0,
+        "records_without_quote_with_summary": 0
+      },
+      "poetry": {
+        "quote_fields": 4,
+        "records": 11,
+        "records_with_any_quote_missing_original_sources": 0,
+        "records_with_any_quote_missing_presented_sources": 0,
+        "records_with_not_verbatim_audit": 0,
+        "records_with_quote": 4,
+        "records_with_quote_only_in_context": 0,
+        "records_without_quote": 7,
+        "records_without_quote_with_not_verbatim_audit": 0,
+        "records_without_quote_with_summary": 7
+      }
+    },
+    "core.freshness_and_non_genericness.no_default_metaphors": {
+      "fiction": {
+        "quote_fields": 83,
+        "records": 51,
+        "records_with_any_quote_missing_original_sources": 0,
+        "records_with_any_quote_missing_presented_sources": 0,
+        "records_with_not_verbatim_audit": 0,
+        "records_with_quote": 51,
+        "records_with_quote_only_in_context": 0,
+        "records_without_quote": 0,
+        "records_without_quote_with_not_verbatim_audit": 0,
+        "records_without_quote_with_summary": 0
+      },
+      "poetry": {
+        "quote_fields": 11,
+        "records": 11,
+        "records_with_any_quote_missing_original_sources": 0,
+        "records_with_any_quote_missing_presented_sources": 0,
+        "records_with_not_verbatim_audit": 0,
+        "records_with_quote": 10,
+        "records_with_quote_only_in_context": 0,
+        "records_without_quote": 1,
+        "records_without_quote_with_not_verbatim_audit": 0,
+        "records_without_quote_with_summary": 1
+      }
+    },
+    "core.freshness_and_non_genericness.no_emotion_summary": {
+      "fiction": {
+        "quote_fields": 84,
+        "records": 51,
+        "records_with_any_quote_missing_original_sources": 0,
+        "records_with_any_quote_missing_presented_sources": 0,
+        "records_with_not_verbatim_audit": 1,
+        "records_with_quote": 51,
+        "records_with_quote_only_in_context": 0,
+        "records_without_quote": 0,
+        "records_without_quote_with_not_verbatim_audit": 0,
+        "records_without_quote_with_summary": 0
+      },
+      "poetry": {
+        "quote_fields": 5,
+        "records": 11,
+        "records_with_any_quote_missing_original_sources": 0,
+        "records_with_any_quote_missing_presented_sources": 0,
+        "records_with_not_verbatim_audit": 0,
+        "records_with_quote": 5,
+        "records_with_quote_only_in_context": 0,
+        "records_without_quote": 6,
+        "records_without_quote_with_not_verbatim_audit": 0,
+        "records_without_quote_with_summary": 6
+      }
+    },
+    "core.freshness_and_non_genericness.no_llm_phrasing": {
+      "fiction": {
+        "quote_fields": 119,
+        "records": 51,
+        "records_with_any_quote_missing_original_sources": 0,
+        "records_with_any_quote_missing_presented_sources": 0,
+        "records_with_not_verbatim_audit": 0,
+        "records_with_quote": 51,
+        "records_with_quote_only_in_context": 0,
+        "records_without_quote": 0,
+        "records_without_quote_with_not_verbatim_audit": 0,
+        "records_without_quote_with_summary": 0
+      },
+      "poetry": {
+        "quote_fields": 5,
+        "records": 11,
+        "records_with_any_quote_missing_original_sources": 0,
+        "records_with_any_quote_missing_presented_sources": 0,
+        "records_with_not_verbatim_audit": 0,
+        "records_with_quote": 5,
+        "records_with_quote_only_in_context": 0,
+        "records_without_quote": 6,
+        "records_without_quote_with_not_verbatim_audit": 0,
+        "records_without_quote_with_summary": 6
+      }
+    },
+    "core.holistic_artistic_success.threshold_2_effective": {
+      "fiction": {
+        "quote_fields": 84,
+        "records": 51,
+        "records_with_any_quote_missing_original_sources": 0,
+        "records_with_any_quote_missing_presented_sources": 0,
+        "records_with_not_verbatim_audit": 0,
+        "records_with_quote": 51,
+        "records_with_quote_only_in_context": 0,
+        "records_without_quote": 0,
+        "records_without_quote_with_not_verbatim_audit": 0,
+        "records_without_quote_with_summary": 0
+      },
+      "poetry": {
+        "quote_fields": 17,
+        "records": 11,
+        "records_with_any_quote_missing_original_sources": 0,
+        "records_with_any_quote_missing_presented_sources": 0,
+        "records_with_not_verbatim_audit": 0,
+        "records_with_quote": 10,
+        "records_with_quote_only_in_context": 0,
+        "records_without_quote": 1,
+        "records_without_quote_with_not_verbatim_audit": 0,
+        "records_without_quote_with_summary": 1
+      }
+    },
+    "core.length_and_scope_fit.density": {
+      "fiction": {
+        "quote_fields": 97,
+        "records": 51,
+        "records_with_any_quote_missing_original_sources": 0,
+        "records_with_any_quote_missing_presented_sources": 0,
+        "records_with_not_verbatim_audit": 0,
+        "records_with_quote": 48,
+        "records_with_quote_only_in_context": 0,
+        "records_without_quote": 3,
+        "records_without_quote_with_not_verbatim_audit": 0,
+        "records_without_quote_with_summary": 3
+      },
+      "poetry": {
+        "quote_fields": 11,
+        "records": 11,
+        "records_with_any_quote_missing_original_sources": 0,
+        "records_with_any_quote_missing_presented_sources": 0,
+        "records_with_not_verbatim_audit": 0,
+        "records_with_quote": 8,
+        "records_with_quote_only_in_context": 0,
+        "records_without_quote": 3,
+        "records_without_quote_with_not_verbatim_audit": 0,
+        "records_without_quote_with_summary": 3
+      }
+    }
+  },
+  "limits": [
+    "Exact string containment is not semantic relevance, sufficiency, correctness or human validation.",
+    "No-quote records can carry summaries; summary truth is not assessed.",
+    "Source and context blocks are checked in saved prompts; fiction run manifests are observed rather than independently pinned by the checkpoint index. This is not independent provider or historical binary attestation.",
+    "Post-result selected small, nonmatched cohorts; do not infer causality or population rates.",
+    "Complete artifact and context text plus saved prompt and evidence were read locally; nothing textual is emitted."
+  ],
+  "policy": "cwr_cross_form_exact_quote_source_presence_v1",
+  "scope": {
+    "criteria": 7,
+    "fiction_cases": 51,
+    "poetry_cases": 11
+  },
+  "source_sha256": {
+    "fiction_index": "5668b494a0bd0d7b5b89d0273ba54bf134430181740401c6cf39d557082a4d62",
+    "finding": "7845c21f30220b480ae11c751575d959ddef95a535ae2d89c97b373d685adaac",
+    "poetry_gate": "a0c5a7b2084a74d3672468abe48ace249bf8452facd26498c36204bc128f2c61"
+  }
+}
