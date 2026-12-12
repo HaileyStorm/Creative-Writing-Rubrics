@@ -29,6 +29,14 @@ transition table and both marginal distributions are in report.json.
 CANNOT_ASSESS and NOT_APPLICABLE remain distinct. Leaves share packets and a
 single work; they are not139 independent population observations.
 
+Among the 139 matched leaves, both passes gave an assessed YES or NO on
+**122 leaves**, and agreed on 121 of those (99.18%). The 122 are 78.71%
+of the 155 planned leaves. The four-state agreement also includes ten
+matching NOT_APPLICABLE pairs and one matching CANNOT_ASSESS pair.
+Conditioning on both being assessed excludes changes in applicability or
+assessment and can overstate stability; it is not a correctness or human
+agreement measure. The selection and dependence limits above still apply.
+
 For all155 selected leaves, assigning every unresolved pair disagreement gives
 132/155 = **85.16%** agreement; assigning every unresolved pair agreement gives
 148/155 = **95.48%**. These are missing-outcome bounds, not a confidence interval.
