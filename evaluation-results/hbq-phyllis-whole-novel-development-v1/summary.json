@@ -1,0 +1,44 @@
+{
+  "author": "Meredith Nicholson",
+  "binary_batches": 109,
+  "body_bytes": 737590,
+  "body_sha256": "28bdb3d0a15f1aba8900b3610badc7dfbc39ff605f0b7e61894ada02482f6aa4",
+  "chapters": 27,
+  "comparator_prompt_bytes": 738747,
+  "global_criterion_positions": 221,
+  "gutenberg_source_sha256": "0c07e52b465c165e630b82426e858ee150bd649aedb523dd465cfe2ddb66d993",
+  "gutenberg_url": "https://www.gutenberg.org/ebooks/28017",
+  "limits": [
+    "Title, author and year are a metadata match; exact rated edition, rating availability and reference rights remain unverified.",
+    "Title-level crowd reception is not direct expert literary quality or a rating of each chapter.",
+    "Full book input is development material with unknown previous model exposure; not unused confirmation.",
+    "Five fixed chapters are a local sample, not whole-book local criterion coverage.",
+    "Empty task contract is a development choice rather than the original author brief.",
+    "Dry run establishes no model output, real token-window acceptance, provider availability or settlement.",
+    "Publicly accessible previously opened book; development, not unused confirmation.",
+    "Descriptive six-dimension comparator; not independently validated human alignment.",
+    "Same complete body is supplied, but CWR uses generated global/chapter context and selected local chapters.",
+    "Prepared bytes do not prove model context-window acceptance or comprehension."
+  ],
+  "local_criterion_positions": 1060,
+  "policy": "phyllis_whole_novel_public_preparation_v1",
+  "provider_contact": false,
+  "publication_year": 1913,
+  "reference_ratings_read": false,
+  "runtime_commit": "873d074b4d01bc88b1da1f45492cd281f455f72a",
+  "sampled_chapters": [
+    1,
+    7,
+    14,
+    20,
+    27
+  ],
+  "segmentation_version": 7,
+  "structured_stages": [
+    "route",
+    "map",
+    "synthesis"
+  ],
+  "title": "Otherwise Phyllis",
+  "whitespace_word_count_proxy": 132088
+}
