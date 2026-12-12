@@ -1,0 +1,31 @@
+{
+  "baseline": {
+    "available": 1,
+    "completion_bounds": [
+      0.14285714285714285,
+      1.0
+    ],
+    "full_panel_credit": null,
+    "losses": 0,
+    "observed_credit": 1.0,
+    "ties": 0,
+    "unavailable": 6,
+    "wins": 1
+  },
+  "comparison_runtime_sha256": "4eb93a0360817139ac9aaced1db011ebbd3f66dfbbd23bdec3741c3e5d343ee0",
+  "limitations": [
+    "This post-hoc sensitivity was specified after five model predictions, before the scheduled reference analysis.",
+    "Only separated, report-visible-compatible scored bounds yield a direction; all other cases are unavailable.",
+    "Report-visible compatibility is not full frozen-context authentication.",
+    "Reported scorer bounds are not statistical intervals or guaranteed completion envelopes.",
+    "The seven-pair source is exposure-qualified development, not independent confirmation."
+  ],
+  "original_analysis_sha256": "fdcc26101d62f198cceca1936937aa648a06df3ff83946e6eba8ba800020dad1",
+  "planned_pairs": 7,
+  "policy": "wpb_strict_report_comparability_sensitivity_v1",
+  "prediction_freeze_sha256": "352bf70a37d25b8b71d77c2dde25ca9e6114e2f813eafbf7baec8cbc5374e2c3",
+  "report_comparison_reasons": {
+    "INCOMPARABLE/report_scoring_context_differs": 6,
+    "RIGHT_ABOVE/strictly_separated_bounds": 1
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "candidate_vs_baseline": {
+    "same": 7
+  },
+  "direct_order_dispositions": {
+    "ORIGINAL_A": 1,
+    "ORIGINAL_B": 6
+  },
+  "limitations": [
+    "Development sample: seven selected from 24, with prior source exposure; not independent confirmation.",
+    "Completion bounds describe missing outcomes, not confidence intervals.",
+    "Mixed author-note content occurs in two response pairs; human-view bytes are unverified.",
+    "Candidate and baseline use the same saved CWR verdict banks.",
+    "A prediction freeze does not itself establish original-handle joins or verify all CWR native receipts."
+  ],
+  "methods": {
+    "baseline": {
+      "available": 7,
+      "completion_bounds": [
+        0.42857142857142855,
+        0.42857142857142855
+      ],
+      "full_panel_credit": 0.42857142857142855,
+      "losses": 4,
+      "observed_credit": 0.42857142857142855,
+      "ties": 0,
+      "unavailable": 0,
+      "wins": 3
+    },
+    "candidate": {
+      "available": 7,
+      "completion_bounds": [
+        0.42857142857142855,
+        0.42857142857142855
+      ],
+      "full_panel_credit": 0.42857142857142855,
+      "losses": 4,
+      "observed_credit": 0.42857142857142855,
+      "ties": 0,
+      "unavailable": 0,
+      "wins": 3
+    },
+    "direct": {
+      "available": 7,
+      "completion_bounds": [
+        0.5714285714285714,
+        0.5714285714285714
+      ],
+      "full_panel_credit": 0.5714285714285714,
+      "losses": 3,
+      "observed_credit": 0.5714285714285714,
+      "ties": 0,
+      "unavailable": 0,
+      "wins": 4
+    },
+    "length": {
+      "available": 7,
+      "completion_bounds": [
+        0.8571428571428571,
+        0.8571428571428571
+      ],
+      "full_panel_credit": 0.8571428571428571,
+      "losses": 1,
+      "observed_credit": 0.8571428571428571,
+      "ties": 0,
+      "unavailable": 0,
+      "wins": 6
+    }
+  },
+  "planned_pairs": 7,
+  "policy": "wpb_seven_reference_comparison_v1",
+  "prediction_freeze_sha256": "352bf70a37d25b8b71d77c2dde25ca9e6114e2f813eafbf7baec8cbc5374e2c3",
+  "provider_calls": 0,
+  "reference_file_sha256": "b87d3daf192879c0fdd429c7bfa670047a60ebe78ac26bb04ab4cb86e546a828",
+  "reference_records_decoded": 7,
+  "report_status_counts": {
+    "baseline/hard_gate/VALID": 14,
+    "baseline/status/SCORED": 14,
+    "candidate/hard_gate/VALID": 14,
+    "candidate/status/SCORED": 14
+  }
+}
