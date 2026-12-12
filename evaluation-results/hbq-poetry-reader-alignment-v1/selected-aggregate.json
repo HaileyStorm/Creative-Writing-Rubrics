@@ -1,0 +1,24 @@
+{
+  "completed_pairs": 11,
+  "cwr": {
+    "near_ceiling_count": 10,
+    "pair_half_tie_credit": 0.436,
+    "pair_ties": 36,
+    "spearman_reader_mean": -0.27
+  },
+  "direct": {
+    "pair_half_tie_credit": 0.609,
+    "pair_ties": 31,
+    "spearman_reader_mean": 0.387
+  },
+  "excluded_failed_comparator": 1,
+  "limitations": "Selected exposed 11-poem development sample; shared readers, one failed comparator, inferred source encoding and different task conditions. Pair observations are dependent; no general superiority or promotion follows.",
+  "poem_pairs": 55,
+  "schema": "cwr_poetry_reader_public_aggregate_v1",
+  "selected_poems": 12,
+  "source_report": "README.md",
+  "valid_reader_ratings_per_poem": [
+    47,
+    51
+  ]
+}

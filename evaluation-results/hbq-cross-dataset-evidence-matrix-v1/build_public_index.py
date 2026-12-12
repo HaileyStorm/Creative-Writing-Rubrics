@@ -13,6 +13,7 @@ SOURCES = {
     "psychdepth_primary": "hbq-psychdepth-reader-alignment-v1/public-primary-v1.json",
     "psychdepth_rank": "hbq-psychdepth-reader-alignment-v1/matched-reader-association-final.json",
     "dryad": "hbq-dryad-matched-methods-development-v1/summary.json",
+    "poetry": "hbq-poetry-reader-alignment-v1/selected-aggregate.json",
     "psychdepth_calibration": "hbq-psychdepth-full-cwr-calibration-v1/summary.json",
     "hanna_calibration": "hbq-hanna-group-heldout-calibration-v1/summary.json",
 }
@@ -44,6 +45,7 @@ def main():
             "pooled_rank_vs_reader_mean": rank["spearman_vs_five_reader_mean"],
             "limitation": p["limitations"],
         },
+        "poetry": docs["poetry"],
         "dryad": {
             "three_way_stories": d["three_way_stories"], "three_way_pairs": d["three_way_pairs"],
             "three_way": d["three_way"], "four_way_stories": d["four_way_stories"],
@@ -54,7 +56,7 @@ def main():
             "psychdepth": {"stories": pc["stories"], "groups": pc["premises"], "equal_group_mae": pc["equal_premise_mae"], "limitations": pc["limitations"]},
             "hanna": {"stories": hc["stories"], "groups": hc["groups"], "equal_group_mae": hc["mean_group_mae"], "limitations": hc["limitations"]},
         },
-        "excluded_from_machine_projection": ["Poetry reader results are summarized in README only; consult the linked report. Additional published and private studies are not enumerated."],
+        "excluded_from_machine_projection": ["Additional published and private studies are not enumerated."],
         "interpretation": "Metrics and cohorts differ and overlap. Missing fields are unreported, not zero; this index establishes no candidate promotion or release.",
     }
     print(json.dumps(result, indent=2, sort_keys=True, allow_nan=False))
