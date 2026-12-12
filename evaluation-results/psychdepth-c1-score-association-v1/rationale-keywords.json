@@ -1,0 +1,21 @@
+{
+  "groups": {
+    "c1": {
+      "core.mechanics_and_presentation.cleanliness:keyword_match": 19,
+      "core.mechanics_and_presentation.cleanliness:total": 19,
+      "core.mechanics_and_presentation.typography:keyword_match": 8,
+      "core.mechanics_and_presentation.typography:total": 19
+    },
+    "clean": {
+      "core.mechanics_and_presentation.cleanliness:total": 32,
+      "core.mechanics_and_presentation.typography:total": 32
+    }
+  },
+  "limitations": [
+    "Post-hoc approximate keyword search after reviewing three affected cases; not semantic classification.",
+    "Checkpoint notes are model-supplied explanations, not verified causal mechanisms or independent evidence.",
+    "No counterfactual rejudge, alternate-decoding result, author intent or reader-presentation inference."
+  ],
+  "pattern": "encoding|encoded|control character|malformed|stray character|character artifact|invalid character|garbled|rendered|special character|non.printing",
+  "policy": "psychdepth_c1_rationale_keyword_v1"
+}

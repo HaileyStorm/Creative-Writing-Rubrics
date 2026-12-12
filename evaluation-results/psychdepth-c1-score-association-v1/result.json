@@ -1,0 +1,109 @@
+{
+  "cohort": "51 previously completed stories and five existing readers",
+  "groups": {
+    "c1": {
+      "mean_mechanics_share": 0.390825,
+      "mean_reader_composite": 3.132632,
+      "mean_saved_score": 47.872889,
+      "stories": 19
+    },
+    "clean": {
+      "mean_mechanics_share": 0.891025,
+      "mean_reader_composite": 2.77,
+      "mean_saved_score": 48.973509,
+      "stories": 32
+    }
+  },
+  "limitations": [
+    "Exploratory previously exposed development data; C1 and clean texts differ in content and may differ in other ways.",
+    "Direction counts share stories, prompts and readers; neither 5 times the pair count nor all pairs are independent.",
+    "Frozen text may not match reader presentation, and control-character presence does not establish encoding intent.",
+    "No alternate decoding or new model run; cannot estimate an encoding effect or justify candidate promotion.",
+    "Mechanics question and pair breakdowns were added after observing the original group means."
+  ],
+  "policy": "psychdepth_c1_saved_association_v2",
+  "posthoc_mechanics_question_states": {
+    "core.mechanics_and_presentation.cleanliness": {
+      "c1": {
+        "NO": 19
+      },
+      "clean": {
+        "NO": 4,
+        "YES": 28
+      }
+    },
+    "core.mechanics_and_presentation.dialogue_mechanics": {
+      "c1": {
+        "NO": 2,
+        "NOT_APPLICABLE": 10,
+        "YES": 7
+      },
+      "clean": {
+        "NO": 3,
+        "NOT_APPLICABLE": 10,
+        "YES": 19
+      }
+    },
+    "core.mechanics_and_presentation.formatting": {
+      "c1": {
+        "YES": 19
+      },
+      "clean": {
+        "NO": 1,
+        "YES": 31
+      }
+    },
+    "core.mechanics_and_presentation.grammar": {
+      "c1": {
+        "NO": 13,
+        "YES": 6
+      },
+      "clean": {
+        "NO": 4,
+        "YES": 28
+      }
+    },
+    "core.mechanics_and_presentation.punctuation": {
+      "c1": {
+        "NO": 17,
+        "YES": 2
+      },
+      "clean": {
+        "NO": 9,
+        "YES": 23
+      }
+    },
+    "core.mechanics_and_presentation.spelling": {
+      "c1": {
+        "NO": 1,
+        "YES": 18
+      },
+      "clean": {
+        "NO": 1,
+        "YES": 31
+      }
+    },
+    "core.mechanics_and_presentation.typography": {
+      "c1": {
+        "NO": 19
+      },
+      "clean": {
+        "NO": 2,
+        "YES": 30
+      }
+    }
+  },
+  "within_prompt_cross_group": {
+    "mechanics_c1_higher": 0,
+    "mechanics_clean_higher": 52,
+    "mechanics_tied": 0,
+    "pairs": 52,
+    "prompt_groups": 8,
+    "reader_c1_higher": 162,
+    "reader_clean_higher": 86,
+    "reader_tied": 12,
+    "score_c1_higher": 26,
+    "score_clean_higher": 26,
+    "score_tied": 0
+  }
+}

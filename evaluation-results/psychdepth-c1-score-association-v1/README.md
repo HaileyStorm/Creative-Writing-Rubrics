@@ -1,0 +1,11 @@
+# Encoding and saved mechanics judgments: development observation
+
+The frozen text for 19 of 51 previously scored PsychDepth stories contains C1 control characters. The other 32 do not. Across these groups the mean saved mechanics-domain share was 0.390825 and 0.891025, respectively. Mean overall CWR scores were 47.872889 and 48.973509; mean existing five-reader quality composites were 3.132632 and 2.770000 on their original scale. These are descriptive group means, not a controlled encoding experiment.
+
+Within the eight prompts containing both kinds of story, all 52 affected/clean story pairs had a lower saved mechanics share for the affected story. Overall scores favored each group in 26 pairs. Across the five existing reader composites per pair, 162 favored the affected story, 86 favored the clean story, and 12 tied. Stories, pairs and readers are shared; these 260 comparisons are not independent observations.
+
+A post-hoc criterion breakdown found all 19 affected stories had saved `NO` verdicts for both cleanliness and typography; the clean group had four and two `NO` verdicts respectively. An approximate, post-hoc keyword search of the saved cleanliness notes matched encoding/control-character terms in 19 of 19 affected stories and zero of 32 clean stories. This search is not a semantic review, and the model's notes are explanations rather than independent proof of a causal mechanism.
+
+The original texts and their alternative decodings were not rejudged for this report. The groups differ in story content; the text seen by human readers and the intended encoding are not established. Thus these results show an important possible input confound, not an estimate of the effect of correcting encoding, a validated rubric improvement, or a basis to change old scores. The already-prepared paired encoding study remains the appropriate way to investigate that narrower question.
+
+`result.json` and `rationale-keywords.json` contain only aggregates. `analyze.py` and `rationale_keywords.py` reproduce them from the existing private, hash-bound project inputs; those inputs and individual texts, judgments, notes, and human ratings are not included here. The mechanics-question and rationale breakdowns were selected after seeing the initial group means. No provider call or new human rating was made for this analysis.
