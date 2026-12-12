@@ -110,6 +110,29 @@ def _check_native_longform_binding(expected: Mapping[str, Any], catalog_path: st
         raise HBQError("Long-form native home, instruction, catalog or source binding changed")
 
 
+def _check_native_binary_scope(
+    attempt: Mapping[str, Any], *, output_dir: Path, expected: Mapping[str, Any], catalog_path: str | Path,
+) -> None:
+    _check_native_longform_binding(expected, catalog_path)
+    try:
+        manifest = load_data(output_dir / "run.json")
+        configuration = manifest["configuration"]
+        receipt = configuration["codex_receipt"]
+        if (manifest["config_sha256"] != _sha256_bytes(_json_bytes(configuration))
+                or manifest["config_sha256"] != attempt["run"]["config_sha256"]
+                or Path(attempt["output_dir"]).resolve() != output_dir.resolve()):
+            raise ValueError("binary configuration binding differs")
+        for key in ("policy", "reader_sha256", "v5_binding", "v6_binding", "launch_policy",
+                    "codex_home_sha256", "global_instructions"):
+            if _json_bytes(receipt[key]) != _json_bytes(expected[key]):
+                raise ValueError("binary receipt condition differs: " + key)
+        if (receipt["policy_sha256"] != expected["runner_sha256"]
+                or receipt["model_catalog"]["sha256"] != expected["model_catalog_sha256"]):
+            raise ValueError("binary source or catalog binding differs")
+    except (OSError, KeyError, TypeError, ValueError) as exc:
+        raise HBQError(f"Cannot bind binary scope to long-form native condition: {exc}") from exc
+
+
 def _schema(name: str) -> dict[str, Any]:
     value = load_data(schema_dir() / name)
     if not isinstance(value, dict):
@@ -1026,24 +1049,8 @@ def _run_binary_scope(
             context_paths=tuple(context_paths),
         )
     def check_native_binary(attempt: Mapping[str, Any]) -> None:
-        _check_native_longform_binding(codex_receipt_binding, codex_model_catalog_path)
-        try:
-            manifest = load_data(output_dir / "run.json")
-            configuration = manifest["configuration"]
-            receipt = configuration["codex_receipt"]
-            if (manifest["config_sha256"] != _sha256_bytes(_json_bytes(configuration))
-                    or manifest["config_sha256"] != attempt["run"]["config_sha256"]
-                    or Path(attempt["output_dir"]).resolve() != output_dir.resolve()):
-                raise ValueError("binary configuration binding differs")
-            for key in ("policy", "reader_sha256", "v5_binding", "v6_binding", "launch_policy",
-                        "codex_home_sha256", "global_instructions"):
-                if _json_bytes(receipt[key]) != _json_bytes(codex_receipt_binding[key]):
-                    raise ValueError("binary receipt condition differs: " + key)
-            if (receipt["policy_sha256"] != codex_receipt_binding["runner_sha256"]
-                    or receipt["model_catalog"]["sha256"] != codex_receipt_binding["model_catalog_sha256"]):
-                raise ValueError("binary source or catalog binding differs")
-        except (OSError, KeyError, TypeError, ValueError) as exc:
-            raise HBQError(f"Cannot bind binary scope to long-form native condition: {exc}") from exc
+        _check_native_binary_scope(attempt, output_dir=output_dir, expected=codex_receipt_binding,
+                                   catalog_path=codex_model_catalog_path)
 
     summary = run_judge(
         artifact_path=artifact_path,
@@ -1143,6 +1150,7 @@ def run_longform_judge(
     segmentation_version: int | None = None,
     codex_receipt_policy: str | None = None,
     codex_model_catalog_path: str | Path | None = None,
+    expected_codex_receipt_binding: Mapping[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Run and persist route, map, global/local judging, synthesis, and rendering.
 
@@ -1164,8 +1172,13 @@ def run_longform_judge(
                 or codex_model_catalog_path is None or not os.environ.get("CODEX_HOME")):
             raise HBQError("Long-form native receipt requires Codex Sol/high, one attempt, terminal sidecars, CODEX_HOME and the qualified catalog")
         codex_receipt_binding, codex_catalog_raw = _native_longform_binding(codex_model_catalog_path)
+        if (expected_codex_receipt_binding is not None
+                and _json_bytes(codex_receipt_binding) != _json_bytes(expected_codex_receipt_binding)):
+            raise HBQError("Batch and long-form native conditions differ")
     elif codex_model_catalog_path is not None:
         raise HBQError("A tools-off catalog requires the long-form native receipt policy")
+    elif expected_codex_receipt_binding is not None:
+        raise HBQError("A batch native binding requires the long-form native receipt policy")
     if not model.strip():
         raise HBQError("model cannot be empty")
     if not isinstance(route_only, bool):

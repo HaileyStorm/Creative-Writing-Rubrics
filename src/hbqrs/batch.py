@@ -15,12 +15,15 @@ from jsonschema import Draft202012Validator
 
 from .core import HBQError, load_bundles, load_data, load_modules, resolve_bundle
 from .html_report import write_workflow_html_exports
-from .longform_runner import _derive_bundle
+from .longform_runner import _derive_bundle, _native_longform_binding, _check_native_binary_scope, _write_or_verify
 from .longform_runner_v2 import run_longform_judge
 from .paths import schema_dir
+from . import codex_receipts_v8
 from .runner import (
+    ATTEMPT_LIFECYCLE_POLICY,
     _longform_runtime_contract,
     _longform_scope_compatibility_proof,
+    _json_bytes,
     _sha256_bytes,
 )
 from .runner_v2 import run_judge
@@ -59,6 +62,21 @@ def _load_mapping(path: Path | None, label: str) -> dict[str, Any] | None:
     if not isinstance(value, dict):
         raise HBQError(f"{label} must be a JSON or YAML object: {path}")
     return value
+
+
+def _batch_native_binding(defaults: Mapping[str, Any], base: Path) -> dict[str, Any] | None:
+    policy = defaults.get("codex_receipt_policy")
+    catalog = _resolve(base, defaults.get("codex_model_catalog_path"))
+    if policy is None:
+        if catalog is not None:
+            raise HBQError("A batch tools-off catalog requires the native receipt policy")
+        return None
+    if (policy != codex_receipts_v8.POLICY or catalog is None or defaults["provider"] != "codex"
+            or defaults["model"] != "gpt-6.1-sol" or defaults.get("structured_reasoning", "high") != "high"
+            or defaults.get("judge_reasoning", "high") != "high" or defaults.get("batch_attempts", 1) != 1):
+        raise HBQError("Batch native receipt requires Codex Sol/high, one attempt and the qualified catalog")
+    binding, _ = _native_longform_binding(catalog)
+    return binding
 
 
 def _planned_inputs(plan: Mapping[str, Any], plan_path: Path) -> tuple[Path, list[Path]]:
@@ -190,7 +208,7 @@ def _job_kwargs(
         "sampling_plan_override": deepcopy(sampling_plan_override),
         "binary_workers": defaults.get("binary_workers", 1),
         "batch_size": defaults.get("batch_size", 12),
-        "batch_attempts": defaults.get("batch_attempts", 3),
+        "batch_attempts": defaults.get("batch_attempts", 1 if defaults.get("_native_receipt_binding") is not None else 3),
         "upgrade_legacy_normalization": job.get(
             "upgrade_legacy_normalization",
             defaults.get("upgrade_legacy_normalization", False),
@@ -201,12 +219,17 @@ def _job_kwargs(
         "allow_model_mismatch": defaults.get("allow_model_mismatch", False),
         "openai_structured_outputs": defaults.get("openai_structured_outputs", False),
         "structured_reasoning": defaults.get("structured_reasoning", "high"),
-        "judge_reasoning": defaults.get("judge_reasoning", "medium"),
+        "judge_reasoning": defaults.get("judge_reasoning", "high" if defaults.get("_native_receipt_binding") is not None else "medium"),
         "codex_bin": defaults.get("codex_bin", "codex"),
         "grok_bin": defaults.get("grok_bin", "grok"),
         "allow_unattested_reasoning": defaults.get("allow_unattested_reasoning", False),
         "allow_remote": allow_remote, "resume": resume, "plan_only": plan_only, "route_only": route_only,
         "timeout": defaults.get("timeout", 600.0), "strict_ai": defaults.get("strict_ai", False),
+        **({"codex_receipt_policy": defaults["codex_receipt_policy"],
+            "codex_model_catalog_path": _resolve(base, defaults["codex_model_catalog_path"]),
+            "expected_codex_receipt_binding": defaults["_native_receipt_binding"],
+            "attempt_lifecycle_policy": ATTEMPT_LIFECYCLE_POLICY}
+           if defaults.get("_native_receipt_binding") is not None else {}),
     }
 
 
@@ -217,11 +240,26 @@ def _route_job(
     task_contract_path: Path | None = None,
     sampling_plan_override: Mapping[str, Any] | None = None,
 ) -> dict[str, Any]:
+    prior_plan_path = output_dir / "plan.json"
+    if resume and prior_plan_path.is_file():
+        prior_plan = load_data(prior_plan_path)
+        prior_mode = prior_plan.get("execution_mode") if isinstance(prior_plan, Mapping) else None
+        if prior_mode is None and defaults.get("_native_receipt_binding") is None:
+            route_only = str(job.get("workflow", "longform")) == "single"
+        elif prior_mode not in {"route_only", "full_judging"}:
+            raise HBQError(f"Batch route plan has an invalid execution mode: {output_dir}")
+        else:
+            route_only = prior_mode == "route_only"
+    elif resume and defaults.get("_native_receipt_binding") is None and (output_dir / "workflow.json").is_file():
+        # Preserve the historical interpretation for an unfinished legacy route.
+        route_only = str(job.get("workflow", "longform")) == "single"
+    else:
+        route_only = str(job.get("workflow", defaults.get("workflow", "longform"))) == "single"
     return run_longform_judge(
         **_job_kwargs(
             job=job, defaults=defaults, base=base, output_dir=output_dir,
             registry=registry, bundles=bundles, allow_remote=allow_remote,
-            resume=resume, plan_only=True, route_only=str(job.get("workflow", "longform")) == "single",
+            resume=resume, plan_only=True, route_only=route_only,
             bundle_id=bundle_id, module_ids=module_ids,
             task_contract_path=task_contract_path,
             sampling_plan_override=sampling_plan_override,
@@ -288,7 +326,8 @@ def _run_single_job(
         bundles_path,
         {"bundles": [derived_bundle, *([] if local_bundle_id == selected_bundle_id else [local_bundle])]},
     )
-    _write_or_verify_json(contract_path, contract)
+    native_binding = defaults.get("_native_receipt_binding")
+    _write_or_verify(contract_path, _json_bytes(contract))
     scope_proof = _longform_scope_compatibility_proof(
         artifact_path=artifact_path,
         artifact_id=artifact_id,
@@ -303,6 +342,12 @@ def _run_single_job(
         bundles_path=bundles_path,
         context_paths=tuple(contexts),
     )
+    native_catalog = _resolve(base, defaults.get("codex_model_catalog_path"))
+
+    def check_native_single(attempt: Mapping[str, Any]) -> None:
+        _check_native_binary_scope(attempt, output_dir=output_dir, expected=native_binding,
+                                   catalog_path=native_catalog)
+
     return run_judge(
         artifact_path=artifact_path,
         bundle_id=selected_bundle_id,
@@ -312,12 +357,12 @@ def _run_single_job(
         longform_scope_compatibility_proof=scope_proof,
         weight_profile=_load_mapping(_resolve(base, defaults.get("weight_profile_path")), "Weight profile"),
         batch_size=defaults.get("batch_size", 12),
-        batch_attempts=defaults.get("batch_attempts", 3),
+        batch_attempts=defaults.get("batch_attempts", 1 if native_binding is not None else 3),
         base_url=defaults.get("base_url", "http://127.0.0.1:8000/v1"),
         api_key_env=defaults.get("api_key_env", "OPENAI_API_KEY"),
         temperature=defaults.get("temperature"),
         allow_model_mismatch=defaults.get("allow_model_mismatch", False),
-        reasoning=defaults.get("judge_reasoning", "medium"),
+        reasoning=defaults.get("judge_reasoning", "high" if native_binding is not None else "medium"),
         codex_bin=defaults.get("codex_bin", "codex"),
         grok_bin=defaults.get("grok_bin", "grok"),
         allow_unattested_reasoning=defaults.get("allow_unattested_reasoning", False),
@@ -328,6 +373,11 @@ def _run_single_job(
             "upgrade_legacy_normalization",
             defaults.get("upgrade_legacy_normalization", False),
         ),
+        **({"codex_receipt_policy": defaults["codex_receipt_policy"],
+            "codex_model_catalog_path": native_catalog,
+            "attempt_lifecycle_policy": ATTEMPT_LIFECYCLE_POLICY,
+            "response_schema_mode": "batch_question_ids_v1",
+            "before_provider_attempt": check_native_single} if native_binding is not None else {}),
     )
 
 
@@ -383,7 +433,10 @@ def run_longform_batch(
         raise HBQError("Batch manifest must be a JSON or YAML object")
     manifest = validate_batch_manifest(raw)
     base = manifest_file.parent
-    defaults = manifest["defaults"]
+    defaults = dict(manifest["defaults"])
+    native_binding = _batch_native_binding(defaults, base)
+    if native_binding is not None:
+        defaults["_native_receipt_binding"] = native_binding
     output_root = _resolve(base, defaults["output_root"])
     assert output_root is not None
     output_root = output_root.resolve()
@@ -417,6 +470,8 @@ def run_longform_batch(
             "jobs": {str(job["job_id"]): job.get("segmentation_version", defaults.get("segmentation_version"))
                      for job in jobs},
         }
+    if native_binding is not None:
+        batch_configuration["codex_receipt_binding"] = deepcopy(native_binding)
     if any(batch_configuration["upgrade_legacy_normalization"]["jobs"].values()) and not resume:
         raise HBQError("upgrade_legacy_normalization requires --resume for a batch")
     if isinstance(prior_state, dict) and (
@@ -425,15 +480,20 @@ def run_longform_batch(
         or prior_state.get("routing_policy") != manifest["routing_policy"]
     ):
         raise HBQError("Existing batch.json does not belong to this batch manifest")
-    if (isinstance(prior_state, dict) and prior_state.get("format_version") == 1
-            and "segmentation_version" in batch_configuration):
-        raise HBQError("Cannot add a segmentation policy to a legacy batch")
+    if isinstance(prior_state, dict) and prior_state.get("format_version") == 1:
+        if native_binding is not None:
+            raise HBQError("Cannot add a native receipt policy to a legacy batch")
+        if "segmentation_version" in batch_configuration:
+            raise HBQError("Cannot add a segmentation policy to a legacy batch")
     if (
         isinstance(prior_state, dict)
         and prior_state.get("format_version") == 2
         and prior_state.get("configuration") != batch_configuration
     ):
         prior_config = prior_state.get("configuration")
+        if (isinstance(prior_config, Mapping)
+                and prior_config.get("codex_receipt_binding") != batch_configuration.get("codex_receipt_binding")):
+            raise HBQError("Cannot resume: native receipt condition changed")
         if (not isinstance(prior_config, Mapping)
                 or prior_config.get("upgrade_legacy_normalization") != batch_configuration["upgrade_legacy_normalization"]):
             raise HBQError("Cannot resume: upgrade_legacy_normalization policy changed")

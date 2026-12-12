@@ -36,6 +36,8 @@
         "structured_reasoning": {"enum": ["low", "medium", "high", "xhigh", "max"]},
         "judge_reasoning": {"enum": ["low", "medium", "high", "xhigh", "max"]},
         "codex_bin": {"type": "string", "minLength": 1},
+        "codex_receipt_policy": {"const": "codex_native_rollout_agents_observed_v8"},
+        "codex_model_catalog_path": {"type": "string", "minLength": 1},
         "grok_bin": {"type": "string", "minLength": 1},
         "allow_unattested_reasoning": {"type": "boolean"},
         "timeout": {"type": "number", "exclusiveMinimum": 0},
