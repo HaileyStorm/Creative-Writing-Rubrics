@@ -1,0 +1,75 @@
+{
+  "available_stories": 4,
+  "limitations": "Four selected synthetic development stories, one observation per arm and nonrandom alternating order. Neither arm is human ground truth. This does not establish repeatability, accuracy, human alignment or candidate promotion. Original process exit remains unavailable.",
+  "logical_manifest_sha256": "81e68d83d031877def9b64583857f9284dad954fc0ad88ce5986e9b20916eb7e",
+  "planned_matched_criterion_positions": 56,
+  "planned_stories": 4,
+  "policy": "matched_ttcw_calibration_saved_verdicts_v1",
+  "saved_result_recovery_sha256": "b315564fc44f89333a896dcc6510d73625ca82cef10c718a2929bce8bdf97df1",
+  "transitions": {
+    "ttcw-01": {
+      "CANNOT_ASSESS_to_CANNOT_ASSESS": 1,
+      "YES_to_YES": 3
+    },
+    "ttcw-02": {
+      "CANNOT_ASSESS_to_CANNOT_ASSESS": 1,
+      "YES_to_YES": 3
+    },
+    "ttcw-03": {
+      "CANNOT_ASSESS_to_CANNOT_ASSESS": 1,
+      "YES_to_YES": 3
+    },
+    "ttcw-04": {
+      "CANNOT_ASSESS_to_CANNOT_ASSESS": 1,
+      "YES_to_YES": 3
+    },
+    "ttcw-05": {
+      "CANNOT_ASSESS_to_CANNOT_ASSESS": 1,
+      "NO_to_NO": 2,
+      "YES_to_YES": 1
+    },
+    "ttcw-06": {
+      "CANNOT_ASSESS_to_CANNOT_ASSESS": 1,
+      "NO_to_NO": 1,
+      "YES_to_YES": 2
+    },
+    "ttcw-07": {
+      "CANNOT_ASSESS_to_CANNOT_ASSESS": 1,
+      "NO_to_NO": 1,
+      "YES_to_YES": 2
+    },
+    "ttcw-08": {
+      "CANNOT_ASSESS_to_CANNOT_ASSESS": 1,
+      "NO_to_NO": 2,
+      "YES_to_YES": 1
+    },
+    "ttcw-09": {
+      "CANNOT_ASSESS_to_CANNOT_ASSESS": 1,
+      "CANNOT_ASSESS_to_YES": 2,
+      "NO_to_NO": 1
+    },
+    "ttcw-10": {
+      "CANNOT_ASSESS_to_CANNOT_ASSESS": 1,
+      "NO_to_NO": 3
+    },
+    "ttcw-11": {
+      "CANNOT_ASSESS_to_CANNOT_ASSESS": 2,
+      "NO_to_NO": 1,
+      "YES_to_YES": 1
+    },
+    "ttcw-12": {
+      "CANNOT_ASSESS_to_YES": 1,
+      "YES_to_YES": 3
+    },
+    "ttcw-13": {
+      "CANNOT_ASSESS_to_CANNOT_ASSESS": 1,
+      "NO_to_YES": 1,
+      "YES_to_YES": 2
+    },
+    "ttcw-14": {
+      "CANNOT_ASSESS_to_CANNOT_ASSESS": 1,
+      "NO_to_NO": 1,
+      "YES_to_YES": 2
+    }
+  }
+}
