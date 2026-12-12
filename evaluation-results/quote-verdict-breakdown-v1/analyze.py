@@ -49,4 +49,4 @@ for arm in ("hbq_batched_24", "hbq_single_batch"):
         raise ValueError("Published quotation counts differ")
     output["arms"][arm] = {"verdict_records_by_state": {k: dict(sorted(v.items())) for k, v in sorted(states.items())},
                            "exact_quotations": exact, "all_quotations": total, "verdict_input_sha256": inputs}
-print(json.dumps(output, indent=2, sort_keys=True))
+sys.stdout.buffer.write((json.dumps(output, indent=2, sort_keys=True) + "\n").encode("utf-8"))
