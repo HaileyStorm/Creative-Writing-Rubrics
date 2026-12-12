@@ -154,9 +154,9 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
     if not isinstance(artifact_id, str) or not artifact_id:
         raise HBQError("artifact_id must be a non-empty string")
 
-    if type(segmentation_version) is not int or segmentation_version not in {2, 3, 4, 5, 6, 7}:
+    if type(segmentation_version) is not int or segmentation_version not in {2, 3, 4, 5, 6, 7, 8}:
         raise HBQError("Unsupported long-form segmentation version")
-    heading_pattern = {2: _CHAPTER_HEADING, 3: _CHAPTER_HEADING_V3, 4: _CHAPTER_HEADING_V4, 5: _CHAPTER_HEADING_V4, 6: _CHAPTER_HEADING_V4, 7: _CHAPTER_HEADING_V4}[segmentation_version]
+    heading_pattern = {2: _CHAPTER_HEADING, 3: _CHAPTER_HEADING_V3, 4: _CHAPTER_HEADING_V4, 5: _CHAPTER_HEADING_V4, 6: _CHAPTER_HEADING_V4, 7: _CHAPTER_HEADING_V4, 8: _CHAPTER_HEADING_V4}[segmentation_version]
 
     lines = text.splitlines(keepends=True)
     starts: list[int] = []
@@ -171,11 +171,11 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
             heading_ends[offset] = offset + len(line)
         offset += len(line)
 
-    if segmentation_version in {4, 5, 6, 7} and len(starts) >= 3:
+    if segmentation_version in {4, 5, 6, 7, 8} and len(starts) >= 3:
         # A compact list of headings followed by the same numbered headings
         # later is likely a table of contents. Preserve its text as front matter.
         def has_contents_prefix(pos: int) -> bool:
-            if segmentation_version not in {5, 6, 7}:
+            if segmentation_version not in {5, 6, 7, 8}:
                 return False
             prefix = text[max(0, pos - 2000):pos].splitlines()
             for index in range(len(prefix) - 1, -1, -1):
@@ -245,9 +245,9 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
             return ignored
 
         ignored = contents_entries(False)
-        if segmentation_version in {5, 6, 7}:
+        if segmentation_version in {5, 6, 7, 8}:
             ignored |= contents_entries(True)
-        if segmentation_version in {6, 7}:
+        if segmentation_version in {6, 7, 8}:
             # Some contents lines put an unpunctuated title after the number.
             # A hyphen in a number can make just those entries look like a
             # regular heading. Match a whole explicit list against later,
@@ -291,10 +291,37 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
         starts = [pos for pos in starts if pos not in ignored]
         headings = {pos: heading for pos, heading in headings.items() if pos not in ignored}
 
-    if segmentation_version == 7 and any(
+    roman_chapters = False
+    if segmentation_version == 8 and not any(
         (_numbered_heading_identity(headings[pos]) or (None,))[0] == "chapter"
         for pos in starts
     ):
+        # Explicit opt-in for editions that put a Roman numeral on its own
+        # line, followed immediately by a short title and then a blank line.
+        # Recognize the format only after the first three candidates are I,
+        # II, III; later numerals remain as printed, including source errors.
+        candidates = []
+        line_offset = 0
+        for index, line in enumerate(lines):
+            number = line.strip()
+            if (index + 2 < len(lines)
+                    and (index == 0 or not lines[index - 1].strip())
+                    and re.fullmatch(r"[IVXLCDM]{1,9}", number)
+                    and 0 < len(lines[index + 1].strip()) <= 120
+                    and not lines[index + 2].strip()):
+                candidates.append((line_offset, number))
+            line_offset += len(line)
+        if [number for _, number in candidates[:3]] == ["I", "II", "III"]:
+            roman_chapters = True
+            for pos, number in candidates:
+                starts.append(pos)
+                headings[pos] = number
+            starts.sort()
+
+    if segmentation_version in {7, 8} and (roman_chapters or any(
+        (_numbered_heading_identity(headings[pos]) or (None,))[0] == "chapter"
+        for pos in starts
+    )):
         # Explicit chapter-only scope: leave book/part labels in their source
         # text, but do not create independent units for those labels.
         starts = [pos for pos in starts if

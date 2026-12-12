@@ -1069,7 +1069,7 @@ def build_parser() -> argparse.ArgumentParser:
         choices=[runner.ATTEMPT_LIFECYCLE_POLICY],
         help="fresh opt-in terminal attempt sidecars for every long-form binary scope",
     )
-    longform.add_argument("--segmentation-version", type=int, choices=[6, 7], default=None, help="6: standard headings; 7: chapter-only boundaries when chapters exist; resume retains its recorded version")
+    longform.add_argument("--segmentation-version", type=int, choices=[6, 7, 8], default=None, help="6: standard headings; 7: chapter-only boundaries; 8: also detect standalone Roman chapters; resume retains its recorded version")
     longform.add_argument("--codex-receipt-policy", choices=["codex_native_rollout_agents_observed_v8"], help="opt in to the qualified native tools-off receipt for every long-form pass")
     longform.add_argument("--codex-model-catalog", help="path to the exact qualified tools-off Sol catalog")
     longform.add_argument("--dry-run", action="store_true")
