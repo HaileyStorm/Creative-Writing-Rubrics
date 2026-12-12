@@ -1,0 +1,17 @@
+{
+  "fields_decoded": [
+    "text",
+    "WordCount"
+  ],
+  "invalid_or_missing": 0,
+  "limitations": [
+    "Decoded Python codepoint counts are not necessarily bytes or grapheme counts.",
+    "This audit does not establish how the paper computed its separate benchmark.",
+    "No individual text, identifier or human rating is included in this output."
+  ],
+  "policy": "storyboard_source_length_corpus_audit_v1",
+  "rows": 411,
+  "source_field_equals_decoded_python_codepoints": 411,
+  "source_field_equals_whitespace_word_count": 0,
+  "source_sha256": "c4bb0b736323879b02eb5e4a66cf9c797b4b273834c16142dbb6f34070460916"
+}
