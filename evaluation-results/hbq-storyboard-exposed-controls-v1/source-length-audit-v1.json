@@ -1,0 +1,32 @@
+{
+  "difference_range_whitespace_minus_source": [
+    -1061.0,
+    -40.0
+  ],
+  "half_tie_pair_credit": {
+    "source": 0.8247639034627492,
+    "whitespace": 0.8126967471143757
+  },
+  "human_mean_spearman": {
+    "source": 0.7846602693225013,
+    "whitespace": 0.763566870318391
+  },
+  "limitations": [
+    "Post-hoc comparison on the same previously exposed, nonrandom picture group; no CWR predictions.",
+    "Whitespace count is a declared alternative, not proof of the source authors tokenization or displayed text.",
+    "Stories and rater streams recur; no independent confirmation or general accuracy follows.",
+    "Only first 47 previously exposed source texts are decoded, with selected pilot identities excluded by prior recount."
+  ],
+  "policy": "storyboard_exposed_source_wordcount_audit_v1",
+  "prior_aggregate_sha256": "446910a23bafd1d1ae065c4b8fd5257968f1cc75eab2b537cfefc90f8a40ee95",
+  "reference_tied_pairs": 82,
+  "source_and_whitespace_counts_equal": 0,
+  "source_matches_python_character_length_first_47": 47,
+  "source_ties": 0,
+  "source_vs_whitespace_spearman": 0.9937083811883662,
+  "stories": 46,
+  "strict_pair_direction_opposite": 22,
+  "strict_pair_direction_same": 926,
+  "strict_reference_pairs": 953,
+  "whitespace_ties": 5
+}

@@ -2,6 +2,8 @@
 
 This version collects selected **already published** CWR-related results so their populations, tasks, missingness and comparison methods are visible together. It is not a complete program census, a combined leaderboard or a release decision. Scores and metrics in different rows have different meanings; do not compare their magnitudes as if they were a common accuracy measure. Overlapping cohorts and analyses are identified below and must not be added as independent samples.
 
+**Storyboard field correction:** The Storyboard source column named `WordCount` matches the decoded character length on all 47 examined preview rows; it did not match the whitespace word count on the 46 complete analysis stories. Earlier index versions retain the original `source_word_count` key and values for reproducibility. See the [corrected Storyboard report](../hbq-storyboard-exposed-controls-v1/README.md) before interpreting those values. This does not establish the original study's separate benchmark computation.
+
 ## Matched or same-panel comparisons
 
 | Dataset and human reference | Form, endpoint and arm | Available / planned | Reported result | Important limit |
@@ -75,3 +77,5 @@ The selected structured summaries can be regenerated with `python evaluation-res
 The separately versioned `build_public_index_v2.py` retains the original index and adds six already-published aggregate sources: three candidate-development checks, both Storyboard control summaries, and the nine-domain PsychDepth sensitivity. Run it with Python from this checkout. The added populations overlap earlier rows; the expanded index remains selected, not a complete census or new judgments.
 
 `build_public_index_v3.py` retains v2 and adds the matched-ten HANNA aggregate and four published repeatability and batch summaries. It accepts an optional `--evaluation-root` for an alternate complete report tree. These selected summaries overlap prior cohorts and do not constitute the program-wide request or leaf census.
+
+`build_public_index_v4.py` retains v3 and includes the Storyboard length-field audit and correction. Prefer v4 when consuming that selected summary; the earlier versions retain their original field names and meanings for reproducibility.
