@@ -1,0 +1,191 @@
+{
+  "by_criterion": {
+    "core.emotional_and_intellectual_effect.intended_effect": {
+      "fiction": {
+        "blank_notes": 0,
+        "distinct_exact_notes": 51,
+        "exact_placeholder_notes": 0,
+        "largest_identical_note_group": 1,
+        "records": 51,
+        "with_neither_quote_nor_summary_field": 0,
+        "with_nonempty_quote_field": 51,
+        "with_nonempty_reference_field": 51,
+        "with_nonempty_summary_field": 6
+      },
+      "poetry": {
+        "blank_notes": 0,
+        "distinct_exact_notes": 11,
+        "exact_placeholder_notes": 0,
+        "largest_identical_note_group": 1,
+        "records": 11,
+        "with_neither_quote_nor_summary_field": 0,
+        "with_nonempty_quote_field": 5,
+        "with_nonempty_reference_field": 11,
+        "with_nonempty_summary_field": 6
+      }
+    },
+    "core.emotional_and_intellectual_effect.restraint": {
+      "fiction": {
+        "blank_notes": 0,
+        "distinct_exact_notes": 51,
+        "exact_placeholder_notes": 0,
+        "largest_identical_note_group": 1,
+        "records": 51,
+        "with_neither_quote_nor_summary_field": 0,
+        "with_nonempty_quote_field": 51,
+        "with_nonempty_reference_field": 51,
+        "with_nonempty_summary_field": 0
+      },
+      "poetry": {
+        "blank_notes": 0,
+        "distinct_exact_notes": 11,
+        "exact_placeholder_notes": 0,
+        "largest_identical_note_group": 1,
+        "records": 11,
+        "with_neither_quote_nor_summary_field": 0,
+        "with_nonempty_quote_field": 4,
+        "with_nonempty_reference_field": 11,
+        "with_nonempty_summary_field": 7
+      }
+    },
+    "core.freshness_and_non_genericness.no_default_metaphors": {
+      "fiction": {
+        "blank_notes": 0,
+        "distinct_exact_notes": 51,
+        "exact_placeholder_notes": 0,
+        "largest_identical_note_group": 1,
+        "records": 51,
+        "with_neither_quote_nor_summary_field": 0,
+        "with_nonempty_quote_field": 51,
+        "with_nonempty_reference_field": 51,
+        "with_nonempty_summary_field": 0
+      },
+      "poetry": {
+        "blank_notes": 0,
+        "distinct_exact_notes": 11,
+        "exact_placeholder_notes": 0,
+        "largest_identical_note_group": 1,
+        "records": 11,
+        "with_neither_quote_nor_summary_field": 0,
+        "with_nonempty_quote_field": 10,
+        "with_nonempty_reference_field": 11,
+        "with_nonempty_summary_field": 1
+      }
+    },
+    "core.freshness_and_non_genericness.no_emotion_summary": {
+      "fiction": {
+        "blank_notes": 0,
+        "distinct_exact_notes": 51,
+        "exact_placeholder_notes": 0,
+        "largest_identical_note_group": 1,
+        "records": 51,
+        "with_neither_quote_nor_summary_field": 0,
+        "with_nonempty_quote_field": 51,
+        "with_nonempty_reference_field": 51,
+        "with_nonempty_summary_field": 1
+      },
+      "poetry": {
+        "blank_notes": 0,
+        "distinct_exact_notes": 11,
+        "exact_placeholder_notes": 0,
+        "largest_identical_note_group": 1,
+        "records": 11,
+        "with_neither_quote_nor_summary_field": 0,
+        "with_nonempty_quote_field": 5,
+        "with_nonempty_reference_field": 11,
+        "with_nonempty_summary_field": 6
+      }
+    },
+    "core.freshness_and_non_genericness.no_llm_phrasing": {
+      "fiction": {
+        "blank_notes": 0,
+        "distinct_exact_notes": 51,
+        "exact_placeholder_notes": 0,
+        "largest_identical_note_group": 1,
+        "records": 51,
+        "with_neither_quote_nor_summary_field": 0,
+        "with_nonempty_quote_field": 51,
+        "with_nonempty_reference_field": 51,
+        "with_nonempty_summary_field": 0
+      },
+      "poetry": {
+        "blank_notes": 0,
+        "distinct_exact_notes": 11,
+        "exact_placeholder_notes": 0,
+        "largest_identical_note_group": 1,
+        "records": 11,
+        "with_neither_quote_nor_summary_field": 0,
+        "with_nonempty_quote_field": 5,
+        "with_nonempty_reference_field": 11,
+        "with_nonempty_summary_field": 6
+      }
+    },
+    "core.holistic_artistic_success.threshold_2_effective": {
+      "fiction": {
+        "blank_notes": 0,
+        "distinct_exact_notes": 51,
+        "exact_placeholder_notes": 0,
+        "largest_identical_note_group": 1,
+        "records": 51,
+        "with_neither_quote_nor_summary_field": 0,
+        "with_nonempty_quote_field": 51,
+        "with_nonempty_reference_field": 51,
+        "with_nonempty_summary_field": 18
+      },
+      "poetry": {
+        "blank_notes": 0,
+        "distinct_exact_notes": 11,
+        "exact_placeholder_notes": 0,
+        "largest_identical_note_group": 1,
+        "records": 11,
+        "with_neither_quote_nor_summary_field": 0,
+        "with_nonempty_quote_field": 10,
+        "with_nonempty_reference_field": 11,
+        "with_nonempty_summary_field": 1
+      }
+    },
+    "core.length_and_scope_fit.density": {
+      "fiction": {
+        "blank_notes": 0,
+        "distinct_exact_notes": 51,
+        "exact_placeholder_notes": 0,
+        "largest_identical_note_group": 1,
+        "records": 51,
+        "with_neither_quote_nor_summary_field": 0,
+        "with_nonempty_quote_field": 48,
+        "with_nonempty_reference_field": 51,
+        "with_nonempty_summary_field": 12
+      },
+      "poetry": {
+        "blank_notes": 0,
+        "distinct_exact_notes": 11,
+        "exact_placeholder_notes": 0,
+        "largest_identical_note_group": 1,
+        "records": 11,
+        "with_neither_quote_nor_summary_field": 0,
+        "with_nonempty_quote_field": 8,
+        "with_nonempty_reference_field": 11,
+        "with_nonempty_summary_field": 6
+      }
+    }
+  },
+  "limitations": [
+    "Outcome-selected descriptive cohorts and shared texts/contexts; not an experiment.",
+    "Nonempty fields and different notes do not establish truthful or relevant grounding.",
+    "Exact duplicate counting is case-sensitive and does not detect paraphrase or shared templates.",
+    "Fiction data are saved normalized checkpoint records; poetry data are saved verdict records.",
+    "Complete source artifacts and human-reference ratings are not read; saved evidence fields and notes, which may include excerpts, are decoded locally.",
+    "No model calls or held attempts are accessed."
+  ],
+  "policy": "cwr_cross_form_note_evidence_metadata_public_v1",
+  "scope": {
+    "criteria": 7,
+    "fiction_cases": 51,
+    "poetry_cases": 11
+  },
+  "source_sha256": {
+    "fiction_checkpoint_index": "5668b494a0bd0d7b5b89d0273ba54bf134430181740401c6cf39d557082a4d62",
+    "finding": "7845c21f30220b480ae11c751575d959ddef95a535ae2d89c97b373d685adaac",
+    "poetry_mechanics": "685836e74091ec0e618dd0af9154718b3a26b59d068f89561d53e0ae827af94a"
+  }
+}
