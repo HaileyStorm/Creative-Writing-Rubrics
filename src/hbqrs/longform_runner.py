@@ -10,7 +10,7 @@ import json
 import os
 from pathlib import Path
 import sys
-from typing import Any, Mapping, Sequence
+from typing import Any, Callable, Mapping, Sequence
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, build_opener
 
@@ -332,6 +332,7 @@ def _run_structured_pass(
     codex_receipt_binding: Mapping[str, Any] | None = None,
     codex_catalog_raw: bytes | None = None,
     codex_catalog_path: str | Path | None = None,
+    before_provider_attempt: Callable[[Mapping[str, Any]], None] | None = None,
 ) -> dict[str, Any]:
     """Execute or resume one strict structured provider pass."""
 
@@ -473,6 +474,15 @@ def _run_structured_pass(
                 os.fsync(stream.fileno())
         except FileExistsError as exc:
             raise HBQError(f"Native {name} was already started; preserve it without resend") from exc
+        if before_provider_attempt is not None:
+            prompt_bytes = prompt.encode("utf-8")
+            schema_bytes = schema_path.read_bytes()
+            before_provider_attempt({"kind": "structured", "pass": name, "output_dir": str(pass_dir),
+                "provider": {"provider": provider, "model": model, "reasoning": reasoning},
+                "attempt": {"number": attempt_number, "batch_attempts": 1},
+                "prompt": {"text": prompt, "bytes": len(prompt_bytes), "sha256": _sha256_bytes(prompt_bytes)},
+                "response_schema": {"text": schema_bytes.decode("utf-8"), "bytes": len(schema_bytes),
+                                    "sha256": _sha256_bytes(schema_bytes)}})
 
     try:
         if provider == "openai":
@@ -1023,6 +1033,7 @@ def _run_binary_scope(
     codex_receipt_policy: str | None = None,
     codex_model_catalog_path: str | Path | None = None,
     codex_receipt_binding: Mapping[str, Any] | None = None,
+    before_provider_attempt: Callable[[Mapping[str, Any]], None] | None = None,
 ) -> dict[str, Any]:
     subresume = resume and (output_dir / "run.json").is_file()
     scope_proof = None
@@ -1051,6 +1062,8 @@ def _run_binary_scope(
     def check_native_binary(attempt: Mapping[str, Any]) -> None:
         _check_native_binary_scope(attempt, output_dir=output_dir, expected=codex_receipt_binding,
                                    catalog_path=codex_model_catalog_path)
+        if before_provider_attempt is not None:
+            before_provider_attempt({"kind": "binary", "scope_id": scope_id, **deepcopy(attempt)})
 
     summary = run_judge(
         artifact_path=artifact_path,
@@ -1151,6 +1164,7 @@ def run_longform_judge(
     codex_receipt_policy: str | None = None,
     codex_model_catalog_path: str | Path | None = None,
     expected_codex_receipt_binding: Mapping[str, Any] | None = None,
+    before_provider_attempt: Callable[[Mapping[str, Any]], None] | None = None,
 ) -> dict[str, Any]:
     """Run and persist route, map, global/local judging, synthesis, and rendering.
 
@@ -1163,6 +1177,9 @@ def run_longform_judge(
 
     if provider not in {"openai", "codex", "grok", "nous"}:
         raise HBQError("provider must be 'openai', 'codex', 'grok', or 'nous'")
+    if before_provider_attempt is not None and (not callable(before_provider_attempt)
+            or codex_receipt_policy != codex_receipts_v8.POLICY or binary_workers != 1):
+        raise HBQError("Long-form attempt callback requires callable, native V8 and one binary worker")
     codex_receipt_binding = None
     codex_catalog_raw = None
     if codex_receipt_policy is not None:
@@ -1569,6 +1586,8 @@ def run_longform_judge(
         configuration["attempt_lifecycle_policy"] = attempt_lifecycle_policy
     if codex_receipt_binding is not None:
         configuration["codex_receipt_binding"] = deepcopy(codex_receipt_binding)
+    if before_provider_attempt is not None:
+        configuration["before_provider_attempt_policy"] = "longform_attempt_callback_v1"
     if provider == "grok":
         configuration["grok_bin"] = grok_bin
     if provider in {"grok", "nous"}:
@@ -1693,6 +1712,7 @@ def run_longform_judge(
         codex_receipt_binding=codex_receipt_binding,
         codex_catalog_raw=codex_catalog_raw,
         codex_catalog_path=codex_model_catalog_path,
+        before_provider_attempt=before_provider_attempt,
     )
     if bundle_id is not None:
         frozen_bundle = resolve_bundle(available_bundles, bundle_id)
@@ -1831,6 +1851,7 @@ def run_longform_judge(
         codex_receipt_binding=codex_receipt_binding,
         codex_catalog_raw=codex_catalog_raw,
         codex_catalog_path=codex_model_catalog_path,
+        before_provider_attempt=before_provider_attempt,
     )
     try:
         work_map = validate_long_form_map(map_raw, segmentation=segmentation)
@@ -1927,6 +1948,7 @@ def run_longform_judge(
             codex_receipt_policy=codex_receipt_policy,
             codex_model_catalog_path=codex_model_catalog_path,
             codex_receipt_binding=codex_receipt_binding,
+            before_provider_attempt=before_provider_attempt,
         )
 
     def evaluate_local(unit_id: str) -> dict[str, Any]:
@@ -1989,6 +2011,7 @@ def run_longform_judge(
             codex_receipt_policy=codex_receipt_policy,
             codex_model_catalog_path=codex_model_catalog_path,
             codex_receipt_binding=codex_receipt_binding,
+            before_provider_attempt=before_provider_attempt,
         )
 
     if binary_workers == 1:
@@ -2065,6 +2088,7 @@ def run_longform_judge(
         codex_receipt_binding=codex_receipt_binding,
         codex_catalog_raw=codex_catalog_raw,
         codex_catalog_path=codex_model_catalog_path,
+        before_provider_attempt=before_provider_attempt,
     )
     try:
         _validate_synthesis_references(
