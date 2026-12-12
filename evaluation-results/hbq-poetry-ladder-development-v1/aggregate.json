@@ -1,0 +1,15 @@
+{
+  "completed_poems_replayed": 11,
+  "human_ratings_read": false,
+  "limitations": "Selected exposed development poems, with one planned case excluded. Current-runtime replay, not historical candidate execution, provider attestation, human validation or candidate promotion.",
+  "observed_score_delta_range": [
+    0.0,
+    0.0
+  ],
+  "planned_poems": 12,
+  "poems_with_changed_observed_score": 0,
+  "policy": "poetry_ladder_current_runtime_v1",
+  "prediction_inventory_sha256": "a0c5a7b2084a74d3672468abe48ace249bf8452facd26498c36204bc128f2c61",
+  "projection_changes_by_reason": {},
+  "question_positions": 1045
+}
