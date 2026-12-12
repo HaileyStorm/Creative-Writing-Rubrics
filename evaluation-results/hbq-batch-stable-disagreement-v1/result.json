@@ -1,0 +1,103 @@
+{
+  "all_cross_run_agreement": {
+    "matches": 4110,
+    "pairs": 4450
+  },
+  "cross_run_transitions": [
+    {
+      "batched": "CANNOT_ASSESS",
+      "count": 264,
+      "single": "CANNOT_ASSESS"
+    },
+    {
+      "batched": "CANNOT_ASSESS",
+      "count": 8,
+      "single": "NO"
+    },
+    {
+      "batched": "CANNOT_ASSESS",
+      "count": 3,
+      "single": "NOT_APPLICABLE"
+    },
+    {
+      "batched": "CANNOT_ASSESS",
+      "count": 40,
+      "single": "YES"
+    },
+    {
+      "batched": "NO",
+      "count": 3,
+      "single": "CANNOT_ASSESS"
+    },
+    {
+      "batched": "NO",
+      "count": 313,
+      "single": "NO"
+    },
+    {
+      "batched": "NO",
+      "count": 39,
+      "single": "YES"
+    },
+    {
+      "batched": "NOT_APPLICABLE",
+      "count": 83,
+      "single": "CANNOT_ASSESS"
+    },
+    {
+      "batched": "NOT_APPLICABLE",
+      "count": 127,
+      "single": "NOT_APPLICABLE"
+    },
+    {
+      "batched": "YES",
+      "count": 60,
+      "single": "CANNOT_ASSESS"
+    },
+    {
+      "batched": "YES",
+      "count": 89,
+      "single": "NO"
+    },
+    {
+      "batched": "YES",
+      "count": 15,
+      "single": "NOT_APPLICABLE"
+    },
+    {
+      "batched": "YES",
+      "count": 3406,
+      "single": "YES"
+    }
+  ],
+  "different_modal_state": 5,
+  "input_sha256": {
+    "hbq_batched_24/run-01-verdicts.jsonl": "12d90a4f67d4f657c9686d027e7e63ac7c4f3da14995cf80e2582170922313ff",
+    "hbq_batched_24/run-02-verdicts.jsonl": "b7741331eabef213109a1c4e7d35141a49a632612f0c49f9ea9e50cc3435df61",
+    "hbq_batched_24/run-03-verdicts.jsonl": "b3e6d4a6c431a45483d83aa9722519b74e663c16fcc11ff9a9e2101ce58d7da1",
+    "hbq_batched_24/run-04-verdicts.jsonl": "3d5693380014b6a96cc6940dc325cbc12e7f9e8679caab1bcbebe9cce75c8538",
+    "hbq_batched_24/run-05-verdicts.jsonl": "dfce42f961a4fdcfa8eb89522542468d8084f4b93dad849813a86911de1f3883",
+    "hbq_single_batch/run-01-verdicts.jsonl": "1ce9442b6c30943f0c3ae95e6254a23352c215c016d45cd68e854a29156c7603",
+    "hbq_single_batch/run-02-verdicts.jsonl": "92eb7da8a2be18f0216a7b30184798c42de6627a86a8f6eee814c417a4fdfa10",
+    "hbq_single_batch/run-03-verdicts.jsonl": "5fc4686bef9add0b28f39cbf673b098363b572dee4d89c8903657f5428e2eb2f",
+    "hbq_single_batch/run-04-verdicts.jsonl": "34b9c2187d944b995967e881c5860080fe22508af78cb3b4a83c3f809ce80685",
+    "hbq_single_batch/run-05-verdicts.jsonl": "dc3fb5f7e77a43336bef82fb30ac5e8c0216a5c2d50feb94c93f3aa50804863f",
+    "leaf-repeatability.json": "852bce7352fab0f6d341c9d9249bf0bd4bf844f4522cbf3f6669188f584b03ae"
+  },
+  "questions": 178,
+  "runs_per_arm": 5,
+  "same_repetition_agreement": {
+    "matches": 824,
+    "pairs": 890
+  },
+  "stable_different_examples": [
+    {
+      "batched": "NOT_APPLICABLE",
+      "question_id": "core.voice_and_stylistic_identity.project_fidelity",
+      "single": "CANNOT_ASSESS"
+    }
+  ],
+  "stable_in_both_arms_different_state": 1,
+  "stable_in_both_arms_same_state": 142,
+  "study": "the-part-that-arrives-first-repeatability-v1"
+}
