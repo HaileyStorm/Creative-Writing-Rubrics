@@ -1,0 +1,9 @@
+# Paired text-encoding probe: three development stories
+
+For three selected PsychDepth stories, a Sol/high evaluator judged the recorded text and an alternative CP1252 decoding in six separate requests, using the same 12-question batch. Cleanliness and typography changed from NO to YES on all three pairs; punctuation changed from NO to YES on two. The other four mechanics criteria and five non-mechanics criteria retained the same states in all three pairs. The order was recorded/alternative, alternative/recorded, recorded/alternative. The six requests completed and their saved receipts were checked by the original analyzer.
+
+This result supports a potential encoding-related mechanism for these particular saved judgments. It does not establish which decoding the readers saw, that either presentation is correct, an effect on complete CWR scores, human alignment, or a population effect. The cases were selected from previously examined development data; repeated model judgments can vary and order was not fully balanced. Non-mechanics questions are a descriptive comparison, not a negative control. Historical scores and verdicts were not changed.
+
+`aggregate.json` contains only per-criterion transition counts. The earlier [51-story analysis](../psychdepth-c1-score-association-v1/README.md) reports an observational association and a separate hypothetical scoring sensitivity; its groups differ in content and its hypothetical scores are not this rejudging experiment.
+
+To recount the transitions, run `python recount.py <private-psychdepth-practical-directory>`. It checks the frozen plan and six accepted files by hash, then prints counts only. The private files contain story evidence and are not published. This recount does not reverify the native receipts or reproduce a provider call; the original private analyzer performed the receipt and normalization checks. No human ratings are used.

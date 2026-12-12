@@ -1,0 +1,45 @@
+{
+  "cases": 3,
+  "criterion_count": 12,
+  "transitions": {
+    "core.holistic_artistic_success.threshold_1_functional": {
+      "YES_to_YES": 3
+    },
+    "core.holistic_artistic_success.threshold_2_effective": {
+      "NO_to_NO": 3
+    },
+    "core.holistic_artistic_success.threshold_3_keepworthy": {
+      "NO_to_NO": 3
+    },
+    "core.holistic_artistic_success.threshold_4_exceptional": {
+      "NO_to_NO": 3
+    },
+    "core.mechanics_and_presentation.cleanliness": {
+      "NO_to_YES": 3
+    },
+    "core.mechanics_and_presentation.dialogue_mechanics": {
+      "NOT_APPLICABLE_to_NOT_APPLICABLE": 2,
+      "YES_to_YES": 1
+    },
+    "core.mechanics_and_presentation.formatting": {
+      "YES_to_YES": 3
+    },
+    "core.mechanics_and_presentation.grammar": {
+      "NO_to_NO": 2,
+      "YES_to_YES": 1
+    },
+    "core.mechanics_and_presentation.punctuation": {
+      "NO_to_NO": 1,
+      "NO_to_YES": 2
+    },
+    "core.mechanics_and_presentation.spelling": {
+      "YES_to_YES": 3
+    },
+    "core.mechanics_and_presentation.typography": {
+      "NO_to_YES": 3
+    },
+    "penalty.purple_prose.clarity": {
+      "YES_to_YES": 3
+    }
+  }
+}
