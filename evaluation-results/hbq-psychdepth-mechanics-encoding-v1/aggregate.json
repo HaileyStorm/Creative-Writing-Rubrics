@@ -1,0 +1,35 @@
+{
+  "both_banks_fully_assessed": 8,
+  "c1_input_cases": 19,
+  "cases": 51,
+  "different_verdict_pair_counts_by_question": {
+    "core.mechanics_and_presentation.cleanliness": 11,
+    "core.mechanics_and_presentation.dialogue_mechanics": 7,
+    "core.mechanics_and_presentation.formatting": 1,
+    "core.mechanics_and_presentation.grammar": 7,
+    "core.mechanics_and_presentation.punctuation": 9,
+    "core.mechanics_and_presentation.spelling": 0,
+    "core.mechanics_and_presentation.typography": 10
+  },
+  "different_verdict_pairs_by_state_type": {
+    "YES_NO": 43,
+    "includes_unassessed_or_not_applicable": 2
+  },
+  "limits": [
+    "The 12 pairs were selected after observing score reversals; stories can occur in multiple pairs.",
+    "Differences are saved model judgments, not evidence of correctness or cause.",
+    "Alternative orders reconstructed from rounded domain scores; prior scorer replay found the same count of 12 reversals, not a verified pair-by-pair match here.",
+    "Source text bytes were read only to count C1 presence; no text or human ratings were emitted.",
+    "Observed C1 characters do not establish intended encoding, reader-visible text, or causal effect."
+  ],
+  "policy": "psychdepth_mechanics_leaf_encoding_v1",
+  "premises": 10,
+  "reversed_pairs": 12,
+  "reversed_pairs_by_c1_condition": {
+    "both_without_c1": 2,
+    "cross_condition": 10,
+    "omission_favors_c1": 10,
+    "original_favors_c1": 0
+  },
+  "within_premise_pairs": 110
+}

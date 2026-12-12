@@ -1,0 +1,11 @@
+{
+  "cases": 51,
+  "limits": [
+    "Saved verdicts and score reports were replayed; this does not authenticate the historical provider or identify intended encoding.",
+    "This compares orders, not unrounded score values or evidence correctness."
+  ],
+  "matching_alternative_order_pairs": 110,
+  "matching_reversal_pairs": 12,
+  "pairs": 110,
+  "policy": "psychdepth_mechanics_full_scorer_pair_check_v1"
+}
