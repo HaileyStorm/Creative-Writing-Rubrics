@@ -28,6 +28,24 @@ TTCW's [source report](../hbq-human-alignment-ttcw-expert-v1/README.md) document
 
 These studies investigate possible mechanisms. Their counts overlap or differ in unit from the human-reference panels above and must not be added to them.
 
+## Selected repeatability and batch evidence
+
+These are saved model judgments, not new human references. The rows have different
+models, cohorts and comparison units; their percentages are not a method ranking.
+The same item and leaf contribute to multiple comparisons, so the pair counts are
+not independent samples.
+
+| Study | Scope | Saved finding | Important limit |
+| --- | --- | --- | --- |
+| [Historical leaf repeats](../hbq-historical-leaf-repeatability-v1/README.md) | Five repeats on six original and five later short stories, with 179 question positions each | Four-state pair agreement was **88.1%** in the original cohort and **90.5%** in the later cohort; 152/1,074 and 112/895 item-question subjects respectively contained both YES and NO. | The cohorts and rubric versions differ; the difference is not a version effect. The historical requested model was GPT-5.6 Sol/high, without independent backend attestation. |
+| [P2 selected repeats](../hbq-p2-repeatability-pooled-20261115/README.md) | Three stories, 178 leaves each and three planned cycles | **1,480/1,554** observed within-story leaf/cycle pairs agreed; the 48 missing pair comparisons give full-plan logical bounds of **92.38%–95.38%**. | Three first-cycle packets remain held. The bounds are not confidence intervals and do not establish provider identity or correctness. |
+| [TTCW selected repeats](../hbq-sol-ttcw-selected-repeats-20261026/README.md) | Two complete 178-leaf repeat banks; additional scalar and pair comparisons | **338/356** raw states agreed; 15 changed between YES and NO and three changed applicability. Exact saved evidence sets matched for **9/356** leaf pairs. | The evidence measure is exact text/set overlap, not semantic equivalence or proof of support. One complete reverse-order pair is insufficient to establish an order effect. |
+| [One-story batch comparison](../hbq-batch-stable-disagreement-v1/README.md) | Five runs each with 24-leaf and single-batch arms, on the same 178 criteria | In **142/178** criteria, all five runs in each arm agreed on the same state; one more was stable within each arm but differed between arms. | This is one historical story and a post-hoc recount; differences cannot be attributed to batch size alone. |
+
+Stable outputs do not establish human alignment, and disagreement does not by
+itself identify the correct judgment. These studies do not supply the requested
+full cross-model, cross-form, order and batch repeatability campaign.
+
 ## Frozen ladder development checks
 
 | Existing cohort | Completed scope | Candidate comparison | Interpretation |
