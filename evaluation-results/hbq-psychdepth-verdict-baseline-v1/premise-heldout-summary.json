@@ -1,0 +1,26 @@
+{
+  "abstained": 52,
+  "cases": 51,
+  "correct": 7094,
+  "criteria": 178,
+  "equal_group_correct_fraction_all": 0.7827434456928839,
+  "group_correct_fraction_range": [
+    0.7593632958801498,
+    0.8300561797752809
+  ],
+  "groups": 10,
+  "incorrect": 1932,
+  "limitations": [
+    "Predicts recorded model states, not human truth, new model performance or repeatability.",
+    "Groups share readers and prior exposure; they are not independent confirmation.",
+    "Training counts weight cases equally, not premises; ties abstain.",
+    "Same criterion IDs do not authenticate equal context, provider or model."
+  ],
+  "policy": "psychdepth_premise_heldout_modal_recorded_state_v1",
+  "pooled_correct_fraction_all": 0.7814496585150914,
+  "positions": 9078,
+  "sources": {
+    "checkpoint_index_sha256": "5668b494a0bd0d7b5b89d0273ba54bf134430181740401c6cf39d557082a4d62",
+    "queue_sha256": "01d42a591297d1826e0ea8fe5be4538df0f863639a2323db5ebba23a746c8736"
+  }
+}
