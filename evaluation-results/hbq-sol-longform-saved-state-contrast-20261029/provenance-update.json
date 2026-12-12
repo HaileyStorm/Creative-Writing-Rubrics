@@ -1,0 +1,26 @@
+{
+  "initial_readme": {
+    "bytes": 2930,
+    "git_commit": "648d66d6586b5d6f43f1c11e4a6a63731ce7f170",
+    "path": "README.md",
+    "sha256": "13d66e3d453d5f6e82d8860d59d8018f17afd1f6d713a19b7f77e0cebd280e45"
+  },
+  "limitations": "This update binds public bytes only; it does not requalify private source data, model execution or the analysis.",
+  "original_provenance": {
+    "bytes": 3340,
+    "path": "provenance.json",
+    "sha256": "2d31293f3d670469f60ad85ac0d82d188232cd2d3f9afd9c5a489b607e5e482f"
+  },
+  "purpose": "Bind the updated public README while retaining the original publication provenance.",
+  "schema": "cwr_public_provenance_update_v1",
+  "unchanged_report": {
+    "bytes": 3993,
+    "path": "report.json",
+    "sha256": "16202540248a1dfd06f0188cf89c4d4ce4275b8c95d37497469ba867073ae8c7"
+  },
+  "updated_readme": {
+    "bytes": 3776,
+    "path": "README.md",
+    "sha256": "faabc96dc3462d8a5dc7ce64c868cd2630ba19e37292fbb49a5febf076ad5b9f"
+  }
+}

@@ -56,5 +56,11 @@ The algorithm counts identical four-state pairs, computes Cohen's kappa from
 their marginal expected agreement, and reports all planned155 leaves separately.
 No missing observation is replaced or treated as a vote.
 
+The `public_files` commitments in `provenance.json` describe the initial
+publication at commit `648d66d6586b5d6f43f1c11e4a6a63731ce7f170`. Its
+README hash does not describe this later expanded version; the report
+JSON remains unchanged. `provenance-update.json` binds the initial and
+updated README bytes without altering the original record.
+
 No candidate, baseline or release is promoted. The broader research and release
 program remains incomplete.
