@@ -1,0 +1,43 @@
+{
+  "limitations": [
+    "Hypothetical independent per-story, per-criterion slot sampling is not leave-one-expert-out or a human ceiling.",
+    "Post-hoc selected development stories, plots and ballot slots are dependent; no confidence or population inference.",
+    "Saved method predictions and historical provenance are not new independent judgments or human validation.",
+    "Tie handling awards half credit; expected credits are descriptive and do not establish truth or promotion."
+  ],
+  "mean_reference_direction_probability": {
+    "opposite": 0.09636052491229544,
+    "same": 0.7844751922526976,
+    "tie": 0.11916428283500702
+  },
+  "methods": {
+    "hbq": {
+      "original_reference_pooled_credit": 0.9090909090909091,
+      "sampled_reference_equal_plot_expected_credit": 0.7799358126702828,
+      "sampled_reference_pooled_expected_credit": 0.7953322388922257
+    },
+    "ttcw14": {
+      "original_reference_pooled_credit": 0.7045454545454546,
+      "sampled_reference_equal_plot_expected_credit": 0.6406695640284872,
+      "sampled_reference_pooled_expected_credit": 0.6376942976127326
+    },
+    "ttr": {
+      "original_reference_pooled_credit": 0.9090909090909091,
+      "sampled_reference_equal_plot_expected_credit": 0.77893072979249,
+      "sampled_reference_pooled_expected_credit": 0.8057265142122197
+    }
+  },
+  "original_reference_ties": 0,
+  "pairs": 22,
+  "plots_with_pairs": 10,
+  "policy": "ttcw_hypothetical_one_ballot_per_criterion_v1",
+  "source_pins": {
+    "distribution": "b3ce4ea33e9edf4b221a01fa6b780832245d845e066c47f986bc719d1ec1d004",
+    "features": "4c68971294cdac2696cd39e4161c7cf02e764fe1741978661966aafd264aecf8",
+    "helper": "24f226aa15de35ee3e23fe4628712c80d6f510bc9c78e19c2106a49725000416",
+    "labels": "1916ec27eaa8810a8427ed7000e2aefa3535fd2a33b2ae1d372cccdab3fc6516",
+    "plan": "7c6084f42283927ebf3802259a99122f3958e6596c68ced7edd8517f3510eee8",
+    "sampling_plan": "d650f31c9d8aa09370e7afd1d62e659182fc1c65f3d610a6a529e36701df9bf0"
+  },
+  "stories": 28
+}
