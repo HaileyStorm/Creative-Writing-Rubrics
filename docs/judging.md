@@ -29,7 +29,9 @@ cwr judge draft.txt \
   --output-dir ../cwr-runs/draft-scene-sol
 ```
 
-Codex runs ephemerally with configuration, project rules, shell, agents, apps, browsing, computer use, image tools, skills, and tool suggestions disabled. It receives the artifact on standard input and must match `schema/hbq_judge_response.schema.json`; its reported provider, model, and reasoning must match the request. Repeat `--context brief.txt` for declared evidence. Use `--strict-ai` for AI-generated or AI-modified artifacts when the stricter prefix applies.
+The runner asks Codex to ignore user configuration and rules, use a read-only sandbox, and disable the listed shell, agent, app, web, and other features. Those flags alone do not establish that the native runtime advertised or enabled no tools: behavior can vary with the CLI and model. The default launch is ephemeral; native receipt policies retain a session for their evidence. The artifact is sent on standard input and the response must match `schema/hbq_judge_response.schema.json`; reported provider, model, and reasoning must match the request. For the separately opted-in V8 receipt and its limits, see [Benchmarking](benchmarking.md#explicit-global-instruction-augmented-receipts-for-new-runs). Use `--strict-ai` for AI-generated or AI-modified artifacts when the stricter prefix applies.
+
+Repeat `--context brief.txt` to provide declared evidence, including a stated creative goal when it is relevant. The core intended-effect criterion asks whether the work produces its principal effect. An explicit author or task statement and a reader's interpretation of the effect the work invites are different kinds of evidence; label the latter as an interpretation, not a known author intention. If the principal effect cannot be identified well enough to assess, `CANNOT_ASSESS` can be appropriate. This is guidance for interpreting results, not a new scoring rule or a guarantee that the judge will follow it. Review the evidence and reasoning, and do not treat inferred intent as a binding task requirement.
 
 ## Grok Build CLI
 
