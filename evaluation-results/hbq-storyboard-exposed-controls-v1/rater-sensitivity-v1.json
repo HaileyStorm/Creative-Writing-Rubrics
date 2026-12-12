@@ -1,0 +1,29 @@
+{
+  "baseline_aggregate_sha256": "446910a23bafd1d1ae065c4b8fd5257968f1cc75eab2b537cfefc90f8a40ee95",
+  "limitations": [
+    "The three source fields are labeled rater streams; stable identities and independence are not authenticated.",
+    "One selected previously exposed picture group, not a population estimate or independent confirmation.",
+    "Rank correlations are descriptive and do not establish agreement on absolute scores, causation or CWR accuracy.",
+    "Source DSI and word count are retained fields; their actual implementations were not independently reconstructed."
+  ],
+  "policy": "storyboard_exposed_rater_sensitivity_v1",
+  "predictor_spearman": 0.14116558741905644,
+  "predictor_spearman_by_rater_stream": {
+    "source_dsi": {
+      "A": 0.22695322631824189,
+      "B": 0.29366360592071344,
+      "C": 0.157757264178365
+    },
+    "source_word_count": {
+      "A": 0.7868672771599552,
+      "B": 0.7740655177901444,
+      "C": 0.5115599410182088
+    }
+  },
+  "rater_pair_spearman": {
+    "A_B": 0.7078047839384731,
+    "A_C": 0.5010470225285846,
+    "B_C": 0.6243600911756276
+  },
+  "stories": 46
+}
