@@ -9,6 +9,12 @@ source and intended presentation. The warning does not block a run, establish
 the correct encoding, or alter input text or scores. Preserve frozen historical
 inputs and requests rather than silently repairing or rerunning them.
 
+`render-judge --output` writes the generated UTF-8 prompt bytes using the
+same artifact, context and instruction decoding as a new judge run: an
+initial UTF-8 byte-order mark is removed and other line endings are retained.
+This is a preview for the supplied options and questions, not proof of a
+later dispatched prompt, which may use different batches or retry feedback.
+
 Use the stack as a *structured* judge, not as a single scalar disguised as truth.
 
 ## Read a score report

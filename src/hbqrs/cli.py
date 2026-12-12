@@ -439,7 +439,7 @@ def _cmd_export(args: argparse.Namespace) -> int:
 
 def _read_prompt(name: str) -> str:
     path = prompts_dir() / "judge" / name
-    return path.read_text(encoding="utf-8").strip()
+    return str(runner._read_text_record(path)["text"]).strip()
 
 
 def _cmd_render_judge(args: argparse.Namespace) -> int:
@@ -480,7 +480,7 @@ def _cmd_render_judge(args: argparse.Namespace) -> int:
     elif args.scope_compatibility_override:
         raise HBQError("Scope compatibility override requires --task-contract")
     artifact = (
-        {"name": artifact_path.name, "text": artifact_path.read_text(encoding="utf-8")}
+        runner._read_text_record(artifact_path)
         if artifact_path is not None
         else {"name": "render-only", "text": ""}
     )
@@ -507,7 +507,7 @@ def _cmd_render_judge(args: argparse.Namespace) -> int:
         model=args.model,
     )
     if args.output:
-        Path(args.output).write_text(text, encoding="utf-8")
+        Path(args.output).write_bytes(text.encode("utf-8"))
     else:
         print(text, end="")
     return 0
