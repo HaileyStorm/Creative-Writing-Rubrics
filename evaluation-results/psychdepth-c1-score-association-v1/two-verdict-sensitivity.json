@@ -1,0 +1,31 @@
+{
+  "affected_score_increase": {
+    "max": 1.923077,
+    "mean": 1.801619,
+    "min": 1.666667
+  },
+  "cases": 51,
+  "cross_c1_pairs": {
+    "hyp_affected_higher": 31,
+    "hyp_clean_higher": 21,
+    "pairs": 52
+  },
+  "equal_prompt_reader_credit": {
+    "difference": 0.006,
+    "hypothetical": 0.551667,
+    "saved": 0.545667
+  },
+  "hypothetical_pair_gaps_within_0_0002": 0,
+  "hypothetically_changed_cases": 19,
+  "limitations": [
+    "Uses rounded saved score and weight reports; close hypothetical comparisons can be rounding-sensitive.",
+    "Only a hypothetical NO-to-YES replacement for two criteria on C1 texts; no corrected text or model verdict was observed.",
+    "Post-result development sensitivity with dependent readers, stories and prompts; not causal evidence, human validation or promotion."
+  ],
+  "pair_direction_changes": {
+    "strict_reversal": 5,
+    "unchanged": 105
+  },
+  "policy": "psychdepth_c1_two_verdict_hypothesis_v1",
+  "within_prompt_pairs": 110
+}
