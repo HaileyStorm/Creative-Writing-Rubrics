@@ -1,0 +1,9 @@
+# Source-first cross-form control review
+
+An agent reviewed one criterion for each of twelve previously scored works: six poems and six short stories. Cases and criteria were selected with a fixed hash rule within the retained admitted cohorts. The four cases and seven outcome-selected criteria in the [earlier source-first review](../hbq-crossform-source-first-review-v1/README.md) were excluded. The reviewer received the work, its supplied context and the criterion, but not the saved verdict; the requested reviewer model and effort were Sol/high. This is not independent backend attestation.
+
+Afterward, **9 of 12** reviewer states matched the saved effective states. All three differences concerned fiction: voice suitability, generative unresolved theme and dialogue subtext. In each, the reviewer said YES and the saved state was NO. These are differences between judgments, not established scoring errors. Two decisions supplied no quotation; for nine of the remaining ten, all quoted fragments were found in the supplied source after whitespace normalization. The remaining quotation substituted a typographic apostrophe for the source's U+0092 character. Finding a fragment does not establish its relevance.
+
+This small control follows previous analyses of these cohorts; it is not a prospective sample or a check of the seven excluded extreme criteria. Form was visible, the reviewer is one fallible agent, and the saved judge may have had different surrounding instructions. The response was transcribed locally rather than independently signed. No human validation, error rate, causal explanation or candidate promotion follows.
+
+`result.json` contains aggregate counts and input commitments only. `analyze.py --help` describes the separately retained private packet, mapping, review, checkpoint indexes and score roots required to reproduce it. The public package contains no source texts or individual judgments.

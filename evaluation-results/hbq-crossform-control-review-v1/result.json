@@ -1,0 +1,46 @@
+{
+  "cases": 12,
+  "cases_by_form": {
+    "fiction": 6,
+    "poetry": 6
+  },
+  "comparison_counts": {
+    "different": 3,
+    "match": 9
+  },
+  "limitations": [
+    "One fallible agent; form was visible and selected cases are not representative human judgments.",
+    "The reviewer received the source and criterion, not the saved verdict; selection followed prior cohort-level analysis.",
+    "The seven previously selected extreme criteria and four previously reviewed cases were excluded.",
+    "Agreement does not establish correctness, and a quote match does not establish relevance.",
+    "Review was transcribed locally, not bound to an independently signed transcript.",
+    "No independent human validation, causal explanation or candidate promotion follows."
+  ],
+  "policy": "cwr_cross_form_source_first_control_v1",
+  "quote_fragment_check": {
+    "all_found_with_whitespace_normalization": 9,
+    "no_quoted_fragment": 2,
+    "not_all_found": 1
+  },
+  "review_states": {
+    "CANNOT_ASSESS": 1,
+    "NO": 1,
+    "NOT_APPLICABLE": 2,
+    "YES": 8
+  },
+  "reviewer_effort_requested": "high",
+  "reviewer_model_requested": "gpt-6.1-sol",
+  "saved_states": {
+    "CANNOT_ASSESS": 1,
+    "NO": 4,
+    "NOT_APPLICABLE": 2,
+    "YES": 5
+  },
+  "source_sha256": {
+    "fiction_index": "5668b494a0bd0d7b5b89d0273ba54bf134430181740401c6cf39d557082a4d62",
+    "mapping": "a4ec84153dbec381c3f47d439197c3d5ce2d3a67dca310a4a295b7dd2b4713dd",
+    "packet": "ba2813eaf5b6ad5c477f1e47b7dae6923c89dbd8fcbd071054603aae275bdbcb",
+    "poetry_gate": "a0c5a7b2084a74d3672468abe48ace249bf8452facd26498c36204bc128f2c61",
+    "review": "744583141d62f871969983e5481a5111584dcb5927faf4e68fdb7fa47cd24e8d"
+  }
+}
