@@ -1,0 +1,75 @@
+{
+  "comparisons": {
+    "aa_model": {
+      "buckets": {
+        "both_opposite": {
+          "cwr_credit": 0.0,
+          "other_credit": 1.0,
+          "pairs": 3
+        },
+        "both_same": {
+          "cwr_credit": 0.6666666666666666,
+          "other_credit": 0.6666666666666666,
+          "pairs": 3
+        },
+        "both_tied": {
+          "cwr_credit": 0.5,
+          "other_credit": 0.5,
+          "pairs": 18
+        },
+        "cwr_only_ordered": {
+          "cwr_credit": 0.3076923076923077,
+          "other_credit": 0.5,
+          "pairs": 13
+        },
+        "other_only_ordered": {
+          "cwr_credit": 0.5,
+          "other_credit": 0.7222222222222222,
+          "pairs": 18
+        }
+      },
+      "overall_cwr_credit": 0.43636363636363634,
+      "overall_other_credit": 0.6090909090909091
+    },
+    "casefolded_type_token_ratio": {
+      "buckets": {
+        "both_opposite": {
+          "cwr_credit": 0.0,
+          "other_credit": 1.0,
+          "pairs": 2
+        },
+        "both_same": {
+          "cwr_credit": 0.5,
+          "other_credit": 0.5,
+          "pairs": 2
+        },
+        "both_tied": {
+          "cwr_credit": 0.5,
+          "other_credit": 0.5,
+          "pairs": 21
+        },
+        "cwr_only_ordered": {
+          "cwr_credit": 0.3333333333333333,
+          "other_credit": 0.5,
+          "pairs": 15
+        },
+        "other_only_ordered": {
+          "cwr_credit": 0.5,
+          "other_credit": 0.6666666666666666,
+          "pairs": 15
+        }
+      },
+      "overall_cwr_credit": 0.43636363636363634,
+      "overall_other_credit": 0.5636363636363636
+    }
+  },
+  "limits": [
+    "Post-hoc exposed development sample; 55 pairs share 11 poems and recurring readers.",
+    "Groups are selected by the predictions, not randomized; ties receive half credit.",
+    "Reader means are not independent votes; no causal, population, human-validation or promotion claim."
+  ],
+  "pairs": 55,
+  "poems": 11,
+  "policy": "poetry_development_pair_overlap_v1",
+  "source_sha256": "7796ae44745831af3d7e4c38f265ea56be2767b9653e1426cb6427d32c75d022"
+}
