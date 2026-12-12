@@ -19,6 +19,15 @@ This version collects selected **already published** CWR-related results so thei
 
 TTCW's [source report](../hbq-human-alignment-ttcw-expert-v1/README.md) documents the original endpoint-specific bootstrap, score coverage and failed candidate. Its [reference-sensitivity supplement](../hbq-ttcw-expert-reference-sensitivity-v1/README.md) describes disagreement and deterministic ballot-removal envelopes, not a human ceiling. PsychDepth's original primary comparison covers 600 of 790 planned pair-reader slots: equal-premise PDS-minus-CWR agreement credit **+0.0556**, with missing-data completion bounds **−0.1746 to +0.2997**; those bounds are not confidence intervals. The [PsychDepth report](../hbq-psychdepth-reader-alignment-v1/README.md), [poetry report](../hbq-poetry-reader-alignment-v1/README.md), and [Dryad report](../hbq-dryad-matched-methods-development-v1/README.md) carry the original denominators, scope and qualifications. Pair credits assign half credit to applicable ties; their exact definitions and averaging differ by report.
 
+## Mechanism studies without human-reference conclusions
+
+| Study | Completed comparison | Finding | Important limit |
+| --- | --- | --- | --- |
+| [PsychDepth paired encoding probe](../hbq-psychdepth-paired-encoding-v1/README.md) | Three selected stories; recorded and alternative decoding, six saved requests | Cleanliness and typography changed NO to YES on 3/3 pairs; punctuation changed on 2/3. | The reader-facing encoding is unknown; this is a small development probe, not human alignment or a population effect. |
+| [TTCW instruction comparison](../hbq-ttcw-calibration-matched-development-v1/README.md) | Four selected synthetic stories; original and calibrated instructions, 56 matched criterion positions | Four positions changed and 52 retained the same state. | No human labels; a single agent review is not independent human validation, and the original process exit was unavailable. |
+
+These studies investigate possible mechanisms. Their counts overlap or differ in unit from the human-reference panels above and must not be added to them.
+
 ## Calibration and remaining coverage
 
 | Dataset / arm | Held-out unit and scope | Finding | Limit |
