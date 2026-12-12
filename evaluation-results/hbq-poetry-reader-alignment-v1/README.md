@@ -23,6 +23,8 @@ A post-hoc resampling of poems and participant files yielded a comparator-minus-
 
 In a separate leave-one-poem-out sensitivity, the comparator-minus-CWR Spearman difference remained positive in all 11 deletions, ranging from **+0.284 to +0.824**. CWR's own correlation ranged from −0.406 to +0.058, so its sign changed. This addresses single-poem influence only; the crossed resampling above includes negative differences and undefined replicates. Neither analysis is a population confidence interval or independent confirmation.
 
+For the separately reported pair-credit measure, a post-hoc leave-one-poem-out check also retained a positive direct-minus-CWR difference in all 11 deletions, ranging from **+0.089 to +0.222**. Each deletion leaves 10 poems and 45 dependent pairs. This is single-poem influence sensitivity, not a confidence interval, independent validation, or a general superiority finding.
+
 A separate post-hoc casefolded type/token-ratio control had Spearman +0.270 against the reader mean, and word count had −0.034. Type/token ratio depends on length, and neither control was prospectively selected. These observations do not show a causal mechanism or validate any method.
 
 The results depend on a small, selected and exposed sample, shared readers, missingness, differently constructed evaluators and local receipt interpretation. They support further matched studies rather than a rubric promotion. No reader, poem or model-output row is published here. The comparison of four holistic thresholds with a separate fiction cohort is [reported separately](../hbq-crossform-thresholds-v1/README.md).
@@ -36,3 +38,5 @@ python summarize.py --analysis analysis-02-blocks.json --resampling crossed-resa
 ```
 
 The source dataset's listed CC0 metadata does not itself authenticate our local joins or model execution. No new human labels were created.
+
+The pair-credit sensitivity is reproducible with `python pair_influence.py --tools-dir <private-poetry-rating-tools-directory>`. It requires the already-retained private prediction and reference aggregates; the script prints aggregate results only and does not make the private inputs public.
