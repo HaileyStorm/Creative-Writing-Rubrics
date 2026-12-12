@@ -1,0 +1,41 @@
+{
+  "comparison_counts": {
+    "agree": 25,
+    "uncertain": 3
+  },
+  "intended_effect_review": {
+    "CONTRADICTED": 1,
+    "UNCERTAIN": 3
+  },
+  "limitations": [
+    "One fallible agent; four post-result selected cases, not independent human ratings or a representative sample.",
+    "Cases reveal their form. The reviewer was instructed to use the packet only and received no saved verdicts or human ratings.",
+    "A literal quotation match is not proof of relevance; normalized whitespace or removed punctuation is not literal byte-for-byte quotation.",
+    "Reviewer uncertainty about intent is an interpretation, not evidence the original judgment is wrong.",
+    "The reviewer was instructed not to infer unstated author intention; the saved judge could apply a different interpretation.",
+    "The response was transcribed locally from the agent result; hashes bind that transcription, not an independent signed transcript.",
+    "No causal explanation, human validation, provider attestation or candidate promotion follows."
+  ],
+  "policy": "cwr_cross_form_source_first_agent_review_public_v1",
+  "review_quote_presence": {
+    "literal": 27,
+    "slash_and_whitespace_normalized": 3,
+    "terminal_punctuation_removed": 3
+  },
+  "reviewer_effort_requested": "high",
+  "reviewer_model_requested": "gpt-6.1-sol",
+  "scope": {
+    "cases": 4,
+    "criteria": 7,
+    "fiction_cases": 2,
+    "poetry_cases": 2,
+    "review_decisions": 28
+  },
+  "source_sha256": {
+    "fiction_index": "5668b494a0bd0d7b5b89d0273ba54bf134430181740401c6cf39d557082a4d62",
+    "mapping": "f2ea5bc6965eed9f852825c7f00c3f2904fa0417212b4b526e882bde8202ba6b",
+    "packet": "fe9af522e60e33c09ca64c128f6022c816dba2b8178fd734a675a99dce2de612",
+    "poetry_gate": "a0c5a7b2084a74d3672468abe48ace249bf8452facd26498c36204bc128f2c61",
+    "review": "a4766aeca099b5085a15a9b334a56730b326664d2fd51a992b332674dfe1e2ff"
+  }
+}
