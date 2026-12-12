@@ -267,6 +267,14 @@ when applicable. It does not print contract or criterion text, change the
 comparison decision, or prove why a field differs. Matching visible fields do
 not establish matching prompts, judge, source, or provenance.
 
+To see which report-visible questions differ, use `--explain-questions` with
+`--compare`. It lists question IDs by domain, penalty or hard-gate role when
+membership, module, weight or applicability differs. A move between groups
+appears as a removal and an addition; duplicate identities in one group cannot
+be explained. It does not assess whether a difference is correct, compare
+question text or evidence, or change the strict comparison result. Like other
+report diagnostics, its output can expose question IDs from private work.
+
 These bounds measure sensitivity to unassessed rubric verdicts. They are not
 statistical confidence intervals, human-agreement evidence or permission to
 promote a rubric candidate.

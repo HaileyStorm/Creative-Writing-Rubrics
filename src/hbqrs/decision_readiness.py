@@ -201,6 +201,49 @@ def comparison_visible_differences(left: Mapping[str, Any], right: Mapping[str, 
             "right_bundle_id": right["bundle_id"], "different_fields": fields}
 
 
+def comparison_question_differences(left: Mapping[str, Any], right: Mapping[str, Any]) -> dict[str, Any]:
+    """Identify report-visible question differences without interpreting them.
+
+    Keys include scoring role and group, so moving a question appears as a
+    removal and an addition. This is not a comparison of prompt text or
+    evidence and does not change strict comparison eligibility.
+    """
+    decision_readiness(left)
+    decision_readiness(right)
+
+    def index(report: Mapping[str, Any]) -> dict[tuple[str, str, str], tuple[Any, Any, bool]]:
+        structure = _structure(report)
+        indexed: dict[tuple[str, str, str], tuple[Any, Any, bool]] = {}
+        groups = [("domain", group, rows) for group, _, rows in structure["domains"]]
+        groups += [("penalty", group, rows) for group, _, rows in structure["penalties"]]
+        groups.append(("hard_gate", "", structure["hard_gates"]))
+        for role, group, rows in groups:
+            if not isinstance(group, str):
+                raise HBQError("question explanation requires string group identifiers")
+            for question_id, module_id, weight, applicable in rows:
+                key = (role, group, question_id)
+                if key in indexed:
+                    raise HBQError("question explanation requires unique question identities per group")
+                indexed[key] = (module_id, weight, applicable)
+        return indexed
+
+    a, b = index(left), index(right)
+    changes = []
+    for role, group, question_id in sorted(a.keys() | b.keys()):
+        key = (role, group, question_id)
+        x, y = a.get(key), b.get(key)
+        if x == y:
+            continue
+        changed = (["membership"] if x is None or y is None else
+                   [name for name, av, bv in zip(("module_id", "weight", "applicable"), x, y) if av != bv])
+        changes.append({"role": role, "group_id": group or None, "question_id": question_id,
+                        "different_fields": changed,
+                        "left": None if x is None else {"module_id": x[0], "weight": x[1], "applicable": x[2]},
+                        "right": None if y is None else {"module_id": y[0], "weight": y[1], "applicable": y[2]}})
+    return {"policy": "visible_question_differences_v1", "changes": changes,
+            "limitation": "Report-visible membership, module, weight and applicability only; not evidence of error, full context equivalence or a changed comparison decision."}
+
+
 def interval_comparison(
     left: Mapping[str, Any], right: Mapping[str, Any], *,
     comparison_context_sha256: str | None = None,
@@ -315,6 +358,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("report", type=Path)
     parser.add_argument("--compare", type=Path)
     parser.add_argument("--explain", action="store_true", help="Describe differing report-visible fields with --compare")
+    parser.add_argument("--explain-questions", action="store_true", help="List report-visible question differences with --compare")
     parser.add_argument("--threshold", type=float)
     parser.add_argument("--rounding-aware", action="store_true", help="Add conservative four-decimal rounding enclosures")
     parser.add_argument("--comparison-context-sha256", help="Caller attests both reports share this frozen context")
@@ -342,8 +386,12 @@ def main(argv: Sequence[str] | None = None) -> int:
                 )
             if args.explain:
                 output["comparison_visible_differences"] = comparison_visible_differences(report, other)
+            if args.explain_questions:
+                output["comparison_question_differences"] = comparison_question_differences(report, other)
         elif args.explain:
             raise HBQError("--explain requires --compare")
+        elif args.explain_questions:
+            raise HBQError("--explain-questions requires --compare")
         elif args.comparison_context_sha256:
             raise HBQError("--comparison-context-sha256 requires --compare")
     except (OSError, ValueError, HBQError) as error:
