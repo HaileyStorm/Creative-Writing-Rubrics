@@ -16,6 +16,14 @@ initial UTF-8 byte-order mark is removed and other line endings are retained.
 This is a preview for the supplied options and questions, not proof of a
 later dispatched prompt, which may use different batches or retry feedback.
 
+Long-form `--driving-prompt-file` and batch `driving_prompt_file` are a
+separate input path: they decode UTF-8 with an optional byte-order mark and
+normalize CRLF and CR line endings to LF before building the route request.
+The long-form run binds the resulting prompt text, so a hash of the original
+file bytes is not necessarily its prompt-text hash. This differs from the
+manuscript and brief readers above. Preserve historical inputs and resume
+configuration; do not silently reformat an already started study.
+
 Use the stack as a *structured* judge, not as a single scalar disguised as truth.
 
 ## Read a score report
