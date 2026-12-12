@@ -1,0 +1,35 @@
+{
+  "completed_pairs": 7,
+  "criteria_by_pair_count": {
+    "core.economy_and_relevance.digression": 5,
+    "core.economy_and_relevance.no_flattening": 1,
+    "craft.narrative.characterization.canon": 3,
+    "craft.narrative.point_of_view_and_focalization.shift_intent": 1,
+    "craft.narrative.theme_and_subtext.open_questions": 4,
+    "penalty.repetition.long_range": 3
+  },
+  "differences_by_scoring_role": {
+    "domain": 14,
+    "penalty": 3
+  },
+  "differences_per_pair_sorted": [
+    0,
+    2,
+    2,
+    2,
+    3,
+    4,
+    4
+  ],
+  "distinct_criteria": 6,
+  "limitations": [
+    "Counts are pair incidences, not independent observations.",
+    "Applicability differences are not proof of incorrect judgments.",
+    "This is a selected, previously exposed development set; this diagnostic does not use preferences."
+  ],
+  "policy": "wpb_seven_applicability_differences_v1",
+  "prediction_freeze_sha256": [
+    "352bf70a37d25b8b71d77c2dde25ca9e6114e2f813eafbf7baec8cbc5374e2c3"
+  ],
+  "runtime_sha256": "4eb93a0360817139ac9aaced1db011ebbd3f66dfbbd23bdec3741c3e5d343ee0"
+}
