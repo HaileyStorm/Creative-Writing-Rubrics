@@ -1,0 +1,83 @@
+{
+  "completed_items": 10,
+  "completed_prompt_groups": 7,
+  "equal_group_equal_dimension_normalized_mae": {
+    "compact": 0.381944,
+    "cwr": 0.262319,
+    "fixed_midpoint": 0.185516
+  },
+  "equal_group_normalized_mae_by_dimension": {
+    "compact": {
+      "Coherence": 0.47619,
+      "Complexity": 0.315476,
+      "Empathy": 0.327381,
+      "Engagement": 0.380952,
+      "Relevance": 0.416667,
+      "Surprise": 0.375
+    },
+    "cwr": {
+      "Coherence": 0.331622,
+      "Complexity": 0.242397,
+      "Empathy": 0.193383,
+      "Engagement": 0.248289,
+      "Relevance": 0.284003,
+      "Surprise": 0.274222
+    },
+    "fixed_midpoint": {
+      "Coherence": 0.113095,
+      "Complexity": 0.238095,
+      "Empathy": 0.178571,
+      "Engagement": 0.172619,
+      "Relevance": 0.196429,
+      "Surprise": 0.214286
+    }
+  },
+  "limits": [
+    "Post-hoc, previously exposed, availability-selected development cohort; two cases are missing.",
+    "Overall model scores and six human dimensions are different constructs; affine mapping is not calibration.",
+    "Scalar framing differs; the midpoint cannot discriminate between stories.",
+    "Shared groups and raters make item and pair observations dependent.",
+    "Projection does not reproduce original scoring or independently authenticate native/provider execution.",
+    "Not prospective confirmation, a population comparison or a candidate promotion."
+  ],
+  "native_scale_distributions": {
+    "compact": {
+      "distinct_values": 2,
+      "exact_ceiling": 0,
+      "exact_floor": 9,
+      "largest_tie": 9,
+      "maximum": 2.0,
+      "minimum": 1.0,
+      "n": 10,
+      "native_maximum": 5.0,
+      "native_minimum": 1.0,
+      "near_ceiling_5pct_inclusive": 0,
+      "near_floor_5pct_inclusive": 9,
+      "tied_unordered_pairs": 36,
+      "unordered_pair_denominator": 45
+    },
+    "cwr": {
+      "distinct_values": 10,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "largest_tie": 1,
+      "maximum": 39.9209,
+      "minimum": 5.5431,
+      "n": 10,
+      "native_maximum": 100.0,
+      "native_minimum": 0.0,
+      "near_ceiling_5pct_inclusive": 0,
+      "near_floor_5pct_inclusive": 0,
+      "tied_unordered_pairs": 0,
+      "unordered_pair_denominator": 45
+    }
+  },
+  "planned_items": 12,
+  "planned_prompt_groups": 8,
+  "policy": "hanna_matched10_public_aggregate_projection_v1",
+  "reference_dimensions": 6,
+  "source_aggregate_sha256": {
+    "distribution": "f953ff48e2a5fc92ebf65dd3679705189e0b21f65d495aa2a3ad8028cbbb6647",
+    "midpoint": "5158c4760a0160c9d85368a74f8aab85cb1a1f7553bf054c6efa847f2221015d"
+  }
+}
