@@ -194,6 +194,14 @@ cwr longform manuscript.txt \
 
 The runner selects only from the local catalog, checks the bundle against the declared artifact type and scope, and checks selected module IDs and bundle membership. It does not separately validate each module's scope, so review the selected modules for suitability. It preserves the source while it segments, maps, judges, scores, and reports. The global pass sees the complete source in stable units; every local unit is independently scored by default. For chapter-only substantive units, the automatic local choice uses a unique chapter-only bundle matching the declared artifact type. If there is no such bundle, or the eligible units include a non-chapter, it falls back to the global bundle; multiple matching chapter bundles are rejected as ambiguous. Use `--local-bundle` to select a specific local bundle deliberately and review its scope and criteria. For example, the current `prose.chapter` preset declares `prose_fiction`, so a `manuscript` artifact does not select it automatically. Check the report's local bundle and selection mode. `--binary-workers` overlaps disjoint run directories (maximum 8) without changing coverage. Synthesis may explain evidence but cannot alter verdicts or scores.
 
+Here, “complete source” means the entire text supplied to the runner. It does not
+verify that the input contains every volume, chapter, or ending of an externally
+published work. For example, a catalog entry can contain only volume one of a
+two-volume novel. Check the source edition and its coverage before claiming a
+whole-book result; identify partial inputs as excerpts or incomplete works and
+supply the corresponding scope and completion status. A complete local-unit
+pass or a source hash verifies neither the missing content nor the edition match.
+
 Each scope has one canonical result. The manuscript references its existing chapter result; charts and cards do not rejudge it, and scene diagnostics remain children rather than averages. Parent scopes are judged as parents; smaller scopes locate strengths and problems. Scores and coverage describe the selected criteria and are not automatically comparable across different module selections. A domain with no applicable criteria is shown as not scored, not as 0% coverage; this can occur when a selection omits the domain or its criteria are all not applicable.
 
 Custom evaluator score reports must use numbers, not booleans, for coverage and score intervals. Long-form normalization rejects boolean values in those fields instead of converting them to 0 or 1; missing and null intervals retain their existing meaning.
