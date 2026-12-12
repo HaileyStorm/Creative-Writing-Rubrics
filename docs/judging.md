@@ -33,6 +33,8 @@ The runner asks Codex to ignore user configuration and rules, use a read-only sa
 
 Repeat `--context brief.txt` to provide declared evidence, including a stated creative goal when it is relevant. The core intended-effect criterion asks whether the work produces its principal effect. An explicit author or task statement and a reader's interpretation of the effect the work invites are different kinds of evidence; label the latter as an interpretation, not a known author intention. If the principal effect cannot be identified well enough to assess, `CANNOT_ASSESS` can be appropriate. This is guidance for interpreting results, not a new scoring rule or a guarantee that the judge will follow it. Review the evidence and reasoning, and do not treat inferred intent as a binding task requirement.
 
+For the dialogue criterion asking about implication, pressure, **or** withheld meaning, assess the stated alternatives in the scene. Explicit speech can carry pressure; lack of hidden subtext alone does not establish failure if the relevant pressure is present. Whether the scene calls for it and whether the dialogue carries it remain matters of judgment. Explain the relevant evidence rather than treating the criterion name as an extra requirement. This guidance does not change scoring or guarantee that a judge will follow it.
+
 ## Grok Build CLI
 
 ```bash
