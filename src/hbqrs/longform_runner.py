@@ -1045,6 +1045,7 @@ def run_longform_judge(
     upgrade_legacy_normalization: bool = False,
     attempt_lifecycle_policy: str | None = None,
     selector_policy: str | None = None,
+    segmentation_version: int | None = None,
 ) -> dict[str, Any]:
     """Run and persist route, map, global/local judging, synthesis, and rendering.
 
@@ -1128,8 +1129,15 @@ def run_longform_judge(
     for selector_bundle in available_bundles:
         admit_bundle_selectors(modules, selector_bundle, selector_policy)
     artifact_id = artifact_id or source_path.stem
-    segmentation_version = (selector_prior_configuration.get("segmentation_version", 2)
-                            if selector_prior_configuration is not None else 6)
+    if segmentation_version is not None and (type(segmentation_version) is not int or segmentation_version not in {6, 7}):
+        raise HBQError("Explicit segmentation version must be 6 or 7")
+    if selector_prior_configuration is not None:
+        recorded_segmentation = selector_prior_configuration.get("segmentation_version", 2)
+        if segmentation_version is not None and segmentation_version != recorded_segmentation:
+            raise HBQError("Cannot change segmentation version on resume")
+        segmentation_version = recorded_segmentation
+    elif segmentation_version is None:
+        segmentation_version = 6
     segmentation = segment_longform(source["text"], artifact_id=artifact_id,
                                     segmentation_version=segmentation_version)
     eligible_unit_ids = [

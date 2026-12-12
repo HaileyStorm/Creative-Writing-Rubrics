@@ -154,9 +154,9 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
     if not isinstance(artifact_id, str) or not artifact_id:
         raise HBQError("artifact_id must be a non-empty string")
 
-    if type(segmentation_version) is not int or segmentation_version not in {2, 3, 4, 5, 6}:
+    if type(segmentation_version) is not int or segmentation_version not in {2, 3, 4, 5, 6, 7}:
         raise HBQError("Unsupported long-form segmentation version")
-    heading_pattern = {2: _CHAPTER_HEADING, 3: _CHAPTER_HEADING_V3, 4: _CHAPTER_HEADING_V4, 5: _CHAPTER_HEADING_V4, 6: _CHAPTER_HEADING_V4}[segmentation_version]
+    heading_pattern = {2: _CHAPTER_HEADING, 3: _CHAPTER_HEADING_V3, 4: _CHAPTER_HEADING_V4, 5: _CHAPTER_HEADING_V4, 6: _CHAPTER_HEADING_V4, 7: _CHAPTER_HEADING_V4}[segmentation_version]
 
     lines = text.splitlines(keepends=True)
     starts: list[int] = []
@@ -171,11 +171,11 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
             heading_ends[offset] = offset + len(line)
         offset += len(line)
 
-    if segmentation_version in {4, 5, 6} and len(starts) >= 3:
+    if segmentation_version in {4, 5, 6, 7} and len(starts) >= 3:
         # A compact list of headings followed by the same numbered headings
         # later is likely a table of contents. Preserve its text as front matter.
         def has_contents_prefix(pos: int) -> bool:
-            if segmentation_version not in {5, 6}:
+            if segmentation_version not in {5, 6, 7}:
                 return False
             prefix = text[max(0, pos - 2000):pos].splitlines()
             for index in range(len(prefix) - 1, -1, -1):
@@ -245,9 +245,9 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
             return ignored
 
         ignored = contents_entries(False)
-        if segmentation_version in {5, 6}:
+        if segmentation_version in {5, 6, 7}:
             ignored |= contents_entries(True)
-        if segmentation_version == 6:
+        if segmentation_version in {6, 7}:
             # Some contents lines put an unpunctuated title after the number.
             # A hyphen in a number can make just those entries look like a
             # regular heading. Match a whole explicit list against later,
@@ -290,6 +290,16 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
                     ignored.update(pos for pos, identity in entries if identity in repeated and pos in headings)
         starts = [pos for pos in starts if pos not in ignored]
         headings = {pos: heading for pos, heading in headings.items() if pos not in ignored}
+
+    if segmentation_version == 7 and any(
+        (_numbered_heading_identity(headings[pos]) or (None,))[0] == "chapter"
+        for pos in starts
+    ):
+        # Explicit chapter-only scope: leave book/part labels in their source
+        # text, but do not create independent units for those labels.
+        starts = [pos for pos in starts if
+                  (_numbered_heading_identity(headings[pos]) or (None,))[0] not in {"book", "part"}]
+        headings = {pos: headings[pos] for pos in starts}
 
     kinds: dict[int, str] = {}
     if starts:

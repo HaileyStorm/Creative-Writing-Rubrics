@@ -626,6 +626,7 @@ def _cmd_longform(args: argparse.Namespace) -> int:
         upgrade_legacy_normalization=args.upgrade_legacy_normalization,
         attempt_lifecycle_policy=args.attempt_lifecycle_policy,
         selector_policy=args.selector_policy,
+        segmentation_version=args.segmentation_version,
     )
     report_path = Path(args.output_dir) / "report.json"
     if args.html_report and report_path.is_file():
@@ -1066,6 +1067,7 @@ def build_parser() -> argparse.ArgumentParser:
         choices=[runner.ATTEMPT_LIFECYCLE_POLICY],
         help="fresh opt-in terminal attempt sidecars for every long-form binary scope",
     )
+    longform.add_argument("--segmentation-version", type=int, choices=[6, 7], default=None, help="6: standard headings; 7: chapter-only boundaries when chapters exist; resume retains its recorded version")
     longform.add_argument("--dry-run", action="store_true")
     longform.add_argument(
         "--plan-only",
