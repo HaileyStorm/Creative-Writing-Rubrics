@@ -1,0 +1,217 @@
+{
+  "cases": 51,
+  "domains": {
+    "character": {
+      "baseline_points": 15.0,
+      "equal_premise_credit": {
+        "baseline": 0.5456666666666666,
+        "difference": -0.010666666666666666,
+        "omitted": 0.535
+      },
+      "pairs": {
+        "pairs": 110,
+        "reader_slots": 550,
+        "strict_reversals": 6,
+        "ties_created": 0,
+        "ties_resolved": 0
+      },
+      "pooled_spearman_reader_mean": {
+        "baseline": 0.08098504630636964,
+        "omitted": 0.04137525563109103
+      },
+      "status_transitions": {
+        "SCORED->SCORED": 51
+      }
+    },
+    "effect": {
+      "baseline_points": 10.0,
+      "equal_premise_credit": {
+        "baseline": 0.5456666666666666,
+        "difference": -0.023333333333333334,
+        "omitted": 0.5223333333333333
+      },
+      "pairs": {
+        "pairs": 110,
+        "reader_slots": 550,
+        "strict_reversals": 5,
+        "ties_created": 0,
+        "ties_resolved": 0
+      },
+      "pooled_spearman_reader_mean": {
+        "baseline": 0.08098504630636964,
+        "omitted": 0.04522306386811809
+      },
+      "status_transitions": {
+        "SCORED->SCORED": 51
+      }
+    },
+    "fresh": {
+      "baseline_points": 10.0,
+      "equal_premise_credit": {
+        "baseline": 0.5456666666666666,
+        "difference": 0.0,
+        "omitted": 0.5456666666666666
+      },
+      "pairs": {
+        "pairs": 110,
+        "reader_slots": 550,
+        "strict_reversals": 0,
+        "ties_created": 0,
+        "ties_resolved": 0
+      },
+      "pooled_spearman_reader_mean": {
+        "baseline": 0.08098504630636964,
+        "omitted": 0.06717820498527252
+      },
+      "status_transitions": {
+        "SCORED->SCORED": 51
+      }
+    },
+    "holistic": {
+      "baseline_points": 8.0,
+      "equal_premise_credit": {
+        "baseline": 0.5456666666666666,
+        "difference": 0.0,
+        "omitted": 0.5456666666666666
+      },
+      "pairs": {
+        "pairs": 110,
+        "reader_slots": 550,
+        "strict_reversals": 0,
+        "ties_created": 0,
+        "ties_resolved": 0
+      },
+      "pooled_spearman_reader_mean": {
+        "baseline": 0.08098504630636964,
+        "omitted": 0.08546661119420117
+      },
+      "status_transitions": {
+        "SCORED->SCORED": 51
+      }
+    },
+    "language": {
+      "baseline_points": 16.0,
+      "equal_premise_credit": {
+        "baseline": 0.5456666666666666,
+        "difference": 0.014,
+        "omitted": 0.5596666666666666
+      },
+      "pairs": {
+        "pairs": 110,
+        "reader_slots": 550,
+        "strict_reversals": 5,
+        "ties_created": 0,
+        "ties_resolved": 0
+      },
+      "pooled_spearman_reader_mean": {
+        "baseline": 0.08098504630636964,
+        "omitted": 0.09628574259007726
+      },
+      "status_transitions": {
+        "SCORED->SCORED": 51
+      }
+    },
+    "mechanics": {
+      "baseline_points": 5.0,
+      "equal_premise_credit": {
+        "baseline": 0.5456666666666666,
+        "difference": 0.034,
+        "omitted": 0.5796666666666667
+      },
+      "pairs": {
+        "pairs": 110,
+        "reader_slots": 550,
+        "strict_reversals": 12,
+        "ties_created": 0,
+        "ties_resolved": 0
+      },
+      "pooled_spearman_reader_mean": {
+        "baseline": 0.08098504630636964,
+        "omitted": 0.15871077269431635
+      },
+      "status_transitions": {
+        "SCORED->SCORED": 51
+      }
+    },
+    "movement": {
+      "baseline_points": 19.0,
+      "equal_premise_credit": {
+        "baseline": 0.5456666666666666,
+        "difference": -0.0026666666666666666,
+        "omitted": 0.543
+      },
+      "pairs": {
+        "pairs": 110,
+        "reader_slots": 550,
+        "strict_reversals": 6,
+        "ties_created": 0,
+        "ties_resolved": 0
+      },
+      "pooled_spearman_reader_mean": {
+        "baseline": 0.08098504630636964,
+        "omitted": 0.04413662389531045
+      },
+      "status_transitions": {
+        "SCORED->SCORED": 51
+      }
+    },
+    "setting": {
+      "baseline_points": 9.0,
+      "equal_premise_credit": {
+        "baseline": 0.5456666666666666,
+        "difference": -0.012,
+        "omitted": 0.5336666666666666
+      },
+      "pairs": {
+        "pairs": 110,
+        "reader_slots": 550,
+        "strict_reversals": 4,
+        "ties_created": 0,
+        "ties_resolved": 0
+      },
+      "pooled_spearman_reader_mean": {
+        "baseline": 0.08098504630636964,
+        "omitted": 0.03227632085882703
+      },
+      "status_transitions": {
+        "SCORED->SCORED": 51
+      }
+    },
+    "task": {
+      "baseline_points": 8.0,
+      "equal_premise_credit": {
+        "baseline": 0.5456666666666666,
+        "difference": 0.0006666666666666666,
+        "omitted": 0.5463333333333333
+      },
+      "pairs": {
+        "pairs": 110,
+        "reader_slots": 550,
+        "strict_reversals": 3,
+        "ties_created": 0,
+        "ties_resolved": 0
+      },
+      "pooled_spearman_reader_mean": {
+        "baseline": 0.08098504630636964,
+        "omitted": 0.05735497689780343
+      },
+      "status_transitions": {
+        "SCORED->SCORED": 51
+      }
+    }
+  },
+  "limitations": [
+    "Post-hoc development sensitivity with shared readers, stories and premises.",
+    "Proportionally redistributes a domain; leaves all saved judgments and penalties fixed.",
+    "Neither a causal estimate nor evidence for selecting a new profile or promoting a rubric.",
+    "Current-runtime saved-verdict replay does not authenticate historical provider execution."
+  ],
+  "policy": "psychdepth_all_domain_omissions_retrospective_v1",
+  "premises": 10,
+  "source_pins": {
+    "baseline_scorer_bindings_sha256": "eb5bfb494f21b20c5b62dd0651ae95371ce8c8a893d0c37c8045ffb0d3019384",
+    "prediction_inventory_sha256": "8e0bb85e7cdf1d5872ecfdbd83153ab4a037e18956ec8c592d87b3a993988cc3",
+    "queue_sha256": "01d42a591297d1826e0ea8fe5be4538df0f863639a2323db5ebba23a746c8736",
+    "reference_sha256": "7ff10ab2466e52ad9085d71cf30dde8db0b3335d6190eb517e2c45c044867c6c"
+  }
+}
