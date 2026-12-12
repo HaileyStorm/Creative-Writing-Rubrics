@@ -1,0 +1,40 @@
+{
+  "analysis_sha256": "e9582bc74dc7721401a6e5c4f7027f0d9888d1c9a0c19a44a15ba15ae2e9199f",
+  "comparator_minus_cwr_range": [
+    -0.11932633102093541,
+    1.0411844688490428
+  ],
+  "comparator_spearman_range": [
+    0.0,
+    0.5547001962252291
+  ],
+  "cwr_spearman_range": [
+    -0.4864842726238136,
+    0.11932633102093541
+  ],
+  "defined_completions": 1225,
+  "known_poems": 11,
+  "limits": [
+    "One missing case is not a new observation or model result.",
+    "CWR and human values are relaxed to any real value on their scales; the 1\u20137 comparator is integer.",
+    "Rank regions account for ties; discrete feasible values may give narrower bounds.",
+    "The same unknown human score is used for both arms in each completion.",
+    "Selected exposed development poems and repeated readers do not support population inference."
+  ],
+  "negative": 35,
+  "options": {
+    "comparator_integer_values": 7,
+    "cwr_rank_regions": 7,
+    "human_rank_regions": 25
+  },
+  "original": {
+    "comparator_spearman": 0.38729833462074165,
+    "cwr_spearman": -0.26967994498529685
+  },
+  "plan_sha256": "d1352bf20765e7870ade15db9310942a511f747d96fe5629be53d5a6e89924d7",
+  "policy": "poetry_missing_twelfth_rank_relaxation_v1",
+  "positive": 1190,
+  "projection_sha256": "d29421b2d77f3046522ddd0925de27ffcc5d3675c13bff0fe3358b82e2a2678f",
+  "undefined_completions": 0,
+  "zero": 0
+}
