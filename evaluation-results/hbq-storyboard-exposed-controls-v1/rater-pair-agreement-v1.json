@@ -1,0 +1,85 @@
+{
+  "held_out_stream": {
+    "A": {
+      "predictors": {
+        "held_stream": {
+          "agree": 561,
+          "disagree": 98,
+          "half_tie_credit": 0.749730312837109,
+          "prediction_ties": 268
+        },
+        "source_dsi": {
+          "agree": 559,
+          "disagree": 368,
+          "half_tie_credit": 0.6030204962243797,
+          "prediction_ties": 0
+        },
+        "source_word_count": {
+          "agree": 735,
+          "disagree": 192,
+          "half_tie_credit": 0.7928802588996764,
+          "prediction_ties": 0
+        }
+      },
+      "reference_ties": 108,
+      "strict_reference_pairs": 927
+    },
+    "B": {
+      "predictors": {
+        "held_stream": {
+          "agree": 638,
+          "disagree": 83,
+          "half_tie_credit": 0.8110986547085202,
+          "prediction_ties": 171
+        },
+        "source_dsi": {
+          "agree": 529,
+          "disagree": 363,
+          "half_tie_credit": 0.5930493273542601,
+          "prediction_ties": 0
+        },
+        "source_word_count": {
+          "agree": 706,
+          "disagree": 186,
+          "half_tie_credit": 0.7914798206278026,
+          "prediction_ties": 0
+        }
+      },
+      "reference_ties": 143,
+      "strict_reference_pairs": 892
+    },
+    "C": {
+      "predictors": {
+        "held_stream": {
+          "agree": 588,
+          "disagree": 154,
+          "half_tie_credit": 0.7405764966740577,
+          "prediction_ties": 160
+        },
+        "source_dsi": {
+          "agree": 553,
+          "disagree": 349,
+          "half_tie_credit": 0.6130820399113082,
+          "prediction_ties": 0
+        },
+        "source_word_count": {
+          "agree": 785,
+          "disagree": 117,
+          "half_tie_credit": 0.8702882483370288,
+          "prediction_ties": 0
+        }
+      },
+      "reference_ties": 133,
+      "strict_reference_pairs": 902
+    }
+  },
+  "limitations": [
+    "Previously exposed, nonrandom, single picture group; pairs share stories and rating streams.",
+    "Rater identity and independence are not authenticated; two-stream mean is a descriptive reference, not truth.",
+    "These are not confidence intervals, independent replications, a universal human ceiling or CWR accuracy.",
+    "Predictors and references are compared on the same stories; source metric implementation and source provenance remain unverified."
+  ],
+  "policy": "storyboard_exposed_leave_stream_out_v1",
+  "prior_rater_summary_sha256": "779ad097f1c79a0b506040a705ce0cc2330d791ce854a3b30ff39cf96626d319",
+  "stories": 46
+}
