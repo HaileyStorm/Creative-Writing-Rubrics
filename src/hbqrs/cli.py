@@ -85,8 +85,10 @@ def _load_hierarchical_score_profile(path: str | None) -> dict[str, Any] | None:
 
 def _cmd_init_score_profile(args: argparse.Namespace) -> int:
     source = Path(args.artifact)
-    text = source.read_text(encoding="utf-8-sig")
-    segmentation = segment_longform(text, artifact_id=source.stem or "artifact")
+    text = runner._read_text_record(source)["text"]
+    segmentation = segment_longform(
+        text, artifact_id=source.stem or "artifact", segmentation_version=args.segmentation_version
+    )
     eligible_units = [
         unit for unit in segmentation["units"] if unit["local_evaluation"]["eligible"]
     ]
@@ -814,6 +816,10 @@ def build_parser() -> argparse.ArgumentParser:
     profile.add_argument("artifact", help="UTF-8 long-form text whose unit IDs the profile will bind")
     profile.add_argument("-o", "--output", required=True, help="profile JSON path")
     profile.add_argument("--profile-id", default="balanced-70-30")
+    profile.add_argument(
+        "--segmentation-version", type=int, choices=[6, 7, 8], default=6,
+        help="use the same segmentation version as the intended long-form run",
+    )
     profile.add_argument("--global-weight", type=float, default=7.0)
     profile.add_argument("--local-weight", type=float, default=3.0)
     profile.add_argument(
