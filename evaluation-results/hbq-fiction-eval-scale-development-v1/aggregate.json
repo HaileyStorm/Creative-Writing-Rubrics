@@ -1,0 +1,40 @@
+{
+  "candidate_projection_changed_cases": 0,
+  "completed_cases": 3,
+  "cwr": {
+    "coverage_range": [
+      0.9736,
+      0.9807
+    ],
+    "distinct": 3,
+    "range": [
+      49.9556,
+      56.0984
+    ],
+    "scale": [
+      0,
+      100
+    ],
+    "score_bound_width_range": [
+      1.934,
+      2.6374
+    ],
+    "tied_pairs": 0
+  },
+  "direct_overall": {
+    "distinct": 1,
+    "range": [
+      2,
+      2
+    ],
+    "scale": [
+      1,
+      5
+    ],
+    "tied_pairs": 3
+  },
+  "limitations": "Selected incomplete development subset; differing prompts and scale granularity. No human reference or provider attestation follows. Score bounds are not confidence intervals.",
+  "pair_count": 3,
+  "planned_cases": 12,
+  "policy": "fiction_eval_selected_scale_summary_v1"
+}
