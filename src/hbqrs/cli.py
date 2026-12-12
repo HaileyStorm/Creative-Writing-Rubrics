@@ -6,6 +6,7 @@ import argparse
 import json
 import math
 from pathlib import Path
+import sys
 import time
 from typing import Any, Callable, Sequence
 
@@ -508,6 +509,8 @@ def _cmd_render_judge(args: argparse.Namespace) -> int:
     )
     if args.output:
         Path(args.output).write_bytes(text.encode("utf-8"))
+    elif getattr(sys.stdout, "buffer", None) is not None and not sys.stdout.isatty():
+        sys.stdout.buffer.write(text.encode("utf-8"))
     else:
         print(text, end="")
     return 0
