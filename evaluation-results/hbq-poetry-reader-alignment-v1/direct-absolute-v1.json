@@ -1,0 +1,6 @@
+{
+  "cases": 11,
+  "direct_mae": 1.2925173280143778,
+  "direct_mse": 1.9006462873746683,
+  "interpretation": "Previously opened development data; direct model is not the human procedure."
+}

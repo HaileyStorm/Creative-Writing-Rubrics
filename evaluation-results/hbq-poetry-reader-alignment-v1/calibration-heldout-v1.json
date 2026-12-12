@@ -1,0 +1,47 @@
+{
+  "equal_group_mae": {
+    "fitted": 0.4164135619431525,
+    "fixed_linear": 2.406061873468923,
+    "fixed_midpoint": 0.5029372174401676,
+    "train_mean": 0.4164135619431525
+  },
+  "equal_group_mse": {
+    "fitted": 0.2324486280897089,
+    "fixed_linear": 6.070721275734736,
+    "fixed_midpoint": 0.3811185613906578,
+    "train_mean": 0.2324486280897089
+  },
+  "fitted_exact_endpoints": {
+    "high": 0,
+    "low": 0
+  },
+  "fitted_vs_train_mean_groups": {
+    "losses": 0,
+    "ties": 11,
+    "wins": 0
+  },
+  "groups": 11,
+  "limitations": "Held-out groups may share readers, sources or prior exposure; input provenance, validity and independence are not authenticated.",
+  "pairwise": {
+    "fitted": {
+      "credits": 0.0,
+      "prediction_ties": 0
+    },
+    "fixed_linear": {
+      "credits": 0.0,
+      "prediction_ties": 0
+    },
+    "fixed_midpoint": {
+      "credits": 0.0,
+      "prediction_ties": 0
+    },
+    "train_mean": {
+      "credits": 0.0,
+      "prediction_ties": 0
+    }
+  },
+  "schema": "group_heldout_affine_calibration_v1",
+  "stories": 11,
+  "within_group_pairs": 0,
+  "zero_slope_folds": 11
+}
