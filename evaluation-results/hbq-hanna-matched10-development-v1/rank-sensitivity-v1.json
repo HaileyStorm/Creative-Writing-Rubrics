@@ -1,0 +1,250 @@
+{
+  "completed_prompt_groups": 7,
+  "completed_stories": 10,
+  "dimensions": {
+    "Coherence": {
+      "compact": {
+        "full_group_spearman": 0.0,
+        "leave_one_group_out": {
+          "defined": 6,
+          "maximum": 0.132842,
+          "minimum": -0.132842,
+          "negative": 3,
+          "positive": 3,
+          "undefined": 1,
+          "zero": 0
+        },
+        "within_prompt_pairs": {
+          "agreements": 0,
+          "disagreements": 1,
+          "human_ties": 1,
+          "model_ties": 1
+        }
+      },
+      "cwr": {
+        "full_group_spearman": -0.180187,
+        "leave_one_group_out": {
+          "defined": 7,
+          "maximum": 0.318874,
+          "minimum": -0.550782,
+          "negative": 5,
+          "positive": 2,
+          "undefined": 0,
+          "zero": 0
+        },
+        "within_prompt_pairs": {
+          "agreements": 1,
+          "disagreements": 1,
+          "human_ties": 1,
+          "model_ties": 0
+        }
+      }
+    },
+    "Complexity": {
+      "compact": {
+        "full_group_spearman": -0.20787,
+        "leave_one_group_out": {
+          "defined": 6,
+          "maximum": -0.132842,
+          "minimum": -0.398527,
+          "negative": 6,
+          "positive": 0,
+          "undefined": 1,
+          "zero": 0
+        },
+        "within_prompt_pairs": {
+          "agreements": 0,
+          "disagreements": 1,
+          "human_ties": 0,
+          "model_ties": 2
+        }
+      },
+      "cwr": {
+        "full_group_spearman": -0.436436,
+        "leave_one_group_out": {
+          "defined": 7,
+          "maximum": -0.088273,
+          "minimum": -0.811679,
+          "negative": 7,
+          "positive": 0,
+          "undefined": 0,
+          "zero": 0
+        },
+        "within_prompt_pairs": {
+          "agreements": 1,
+          "disagreements": 2,
+          "human_ties": 0,
+          "model_ties": 0
+        }
+      }
+    },
+    "Empathy": {
+      "compact": {
+        "full_group_spearman": -0.205971,
+        "leave_one_group_out": {
+          "defined": 6,
+          "maximum": -0.132842,
+          "minimum": -0.392792,
+          "negative": 6,
+          "positive": 0,
+          "undefined": 1,
+          "zero": 0
+        },
+        "within_prompt_pairs": {
+          "agreements": 1,
+          "disagreements": 0,
+          "human_ties": 0,
+          "model_ties": 2
+        }
+      },
+      "cwr": {
+        "full_group_spearman": -0.43245,
+        "leave_one_group_out": {
+          "defined": 7,
+          "maximum": -0.086966,
+          "minimum": -0.666737,
+          "negative": 7,
+          "positive": 0,
+          "undefined": 0,
+          "zero": 0
+        },
+        "within_prompt_pairs": {
+          "agreements": 1,
+          "disagreements": 2,
+          "human_ties": 0,
+          "model_ties": 0
+        }
+      }
+    },
+    "Engagement": {
+      "compact": {
+        "full_group_spearman": -0.617914,
+        "leave_one_group_out": {
+          "defined": 6,
+          "maximum": -0.654654,
+          "minimum": -0.664211,
+          "negative": 6,
+          "positive": 0,
+          "undefined": 1,
+          "zero": 0
+        },
+        "within_prompt_pairs": {
+          "agreements": 0,
+          "disagreements": 1,
+          "human_ties": 1,
+          "model_ties": 1
+        }
+      },
+      "cwr": {
+        "full_group_spearman": -0.630656,
+        "leave_one_group_out": {
+          "defined": 7,
+          "maximum": -0.40584,
+          "minimum": -0.985611,
+          "negative": 7,
+          "positive": 0,
+          "undefined": 0,
+          "zero": 0
+        },
+        "within_prompt_pairs": {
+          "agreements": 1,
+          "disagreements": 1,
+          "human_ties": 1,
+          "model_ties": 0
+        }
+      }
+    },
+    "Relevance": {
+      "compact": {
+        "full_group_spearman": -0.617914,
+        "leave_one_group_out": {
+          "defined": 6,
+          "maximum": -0.654654,
+          "minimum": -0.664211,
+          "negative": 6,
+          "positive": 0,
+          "undefined": 1,
+          "zero": 0
+        },
+        "within_prompt_pairs": {
+          "agreements": 0,
+          "disagreements": 1,
+          "human_ties": 0,
+          "model_ties": 2
+        }
+      },
+      "cwr": {
+        "full_group_spearman": -0.252262,
+        "leave_one_group_out": {
+          "defined": 7,
+          "maximum": 0.20292,
+          "minimum": -0.666737,
+          "negative": 6,
+          "positive": 1,
+          "undefined": 0,
+          "zero": 0
+        },
+        "within_prompt_pairs": {
+          "agreements": 2,
+          "disagreements": 1,
+          "human_ties": 0,
+          "model_ties": 0
+        }
+      }
+    },
+    "Surprise": {
+      "compact": {
+        "full_group_spearman": -0.617914,
+        "leave_one_group_out": {
+          "defined": 6,
+          "maximum": -0.654654,
+          "minimum": -0.664211,
+          "negative": 6,
+          "positive": 0,
+          "undefined": 1,
+          "zero": 0
+        },
+        "within_prompt_pairs": {
+          "agreements": 0,
+          "disagreements": 1,
+          "human_ties": 0,
+          "model_ties": 2
+        }
+      },
+      "cwr": {
+        "full_group_spearman": -0.630656,
+        "leave_one_group_out": {
+          "defined": 7,
+          "maximum": -0.521794,
+          "minimum": -0.771429,
+          "negative": 7,
+          "positive": 0,
+          "undefined": 0,
+          "zero": 0
+        },
+        "within_prompt_pairs": {
+          "agreements": 0,
+          "disagreements": 3,
+          "human_ties": 0,
+          "model_ties": 0
+        }
+      }
+    }
+  },
+  "groups_with_two_completed_stories": 3,
+  "human_dimensions": 6,
+  "individual_values_or_ids_output": false,
+  "limitations": [
+    "Exploratory previously exposed development data; two cases and one prompt group missing.",
+    "Leave-one-group-out values are sensitivity descriptions, not confidence intervals.",
+    "Only three within-prompt pairs; dimensions share works and raters and are not independent replications.",
+    "Human ties are excluded from directional comparison; model ties remain explicit.",
+    "Overall model scores differ in construct and prompt framing from human reference dimensions.",
+    "Saved admission reused; no provider/backend authentication, causal conclusion or promotion follows."
+  ],
+  "midpoint_source_sha256": "028bcb0ecb1d5cf61b41f8a14cab17e728e20442caa11d1d22f8f58328d03de0",
+  "policy": "hanna_matched10_rank_sensitivity_v1",
+  "prior_analysis_sha256": "fce311fab7e91e0abf7377bd8b431268d14e9a56d57056e78556c4391860e26d",
+  "prior_midpoint_aggregate_sha256": "5158c4760a0160c9d85368a74f8aab85cb1a1f7553bf054c6efa847f2221015d",
+  "provider_contact": false
+}

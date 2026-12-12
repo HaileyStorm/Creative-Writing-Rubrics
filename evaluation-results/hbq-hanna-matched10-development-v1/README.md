@@ -54,6 +54,56 @@ source hash. To regenerate them, run `python project_group_rank.py --source
 This projects existing results without opening stories or individual ratings;
 it does not recompute or authenticate the original model judgments.
 
+## Rank sensitivity and within-prompt pairs
+
+A post-hoc sensitivity analysis omits each completed prompt group in turn and
+recomputes the preceding group-mean Spearman correlation on the remaining six.
+The range below is a deletion sensitivity, **not** a confidence interval. The
+compact coefficient is undefined in one deletion per dimension because its
+remaining group scores have no rank variation; ranges use the six defined
+values. CWR is defined for all seven deletions. Group means and ties use
+exact rational arithmetic over the stored decimal values; the full seven-group
+correlations were checked against the previously saved analysis.
+
+| Human dimension | CWR deletion range | Compact deletion range |
+| --- | --- | --- |
+| Coherence | −0.551 to +0.319 | −0.133 to +0.133 |
+| Complexity | −0.812 to −0.088 | −0.399 to −0.133 |
+| Empathy | −0.667 to −0.087 | −0.393 to −0.133 |
+| Engagement | −0.986 to −0.406 | −0.664 to −0.655 |
+| Relevance | −0.667 to +0.203 | −0.664 to −0.655 |
+| Surprise | −0.771 to −0.522 | −0.664 to −0.655 |
+
+The CWR sign changes for coherence and relevance under deletion. The numerical
+range does not establish that removing a group is justified or that an
+association generalizes. Repeated readers and prompts and the small selected
+cohort remain material limitations.
+
+Only three prompt groups have two completed stories. For each, compare which
+story received the higher model score with which had the higher human mean in
+each dimension. The table gives agreement / disagreement / model tie / human
+tie; a human tie is classified first and is not treated as directional.
+
+| Human dimension | CWR | Compact |
+| --- | --- | --- |
+| Coherence | 1 / 1 / 0 / 1 | 0 / 1 / 1 / 1 |
+| Complexity | 1 / 2 / 0 / 0 | 0 / 1 / 2 / 0 |
+| Empathy | 1 / 2 / 0 / 0 | 1 / 0 / 2 / 0 |
+| Engagement | 1 / 1 / 0 / 1 | 0 / 1 / 1 / 1 |
+| Relevance | 2 / 1 / 0 / 0 | 0 / 1 / 2 / 0 |
+| Surprise | 0 / 3 / 0 / 0 | 0 / 1 / 2 / 0 |
+
+These are three shared story pairs evaluated against six related reference
+dimensions, not 18 independent works or evidence of a general method ranking.
+The analysis reuses the previously opened references and saved model outcomes;
+the same construct, prompt-framing, provenance and missingness caveats apply.
+The machine-readable aggregate is `rank-sensitivity-v1.json`.
+`rank_sensitivity.py --midpoint-dir <retained-midpoint-directory> --output
+<new-file.json>` regenerates it for an authorized holder of the pinned private
+inputs and retained midpoint implementation. It verifies the earlier aggregate
+MAE and seven-group correlations before writing a new aggregate, does not
+contact a provider, and emits no individual rating or case identifier.
+
 ## Native score distributions
 
 On their native scales, all ten CWR values were distinct, ranging from 5.5431
