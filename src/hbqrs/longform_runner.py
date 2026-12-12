@@ -16,6 +16,7 @@ from urllib.request import Request, build_opener
 
 from jsonschema import Draft202012Validator
 
+from . import codex_receipts_v5, codex_receipts_v8, runner as runner_module
 from .core import (
     HBQError,
     compile_bundle,
@@ -84,6 +85,29 @@ from .runner import (
 MAX_EXPLICIT_LOCAL_SAMPLE_LIMIT = 64
 MAX_BINARY_WORKERS = 8
 MAX_DYNAMIC_CRITERIA = 128
+
+
+def _native_longform_binding(catalog_path: str | Path) -> tuple[dict[str, Any], bytes]:
+    """Bind the current local inputs that define the opted-in native condition."""
+    if not os.environ.get("CODEX_HOME"):
+        raise HBQError("Long-form native receipt requires an explicit CODEX_HOME")
+    try:
+        catalog_raw = codex_receipts_v5.catalog_bytes(Path(catalog_path).resolve())
+        home = Path(os.environ["CODEX_HOME"]).resolve()
+        return ({**codex_receipts_v8.binding(),
+                 "longform_runner_sha256": _sha256_bytes(Path(__file__).read_bytes()),
+                 "runner_sha256": _sha256_bytes(Path(runner_module.__file__).read_bytes()),
+                 "codex_home_sha256": _sha256_bytes(str(home).encode("utf-8")),
+                 "model_catalog_sha256": _sha256_bytes(catalog_raw),
+                 "global_instructions": codex_receipts_v8.instruction_source_binding(home)}, catalog_raw)
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        raise HBQError(f"Cannot bind long-form native receipt inputs: {exc}") from exc
+
+
+def _check_native_longform_binding(expected: Mapping[str, Any], catalog_path: str | Path) -> None:
+    actual, _ = _native_longform_binding(catalog_path)
+    if _json_bytes(actual) != _json_bytes(expected):
+        raise HBQError("Long-form native home, instruction, catalog or source binding changed")
 
 
 def _schema(name: str) -> dict[str, Any]:
@@ -282,6 +306,9 @@ def _run_structured_pass(
     allow_unattested_reasoning: bool = False,
     input_json_layout: str | None = None,
     response_json_policy: str = RESPONSE_JSON_LEGACY_POLICY,
+    codex_receipt_binding: Mapping[str, Any] | None = None,
+    codex_catalog_raw: bytes | None = None,
+    codex_catalog_path: str | Path | None = None,
 ) -> dict[str, Any]:
     """Execute or resume one strict structured provider pass."""
 
@@ -311,6 +338,8 @@ def _run_structured_pass(
         configuration["response_json_policy"] = response_json_policy
     if input_json_layout is not None:
         configuration["input_json_layout"] = input_json_layout
+    if codex_receipt_binding is not None:
+        configuration["codex_receipt_binding"] = dict(codex_receipt_binding)
     if provider == "grok":
         configuration["grok_bin"] = grok_bin
     if provider in {"grok", "nous"}:
@@ -334,6 +363,14 @@ def _run_structured_pass(
     )
     _write_or_verify(schema_path, _json_bytes(provider_schema))
     _write_or_verify(prompt_path, gzip.compress(prompt.encode("utf-8"), mtime=0))
+    start_path = pass_dir / "attempts" / "native-start.json"
+    if codex_receipt_binding is not None:
+        if provider != "codex" or codex_catalog_raw is None or codex_catalog_path is None:
+            raise HBQError("Native structured pass requires Codex and the qualified catalog")
+        _write_or_verify(pass_dir / codex_receipts_v5.CATALOG_FILE, codex_catalog_raw)
+        attempts = pass_dir / "attempts"
+        if attempts.exists() and (any(attempts.glob("rejected-*.json")) or any(attempts.glob("failed-*.json"))):
+            raise HBQError(f"Native {name} has rejection evidence; preserve it without resend")
 
     if response_path.is_file():
         response_record = load_data(response_path)
@@ -351,6 +388,18 @@ def _run_structured_pass(
             if response_record.get(key) != value
         }
         content = response_record["content"]
+        if codex_receipt_binding is not None:
+            if not start_path.is_file():
+                raise HBQError(f"Cached {name} native response lacks its original start marker")
+            try:
+                marker = load_data(start_path)
+                if marker != {"format_version": 1, "config_sha256": config_sha256}:
+                    raise ValueError("native start marker differs")
+                codex_receipts_v8.verify(pass_dir, response_record.get("provider", {}),
+                                         prompt=prompt, model=model, reasoning=reasoning,
+                                         final_raw=content.encode("utf-8"))
+            except (OSError, ValueError, KeyError, TypeError) as exc:
+                raise HBQError(f"Cached {name} native receipt is invalid: {exc}") from exc
         if response_record.get("content_sha256") != _sha256_bytes(content.encode("utf-8")):
             mismatches["content_sha256"] = "content bytes changed"
         if mismatches:
@@ -373,6 +422,8 @@ def _run_structured_pass(
         return parsed
     if result_path.is_file():
         raise HBQError(f"Cached {name} result lacks its accepted response binding")
+    if codex_receipt_binding is not None and start_path.exists():
+        raise HBQError(f"Native {name} was already started; preserve it without resend")
 
     attempt_dir = pass_dir / "attempts"
     recorded_attempt_number = (
@@ -386,6 +437,20 @@ def _run_structured_pass(
         recorded_attempt_number,
         _next_codex_message_attempt(pass_dir, batch_number=1),
     )
+    if codex_receipt_binding is not None and attempt_number != 1:
+        raise HBQError(f"Native {name} has prior attempt evidence; preserve it without resend")
+
+    def mark_native_start() -> None:
+        _check_native_longform_binding(codex_receipt_binding, codex_catalog_path)
+        start_path.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            with start_path.open("xb") as stream:
+                stream.write(_json_bytes({"format_version": 1, "config_sha256": config_sha256}))
+                stream.flush()
+                os.fsync(stream.fileno())
+        except FileExistsError as exc:
+            raise HBQError(f"Native {name} was already started; preserve it without resend") from exc
+
     try:
         if provider == "openai":
             content, provider_record = _call_openai_structured(
@@ -399,6 +464,9 @@ def _run_structured_pass(
                 executable=codex_bin, model=model, reasoning=reasoning, prompt=prompt,
                 output_dir=pass_dir, response_schema=schema_path, batch_number=1,
                 timeout=timeout, attempt_number=attempt_number,
+                **({"codex_receipt_policy": codex_receipts_v8.POLICY,
+                    "codex_instruction_binding": codex_receipt_binding["global_instructions"],
+                    "before_provider_attempt": mark_native_start} if codex_receipt_binding is not None else {}),
             )
         elif provider == "grok":
             content, provider_record = _call_grok(
@@ -929,6 +997,9 @@ def _run_binary_scope(
     response_json_policy: str = RESPONSE_JSON_LEGACY_POLICY,
     selector_policy: str | None = None,
     longform_route_plan_path: Path | None = None,
+    codex_receipt_policy: str | None = None,
+    codex_model_catalog_path: str | Path | None = None,
+    codex_receipt_binding: Mapping[str, Any] | None = None,
 ) -> dict[str, Any]:
     subresume = resume and (output_dir / "run.json").is_file()
     scope_proof = None
@@ -954,6 +1025,26 @@ def _run_binary_scope(
             bundles_path=bundles_path,
             context_paths=tuple(context_paths),
         )
+    def check_native_binary(attempt: Mapping[str, Any]) -> None:
+        _check_native_longform_binding(codex_receipt_binding, codex_model_catalog_path)
+        try:
+            manifest = load_data(output_dir / "run.json")
+            configuration = manifest["configuration"]
+            receipt = configuration["codex_receipt"]
+            if (manifest["config_sha256"] != _sha256_bytes(_json_bytes(configuration))
+                    or manifest["config_sha256"] != attempt["run"]["config_sha256"]
+                    or Path(attempt["output_dir"]).resolve() != output_dir.resolve()):
+                raise ValueError("binary configuration binding differs")
+            for key in ("policy", "reader_sha256", "v5_binding", "v6_binding", "launch_policy",
+                        "codex_home_sha256", "global_instructions"):
+                if _json_bytes(receipt[key]) != _json_bytes(codex_receipt_binding[key]):
+                    raise ValueError("binary receipt condition differs: " + key)
+            if (receipt["policy_sha256"] != codex_receipt_binding["runner_sha256"]
+                    or receipt["model_catalog"]["sha256"] != codex_receipt_binding["model_catalog_sha256"]):
+                raise ValueError("binary source or catalog binding differs")
+        except (OSError, KeyError, TypeError, ValueError) as exc:
+            raise HBQError(f"Cannot bind binary scope to long-form native condition: {exc}") from exc
+
     summary = run_judge(
         artifact_path=artifact_path,
         artifact_id=artifact_id,
@@ -985,6 +1076,10 @@ def _run_binary_scope(
         attempt_lifecycle_policy=attempt_lifecycle_policy,
         response_json_policy=response_json_policy,
         selector_policy=selector_policy,
+        **({"codex_receipt_policy": codex_receipt_policy,
+            "codex_model_catalog_path": codex_model_catalog_path,
+            "response_schema_mode": "batch_question_ids_v1",
+            "before_provider_attempt": check_native_binary} if codex_receipt_policy is not None else {}),
     )
     if summary.get("score") is None or not (output_dir / "score.json").is_file():
         raise HBQError(f"Long-form {label} pass did not produce a complete score report")
@@ -1046,6 +1141,8 @@ def run_longform_judge(
     attempt_lifecycle_policy: str | None = None,
     selector_policy: str | None = None,
     segmentation_version: int | None = None,
+    codex_receipt_policy: str | None = None,
+    codex_model_catalog_path: str | Path | None = None,
 ) -> dict[str, Any]:
     """Run and persist route, map, global/local judging, synthesis, and rendering.
 
@@ -1058,6 +1155,17 @@ def run_longform_judge(
 
     if provider not in {"openai", "codex", "grok", "nous"}:
         raise HBQError("provider must be 'openai', 'codex', 'grok', or 'nous'")
+    codex_receipt_binding = None
+    codex_catalog_raw = None
+    if codex_receipt_policy is not None:
+        if (codex_receipt_policy != codex_receipts_v8.POLICY or provider != "codex"
+                or model != "gpt-6.1-sol" or structured_reasoning != "high" or judge_reasoning != "high"
+                or batch_attempts != 1 or attempt_lifecycle_policy != ATTEMPT_LIFECYCLE_POLICY
+                or codex_model_catalog_path is None or not os.environ.get("CODEX_HOME")):
+            raise HBQError("Long-form native receipt requires Codex Sol/high, one attempt, terminal sidecars, CODEX_HOME and the qualified catalog")
+        codex_receipt_binding, codex_catalog_raw = _native_longform_binding(codex_model_catalog_path)
+    elif codex_model_catalog_path is not None:
+        raise HBQError("A tools-off catalog requires the long-form native receipt policy")
     if not model.strip():
         raise HBQError("model cannot be empty")
     if not isinstance(route_only, bool):
@@ -1333,6 +1441,7 @@ def run_longform_judge(
         "exact_selected_bundle_geometry": exact_selected_bundle_geometry,
         "exact_selected_bundle_geometry_unavailable_reason": exact_geometry_unavailable_reason,
         "attempt_lifecycle_policy": attempt_lifecycle_policy,
+        **({"codex_receipt_binding": deepcopy(codex_receipt_binding)} if codex_receipt_binding is not None else {}),
         "maximum_physical_http_attempts": (
             maximum_provider_calls * NOUS_TRANSPORT_POLICY["max_physical_attempts_per_logical_request"]
             if provider == "nous" else None
@@ -1445,6 +1554,8 @@ def run_longform_judge(
         configuration["response_json_policy"] = response_json_policy
     if attempt_lifecycle_policy is not None:
         configuration["attempt_lifecycle_policy"] = attempt_lifecycle_policy
+    if codex_receipt_binding is not None:
+        configuration["codex_receipt_binding"] = deepcopy(codex_receipt_binding)
     if provider == "grok":
         configuration["grok_bin"] = grok_bin
     if provider in {"grok", "nous"}:
@@ -1566,6 +1677,9 @@ def run_longform_judge(
         resume=resume,
         openai_structured_outputs=openai_structured_outputs,
         response_json_policy=response_json_policy,
+        codex_receipt_binding=codex_receipt_binding,
+        codex_catalog_raw=codex_catalog_raw,
+        codex_catalog_path=codex_model_catalog_path,
     )
     if bundle_id is not None:
         frozen_bundle = resolve_bundle(available_bundles, bundle_id)
@@ -1701,6 +1815,9 @@ def run_longform_judge(
         resume=resume,
         openai_structured_outputs=openai_structured_outputs,
         response_json_policy=response_json_policy,
+        codex_receipt_binding=codex_receipt_binding,
+        codex_catalog_raw=codex_catalog_raw,
+        codex_catalog_path=codex_model_catalog_path,
     )
     try:
         work_map = validate_long_form_map(map_raw, segmentation=segmentation)
@@ -1794,6 +1911,9 @@ def run_longform_judge(
             attempt_lifecycle_policy=attempt_lifecycle_policy,
             response_json_policy=response_json_policy,
             selector_policy=selector_policy,
+            codex_receipt_policy=codex_receipt_policy,
+            codex_model_catalog_path=codex_model_catalog_path,
+            codex_receipt_binding=codex_receipt_binding,
         )
 
     def evaluate_local(unit_id: str) -> dict[str, Any]:
@@ -1853,6 +1973,9 @@ def run_longform_judge(
             attempt_lifecycle_policy=attempt_lifecycle_policy,
             response_json_policy=response_json_policy,
             selector_policy=selector_policy,
+            codex_receipt_policy=codex_receipt_policy,
+            codex_model_catalog_path=codex_model_catalog_path,
+            codex_receipt_binding=codex_receipt_binding,
         )
 
     if binary_workers == 1:
@@ -1926,6 +2049,9 @@ def run_longform_judge(
         openai_structured_outputs=openai_structured_outputs,
         input_json_layout="compact",
         response_json_policy=response_json_policy,
+        codex_receipt_binding=codex_receipt_binding,
+        codex_catalog_raw=codex_catalog_raw,
+        codex_catalog_path=codex_model_catalog_path,
     )
     try:
         _validate_synthesis_references(
