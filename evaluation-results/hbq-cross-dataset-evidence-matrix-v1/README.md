@@ -28,6 +28,16 @@ TTCW's [source report](../hbq-human-alignment-ttcw-expert-v1/README.md) document
 
 These studies investigate possible mechanisms. Their counts overlap or differ in unit from the human-reference panels above and must not be added to them.
 
+## Frozen ladder development checks
+
+| Existing cohort | Completed scope | Candidate comparison | Interpretation |
+| --- | --- | --- | --- |
+| [PsychDepth reader subset](../hbq-psychdepth-ladder-reader-development-v1/README.md) | 51 of 61 planned stories; 110 within-premise pairs and 550 of 790 planned pair-reader slots | The candidate projection changed no saved verdicts or scores; candidate and baseline share equal-premise credit **0.5457**. | This overlaps the 53-story primary comparison above; it is not another set of human judgments or an original candidate-runtime execution. |
+| [Poetry reader subset](../hbq-poetry-ladder-development-v1/README.md) | 11 of 12 planned poems; 1,045 question positions | The candidate projection changed no saved verdicts or scores. | This is the same previously exposed poetry cohort, with one excluded case; it is not evidence that the candidate never changes other inputs. |
+| [Fiction_Eval scale subset](../hbq-fiction-eval-scale-development-v1/README.md) | Three of 12 planned stories | The candidate projection changed no scores; the direct 1–5 comparator gave all three the same overall score. | Human ratings were not opened for this summary, and nine cases are absent; neither accuracy nor human alignment follows. |
+
+The projections reuse existing verdicts on a pinned current-runtime bridge. They are not additional model judgments, independent confirmation, or grounds to promote a candidate. The cohorts overlap their linked development reports and must not be added as independent samples.
+
 ## Calibration and remaining coverage
 
 | Dataset / arm | Held-out unit and scope | Finding | Limit |
