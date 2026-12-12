@@ -1,0 +1,21 @@
+{
+  "abstained": 125,
+  "cases": 51,
+  "constant_criteria": 33,
+  "correct": 7126,
+  "correct_fraction_all_positions": 0.7849746640229125,
+  "correct_fraction_predicted_positions": 0.7959343236903831,
+  "criteria": 178,
+  "global_yes_matches": 4466,
+  "incorrect": 1827,
+  "limitations": [
+    "Predicts saved model labels, not human truth or a new model run.",
+    "Cases share premises and prior exposure; the result is selected and descriptive.",
+    "Criterion-specific mode uses other cases, so it is not a new judge or a deployable quality score.",
+    "All four states remain distinct; mode ties cause abstention."
+  ],
+  "policy": "psychdepth_leave_one_case_out_modal_recorded_state_v1",
+  "positions": 9078,
+  "predicted": 8953,
+  "source_sha256": "35d3a2226f1ccf99d5602f6f7ae2d62f369b8d8db92416a6155d349af7b4c83e"
+}
