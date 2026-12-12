@@ -1,0 +1,15 @@
+{
+  "added_paths": 345,
+  "limitations": [
+    "Path-level Git-tree comparison only; renames count as removal and addition.",
+    "Artifact paths and shared blobs are not independent observations or proof of provider contact.",
+    "Untracked, private, external and later files and request/leaf dispositions are not included."
+  ],
+  "new_manifest_sha256": "0fca5455754df9a52bb3d64222cf8e7f1cec5067f8c34f53a9de5edbc39ac333",
+  "new_result_directories": 78,
+  "old_manifest_sha256": "24127b327346cd8e8cf97f5a65fe383aa63f6c3c945ca46b007063e44e0608bf",
+  "policy": "public_git_tree_census_delta_v1",
+  "removed_paths": 0,
+  "same_path_changed_blob": 5,
+  "same_path_same_blob": 2327
+}

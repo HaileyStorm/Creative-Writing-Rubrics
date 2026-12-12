@@ -1,0 +1,30 @@
+{
+  "file_suffix_counts": {
+    "(none)": 1,
+    ".base64": 1,
+    ".csv": 1,
+    ".json": 975,
+    ".jsonl": 21,
+    ".md": 601,
+    ".patch": 1,
+    ".png": 7,
+    ".ps1": 1,
+    ".py": 1056,
+    ".sha256": 1,
+    ".svg": 8,
+    ".txt": 3
+  },
+  "limitations": [
+    "Git tree inventory only; no verdict, request, leaf or provider status inferred.",
+    "Untracked, ignored, private, deleted, external and later files are excluded.",
+    "Shared Git blob identity is not evidence of independent judgments."
+  ],
+  "manifest_sha256": "0fca5455754df9a52bb3d64222cf8e7f1cec5067f8c34f53a9de5edbc39ac333",
+  "path_count": 2677,
+  "result_directory_count": 533,
+  "schema": "tracked-public-evaluation-artifact-census-v2",
+  "scope": "tracked files under evaluation-results at source commit",
+  "source_commit": "36ef76f7d5b2e5af9559009208bf2e618baedd30",
+  "total_file_bytes_counting_each_path": 39935757,
+  "unique_git_blob_count": 2631
+}
