@@ -1,0 +1,54 @@
+{
+  "arms": {
+    "hbq_batched_24": {
+      "quotation_categories": {
+        "exact": 758,
+        "nfkc_punctuation": 13,
+        "unmatched": 192,
+        "whitespace_only": 220
+      },
+      "verdict_input_sha256": {
+        "run-01-verdicts.jsonl": "12d90a4f67d4f657c9686d027e7e63ac7c4f3da14995cf80e2582170922313ff",
+        "run-02-verdicts.jsonl": "b7741331eabef213109a1c4e7d35141a49a632612f0c49f9ea9e50cc3435df61",
+        "run-03-verdicts.jsonl": "b3e6d4a6c431a45483d83aa9722519b74e663c16fcc11ff9a9e2101ce58d7da1",
+        "run-04-verdicts.jsonl": "3d5693380014b6a96cc6940dc325cbc12e7f9e8679caab1bcbebe9cce75c8538",
+        "run-05-verdicts.jsonl": "dfce42f961a4fdcfa8eb89522542468d8084f4b93dad849813a86911de1f3883"
+      },
+      "yes_no_verdict_categories": {
+        "exact": 538,
+        "nfkc_punctuation": 12,
+        "unmatched": 76,
+        "whitespace_only": 159
+      }
+    },
+    "hbq_single_batch": {
+      "quotation_categories": {
+        "exact": 794,
+        "nfkc_punctuation": 7,
+        "unmatched": 219,
+        "whitespace_only": 98
+      },
+      "verdict_input_sha256": {
+        "run-01-verdicts.jsonl": "1ce9442b6c30943f0c3ae95e6254a23352c215c016d45cd68e854a29156c7603",
+        "run-02-verdicts.jsonl": "92eb7da8a2be18f0216a7b30184798c42de6627a86a8f6eee814c417a4fdfa10",
+        "run-03-verdicts.jsonl": "5fc4686bef9add0b28f39cbf673b098363b572dee4d89c8903657f5428e2eb2f",
+        "run-04-verdicts.jsonl": "34b9c2187d944b995967e881c5860080fe22508af78cb3b4a83c3f809ce80685",
+        "run-05-verdicts.jsonl": "dc3fb5f7e77a43336bef82fb30ac5e8c0216a5c2d50feb94c93f3aa50804863f"
+      },
+      "yes_no_verdict_categories": {
+        "exact": 583,
+        "nfkc_punctuation": 7,
+        "unmatched": 106,
+        "whitespace_only": 83
+      }
+    }
+  },
+  "limitations": [
+    "Whitespace collapsing can merge line and paragraph boundaries.",
+    "NFKC and punctuation folding can alter distinctions; a normalized match is not verbatim.",
+    "Neither a match nor a nonmatch establishes factual support or verdict correctness.",
+    "Five runs per arm share one story and criteria; these are not independent examples."
+  ],
+  "source_sha256": "ed6fb2e19f07174f56eb02e0a5d4c4419eecba324752881439b9b2992f082729",
+  "unicode_version": "15.0.0"
+}
