@@ -24,3 +24,10 @@ The rating streams and stories recur in these comparisons; their identities and 
 ## Full source-field audit
 
 `source-length-corpus-audit-v1.json` reports that the source `WordCount` field equals the length of the decoded text in all 411 rows and equals a whitespace word count in none. `python source-length-corpus-audit-v1.py <private-storyboard-directory>` reproduces this aggregate from the pinned source; it decodes only the `text` and `WordCount` fields, including the pilot texts, and does not load human ratings or output individual text or identifiers. The selected pilot reference ratings remain unopened. These input-field facts do not imply the paper used this field in its separate benchmark.
+
+
+## Sensitivity by source-length gap
+
+The source length field's overall association varies across this same exposed sample. Split the 953 pairs with different rating means by the absolute difference in the source field divided by the larger value. For pairs at most 10% apart, source length agrees with the rating direction on **44/90** and DSI on **55/90**. For gaps over 10% through 25%, the counts are **95/144** and **83/144**; for gaps over 25%, **647/719** and **438/719**. The source field is named WordCount but the prior audit found it equals decoded character count, not whitespace words. Reference ties are excluded from both methods within each bin.
+
+These thresholds were chosen after seeing the overall results, and the pairs share stories and raters. Stratifying by observed length is not a causal adjustment; these findings neither estimate population performance nor compare CWR on these stories. The sensitivity addresses the concern that the strong overall length result may be concentrated among stories of very different lengths. The aggregate in length-gap-sensitivity-v2.json and the command python length-gap-recount.py <private-storyboard-directory> reproduce this post-hoc analysis from the same exposed rows and pinned source; no selected pilot ratings are used.

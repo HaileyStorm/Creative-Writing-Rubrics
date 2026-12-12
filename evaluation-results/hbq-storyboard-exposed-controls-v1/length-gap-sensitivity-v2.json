@@ -1,0 +1,45 @@
+{
+  "baseline_aggregate_sha256": "446910a23bafd1d1ae065c4b8fd5257968f1cc75eab2b537cfefc90f8a40ee95",
+  "bins": {
+    "over_10_to_25_percent": {
+      "all_pairs": 174,
+      "dsi_pair_credit": 0.5763888888888888,
+      "dsi_prediction_ties": 0,
+      "reference_ties": 30,
+      "source_length_minus_dsi_pair_credit": 0.08333333333333333,
+      "source_length_pair_credit": 0.6597222222222222,
+      "source_length_prediction_ties": 0,
+      "strict_reference_pairs": 144
+    },
+    "over_25_percent": {
+      "all_pairs": 764,
+      "dsi_pair_credit": 0.6091794158553546,
+      "dsi_prediction_ties": 0,
+      "reference_ties": 45,
+      "source_length_minus_dsi_pair_credit": 0.2906815020862309,
+      "source_length_pair_credit": 0.8998609179415855,
+      "source_length_prediction_ties": 0,
+      "strict_reference_pairs": 719
+    },
+    "up_to_10_percent": {
+      "all_pairs": 97,
+      "dsi_pair_credit": 0.6111111111111112,
+      "dsi_prediction_ties": 0,
+      "reference_ties": 7,
+      "source_length_minus_dsi_pair_credit": -0.12222222222222222,
+      "source_length_pair_credit": 0.4888888888888889,
+      "source_length_prediction_ties": 0,
+      "strict_reference_pairs": 90
+    }
+  },
+  "limitations": [
+    "Post-hoc boundaries on one previously exposed picture group; selected pilot cases excluded.",
+    "Each pair shares stories and rater fields with other pairs; no independence or confidence interval is implied.",
+    "The source WordCount field was found to equal decoded character length; source DSI is not independently reconstructed and uses related data.",
+    "A source-length gap conditions the sample and is not a causal adjustment or a CWR comparison.",
+    "Reference is the mean of three recorded creativity fields, not general literary quality."
+  ],
+  "policy": "storyboard_exposed_length_gap_sensitivity_v2",
+  "relative_gap_definition": "absolute difference of the source WordCount fields divided by the larger source field; the field was independently found to equal decoded character count on all 411 source rows",
+  "stories": 46
+}
