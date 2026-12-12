@@ -186,6 +186,7 @@ def _job_kwargs(
         "local_bundle_id": defaults.get("local_bundle_id"),
         "route_sample_char_limit": defaults.get("route_sample_char_limit", 12000),
         "local_sample_limit": defaults.get("local_sample_limit"),
+        "segmentation_version": job.get("segmentation_version", defaults.get("segmentation_version")),
         "sampling_plan_override": deepcopy(sampling_plan_override),
         "binary_workers": defaults.get("binary_workers", 1),
         "batch_size": defaults.get("batch_size", 12),
@@ -410,6 +411,12 @@ def run_longform_batch(
             },
         }
     }
+    if "segmentation_version" in defaults or any("segmentation_version" in job for job in jobs):
+        batch_configuration["segmentation_version"] = {
+            "defaults": defaults.get("segmentation_version"),
+            "jobs": {str(job["job_id"]): job.get("segmentation_version", defaults.get("segmentation_version"))
+                     for job in jobs},
+        }
     if any(batch_configuration["upgrade_legacy_normalization"]["jobs"].values()) and not resume:
         raise HBQError("upgrade_legacy_normalization requires --resume for a batch")
     if isinstance(prior_state, dict) and (
@@ -418,12 +425,19 @@ def run_longform_batch(
         or prior_state.get("routing_policy") != manifest["routing_policy"]
     ):
         raise HBQError("Existing batch.json does not belong to this batch manifest")
+    if (isinstance(prior_state, dict) and prior_state.get("format_version") == 1
+            and "segmentation_version" in batch_configuration):
+        raise HBQError("Cannot add a segmentation policy to a legacy batch")
     if (
         isinstance(prior_state, dict)
         and prior_state.get("format_version") == 2
         and prior_state.get("configuration") != batch_configuration
     ):
-        raise HBQError("Cannot resume: upgrade_legacy_normalization policy changed")
+        prior_config = prior_state.get("configuration")
+        if (not isinstance(prior_config, Mapping)
+                or prior_config.get("upgrade_legacy_normalization") != batch_configuration["upgrade_legacy_normalization"]):
+            raise HBQError("Cannot resume: upgrade_legacy_normalization policy changed")
+        raise HBQError("Cannot resume: segmentation policy changed")
     if prior_state is not None and not (resume or accept_reviewed):
         raise HBQError(f"Batch output already exists at {output_root}; pass --resume")
     state: dict[str, Any] = {

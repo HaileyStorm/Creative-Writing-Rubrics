@@ -21,6 +21,7 @@
         "artifact_kind": {"type": "string", "minLength": 1},
         "declared_scope": {"type": "string", "minLength": 1},
         "completion_status": {"enum": ["complete", "work_in_progress", "excerpt", "unknown"]},
+        "segmentation_version": {"type": "integer", "enum": [6, 7]},
         "base_url": {"type": "string", "minLength": 1},
         "api_key_env": {"type": "string", "pattern": "^[A-Za-z_][A-Za-z0-9_]*$"},
         "batch_size": {"type": "integer", "minimum": 1},
@@ -66,6 +67,7 @@
           "artifact_kind": {"type": "string", "minLength": 1},
           "declared_scope": {"type": "string", "minLength": 1},
           "completion_status": {"enum": ["complete", "work_in_progress", "excerpt", "unknown"]},
+          "segmentation_version": {"type": "integer", "enum": [6, 7]},
           "upgrade_legacy_normalization": {"type": "boolean"},
           "approved_bundle_id": {"type": "string", "minLength": 1},
           "approved_module_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
