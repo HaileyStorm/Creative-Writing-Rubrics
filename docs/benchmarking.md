@@ -89,6 +89,21 @@ The `cwr score` command emits v2 by default. Use `--report-version 1` only to in
 
 For example, `synthetic_A` in the [scorer influence aggregate](../evaluation-results/hbq-scorer-verdict-influence-v1/aggregate.json) has a historical upper bound of 39.6799 when `core.holistic_artistic_success.threshold_1_functional` is unassessed. Resolving that one threshold as `YES` yields 41.6799. This is a mechanical counterexample, not an estimate of how often the issue occurs in practice.
 
+For a benchmark comparing point-score directions, declare the eligibility
+rule before inspecting the reference outcomes. A score report can contain a
+numeric `final_score.observed` even when its status is `PROVISIONAL`,
+`INELIGIBLE`, or `UNRESOLVED`. A comparison that requires scored outcomes
+should count a pair as unavailable unless both reports are `SCORED`, both
+hard gates are `VALID`, and both observed scores are present. Report the
+excluded pairs and the planned denominator; do not turn them into ties or
+zero scores. A separately labeled numeric-point sensitivity may include
+provisional values while retaining their statuses and coverage.
+
+Eligibility alone does not establish that two scores are comparable:
+preserve their task, source, scoring and context differences. The existing
+`interval_comparison` additionally checks report-visible compatibility and
+requires separated bounds; it is not an authentication or quality guarantee.
+
 ### Inspect finite scorer completions
 
 For a strictly admitted verdict bank with a manageable number of unassessed or
