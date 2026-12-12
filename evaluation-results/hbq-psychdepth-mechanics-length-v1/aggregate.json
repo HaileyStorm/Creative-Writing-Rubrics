@@ -1,0 +1,19 @@
+{
+  "cases": 51,
+  "limitations": [
+    "Post-hoc reversed-pair subgroup, selected by the same observed scoring change.",
+    "Pair-reader slots share stories, premises and readers and are not independent trials.",
+    "Length agreement is a descriptive direction, not an explanation, causal effect or quality measure.",
+    "The alternative was selected on these same development data; no prospective improvement follows."
+  ],
+  "mechanics_omission_reversed_pairs": 12,
+  "policy": "psychdepth_mechanics_length_direction_v1",
+  "premises": 10,
+  "reversal_away_from_length": 3,
+  "reversal_length_tied": 0,
+  "reversal_toward_length": 9,
+  "reversed_pair_omitted_pooled_credit": 0.6833333333333333,
+  "reversed_pair_original_pooled_credit": 0.31666666666666665,
+  "reversed_pair_reader_slots": 60,
+  "within_premise_pairs": 110
+}
