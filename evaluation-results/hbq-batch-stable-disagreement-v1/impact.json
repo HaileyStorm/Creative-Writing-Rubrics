@@ -1,0 +1,270 @@
+{
+  "inputs_sha256": {
+    "bundles/all_bundles.json": "1da0de8039bb25e658519f44142010e21124ff595210c8873e78b1002ee55dbf",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_batched_24/run-01-score.json": "2206f169e07a0e727e34325b26d15c4652c5b00084482c88daa3363d95d43c22",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_batched_24/run-01-verdicts.jsonl": "12d90a4f67d4f657c9686d027e7e63ac7c4f3da14995cf80e2582170922313ff",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_batched_24/run-02-score.json": "4d38bae0fc241846b5e8d25b3f35bfd699d12f41ea80ba709d8add6a3b0093f7",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_batched_24/run-02-verdicts.jsonl": "b7741331eabef213109a1c4e7d35141a49a632612f0c49f9ea9e50cc3435df61",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_batched_24/run-03-score.json": "5d3e272c74e46edf553c5835ff60d9242ac2bdeb28e18831823d8a1ac9e26896",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_batched_24/run-03-verdicts.jsonl": "b3e6d4a6c431a45483d83aa9722519b74e663c16fcc11ff9a9e2101ce58d7da1",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_batched_24/run-04-score.json": "c7034e738784b2e393783cd781207f566cffea7ea0d6b05ad7419c272d52a578",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_batched_24/run-04-verdicts.jsonl": "3d5693380014b6a96cc6940dc325cbc12e7f9e8679caab1bcbebe9cce75c8538",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_batched_24/run-05-score.json": "c2e89625e8055c861e9bcb4b14b20194e09a441c8e4a4900d0bee77e24ea88fa",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_batched_24/run-05-verdicts.jsonl": "dfce42f961a4fdcfa8eb89522542468d8084f4b93dad849813a86911de1f3883",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_single_batch/run-01-score.json": "5c51a74477c7bc30ed1b28d7b9f70e9ab909154a72af08fccaf257c7dab1e442",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_single_batch/run-01-verdicts.jsonl": "1ce9442b6c30943f0c3ae95e6254a23352c215c016d45cd68e854a29156c7603",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_single_batch/run-02-score.json": "c2396e88fdd8e1ad19188c5c301f2c7a57ffad2ad8b93e79469075f7738dbda1",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_single_batch/run-02-verdicts.jsonl": "92eb7da8a2be18f0216a7b30184798c42de6627a86a8f6eee814c417a4fdfa10",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_single_batch/run-03-score.json": "cfe268eaff206b8c922cbdae9fe835e40a3aff8d63f904adb701e615173175bf",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_single_batch/run-03-verdicts.jsonl": "5fc4686bef9add0b28f39cbf673b098363b572dee4d89c8903657f5428e2eb2f",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_single_batch/run-04-score.json": "a25377d5f92981f8e0864ff6cce26ed7529a9a0f258a0c753205a038621eabca",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_single_batch/run-04-verdicts.jsonl": "34b9c2187d944b995967e881c5860080fe22508af78cb3b4a83c3f809ce80685",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_single_batch/run-05-score.json": "0397d3696a95269e3b2201402b335d7d7124208d94e7591311ef9ea3c4a5b643",
+    "evaluation-results/the-part-that-arrives-first-repeatability/results/hbq_single_batch/run-05-verdicts.jsonl": "dc3fb5f7e77a43336bef82fb30ac5e8c0216a5c2d50feb94c93f3aa50804863f",
+    "registry/all_modules.json": "81d28c0a84d208fbb67b6af798df22f2eae02d4617b4c95723d8002d39481850",
+    "src/hbqrs/core.py": "d14da356d22777fff6e55efd21281202cecdb40f9e842f7a5f6f0b32c285d4ef"
+  },
+  "question_id": "core.voice_and_stylistic_identity.project_fidelity",
+  "runs": [
+    {
+      "arm": "hbq_batched_24",
+      "hypothetical": {
+        "coverage": 0.9683,
+        "final_score": {
+          "lower": 88.6688,
+          "observed": 91.5452,
+          "upper": 91.8383
+        },
+        "status": "SCORED"
+      },
+      "hypothetical_state": "CANNOT_ASSESS",
+      "original_state": "NOT_APPLICABLE",
+      "run": 1,
+      "saved": {
+        "coverage": 0.9779,
+        "final_score": {
+          "lower": 89.624,
+          "observed": 91.5452,
+          "upper": 91.8383
+        },
+        "status": "SCORED"
+      }
+    },
+    {
+      "arm": "hbq_batched_24",
+      "hypothetical": {
+        "coverage": 0.9586,
+        "final_score": {
+          "lower": 86.4854,
+          "observed": 89.9921,
+          "upper": 90.6219
+        },
+        "status": "SCORED"
+      },
+      "hypothetical_state": "CANNOT_ASSESS",
+      "original_state": "NOT_APPLICABLE",
+      "run": 2,
+      "saved": {
+        "coverage": 0.9682,
+        "final_score": {
+          "lower": 87.4406,
+          "observed": 89.9921,
+          "upper": 90.6219
+        },
+        "status": "SCORED"
+      }
+    },
+    {
+      "arm": "hbq_batched_24",
+      "hypothetical": {
+        "coverage": 0.9709,
+        "final_score": {
+          "lower": 88.3736,
+          "observed": 91.122,
+          "upper": 91.2794
+        },
+        "status": "SCORED"
+      },
+      "hypothetical_state": "CANNOT_ASSESS",
+      "original_state": "NOT_APPLICABLE",
+      "run": 3,
+      "saved": {
+        "coverage": 0.9805,
+        "final_score": {
+          "lower": 89.3288,
+          "observed": 91.122,
+          "upper": 91.2794
+        },
+        "status": "SCORED"
+      }
+    },
+    {
+      "arm": "hbq_batched_24",
+      "hypothetical": {
+        "coverage": 0.9586,
+        "final_score": {
+          "lower": 82.7226,
+          "observed": 86.3553,
+          "upper": 86.8592
+        },
+        "status": "SCORED"
+      },
+      "hypothetical_state": "CANNOT_ASSESS",
+      "original_state": "NOT_APPLICABLE",
+      "run": 4,
+      "saved": {
+        "coverage": 0.9682,
+        "final_score": {
+          "lower": 83.6779,
+          "observed": 86.3553,
+          "upper": 86.8592
+        },
+        "status": "SCORED"
+      }
+    },
+    {
+      "arm": "hbq_batched_24",
+      "hypothetical": {
+        "coverage": 0.9586,
+        "final_score": {
+          "lower": 85.4735,
+          "observed": 88.9802,
+          "upper": 89.61
+        },
+        "status": "SCORED"
+      },
+      "hypothetical_state": "CANNOT_ASSESS",
+      "original_state": "NOT_APPLICABLE",
+      "run": 5,
+      "saved": {
+        "coverage": 0.9682,
+        "final_score": {
+          "lower": 86.4287,
+          "observed": 88.9802,
+          "upper": 89.61
+        },
+        "status": "SCORED"
+      }
+    },
+    {
+      "arm": "hbq_single_batch",
+      "hypothetical": {
+        "coverage": 0.9831,
+        "final_score": {
+          "lower": 86.588,
+          "observed": 88.1063,
+          "upper": 88.2748
+        },
+        "status": "SCORED"
+      },
+      "hypothetical_state": "NOT_APPLICABLE",
+      "original_state": "CANNOT_ASSESS",
+      "run": 1,
+      "saved": {
+        "coverage": 0.9736,
+        "final_score": {
+          "lower": 85.6328,
+          "observed": 88.1063,
+          "upper": 88.2748
+        },
+        "status": "SCORED"
+      }
+    },
+    {
+      "arm": "hbq_single_batch",
+      "hypothetical": {
+        "coverage": 0.9831,
+        "final_score": {
+          "lower": 86.588,
+          "observed": 88.1063,
+          "upper": 88.2748
+        },
+        "status": "SCORED"
+      },
+      "hypothetical_state": "NOT_APPLICABLE",
+      "original_state": "CANNOT_ASSESS",
+      "run": 2,
+      "saved": {
+        "coverage": 0.9736,
+        "final_score": {
+          "lower": 85.6328,
+          "observed": 88.1063,
+          "upper": 88.2748
+        },
+        "status": "SCORED"
+      }
+    },
+    {
+      "arm": "hbq_single_batch",
+      "hypothetical": {
+        "coverage": 0.9682,
+        "final_score": {
+          "lower": 86.9933,
+          "observed": 89.9069,
+          "upper": 90.1746
+        },
+        "status": "SCORED"
+      },
+      "hypothetical_state": "NOT_APPLICABLE",
+      "original_state": "CANNOT_ASSESS",
+      "run": 3,
+      "saved": {
+        "coverage": 0.9586,
+        "final_score": {
+          "lower": 86.038,
+          "observed": 89.9069,
+          "upper": 90.1746
+        },
+        "status": "SCORED"
+      }
+    },
+    {
+      "arm": "hbq_single_batch",
+      "hypothetical": {
+        "coverage": 0.9682,
+        "final_score": {
+          "lower": 84.9225,
+          "observed": 87.474,
+          "upper": 88.1038
+        },
+        "status": "SCORED"
+      },
+      "hypothetical_state": "NOT_APPLICABLE",
+      "original_state": "CANNOT_ASSESS",
+      "run": 4,
+      "saved": {
+        "coverage": 0.9586,
+        "final_score": {
+          "lower": 83.9673,
+          "observed": 87.474,
+          "upper": 88.1038
+        },
+        "status": "SCORED"
+      }
+    },
+    {
+      "arm": "hbq_single_batch",
+      "hypothetical": {
+        "coverage": 0.9682,
+        "final_score": {
+          "lower": 82.7278,
+          "observed": 85.2793,
+          "upper": 85.9091
+        },
+        "status": "SCORED"
+      },
+      "hypothetical_state": "NOT_APPLICABLE",
+      "original_state": "CANNOT_ASSESS",
+      "run": 5,
+      "saved": {
+        "coverage": 0.9586,
+        "final_score": {
+          "lower": 81.8332,
+          "observed": 85.2793,
+          "upper": 85.9697
+        },
+        "status": "SCORED"
+      }
+    }
+  ]
+}
