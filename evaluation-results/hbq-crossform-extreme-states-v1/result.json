@@ -1,0 +1,148 @@
+{
+  "constant_state_categories": [
+    {
+      "criteria": 8,
+      "fiction": "mixed",
+      "poetry": "CANNOT_ASSESS"
+    },
+    {
+      "criteria": 1,
+      "fiction": "NOT_APPLICABLE",
+      "poetry": "NOT_APPLICABLE"
+    },
+    {
+      "criteria": 4,
+      "fiction": "mixed",
+      "poetry": "NOT_APPLICABLE"
+    },
+    {
+      "criteria": 7,
+      "fiction": "NO",
+      "poetry": "YES"
+    },
+    {
+      "criteria": 1,
+      "fiction": "YES",
+      "poetry": "YES"
+    },
+    {
+      "criteria": 28,
+      "fiction": "mixed",
+      "poetry": "YES"
+    },
+    {
+      "criteria": 4,
+      "fiction": "NO",
+      "poetry": "mixed"
+    },
+    {
+      "criteria": 1,
+      "fiction": "YES",
+      "poetry": "mixed"
+    },
+    {
+      "criteria": 7,
+      "fiction": "mixed",
+      "poetry": "mixed"
+    }
+  ],
+  "criteria": [
+    {
+      "fiction_no": 51,
+      "poetry_yes": 11,
+      "question_id": "core.emotional_and_intellectual_effect.intended_effect",
+      "sample_batch_overlap": 7,
+      "sample_domain_matches": false,
+      "sample_question_fields_match": true,
+      "sample_role_matches": true
+    },
+    {
+      "fiction_no": 51,
+      "poetry_yes": 11,
+      "question_id": "core.emotional_and_intellectual_effect.restraint",
+      "sample_batch_overlap": 7,
+      "sample_domain_matches": false,
+      "sample_question_fields_match": true,
+      "sample_role_matches": true
+    },
+    {
+      "fiction_no": 51,
+      "poetry_yes": 11,
+      "question_id": "core.freshness_and_non_genericness.no_default_metaphors",
+      "sample_batch_overlap": 5,
+      "sample_domain_matches": true,
+      "sample_question_fields_match": true,
+      "sample_role_matches": true
+    },
+    {
+      "fiction_no": 51,
+      "poetry_yes": 11,
+      "question_id": "core.freshness_and_non_genericness.no_emotion_summary",
+      "sample_batch_overlap": 5,
+      "sample_domain_matches": true,
+      "sample_question_fields_match": true,
+      "sample_role_matches": true
+    },
+    {
+      "fiction_no": 51,
+      "poetry_yes": 11,
+      "question_id": "core.freshness_and_non_genericness.no_llm_phrasing",
+      "sample_batch_overlap": 2,
+      "sample_domain_matches": true,
+      "sample_question_fields_match": true,
+      "sample_role_matches": true
+    },
+    {
+      "fiction_no": 51,
+      "poetry_yes": 11,
+      "question_id": "core.holistic_artistic_success.threshold_2_effective",
+      "sample_batch_overlap": 7,
+      "sample_domain_matches": true,
+      "sample_question_fields_match": true,
+      "sample_role_matches": true
+    },
+    {
+      "fiction_no": 51,
+      "poetry_yes": 11,
+      "question_id": "core.length_and_scope_fit.density",
+      "sample_batch_overlap": 12,
+      "sample_domain_matches": true,
+      "sample_question_fields_match": true,
+      "sample_role_matches": true
+    }
+  ],
+  "input_sha256": {
+    "fiction": "35d3a2226f1ccf99d5602f6f7ae2d62f369b8d8db92416a6155d349af7b4c83e",
+    "poetry": "883bbce50d6f581be3f6c10f322645445f5aad8de998e028268337c417471688",
+    "prompt_comparison": "7845c21f30220b480ae11c751575d959ddef95a535ae2d89c97b373d685adaac",
+    "score_readback": "3346359246f0ae9edcf73f89d40840870b9b55f49f8bb1e7751aa3f4efdb3da6"
+  },
+  "limits": [
+    "Post-hoc extremes from two exposed, selected cohorts; poetry had one failed excluded case.",
+    "Saved effective score states, not human correctness labels or new independent votes.",
+    "Question IDs and one sampled prompt pair do not establish equivalent complete prompts or all-run conditions.",
+    "Cohorts, genres, sources, text, bundles, contexts, question batches and group sizes differ.",
+    "No causal claim, estimate of error rate, population generalization, provider attestation or promotion follows."
+  ],
+  "policy": "cwr_cross_form_extreme_states_public_v1",
+  "sample_context": {
+    "fiction_batch_size": 12,
+    "fiction_bundle": "prose.short_story",
+    "fiction_question_count": 178,
+    "fiction_requested_effort": "high",
+    "fiction_requested_model": "gpt-6.1-sol",
+    "poetry_batch_size": 12,
+    "poetry_bundle": "poetry.general",
+    "poetry_question_count": 95,
+    "poetry_requested_effort": "high",
+    "poetry_requested_model": "gpt-6.1-sol",
+    "same_binary_instruction_commitment": true
+  },
+  "scope": {
+    "fiction_cases": 51,
+    "poetry_cases": 11,
+    "sampled_prompt_runs_per_cohort": 1,
+    "selected_criteria": 7,
+    "shared_id_strings": 61
+  }
+}
