@@ -110,15 +110,18 @@ def load_data(path: str | Path) -> Any:
     raise HBQError(f"Unsupported file type for {source}; expected JSON, JSONL, YAML, or YML")
 
 
-def _write_stdout_utf8(text: str) -> None:
-    """Write redirected structured output as UTF-8 while respecting terminal streams."""
-    stream = sys.stdout
+def _write_stream_utf8(stream: Any, text: str) -> None:
+    """Write redirected output as UTF-8 while respecting terminal streams."""
     buffer = getattr(stream, "buffer", None)
     if buffer is not None and not stream.isatty():
         stream.flush()
         buffer.write(text.encode("utf-8"))
     else:
         stream.write(text)
+
+
+def _write_stdout_utf8(text: str) -> None:
+    _write_stream_utf8(sys.stdout, text)
 
 
 def write_data(path: str | Path | None, value: Any, *, fmt: str | None = None) -> None:

@@ -193,9 +193,8 @@ questions; add a module explicitly in a custom bundle when it is needed.
 Adding questions changes the evaluation contract and can change the score, so
 do not treat results from different bundles as automatically comparable.
 
-Structured output from `compile`, `score`, `show`, `list`, `validate`, and
-`export` is UTF-8 when redirected; an interactive terminal uses its own
-encoding. Output files are written as UTF-8.
+Structured CLI output and run disclosures are UTF-8 when redirected; an
+interactive terminal uses its own encoding. Output files are written as UTF-8.
 
 Each domain in a custom bundle must have a distinct `domain_id`. Validation and
 compilation reject duplicate IDs because older scorer versions could silently

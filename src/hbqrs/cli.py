@@ -156,7 +156,7 @@ def _cmd_render_report(args: argparse.Namespace) -> int:
 def _cmd_workflow_readiness(args: argparse.Namespace) -> int:
     from .readiness import workflow_scorer_readiness
 
-    print(json.dumps(workflow_scorer_readiness(args.output_dir, input_policy=args.input_policy), ensure_ascii=False, indent=2))
+    write_data(None, workflow_scorer_readiness(args.output_dir, input_policy=args.input_policy), fmt="json")
     return 0
 
 
@@ -212,7 +212,7 @@ def _cmd_status(args: argparse.Namespace) -> int:
         temporary.write_text(rendered, encoding="utf-8")
         temporary.replace(target)
         if not args.watch or progress["complete"]:
-            print(json.dumps({**progress, "status_html": str(target)}, ensure_ascii=False, indent=2))
+            write_data(None, {**progress, "status_html": str(target)}, fmt="json")
             return 0
         time.sleep(args.interval)
 
@@ -570,7 +570,7 @@ def _cmd_judge(args: argparse.Namespace) -> int:
         selector_policy=args.selector_policy,
         coverage_threshold_policy=args.coverage_threshold_policy,
     )
-    print(json.dumps(summary, ensure_ascii=False, indent=2))
+    write_data(None, summary, fmt="json")
     return 0
 
 
@@ -581,7 +581,7 @@ def _cmd_reconcile_attempt(args: argparse.Namespace) -> int:
         attempt_number=args.attempt,
         count_as=args.count_as,
     )
-    print(json.dumps(summary, ensure_ascii=False, indent=2))
+    write_data(None, summary, fmt="json")
     return 0
 
 
@@ -648,7 +648,7 @@ def _cmd_longform(args: argparse.Namespace) -> int:
         if not isinstance(report, dict):
             raise HBQError("Completed long-form workflow did not produce an object report")
         write_workflow_html_exports(report, Path(args.output_dir))
-    print(json.dumps(summary, ensure_ascii=False, indent=2))
+    write_data(None, summary, fmt="json")
     return 0
 
 
@@ -661,7 +661,7 @@ def _cmd_batch(args: argparse.Namespace) -> int:
         resume=args.resume,
         accept_reviewed=args.accept_reviewed,
     )
-    print(json.dumps(summary, ensure_ascii=False, indent=2))
+    write_data(None, summary, fmt="json")
     return 0
 
 

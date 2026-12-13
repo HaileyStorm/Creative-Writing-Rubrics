@@ -19,6 +19,7 @@ from jsonschema import Draft202012Validator
 from . import codex_receipts_v5, codex_receipts_v8, runner as runner_module
 from .core import (
     HBQError,
+    _write_stream_utf8,
     compile_bundle,
     compiled_questions,
     load_bundles,
@@ -1520,7 +1521,7 @@ def run_longform_judge(
         "output_dir": str(Path(output_dir).resolve()),
         "plan_only": plan_only,
     }
-    print(json.dumps({"disclosure": disclosure}, ensure_ascii=False, indent=2), file=sys.stderr)
+    _write_stream_utf8(sys.stderr, json.dumps({"disclosure": disclosure}, ensure_ascii=False, indent=2) + "\n")
     if remote and not allow_remote and not dry_run:
         raise HBQError("This workflow sends writing off-machine; review the disclosure and pass --allow-remote")
     if dry_run:

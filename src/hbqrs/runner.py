@@ -28,6 +28,7 @@ from jsonschema import Draft202012Validator
 from . import coverage_boundary
 from .core import (
     HBQError,
+    _write_stream_utf8,
     VERDICTS,
     compile_bundle,
     compiled_questions,
@@ -200,17 +201,17 @@ def _warn_control_characters(record: Mapping[str, Any]) -> None:
     text = record["text"]
     count = sum(1 for char in text if (ord(char) < 32 and char not in "\t\n\r") or 127 <= ord(char) <= 159)
     if count:
-        print(
+        _write_stream_utf8(
+            sys.stderr,
             f"Warning: {record['name']} contains {count} control character(s) other than tab/newline. "
-            "Check the source encoding and intended text; the input was not changed.",
-            file=sys.stderr,
+            "Check the source encoding and intended text; the input was not changed.\n",
         )
     replacements = text.count("\ufffd")
     if replacements:
-        print(
+        _write_stream_utf8(
+            sys.stderr,
             f"Warning: {record['name']} contains {replacements} replacement character(s). "
-            "Check the source encoding and intended text; the input was not changed.",
-            file=sys.stderr,
+            "Check the source encoding and intended text; the input was not changed.\n",
         )
 
 
@@ -4040,7 +4041,7 @@ def run_judge(
         disclosure_inputs["response_schema_mode"] = response_schema_mode
         disclosure_inputs["batch_response_schemas"] = deepcopy(batch_schema_records)
     if remote and not allow_remote and not dry_run:
-        print(json.dumps({"disclosure": disclosure_inputs}, ensure_ascii=False, indent=2), file=sys.stderr)
+        _write_stream_utf8(sys.stderr, json.dumps({"disclosure": disclosure_inputs}, ensure_ascii=False, indent=2) + "\n")
         raise HBQError("This run sends artifact text off-machine; review the disclosure and pass --allow-remote")
 
     configuration = {
@@ -4270,7 +4271,7 @@ def run_judge(
         "maximum_provider_sends": remaining_provider_sends,
         "config_sha256": active_config_sha256,
     }
-    print(json.dumps({"disclosure": disclosure}, ensure_ascii=False, indent=2), file=sys.stderr)
+    _write_stream_utf8(sys.stderr, json.dumps({"disclosure": disclosure}, ensure_ascii=False, indent=2) + "\n")
     if dry_run:
         return {"status": "DRY_RUN", "run_id": run_id, **disclosure}
 
