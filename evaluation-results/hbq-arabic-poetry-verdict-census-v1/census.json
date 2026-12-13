@@ -1,0 +1,1113 @@
+{
+  "case_state_count_ranges": {
+    "CANNOT_ASSESS": {
+      "maximum": 4,
+      "minimum": 0
+    },
+    "NO": {
+      "maximum": 55,
+      "minimum": 10
+    },
+    "NOT_APPLICABLE": {
+      "maximum": 12,
+      "minimum": 8
+    },
+    "YES": {
+      "maximum": 76,
+      "minimum": 26
+    }
+  },
+  "inputs": {
+    "analysis_sha256": "54ad8f69899620ea51621a70a2bffb873177a6c1779ad718690912b128c20d8c",
+    "compiled_sha256": "7005317e1c68dc60fdb1d786805fafb9783e75bb0966459df70d01eff97509bb",
+    "held_sha256": "6e7231b371d64b627fc05bbd0339f24a7567f122c24d4b6d7ffee92501446bf3",
+    "plan_sha256": "093a9d99febbdf334b7c6c9e06866458dd2d195eb7006a3483cd54cb17a3f9c1"
+  },
+  "limitations": [
+    "Saved four-state verdicts, not independent votes, human labels or native receipt replay.",
+    "The sequential stopped development prefix omits 15 planned cases and may be selected or dependent.",
+    "NOT_APPLICABLE and CANNOT_ASSESS can be legitimate; counts do not identify errors or causal effects.",
+    "JSONL records, evidence and notes are decoded locally; no individual poem, rationale or case verdict is emitted."
+  ],
+  "policy": "arabic_poetry_stopped_prefix_verdict_census_v1",
+  "questions": [
+    {
+      "domain_or_module": "task",
+      "question_id": "core.task_and_brief_fidelity.intervention",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.task_and_brief_fidelity.completion_flag",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 10,
+        "YES": 0
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.task_and_brief_fidelity.no_meta_substitution",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.length_and_scope_fit.form",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.length_and_scope_fit.operation",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.length_and_scope_fit.development",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.length_and_scope_fit.density",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.length_and_scope_fit.ending",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 5,
+        "NOT_APPLICABLE": 0,
+        "YES": 5
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.length_and_scope_fit.no_padding",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 1,
+        "NO": 5,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.length_and_scope_fit.no_underbuild",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 3,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 7
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.image_concrete",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 1,
+        "NOT_APPLICABLE": 0,
+        "YES": 9
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.image_relation",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.diction",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.figurative",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.compression",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 7,
+        "NOT_APPLICABLE": 0,
+        "YES": 3
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.no_cliche",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 10,
+        "NOT_APPLICABLE": 0,
+        "YES": 0
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.rhythm",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.sound",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.syntax",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.variation",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.oral_test",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.form_intent",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.lineation",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.stanzas",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 10,
+        "YES": 0
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.whitespace",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.constraint_expression",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.speaker_situation",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 4,
+        "NOT_APPLICABLE": 0,
+        "YES": 6
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.movement",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 5,
+        "NOT_APPLICABLE": 0,
+        "YES": 5
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.turn",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 1,
+        "NOT_APPLICABLE": 0,
+        "YES": 9
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.emotion",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 4,
+        "NOT_APPLICABLE": 0,
+        "YES": 6
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.thought",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 5,
+        "NOT_APPLICABLE": 0,
+        "YES": 5
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.ending",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.resonance",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "form",
+      "question_id": "form.poetry.generic_fixed_form_verse.meter",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "form",
+      "question_id": "form.poetry.generic_fixed_form_verse.rhyme",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 5,
+        "NOT_APPLICABLE": 0,
+        "YES": 5
+      }
+    },
+    {
+      "domain_or_module": "form",
+      "question_id": "form.poetry.generic_fixed_form_verse.turns",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 4,
+        "NOT_APPLICABLE": 5,
+        "YES": 1
+      }
+    },
+    {
+      "domain_or_module": "form",
+      "question_id": "form.poetry.generic_fixed_form_verse.naturalness",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "form",
+      "question_id": "form.poetry.generic_fixed_form_verse.expressive_use",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "form",
+      "question_id": "form.poetry.generic_fixed_form_verse.variation",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "fresh",
+      "question_id": "core.freshness_and_non_genericness.no_cliche",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 10,
+        "NOT_APPLICABLE": 0,
+        "YES": 0
+      }
+    },
+    {
+      "domain_or_module": "fresh",
+      "question_id": "core.freshness_and_non_genericness.no_stock_beats",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 9,
+        "NOT_APPLICABLE": 0,
+        "YES": 1
+      }
+    },
+    {
+      "domain_or_module": "fresh",
+      "question_id": "core.freshness_and_non_genericness.no_llm_phrasing",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 7,
+        "NOT_APPLICABLE": 0,
+        "YES": 3
+      }
+    },
+    {
+      "domain_or_module": "fresh",
+      "question_id": "core.freshness_and_non_genericness.no_default_metaphors",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 10,
+        "NOT_APPLICABLE": 0,
+        "YES": 0
+      }
+    },
+    {
+      "domain_or_module": "fresh",
+      "question_id": "core.freshness_and_non_genericness.no_emotion_summary",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 7,
+        "NOT_APPLICABLE": 0,
+        "YES": 3
+      }
+    },
+    {
+      "domain_or_module": "fresh",
+      "question_id": "core.freshness_and_non_genericness.unpredictable_specificity",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 10,
+        "NOT_APPLICABLE": 0,
+        "YES": 0
+      }
+    },
+    {
+      "domain_or_module": "fresh",
+      "question_id": "core.freshness_and_non_genericness.no_forced_novelty",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "fresh",
+      "question_id": "core.freshness_and_non_genericness.no_rare_word_chasing",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 3,
+        "NOT_APPLICABLE": 0,
+        "YES": 7
+      }
+    },
+    {
+      "domain_or_module": "effect",
+      "question_id": "core.emotional_and_intellectual_effect.intended_effect",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 8,
+        "NOT_APPLICABLE": 0,
+        "YES": 2
+      }
+    },
+    {
+      "domain_or_module": "effect",
+      "question_id": "core.emotional_and_intellectual_effect.earned_emotion",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "effect",
+      "question_id": "core.emotional_and_intellectual_effect.conceptual_interest",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 5,
+        "NOT_APPLICABLE": 0,
+        "YES": 5
+      }
+    },
+    {
+      "domain_or_module": "effect",
+      "question_id": "core.emotional_and_intellectual_effect.modulation",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 5,
+        "NOT_APPLICABLE": 0,
+        "YES": 5
+      }
+    },
+    {
+      "domain_or_module": "effect",
+      "question_id": "core.emotional_and_intellectual_effect.restraint",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 1,
+        "NOT_APPLICABLE": 0,
+        "YES": 9
+      }
+    },
+    {
+      "domain_or_module": "effect",
+      "question_id": "core.emotional_and_intellectual_effect.aftermath",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "mechanics",
+      "question_id": "core.mechanics_and_presentation.grammar",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 7,
+        "NOT_APPLICABLE": 0,
+        "YES": 3
+      }
+    },
+    {
+      "domain_or_module": "mechanics",
+      "question_id": "core.mechanics_and_presentation.punctuation",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "mechanics",
+      "question_id": "core.mechanics_and_presentation.spelling",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 5,
+        "NOT_APPLICABLE": 0,
+        "YES": 5
+      }
+    },
+    {
+      "domain_or_module": "mechanics",
+      "question_id": "core.mechanics_and_presentation.formatting",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "mechanics",
+      "question_id": "core.mechanics_and_presentation.dialogue_mechanics",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 9,
+        "YES": 1
+      }
+    },
+    {
+      "domain_or_module": "mechanics",
+      "question_id": "core.mechanics_and_presentation.typography",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 5,
+        "NOT_APPLICABLE": 0,
+        "YES": 5
+      }
+    },
+    {
+      "domain_or_module": "mechanics",
+      "question_id": "core.mechanics_and_presentation.cleanliness",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 2,
+        "NOT_APPLICABLE": 0,
+        "YES": 8
+      }
+    },
+    {
+      "domain_or_module": "holistic",
+      "question_id": "core.holistic_artistic_success.threshold_1_functional",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "holistic",
+      "question_id": "core.holistic_artistic_success.threshold_2_effective",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 8,
+        "NOT_APPLICABLE": 0,
+        "YES": 2
+      }
+    },
+    {
+      "domain_or_module": "holistic",
+      "question_id": "core.holistic_artistic_success.threshold_3_keepworthy",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 9,
+        "NOT_APPLICABLE": 0,
+        "YES": 1
+      }
+    },
+    {
+      "domain_or_module": "holistic",
+      "question_id": "core.holistic_artistic_success.threshold_4_exceptional",
+      "role": "domain",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 10,
+        "NOT_APPLICABLE": 0,
+        "YES": 0
+      }
+    },
+    {
+      "domain_or_module": "form",
+      "question_id": "form.poetry.generic_fixed_form_verse.schema",
+      "role": "hard_gate",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "form",
+      "question_id": "form.poetry.generic_fixed_form_verse.line_stanza",
+      "role": "hard_gate",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.task_and_brief_fidelity.operation",
+      "role": "supplemental",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.task_and_brief_fidelity.sources",
+      "role": "supplemental",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 10,
+        "YES": 0
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.task_and_brief_fidelity.inclusions",
+      "role": "supplemental",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.task_and_brief_fidelity.exclusions",
+      "role": "supplemental",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 4,
+        "YES": 6
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.task_and_brief_fidelity.pov",
+      "role": "supplemental",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 10,
+        "YES": 0
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.task_and_brief_fidelity.tense",
+      "role": "supplemental",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 10,
+        "YES": 0
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.task_and_brief_fidelity.structure",
+      "role": "supplemental",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.task_and_brief_fidelity.format",
+      "role": "supplemental",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.task_and_brief_fidelity.length_hard",
+      "role": "supplemental",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "task",
+      "question_id": "core.length_and_scope_fit.explicit",
+      "role": "supplemental",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "poetry",
+      "question_id": "form.poetry.general_poetry.style_fit",
+      "role": "supplemental",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "penalty.purple_prose",
+      "question_id": "penalty.purple_prose.clarity",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "penalty.purple_prose",
+      "question_id": "penalty.purple_prose.proportion",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 7,
+        "NOT_APPLICABLE": 0,
+        "YES": 3
+      }
+    },
+    {
+      "domain_or_module": "penalty.purple_prose",
+      "question_id": "penalty.purple_prose.specificity",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 10,
+        "NOT_APPLICABLE": 0,
+        "YES": 0
+      }
+    },
+    {
+      "domain_or_module": "penalty.purple_prose",
+      "question_id": "penalty.purple_prose.tone",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 2,
+        "NOT_APPLICABLE": 0,
+        "YES": 8
+      }
+    },
+    {
+      "domain_or_module": "penalty.purple_prose",
+      "question_id": "penalty.purple_prose.metaphor",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 1,
+        "NO": 5,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "penalty.purple_prose",
+      "question_id": "penalty.purple_prose.attention",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "penalty.purple_prose",
+      "question_id": "penalty.purple_prose.fatigue",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 5,
+        "NOT_APPLICABLE": 0,
+        "YES": 5
+      }
+    },
+    {
+      "domain_or_module": "penalty.repetition",
+      "question_id": "penalty.repetition.lexical",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 4,
+        "NOT_APPLICABLE": 0,
+        "YES": 6
+      }
+    },
+    {
+      "domain_or_module": "penalty.repetition",
+      "question_id": "penalty.repetition.syntax",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 0,
+        "YES": 10
+      }
+    },
+    {
+      "domain_or_module": "penalty.repetition",
+      "question_id": "penalty.repetition.semantic",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 2,
+        "NO": 2,
+        "NOT_APPLICABLE": 0,
+        "YES": 6
+      }
+    },
+    {
+      "domain_or_module": "penalty.repetition",
+      "question_id": "penalty.repetition.image",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 1,
+        "NO": 1,
+        "NOT_APPLICABLE": 0,
+        "YES": 8
+      }
+    },
+    {
+      "domain_or_module": "penalty.repetition",
+      "question_id": "penalty.repetition.beat",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 3,
+        "YES": 7
+      }
+    },
+    {
+      "domain_or_module": "penalty.repetition",
+      "question_id": "penalty.repetition.dialogue",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 6,
+        "YES": 4
+      }
+    },
+    {
+      "domain_or_module": "penalty.repetition",
+      "question_id": "penalty.repetition.explanation",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 2,
+        "YES": 8
+      }
+    },
+    {
+      "domain_or_module": "penalty.repetition",
+      "question_id": "penalty.repetition.long_range",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 10,
+        "YES": 0
+      }
+    },
+    {
+      "domain_or_module": "penalty.unflagged_incomplete",
+      "question_id": "penalty.unflagged_incomplete.status",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 0,
+        "NOT_APPLICABLE": 10,
+        "YES": 0
+      }
+    },
+    {
+      "domain_or_module": "penalty.unflagged_incomplete",
+      "question_id": "penalty.unflagged_incomplete.unit",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 1,
+        "NOT_APPLICABLE": 0,
+        "YES": 9
+      }
+    },
+    {
+      "domain_or_module": "penalty.unflagged_incomplete",
+      "question_id": "penalty.unflagged_incomplete.truncation",
+      "role": "penalty",
+      "states": {
+        "CANNOT_ASSESS": 0,
+        "NO": 4,
+        "NOT_APPLICABLE": 0,
+        "YES": 6
+      }
+    }
+  ],
+  "role_state_counts": {
+    "domain": {
+      "CANNOT_ASSESS": 4,
+      "NO": 303,
+      "NOT_APPLICABLE": 34,
+      "YES": 299
+    },
+    "hard_gate": {
+      "CANNOT_ASSESS": 0,
+      "NO": 0,
+      "NOT_APPLICABLE": 0,
+      "YES": 20
+    },
+    "penalty": {
+      "CANNOT_ASSESS": 4,
+      "NO": 53,
+      "NOT_APPLICABLE": 31,
+      "YES": 92
+    },
+    "supplemental": {
+      "CANNOT_ASSESS": 0,
+      "NO": 6,
+      "NOT_APPLICABLE": 34,
+      "YES": 70
+    }
+  },
+  "scope": {
+    "completed_cases": 10,
+    "criteria_per_case": 95,
+    "missing_cases": 15,
+    "planned_cases": 25,
+    "saved_verdicts": 950
+  }
+}
