@@ -1,0 +1,135 @@
+{
+  "analyzer_sha256": "09d740e4b4bfc849836ab6360e2967ff5981092c77952d870713fbdfcf8c6688",
+  "comparison": {
+    "equal_opening": {
+      "matched_all_46_strict_pairs": {
+        "cwr_minus_direct_range": [
+          {
+            "decimal": 0.06,
+            "exact": "3/50"
+          },
+          {
+            "decimal": 0.16444444,
+            "exact": "37/225"
+          }
+        ],
+        "cwr_range": [
+          {
+            "decimal": 0.76444444,
+            "exact": "172/225"
+          },
+          {
+            "decimal": 0.86888889,
+            "exact": "391/450"
+          }
+        ],
+        "direct": {
+          "decimal": 0.70444444,
+          "exact": "317/450"
+        },
+        "incoherent_pair_independent_delta_bounds_for_comparison_only": [
+          {
+            "decimal": -0.00444444,
+            "exact": "-1/225"
+          },
+          {
+            "decimal": 0.16444444,
+            "exact": "37/225"
+          }
+        ]
+      },
+      "observed_common_38_pairs": {
+        "cwr": {
+          "decimal": 0.85555556,
+          "exact": "77/90"
+        },
+        "cwr_minus_direct": {
+          "decimal": 0.14777778,
+          "exact": "133/900"
+        },
+        "direct": {
+          "decimal": 0.70777778,
+          "exact": "637/900"
+        }
+      }
+    },
+    "pooled_pairs": {
+      "matched_all_46_strict_pairs": {
+        "cwr_minus_direct_range": [
+          {
+            "decimal": 0.05434783,
+            "exact": "5/92"
+          },
+          {
+            "decimal": 0.16304348,
+            "exact": "15/92"
+          }
+        ],
+        "cwr_range": [
+          {
+            "decimal": 0.76086957,
+            "exact": "35/46"
+          },
+          {
+            "decimal": 0.86956522,
+            "exact": "20/23"
+          }
+        ],
+        "direct": {
+          "decimal": 0.70652174,
+          "exact": "65/92"
+        },
+        "incoherent_pair_independent_delta_bounds_for_comparison_only": [
+          {
+            "decimal": -0.01086957,
+            "exact": "-1/92"
+          },
+          {
+            "decimal": 0.16304348,
+            "exact": "15/92"
+          }
+        ]
+      },
+      "observed_common_38_pairs": {
+        "cwr": {
+          "decimal": 0.84210526,
+          "exact": "16/19"
+        },
+        "cwr_minus_direct": {
+          "decimal": 0.15789474,
+          "exact": "3/19"
+        },
+        "direct": {
+          "decimal": 0.68421053,
+          "exact": "13/19"
+        }
+      }
+    }
+  },
+  "given_hypothetical_score_range": [
+    0,
+    100
+  ],
+  "limitations": [
+    "Finite retrospective bounds conditional on these fixed story pairs, saved scores and reference means.",
+    "Missing CWR scores remain unavailable; hypothetical ranks do not satisfy scorer or admission rules by construction.",
+    "No population inference, confidence interval, provider proof, independent human validation or candidate promotion.",
+    "Pairs share stories; reader overlap and original display remain unknown."
+  ],
+  "missing_cwr_cases": 2,
+  "opening_groups": 5,
+  "plan_sha256": "6f52089b6e32f8a074ca6e09da2d0e66955cd0e0242414435fb76560e5371b26",
+  "planned_pairs": 50,
+  "policy": "openmeva_cwr_score_completion_sensitivity_v1",
+  "prediction_freeze_sha256": "a48b193c5c9d83e8700c515f300c99ad9254d6115f2775c6b901010afe8235d4",
+  "reference_ties": 4,
+  "selected_reference_projection_sha256": "1429c8a56bc640167e6ba91d2b2f60fc004c05ae500d0aab154a32bf963c4242",
+  "stories": 25,
+  "strict_pairs_per_opening_distribution": {
+    "10": 1,
+    "9": 4
+  },
+  "strict_pairs_with_known_cwr_direct": 38,
+  "strict_pairs_with_missing_cwr": 8,
+  "strict_reference_pairs": 46
+}
