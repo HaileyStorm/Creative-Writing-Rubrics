@@ -21,6 +21,12 @@ For the specific criterion selected on each root, both revisions received YES in
 
 The comparator reported no introduced defect in either order for all six generic revisions and for five CWR-guided revisions; it reported a defect in both orders for one CWR-guided revision. This is the comparator's assessment under this prompt, not an independently verified defect count.
 
+## Exploratory form breakdown
+
+A post-hoc breakdown gives a different pattern in each form. Of two short stories, both overall comparisons favored the generic revision. Of two poems, both favored the CWR-guided revision. For two novel excerpts, one favored generic and one was order-discordant. The two-condition targeted criterion was YES for both revisions in five roots; the remaining short story was NO for generic and YES for CWR-guided. Each form has only two selected AI-generated examples, and the forms also differ in source and selected criterion. These observations cannot establish a form effect, generalize to a population or validate either judgment method.
+
+`form-sensitivity-v1.json` holds these counts. Run `python form-sensitivity-v1.py PRIVATE_STUDY_DIR` with the original three pinned inputs to reproduce them. Its JSON parser reads the full private records, including prompts and model responses, but emits aggregate states only. It checks the matched source identity and reconciles the overall counts with the saved study summary; it does not independently verify native receipts or an original command join.
+
 ## Interpretation and reproducibility
 
 This is a selected, six-root development exercise involving AI-generated writing and same-model judging. Reused contexts and feedback conditions are not independent human observations. The judge saw both versions but not their feedback labels; presentation-order disagreement is retained rather than turned into a tie. Differences in feedback specificity, content and resulting edit magnitude prevent a clean causal attribution. The targeted assessments are not full rubric scores, and no human preferences or references were used. These findings do not establish generalization, a rubric improvement or promotion of a candidate.
