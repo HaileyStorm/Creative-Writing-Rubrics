@@ -291,7 +291,16 @@ are inconclusive. Different visible scoring structures, `scoring_policy`,
 `scoring_context`, weights or applicability make reports incomparable. The
 historical `strict_interval_comparison_v1` does not compare coverage threshold
 policies. These checks do not establish shared judge, prompt or source
-conditions. Dynamic task contracts additionally require
+conditions. Effective question weights in score reports are rounded to six
+decimal places, except that nonzero values rounding to zero are retained. Two
+different full-precision weight configurations can therefore have identical
+visible weights, especially when weights are very small; even their relative
+influence can differ substantially. A compatible result or an empty
+`--explain-questions` list does not prove identical underlying weights.
+For comparisons that require that guarantee, independently verify matching
+full-precision effective scoring inputs or their trusted frozen binding;
+the comparator cannot reconstruct those weights from rounded reports.
+Dynamic task contracts additionally require
 `--comparison-context-sha256` with a caller-verified shared frozen-context digest;
 the tool records that attestation without independently verifying it.
 
