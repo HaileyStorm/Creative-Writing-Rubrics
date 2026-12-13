@@ -38,3 +38,7 @@ python group_sensitivity.py <private-analysis.json> <new-sensitivity.json>
 ```
 
 The script checks the original aggregate's SHA-256, group outcome counts and saved mean credits. It emits only overall differences and ranges across omissions, without individual prompt-group names or reference values.
+
+## Why the ladder projection did not change this pilot
+
+A provider-free recount of the saved verdicts found one four-threshold ladder in each of the 18 compiled story evaluations. Its 72 raw threshold verdicts were 17 YES and 55 NO; none was CANNOT_ASSESS or NOT_APPLICABLE. No higher threshold was YES after a lower NO, and no higher YES followed an unavailable lower threshold. Accordingly, the frozen projection had no state changes to apply in this sample. These are recorded judge states, not proof that the questions were correctly judged or that the candidate cannot matter on other material. The recount does not add a model vote or independent confirmation.
