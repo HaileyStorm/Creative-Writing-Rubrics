@@ -463,6 +463,13 @@ def _cmd_render_judge(args: argparse.Namespace) -> int:
         questions = [item for item in questions if item["question"].get("id") == args.question_id]
         if not questions:
             raise HBQError(f"Question {args.question_id!r} is not in bundle {args.bundle_id!r}")
+    elif args.question_ids:
+        requested = set(args.question_ids)
+        available = {str(item["question"]["id"]) for item in questions}
+        missing = requested - available
+        if missing:
+            raise HBQError(f"Question IDs are not in {args.bundle_id}: {', '.join(sorted(missing))}")
+        questions = [item for item in questions if item["question"]["id"] in requested]
     artifact_path = Path(args.artifact) if args.artifact else None
     artifact_id = args.artifact_id or (artifact_path.stem if artifact_path else "render-only")
     if task_contract is not None:
@@ -753,7 +760,9 @@ def build_parser() -> argparse.ArgumentParser:
     render.add_argument("--strict-ai", action="store_true", help="include the AI-artifact judge prefix")
     render.add_argument("--provider", choices=["openai", "codex", "grok", "nous"])
     render.add_argument("--model", help="provider model; needed for provider-specific prompt rendering")
-    render.add_argument("--question-id", help="render a single leaf instead of the full bundle")
+    render_selection = render.add_mutually_exclusive_group()
+    render_selection.add_argument("--question-id", help="render a single leaf instead of the full bundle")
+    render_selection.add_argument("--question-ids", nargs="+", help="render selected leaves together in bundle order")
     render.add_argument("--task-contract", help="frozen task-contract JSON/YAML")
     render.add_argument(
         "--scope-compatibility-override",
