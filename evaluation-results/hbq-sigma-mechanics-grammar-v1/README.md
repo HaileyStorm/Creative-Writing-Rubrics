@@ -1,0 +1,19 @@
+# Sigma excerpt grammar comparison
+
+This small development study compares CWR's mechanics-domain score, a direct grammar/cohesion rating, and a word-count baseline against existing reader ratings on the same 12 human-written excerpts. It uses six selected within-prompt pairs, two each drawn from beginnings, middles and endings. The source is the [Sigma AI Creative Writing & Metrics Evaluation Dataset](https://huggingface.co/datasets/sigma-ai-research/creative_writing/tree/10693dc3a0d592312ad91c7b2d98fad18c82a239), revision `10693dc3a0d592312ad91c7b2d98fad18c82a239`; its authors state CC BY-SA 4.0 for the dataset. No excerpt, individual rating, prompt-group identifier or prediction is published here.
+
+Each strict reference pair uses the ordering of the mean grammar ratings for each excerpt, requiring at least two valid source-labeled reviewers per excerpt. All six selected pairs had strict reference orderings and all three predictions. A method earns one point for the same direction, half a point for a tie and zero for the opposite direction. The word-count baseline predicts the longer excerpt receives the higher grammar rating.
+
+| Method | Matches | Ties | Oppositions | Half-credit |
+| --- | ---: | ---: | ---: | ---: |
+| CWR mechanics | 4 | 1 | 1 | 4.5/6 (3/4) |
+| Direct grammar/cohesion | 4 | 0 | 2 | 4/6 (2/3) |
+| Word count | 2 | 0 | 4 | 2/6 (1/3) |
+
+The paired CWR-minus-direct difference is 1/12 under this credit rule. Six selected pairs are too few to support a population ranking or a meaningful confidence interval. CWR mechanics is narrower than the human grammar/cohesion target and the direct task; the methods also use different scales. The judges did not receive the original writing premises or directions, which were unavailable in the released inputs. The `prose.scene` bundle is an approximation for excerpts, which need not be complete scenes. Reader qualifications, presentation, participant reuse and prior model exposure are not established.
+
+**This is not unused-reference confirmation.** Exact selection metadata shows that six of these 12 passages, comprising three complete pairs, were included in our [earlier 25-passage Sigma development study](../hbq-sigma-human-passages-v1/README.md), which had already analyzed their reader ratings. The other three pairs share neither response nor prompt IDs with that particular study; this does not prove independence from other prior exposure, writers or reviewers. Source previews had also exposed an example outside the selected prompt group. Neither this result nor a new prediction freeze makes the reused ratings independent or justifies promoting a candidate.
+
+The original single-worker run returned 12 completed cases and 204 recorded starts. The saved prediction freezer replayed the local case and receipt evidence before the selected reader review arrays were decoded for analysis. Its join summary is a controller transcription, not a signed process receipt; local replay does not authenticate the backend or establish remote settlement. No new human labels were collected. The source JSONL was read locally in full as bytes; selected human review arrays were decoded, including dimensions beyond grammar, and no individual values are included in the public projection.
+
+Run `python project.py <private-primary-result.json> <private-overlap.json> <output.json>` to reproduce [aggregate.json](aggregate.json) from the two pinned local aggregates. This public projector verifies their hashes and summarizes them; it does not rebuild the source/reference join, native receipt replay or original selections. The private aggregates and raw source are required for deeper reproduction. See the [earlier Sigma report](../hbq-sigma-human-passages-v1/README.md) for its different panel, selected leaves and estimand.

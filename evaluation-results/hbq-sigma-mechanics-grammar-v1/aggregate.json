@@ -1,0 +1,53 @@
+{
+  "common_eligible_strict_pairs": 6,
+  "common_pair_credit": {
+    "cwr_mechanics": "3/4",
+    "direct_grammar": "2/3",
+    "words": "1/3"
+  },
+  "common_pair_outcomes": {
+    "cwr_mechanics": {
+      "matches": 4,
+      "opposes": 1,
+      "ties": 1
+    },
+    "direct_grammar": {
+      "matches": 4,
+      "opposes": 2,
+      "ties": 0
+    },
+    "words": {
+      "matches": 2,
+      "opposes": 4,
+      "ties": 0
+    }
+  },
+  "missing_prediction_pairs_all": {
+    "cwr_mechanics": 0,
+    "direct_grammar": 0,
+    "words": 0
+  },
+  "pair_reference_states": {
+    "reference_missing": 0,
+    "reference_strict": 6,
+    "reference_tie": 0
+  },
+  "paired_cwr_minus_direct": "1/12",
+  "planned_pairs": 6,
+  "planned_responses": 12,
+  "policy": "sigma_mechanics_grammar_development_v1",
+  "previous_study_overlap": {
+    "new_cases": 12,
+    "new_pairs_with_both_responses_in_old_selection": 3,
+    "new_pairs_with_one_response_in_old_selection": 0,
+    "old_cases": 25,
+    "shared_prompt_ids": 3,
+    "shared_response_ids": 6
+  },
+  "reference_cases": {
+    "insufficient_valid_reviews": 0,
+    "usable": 12
+  },
+  "source_aggregate_sha256": "7fe498470a46d7651054b9823444642a1fb4577b27ec1448946ba3662fc5dea6",
+  "source_overlap_sha256": "49859a15a11feea6d1b427bb9b7e21cd9bec45962466b75c69d7677be2654fb7"
+}
