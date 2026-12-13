@@ -19,7 +19,7 @@ from typing import Any, Mapping, Sequence
 
 import yaml
 
-from . import core, scoring_v2
+from . import core, coverage_boundary, scoring_v2
 from .paths import bundles_path, registry_path
 from .strict_input import POLICY as STRICT_INPUT_POLICY, POLICIES as STRICT_INPUT_POLICIES, load_structured_input
 
@@ -41,6 +41,7 @@ def completion_envelope(
     modules: Sequence[dict[str, Any]], bundle: dict[str, Any], verdicts: list[dict[str, Any]], *,
     artifact_id: str, task_contract: Mapping[str, Any] | None = None,
     admission_policy: str = 'strict_import_v1', max_cases: int = MAX_CASES,
+    coverage_threshold_policy: str = coverage_boundary.HISTORICAL,
 ) -> dict[str, Any]:
     """Enumerate rounded historical scores, or withhold the numeric envelope.
 
@@ -48,9 +49,13 @@ def completion_envelope(
     unknowns are counted separately under the pinned core. Other verdicts and
     the contract remain fixed.
     An over-limit calculation or any non-SCORED completion has no envelope.
+    The explicit decimal coverage policy affects eligibility for the original
+    and each replacement; score arithmetic and rounding remain historical.
     """
     if type(max_cases) is not int or not 1 <= max_cases <= MAX_CASES:
         raise ValueError('max_cases must be an integer from 1 through 19683')
+    if coverage_threshold_policy not in coverage_boundary.POLICIES:
+        raise ValueError('unsupported coverage threshold policy')
     if admission_policy not in ('strict_import_v1', 'strict_import_v2', 'strict_import_v3', 'strict_import_v4', 'strict_import_v5', 'strict_import_v6', 'strict_import_v7'):
         raise ValueError('a strict import policy is required')
     if type(artifact_id) is not str or not artifact_id.strip():
@@ -80,6 +85,7 @@ def completion_envelope(
         admission = scoring_v2.validate_import_admission(modules, bundle, verdicts, artifact_id=artifact_id,
                                                           task_contract=task_contract, admission_policy=admission_policy)
     historical = core.score_bundle(modules, bundle, verdicts, artifact_id=artifact_id, task_contract=task_contract)
+    coverage_boundary.apply_policy(historical, modules, bundle, task_contract=task_contract, policy=coverage_threshold_policy)
     positions = [index for index, row in enumerate(verdicts)
                  if row['verdict'] == 'CANNOT_ASSESS' and row['question_id'] in scored]
     omitted = sorted(scored - set(ids))
@@ -100,6 +106,12 @@ def completion_envelope(
                        'admissible evidence, human alignment, population reliability, statistical confidence or '
                        'a range beyond the enumerated replacements. Values use historical score rounding.',
     }
+    if coverage_threshold_policy == coverage_boundary.EXACT:
+        result['policy'] = 'finite_scorer_completion_decimal_coverage_v1'
+        result['coverage_threshold'] = coverage_boundary.binding()
+        result['original_coverage_decision'] = historical['coverage_decision']
+        result['historical_status_meaning'] = 'original bank under decimal coverage; float status is in original_coverage_decision'
+        result['limitations'] += ' Coverage eligibility uses the bound decimal policy; score arithmetic and rounding remain historical.'
     if count > max_cases:
         result['status'] = 'NOT_COMPUTED_LIMIT'
     else:
@@ -114,6 +126,7 @@ def completion_envelope(
                                   'question_id': qid, 'verdict': state, 'confidence': 0.0, 'evidence': [],
                                   'note': 'Scorer-only completion; no source evidence is asserted.'})
             report = core.score_bundle(modules, bundle, candidate, artifact_id=artifact_id, task_contract=task_contract)
+            coverage_boundary.apply_policy(report, modules, bundle, task_contract=task_contract, policy=coverage_threshold_policy)
             score = report['final_score']['observed']
             if report['status'] != 'SCORED' or type(score) not in (int, float) or not math.isfinite(score):
                 non_scored += 1

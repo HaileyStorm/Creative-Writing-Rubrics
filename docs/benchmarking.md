@@ -869,9 +869,17 @@ SHA-256 binding. The current implementation must match that pin, and the run
 configuration and both score reports must replay exactly. If this field is
 absent, verification retains historical float coverage and expects no such run
 binding. A binding copied only from a mutable run manifest does not establish
-original provenance. The separate verified completion-envelope pair workflow
-still supports historical coverage only. Verification establishes local
-consistency, not provider authentication or human validation.
+original provenance. Finite completion analysis and the verified pair completion
+workflow also accept an explicit Python keyword
+`coverage_threshold_policy="decimal_coverage_v1"`. The verified pair path
+requires the same independently frozen coverage binding on both runs before it
+computes envelopes; early incompatible or ineligible results compute none.
+The exact policy is applied to the original bank and each synthetic completion
+when deciding score eligibility. A non-scored completion withholds the numeric
+bounds. Score arithmetic and rounding remain historical, and grouped completion
+methods do not support this opt-in. Defaults and historical receipts remain
+unchanged. Verification establishes local consistency, not provider
+authentication or human validation.
 
 ## Opt-in pairwise order dispositions
 

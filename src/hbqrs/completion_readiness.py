@@ -13,7 +13,7 @@ from typing import Any, Mapping, Sequence
 
 from jsonschema import Draft202012Validator
 
-from . import core, decision_readiness, scoring_completion_envelope, scoring_grouped_completion, grouped_omitted_completion
+from . import core, coverage_boundary, decision_readiness, scoring_completion_envelope, scoring_grouped_completion, grouped_omitted_completion
 from .paths import schema_dir
 
 POLICY = "finite_completion_decision_readiness_v1"
@@ -27,7 +27,7 @@ def _threshold(value: float | None) -> None:
         raise ValueError("threshold must be a finite number from 0 through 100")
 
 
-def _compute(modules, bundle, verdicts, *, artifact_id, task_contract, admission_policy, max_cases, completion_method):
+def _compute(modules, bundle, verdicts, *, artifact_id, task_contract, admission_policy, max_cases, completion_method, coverage_threshold_policy):
     if task_contract is not None and admission_policy in ("strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6", "strict_import_v7"):
         schema = json.loads((schema_dir() / core.task_contract_schema_name(task_contract)).read_bytes())
         error = next(Draft202012Validator(schema).iter_errors(task_contract), None)
@@ -37,7 +37,7 @@ def _compute(modules, bundle, verdicts, *, artifact_id, task_contract, admission
     if completion_method == "finite":
         envelope = scoring_completion_envelope.completion_envelope(
             modules, bundle, verdicts, artifact_id=artifact_id, task_contract=task_contract,
-            admission_policy=admission_policy, max_cases=max_cases)
+            admission_policy=admission_policy, max_cases=max_cases, coverage_threshold_policy=coverage_threshold_policy)
     elif completion_method == "grouped":
         if max_cases != MAX_CASES:
             raise ValueError("max_cases applies only to finite completion")
@@ -52,6 +52,7 @@ def _compute(modules, bundle, verdicts, *, artifact_id, task_contract, admission
         raise ValueError("unknown completion method")
     historical = core.score_bundle(modules, bundle, verdicts, artifact_id=artifact_id,
                                           task_contract=task_contract)
+    coverage_boundary.apply_policy(historical, modules, bundle, task_contract=task_contract, policy=coverage_threshold_policy)
     reason = None
     if historical["hard_gate_status"] != "VALID":
         reason = "historical_hard_gate_invalid_or_unresolved"
@@ -77,6 +78,7 @@ def readiness(
     task_contract: Mapping[str, Any] | None = None,
     admission_policy: str = "strict_import_v1", max_cases: int = MAX_CASES,
     completion_method: str = "finite", rounding_aware: bool = False,
+    coverage_threshold_policy: str = coverage_boundary.HISTORICAL,
 ) -> dict[str, Any]:
     """Recompute an inclusive threshold relation from original verdict records.
 
@@ -90,13 +92,20 @@ def readiness(
     controls the finite method. No report or interval input is accepted.
     Returned historical report/readiness retain their old semantics. Opt-in
     rounding_aware adds an enclosure for four-decimal completion endpoints.
+    Explicit decimal coverage is supported for finite completion only; it
+    changes coverage eligibility, not score arithmetic or rounding.
     """
     _threshold(threshold)
     if type(rounding_aware) is not bool:
         raise ValueError("rounding_aware must be a boolean")
+    if coverage_threshold_policy not in coverage_boundary.POLICIES:
+        raise ValueError("unsupported coverage threshold policy")
+    if coverage_threshold_policy == coverage_boundary.EXACT and completion_method != "finite":
+        raise ValueError("exact coverage supports finite completion only")
     report, envelope, bounds, reason = _compute(
         modules, bundle, verdicts, artifact_id=artifact_id, task_contract=task_contract,
-        admission_policy=admission_policy, max_cases=max_cases, completion_method=completion_method)
+        admission_policy=admission_policy, max_cases=max_cases, completion_method=completion_method,
+        coverage_threshold_policy=coverage_threshold_policy)
     relation = None if threshold is None else (
         "UNAVAILABLE" if reason else "ROBUSTLY_MEETS" if bounds["lower"] >= threshold
         else "ROBUSTLY_BELOW" if bounds["upper"] < threshold else "UNRESOLVED")
@@ -107,6 +116,11 @@ def readiness(
                                      "reason": reason, "bounds": bounds,
                                      "threshold": threshold, "relation": relation,
                                      "convention": "score >= threshold"}}
+    if coverage_threshold_policy == coverage_boundary.EXACT:
+        result['policy'] = 'finite_completion_readiness_decimal_coverage_v1'
+        result['coverage_threshold'] = coverage_boundary.binding()
+        if result['completion_readiness']['reason'] == 'historical_status_not_scored':
+            result['completion_readiness']['reason'] = 'original_status_not_scored_under_decimal_coverage'
     if rounding_aware:
         enclosure = None if bounds is None else decision_readiness._rounding_interval({"final_score": bounds})
         guarded = None if threshold is None else (

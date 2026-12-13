@@ -7,7 +7,7 @@ from copy import deepcopy
 import hashlib
 from pathlib import Path
 
-from . import completion_readiness, core, run_verify, runner
+from . import completion_readiness, core, coverage_boundary, run_verify, runner
 from .verified_pair_comparison import compare_verified_binary_runs
 from .weights import materialize_weight_profile
 
@@ -16,7 +16,7 @@ def _sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def _read_side(run, frozen, expected_run_sha, expected_score_sha, max_cases):
+def _read_side(run, frozen, expected_run_sha, expected_score_sha, max_cases, coverage_threshold_policy):
     frozen = deepcopy(dict(frozen))
     run = Path(run).resolve()
     verified = run_verify.verify_binary_run(run, frozen)
@@ -46,7 +46,7 @@ def _read_side(run, frozen, expected_run_sha, expected_score_sha, max_cases):
         run_verify._bound_file(frozen[name], label=name)
     out = completion_readiness.readiness(modules, bundle, verdicts,
         artifact_id=frozen['execution']['artifact_id'], task_contract=task,
-        admission_policy='strict_import_v3', max_cases=max_cases)
+        admission_policy='strict_import_v3', max_cases=max_cases, coverage_threshold_policy=coverage_threshold_policy)
     historical = deepcopy(out['historical_report'])
     historical['weight_profile'] = weight_audit
     if (_sha(run / 'score.json') != verified['score_sha256']
@@ -61,23 +61,32 @@ def _read_side(run, frozen, expected_run_sha, expected_score_sha, max_cases):
     return out['completion_readiness'], out['completion_envelope']
 
 
-def compare_verified_completion_runs(left_run, left_frozen, right_run, right_frozen, *, max_cases=243):
+def compare_verified_completion_runs(left_run, left_frozen, right_run, right_frozen, *, max_cases=243,
+                                     coverage_threshold_policy=coverage_boundary.HISTORICAL):
     """Compare finite completion envelopes under verified shared conditions.
 
     The cap applies separately to each bank. Strict import admission is required;
     unsupported inputs raise and non-scored or over-limit completions withhold
     the relation. Files must remain stable and trusted throughout the call.
+    Decimal coverage is explicit and finite-only: scored comparisons require both
+    independently frozen matching bindings. Early incompatibility or ineligibility
+    returns no completion analysis and does not attest either binding.
     """
     if type(max_cases) is not int or not 1 <= max_cases <= completion_readiness.MAX_CASES:
         raise ValueError('max_cases outside supported range')
+    if coverage_threshold_policy not in coverage_boundary.POLICIES:
+        raise ValueError('unsupported coverage threshold policy')
+    policy = 'verified_binary_pair_completion_decimal_coverage_v1' if coverage_threshold_policy == coverage_boundary.EXACT else 'verified_binary_pair_completion_v1'
     base = compare_verified_binary_runs(left_run, left_frozen, right_run, right_frozen)
     if base['relation'] in ('INELIGIBLE', 'INCOMPARABLE'):
-        return {'historical': base, 'completion': {'policy': 'verified_binary_pair_completion_v1',
+        return {'historical': base, 'completion': {'policy': policy,
                 'relation': base['relation'], 'reason': base['reason']}}
-    if any('coverage_threshold' in frozen.get('execution', {}) for frozen in (left_frozen, right_frozen)):
+    if coverage_threshold_policy == coverage_boundary.HISTORICAL and any('coverage_threshold' in frozen.get('execution', {}) for frozen in (left_frozen, right_frozen)):
         raise core.HBQError('Verified completion comparison supports historical coverage only')
-    left, left_detail = _read_side(left_run, left_frozen, base['left_run_sha256'], base['left_score_sha256'], max_cases)
-    right, right_detail = _read_side(right_run, right_frozen, base['right_run_sha256'], base['right_score_sha256'], max_cases)
+    if coverage_threshold_policy == coverage_boundary.EXACT and any(frozen.get('execution', {}).get('coverage_threshold') != coverage_boundary.binding() for frozen in (left_frozen, right_frozen)):
+        raise core.HBQError('Exact completion requires matching independently frozen coverage bindings')
+    left, left_detail = _read_side(left_run, left_frozen, base['left_run_sha256'], base['left_score_sha256'], max_cases, coverage_threshold_policy)
+    right, right_detail = _read_side(right_run, right_frozen, base['right_run_sha256'], base['right_score_sha256'], max_cases, coverage_threshold_policy)
     if left['status'] != 'AVAILABLE' or right['status'] != 'AVAILABLE':
         relation, reason = 'UNAVAILABLE', 'one_or_both_completion_readiness_unavailable'
     elif left['bounds']['lower'] > right['bounds']['upper']:
@@ -86,7 +95,7 @@ def compare_verified_completion_runs(left_run, left_frozen, right_run, right_fro
         relation, reason = 'RIGHT_ABOVE', 'strictly_separated_completion_ranges'
     else:
         relation, reason = 'INCONCLUSIVE', 'completion_ranges_overlap_or_touch'
-    return {'historical': base, 'completion': {'policy': 'verified_binary_pair_completion_v1',
+    return {'historical': base, 'completion': {'policy': policy,
         'relation': relation, 'reason': reason, 'left': left, 'right': right,
         'left_envelope': left_detail, 'right_envelope': right_detail,
         'completion_scope': 'independent_fixed_other_verdict_replacements_not_joint_evidence',
