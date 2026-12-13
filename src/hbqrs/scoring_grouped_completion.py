@@ -12,8 +12,9 @@ import math
 from pathlib import Path
 from . import core, scoring_v2
 
-# Reviewed validator-only core change; compilation and scoring are unchanged.
+# Preserve the prior scorer and the reviewed subnormal-coverage correction.
 CORE_SHA256 = '47b7c589f83969d3112bf9db0ba842eac5a63fe5efa8a19249ab44afc8901b3e'
+SUPPORTED_CORE_SHA256 = (CORE_SHA256, 'd14da356d22777fff6e55efd21281202cecdb40f9e842f7a5f6f0b32c285d4ef')
 MAX_GROUP_ASSIGNMENTS = 531441
 MAX_WORK_UNITS = 50000000
 STATES = ('NO', 'YES', 'NOT_APPLICABLE')
@@ -26,7 +27,8 @@ def _digest(value):
     return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False, separators=(',', ':'), allow_nan=False).encode('utf-8')).hexdigest()
 
 def grouped_completion_envelope(modules, bundle, verdicts, artifact, contract, *, admission_policy='strict_import_v2'):
-    if hashlib.sha256(Path(core.__file__).read_bytes()).hexdigest() != CORE_SHA256:
+    core_sha256 = hashlib.sha256(Path(core.__file__).read_bytes()).hexdigest()
+    if core_sha256 not in SUPPORTED_CORE_SHA256:
         raise ValueError('unsupported core implementation')
     require(admission_policy in ('strict_import_v2', 'strict_import_v3', 'strict_import_v4', 'strict_import_v5', 'strict_import_v6'), 'unsupported admission policy')
     before = _digest((modules, bundle, verdicts, artifact, contract))
@@ -113,7 +115,7 @@ def grouped_completion_envelope(modules, bundle, verdicts, artifact, contract, *
         bounds.append(report['final_score']['observed'])
     require(bounds[0] <= bounds[1], 'extrema inverted')
     require(before == _digest((modules, bundle, verdicts, artifact, contract)), 'input mutation detected')
-    result = {'policy': 'guarded_grouped_completion_v1', 'core_sha256': CORE_SHA256, 'input_sha256': before,
+    result = {'policy': 'guarded_grouped_completion_v1', 'core_sha256': core_sha256, 'input_sha256': before,
             'historical_status': baseline['status'], 'historical_final_score': baseline['final_score'],
             'lower': bounds[0], 'upper': bounds[1], 'score_unknowns': len(all_unknown),
             'group_assignments_checked': group_work, 'estimated_work_units': estimated * len(selected),

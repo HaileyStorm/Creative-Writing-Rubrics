@@ -26,8 +26,9 @@ from .strict_input import POLICY as STRICT_INPUT_POLICY, POLICIES as STRICT_INPU
 POLICY = 'finite_scorer_completion_envelope_v2'
 REPLACEMENTS = ('NO', 'YES', 'NOT_APPLICABLE')
 MAX_CASES = 19683
-# Reviewed validator-only core change; compilation and scoring are unchanged.
+# Preserve the prior scorer and the reviewed subnormal-coverage correction.
 CORE_SHA256 = '47b7c589f83969d3112bf9db0ba842eac5a63fe5efa8a19249ab44afc8901b3e'
+SUPPORTED_CORE_SHA256 = (CORE_SHA256, 'd14da356d22777fff6e55efd21281202cecdb40f9e842f7a5f6f0b32c285d4ef')
 
 
 def _digest(value: Any) -> str:
@@ -55,7 +56,8 @@ def completion_envelope(
         raise ValueError('a nonblank artifact_id is required')
     if type(verdicts) is not list or any(type(row) is not dict or type(row.get('question_id')) is not str for row in verdicts):
         raise ValueError('verdicts must be a list with explicit question IDs')
-    if hashlib.sha256(Path(core.__file__).read_bytes()).hexdigest() != CORE_SHA256:
+    core_sha256 = hashlib.sha256(Path(core.__file__).read_bytes()).hexdigest()
+    if core_sha256 not in SUPPORTED_CORE_SHA256:
         raise ValueError('unsupported core implementation for supplemental exclusion')
     before = {'modules': _digest(modules), 'bundle': _digest(bundle), 'verdicts': _digest(verdicts),
               'task_contract': _digest(task_contract), 'artifact_id': _digest(artifact_id)}
@@ -89,7 +91,7 @@ def completion_envelope(
         'historical_status': historical['status'], 'historical_final_score': historical['final_score'],
         'explicit_unassessed': len(positions), 'omitted_questions': len(omitted),
         'supplemental_unassessed': supplemental_unassessed, 'supplemental_omitted': supplemental_omitted,
-        'core_sha256': CORE_SHA256,
+        'core_sha256': core_sha256,
         'required_completions': count, 'maximum_completions': max_cases,
         'completion_states': list(REPLACEMENTS), 'numeric_completion_bounds': None,
         'limitations': 'Fixed other verdicts and contract; supplemental unknowns are excluded from score/status '
