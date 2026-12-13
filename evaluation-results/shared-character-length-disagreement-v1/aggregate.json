@@ -1,0 +1,37 @@
+{
+  "common_strict_pairs": 63,
+  "leave_one_story_out": {
+    "common_pairs_range": [
+      20,
+      24
+    ],
+    "difference_range": [
+      "5/21",
+      "3/5"
+    ],
+    "negative": 0,
+    "positive": 12,
+    "replicates": 12,
+    "zero": 0
+  },
+  "opposite_direction_outcomes": {
+    "cwr": {
+      "matches": 18,
+      "opposes": 8,
+      "ties": 0
+    },
+    "direct": {
+      "matches": 6,
+      "opposes": 4,
+      "ties": 16
+    },
+    "words": {
+      "matches": 8,
+      "opposes": 18,
+      "ties": 0
+    }
+  },
+  "opposite_direction_pairs": 26,
+  "policy": "shared_character_length_disagreement_aggregate_v1",
+  "selected_stories": 12
+}
