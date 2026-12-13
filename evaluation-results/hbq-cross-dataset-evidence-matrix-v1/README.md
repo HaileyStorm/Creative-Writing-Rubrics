@@ -22,12 +22,23 @@ This version collects selected **already published** CWR-related results so thei
 
 TTCW's [source report](../hbq-human-alignment-ttcw-expert-v1/README.md) documents the original endpoint-specific bootstrap, score coverage and failed candidate. Its [reference-sensitivity supplement](../hbq-ttcw-expert-reference-sensitivity-v1/README.md) describes disagreement and deterministic ballot-removal envelopes, not a human ceiling. PsychDepth's original primary comparison covers 600 of 790 planned pair-reader slots: equal-premise PDS-minus-CWR agreement credit **+0.0556**, with missing-data completion bounds **−0.1746 to +0.2997**; those bounds are not confidence intervals. The [PsychDepth report](../hbq-psychdepth-reader-alignment-v1/README.md), [poetry report](../hbq-poetry-reader-alignment-v1/README.md), and [Dryad report](../hbq-dryad-matched-methods-development-v1/README.md) carry the original denominators, scope and qualifications. Pair credits assign half credit to applicable ties; their exact definitions and averaging differ by report.
 
+## Later matched development studies
+
+| Dataset and source reference | Scope and arms | Available / planned | Result | Important limit |
+| --- | --- | --- | --- | --- |
+| [WPB writing-prompt preferences](../hbq-wpb-seven-pair-development-v1/README.md), existing reader preference records | Sol/high CWR baseline, fixed-verdict ladder projection, direct pairwise and length | 7 / 7 selected pairs | Baseline and candidate each match 3/7, direct 4/7, length 6/7. | Exposed, selected development set; in a post-hoc strict report-comparability check six pairs are unavailable. Candidate shares baseline votes. |
+| [NarraDetect](../hbq-narradetect-novel-pilot-v1/README.md), source-reported trained student coder fields | 12 novel excerpts, three selected CWR leaves and direct ratings | 28, 6 and 1 common evaluable coder/pair slots for agency, event and world; 90 planned each | CWR / direct mean credits: 0.500 / 0.696, 0.500 / 0.917, 1.000 / 1.000 respectively. | Leaves and source dimensions measure different constructs; CWR agency/event credits are all ties. The world result has one slot. Not whole-novel quality. |
+| [Sigma](../hbq-sigma-human-passages-v1/README.md), source-labeled human ratings | 25 human-written passages, four selected CWR leaves and six direct ratings | 25 / 25 passages; 250 matched-label pair/reviewer slots per dimension | Coherence-related CWR / direct credit 0.512 / 0.626; the all-cross-review sensitivity gives 0.508 / 0.600. | Cross-passage reviewer-label identity is unverified, the two summaries estimate different quantities, and the CWR leaf differs from general coherence. Slots are dependent. |
+
+These are small, exposed or exposure-uncertain development panels. Reference populations, scales, constructs and dependence differ; these results are not a pooled leaderboard or independent confirmation. Source reports retain the other dimensions, reference agreement, missingness and supplemental analyses.
+
 ## Mechanism studies without human-reference conclusions
 
 | Study | Completed comparison | Finding | Important limit |
 | --- | --- | --- | --- |
 | [PsychDepth paired encoding probe](../hbq-psychdepth-paired-encoding-v1/README.md) | Three selected stories; recorded and alternative decoding, six saved requests | Cleanliness and typography changed NO to YES on 3/3 pairs; punctuation changed on 2/3. | The reader-facing encoding is unknown; this is a small development probe, not human alignment or a population effect. |
 | [TTCW instruction comparison](../hbq-ttcw-calibration-matched-development-v1/README.md) | Four selected synthetic stories; original and calibrated instructions, 56 matched criterion positions | Four positions changed and 52 retained the same state. | No human labels; a single agent review is not independent human validation, and the original process exit was unavailable. |
+| [Cross-form revision feedback](../hbq-revision-feedback-cross-form-v1/README.md) | Six selected synthetic roots across stories, poems and novel excerpts; 12 two-order comparisons and 12 selected-criterion assessments | Generic revision favored 3, CWR-guided 2, order-discordant 1; both revisions YES on the selected criterion for 5/6 roots. | Same-model judging and selected source defects; no human reference or clean causal attribution. |
 
 These studies investigate possible mechanisms. Their counts overlap or differ in unit from the human-reference panels above and must not be added to them.
 
@@ -79,3 +90,5 @@ The separately versioned `build_public_index_v2.py` retains the original index a
 `build_public_index_v3.py` retains v2 and adds the matched-ten HANNA aggregate and four published repeatability and batch summaries. It accepts an optional `--evaluation-root` for an alternate complete report tree. These selected summaries overlap prior cohorts and do not constitute the program-wide request or leaf census.
 
 `build_public_index_v4.py` retains v3 and includes the Storyboard length-field audit and correction. Prefer v4 when consuming that selected summary; the earlier versions retain their original field names and meanings for reproducibility.
+
+`build_public_index_v5.py` retains v4 and links the published WPB, NarraDetect, Sigma and cross-form revision aggregates and their sensitivity summaries with source hashes. It does not combine their units or complete the program-wide matrix.
