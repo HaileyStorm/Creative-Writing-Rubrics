@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "common_cases": 23,
+    "planned_cases": 24,
+    "reference_ties": 2
+  },
+  "methods": {
+    "cwr": {
+      "matches": 17,
+      "opposite": 24,
+      "ties": 210
+    },
+    "direct": {
+      "matches": 102,
+      "opposite": 22,
+      "ties": 127
+    },
+    "inverse_length": {
+      "matches": 137,
+      "opposite": 113,
+      "ties": 1
+    }
+  },
+  "reported_score_summaries": {
+    "available_cases_by_field": {
+      "cwr": 23,
+      "direct": 23,
+      "reader": 23,
+      "words": 24
+    },
+    "cwr_common_case_scores": {
+      "max": 100.0,
+      "mean": 98.97698260869565,
+      "min": 88.2353
+    },
+    "cwr_coverage": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0
+    },
+    "cwr_status_counts": {
+      "SCORED": 23
+    },
+    "direct_common_case_scores": {
+      "max": 9,
+      "mean": 8.391304347826088,
+      "min": 8
+    }
+  },
+  "source_aggregate_sha256": "f7989d13a797a06e05ec42f9237180b19ab9714991fd8d24a2eefbd6214d765e"
+}
