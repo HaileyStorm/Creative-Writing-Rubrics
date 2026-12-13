@@ -1,0 +1,99 @@
+{
+  "inputs_sha256": {
+    "rated-pilot-analysis-v1.json": "9fbf8b7937612a70a9e74d37c1684ad29b30f0d684c106ba7feef25e8cc4b343",
+    "rated-pilot-predictions-freeze-v1.json": "d006098e1ce8faae6d04381f70e4fc203c48a6db88c4060f597226efd0e6453f",
+    "ratings-source-a244.csv": "a244cf3157ed76f1cc48917d5c92af953ce79ef2774f2223b724248741f935dd"
+  },
+  "limitations": [
+    "Only the 20 original strict-mean pairs with predictions from all three methods are stressed.",
+    "Retain a single one-of-two recorded rating choice per story across every pair in a panel; source rater labels do not establish identity or a matched-reader design.",
+    "Stress reference ties stay in the fixed denominator and give all methods half credit, so their paired difference is zero.",
+    "Panel extrema are deterministic sensitivity to recorded choices, not a confidence interval, sampling distribution, population claim or human reliability ceiling.",
+    "Cases and pairs share openings and may reuse readers. Results use prior-opened development data.",
+    "The CSV is parsed in process; liking values are interpreted only for the 18 selected stories. No identifiers, prose, ratings or selected pair identities are written."
+  ],
+  "policy": "sitw_liking_reference_choice_sensitivity_v1",
+  "results": {
+    "coherent_stress": {
+      "equal_group_paired_difference_extrema": {
+        "cwr_minus_direct": {
+          "one_saved_rating_per_story_max": {
+            "decimal": 0.11333333333333333,
+            "exact": "17/150"
+          },
+          "one_saved_rating_per_story_min": {
+            "decimal": -0.09666666666666666,
+            "exact": "-29/300"
+          },
+          "original_mean_rating_reference": {
+            "decimal": 0.07333333333333333,
+            "exact": "11/150"
+          }
+        },
+        "cwr_minus_words": {
+          "one_saved_rating_per_story_max": {
+            "decimal": 0.26,
+            "exact": "13/50"
+          },
+          "one_saved_rating_per_story_min": {
+            "decimal": -0.23333333333333334,
+            "exact": "-7/30"
+          },
+          "original_mean_rating_reference": {
+            "decimal": -0.02,
+            "exact": "-1/50"
+          }
+        }
+      },
+      "groups": 5,
+      "retained_pairs_per_panel": 20,
+      "row_choice_patterns_including_equal_values": 262144
+    },
+    "pair_reference_stability": {
+      "reversal_only": 6,
+      "strict_direction_always_preserved": 7,
+      "tie_and_reversal": 6,
+      "tie_only": 1
+    },
+    "possible_reversal_pairs": 12,
+    "possible_tie_pairs": 7,
+    "primary_pair_partition": {
+      "common_evaluable_pairs": 20,
+      "missing_prediction_pairs": 3,
+      "planned_pairs": 25,
+      "reference_ties": 2
+    },
+    "stable_subset": {
+      "equal_group_credit": {
+        "cwr": {
+          "decimal": 0.6666666666666666,
+          "exact": "2/3"
+        },
+        "direct": {
+          "decimal": 0.6666666666666666,
+          "exact": "2/3"
+        },
+        "words": {
+          "decimal": 0.5833333333333334,
+          "exact": "7/12"
+        }
+      },
+      "groups": 3,
+      "pairs": 7,
+      "pooled_pair_credit": {
+        "cwr": {
+          "decimal": 0.7142857142857143,
+          "exact": "5/7"
+        },
+        "direct": {
+          "decimal": 0.7142857142857143,
+          "exact": "5/7"
+        },
+        "words": {
+          "decimal": 0.5714285714285714,
+          "exact": "4/7"
+        }
+      }
+    }
+  }
+}
