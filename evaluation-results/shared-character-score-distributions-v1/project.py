@@ -54,7 +54,7 @@ def main():
                                "at_or_below_10": sum(v <= 10 for v in cwr),
                                "at_or_above_90": sum(v >= 90 for v in cwr)},
               "direct_1_to_5": {axis: stats(values) for axis, values in direct.items()}}
-    sys.stdout.write(json.dumps(result, indent=2, sort_keys=True) + "\n")
+    sys.stdout.buffer.write((json.dumps(result, indent=2, sort_keys=True) + "\n").encode("utf-8"))
 
 
 if __name__ == "__main__":
