@@ -1,0 +1,54 @@
+{
+  "common_pairs": 63,
+  "limits": [
+    "Post-hoc groups defined by direct model outputs, not randomized interventions.",
+    "Pairs share 12 selected stories; reader identity, exposure and display remain uncertain.",
+    "Full source CSV is read locally; only aggregate outcomes are output.",
+    "No new model calls, reader labels, candidate promotion or independent validation."
+  ],
+  "policy": "shared_character_direct_tie_sensitivity_v1",
+  "subgroups": {
+    "direct_directional": {
+      "cwr_minus_direct": "2/39",
+      "outcomes": {
+        "cwr": {
+          "matches": 30,
+          "opposes": 9,
+          "ties": 0
+        },
+        "direct": {
+          "matches": 28,
+          "opposes": 11,
+          "ties": 0
+        },
+        "words": {
+          "matches": 23,
+          "opposes": 14,
+          "ties": 2
+        }
+      },
+      "pairs": 39
+    },
+    "direct_tie": {
+      "cwr_minus_direct": "1/6",
+      "outcomes": {
+        "cwr": {
+          "matches": 16,
+          "opposes": 8,
+          "ties": 0
+        },
+        "direct": {
+          "matches": 0,
+          "opposes": 0,
+          "ties": 24
+        },
+        "words": {
+          "matches": 10,
+          "opposes": 12,
+          "ties": 2
+        }
+      },
+      "pairs": 24
+    }
+  }
+}
