@@ -1,0 +1,173 @@
+{
+  "comparator_scalar": {
+    "at_ceiling": 0,
+    "at_floor": 2,
+    "available": 10,
+    "distinct_values": 4,
+    "maximum": 6.0,
+    "mean": 3.1,
+    "minimum": 1.0,
+    "near_ceiling_ge_90_percent": 0,
+    "near_floor_le_10_percent": 2,
+    "scale": [
+      1,
+      7
+    ],
+    "tied_pairs": 10
+  },
+  "comparator_status_counts": {
+    "SCORED": 10
+  },
+  "cwr_hard_gate_counts": {
+    "VALID": 10
+  },
+  "cwr_saved_bound_width_points": {
+    "maximum": 4.7308,
+    "mean": 0.91426,
+    "minimum": 0.0
+  },
+  "cwr_saved_coverage": {
+    "maximum": 1.0,
+    "mean": 0.996,
+    "minimum": 0.99
+  },
+  "cwr_scalar": {
+    "at_ceiling": 0,
+    "at_floor": 0,
+    "available": 10,
+    "distinct_values": 10,
+    "maximum": 85.5016,
+    "mean": 40.60272,
+    "minimum": 8.6796,
+    "near_ceiling_ge_90_percent": 0,
+    "near_floor_le_10_percent": 2,
+    "scale": [
+      0,
+      100
+    ],
+    "tied_pairs": 0
+  },
+  "cwr_status_counts": {
+    "SCORED": 10
+  },
+  "inputs": {
+    "analysis_sha256": "54ad8f69899620ea51621a70a2bffb873177a6c1779ad718690912b128c20d8c",
+    "held_sha256": "6e7231b371d64b627fc05bbd0339f24a7567f122c24d4b6d7ffee92501446bf3",
+    "plan_sha256": "093a9d99febbdf334b7c6c9e06866458dd2d195eb7006a3483cd54cb17a3f9c1"
+  },
+  "limitations": [
+    "Stopped, sequential development prefix; 15 of 25 cases and three of five prompt groups are missing.",
+    "Two reader identifiers are not independently authenticated people; cases and pairs are dependent.",
+    "CWR and comparator ran sequentially under different methods; no causal superiority or population inference follows.",
+    "Bounds are scorer assessment bounds, not confidence intervals or guaranteed completion envelopes.",
+    "Saved hash bindings do not independently authenticate native provider, human presentation, execution or remote settlement.",
+    "Original partial request remains held with no resend; no new judgments or reference labels are created."
+  ],
+  "matched_comparisons": {
+    "A_overall": {
+      "common_cases": 10,
+      "equal_prompt_strict_pair_credit": {
+        "aa": 0.8944444444444445,
+        "aa_minus_cwr": -0.05555555555555555,
+        "basis": "equal mean over prompt groups with at least one shared strict-reference pair",
+        "cwr": 0.95,
+        "groups_with_strict_pairs": 2,
+        "groups_without_strict_pairs": 3,
+        "planned_prompt_groups": 5
+      },
+      "pair_status": {
+        "missing_incomplete_cases": 30,
+        "reference_tie": 1,
+        "strict_reference": 19
+      },
+      "strict_reference_pair_credit": {
+        "aa": 0.8947368421052632,
+        "aa_minus_cwr": -0.05263157894736842,
+        "cwr": 0.9473684210526315
+      },
+      "within_prompt_planned_pairs": 50
+    },
+    "A_quality": {
+      "common_cases": 10,
+      "equal_prompt_strict_pair_credit": {
+        "aa": 0.9375,
+        "aa_minus_cwr": -0.0625,
+        "basis": "equal mean over prompt groups with at least one shared strict-reference pair",
+        "cwr": 1.0,
+        "groups_with_strict_pairs": 2,
+        "groups_without_strict_pairs": 3,
+        "planned_prompt_groups": 5
+      },
+      "pair_status": {
+        "missing_incomplete_cases": 30,
+        "reference_tie": 4,
+        "strict_reference": 16
+      },
+      "strict_reference_pair_credit": {
+        "aa": 0.9375,
+        "aa_minus_cwr": -0.0625,
+        "cwr": 1.0
+      },
+      "within_prompt_planned_pairs": 50
+    },
+    "B_overall": {
+      "common_cases": 10,
+      "equal_prompt_strict_pair_credit": {
+        "aa": 0.8611111111111112,
+        "aa_minus_cwr": -0.08333333333333333,
+        "basis": "equal mean over prompt groups with at least one shared strict-reference pair",
+        "cwr": 0.9444444444444444,
+        "groups_with_strict_pairs": 2,
+        "groups_without_strict_pairs": 3,
+        "planned_prompt_groups": 5
+      },
+      "pair_status": {
+        "missing_incomplete_cases": 30,
+        "reference_tie": 2,
+        "strict_reference": 18
+      },
+      "strict_reference_pair_credit": {
+        "aa": 0.8611111111111112,
+        "aa_minus_cwr": -0.08333333333333333,
+        "cwr": 0.9444444444444444
+      },
+      "within_prompt_planned_pairs": 50
+    },
+    "B_quality": {
+      "common_cases": 10,
+      "equal_prompt_strict_pair_credit": {
+        "aa": 0.8888888888888888,
+        "aa_minus_cwr": -0.05555555555555555,
+        "basis": "equal mean over prompt groups with at least one shared strict-reference pair",
+        "cwr": 0.9444444444444444,
+        "groups_with_strict_pairs": 2,
+        "groups_without_strict_pairs": 3,
+        "planned_prompt_groups": 5
+      },
+      "pair_status": {
+        "missing_incomplete_cases": 30,
+        "reference_tie": 5,
+        "strict_reference": 15
+      },
+      "strict_reference_pair_credit": {
+        "aa": 0.8666666666666667,
+        "aa_minus_cwr": -0.06666666666666667,
+        "cwr": 0.9333333333333333
+      },
+      "within_prompt_planned_pairs": 50
+    }
+  },
+  "policy": "arabic_poetry_stopped_prefix_aggregate_v1",
+  "scope": {
+    "completed_cases": 10,
+    "completed_prompt_groups": 2,
+    "incomplete_cases": 15,
+    "planned_cases": 25,
+    "planned_prompt_groups": 5,
+    "rater_axes": [
+      "overall",
+      "quality"
+    ],
+    "readers": 2
+  }
+}
