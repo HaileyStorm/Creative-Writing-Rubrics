@@ -1,0 +1,114 @@
+{
+  "dimensions": {
+    "coherence": {
+      "all_cross_reviews": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.508,
+          "direct": 0.6
+        },
+        "groups": 5,
+        "slots": 1250
+      },
+      "matching_labels": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.512,
+          "direct": 0.626
+        },
+        "groups": 5,
+        "slots": 250
+      },
+      "mean_rating": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.5,
+          "direct": 0.78
+        },
+        "groups": 5,
+        "slots": 50
+      }
+    },
+    "engagement": {
+      "all_cross_reviews": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.4796,
+          "direct": 0.532
+        },
+        "groups": 5,
+        "slots": 1250
+      },
+      "matching_labels": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.488,
+          "direct": 0.538
+        },
+        "groups": 5,
+        "slots": 250
+      },
+      "mean_rating": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.45,
+          "direct": 0.5599999999999999
+        },
+        "groups": 5,
+        "slots": 50
+      }
+    },
+    "grammar": {
+      "all_cross_reviews": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.536,
+          "direct": 0.6164
+        },
+        "groups": 5,
+        "slots": 1250
+      },
+      "matching_labels": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.536,
+          "direct": 0.6140000000000001
+        },
+        "groups": 5,
+        "slots": 250
+      },
+      "mean_rating": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.5599999999999999,
+          "direct": 0.72
+        },
+        "groups": 5,
+        "slots": 50
+      }
+    },
+    "language_use": {
+      "all_cross_reviews": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.4412,
+          "direct": 0.5408000000000001
+        },
+        "groups": 5,
+        "slots": 1250
+      },
+      "matching_labels": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.434,
+          "direct": 0.54
+        },
+        "groups": 5,
+        "slots": 250
+      },
+      "mean_rating": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.4,
+          "direct": 0.6
+        },
+        "groups": 5,
+        "slots": 50
+      }
+    }
+  },
+  "freeze_sha256": "0068e0159fad863c0ff0defb1c27b861f86f2a6a5b9edb681dbd9e08f53ac8d1",
+  "limitations": "Different estimands, not alternative confidence intervals. Matching labels assumes cross-passage identity; source documentation inspected does not establish that identity. All-cross reviews include both label-matched and unmatched pairs and do not require that assumption. Means use the same five ratings, not independent consensus or ground truth. Ratings and comparisons are dependent; source human provenance and passage presentation remain unverified. Dataset exposure and construct mismatch make this developmental, not confirmation or model ranking.",
+  "method": "Within each prompt and passage pair compare matching reviewer labels, all 25 cross-passage review pairs, or the two passage mean ratings. Score direction agreement as one, disagreement zero, any tie one half; average prompt groups equally.",
+  "policy": "sigma_reviewer_linkage_sensitivity_v1",
+  "prior_aggregate_sha256": "a9e896ceddddab3ba9f372e75febfdce7b6adff1839a2ad39be1f3fdf208527f",
+  "source_sha256": "f9df75051663ed73c03ec8b6fdb99a6954da0d97cd7214df2494f45b4715e358"
+}

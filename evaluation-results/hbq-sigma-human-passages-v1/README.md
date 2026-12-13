@@ -2,7 +2,7 @@
 
 This study assessed 25 source-described human-written passages from five selected prompt groups, with five writers per group. A CWR arm judged four selected leaves, and a separately prompted Sol/high arm rated six dimensions on a half-point 1–5 scale. After the original serial run completed, the predictions were frozen and saved native receipts replayed before the selected existing human reviews were interpreted. No new human labels were created.
 
-Within each prompt group, the analysis compares every passage pair against each recorded reviewer. The same available slots are used for CWR and the direct arm. Agreement receives one point, opposition zero, and a tie by either the reviewer or model one half; each prompt group's credit is averaged equally. These are **not strict-agreement percentages**. On this panel each of the four dimensions had 250 matched pair/reviewer slots across five groups:
+Within each prompt group, the original analysis compares every passage pair by matching reviewer labels across the two records. The inspected source card does not establish that a label refers to the same person across passages; these original results are conditional on that linkage. The same available slots are used for CWR and the direct arm. A linkage-free sensitivity appears below. Agreement receives one point, opposition zero, and a tie by either the reviewer or model one half; each prompt group's credit is averaged equally. These are **not strict-agreement percentages**. On this panel each of the four dimensions had 250 matched pair/reviewer slots across five groups:
 
 | Human dimension and selected CWR leaf | CWR mean credit | Direct mean credit |
 | --- | ---: | ---: |
@@ -54,3 +54,18 @@ Each of the 25 selected passages has five source-labeled human reviews. For each
 The aggregate also gives linear-distance weighted agreement, a corresponding pooled-marginal chance correction, and percentile intervals from all 3,125 resamples of the five prompt groups. Five clusters make these intervals unstable. The exact-category kappa is affected by the rating distribution and treats a half-point disagreement like a four-point disagreement; the distance-weighted results answer a different question. Neither statistic is a human performance ceiling, and neither is directly comparable to the earlier within-prompt model ranking credit. The source reports human reviews, but reviewer identities, independence, qualifications and presentation were not independently authenticated; labels are linked only within each passage here. Overall incorporates other dimensions. The [dataset card](https://huggingface.co/datasets/sigma-ai-research/creative_writing) describes the rating scale and multiple human reviews.
 
 Run `python interreviewer_agreement.py <private-study-directory>` to reproduce `interreviewer-agreement-v1.json` from the pinned private source, freeze and prior analysis. It reads selected ratings and passage bytes in memory but outputs aggregate results only.
+
+## Reviewer-linkage sensitivity
+
+The original pairwise reference uses matching source reviewer labels across passages. The [source card](https://huggingface.co/datasets/sigma-ai-research/creative_writing) describes multiple reviews but, in the documentation inspected, does not establish that each reviewer label is a stable person identifier across passages. We therefore recomputed the original results and compared them with every cross-passage combination of the five reviews, which does not require that identity assumption. The matched-label method uses 250 reviewer/passage-pair slots; the all-cross method uses 1,250 combinations of those same ratings, **not** 1,250 independent observations.
+
+| Dimension | Matched-label CWR / direct | All-cross CWR / direct |
+| --- | ---: | ---: |
+| Grammar | 0.536 / 0.614 | 0.536 / 0.616 |
+| Coherence | 0.512 / 0.626 | 0.508 / 0.600 |
+| Language use | 0.434 / 0.540 | 0.441 / 0.541 |
+| Engagement | 0.488 / 0.538 | 0.480 / 0.532 |
+
+Both use the original half-credit tie rule and equally weighted prompt groups. The all-cross result includes label-matched combinations and has a different estimand; it is not a correction proving the matching labels wrong. The aggregate additionally compares passage mean ratings, a third estimand rather than independent consensus. These post-hoc development sensitivities retain the small clustered sample, construct mismatch, source-provenance and exposure limitations. The retrospective binary oracle above remains conditional on the original matched-label analysis.
+
+Run `python reviewer_linkage_sensitivity.py <private-study-directory>` to reproduce `reviewer-linkage-sensitivity-v1.json` from the pinned private source, freeze and prior analysis; it reads selected ratings and passage bytes in memory but emits only aggregates.
