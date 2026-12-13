@@ -1,0 +1,51 @@
+{
+  "cwr_0_to_100": {
+    "all_pairs": 66,
+    "at_or_above_90": 0,
+    "at_or_below_10": 0,
+    "distinct_scores": 12,
+    "n": 12,
+    "tied_pairs": 0
+  },
+  "direct_1_to_5": {
+    "clarity": {
+      "all_pairs": 66,
+      "distinct_scores": 4,
+      "n": 12,
+      "tied_pairs": 19
+    },
+    "consistency": {
+      "all_pairs": 66,
+      "distinct_scores": 4,
+      "n": 12,
+      "tied_pairs": 15
+    },
+    "fluency": {
+      "all_pairs": 66,
+      "distinct_scores": 2,
+      "n": 12,
+      "tied_pairs": 30
+    },
+    "interestingness": {
+      "all_pairs": 66,
+      "distinct_scores": 3,
+      "n": 12,
+      "tied_pairs": 25
+    },
+    "meaning": {
+      "all_pairs": 66,
+      "distinct_scores": 3,
+      "n": 12,
+      "tied_pairs": 25
+    },
+    "storyness": {
+      "all_pairs": 66,
+      "distinct_scores": 4,
+      "n": 12,
+      "tied_pairs": 16
+    }
+  },
+  "input_sha256": "aa8b9ee3d327658a1cad22c50e0be29245b1f9dd221fe0e05cecda092435b7af",
+  "planned_cases": 12,
+  "policy": "shared_character_public_scalar_distribution_v1"
+}

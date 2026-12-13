@@ -1,0 +1,11 @@
+# Shared-Character: score distributions on a development sample
+
+This supplement describes the predictions from the existing [matched 12-story development comparison](../shared-character-matched-development-v1/REPORT.md). All 12 CWR and direct-judge predictions were admitted. It adds no model calls or reader labels.
+
+The CWR overall score has a 0–100 scale. Its 12 scores were distinct: none of the 66 unordered story pairs tied, and none fell in the inclusive near-floor (0–10) or near-ceiling (90–100) bands. On the direct judge's integer 1–5 scales, the six separate axes used two to four distinct values, with 15–30 tied pairs out of 66. Direct interestingness had three distinct values and 25 tied pairs; direct fluency had two distinct values and 30 tied pairs.
+
+The scales have very different resolution: a five-category score necessarily limits how many distinct values can occur. These statistics describe spread and ties on this small selected panel; they do not establish which method distinguishes quality better, accuracy against reader judgments, calibration, or an improvement to CWR. The 66 pairs share stories and conditions and are not independent observations. Scores also measure different constructs: the CWR score is an overall rubric result, while the direct axes are separate judgments. Coverage is not reported as a confidence measure.
+
+The prediction freeze was created before the original reference comparison. This supplement was prepared after those comparison results were known, so it is an outcome-informed development analysis. Source selection, short texts, potential exposure and reader-identity limitations remain as in the original report. The reported near-extreme bands are affine 10% intervals of CWR's declared range, not percentile ranks in a population.
+
+`aggregate.json` contains only totals and tie counts; it omits histograms, individual scores and case identities. `project.py` regenerates it from the exact retained private prediction freeze identified by hash. It does not recreate the original model calls, their native receipts or the reference joins; those were checked separately in the original study. The private prediction freeze and story texts are not published.
