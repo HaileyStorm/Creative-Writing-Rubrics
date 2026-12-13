@@ -1,0 +1,95 @@
+{
+  "cases": 25,
+  "dimensions": {
+    "coherence": {
+      "cwr_leaf": "craft.narrative.plot_and_causality.causal_chain",
+      "cwr_mean_credit": 0.512,
+      "cwr_model_ties": 230,
+      "cwr_states": {
+        "NO": 1,
+        "YES": 24
+      },
+      "direct_distinct_values": 4,
+      "direct_exact_scale_ceiling_count": 0,
+      "direct_exact_scale_floor_count": 0,
+      "direct_mean_credit": 0.626,
+      "direct_model_ties": 80,
+      "direct_near_ceiling_count": 0,
+      "direct_near_floor_count": 0,
+      "direct_observed_maximum": "4",
+      "direct_observed_minimum": "2.5",
+      "direct_rating_dimension": "coherence",
+      "matched_pair_reviewer_slots": 250
+    },
+    "engagement": {
+      "cwr_leaf": "craft.narrative.narrative_momentum.voice_pull",
+      "cwr_mean_credit": 0.488,
+      "cwr_model_ties": 140,
+      "cwr_states": {
+        "NO": 18,
+        "YES": 7
+      },
+      "direct_distinct_values": 2,
+      "direct_exact_scale_ceiling_count": 0,
+      "direct_exact_scale_floor_count": 0,
+      "direct_mean_credit": 0.538,
+      "direct_model_ties": 140,
+      "direct_near_ceiling_count": 0,
+      "direct_near_floor_count": 0,
+      "direct_observed_maximum": "3.5",
+      "direct_observed_minimum": "3",
+      "direct_rating_dimension": "engagement",
+      "matched_pair_reviewer_slots": 250
+    },
+    "grammar": {
+      "cwr_leaf": "core.mechanics_and_presentation.grammar",
+      "cwr_mean_credit": 0.536,
+      "cwr_model_ties": 180,
+      "cwr_states": {
+        "NO": 21,
+        "YES": 4
+      },
+      "direct_distinct_values": 5,
+      "direct_exact_scale_ceiling_count": 0,
+      "direct_exact_scale_floor_count": 0,
+      "direct_mean_credit": 0.6140000000000001,
+      "direct_model_ties": 30,
+      "direct_near_ceiling_count": 0,
+      "direct_near_floor_count": 0,
+      "direct_observed_maximum": "4",
+      "direct_observed_minimum": "2",
+      "direct_rating_dimension": "grammar_cohesion",
+      "matched_pair_reviewer_slots": 250
+    },
+    "language_use": {
+      "cwr_leaf": "core.voice_and_stylistic_identity.distinctive",
+      "cwr_mean_credit": 0.434,
+      "cwr_model_ties": 160,
+      "cwr_states": {
+        "NO": 19,
+        "YES": 6
+      },
+      "direct_distinct_values": 3,
+      "direct_exact_scale_ceiling_count": 0,
+      "direct_exact_scale_floor_count": 0,
+      "direct_mean_credit": 0.54,
+      "direct_model_ties": 100,
+      "direct_near_ceiling_count": 0,
+      "direct_near_floor_count": 0,
+      "direct_observed_maximum": "3.5",
+      "direct_observed_minimum": "2.5",
+      "direct_rating_dimension": "language_use",
+      "matched_pair_reviewer_slots": 250
+    }
+  },
+  "limitations": [
+    "The CWR items are binary criteria, not a full scalar CWR score; YES/NO prevalence is not a whole-rubric floor or ceiling.",
+    "Each pair is represented for multiple reviewers, so 250 pair/reviewer slots are dependent and are not 250 independent pairs.",
+    "A tie by either model or reviewer receives half credit; this is not strict accuracy.",
+    "Different selected craft and human dimensions, missing original premises, repeated writers/reviewers and prior exposure limit interpretation.",
+    "This is a descriptive development analysis, not human validation, a causal comparison or candidate promotion."
+  ],
+  "policy": "sigma_passage_concentration_v1",
+  "scale_definition": "Direct ratings are on a 1\u20135 scale; near extremes use the inclusive bottom/top 10% of that range (<=1.4 and >=4.6).",
+  "source_aggregate_sha256": "d7f1661f5a991b3b104bd780990c85005185c0a9070db7db08490d0f23554c41"
+}
