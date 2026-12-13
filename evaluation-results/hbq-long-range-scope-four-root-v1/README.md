@@ -11,7 +11,8 @@ the missing quotation does not establish that those judgments were wrong.
 The question was whether excluding the long-range repetition criterion
 (`penalty.repetition.long_range`) for a declared standalone-story scope
 could avoid inappropriate activation while retaining it for a manuscript. The
-unchanged comparison sentinel was `penalty.repetition.explanation`. The study used four newly AI-authored roots:
+unchanged comparison sentinel was `penalty.repetition.explanation`. The study
+used four newly AI-authored roots:
 two standalone stories and two three-chapter miniatures. Each standalone was
 judged with and without its headings under both baseline and treatment. Two
 draws per miniature were shared between views because the eligible manuscript
@@ -35,6 +36,15 @@ also admits a plausible alternative literary interpretation. The sentinel
 change in one repeated manuscript draw is a separate repeatability observation;
 shared manuscript views are not independent treatment draws. The heading
 variants and 12 calls likewise do not make 12 independent roots.
+
+An independent agent later examined the four manuscript judgments against
+their source texts without consulting the expected-direction key or aggregate.
+It found all three summary-only explanations traceable to the texts and
+materially supportive of their interpretations, while identifying overstated
+details and plausible alternative readings. The one supplied quotation was
+present in all three chapters of its manuscript. This review clarifies the
+evidence; it is not a human label and does not change the predeclared
+inconclusive decision.
 
 This result does not support introducing the scope rule as an improved default.
 There was no full-bank score or net-penalty comparison, no human validation, and
