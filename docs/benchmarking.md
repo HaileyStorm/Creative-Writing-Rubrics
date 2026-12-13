@@ -130,11 +130,13 @@ affecting questions while holding the other verdicts and task contract fixed:
 python -m hbqrs.scoring_completion_envelope prose.short_story verdicts.json --artifact-id STORY_ID
 ```
 
-For new structured files, add `--input-policy unique_keys_finite_v1` to reject
+For new structured files, add `--input-policy unique_keys_finite_jsonl_lf_v2` to reject
 duplicate keys and non-finite or non-JSON-compatible values in the verdict file
-and any supplied task contract. The output records this policy and the exact
-file-byte hashes. The default `historical_v1` parser preserves earlier command
-behavior; strict import admission alone does not detect keys discarded by that
+and any supplied task contract. For JSONL, this version separates records only on LF,
+so valid literal Unicode separators inside strings are preserved; CRLF is accepted.
+The previous `unique_keys_finite_v1` retains its historical `splitlines()` behavior
+for replay. The output records the selected policy and exact file-byte hashes.
+The default `historical_v1` parser preserves earlier command behavior; strict import admission alone does not detect keys discarded by that
 parser. This option does not authenticate sources or validate evidence against
 the artifact, and it does not apply to already-parsed Python API inputs.
 

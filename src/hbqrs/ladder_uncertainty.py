@@ -20,7 +20,7 @@ import yaml
 from . import core, scoring_v2
 from .paths import bundles_path, registry_path
 from .repeatability import canonical_json_sha256
-from .strict_input import POLICY as STRICT_INPUT_POLICY, load_structured_input
+from .strict_input import POLICY as STRICT_INPUT_POLICY, POLICIES as STRICT_INPUT_POLICIES, load_structured_input
 
 
 POLICY = "uncertainty_preserving_ladder_v1"
@@ -136,7 +136,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--admission-policy", default="strict_import_v1",
                         choices=("strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6", "historical_permissive_v1"))
     parser.add_argument("--input-policy", default="historical_v1",
-                        choices=("historical_v1", STRICT_INPUT_POLICY),
+                        choices=("historical_v1", *STRICT_INPUT_POLICIES),
                         help="structured-file parsing policy for verdicts and any task contract")
     args = parser.parse_args(argv)
     try:
@@ -145,7 +145,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         def read_input(path: Path) -> tuple[Any, str]:
             if args.input_policy == "historical_v1":
                 return _read_input(path)
-            value, receipt = load_structured_input(path)
+            value, receipt = load_structured_input(path, policy=args.input_policy)
             return value, receipt["sha256"]
 
         data, verdicts_sha256 = read_input(args.verdicts)

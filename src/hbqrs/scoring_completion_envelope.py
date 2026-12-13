@@ -21,7 +21,7 @@ import yaml
 
 from . import core, scoring_v2
 from .paths import bundles_path, registry_path
-from .strict_input import POLICY as STRICT_INPUT_POLICY, load_structured_input
+from .strict_input import POLICY as STRICT_INPUT_POLICY, POLICIES as STRICT_INPUT_POLICIES, load_structured_input
 
 POLICY = 'finite_scorer_completion_envelope_v2'
 REPLACEMENTS = ('NO', 'YES', 'NOT_APPLICABLE')
@@ -151,7 +151,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument('--artifact-id', required=True)
     parser.add_argument('--task-contract', type=Path)
     parser.add_argument('--admission-policy', choices=('strict_import_v1', 'strict_import_v2', 'strict_import_v3', 'strict_import_v4', 'strict_import_v5', 'strict_import_v6'), default='strict_import_v1')
-    parser.add_argument('--input-policy', choices=('historical_v1', STRICT_INPUT_POLICY), default='historical_v1',
+    parser.add_argument('--input-policy', choices=('historical_v1', *STRICT_INPUT_POLICIES), default='historical_v1',
                         help='structured-file parsing policy for verdicts and any task contract')
     parser.add_argument('--max-cases', type=int, default=MAX_CASES)
     args = parser.parse_args(argv)
@@ -160,7 +160,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     def read_input(path: Path) -> tuple[Any, str]:
         if args.input_policy == 'historical_v1':
             return _read_input(path)
-        value, receipt = load_structured_input(path)
+        value, receipt = load_structured_input(path, policy=args.input_policy)
         return value, receipt['sha256']
 
     data, verdicts_bytes_hash = read_input(args.verdicts)

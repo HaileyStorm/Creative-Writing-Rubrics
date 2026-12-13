@@ -16,6 +16,8 @@ import yaml
 from .core import HBQError
 
 POLICY = "unique_keys_finite_v1"
+JSONL_LF_POLICY = "unique_keys_finite_jsonl_lf_v2"
+POLICIES = (POLICY, JSONL_LF_POLICY)
 
 
 def _unique_object(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
@@ -76,8 +78,10 @@ def _check_tree(value: Any, active: set[int], checked: set[int]) -> None:
     checked.add(identity)
 
 
-def load_structured_input(path: str | Path) -> tuple[Any, dict[str, str]]:
+def load_structured_input(path: str | Path, *, policy: str = POLICY) -> tuple[Any, dict[str, str]]:
     """Read once and return parsed data with a source-byte digest and policy."""
+    if policy not in POLICIES:
+        raise HBQError("Unsupported structured input policy")
     source = Path(path)
     try:
         raw = source.read_bytes()
@@ -86,8 +90,9 @@ def load_structured_input(path: str | Path) -> tuple[Any, dict[str, str]]:
         if suffix == ".json":
             value = json.loads(text, object_pairs_hook=_unique_object, parse_constant=_reject_constant)
         elif suffix == ".jsonl":
+            lines = text.splitlines() if policy == POLICY else text.split("\n")
             value = [json.loads(line, object_pairs_hook=_unique_object, parse_constant=_reject_constant)
-                     for line in text.splitlines() if line.strip()]
+                     for line in lines if (line.strip() if policy == POLICY else line.strip(" \t\r"))]
         elif suffix in {".yaml", ".yml"}:
             value = yaml.load(text, Loader=_UniqueSafeLoader)
         else:
@@ -96,12 +101,12 @@ def load_structured_input(path: str | Path) -> tuple[Any, dict[str, str]]:
     except yaml.YAMLError:
         # PyYAML diagnostics can include private source lines; suppress the
         # chained traceback as well as replacing the displayed message.
-        raise HBQError(f"Invalid structured input under {POLICY}: invalid YAML") from None
+        raise HBQError(f"Invalid structured input under {policy}: invalid YAML") from None
     except (OSError, UnicodeError, ValueError, RecursionError) as exc:
-        raise HBQError(f"Invalid structured input under {POLICY}: {exc}") from exc
-    return value, {"policy": POLICY, "sha256": hashlib.sha256(raw).hexdigest()}
+        raise HBQError(f"Invalid structured input under {policy}: {exc}") from exc
+    return value, {"policy": policy, "sha256": hashlib.sha256(raw).hexdigest()}
 
 
-def load_verdict_input(path: str | Path) -> tuple[Any, dict[str, str]]:
+def load_verdict_input(path: str | Path, *, policy: str = POLICY) -> tuple[Any, dict[str, str]]:
     """Compatibility entry point for strict verdict-file parsing."""
-    return load_structured_input(path)
+    return load_structured_input(path, policy=policy)

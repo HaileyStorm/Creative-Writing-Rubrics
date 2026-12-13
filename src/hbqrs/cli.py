@@ -43,7 +43,7 @@ from .longform import segment_longform
 from .longform_runner_v2 import run_longform_judge
 from .weights import make_weight_profile, materialize_weight_profile
 from .batch import run_longform_batch
-from .strict_input import POLICY as STRICT_VERDICT_INPUT_POLICY, load_structured_input, load_verdict_input
+from .strict_input import POLICY as STRICT_VERDICT_INPUT_POLICY, POLICIES as STRICT_INPUT_POLICIES, load_structured_input, load_verdict_input
 
 
 def _load_registry(args: argparse.Namespace) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
@@ -282,11 +282,11 @@ def _cmd_score(args: argparse.Namespace) -> int:
     auxiliary_receipts: dict[str, dict[str, str] | None] = {"task_contract": None, "weight_profile": None}
 
     def read_auxiliary(path: str, kind: str) -> Any:
-        value, auxiliary_receipts[kind] = load_structured_input(path)
+        value, auxiliary_receipts[kind] = load_structured_input(path, policy=args.auxiliary_input_policy)
         return value
 
     weight_loader = (lambda path: read_auxiliary(path, "weight_profile")) if (
-        args.auxiliary_input_policy == STRICT_VERDICT_INPUT_POLICY
+        args.auxiliary_input_policy in STRICT_INPUT_POLICIES
     ) else load_data
     modules, bundle, weight_audit = materialize_weight_profile(
         modules,
@@ -295,15 +295,15 @@ def _cmd_score(args: argparse.Namespace) -> int:
     )
     scorer = score_bundle_v1 if args.report_version == 1 else score_bundle_v2
     input_receipt = None
-    if args.verdict_input_policy == STRICT_VERDICT_INPUT_POLICY:
-        value, input_receipt = load_verdict_input(args.verdicts)
+    if args.verdict_input_policy in STRICT_INPUT_POLICIES:
+        value, input_receipt = load_verdict_input(args.verdicts, policy=args.verdict_input_policy)
         verdicts = _normalize_verdict_records(value, reject_conflicting_compact_ids=True)
     else:
         verdicts = load_verdicts(
             args.verdicts, reject_conflicting_compact_ids=args.admission_policy in {"strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"}
         )
     contract_loader = (lambda path: read_auxiliary(path, "task_contract")) if (
-        args.auxiliary_input_policy == STRICT_VERDICT_INPUT_POLICY
+        args.auxiliary_input_policy in STRICT_INPUT_POLICIES
     ) else load_data
     task_contract = _load_task_contract(args.task_contract, loader=contract_loader)
     admission = validate_import_admission(
@@ -323,8 +323,8 @@ def _cmd_score(args: argparse.Namespace) -> int:
         report["import_admission"] = admission
     if input_receipt is not None:
         report["verdict_input"] = input_receipt
-    if args.auxiliary_input_policy == STRICT_VERDICT_INPUT_POLICY:
-        report["score_auxiliary_inputs"] = {"policy": STRICT_VERDICT_INPUT_POLICY, **auxiliary_receipts}
+    if args.auxiliary_input_policy in STRICT_INPUT_POLICIES:
+        report["score_auxiliary_inputs"] = {"policy": args.auxiliary_input_policy, **auxiliary_receipts}
     report["weight_profile"] = weight_audit
     write_data(args.output, report, fmt=args.format)
     return 0
@@ -700,12 +700,12 @@ def build_parser() -> argparse.ArgumentParser:
     score.add_argument("--task-contract", help="same frozen task contract used during judging")
     score.add_argument("--weight-profile", help="strict scoring-weight profile JSON/YAML")
     score.add_argument(
-        "--verdict-input-policy", choices=("historical_v1", STRICT_VERDICT_INPUT_POLICY),
+        "--verdict-input-policy", choices=("historical_v1", *STRICT_INPUT_POLICIES),
         default="historical_v1",
         help="opt in to unique keys and finite JSON-compatible verdict-file values",
     )
     score.add_argument(
-        "--auxiliary-input-policy", choices=("historical_v1", STRICT_VERDICT_INPUT_POLICY),
+        "--auxiliary-input-policy", choices=("historical_v1", *STRICT_INPUT_POLICIES),
         default="historical_v1",
         help="opt in to strict task-contract and weight-profile file parsing",
     )
@@ -868,7 +868,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     readiness.add_argument("output_dir", help="completed long-form workflow directory")
     readiness.add_argument(
-        "--input-policy", choices=("historical_v1", STRICT_VERDICT_INPUT_POLICY), default="historical_v1",
+        "--input-policy", choices=("historical_v1", *STRICT_INPUT_POLICIES), default="historical_v1",
         help="opt in to unique keys and finite values in saved report and score JSON",
     )
     readiness.set_defaults(func=_cmd_workflow_readiness)

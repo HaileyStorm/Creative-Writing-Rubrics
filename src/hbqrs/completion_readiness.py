@@ -179,7 +179,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     import argparse
     from pathlib import Path
     from .paths import bundles_path, registry_path
-    from .strict_input import POLICY as STRICT_INPUT_POLICY, load_structured_input
+    from .strict_input import POLICY as STRICT_INPUT_POLICY, POLICIES as STRICT_INPUT_POLICIES, load_structured_input
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("bundle")
@@ -190,7 +190,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--compare-artifact-id")
     parser.add_argument("--task-contract", type=Path)
     parser.add_argument("--admission-policy", choices=("strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"), default="strict_import_v5")
-    parser.add_argument("--input-policy", choices=("historical_v1", STRICT_INPUT_POLICY), default=STRICT_INPUT_POLICY)
+    parser.add_argument("--input-policy", choices=("historical_v1", *STRICT_INPUT_POLICIES), default=STRICT_INPUT_POLICY)
     parser.add_argument("--max-cases", type=int)
     parser.add_argument("--completion-method", choices=("finite", "grouped", "grouped_omitted"), default="finite")
     parser.add_argument("--rounding-aware", action="store_true", help="Add conservative four-decimal completion enclosures")
@@ -205,7 +205,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     def read_input(path):
         if args.input_policy == "historical_v1":
             return scoring_completion_envelope._read_input(path)
-        value, receipt = load_structured_input(path)
+        value, receipt = load_structured_input(path, policy=args.input_policy)
         return value, receipt["sha256"]
 
     data, input_hash = read_input(args.verdicts)

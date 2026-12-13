@@ -9,12 +9,12 @@ from typing import Any, Mapping
 
 from .core import HBQError
 from .longform import _schema, _validate_schema, normalize_score_result
-from .strict_input import POLICY as STRICT_INPUT_POLICY, load_structured_input
+from .strict_input import POLICY as STRICT_INPUT_POLICY, POLICIES as STRICT_INPUT_POLICIES, load_structured_input
 
 
 def _read_json(path: Path, *, input_policy: str) -> tuple[str, Mapping[str, Any]]:
-    if input_policy == STRICT_INPUT_POLICY:
-        value, provenance = load_structured_input(path)
+    if input_policy in STRICT_INPUT_POLICIES:
+        value, provenance = load_structured_input(path, policy=input_policy)
         if not isinstance(value, Mapping):
             raise HBQError(f"Saved JSON must be an object: {path}")
         return provenance["sha256"], value
@@ -33,7 +33,7 @@ def _read_json(path: Path, *, input_policy: str) -> tuple[str, Mapping[str, Any]
 
 def workflow_scorer_readiness(output_dir: str | Path, *, input_policy: str = "historical_v1") -> dict[str, Any]:
     """Derive a source-bound view; strict parsing is optional for new reads."""
-    if input_policy not in {"historical_v1", STRICT_INPUT_POLICY}:
+    if input_policy not in {"historical_v1", *STRICT_INPUT_POLICIES}:
         raise HBQError("Unsupported saved readiness input policy")
     directory = Path(output_dir)
     report_sha256, report = _read_json(directory / "report.json", input_policy=input_policy)
