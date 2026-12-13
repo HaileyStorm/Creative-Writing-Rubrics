@@ -1,0 +1,33 @@
+{
+  "completed_requests": 12,
+  "counts": {
+    "overall": {
+      "ORDER_DISCORDANT": 1,
+      "ORIGINAL_A": 3,
+      "ORIGINAL_B": 2
+    },
+    "voice": {
+      "ORIGINAL_A": 1,
+      "ORIGINAL_B": 3,
+      "TIE": 2
+    }
+  },
+  "introduced_defect_counts": {
+    "cwr_derived": {
+      "NONE_OBSERVED": 5,
+      "PRESENT": 1
+    },
+    "generic": {
+      "NONE_OBSERVED": 6
+    }
+  },
+  "limits": "Synthetic, selected development roots and same-model paired evaluations; not human preference, causal proof, independent provider authentication or candidate promotion. Original command join remains separate.",
+  "maximum_order_slots": 12,
+  "original_a": "generic",
+  "original_b": "cwr_derived",
+  "plan_sha256": "37b552a2245f6f14ab61cd85a31ff9eda96144f68c6ecd7a88f635b6064f02a8",
+  "planned_requests": 12,
+  "planned_roots": 6,
+  "policy": "cross_form_revision_pairwise_analysis_v2",
+  "terminal_sha256": "1fb6936adfdba8d1b8414bce23f05100fb43cffad282f4312be4fa2cd30f8532"
+}

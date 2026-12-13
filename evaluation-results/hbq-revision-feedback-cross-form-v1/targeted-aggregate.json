@@ -1,0 +1,22 @@
+{
+  "assessment_requests_completed": 12,
+  "assessment_requests_planned": 12,
+  "limitations": "Source roots were selected after viewing prior critiques. Shared results for identical revisions are not independent judgments. This summary binds saved runner outputs, not an original-handle join, human validation, generalization or a causal effect.",
+  "paired_states": [
+    {
+      "cwr_derived": "YES",
+      "generic": "NO",
+      "roots": 1
+    },
+    {
+      "cwr_derived": "YES",
+      "generic": "YES",
+      "roots": 5
+    }
+  ],
+  "plan_sha256": "1563b40a780fc2e1f3ab478b84af6b62c88c187fc7e4d015b95527670ea60689",
+  "planned_roots": 6,
+  "policy": "revision_targeted_criterion_summary_v1",
+  "terminal_sha256": "d4cb11b612e2fb33bcc6d3a08d601830caeed990840eb8f46c47258029c8c6d2",
+  "terminal_status": "completed"
+}
