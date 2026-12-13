@@ -18,6 +18,8 @@ The [IDEST comprehensibility comparison](../evaluation-results/idest-comprehensi
 
 The [RA64 saved-reference sensitivity](../evaluation-results/ra64-reference-composition-v1/README.md) examines choices among existing research-assistant ratings for 64 previously opened records. CWR's lead over the three historical comparators persists across the specified rating choices, but its size varies; the saved candidate does not improve consistently. The historical methods used different contexts and scales, and the exact ranges are not confidence intervals or prospective confirmation.
 
+The [selected MFA preference comparison](../evaluation-results/hbq-mfa-selected-preference-development-v1/README.md) found CWR agreed with 15 of 24 expert ballots and 81 of 160 nonexpert ballots across eight pairs selected for complete saved scoring. Expert and nonexpert majorities agreed on four pairs. The baseline and ladder scores were identical. Shared material, possible shared raters, unknown prior reference exposure and availability selection limit this development comparison; it is not prospective confirmation.
+
 ## Synthetic comparator stress test
 
 The [synthetic TTCW procedure-products stress test](../evaluation-results/ttcw-procedure-products-synthetic-stress-v1/README.md) compares 28 of 32 planned responses. The candidate retained 93 of 117 historical YES decisions and abstained more often; the small, dependent panel has no human reference and does not establish a quality improvement.
