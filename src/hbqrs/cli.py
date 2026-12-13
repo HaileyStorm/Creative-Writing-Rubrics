@@ -16,6 +16,7 @@ from . import __version__, runner
 from .core import (
     HBQError,
     _normalize_verdict_records,
+    _write_stdout_utf8,
     compile_bundle,
     compiled_questions,
     load_bundles,
@@ -435,8 +436,7 @@ def _cmd_export(args: argparse.Namespace) -> int:
             encoding="utf-8",
         )
     else:
-        for row in rows:
-            print(json.dumps(row, ensure_ascii=False))
+        _write_stdout_utf8("".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows))
     return 0
 
 

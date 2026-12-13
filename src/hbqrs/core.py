@@ -110,6 +110,17 @@ def load_data(path: str | Path) -> Any:
     raise HBQError(f"Unsupported file type for {source}; expected JSON, JSONL, YAML, or YML")
 
 
+def _write_stdout_utf8(text: str) -> None:
+    """Write redirected structured output as UTF-8 while respecting terminal streams."""
+    stream = sys.stdout
+    buffer = getattr(stream, "buffer", None)
+    if buffer is not None and not stream.isatty():
+        stream.flush()
+        buffer.write(text.encode("utf-8"))
+    else:
+        stream.write(text)
+
+
 def write_data(path: str | Path | None, value: Any, *, fmt: str | None = None) -> None:
     """Write a value as JSON or YAML, or print it when no path is supplied."""
 
@@ -125,7 +136,7 @@ def write_data(path: str | Path | None, value: Any, *, fmt: str | None = None) -
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(text, encoding="utf-8")
     else:
-        sys.stdout.write(text)
+        _write_stdout_utf8(text)
 
 
 def _ensure_list(value: Any, label: str) -> list[dict[str, Any]]:
