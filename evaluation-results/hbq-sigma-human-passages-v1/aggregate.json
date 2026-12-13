@@ -1,0 +1,347 @@
+{
+  "completed_cases": 25,
+  "cwr_state_distributions": {
+    "core.mechanics_and_presentation.grammar": {
+      "NO": 21,
+      "YES": 4
+    },
+    "core.voice_and_stylistic_identity.distinctive": {
+      "NO": 19,
+      "YES": 6
+    },
+    "craft.narrative.narrative_momentum.voice_pull": {
+      "NO": 18,
+      "YES": 7
+    },
+    "craft.narrative.plot_and_causality.causal_chain": {
+      "NO": 1,
+      "YES": 24
+    }
+  },
+  "direct_rating_distributions": {
+    "coherence": {
+      "2.5": 3,
+      "3": 9,
+      "3.5": 11,
+      "4": 2
+    },
+    "engagement": {
+      "3": 17,
+      "3.5": 8
+    },
+    "grammar_cohesion": {
+      "2": 6,
+      "2.5": 5,
+      "3": 3,
+      "3.5": 6,
+      "4": 5
+    },
+    "language_use": {
+      "2.5": 11,
+      "3": 12,
+      "3.5": 2
+    },
+    "overall": {
+      "2.5": 5,
+      "3": 18,
+      "3.5": 2
+    },
+    "vocabulary": {
+      "2.5": 5,
+      "3": 18,
+      "3.5": 2
+    }
+  },
+  "human_rating_distributions": {
+    "coherence": {
+      "1.0": 4,
+      "1.5": 4,
+      "2.0": 1,
+      "2.5": 3,
+      "3.0": 6,
+      "3.5": 16,
+      "4.0": 28,
+      "4.5": 27,
+      "5.0": 36
+    },
+    "engagement": {
+      "1.0": 8,
+      "1.5": 7,
+      "2.0": 8,
+      "2.5": 7,
+      "3.0": 16,
+      "3.5": 18,
+      "4.0": 34,
+      "4.5": 11,
+      "5.0": 16
+    },
+    "grammar": {
+      "1.0": 3,
+      "1.5": 2,
+      "2.0": 1,
+      "2.5": 4,
+      "3.0": 4,
+      "3.5": 7,
+      "4.0": 32,
+      "4.5": 35,
+      "5.0": 37
+    },
+    "language_use": {
+      "1.5": 3,
+      "2.0": 7,
+      "2.5": 6,
+      "3.0": 17,
+      "3.5": 21,
+      "4.0": 41,
+      "4.5": 12,
+      "5.0": 18
+    },
+    "overall": {
+      "1.0": 1,
+      "1.5": 5,
+      "2.0": 7,
+      "2.5": 7,
+      "3.0": 12,
+      "3.5": 22,
+      "4.0": 35,
+      "4.5": 23,
+      "5.0": 13
+    },
+    "vocabulary": {
+      "1.0": 2,
+      "1.5": 4,
+      "2.0": 5,
+      "2.5": 6,
+      "3.0": 17,
+      "3.5": 16,
+      "4.0": 31,
+      "4.5": 26,
+      "5.0": 18
+    }
+  },
+  "limitations": "Exposed, selected development sample with repeated writers/prompts/reviewers; matched denominators are conditional. Source premises and human/model provenance remain unverified. CWR leaves and source dimensions are not equivalent. Overall incorporates other dimensions. This is not population validation, independent confirmation, statistical confidence or candidate promotion.",
+  "matched_dimensions": {
+    "coherence": {
+      "exclusions_and_human_ties": {
+        "human_tie_included": 71
+      },
+      "groups_with_matched_slots": 5,
+      "matched_slots": 250,
+      "methods": {
+        "cwr": {
+          "agreement": 11,
+          "either_tie": 234,
+          "equal_prompt_mean_credit": 0.512,
+          "model_ties": 230,
+          "opposition": 5
+        },
+        "direct": {
+          "agreement": 93,
+          "either_tie": 127,
+          "equal_prompt_mean_credit": 0.626,
+          "model_ties": 80,
+          "opposition": 30
+        }
+      },
+      "pair_reviewer_slots": 250,
+      "planned_passage_pairs": 50
+    },
+    "engagement": {
+      "exclusions_and_human_ties": {
+        "human_tie_included": 50
+      },
+      "groups_with_matched_slots": 5,
+      "matched_slots": 250,
+      "methods": {
+        "cwr": {
+          "agreement": 42,
+          "either_tie": 160,
+          "equal_prompt_mean_credit": 0.488,
+          "model_ties": 140,
+          "opposition": 48
+        },
+        "direct": {
+          "agreement": 52,
+          "either_tie": 165,
+          "equal_prompt_mean_credit": 0.538,
+          "model_ties": 140,
+          "opposition": 33
+        }
+      },
+      "pair_reviewer_slots": 250,
+      "planned_passage_pairs": 50
+    },
+    "grammar": {
+      "exclusions_and_human_ties": {
+        "human_tie_included": 91
+      },
+      "groups_with_matched_slots": 5,
+      "matched_slots": 250,
+      "methods": {
+        "cwr": {
+          "agreement": 30,
+          "either_tie": 208,
+          "equal_prompt_mean_credit": 0.536,
+          "model_ties": 180,
+          "opposition": 12
+        },
+        "direct": {
+          "agreement": 101,
+          "either_tie": 105,
+          "equal_prompt_mean_credit": 0.6140000000000001,
+          "model_ties": 30,
+          "opposition": 44
+        }
+      },
+      "pair_reviewer_slots": 250,
+      "planned_passage_pairs": 50
+    },
+    "language_use": {
+      "exclusions_and_human_ties": {
+        "human_tie_included": 55
+      },
+      "groups_with_matched_slots": 5,
+      "matched_slots": 250,
+      "methods": {
+        "cwr": {
+          "agreement": 20,
+          "either_tie": 177,
+          "equal_prompt_mean_credit": 0.434,
+          "model_ties": 160,
+          "opposition": 53
+        },
+        "direct": {
+          "agreement": 71,
+          "either_tie": 128,
+          "equal_prompt_mean_credit": 0.54,
+          "model_ties": 100,
+          "opposition": 51
+        }
+      },
+      "pair_reviewer_slots": 250,
+      "planned_passage_pairs": 50
+    }
+  },
+  "original_analysis_sha256": "a9e896ceddddab3ba9f372e75febfdce7b6adff1839a2ad39be1f3fdf208527f",
+  "plan_sha256": "b17f83dd07686986f053a5b1e52c7b0d70fb60d442a881e7a2541938ed214f8d",
+  "planned_cases": 25,
+  "policy": "sigma_passage_public_summary_v1",
+  "prediction_freeze_sha256": "0068e0159fad863c0ff0defb1c27b861f86f2a6a5b9edb681dbd9e08f53ac8d1",
+  "saved_source_models_secondary": {
+    "coherence": {
+      "gemini-2.0-flash": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.512,
+          "direct": 0.626,
+          "source_model": 0.592
+        },
+        "groups_with_matched_slots": 5,
+        "matched_slots": 250
+      },
+      "gemini-3.8-flash": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.512,
+          "direct": 0.626,
+          "source_model": 0.6
+        },
+        "groups_with_matched_slots": 5,
+        "matched_slots": 250
+      },
+      "gpt-4o": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.512,
+          "direct": 0.626,
+          "source_model": 0.62
+        },
+        "groups_with_matched_slots": 5,
+        "matched_slots": 250
+      },
+      "gpt-5.6-terra": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.512,
+          "direct": 0.626,
+          "source_model": 0.626
+        },
+        "groups_with_matched_slots": 5,
+        "matched_slots": 250
+      }
+    },
+    "grammar": {
+      "gemini-2.0-flash": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.536,
+          "direct": 0.6140000000000001,
+          "source_model": 0.618
+        },
+        "groups_with_matched_slots": 5,
+        "matched_slots": 250
+      },
+      "gemini-3.8-flash": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.536,
+          "direct": 0.6140000000000001,
+          "source_model": 0.632
+        },
+        "groups_with_matched_slots": 5,
+        "matched_slots": 250
+      },
+      "gpt-4o": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.536,
+          "direct": 0.6140000000000001,
+          "source_model": 0.64
+        },
+        "groups_with_matched_slots": 5,
+        "matched_slots": 250
+      },
+      "gpt-5.6-terra": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.536,
+          "direct": 0.6140000000000001,
+          "source_model": 0.626
+        },
+        "groups_with_matched_slots": 5,
+        "matched_slots": 250
+      }
+    },
+    "language_use": {
+      "gemini-2.0-flash": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.434,
+          "direct": 0.54,
+          "source_model": 0.6300000000000001
+        },
+        "groups_with_matched_slots": 5,
+        "matched_slots": 250
+      },
+      "gemini-3.8-flash": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.434,
+          "direct": 0.54,
+          "source_model": 0.624
+        },
+        "groups_with_matched_slots": 5,
+        "matched_slots": 250
+      },
+      "gpt-4o": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.434,
+          "direct": 0.54,
+          "source_model": 0.638
+        },
+        "groups_with_matched_slots": 5,
+        "matched_slots": 250
+      },
+      "gpt-5.6-terra": {
+        "equal_prompt_mean_credit": {
+          "cwr": 0.434,
+          "direct": 0.54,
+          "source_model": 0.592
+        },
+        "groups_with_matched_slots": 5,
+        "matched_slots": 250
+      }
+    }
+  },
+  "source_sha256": "f9df75051663ed73c03ec8b6fdb99a6954da0d97cd7214df2494f45b4715e358"
+}
