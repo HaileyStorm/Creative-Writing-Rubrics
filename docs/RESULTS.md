@@ -18,6 +18,10 @@ The [IDEST comprehensibility comparison](../evaluation-results/idest-comprehensi
 
 The [Shared-Character matched comparison](../evaluation-results/shared-character-matched-development-v1/REPORT.md) found interestingness pair credit of 73.0% for CWR, 63.5% for a direct judge and 55.6% for word count over 63 common strict-reference pairs. Within conditions CWR agreed on 5 of 10 pairs; a [sensitivity analysis](../evaluation-results/shared-character-sensitivity-v1/REPORT.md) found the pooled CWR–direct difference vanished when the same-setting group was excluded. Twelve selected stories and possibly shared readers limit inference; the frozen ladder made no score changes.
 
+The [Shared-Character score-distribution supplement](../evaluation-results/shared-character-score-distributions-v1/REPORT.md) describes distinct values, ties and CWR near-extremes in those same 12 predictions. The CWR and direct scales have different resolution; their tie counts do not establish comparative accuracy.
+
+The [synthetic reading-friction diagnostic](../evaluation-results/idest-synthetic-friction-v1/REPORT.md) compares repeated CWR and friction judgments on AI-written passages. A blind agent review found the non-clear explanations plausible but qualified; the exercise supplies no human labels or evidence of actual reader delay.
+
 The [IDEST confidence exploration](../evaluation-results/idest-confidence-probability-exploration-v1/README.md) gave 59.0% pair credit on the same 251 pairs by treating verdict confidence as a probability, versus the original 48.6%. This was chosen post hoc and confidence is uncalibrated; it is not an adopted score or independent confirmation.
 
 The [RA64 saved-reference sensitivity](../evaluation-results/ra64-reference-composition-v1/README.md) examines choices among existing research-assistant ratings for 64 previously opened records. CWR's lead over the three historical comparators persists across the specified rating choices, but its size varies; the saved candidate does not improve consistently. The historical methods used different contexts and scales, and the exact ranges are not confidence intervals or prospective confirmation.
