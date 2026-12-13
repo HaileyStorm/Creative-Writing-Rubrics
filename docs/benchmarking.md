@@ -342,6 +342,16 @@ be explained. It does not assess whether a difference is correct, compare
 question text or evidence, or change the strict comparison result. Like other
 report diagnostics, its output can expose question IDs from private work.
 
+Use `--explain-support` with `--compare` to list matching applicable domain
+and penalty questions assessed on only one side. YES and NO both count as
+assessed; CANNOT_ASSESS is unassessed. It also counts matched jointly assessed
+and jointly unassessed questions and excluded unmatched or inapplicable keys.
+Moves and module mismatches are excluded; use `--explain-questions` for visible
+structural differences. This describes report-visible support, not exact weight
+denominators, evidence, cause or provenance. It does not change comparison
+eligibility or invalidate separated bounds, though observed point scores may
+use different assessed questions. Question IDs can be sensitive.
+
 These bounds measure sensitivity to unassessed rubric verdicts. They are not
 statistical confidence intervals, human-agreement evidence or permission to
 promote a rubric candidate.

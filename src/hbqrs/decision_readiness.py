@@ -246,6 +246,58 @@ def comparison_question_differences(left: Mapping[str, Any], right: Mapping[str,
             "limitation": "Report-visible membership, module, weight and applicability only; not evidence of error, full context equivalence or a changed comparison decision."}
 
 
+
+def comparison_assessed_support(left: Mapping[str, Any], right: Mapping[str, Any]) -> dict[str, Any]:
+    """Describe assessment support for matching applicable scored leaves only.
+
+    This is a report-visible diagnostic, not a comparison eligibility check.
+    """
+    decision_readiness(left)
+    decision_readiness(right)
+
+    def index(report: Mapping[str, Any]) -> dict[tuple[str, str, str], tuple[Any, str]]:
+        result = {}
+        for role, groups, group_key in (("domain", report["domains"], "domain_id"),
+                                         ("penalty", report["penalties"], "module_id")):
+            for group in groups:
+                group_id = group.get(group_key)
+                if not isinstance(group_id, str) or not group_id:
+                    raise HBQError("support explanation requires group identifiers")
+                for question in group["questions"]:
+                    qid = question.get("question_id")
+                    if not isinstance(qid, str) or not qid:
+                        raise HBQError("support explanation requires question identifiers")
+                    key = (role, group_id, qid)
+                    if key in result:
+                        raise HBQError("support explanation requires unique question identities per group")
+                    result[key] = (question.get("module_id", group.get("module_id")), question["verdict"])
+        return result
+
+    a, b = index(left), index(right)
+    changes = []
+    jointly_assessed = jointly_unassessed = excluded = 0
+    for key in sorted(a.keys() | b.keys()):
+        x, y = a.get(key), b.get(key)
+        if (x is None or y is None or not isinstance(x[0], str) or not x[0]
+                or x[0] != y[0] or "NOT_APPLICABLE" in (x[1], y[1])):
+            excluded += 1
+            continue
+        xa, ya = x[1] in {"YES", "NO"}, y[1] in {"YES", "NO"}
+        if xa and ya:
+            jointly_assessed += 1
+        elif not xa and not ya:
+            jointly_unassessed += 1
+        else:
+            changes.append({"role": key[0], "group_id": key[1], "question_id": key[2],
+                            "assessed_on": "left" if xa else "right"})
+    return {"policy": "visible_assessed_support_v1", "changes": changes,
+            "left_only_assessed": sum(x["assessed_on"] == "left" for x in changes),
+            "right_only_assessed": sum(x["assessed_on"] == "right" for x in changes),
+            "jointly_assessed": jointly_assessed, "jointly_unassessed": jointly_unassessed,
+            "excluded_unmatched_or_inapplicable": excluded,
+            "limitation": "Matched applicable domain and penalty leaves only; report-visible states do not verify weights, evidence, provenance, or the cause of unassessability. Does not change comparison decisions."}
+
+
 def _coverage_policy(report: Mapping[str, Any]) -> str | None:
     """Interpret only coverage-policy metadata emitted by the known scorers."""
     if "coverage_decision" not in report:
@@ -385,6 +437,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--compare", type=Path)
     parser.add_argument("--explain", action="store_true", help="Describe differing report-visible fields with --compare")
     parser.add_argument("--explain-questions", action="store_true", help="List report-visible question differences with --compare")
+    parser.add_argument("--explain-support", action="store_true", help="Describe differing assessed support with --compare")
     parser.add_argument("--threshold", type=float)
     parser.add_argument("--rounding-aware", action="store_true", help="Add conservative four-decimal rounding enclosures")
     parser.add_argument("--comparison-context-sha256", help="Caller attests both reports share this frozen context")
@@ -418,12 +471,16 @@ def main(argv: Sequence[str] | None = None) -> int:
                 output["comparison_visible_differences"] = comparison_visible_differences(report, other)
             if args.explain_questions:
                 output["comparison_question_differences"] = comparison_question_differences(report, other)
+            if args.explain_support:
+                output["comparison_assessed_support"] = comparison_assessed_support(report, other)
         elif args.require_matching_coverage_policy:
             raise HBQError("--require-matching-coverage-policy requires --compare")
         elif args.explain:
             raise HBQError("--explain requires --compare")
         elif args.explain_questions:
             raise HBQError("--explain-questions requires --compare")
+        elif args.explain_support:
+            raise HBQError("--explain-support requires --compare")
         elif args.comparison_context_sha256:
             raise HBQError("--comparison-context-sha256 requires --compare")
     except (OSError, ValueError, HBQError) as error:
