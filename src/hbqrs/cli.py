@@ -280,6 +280,9 @@ def _cmd_compile(args: argparse.Namespace) -> int:
 
 def _cmd_score(args: argparse.Namespace) -> int:
     modules, bundles = _load_registry(args)
+    source_bundle = resolve_bundle(bundles, args.bundle_id)
+    if args.selector_policy is not None:
+        admit_bundle_selectors(modules, source_bundle, args.selector_policy)
     auxiliary_receipts: dict[str, dict[str, str] | None] = {"task_contract": None, "weight_profile": None}
 
     def read_auxiliary(path: str, kind: str) -> Any:
@@ -291,7 +294,7 @@ def _cmd_score(args: argparse.Namespace) -> int:
     ) else load_data
     modules, bundle, weight_audit = materialize_weight_profile(
         modules,
-        resolve_bundle(bundles, args.bundle_id),
+        source_bundle,
         _load_weight_profile(args.weight_profile, loader=weight_loader),
     )
     scorer = score_bundle_v1 if args.report_version == 1 else score_bundle_v2
@@ -322,6 +325,8 @@ def _cmd_score(args: argparse.Namespace) -> int:
                                    policy=args.coverage_threshold_policy)
     if admission is not None:
         report["import_admission"] = admission
+    if args.selector_policy is not None:
+        report["selector_policy"] = args.selector_policy
     if input_receipt is not None:
         report["verdict_input"] = input_receipt
     if args.auxiliary_input_policy in STRICT_INPUT_POLICIES:
@@ -723,6 +728,8 @@ def build_parser() -> argparse.ArgumentParser:
         help="strict_import_v7 adds validation of task-contract v2 absence gate applicability to v6 definition and declared-evidence checks; "
         "default preserves historical replay",
     )
+    score.add_argument("--selector-policy", choices=POLICIES,
+                       help="opt in to a bundle selector policy and record it in the score report")
     score.add_argument(
         "--report-version",
         type=int,

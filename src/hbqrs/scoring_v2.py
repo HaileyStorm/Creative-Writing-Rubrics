@@ -13,6 +13,7 @@ from jsonschema import Draft202012Validator
 
 from . import core, coverage_boundary
 from .paths import schema_dir
+from .selector_integrity import admit_bundle_selectors
 
 
 V2_SCHEMA = "../schema/hbq_score_report.v2.schema.json"
@@ -386,9 +387,12 @@ def score_bundle(
     task_contract: Mapping[str, Any] | None = None,
     admission_policy: str = "historical_permissive_v1",
     coverage_threshold_policy: str = coverage_boundary.HISTORICAL,
+    selector_policy: str | None = None,
 ) -> dict[str, Any]:
-    """Produce a v2 descendant while leaving v1 scoring and evidence unchanged."""
+    """Score a verdict bank, optionally checking and recording a bundle selector policy."""
 
+    if selector_policy is not None:
+        admit_bundle_selectors(modules, bundle, selector_policy)
     admission = validate_import_admission(
         modules, bundle, verdicts, artifact_id=artifact_id,
         task_contract=task_contract, admission_policy=admission_policy,
@@ -408,6 +412,8 @@ def score_bundle(
     report["report_version"] = 2
     if admission is not None:
         report["import_admission"] = admission
+    if selector_policy is not None:
+        report["selector_policy"] = selector_policy
     report["confidence_diagnostics"] = _confidence_diagnostics(
         modules,
         bundle,

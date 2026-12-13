@@ -436,6 +436,15 @@ policies. The scoring CLI default, previous policies and receipts, v1 task
 contracts, and conditional gates remain unchanged. New binary and long-form
 judge runs can opt in; see [Judging](judging.md) for resume and verification.
 
+Direct scoring can check bundle selectors independently of verdict admission.
+Use `cwr score BUNDLE verdicts.json --selector-policy exact_selector_unique_definitions_v4`
+or `scoring_v2.score_bundle(..., selector_policy="exact_selector_unique_definitions_v4")`
+to reject unknown question and group IDs before scoring. Use
+`exact_selector_coverage_v2` if every explicit question ID must also survive
+the component's group filter. Both CLI report versions and the v2 API record
+an explicitly selected policy in `selector_policy`. Omitting the option
+preserves the existing behavior and report format.
+
 For a saved verdict bank, the command-line entry point uses the same API and
 defaults to strict structured input and `strict_import_v5` admission:
 
