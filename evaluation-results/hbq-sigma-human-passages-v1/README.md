@@ -37,3 +37,20 @@ To separate the observed judgments from what a binary ordering can represent on 
 These maxima fit the very human ratings being scored. They are optimistic in-sample mathematical bounds for this particular binary assignment and credit rule, not achievable model performance, a human reliability ceiling, a population estimate, or confirmation that the CWR leaf and human dimension measure the same thing. The observed near-constant causal-chain judgments therefore do not exhaust what a binary split could express on this small panel; the analysis cannot explain why those judgments occurred or establish a better classifier. No new model judgments or human labels were made.
 
 Run `python binary_oracle.py <private-study-directory>` to reproduce `binary-oracle-v1.json` from the pinned private freeze, prior analysis and source. It reads selected ratings and passage bytes in memory but outputs aggregate values only; no assignments, passage text, individual ratings or group IDs are emitted.
+
+## Within-passage reviewer agreement
+
+Each of the 25 selected passages has five source-labeled human reviews. For each dimension we compared the ten unordered pairs of reviews **of the same passage**: 250 reviewer-pair slots, not independent people or observations. Exact agreement uses the nine half-point categories; mean absolute difference is in points on the 1–5 scale. Fleiss' kappa corrects exact agreement using pooled marginal category frequencies.
+
+| Dimension | Exact agreement | Mean absolute difference | Nominal kappa |
+| --- | ---: | ---: | ---: |
+| Grammar | 0.212 | 0.868 | -0.034 |
+| Coherence | 0.208 | 1.032 | 0.009 |
+| Language use | 0.204 | 0.868 | 0.017 |
+| Engagement | 0.116 | 1.272 | -0.040 |
+| Vocabulary | 0.176 | 0.952 | 0.013 |
+| Overall | 0.188 | 0.956 | 0.020 |
+
+The aggregate also gives linear-distance weighted agreement, a corresponding pooled-marginal chance correction, and percentile intervals from all 3,125 resamples of the five prompt groups. Five clusters make these intervals unstable. The exact-category kappa is affected by the rating distribution and treats a half-point disagreement like a four-point disagreement; the distance-weighted results answer a different question. Neither statistic is a human performance ceiling, and neither is directly comparable to the earlier within-prompt model ranking credit. The source reports human reviews, but reviewer identities, independence, qualifications and presentation were not independently authenticated; labels are linked only within each passage here. Overall incorporates other dimensions. The [dataset card](https://huggingface.co/datasets/sigma-ai-research/creative_writing) describes the rating scale and multiple human reviews.
+
+Run `python interreviewer_agreement.py <private-study-directory>` to reproduce `interreviewer-agreement-v1.json` from the pinned private source, freeze and prior analysis. It reads selected ratings and passage bytes in memory but outputs aggregate results only.

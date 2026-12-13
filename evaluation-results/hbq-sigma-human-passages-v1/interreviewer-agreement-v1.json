@@ -1,0 +1,181 @@
+{
+  "dimensions": {
+    "coherence": {
+      "exact_agreement": 0.208,
+      "exact_agreement_prompt_cluster_percentile_interval": [
+        0.168,
+        0.244
+      ],
+      "exact_agreement_undefined_bootstrap_samples": 0,
+      "linear_weighted_agreement": 0.742,
+      "linear_weighted_agreement_prompt_cluster_percentile_interval": [
+        0.712,
+        0.78
+      ],
+      "linear_weighted_agreement_undefined_bootstrap_samples": 0,
+      "linear_weighted_chance_corrected_agreement": -0.010971786833855912,
+      "linear_weighted_chance_corrected_agreement_prompt_cluster_percentile_interval": [
+        -0.05999296270232235,
+        0.014675724173288884
+      ],
+      "linear_weighted_chance_corrected_agreement_undefined_bootstrap_samples": 0,
+      "mean_absolute_rating_difference": 1.032,
+      "nominal_fleiss_kappa": 0.008572344175612874,
+      "nominal_fleiss_kappa_prompt_cluster_percentile_interval": [
+        -0.07509096923585841,
+        0.053330689928628036
+      ],
+      "nominal_fleiss_kappa_undefined_bootstrap_samples": 0,
+      "reviewer_pairs": 250
+    },
+    "engagement": {
+      "exact_agreement": 0.116,
+      "exact_agreement_prompt_cluster_percentile_interval": [
+        0.084,
+        0.152
+      ],
+      "exact_agreement_undefined_bootstrap_samples": 0,
+      "linear_weighted_agreement": 0.6819999999999999,
+      "linear_weighted_agreement_prompt_cluster_percentile_interval": [
+        0.6599999999999999,
+        0.7070000000000001
+      ],
+      "linear_weighted_agreement_undefined_bootstrap_samples": 0,
+      "linear_weighted_chance_corrected_agreement": -0.008371385083713712,
+      "linear_weighted_chance_corrected_agreement_prompt_cluster_percentile_interval": [
+        -0.03626284203031238,
+        0.012322154471544722
+      ],
+      "linear_weighted_chance_corrected_agreement_undefined_bootstrap_samples": 0,
+      "mean_absolute_rating_difference": 1.272,
+      "nominal_fleiss_kappa": -0.039628180039138934,
+      "nominal_fleiss_kappa_prompt_cluster_percentile_interval": [
+        -0.06817497364854691,
+        -0.02635722855428916
+      ],
+      "nominal_fleiss_kappa_undefined_bootstrap_samples": 0,
+      "reviewer_pairs": 250
+    },
+    "grammar": {
+      "exact_agreement": 0.212,
+      "exact_agreement_prompt_cluster_percentile_interval": [
+        0.168,
+        0.256
+      ],
+      "exact_agreement_undefined_bootstrap_samples": 0,
+      "linear_weighted_agreement": 0.783,
+      "linear_weighted_agreement_prompt_cluster_percentile_interval": [
+        0.75,
+        0.817
+      ],
+      "linear_weighted_agreement_undefined_bootstrap_samples": 0,
+      "linear_weighted_chance_corrected_agreement": 0.005681818181818232,
+      "linear_weighted_chance_corrected_agreement_prompt_cluster_percentile_interval": [
+        -0.029953470337340082,
+        0.036638641608968014
+      ],
+      "linear_weighted_chance_corrected_agreement_undefined_bootstrap_samples": 0,
+      "mean_absolute_rating_difference": 0.868,
+      "nominal_fleiss_kappa": -0.03362155809267963,
+      "nominal_fleiss_kappa_prompt_cluster_percentile_interval": [
+        -0.08341789277862341,
+        0.011815708942536573
+      ],
+      "nominal_fleiss_kappa_undefined_bootstrap_samples": 0,
+      "reviewer_pairs": 250
+    },
+    "language_use": {
+      "exact_agreement": 0.204,
+      "exact_agreement_prompt_cluster_percentile_interval": [
+        0.18,
+        0.244
+      ],
+      "exact_agreement_undefined_bootstrap_samples": 0,
+      "linear_weighted_agreement": 0.783,
+      "linear_weighted_agreement_prompt_cluster_percentile_interval": [
+        0.761,
+        0.8049999999999999
+      ],
+      "linear_weighted_agreement_undefined_bootstrap_samples": 0,
+      "linear_weighted_chance_corrected_agreement": 0.09013149067489612,
+      "linear_weighted_chance_corrected_agreement_prompt_cluster_percentile_interval": [
+        -0.0038949400248173838,
+        0.15630847367014167
+      ],
+      "linear_weighted_chance_corrected_agreement_undefined_bootstrap_samples": 0,
+      "mean_absolute_rating_difference": 0.868,
+      "nominal_fleiss_kappa": 0.016953841289914593,
+      "nominal_fleiss_kappa_prompt_cluster_percentile_interval": [
+        -0.014931875792141976,
+        0.04387285986049459
+      ],
+      "nominal_fleiss_kappa_undefined_bootstrap_samples": 0,
+      "reviewer_pairs": 250
+    },
+    "overall": {
+      "exact_agreement": 0.188,
+      "exact_agreement_prompt_cluster_percentile_interval": [
+        0.136,
+        0.232
+      ],
+      "exact_agreement_undefined_bootstrap_samples": 0,
+      "linear_weighted_agreement": 0.761,
+      "linear_weighted_agreement_prompt_cluster_percentile_interval": [
+        0.722,
+        0.812
+      ],
+      "linear_weighted_agreement_undefined_bootstrap_samples": 0,
+      "linear_weighted_chance_corrected_agreement": 0.058402672718103954,
+      "linear_weighted_chance_corrected_agreement_prompt_cluster_percentile_interval": [
+        -0.03969334596258589,
+        0.1649537512846866
+      ],
+      "linear_weighted_chance_corrected_agreement_undefined_bootstrap_samples": 0,
+      "mean_absolute_rating_difference": 0.956,
+      "nominal_fleiss_kappa": 0.020270270270270247,
+      "nominal_fleiss_kappa_prompt_cluster_percentile_interval": [
+        -0.04944029850746267,
+        0.07183054556823508
+      ],
+      "nominal_fleiss_kappa_undefined_bootstrap_samples": 0,
+      "reviewer_pairs": 250
+    },
+    "vocabulary": {
+      "exact_agreement": 0.176,
+      "exact_agreement_prompt_cluster_percentile_interval": [
+        0.136,
+        0.224
+      ],
+      "exact_agreement_undefined_bootstrap_samples": 0,
+      "linear_weighted_agreement": 0.762,
+      "linear_weighted_agreement_prompt_cluster_percentile_interval": [
+        0.726,
+        0.785
+      ],
+      "linear_weighted_agreement_undefined_bootstrap_samples": 0,
+      "linear_weighted_chance_corrected_agreement": 0.09210205078125,
+      "linear_weighted_chance_corrected_agreement_prompt_cluster_percentile_interval": [
+        0.028519012675116806,
+        0.15963818604082636
+      ],
+      "linear_weighted_chance_corrected_agreement_undefined_bootstrap_samples": 0,
+      "mean_absolute_rating_difference": 0.952,
+      "nominal_fleiss_kappa": 0.012501917472004903,
+      "nominal_fleiss_kappa_prompt_cluster_percentile_interval": [
+        -0.04182670149024426,
+        0.05979334447652332
+      ],
+      "nominal_fleiss_kappa_undefined_bootstrap_samples": 0,
+      "reviewer_pairs": 250
+    }
+  },
+  "freeze_sha256": "0068e0159fad863c0ff0defb1c27b861f86f2a6a5b9edb681dbd9e08f53ac8d1",
+  "limitations": "Source-reported human ratings; actual reviewer identities, independence, qualifications and presentations are not independently verified. The source labels are paired only within each passage, not assumed stable across passages. Exact agreement and kappa treat half-point values as categories; linear weighting treats equal numerical differences as equal. Raters, passages and prompts can be dependent; five prompt clusters yield unstable intervals and do not establish population generalization or a human performance ceiling. Overall incorporates other dimensions. No model or human label was generated.",
+  "method": "Each passage contributes its ten unordered pairs of reviewer ratings. Linear disagreement is absolute rating difference divided by four. Chance-corrected coefficients compare observed disagreement with independent draws from the pooled marginal rating frequencies; nominal is Fleiss kappa. The percentile intervals enumerate all 5^5 equally likely resamples of the five prompt groups.",
+  "passages": 25,
+  "policy": "sigma_within_passage_reviewer_agreement_v1",
+  "prior_aggregate_sha256": "a9e896ceddddab3ba9f372e75febfdce7b6adff1839a2ad39be1f3fdf208527f",
+  "prompt_groups": 5,
+  "reviewer_labels_per_passage": 5,
+  "source_sha256": "f9df75051663ed73c03ec8b6fdb99a6954da0d97cd7214df2494f45b4715e358"
+}
