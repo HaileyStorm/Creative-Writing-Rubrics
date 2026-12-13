@@ -470,7 +470,12 @@ Its own work limits apply, and `--max-cases` is rejected because it controls
 only finite enumeration. In Python, supply `completion_method="grouped"` and
 an explicit `admission_policy="strict_import_v3"` (or later); the API's legacy
 default remains v1. Both methods operate on mechanical substitutions, not new
-judgments or statistical confidence intervals.
+judgments or statistical confidence intervals. The opt-in `strict_import_v7`
+policy validates the original bank, including version 2 absence gates. Completion
+continues to consider all three mechanical replacement states, including states
+that v7 would reject as imported judgments. Its envelope is therefore a
+conservative scorer-only superset, not an enumeration of v7-admissible evidence;
+a non-scored synthetic state can still withhold bounds.
 
 For a bank with omitted selected criteria, `--completion-method grouped_omitted`
 uses the same grouped guards and treats each omission as `CANNOT_ASSESS`

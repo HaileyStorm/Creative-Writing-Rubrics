@@ -14,7 +14,8 @@ from . import core, scoring_v2
 
 # Preserve the prior scorer and the reviewed subnormal-coverage correction.
 CORE_SHA256 = '47b7c589f83969d3112bf9db0ba842eac5a63fe5efa8a19249ab44afc8901b3e'
-SUPPORTED_CORE_SHA256 = (CORE_SHA256, 'd14da356d22777fff6e55efd21281202cecdb40f9e842f7a5f6f0b32c285d4ef')
+SUPPORTED_CORE_SHA256 = (CORE_SHA256, 'd14da356d22777fff6e55efd21281202cecdb40f9e842f7a5f6f0b32c285d4ef',
+                         '2e1783a7e79d41f905c81c5fe47e91d3955bf25434dba2fc71550d1f4d70b5b6')
 MAX_GROUP_ASSIGNMENTS = 531441
 MAX_WORK_UNITS = 50000000
 STATES = ('NO', 'YES', 'NOT_APPLICABLE')
@@ -30,7 +31,7 @@ def grouped_completion_envelope(modules, bundle, verdicts, artifact, contract, *
     core_sha256 = hashlib.sha256(Path(core.__file__).read_bytes()).hexdigest()
     if core_sha256 not in SUPPORTED_CORE_SHA256:
         raise ValueError('unsupported core implementation')
-    require(admission_policy in ('strict_import_v2', 'strict_import_v3', 'strict_import_v4', 'strict_import_v5', 'strict_import_v6'), 'unsupported admission policy')
+    require(admission_policy in ('strict_import_v2', 'strict_import_v3', 'strict_import_v4', 'strict_import_v5', 'strict_import_v6', 'strict_import_v7'), 'unsupported admission policy')
     before = _digest((modules, bundle, verdicts, artifact, contract))
     admission = scoring_v2.validate_import_admission(modules, bundle, verdicts, artifact_id=artifact,
                                                       task_contract=contract, admission_policy=admission_policy)
@@ -121,6 +122,6 @@ def grouped_completion_envelope(modules, bundle, verdicts, artifact, contract, *
             'group_assignments_checked': group_work, 'estimated_work_units': estimated * len(selected),
             'maximum_work_units': MAX_WORK_UNITS, 'full_assignments': 3 ** len(all_unknown),
             'fixed_domain_assessment': True, 'fixed_valid_gates': True, 'cross_domain_ladders': False}
-    if admission_policy in ('strict_import_v3', 'strict_import_v4', 'strict_import_v5', 'strict_import_v6'):
+    if admission_policy in ('strict_import_v3', 'strict_import_v4', 'strict_import_v5', 'strict_import_v6', 'strict_import_v7'):
         result['admission'] = admission
     return result
