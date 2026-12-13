@@ -1,0 +1,26 @@
+# Reader comparison on 18 short stories
+
+In this small development sample, CWR's within-prompt pair credit for reader liking was **0.667**, compared with **0.593** for a direct evaluator and **0.687** for word count. These values are equally weighted averages across five prompt groups, not the fraction correct across all pairs. They do not establish a general ranking of the methods.
+
+The selected texts come from the [Stories in the Wild study](https://aclanthology.org/2020.nuse-1.6/) and its [author-released data](https://gist.github.com/talaugust/edc87a274ae6dcedf43774a8d9e91bb4). We selected 18 stories across the feasible prompt and writing-setup strata without interpreting the rating values. Each retained story has two released rating rows with distinct assignment and rater labels. Those labels do not independently authenticate people or their exact presentation, and readers may recur across stories. The reference CSV had already been decoded in a tool process before predictions were frozen, so this is exposure-qualified development evidence, not an unused confirmation set.
+
+The original locally recorded Sol/high run completed and its process joined. It produced 18 direct responses and 17 CWR scores; the remaining CWR report was provisional. CWR used a short-story bundle; the direct evaluator returned separate 1–7 ratings for the four reported reader dimensions. Word count is a simple deterministic control. The candidate is a separately computed fixed-verdict ladder projection: it changed no verdicts and matched all 17 available baseline scores, with the same one unavailable score. It is not an additional model vote or an independent candidate test.
+
+For each prompt group, we compare pairs of selected stories only when their reader means differ and all three methods have predictions. A prediction tie receives half credit. We average the credit of groups with evaluable pairs equally, including the one group with only one evaluable pair. Different axes have different sets of evaluable pairs and groups:
+
+| Reader dimension | CWR | Direct | Word count | Evaluable pairs | Groups |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Liking | 0.667 | 0.593 | 0.687 | 20 | 5 |
+| Coherence | 0.438 | 0.302 | 0.333 | 19 | 4 |
+| Creativity | 0.767 | 0.763 | 0.760 | 21 | 5 |
+| Grammaticality | 0.880 | 0.570 | 0.660 | 18 | 5 |
+
+Each dimension starts with 25 planned within-prompt pairs. For liking, two are reference ties and three lack a common prediction, leaving 20. In the released liking rows, the two labels are identical for four stories and differ for 14; this is a descriptive check, not an inter-rater reliability coefficient. Pair observations share stories, prompts and possibly readers. The CWR overall score is not a direct measure of each separate reader dimension; the direct and CWR scales differ in granularity, and their ties should not be read as equal precision. Selection, missingness, source encoding and unverified reader presentation limit interpretation. No confidence interval, general quality claim, causal explanation or promotion follows.
+
+`aggregate.json` contains aggregate results and input commitments only. `reproduce.py` runs the same analysis using separately retained private prediction freezes and the exact author ratings CSV; it does not distribute individual stories, judgments or ratings. For example:
+
+```text
+python reproduce.py --study-root <private-study-directory> --freeze-sha256 d006098e1ce8faae6d04381f70e4fc203c48a6db88c4060f597226efd0e6453f --candidate-freeze-sha256 d9f5dc584335018af381cef5c15cefa92e1d3cd2edb662f68d7eb516b0dc747f --reference <private-ratings.csv> --output <new-local-output.json>
+```
+
+The program verifies the exact source bytes and writes a new aggregate. Those bytes and local freezes do not independently authenticate the provider backend, the physical number of transmissions or human presentation. The original reference release did not state a dataset license in the inspected README; the source CSV stays local. The published aggregate does not create new human labels.

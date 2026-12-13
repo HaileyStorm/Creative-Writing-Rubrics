@@ -1,0 +1,89 @@
+{
+  "analysis_sha256": "9fbf8b7937612a70a9e74d37c1684ad29b30f0d684c106ba7feef25e8cc4b343",
+  "available_cwr_scores": 17,
+  "axes": {
+    "coherence": {
+      "common_evaluable_pairs": 19,
+      "equal_group_mean_pair_credit": {
+        "cwr": 0.4375,
+        "direct": 0.3020833333333333,
+        "words": 0.33333333333333337
+      },
+      "groups_with_evaluable_pairs": 4,
+      "missing_prediction_pairs": 3,
+      "missing_reference_pairs": 0,
+      "planned_pairs": 25,
+      "reference_ties": 3
+    },
+    "creativity": {
+      "common_evaluable_pairs": 21,
+      "equal_group_mean_pair_credit": {
+        "cwr": 0.7666666666666667,
+        "direct": 0.7633333333333333,
+        "words": 0.76
+      },
+      "groups_with_evaluable_pairs": 5,
+      "missing_prediction_pairs": 3,
+      "missing_reference_pairs": 0,
+      "planned_pairs": 25,
+      "reference_ties": 1
+    },
+    "grammaticality": {
+      "common_evaluable_pairs": 18,
+      "equal_group_mean_pair_credit": {
+        "cwr": 0.8800000000000001,
+        "direct": 0.5700000000000001,
+        "words": 0.6599999999999999
+      },
+      "groups_with_evaluable_pairs": 5,
+      "missing_prediction_pairs": 3,
+      "missing_reference_pairs": 0,
+      "planned_pairs": 25,
+      "reference_ties": 4
+    },
+    "liking": {
+      "common_evaluable_pairs": 20,
+      "equal_group_mean_pair_credit": {
+        "cwr": 0.6666666666666667,
+        "direct": 0.5933333333333334,
+        "words": 0.6866666666666668
+      },
+      "groups_with_evaluable_pairs": 5,
+      "missing_prediction_pairs": 3,
+      "missing_reference_pairs": 0,
+      "planned_pairs": 25,
+      "reference_ties": 2
+    }
+  },
+  "candidate_freeze_sha256": "d9f5dc584335018af381cef5c15cefa92e1d3cd2edb662f68d7eb516b0dc747f",
+  "candidate_projection": {
+    "cases": 18,
+    "changed_verdict_cases": 0,
+    "same_as_baseline_including_one_missing": 18
+  },
+  "completed_stories": 18,
+  "direct_scored_stories": 18,
+  "planned_stories": 18,
+  "policy": "sitw_rated_public_aggregate_v1",
+  "prediction_freeze_sha256": "d006098e1ce8faae6d04381f70e4fc203c48a6db88c4060f597226efd0e6453f",
+  "reference_sha256": "a244cf3157ed76f1cc48917d5c92af953ce79ef2774f2223b724248741f935dd",
+  "source_rating_rows_per_story": 2,
+  "within_story_source_reader_agreement": {
+    "coherence": {
+      "different_ratings": 15,
+      "same_rating": 3
+    },
+    "creativity": {
+      "different_ratings": 13,
+      "same_rating": 5
+    },
+    "grammaticality": {
+      "different_ratings": 13,
+      "same_rating": 5
+    },
+    "liking": {
+      "different_ratings": 14,
+      "same_rating": 4
+    }
+  }
+}
