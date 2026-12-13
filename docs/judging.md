@@ -95,7 +95,7 @@ NOT_APPLICABLE without converting it to another verdict. A failure of this
 admission check retains the raw response and settles that attempt as rejected.
 It stops the run; the existing attempt is not resent on resume, even when a
 retry allowance remains. Other response failures keep their recorded retry rules.
-The default binary behavior and long-form workflow are unchanged.
+The default binary behavior is unchanged.
 
 Resume inherits the recorded policy and cannot add it to an existing run.
 For independent `verify_binary_run` replay, copy `verdict_admission_policy` into
@@ -107,6 +107,22 @@ binary judging passes. A prior workflow keeps its recorded policy, including
 for its not-yet-started passes. If a resumed workflow and an existing binary
 pass record different policies, resume stops for review instead of switching
 either policy silently.
+
+For a new long-form workflow, pass `--verdict-admission-policy strict_import_v7`
+with `--attempt-lifecycle-policy terminal_sidecar_v1 --batch-attempts 1 --binary-workers 1`.
+The workflow applies v7 to both whole-work and local binary judgments. Its
+recorded route-plan transform preserves the `absence` method for scoped v2
+requirements, so the binary judge receives v2 absence guidance and admission
+rejects NOT_APPLICABLE. V1 task contracts and workflows without the opt-in
+retain the previous structural-constraint transformation. The policy does not
+change route, map, or synthesis admission.
+
+The workflow and its binary runs retain the policy on resume, including for
+scopes that have not started. Resume rejects a conflicting parent or child
+policy rather than changing it. An invalid v7 verdict stops the workflow
+without a resend. For offline verification, include the binary run's recorded
+`verdict_admission_policy` in the frozen execution object with its persisted
+long-form scope proof; verification checks that the two agree.
 
 Use `--task-contract contract.json` when a brief affects scoring or eligibility. It must match the schema for its contract version (`schema/hbq_task_contract.schema.json` for v1 or `schema/hbq_task_contract.v2.schema.json` for v2); `weighted_goals` affect the task-domain score, while only atomic, objective, explicitly non-negotiable `binding_requirements` become gates. Context, preferences, aspirations, and inferred intent never do. The contract also works with `cwr compile`, `cwr render-judge`, and `cwr score`. `--temperature` is OpenAI-compatible only; `--reasoning` is for Codex, Grok, and Nous, with unsupported combinations failing.
 

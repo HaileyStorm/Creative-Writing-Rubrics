@@ -243,6 +243,7 @@ def _scope_compatibility(
     bundles_path: Path,
     artifact_path: Path,
     context_paths: Sequence[Path],
+    verdict_admission_policy: str | None = None,
 ) -> dict[str, Any] | None:
     if task is None:
         if (
@@ -272,6 +273,7 @@ def _scope_compatibility(
             registry_path=registry_path,
             bundles_path=bundles_path,
             context_paths=context_paths,
+            verdict_admission_policy=verdict_admission_policy,
         )
     if frozen.get("scope_compatibility_override") is None:
         contract_record = _manifest_record(task_contract_path)
@@ -447,11 +449,14 @@ def verify_binary_run(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[st
             bundles_path=bundles,
             artifact_path=artifact,
             context_paths=context_paths,
+            verdict_admission_policy=execution.get("verdict_admission_policy"),
         )
         if manifest_format_version in {4, 5}
         else None
     )
     if scope_compatibility is not None and scope_compatibility.get("mode") == "longform_prevalidated_route":
+        if scope_compatibility.get("verdict_admission_policy") is not None and execution["batch_attempts"] != 1:
+            raise core.HBQError("Frozen strict long-form verdict admission requires one binary attempt")
         contract_questions = compiled.get("task_contract")
         actual_dynamic_ids = (
             [*contract_questions.get("weighted_goal_ids", []), *contract_questions.get("binding_requirement_ids", [])]

@@ -70,6 +70,8 @@ def verify_longform_contexts(run_dir, frozen):
     for name in ('artifact', 'registry', 'bundles', 'task_contract'):
         run_verify._bound_file(frozen[name], label=name)
     run_verify._bound_files(frozen['contexts'], label='contexts')
+    if 'workflow' in proof:
+        run_verify._bound_file(proof['workflow'], label='long-form workflow')
     if (sha(run_path.read_bytes()) != verified['run_sha256'] or sha(source.read_bytes()) != source_binding['sha256']
             or sha(plan_path.read_bytes()) != proof['route_plan']['sha256']):
         raise core.HBQError('Input changed during verification')

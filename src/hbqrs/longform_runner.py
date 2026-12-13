@@ -51,7 +51,7 @@ from .paths import prompts_dir, schema_dir
 from .runner import (
     MAX_RESPONSE_BYTES,
     ATTEMPT_LIFECYCLE_POLICY,
-    LONGFORM_RUNTIME_CONTRACT_POLICY,
+    VERDICT_ADMISSION_POLICY,
     NOUS_MODEL_POLICIES,
     NOUS_REASONING,
     NOUS_TRANSPORT_POLICY,
@@ -70,6 +70,7 @@ from .runner import (
     _json_bytes,
     _longform_runtime_contract,
     _longform_scope_compatibility_proof,
+    _longform_transform_policy,
     _next_codex_message_attempt,
     _parse_model_json,
     _openai_content,
@@ -1030,6 +1031,7 @@ def _run_binary_scope(
     attempt_lifecycle_policy: str | None,
     response_json_policy: str = RESPONSE_JSON_LEGACY_POLICY,
     selector_policy: str | None = None,
+    verdict_admission_policy: str | None = None,
     longform_route_plan_path: Path | None = None,
     codex_receipt_policy: str | None = None,
     codex_model_catalog_path: str | Path | None = None,
@@ -1097,6 +1099,7 @@ def _run_binary_scope(
         attempt_lifecycle_policy=attempt_lifecycle_policy,
         response_json_policy=response_json_policy,
         selector_policy=selector_policy,
+        **({"verdict_admission_policy": verdict_admission_policy} if verdict_admission_policy is not None else {}),
         **({"codex_receipt_policy": codex_receipt_policy,
             "codex_model_catalog_path": codex_model_catalog_path,
             "response_schema_mode": "batch_question_ids_v1",
@@ -1161,6 +1164,7 @@ def run_longform_judge(
     upgrade_legacy_normalization: bool = False,
     attempt_lifecycle_policy: str | None = None,
     selector_policy: str | None = None,
+    verdict_admission_policy: str | None = None,
     segmentation_version: int | None = None,
     codex_receipt_policy: str | None = None,
     codex_model_catalog_path: str | Path | None = None,
@@ -1265,6 +1269,34 @@ def run_longform_judge(
         if not isinstance(selector_prior_configuration, Mapping):
             raise HBQError("Cannot resume: long-form workflow configuration is malformed")
     selector_policy, record_selector_policy = resolve_selector_policy(selector_policy, selector_prior_configuration)
+    if verdict_admission_policy not in (None, VERDICT_ADMISSION_POLICY):
+        raise HBQError("Unsupported long-form verdict admission policy")
+    if selector_prior_configuration is not None:
+        recorded_admission = selector_prior_configuration.get("verdict_admission_policy")
+        if "verdict_admission_policy" in selector_prior_configuration and (
+            recorded_admission != VERDICT_ADMISSION_POLICY
+            or selector_prior.get("format_version") != 3
+            or selector_prior_configuration.get("attempt_lifecycle_policy") != ATTEMPT_LIFECYCLE_POLICY
+            or selector_prior_configuration.get("retry_policy") != {"batch_attempts": 1}
+            or type(selector_prior_configuration.get("binary_workers")) is not int
+            or selector_prior_configuration["binary_workers"] != 1
+        ):
+            raise HBQError("Cannot resume: unsupported long-form verdict admission configuration")
+        if verdict_admission_policy is not None and verdict_admission_policy != recorded_admission:
+            raise HBQError("Cannot resume: long-form verdict admission policy changed")
+        verdict_admission_policy = recorded_admission
+    if verdict_admission_policy is not None and (
+        attempt_lifecycle_policy != ATTEMPT_LIFECYCLE_POLICY or batch_attempts != 1 or binary_workers != 1
+    ):
+        raise HBQError("Long-form verdict admission requires terminal_sidecar_v1, one batch attempt and one binary worker")
+    if selector_prior_configuration is not None:
+        for child_path in sorted(selector_workflow_path.parent.glob(".private/evaluations/*/run.json")):
+            child = load_data(child_path)
+            child_config = child.get("configuration") if isinstance(child, Mapping) else None
+            if (not isinstance(child_config, Mapping)
+                    or ("verdict_admission_policy" in child_config) != (verdict_admission_policy is not None)
+                    or child_config.get("verdict_admission_policy") != verdict_admission_policy):
+                raise HBQError(f"Long-form verdict admission policy differs in saved binary scope {child_path.parent.name}")
     for selector_bundle in available_bundles:
         admit_bundle_selectors(modules, selector_bundle, selector_policy)
     artifact_id = artifact_id or source_path.stem
@@ -1521,6 +1553,8 @@ def run_longform_judge(
         "output_dir": str(Path(output_dir).resolve()),
         "plan_only": plan_only,
     }
+    if verdict_admission_policy is not None:
+        disclosure["verdict_admission_policy"] = verdict_admission_policy
     _write_stream_utf8(sys.stderr, json.dumps({"disclosure": disclosure}, ensure_ascii=False, indent=2) + "\n")
     if remote and not allow_remote and not dry_run:
         raise HBQError("This workflow sends writing off-machine; review the disclosure and pass --allow-remote")
@@ -1581,6 +1615,8 @@ def run_longform_judge(
         configuration["segmentation_version"] = segmentation_version
     if record_selector_policy:
         configuration["selector_policy"] = selector_policy
+    if verdict_admission_policy is not None:
+        configuration["verdict_admission_policy"] = verdict_admission_policy
     if response_json_policy != RESPONSE_JSON_LEGACY_POLICY:
         configuration["response_json_policy"] = response_json_policy
     if attempt_lifecycle_policy is not None:
@@ -1803,10 +1839,7 @@ def run_longform_judge(
             "binding_contract_approved": task_contract_override is not None,
             "explicit_local_bundle_id": local_bundle_id,
         },
-        "transform_policy": {
-            "format_version": 1,
-            "policy_id": LONGFORM_RUNTIME_CONTRACT_POLICY,
-        },
+        "transform_policy": _longform_transform_policy(verdict_admission_policy),
         "next_step": (
             "Inspect this plan. Resume the same command without --plan-only to accept it, "
             "or start a new output directory with explicit --bundle/--module overrides."
@@ -1888,7 +1921,7 @@ def run_longform_judge(
     contracts_dir = generated_inputs / "contracts"
     global_contract = _longform_runtime_contract(
         route["task_contract"], scope_id="work", artifact_id=artifact_id,
-        execution_scope=declared_scope,
+        execution_scope=declared_scope, verdict_admission_policy=verdict_admission_policy,
     )
     global_contract_path = contracts_dir / "work.json"
     _write_or_verify(global_contract_path, _json_bytes(global_contract))
@@ -1946,6 +1979,7 @@ def run_longform_judge(
             attempt_lifecycle_policy=attempt_lifecycle_policy,
             response_json_policy=response_json_policy,
             selector_policy=selector_policy,
+            **({"verdict_admission_policy": verdict_admission_policy} if verdict_admission_policy is not None else {}),
             codex_receipt_policy=codex_receipt_policy,
             codex_model_catalog_path=codex_model_catalog_path,
             codex_receipt_binding=codex_receipt_binding,
@@ -1958,6 +1992,7 @@ def run_longform_judge(
         local_contract = _longform_runtime_contract(
             route["task_contract"], scope_id=unit_id,
             artifact_id=f"{artifact_id}-{unit_id}", execution_scope=str(unit["kind"]),
+            verdict_admission_policy=verdict_admission_policy,
         )
         local_contract_path = contracts_dir / f"{unit_id}.json"
         _write_or_verify(local_contract_path, _json_bytes(local_contract))
@@ -2009,6 +2044,7 @@ def run_longform_judge(
             attempt_lifecycle_policy=attempt_lifecycle_policy,
             response_json_policy=response_json_policy,
             selector_policy=selector_policy,
+            **({"verdict_admission_policy": verdict_admission_policy} if verdict_admission_policy is not None else {}),
             codex_receipt_policy=codex_receipt_policy,
             codex_model_catalog_path=codex_model_catalog_path,
             codex_receipt_binding=codex_receipt_binding,

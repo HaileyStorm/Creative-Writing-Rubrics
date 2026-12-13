@@ -644,6 +644,7 @@ def _cmd_longform(args: argparse.Namespace) -> int:
         upgrade_legacy_normalization=args.upgrade_legacy_normalization,
         attempt_lifecycle_policy=args.attempt_lifecycle_policy,
         selector_policy=args.selector_policy,
+        verdict_admission_policy=args.verdict_admission_policy,
         segmentation_version=args.segmentation_version,
         codex_receipt_policy=args.codex_receipt_policy,
         codex_model_catalog_path=args.codex_model_catalog,
@@ -1087,6 +1088,8 @@ def build_parser() -> argparse.ArgumentParser:
     longform.add_argument("--allow-remote", action="store_true")
     longform.add_argument("--resume", action="store_true")
     longform.add_argument("--selector-policy", choices=POLICIES, default=None, help="new workflows reject duplicate definitions; resume preserves the recorded policy")
+    longform.add_argument("--verdict-admission-policy", choices=(runner.VERDICT_ADMISSION_POLICY,),
+                          help="opt into strict binary verdicts; requires terminal sidecars, one attempt and one worker")
     longform.add_argument(
         "--upgrade-legacy-normalization",
         action="store_true",

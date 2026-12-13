@@ -38,6 +38,7 @@ from .core import (
     resolve_bundle,
     score_bundle,
     task_contract_schema_name,
+    task_contract_version,
 )
 from .paths import prompts_dir, schema_dir
 from .weights import materialize_weight_profile
@@ -95,6 +96,7 @@ TASK_CONTRACT_JUDGE_CONTEXT_VERSION = 1
 TASK_CONTRACT_JUDGE_CONTEXT_MAX_CHARS = 16 * 1024
 LONGFORM_SCOPE_PROOF_VERSION = 2
 LONGFORM_RUNTIME_CONTRACT_POLICY = "longform_runtime_task_contract_v1"
+LONGFORM_STRICT_RUNTIME_CONTRACT_POLICY = "longform_runtime_task_contract_v2_absence_v1"
 VALIDATION_FEEDBACK_SUFFIX = (
     "\n\n## Validation feedback\n"
     "The previous response was rejected: {error}\n"
@@ -1753,6 +1755,23 @@ def _scope_compatibility_override(
     }
 
 
+def _longform_transform_policy(verdict_admission_policy: str | None) -> dict[str, Any]:
+    if verdict_admission_policy == VERDICT_ADMISSION_POLICY:
+        return {"format_version": 2, "policy_id": LONGFORM_STRICT_RUNTIME_CONTRACT_POLICY}
+    if verdict_admission_policy is None:
+        return {"format_version": 1, "policy_id": LONGFORM_RUNTIME_CONTRACT_POLICY}
+    raise HBQError("Unsupported long-form verdict admission policy")
+
+
+def _longform_plan_admission_policy(plan: Mapping[str, Any]) -> str | None:
+    transform = plan.get("transform_policy")
+    for policy in (None, VERDICT_ADMISSION_POLICY):
+        if (isinstance(transform, Mapping) and type(transform.get("format_version")) is int
+                and transform == _longform_transform_policy(policy)):
+            return policy
+    raise HBQError("Long-form scope proof has an unknown contract transformation policy")
+
+
 def _longform_runtime_contract(
     base_contract: Mapping[str, Any],
     *,
@@ -1760,6 +1779,7 @@ def _longform_runtime_contract(
     artifact_id: str,
     execution_scope: str,
     normalize_absence: bool = True,
+    verdict_admission_policy: str | None = None,
 ) -> dict[str, Any]:
     """Derive the exact scoped long-form runtime contract from the approved base."""
 
@@ -1778,7 +1798,8 @@ def _longform_runtime_contract(
     result["artifact_id"] = artifact_id
     result["context"] = dict(context)
     result["context"]["declared_scope"] = execution_scope
-    if not normalize_absence:
+    if (not normalize_absence or
+            (verdict_admission_policy == VERDICT_ADMISSION_POLICY and task_contract_version(result) == 2)):
         return result
     for requirement in result["binding_requirements"]:
         verification = requirement.get("verification")
@@ -1836,9 +1857,7 @@ def _longform_plan_scope(
         raise HBQError("Long-form scope proof route plan execution mode is malformed")
     if raw != _json_bytes(plan):
         raise HBQError("Long-form scope proof route plan is not canonical persisted JSON")
-    transform_policy = plan.get("transform_policy")
-    if transform_policy != {"format_version": 1, "policy_id": LONGFORM_RUNTIME_CONTRACT_POLICY}:
-        raise HBQError("Long-form scope proof has an unknown contract transformation policy")
+    verdict_admission_policy = _longform_plan_admission_policy(plan)
     source_record = plan.get("source_artifact")
     if not isinstance(source_record, Mapping) or set(source_record) != {"path", "bytes", "sha256"}:
         raise HBQError("Long-form scope proof source artifact record is malformed")
@@ -1992,6 +2011,7 @@ def _longform_plan_scope(
         scope_id=scope_id,
         artifact_id=artifact_id,
         execution_scope=execution_scope,
+        verdict_admission_policy=verdict_admission_policy,
     ), {
         "scope_id": scope_id,
         "execution_scope": execution_scope,
@@ -2032,7 +2052,7 @@ def _longform_scope_compatibility_proof(
         "bytes": len(route_plan_bytes),
         "sha256": _sha256_bytes(route_plan_bytes),
     }
-    return {
+    proof = {
         "mode": "longform_prevalidated_route",
         "format_version": LONGFORM_SCOPE_PROOF_VERSION,
         "artifact": artifact_record,
@@ -2048,9 +2068,38 @@ def _longform_scope_compatibility_proof(
         ],
         "planned_context_sha256s": planned_context_hashes,
         "generated_contexts": generated_records,
-        "transform_policy": {"format_version": 1, "policy_id": LONGFORM_RUNTIME_CONTRACT_POLICY},
+        "transform_policy": plan["transform_policy"],
         "route_plan": route_plan_record,
     }
+    verdict_admission_policy = _longform_plan_admission_policy(plan)
+    if verdict_admission_policy is not None:
+        workflow_path = route_plan_path.parent / "workflow.json"
+        try:
+            workflow_bytes = workflow_path.read_bytes()
+            workflow = json.loads(workflow_bytes)
+        except (OSError, UnicodeError, ValueError) as exc:
+            raise HBQError("Long-form scope proof requires its recorded workflow") from exc
+        configuration = workflow.get("configuration") if isinstance(workflow, Mapping) else None
+        if (not isinstance(configuration, Mapping) or workflow.get("format_version") != 3
+                or workflow_bytes != _json_bytes(workflow)
+                or workflow.get("config_sha256") != _sha256_bytes(_json_bytes(configuration))
+                or configuration.get("artifact_id") != plan["artifact_id"]
+                or configuration.get("verdict_admission_policy") != verdict_admission_policy
+                or configuration.get("attempt_lifecycle_policy") != ATTEMPT_LIFECYCLE_POLICY
+                or type(configuration.get("binary_workers")) is not int
+                or configuration["binary_workers"] != 1):
+            raise HBQError("Long-form scope proof verdict admission does not match the recorded workflow")
+        retry_policy = configuration.get("retry_policy")
+        if (not isinstance(retry_policy, Mapping) or set(retry_policy) != {"batch_attempts"}
+                or type(retry_policy["batch_attempts"]) is not int or retry_policy["batch_attempts"] != 1):
+            raise HBQError("Long-form scope proof verdict admission does not match the recorded workflow")
+        proof["verdict_admission_policy"] = verdict_admission_policy
+        proof["workflow"] = {
+            "path": str(workflow_path.resolve()),
+            "bytes": len(workflow_bytes),
+            "sha256": _sha256_bytes(workflow_bytes),
+        }
+    return proof
 
 
 def _scope_compatibility(
@@ -2066,6 +2115,7 @@ def _scope_compatibility(
     bundles_path: str | Path | None = None,
     context_paths: Sequence[Path] = (),
     bundle_metadata: Mapping[str, Any] | None = None,
+    verdict_admission_policy: str | None = None,
 ) -> dict[str, Any] | None:
     if task_contract is None:
         if scope_compatibility_override_path is not None or longform_scope_compatibility_proof is not None:
@@ -2104,6 +2154,8 @@ def _scope_compatibility(
         )
         if dict(longform_scope_compatibility_proof) != expected:
             raise HBQError("Long-form scope compatibility proof does not bind this runner invocation")
+        if expected.get("verdict_admission_policy") != verdict_admission_policy:
+            raise HBQError("Long-form scope proof and binary verdict admission policies differ")
         return expected
     if bundle_metadata is None and bundles_path is not None:
         bundle_metadata = resolve_bundle(load_bundles(bundles_path), bundle_id)
@@ -3984,8 +4036,12 @@ def run_judge(
             bundles_path=bundles,
             context_paths=tuple(Path(path) for path in context_paths),
             bundle_metadata=bundle,
+            verdict_admission_policy=verdict_admission_policy,
         )
     )
+    if scope_compatibility is not None and scope_compatibility.get("verdict_admission_policy") is not None:
+        if batch_attempts != 1:
+            raise HBQError("Strict long-form verdict admission requires one binary attempt")
     modules, bundle, weight_audit = materialize_weight_profile(
         modules, bundle, weight_profile
     )
