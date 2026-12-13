@@ -36,3 +36,11 @@ The aggregate files omit source passages, revisions, individual answers and rati
 With the retained inputs and matching runtime, run the pairwise recount with --data-root PRIVATE_STUDY_DIR, --repo MATCHING_CWR_RUNTIME, --plan-sha256 37b552a2245f6f14ab61cd85a31ff9eda96144f68c6ecd7a88f635b6064f02a8 and --terminal-sha256 1fb6936adfdba8d1b8414bce23f05100fb43cffad282f4312be4fa2cd30f8532. Run the targeted recount with the same data-root, --plan-sha256 1563b40a780fc2e1f3ab478b84af6b62c88c187fc7e4d015b95527670ea60689 and --terminal-sha256 d4cb11b612e2fb33bcc6d3a08d601830caeed990840eb8f46c47258029c8c6d2.
 
 The result files record the planned and completed logical assessment requests. They do not claim a one-to-one count of physical transmissions.
+
+## Post-hoc edit magnitude
+
+Relative to the frozen originals, CWR-guided revisions had a smaller case-sensitive whitespace-token Levenshtein distance than generic-feedback revisions in five of six roots; the sixth had equal distances but distinct revision texts. The median distance divided by original token count was **0.0268** for CWR-guided revisions and **0.1129** for generic revisions. This ratio can exceed one and is not the percentage of words replaced. Punctuation stays attached to tokens, and changes to whitespace or line breaks alone do not count.
+
+In the five roots with fewer CWR-guided edits, the saved judge favored CWR-guided voice preservation in three and tied in two. Overall preference favored each condition twice and was order-discordant once. In the equal-distance root, the saved judge favored the generic revision on both dimensions. These are joint descriptions of six selected AI-generated roots and the same-model judgments, not evidence that edit magnitude caused the preference or preserved semantic content. The two versions also differ in feedback and other uncontrolled ways.
+
+`edit-distance-v1.json` records aggregate counts. `python edit_distance.py PRIVATE_STUDY_DIR NEW_OUTPUT.json` reproduces them from the pinned private plan, original/revision freeze and comparison records; the script also reads and verifies the source files named by the freeze. It emits no prose or case IDs. It does not replay provider receipts or establish human judgment, population effects or a candidate improvement.

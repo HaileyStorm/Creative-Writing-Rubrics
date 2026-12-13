@@ -1,0 +1,33 @@
+{
+  "edit_count_relation": {
+    "cwr_less": 5,
+    "equal": 1
+  },
+  "edit_distance": "case-sensitive whitespace-token Levenshtein; punctuation stays attached; whitespace differences ignored",
+  "inputs_sha256": {
+    "comparison-analysis-v2.json": "b4df4846433047846f409664315c974232102e9d69ebcea5492b94111329f268",
+    "comparison-plan-v2.json": "37b552a2245f6f14ab61cd85a31ff9eda96144f68c6ecd7a88f635b6064f02a8",
+    "revision-freeze-v1.json": "0dfcc3650918e8db45915b5f4efdd9886eab5e54704b70017d2a0e22510d2926",
+    "revision-plan-v3.json": "8b1e9727f6733ed87cc2afb4980a68fb8207de44f9c71f0b6117a3743525df76"
+  },
+  "joint_dispositions": {
+    "overall": {
+      "cwr_less__ORDER_DISCORDANT": 1,
+      "cwr_less__ORIGINAL_A": 2,
+      "cwr_less__ORIGINAL_B": 2,
+      "equal__ORIGINAL_A": 1
+    },
+    "voice": {
+      "cwr_less__ORIGINAL_B": 3,
+      "cwr_less__TIE": 2,
+      "equal__ORIGINAL_A": 1
+    }
+  },
+  "limits": "Post-hoc six selected AI-generated roots, judged by the same model; dependent, not causal or human validation. Edit distance is not proportion of words replaced or semantic preservation.",
+  "median_distance_over_original_tokens": {
+    "cwr_derived": 0.02679551943773336,
+    "generic": 0.11285599238597262
+  },
+  "policy": "revision_feedback_token_edit_sensitivity_v1",
+  "roots": 6
+}
