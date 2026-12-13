@@ -300,6 +300,11 @@ influence can differ substantially. A compatible result or an empty
 For comparisons that require that guarantee, independently verify matching
 full-precision effective scoring inputs or their trusted frozen binding;
 the comparator cannot reconstruct those weights from rounded reports.
+For eligible retained binary runs, `compare_verified_binary_runs` uses the
+offline verifier and compares frozen registry, bundle and configuration
+bindings before it orders scores. This can detect differing scoring inputs
+even when displayed question weights match. It verifies local retained
+files; it does not authenticate the provider or human review.
 Dynamic task contracts additionally require
 `--comparison-context-sha256` with a caller-verified shared frozen-context digest;
 the tool records that attestation without independently verifying it.
