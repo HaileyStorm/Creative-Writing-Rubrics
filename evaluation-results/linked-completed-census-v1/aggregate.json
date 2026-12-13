@@ -1,0 +1,16 @@
+{
+  "completed_positions_by_study": {
+    "four_root": 12,
+    "friction": 64,
+    "idest": 46,
+    "openmeva": 400,
+    "shared_character": 192,
+    "sigma": 204
+  },
+  "criterion_occurrences": 9223,
+  "distinct_criterion_ids": 201,
+  "distinct_prompt_hashes": 884,
+  "policy": "partial_completed_census_aggregate_v1",
+  "recorded_completed_positions": 918,
+  "separately_recorded_held_positions": 1
+}
