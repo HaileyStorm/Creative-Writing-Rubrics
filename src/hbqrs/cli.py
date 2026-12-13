@@ -30,7 +30,7 @@ from .core import (
     walk_tree,
     write_data,
 )
-from .scoring_v2 import admitted_artifact_id, score_bundle as score_bundle_v2, validate_import_admission
+from .scoring_v2 import IMPORT_ADMISSION_POLICIES, admitted_artifact_id, score_bundle as score_bundle_v2, validate_import_admission
 from .selector_integrity import COVERAGE, HISTORICAL, POLICIES, UNIQUE, UNIQUE_EXACT, admit_bundle_selectors, selector_integrity_errors
 from .pack import pack_book
 from .paths import book_root, bundles_path, prompts_dir, registry_path, schema_dir
@@ -301,7 +301,7 @@ def _cmd_score(args: argparse.Namespace) -> int:
         verdicts = _normalize_verdict_records(value, reject_conflicting_compact_ids=True)
     else:
         verdicts = load_verdicts(
-            args.verdicts, reject_conflicting_compact_ids=args.admission_policy in {"strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"}
+            args.verdicts, reject_conflicting_compact_ids=args.admission_policy in IMPORT_ADMISSION_POLICIES[2:]
         )
     contract_loader = (lambda path: read_auxiliary(path, "task_contract")) if (
         args.auxiliary_input_policy in STRICT_INPUT_POLICIES
@@ -716,10 +716,10 @@ def build_parser() -> argparse.ArgumentParser:
     )
     score.add_argument(
         "--admission-policy",
-        choices=("historical_permissive_v1", "strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"),
+        choices=IMPORT_ADMISSION_POLICIES,
         default="historical_permissive_v1",
-        help="use strict_import_v6 for new normalized imports; validates definitions, rejects duplicate rubric IDs and checks task-contract schema and declared "
-        "evidence, not quotation grounding; default preserves historical replay",
+        help="strict_import_v7 adds validation of task-contract v2 absence gate applicability to v6 definition and declared-evidence checks; "
+        "default preserves historical replay",
     )
     score.add_argument(
         "--report-version",

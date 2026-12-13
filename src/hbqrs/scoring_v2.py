@@ -16,6 +16,11 @@ from .paths import schema_dir
 
 
 V2_SCHEMA = "../schema/hbq_score_report.v2.schema.json"
+STRICT_ABSENCE_ADMISSION = "strict_import_v7"
+IMPORT_ADMISSION_POLICIES = (
+    "historical_permissive_v1", "strict_import_v1", "strict_import_v2", "strict_import_v3",
+    "strict_import_v4", "strict_import_v5", "strict_import_v6", STRICT_ABSENCE_ADMISSION,
+)
 
 
 def admitted_artifact_id(
@@ -23,7 +28,7 @@ def admitted_artifact_id(
     admission: Mapping[str, Any] | None,
 ) -> str | None:
     """Carry a strictly admitted contract identity into the historical scorer."""
-    if (admission is not None and admission.get("policy") in {"strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"}
+    if (admission is not None and admission.get("policy") in IMPORT_ADMISSION_POLICIES[2:]
             and artifact_id is None and task_contract is not None):
         contract_artifact = task_contract.get("artifact_id")
         if isinstance(contract_artifact, str) and contract_artifact.strip():
@@ -47,10 +52,11 @@ def validate_import_admission(
     """
     if admission_policy == "historical_permissive_v1":
         return None
-    if admission_policy not in {"strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"}:
+    if admission_policy not in IMPORT_ADMISSION_POLICIES:
         raise core.HBQError(f"Unknown import admission policy: {admission_policy}")
+    level = IMPORT_ADMISSION_POLICIES.index(admission_policy)
     definition_schema_bytes = None
-    if admission_policy in {"strict_import_v5", "strict_import_v6"}:
+    if level >= 5:
         definition_schema_bytes = {
             "rubric": (schema_dir() / "hbq_rubric.schema.json").read_bytes(),
             "bundle": (schema_dir() / "hbq_bundle.schema.json").read_bytes(),
@@ -64,11 +70,11 @@ def validate_import_admission(
             raise core.HBQError(f"{admission_policy}: definition nesting exceeds supported depth") from exc
         if not valid:
             raise core.HBQError(f"{admission_policy}: rubric or bundle violates its schema")
-    if admission_policy == "strict_import_v6":
+    if level >= 6:
         from .selector_integrity import require_unique_question_ids
         require_unique_question_ids(modules, policy=admission_policy)
     contract_schema_bytes = None
-    if admission_policy in {"strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"} and task_contract is not None:
+    if level >= 3 and task_contract is not None:
         contract_schema_bytes = (schema_dir() / core.task_contract_schema_name(task_contract)).read_bytes()
         contract_schema = json.loads(contract_schema_bytes)
         error = next(Draft202012Validator(contract_schema).iter_errors(task_contract), None)
@@ -77,7 +83,7 @@ def validate_import_admission(
             raise core.HBQError(f"{admission_policy}: task contract violates schema at {location}")
     compiled = core.compile_bundle(modules, bundle, task_contract=task_contract)
     compiled_questions = core.compiled_questions(compiled)
-    if admission_policy in {"strict_import_v4", "strict_import_v5", "strict_import_v6"}:
+    if level >= 4:
         counts = Counter(row["question"]["id"] for row in compiled_questions)
         duplicates = sorted(qid for qid, count in counts.items() if count > 1)
         if duplicates:
@@ -85,9 +91,16 @@ def validate_import_admission(
     schema_bytes = (schema_dir() / "hbq_verdict.schema.json").read_bytes()
     validator = Draft202012Validator(json.loads(schema_bytes))
     selected = {row["question"]["id"]: row["question"] for row in compiled_questions}
+    always_applicable_gates: set[str] = set()
+    if admission_policy == STRICT_ABSENCE_ADMISSION and task_contract is not None and core.task_contract_version(task_contract) == 2:
+        binding_ids = set(compiled["task_contract"]["binding_requirement_ids"])
+        always_applicable_gates = {
+            qid for qid in binding_ids
+            if selected[qid].get("verification", {}).get("method") == "absence"
+        }
     seen: set[str] = set()
     contract_artifact = task_contract.get("artifact_id") if task_contract else None
-    if admission_policy in {"strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"}:
+    if level >= 2:
         for name, value in (("artifact_id", artifact_id), ("task contract artifact_id", contract_artifact)):
             if value is not None and (not isinstance(value, str) or not value.strip()):
                 raise core.HBQError(f"{admission_policy}: {name} must be a nonblank string")
@@ -122,9 +135,12 @@ def validate_import_admission(
         for evidence in record["evidence"]:
             if "quote" in evidence or not ({"exact_quote", "summary"} & evidence.keys()):
                 raise core.HBQError(f"{admission_policy}: {qid} requires typed exact_quote or summary evidence")
-        if record["verdict"] == "NOT_APPLICABLE" and not record.get("note", "").strip():
-            raise core.HBQError(f"{admission_policy}: {qid} lacks an activation-condition reason")
-    if admission_policy in {"strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"} and imported_artifact is None:
+        if record["verdict"] == "NOT_APPLICABLE":
+            if qid in always_applicable_gates:
+                raise core.HBQError(f"{admission_policy}: {qid} is a task-contract v2 absence gate and cannot be NOT_APPLICABLE")
+            if not record.get("note", "").strip():
+                raise core.HBQError(f"{admission_policy}: {qid} lacks an activation-condition reason")
+    if level >= 2 and imported_artifact is None:
         raise core.HBQError(f"{admission_policy}: an artifact identity is required")
     result = {
         "policy": admission_policy,
@@ -133,20 +149,22 @@ def validate_import_admission(
         "supplied_questions": len(seen),
         "omitted_questions": len(selected) - len(seen),
     }
-    if admission_policy in {"strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"}:
+    if level >= 3:
         result["validation_scope"] = "task_contract_schema_and_verdict_structure_and_declared_evidence_only"
         result["task_contract_schema_sha256"] = (
             hashlib.sha256(contract_schema_bytes).hexdigest() if contract_schema_bytes is not None else None
         )
-    if admission_policy in {"strict_import_v4", "strict_import_v5", "strict_import_v6"}:
+    if level >= 4:
         result["validation_scope"] = "unique_compiled_criterion_ids_and_task_contract_schema_and_verdict_structure_and_declared_evidence_only"
         result["compiled_questions"] = len(compiled_questions)
-    if admission_policy in {"strict_import_v5", "strict_import_v6"}:
+    if level >= 5:
         result["validation_scope"] = "rubric_and_bundle_schema_unique_compiled_ids_task_contract_and_verdict_structure"
         result["rubric_schema_sha256"] = hashlib.sha256(definition_schema_bytes["rubric"]).hexdigest()
         result["bundle_schema_sha256"] = hashlib.sha256(definition_schema_bytes["bundle"]).hexdigest()
-    if admission_policy == "strict_import_v6":
+    if level >= 6:
         result["validation_scope"] = "unique_rubric_question_ids_" + result["validation_scope"]
+    if admission_policy == STRICT_ABSENCE_ADMISSION:
+        result["validation_scope"] += "_and_v2_absence_gate_applicability"
     return result
 
 

@@ -90,6 +90,7 @@ def validate_response_bank(
     context_texts: Sequence[str] = (),
     task_contract: Mapping[str, Any] | None = None,
     selector_policy: str | None = None,
+    admission_policy: str = "strict_import_v3",
 ) -> dict[str, Any]:
     """Validate raw JSON batches covering every compiled question exactly once.
 
@@ -105,8 +106,10 @@ def validate_response_bank(
     by a component group filter and emits a distinct v3 receipt. Selector
     admission is checked before response JSON parsing.
 
-    The API always uses finite/unique-key JSON parsing, strict_import_v3,
-    typed evidence and exact contiguous quote matching against artifact/context.
+    The API always uses finite/unique-key JSON parsing, typed evidence and
+    exact contiguous quote matching against artifact/context. The default import
+    policy is strict_import_v3; opt-in strict_import_v7 also rejects NA on
+    task-contract v2 absence gates and binds both policies in a v6 bank receipt.
     Supplied modules and bundle must satisfy their existing canonical schemas,
     including recursive group/child shapes, before compilation.
     It never repairs quotes, scores a bank or calls a provider. Canonical CA
@@ -131,11 +134,16 @@ def validate_response_bank(
         resolved_selector_policy, _ = resolve_selector_policy(selector_policy)
     except core.HBQError:
         _reject("SELECTOR_POLICY")
+    if admission_policy not in ("strict_import_v3", scoring_v2.STRICT_ABSENCE_ADMISSION):
+        _reject("ADMISSION_POLICY")
+    strict_absence = admission_policy == scoring_v2.STRICT_ABSENCE_ADMISSION
     source = _snapshot({"modules": list(modules), "bundle": bundle, "batches": list(batches),
                         "artifact_id": artifact_id, "artifact_text": artifact_text,
                         "context_texts": list(context_texts), "task_contract": task_contract})
-    if resolved_selector_policy != HISTORICAL:
+    if resolved_selector_policy != HISTORICAL or strict_absence:
         source["selector_policy"] = resolved_selector_policy
+    if strict_absence:
+        source["admission_policy"] = admission_policy
     try:
         input_digest = _digest(_canonical(source))
         source_bindings = {"artifact_sha256": _digest(source["artifact_text"].encode("utf-8")),
@@ -162,7 +170,7 @@ def validate_response_bank(
         admit_bundle_selectors(modules, bundle, resolved_selector_policy)
         # Validate any selected versioned task schema before its compilation.
         scoring_v2.validate_import_admission(modules, bundle, [], artifact_id=artifact_id,
-            task_contract=task, admission_policy="strict_import_v3")
+            task_contract=task, admission_policy=admission_policy)
         compiled = core.compile_bundle(modules, bundle, task_contract=task)
         role_order = {"hard_gate": 0, "domain": 1, "penalty": 2, "supplemental": 3}
         questions = sorted(core.compiled_questions(compiled), key=lambda row: role_order.get(str(row.get("role")), 99))
@@ -220,7 +228,7 @@ def validate_response_bank(
         _reject("BANK_MEMBERSHIP")
     try:
         admission = scoring_v2.validate_import_admission(modules, bundle, normalized, artifact_id=artifact_id,
-            task_contract=task, admission_policy="strict_import_v3")
+            task_contract=task, admission_policy=admission_policy)
     except (core.HBQError, ValueError, TypeError, KeyError):
         _reject("IMPORT_ADMISSION")
     if admission["omitted_questions"] != 0 or admission["supplied_questions"] != len(expected):
@@ -235,7 +243,10 @@ def validate_response_bank(
         "normalized_verdicts": clean, "import_admission": admission,
         "supplied_inputs_sha256": input_digest, "supplied_source_bindings": source_bindings, "batches": receipts,
         "native_provenance": None, "quality_verified": False, "score": None, "repairs": []}
-    if resolved_selector_policy != HISTORICAL:
+    if strict_absence:
+        result["policy"] = "supplied_complete_response_bank_v6"
+        result["selector_policy"] = resolved_selector_policy
+    elif resolved_selector_policy != HISTORICAL:
         result["policy"] = ("supplied_complete_response_bank_v5" if resolved_selector_policy == UNIQUE_EXACT
                             else "supplied_complete_response_bank_v4" if resolved_selector_policy == UNIQUE
                             else "supplied_complete_response_bank_v3" if resolved_selector_policy == COVERAGE

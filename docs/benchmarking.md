@@ -420,6 +420,21 @@ Low-level historical compilation preserves legacy behavior for other version
 values; schema-validated entrypoints, including `strict_import_v3`, reject
 invalid or missing versions.
 
+For new imports, opt in with `cwr score --admission-policy strict_import_v7`,
+`scoring_v2.score_bundle(..., admission_policy="strict_import_v7")`, or
+`validate_response_bank(..., admission_policy="strict_import_v7")`. This adds
+one check to v6 import admission: a selected task-contract v2 binding requirement
+using `verification.method: absence` applies throughout its evaluated scope, so
+a `NOT_APPLICABLE` verdict is rejected even with a nonblank note. Use YES when
+the prohibited condition is absent, NO when present, and CANNOT_ASSESS when
+there is insufficient evidence. The policy does not decide which of those
+verdicts is correct.
+
+The response API opts into a separately identified
+`supplied_complete_response_bank_v6` receipt that binds both selector and import
+policies. The scoring CLI default, previous policies and receipts, v1 task
+contracts, conditional gates, and the live judge runner remain unchanged.
+
 For a saved verdict bank, the command-line entry point uses the same API and
 defaults to strict structured input and `strict_import_v5` admission:
 

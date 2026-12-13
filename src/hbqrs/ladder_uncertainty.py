@@ -88,7 +88,7 @@ def score_bundle(
     projected, changes = _project(compiled, verdicts)
     candidate = scoring_v2.score_bundle(
         modules, bundle, projected,
-        artifact_id=historical["artifact_id"] if admission_policy in {"strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"} else artifact_id,
+        artifact_id=scoring_v2.admitted_artifact_id(artifact_id, task_contract, historical.get("import_admission")),
         task_contract=task_contract, admission_policy="historical_permissive_v1",
     )
     if "import_admission" in historical:
