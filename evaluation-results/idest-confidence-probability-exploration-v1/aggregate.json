@@ -1,0 +1,23 @@
+{
+  "baseline_credit": 0.4860557768924303,
+  "candidate_promoted": false,
+  "counts": {
+    "baseline_match": 17,
+    "baseline_opposite": 24,
+    "baseline_tie": 210,
+    "heuristic_match": 140,
+    "heuristic_opposite": 95,
+    "heuristic_tie": 16,
+    "reference_ties": 2,
+    "strict_reference_pairs": 251
+  },
+  "heuristic_credit": 0.5896414342629482,
+  "limitations": [
+    "Post-hoc development analysis on previously opened 23 selected cases; not a prospective test.",
+    "Assumes verdict confidence is a calibrated probability; no calibration has been demonstrated.",
+    "Criterion probabilities and reader comprehension are different constructs; no inferred promotion or human validation.",
+    "Pairs share stories; case 1 remains held."
+  ],
+  "policy": "idest_posthoc_confidence_probability_exploration_v1",
+  "provider_calls": 0
+}
