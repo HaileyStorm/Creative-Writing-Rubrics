@@ -6,6 +6,12 @@ prompt, batch geometry, and evidence boundary. `Positive` means a declared
 product test succeeded; `Negative` means a proposed claim or treatment failed;
 `Bounded` means the result is useful but does not support a broader promotion.
 
+## Recent reader and revision development evidence
+
+In the [Stories in the Wild reader pilot](../evaluation-results/hbq-sitw-reader-pilot-v1/README.md), 17 of 18 selected stories had numeric CWR scores. Within-prompt reader-liking pair credit, equally weighted across five prompt groups, was 0.667 for CWR, 0.593 for a direct evaluator and 0.687 for word count. The ladder candidate reused the same verdicts and changed none of the available scores. These previously exposed development data share stories and possibly readers; the 20 evaluable pairs are not independent and do not establish a general ranking. Omitting one group changes the sign of CWR's difference from word count. The report also gives pair-weighted sensitivity and denominators.
+
+The [cross-form revision exercise](../evaluation-results/hbq-revision-feedback-cross-form-v1/README.md) compared generic and CWR-guided revisions of six selected AI-generated roots: two short narratives, two poems and two novel excerpts. Two blinded agents favored the CWR-guided revisions for voice in four cases and overall in two. A possible causal gap in one guided revision was separately corroborated as an interpretation, not a proven contradiction. These are agent reviews of a small selected synthetic sample, not human validation or a general revision-utility claim.
+
 ## Synthetic comparator stress test
 
 The [synthetic TTCW procedure-products stress test](../evaluation-results/ttcw-procedure-products-synthetic-stress-v1/README.md) compares 28 of 32 planned responses. The candidate retained 93 of 117 historical YES decisions and abstained more often; the small, dependent panel has no human reference and does not establish a quality improvement.
