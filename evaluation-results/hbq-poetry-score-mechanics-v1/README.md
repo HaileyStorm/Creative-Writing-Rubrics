@@ -21,6 +21,15 @@ domain also received all 10 observed points despite 0.5769 coverage: the
 historical observed ratio uses assessed weight, while the reported lower bound
 includes unassessed applicable weight. No hard gates were configured.
 
+Among the 84 scored criteria, 71 had the same state in all 11 records: 56
+were always YES, eight always CANNOT_ASSESS, and seven always NOT_APPLICABLE.
+Of the remaining 13, seven varied between YES and NO, while six varied between
+YES and NOT_APPLICABLE. These are recorded state patterns, not evidence that
+the uniform judgments were correct or incorrect. Applicability changes can
+alter score denominators, and YES on a penalty check has its own meaning; the
+counts are not 13 independent measures of quality. The other 11 configured
+criteria were supplemental and are outside this 84-criterion breakdown.
+
 | Saved or hypothetical view | Distinct values | Tied pairs | Changed pairwise orders or ties |
 | --- | ---: | ---: | ---: |
 | Saved observed score | 3 | 36 of 55 | Reference |
