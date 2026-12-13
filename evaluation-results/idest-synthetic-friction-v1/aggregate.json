@@ -1,0 +1,368 @@
+{
+  "confidence_summary": {
+    "disclosure_repeat_1": {
+      "counts": {
+        "baseline_tie_heuristic_ordered": 1,
+        "baseline_tied": 2,
+        "common": 2,
+        "directions_agree": 1,
+        "heuristic_comparison_easier": 1,
+        "heuristic_tied": 1,
+        "planned": 2
+      },
+      "designed_more_friction": {}
+    },
+    "disclosure_repeat_2": {
+      "counts": {
+        "baseline_tie_heuristic_ordered": 2,
+        "baseline_tied": 2,
+        "common": 2,
+        "directions_agree": 0,
+        "heuristic_comparison_harder": 2,
+        "planned": 2
+      },
+      "designed_more_friction": {}
+    },
+    "main_repeat_1": {
+      "counts": {
+        "baseline_comparison_harder": 2,
+        "baseline_tie_heuristic_ordered": 4,
+        "baseline_tied": 4,
+        "common": 6,
+        "directions_agree": 2,
+        "heuristic_comparison_harder": 6,
+        "planned": 6
+      },
+      "designed_more_friction": {
+        "comparison_harder": 5
+      }
+    },
+    "main_repeat_2": {
+      "counts": {
+        "baseline_comparison_harder": 1,
+        "baseline_tie_heuristic_ordered": 3,
+        "baseline_tied": 5,
+        "common": 6,
+        "directions_agree": 3,
+        "heuristic_comparison_harder": 4,
+        "heuristic_tied": 2,
+        "planned": 6
+      },
+      "designed_more_friction": {
+        "comparison_harder": 4,
+        "tied": 1
+      }
+    }
+  },
+  "groups": {
+    "disclosure": {
+      "arms": {
+        "cwr": {
+          "leaf_changes_across_repeats": {
+            "core.coherence_and_comprehensibility.global_sequence": 0,
+            "core.coherence_and_comprehensibility.intentional_difficulty": 0,
+            "core.coherence_and_comprehensibility.local_sequence": 0,
+            "core.coherence_and_comprehensibility.no_drift": 0,
+            "core.coherence_and_comprehensibility.referents": 0,
+            "core.coherence_and_comprehensibility.sentence_meaning": 0,
+            "core.coherence_and_comprehensibility.transitions": 0
+          },
+          "normalized_vector_repeatability": {
+            "common": 4,
+            "different": 0,
+            "equal": 4,
+            "planned": 4,
+            "unavailable": 0
+          },
+          "observed_outcomes_or_dispositions": {
+            "SCORED": 8
+          },
+          "ordered_calls": 8,
+          "ordered_passage_repeatability": {
+            "common": 4,
+            "different": 0,
+            "equal": 4,
+            "planned": 4,
+            "unavailable": 0
+          },
+          "pair_direction_repeatability": {
+            "common": 2,
+            "different": 0,
+            "equal": 2,
+            "planned": 2,
+            "unavailable": 0
+          },
+          "planned_calls": 8,
+          "states": {
+            "accepted_replayed": 8
+          },
+          "unavailable_repeat_patterns": {
+            "both": 0,
+            "repeat_1_only": 0,
+            "repeat_2_only": 0
+          }
+        },
+        "friction": {
+          "exact_state_repeatability_including_cannot_assess": {
+            "common": 4,
+            "different": 0,
+            "equal": 4,
+            "planned": 4,
+            "unavailable": 0
+          },
+          "observed_outcomes_or_dispositions": {
+            "immediate_clear": 8
+          },
+          "ordered_calls": 8,
+          "ordered_passage_repeatability": {
+            "common": 4,
+            "different": 0,
+            "equal": 4,
+            "planned": 4,
+            "unavailable": 0
+          },
+          "pair_direction_repeatability": {
+            "common": 2,
+            "different": 0,
+            "equal": 2,
+            "planned": 2,
+            "unavailable": 0
+          },
+          "planned_calls": 8,
+          "reported_recovery_bases": {},
+          "states": {
+            "accepted_replayed": 8
+          },
+          "unavailable_repeat_patterns": {
+            "both": 0,
+            "repeat_1_only": 0,
+            "repeat_2_only": 0
+          }
+        }
+      },
+      "by_repeat": {
+        "1": {
+          "by_arm": {
+            "cwr": {
+              "comparison_easier": 0,
+              "comparison_harder": 0,
+              "tied": 2,
+              "unavailable": 0
+            },
+            "friction": {
+              "comparison_easier": 0,
+              "comparison_harder": 0,
+              "tied": 2,
+              "unavailable": 0
+            }
+          },
+          "common_cwr_ties_separated_by_friction": 0,
+          "common_direction_agreement": 2,
+          "common_pairs": 2,
+          "delayed_friction_dispositions": {
+            "immediate_clear": 2
+          },
+          "delayed_unavailable_to_order": 0,
+          "planned_pairs": 2
+        },
+        "2": {
+          "by_arm": {
+            "cwr": {
+              "comparison_easier": 0,
+              "comparison_harder": 0,
+              "tied": 2,
+              "unavailable": 0
+            },
+            "friction": {
+              "comparison_easier": 0,
+              "comparison_harder": 0,
+              "tied": 2,
+              "unavailable": 0
+            }
+          },
+          "common_cwr_ties_separated_by_friction": 0,
+          "common_direction_agreement": 2,
+          "common_pairs": 2,
+          "delayed_friction_dispositions": {
+            "immediate_clear": 2
+          },
+          "delayed_unavailable_to_order": 0,
+          "planned_pairs": 2
+        }
+      },
+      "planned_passages": 4
+    },
+    "main": {
+      "arms": {
+        "cwr": {
+          "leaf_changes_across_repeats": {
+            "core.coherence_and_comprehensibility.global_sequence": 0,
+            "core.coherence_and_comprehensibility.intentional_difficulty": 1,
+            "core.coherence_and_comprehensibility.local_sequence": 1,
+            "core.coherence_and_comprehensibility.no_drift": 0,
+            "core.coherence_and_comprehensibility.referents": 0,
+            "core.coherence_and_comprehensibility.sentence_meaning": 0,
+            "core.coherence_and_comprehensibility.transitions": 0
+          },
+          "normalized_vector_repeatability": {
+            "common": 12,
+            "different": 2,
+            "equal": 10,
+            "planned": 12,
+            "unavailable": 0
+          },
+          "observed_outcomes_or_dispositions": {
+            "SCORED": 24
+          },
+          "ordered_calls": 24,
+          "ordered_passage_repeatability": {
+            "common": 12,
+            "different": 1,
+            "equal": 11,
+            "planned": 12,
+            "unavailable": 0
+          },
+          "pair_direction_repeatability": {
+            "common": 6,
+            "different": 1,
+            "equal": 5,
+            "planned": 6,
+            "unavailable": 0
+          },
+          "planned_calls": 24,
+          "states": {
+            "accepted_replayed": 24
+          },
+          "unavailable_repeat_patterns": {
+            "both": 0,
+            "repeat_1_only": 0,
+            "repeat_2_only": 0
+          }
+        },
+        "friction": {
+          "exact_state_repeatability_including_cannot_assess": {
+            "common": 12,
+            "different": 0,
+            "equal": 12,
+            "planned": 12,
+            "unavailable": 0
+          },
+          "observed_outcomes_or_dispositions": {
+            "immediate_clear": 20,
+            "recoverable": 2,
+            "unresolved": 2
+          },
+          "ordered_calls": 24,
+          "ordered_passage_repeatability": {
+            "common": 12,
+            "different": 0,
+            "equal": 12,
+            "planned": 12,
+            "unavailable": 0
+          },
+          "pair_direction_repeatability": {
+            "common": 6,
+            "different": 0,
+            "equal": 6,
+            "planned": 6,
+            "unavailable": 0
+          },
+          "planned_calls": 24,
+          "reported_recovery_bases": {
+            "explicit_resolution": 1,
+            "secure_local_inference": 1
+          },
+          "states": {
+            "accepted_replayed": 24
+          },
+          "unavailable_repeat_patterns": {
+            "both": 0,
+            "repeat_1_only": 0,
+            "repeat_2_only": 0
+          }
+        }
+      },
+      "by_repeat": {
+        "1": {
+          "by_arm": {
+            "cwr": {
+              "comparison_easier": 0,
+              "comparison_harder": 2,
+              "tied": 4,
+              "unavailable": 0
+            },
+            "friction": {
+              "comparison_easier": 0,
+              "comparison_harder": 2,
+              "tied": 4,
+              "unavailable": 0
+            }
+          },
+          "common_cwr_ties_separated_by_friction": 0,
+          "common_direction_agreement": 6,
+          "common_pairs": 6,
+          "cwr_directional_hypotheses": {
+            "comparison_easier": 0,
+            "comparison_harder": 2,
+            "tied": 3,
+            "unavailable": 0
+          },
+          "friction_directional_hypotheses": {
+            "comparison_easier": 0,
+            "comparison_harder": 2,
+            "tied": 3,
+            "unavailable": 0
+          },
+          "planned_pairs": 6,
+          "style_control": {
+            "cwr": "tied",
+            "friction": "tied"
+          }
+        },
+        "2": {
+          "by_arm": {
+            "cwr": {
+              "comparison_easier": 0,
+              "comparison_harder": 1,
+              "tied": 5,
+              "unavailable": 0
+            },
+            "friction": {
+              "comparison_easier": 0,
+              "comparison_harder": 2,
+              "tied": 4,
+              "unavailable": 0
+            }
+          },
+          "common_cwr_ties_separated_by_friction": 1,
+          "common_direction_agreement": 5,
+          "common_pairs": 6,
+          "cwr_directional_hypotheses": {
+            "comparison_easier": 0,
+            "comparison_harder": 1,
+            "tied": 4,
+            "unavailable": 0
+          },
+          "friction_directional_hypotheses": {
+            "comparison_easier": 0,
+            "comparison_harder": 2,
+            "tied": 3,
+            "unavailable": 0
+          },
+          "planned_pairs": 6,
+          "style_control": {
+            "cwr": "tied",
+            "friction": "tied"
+          }
+        }
+      },
+      "planned_passages": 12
+    }
+  },
+  "planned_calls": 64,
+  "policy": "idest_friction_synthetic_aggregate_v1",
+  "source_sha256": [
+    "b0667dac12c151d8a258299f2a7108f4de2e2debdb9ec34d63dad8bda51c230b",
+    "b67deeae663ad0f43cc485614333ec4afc0c497c3debeaf5fe5f09c9a028be9a"
+  ]
+}
