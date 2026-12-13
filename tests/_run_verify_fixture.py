@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Any
 from unittest.mock import patch
 
-from hbqrs import core, runner, scoring_v2
+from hbqrs import core, coverage_boundary, runner, scoring_v2
 from hbqrs.paths import bundles_path, prompts_dir, registry_path, schema_dir
 from hbqrs.weights import materialize_weight_profile
 
@@ -38,6 +38,7 @@ def build_fixture(
     task_contract_enabled: bool = True,
     response_schema_mode: str | None = None,
     response_json_policy: str | None = None,
+    coverage_threshold_policy: str | None = None,
 ) -> tuple[Path, dict[str, Any]]:
     """Materialize a complete run from source inputs; never edits an existing run."""
 
@@ -116,6 +117,12 @@ def build_fixture(
     compiled = core.compile_bundle(modules, bundle, task_contract=task_for_scoring)
     order = {"hard_gate": 0, "domain": 1, "penalty": 2, "supplemental": 3}
     questions = sorted(core.compiled_questions(compiled), key=lambda item: order.get(str(item.get("role")), 99))
+    if coverage_threshold_policy is not None and response_schema_mode is None:
+        raise ValueError("Coverage fixture requires the actual runner path")
+    if coverage_threshold_policy is not None:
+        if coverage_threshold_policy != coverage_boundary.EXACT:
+            raise ValueError("Unsupported fixture coverage policy")
+        frozen["execution"]["coverage_threshold"] = coverage_boundary.binding()
     if response_schema_mode is not None:
         if response_schema_mode != "batch_question_ids_v1" or prompt_rendering_version != runner.PROMPT_RENDERING_VERSION:
             raise ValueError("Unsupported opt-in verifier fixture configuration")
@@ -154,11 +161,14 @@ def build_fixture(
                 artifact_id=artifact_id,
                 response_schema_mode=response_schema_mode,
                 response_json_policy=response_json_policy,
+                selector_policy="exact_selector_ids_v1",
+                coverage_threshold_policy=coverage_threshold_policy,
             )
         if calls != (len(questions) + 31) // 32:
             raise AssertionError("Opt-in fixture did not execute every frozen batch")
         completed = core.load_verdicts(run / "verdicts.jsonl")
-        descendant = scoring_v2.score_bundle(modules, bundle, completed, artifact_id=artifact_id, task_contract=task_for_scoring)
+        descendant = scoring_v2.score_bundle(modules, bundle, completed, artifact_id=artifact_id, task_contract=task_for_scoring,
+                                             coverage_threshold_policy=coverage_threshold_policy or coverage_boundary.HISTORICAL)
         descendant["weight_profile"] = weight
         descendant["parent_score_sha256"] = hashlib.sha256((run / "score.json").read_bytes()).hexdigest()
         write_json(run / "score.v2.json", descendant)

@@ -675,3 +675,32 @@ def test_verifier_requires_explicit_binding_for_guided_prompt(tmp_path: Path, mo
     frozen["execution"]["prompt_rendering_version"] = runner.PROMPT_RENDERING_VERSION
     with pytest.raises(core.HBQError, match="does not bind"):
         verify_binary_run(run, frozen)
+
+
+def test_verifies_frozen_exact_coverage_and_rejects_binding_drift(tmp_path: Path) -> None:
+    # Real runner + scorer, with a local synthetic provider, exercises saved-run replay.
+    from copy import deepcopy
+    from hbqrs import coverage_boundary
+
+    run, frozen = _fixture(tmp_path, response_schema_mode="batch_question_ids_v1",
+                           coverage_threshold_policy=coverage_boundary.EXACT)
+    binding = coverage_boundary.binding()
+    assert frozen["execution"]["coverage_threshold"] == binding
+    assert verify_binary_run(run, frozen)["verdict_count"] > 0
+    for filename in ("score.json", "score.v2.json"):
+        report = json.loads((run / filename).read_bytes())
+        assert report["coverage_decision"]["policy"] == coverage_boundary.EXACT
+
+    missing = deepcopy(frozen)
+    del missing["execution"]["coverage_threshold"]
+    with pytest.raises(core.HBQError):
+        verify_binary_run(run, missing)
+    for bad in (None, {**binding, "implementation_sha256": "0" * 64},
+                {**binding, "extra": True}):
+        altered = deepcopy(frozen)
+        altered["execution"]["coverage_threshold"] = bad
+        with pytest.raises(core.HBQError):
+            verify_binary_run(run, altered)
+    _rewrite_configuration(run, lambda config: config.pop("coverage_threshold"))
+    with pytest.raises(core.HBQError):
+        verify_binary_run(run, frozen)

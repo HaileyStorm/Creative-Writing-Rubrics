@@ -74,6 +74,8 @@ def compare_verified_completion_runs(left_run, left_frozen, right_run, right_fro
     if base['relation'] in ('INELIGIBLE', 'INCOMPARABLE'):
         return {'historical': base, 'completion': {'policy': 'verified_binary_pair_completion_v1',
                 'relation': base['relation'], 'reason': base['reason']}}
+    if any('coverage_threshold' in frozen.get('execution', {}) for frozen in (left_frozen, right_frozen)):
+        raise core.HBQError('Verified completion comparison supports historical coverage only')
     left, left_detail = _read_side(left_run, left_frozen, base['left_run_sha256'], base['left_score_sha256'], max_cases)
     right, right_detail = _read_side(right_run, right_frozen, base['right_run_sha256'], base['right_score_sha256'], max_cases)
     if left['status'] != 'AVAILABLE' or right['status'] != 'AVAILABLE':

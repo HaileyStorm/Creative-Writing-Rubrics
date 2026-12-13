@@ -862,6 +862,17 @@ This option currently covers direct scoring and single-artifact judging, not
 long-form hierarchy, response-bank admission or completion-envelope policies.
 It makes no change to judgments, evidence grounding or provider receipts.
 
+For a completed binary run using `decimal_coverage_v1`, independent
+`verify_binary_run` replay requires the independently frozen execution object
+to include `coverage_threshold` equal to the original policy/implementation
+SHA-256 binding. The current implementation must match that pin, and the run
+configuration and both score reports must replay exactly. If this field is
+absent, verification retains historical float coverage and expects no such run
+binding. A binding copied only from a mutable run manifest does not establish
+original provenance. The separate verified completion-envelope pair workflow
+still supports historical coverage only. Verification establishes local
+consistency, not provider authentication or human validation.
+
 ## Opt-in pairwise order dispositions
 
 `hbqrs.pairwise_order_v1.reconcile_pairwise_orders(forward, reverse)` preserves

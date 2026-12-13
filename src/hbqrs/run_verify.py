@@ -10,7 +10,7 @@ from typing import Any, Mapping, Sequence
 
 from jsonschema import Draft202012Validator
 
-from . import core, runner, scoring_v2
+from . import core, coverage_boundary, runner, scoring_v2
 from .runner_v2 import _canonical_projection
 from .strict_input import _check_tree, _reject_constant, _unique_object, load_structured_input
 from .weights import materialize_weight_profile
@@ -97,7 +97,7 @@ def _manifest_record(path: Path) -> dict[str, Any]:
 def _execution(frozen: Mapping[str, Any]) -> dict[str, Any]:
     value = frozen.get("execution")
     required = {"artifact_id", "bundle_id", "batch_size", "batch_attempts", "strict_ai", "provider", "model", "reasoning", "codex_bin"}
-    optional = {"attempt_lifecycle_policy", "response_schema_mode", "response_json_policy", "selector_policy", "prompt_rendering_version", "verdict_admission_policy"}
+    optional = {"attempt_lifecycle_policy", "response_schema_mode", "response_json_policy", "selector_policy", "prompt_rendering_version", "verdict_admission_policy", "coverage_threshold"}
     if not isinstance(value, Mapping) or not required <= set(value) or not set(value) <= required | optional:
         raise core.HBQError("Frozen execution contract is malformed")
     if not isinstance(value["artifact_id"], str) or not value["artifact_id"] or not isinstance(value["bundle_id"], str) or not value["bundle_id"]:
@@ -108,6 +108,8 @@ def _execution(frozen: Mapping[str, Any]) -> dict[str, Any]:
         raise core.HBQError("Frozen retry policy is malformed")
     if not isinstance(value["strict_ai"], bool) or value["provider"] != "codex" or not all(isinstance(value[key], str) and value[key] for key in ("model", "reasoning", "codex_bin")):
         raise core.HBQError("Frozen provider execution contract is malformed")
+    if "coverage_threshold" in value and value["coverage_threshold"] != coverage_boundary.binding():
+        raise core.HBQError("Frozen coverage threshold binding is malformed or its implementation changed")
     if "attempt_lifecycle_policy" in value and value["attempt_lifecycle_policy"] != runner.ATTEMPT_LIFECYCLE_POLICY:
         raise core.HBQError("Frozen attempt lifecycle policy is malformed")
     if "response_schema_mode" in value and value["response_schema_mode"] != "batch_question_ids_v1":
@@ -197,6 +199,8 @@ def _configuration(
         "compiled_bundle_sha256": hashlib.sha256(runner._json_bytes(compiled)).hexdigest(),
         "_binary_prompt": binary_prompt,
     }
+    if "coverage_threshold" in execution:
+        configuration["coverage_threshold"] = execution["coverage_threshold"]
     if "attempt_lifecycle_policy" in execution:
         configuration["attempt_lifecycle_policy"] = execution["attempt_lifecycle_policy"]
     if "selector_policy" in execution:
@@ -548,7 +552,9 @@ def verify_binary_run(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[st
     persisted = _verdicts_jsonl(directory / "verdicts.jsonl")
     if not _json_equivalent(verdicts, persisted):
         raise core.HBQError("Checkpoint verdicts do not match verdicts.jsonl")
+    coverage_policy = coverage_boundary.EXACT if "coverage_threshold" in execution else coverage_boundary.HISTORICAL
     parent = core.score_bundle(materialized_modules, materialized_bundle, persisted, artifact_id=execution["artifact_id"], task_contract=task)
+    coverage_boundary.apply_policy(parent, materialized_modules, materialized_bundle, task_contract=task, policy=coverage_policy)
     parent["weight_profile"] = weight_audit
     score_path = directory / "score.json"
     if not _json_equivalent(_score_json(score_path), parent):
@@ -556,7 +562,7 @@ def verify_binary_run(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[st
     _schema_errors(parent, _bound_file(frozen.get("score_v1_schema"), label="v1 score schema"))
     descendant_path = directory / "score.v2.json"
     descendant = _score_json(descendant_path)
-    expected_v2 = scoring_v2.score_bundle(materialized_modules, materialized_bundle, persisted, artifact_id=execution["artifact_id"], task_contract=task)
+    expected_v2 = scoring_v2.score_bundle(materialized_modules, materialized_bundle, persisted, artifact_id=execution["artifact_id"], task_contract=task, coverage_threshold_policy=coverage_policy)
     expected_v2["weight_profile"] = weight_audit
     expected_v2["parent_score_sha256"] = _sha256(score_path)
     if not _json_equivalent(descendant, expected_v2) or not _json_equivalent(
