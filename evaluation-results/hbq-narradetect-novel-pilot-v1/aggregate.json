@@ -1,0 +1,412 @@
+{
+  "cases": 12,
+  "dimensions": {
+    "agency": {
+      "cwr_states": {
+        "YES": 12
+      },
+      "direct_states": {
+        "4": 4,
+        "5": 8
+      },
+      "genres": {
+        "NOVEL-CONT": {
+          "arms": {
+            "cwr": {
+              "agreement": 0,
+              "evaluable": 12,
+              "mean_credit": 0.5,
+              "opposition": 0,
+              "tie": 12
+            },
+            "direct": {
+              "agreement": 5,
+              "evaluable": 12,
+              "mean_credit": 0.6666666666666666,
+              "opposition": 1,
+              "tie": 6
+            }
+          },
+          "exclusions": {
+            "human_tie": 18,
+            "human_unsure_or_missing": 15
+          },
+          "planned_pair_coder_slots": 45
+        },
+        "NOVEL19C": {
+          "arms": {
+            "cwr": {
+              "agreement": 0,
+              "evaluable": 16,
+              "mean_credit": 0.5,
+              "opposition": 0,
+              "tie": 16
+            },
+            "direct": {
+              "agreement": 8,
+              "evaluable": 16,
+              "mean_credit": 0.71875,
+              "opposition": 1,
+              "tie": 7
+            }
+          },
+          "exclusions": {
+            "human_tie": 24,
+            "human_unsure_or_missing": 5
+          },
+          "planned_pair_coder_slots": 45
+        }
+      },
+      "human_states_by_coder": {
+        "AY": {
+          "3": 1,
+          "5": 11
+        },
+        "LM": {
+          "2": 2,
+          "3": 2,
+          "4": 3,
+          "5": 5
+        },
+        "ML": {
+          "3": 1,
+          "4": 6,
+          "5": 5
+        }
+      },
+      "planned_pair_coder_slots": 90,
+      "pooled": {
+        "cwr": {
+          "agreement": 0,
+          "evaluable": 28,
+          "mean_credit": 0.5,
+          "opposition": 0,
+          "tie": 28
+        },
+        "direct": {
+          "agreement": 13,
+          "evaluable": 28,
+          "mean_credit": 0.6964285714285714,
+          "opposition": 2,
+          "tie": 13
+        }
+      }
+    },
+    "event": {
+      "cwr_states": {
+        "CANNOT_ASSESS": 4,
+        "YES": 8
+      },
+      "direct_states": {
+        "2": 3,
+        "3": 1,
+        "4": 4,
+        "5": 4
+      },
+      "genres": {
+        "NOVEL-CONT": {
+          "arms": {
+            "cwr": {
+              "agreement": 0,
+              "evaluable": 3,
+              "mean_credit": 0.5,
+              "opposition": 0,
+              "tie": 3
+            },
+            "direct": {
+              "agreement": 2,
+              "evaluable": 3,
+              "mean_credit": 0.8333333333333334,
+              "opposition": 0,
+              "tie": 1
+            }
+          },
+          "exclusions": {
+            "cwr_unavailable": 2,
+            "direct_unsure": 3,
+            "human_tie": 23,
+            "human_unsure_or_missing": 14
+          },
+          "planned_pair_coder_slots": 45
+        },
+        "NOVEL19C": {
+          "arms": {
+            "cwr": {
+              "agreement": 0,
+              "evaluable": 3,
+              "mean_credit": 0.5,
+              "opposition": 0,
+              "tie": 3
+            },
+            "direct": {
+              "agreement": 3,
+              "evaluable": 3,
+              "mean_credit": 1.0,
+              "opposition": 0,
+              "tie": 0
+            }
+          },
+          "exclusions": {
+            "cwr_unavailable": 10,
+            "human_tie": 18,
+            "human_unsure_or_missing": 14
+          },
+          "planned_pair_coder_slots": 45
+        }
+      },
+      "human_states_by_coder": {
+        "AY": {
+          "3": 1,
+          "5": 11
+        },
+        "LM": {
+          "2": 5,
+          "3": 1,
+          "4": 4,
+          "5": 2
+        },
+        "ML": {
+          "2": 2,
+          "3": 4,
+          "5": 6
+        }
+      },
+      "planned_pair_coder_slots": 90,
+      "pooled": {
+        "cwr": {
+          "agreement": 0,
+          "evaluable": 6,
+          "mean_credit": 0.5,
+          "opposition": 0,
+          "tie": 6
+        },
+        "direct": {
+          "agreement": 5,
+          "evaluable": 6,
+          "mean_credit": 0.9166666666666666,
+          "opposition": 0,
+          "tie": 1
+        }
+      }
+    },
+    "world": {
+      "cwr_states": {
+        "CANNOT_ASSESS": 5,
+        "NO": 2,
+        "YES": 5
+      },
+      "direct_states": {
+        "2": 1,
+        "3": 6,
+        "4": 5
+      },
+      "genres": {
+        "NOVEL-CONT": {
+          "arms": {
+            "cwr": {
+              "agreement": 0,
+              "evaluable": 0,
+              "mean_credit": null,
+              "opposition": 0,
+              "tie": 0
+            },
+            "direct": {
+              "agreement": 0,
+              "evaluable": 0,
+              "mean_credit": null,
+              "opposition": 0,
+              "tie": 0
+            }
+          },
+          "exclusions": {
+            "cwr_unavailable": 2,
+            "direct_unsure": 8,
+            "human_tie": 21,
+            "human_unsure_or_missing": 14
+          },
+          "planned_pair_coder_slots": 45
+        },
+        "NOVEL19C": {
+          "arms": {
+            "cwr": {
+              "agreement": 1,
+              "evaluable": 1,
+              "mean_credit": 1.0,
+              "opposition": 0,
+              "tie": 0
+            },
+            "direct": {
+              "agreement": 1,
+              "evaluable": 1,
+              "mean_credit": 1.0,
+              "opposition": 0,
+              "tie": 0
+            }
+          },
+          "exclusions": {
+            "cwr_unavailable": 2,
+            "direct_unsure": 7,
+            "human_tie": 14,
+            "human_unsure_or_missing": 21
+          },
+          "planned_pair_coder_slots": 45
+        }
+      },
+      "human_states_by_coder": {
+        "AY": {
+          "4": 2,
+          "5": 10
+        },
+        "LM": {
+          "3": 4,
+          "4": 5,
+          "5": 3
+        },
+        "ML": {
+          "2": 1,
+          "3": 4,
+          "4": 4,
+          "5": 3
+        }
+      },
+      "planned_pair_coder_slots": 90,
+      "pooled": {
+        "cwr": {
+          "agreement": 1,
+          "evaluable": 1,
+          "mean_credit": 1.0,
+          "opposition": 0,
+          "tie": 0
+        },
+        "direct": {
+          "agreement": 1,
+          "evaluable": 1,
+          "mean_credit": 1.0,
+          "opposition": 0,
+          "tie": 0
+        }
+      }
+    }
+  },
+  "freeze_sha256": "b43c765dbe65aeafd1d3d8be3ef917bd0441926943c237c218318106ba62c5ba",
+  "limitations": [
+    "Development comparison; published aggregate results already exposed.",
+    "CWR craft leaves and narrativity ratings measure related but different constructs.",
+    "Three means unsure and is excluded from the primary common-complete comparisons.",
+    "Repeated coders and passages make the 90 slots dependent; no population inference.",
+    "Whole CSV rows are parsed transiently; only selected reference ratings are interpreted.",
+    "No claim of independent confirmation or whole-novel quality."
+  ],
+  "policy": "narradetect_novel_matched_pair_coder_v1",
+  "secondary_overall": {
+    "genres": {
+      "NOVEL-CONT": {
+        "exclusions": {
+          "human_tie": 14,
+          "human_unsure_or_missing": 29,
+          "model_unsure": 2
+        },
+        "methods": {
+          "direct": {
+            "agreement": 0,
+            "evaluable": 0,
+            "mean_credit": null,
+            "opposition": 0,
+            "tie": 0
+          },
+          "saved_gpt": {
+            "agreement": 0,
+            "evaluable": 0,
+            "mean_credit": null,
+            "opposition": 0,
+            "tie": 0
+          },
+          "saved_llama": {
+            "agreement": 0,
+            "evaluable": 0,
+            "mean_credit": null,
+            "opposition": 0,
+            "tie": 0
+          }
+        },
+        "planned_pair_coder_slots": 45
+      },
+      "NOVEL19C": {
+        "exclusions": {
+          "human_tie": 8,
+          "human_unsure_or_missing": 28,
+          "model_unsure": 6
+        },
+        "methods": {
+          "direct": {
+            "agreement": 3,
+            "evaluable": 3,
+            "mean_credit": 1.0,
+            "opposition": 0,
+            "tie": 0
+          },
+          "saved_gpt": {
+            "agreement": 1,
+            "evaluable": 3,
+            "mean_credit": 0.6666666666666666,
+            "opposition": 0,
+            "tie": 2
+          },
+          "saved_llama": {
+            "agreement": 1,
+            "evaluable": 3,
+            "mean_credit": 0.6666666666666666,
+            "opposition": 0,
+            "tie": 2
+          }
+        },
+        "planned_pair_coder_slots": 45
+      }
+    },
+    "limitations": "Dataset-supplied model values lack independently verified item-level provider receipts; released field order is not assumed. CWR has no composite in this analysis.",
+    "model_state_distributions": {
+      "direct": {
+        "2": 4,
+        "3": 7,
+        "4": 13,
+        "5": 12
+      },
+      "saved_gpt": {
+        "3": 2,
+        "4": 15,
+        "5": 19
+      },
+      "saved_llama": {
+        "2": 1,
+        "3": 2,
+        "4": 17,
+        "5": 16
+      }
+    },
+    "planned_pair_coder_slots": 90,
+    "pooled": {
+      "direct": {
+        "agreement": 3,
+        "evaluable": 3,
+        "mean_credit": 1.0,
+        "opposition": 0,
+        "tie": 0
+      },
+      "saved_gpt": {
+        "agreement": 1,
+        "evaluable": 3,
+        "mean_credit": 0.6666666666666666,
+        "opposition": 0,
+        "tie": 2
+      },
+      "saved_llama": {
+        "agreement": 1,
+        "evaluable": 3,
+        "mean_credit": 0.6666666666666666,
+        "opposition": 0,
+        "tie": 2
+      }
+    }
+  },
+  "source_sha256": "35e10c7755bdf1ee611902bae7387af441dd8cae056414c1b1a9d02bb5e42ccd"
+}

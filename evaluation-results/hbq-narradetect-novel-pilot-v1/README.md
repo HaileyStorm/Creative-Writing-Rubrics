@@ -1,0 +1,17 @@
+# NarraDetect: a novel-excerpt development comparison
+
+Twelve selected passages, six contemporary and six nineteenth-century, were assessed with three selected CWR leaves and a direct Sol/high rating for agency, event and world. After all 12 original runs completed, the prediction freeze replayed the saved CWR checkpoints and native receipts and the direct native receipts. Only then were the selected existing coder ratings interpreted. The source CSV had previously been parsed transiently during staging, including rating fields, without interpreting those fields; the paper's aggregate findings were already exposed.
+
+For each dimension the analysis plans 90 within-genre pair/coder slots: 15 passage pairs per genre times three coder fields. On the **same evaluable slots** for both new methods, it awards one point for agreement with a coder's direction, half for a model tie and zero for opposition. Coder ties, missing or unsure reference values, direct unsure values and unavailable CWR states are excluded in that order. The resulting counts and mean credits are:
+
+| Dimension | Evaluable slots | CWR mean credit | Direct mean credit | CWR ties |
+| --- | ---: | ---: | ---: | ---: |
+| Agency | 28 | 0.500 | 0.696 | 28 |
+| Event | 6 | 0.500 | 0.917 | 6 |
+| World | 1 | 1.000 | 1.000 | 0 |
+
+The CWR agency leaf was YES for all 12 passages; the event leaf was YES for eight and CANNOT_ASSESS for four. Thus its half-credit results on those common pairs reflect ties, not affirmative agreement. The world estimate has only one evaluable slot. The `aggregate.json` includes all planned denominators, per-genre exclusions, coder-field and model-state distributions, and a separately labeled overall comparison of source-provided model vectors; the latter has only three common evaluable slots and lacks independently verified item-level provider receipts.
+
+These are selected development passages and dependent comparisons: coders and passages recur across slots. CWR craft leaves and the source's narrativity dimensions are related but not equivalent constructs; this is not a general writing-quality ranking, independent confirmation, whole-novel evaluation or evidence for promoting a candidate. The source identifies three trained undergraduate literature students; their coder fields are retained as supplied, not newly recruited labels. See the [NarraDetect paper](https://aclanthology.org/2025.wnu-1.1/) and its dataset for the original task and provenance.
+
+No passage text, individual reference ratings or case identifiers are published here. To reproduce the aggregate, run `python recount.py <private-study-directory> --freeze-sha256 b43c765dbe65aeafd1d3d8be3ef917bd0441926943c237c218318106ba62c5ba`. The recount requires the private frozen predictions, request plan and pinned source CSV; it parses complete CSV rows transiently, checks selected source-text hashes and prints aggregates only. It does not itself establish original process joins, provider authenticity, source independence or the coder provenance. The original analysis source has SHA-256 `d43e4a9fa82916809d8c8c57ed6162190ba971af7a78a5c07d3a319dd0068bbf`; the published recount changes its input location and output handling only.
