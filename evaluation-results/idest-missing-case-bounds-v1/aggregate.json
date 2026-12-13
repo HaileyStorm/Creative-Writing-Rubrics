@@ -1,0 +1,129 @@
+{
+  "comparison": {
+    "cwr_minus_direct": {
+      "conditional_outer_bounds": {
+        "21": [
+          {
+            "exact": "-129/544",
+            "percentage_points": -23.71323529
+          },
+          {
+            "exact": "-45/544",
+            "percentage_points": -8.27205882
+          }
+        ],
+        "22": [
+          {
+            "exact": "-131/546",
+            "percentage_points": -23.99267399
+          },
+          {
+            "exact": "-43/546",
+            "percentage_points": -7.87545788
+          }
+        ],
+        "23": [
+          {
+            "exact": "-133/548",
+            "percentage_points": -24.27007299
+          },
+          {
+            "exact": "-41/548",
+            "percentage_points": -7.48175182
+          }
+        ]
+      },
+      "full_planned_panel_outer_bounds": [
+        {
+          "exact": "-133/548",
+          "percentage_points": -24.27007299
+        },
+        {
+          "exact": "-41/548",
+          "percentage_points": -7.48175182
+        }
+      ],
+      "observed_credit_difference": "-87/2",
+      "observed_paired_gap": {
+        "exact": "-87/502",
+        "percentage_points": -17.33067729
+      }
+    },
+    "cwr_minus_inverse_length": {
+      "conditional_outer_bounds": {
+        "21": [
+          {
+            "exact": "-73/544",
+            "percentage_points": -13.41911765
+          },
+          {
+            "exact": "11/544",
+            "percentage_points": 2.02205882
+          }
+        ],
+        "22": [
+          {
+            "exact": "-25/182",
+            "percentage_points": -13.73626374
+          },
+          {
+            "exact": "1/42",
+            "percentage_points": 2.38095238
+          }
+        ],
+        "23": [
+          {
+            "exact": "-77/548",
+            "percentage_points": -14.05109489
+          },
+          {
+            "exact": "15/548",
+            "percentage_points": 2.73722628
+          }
+        ]
+      },
+      "full_planned_panel_outer_bounds": [
+        {
+          "exact": "-77/548",
+          "percentage_points": -14.05109489
+        },
+        {
+          "exact": "15/548",
+          "percentage_points": 2.73722628
+        }
+      ],
+      "observed_credit_difference": "-31/2",
+      "observed_paired_gap": {
+        "exact": "-31/502",
+        "percentage_points": -6.1752988
+      }
+    }
+  },
+  "full_strict_denominator_relaxed": [
+    251,
+    274
+  ],
+  "full_strict_denominator_with_one_scalar_reference": [
+    272,
+    274
+  ],
+  "limits": [
+    "New method credits are allowed to vary independently by pair. These are outer bounds, not coherent score attainability.",
+    "No held score or reader rating was imputed or accessed; case remains missing.",
+    "Descriptive translated-story development panel; overlapping pairs do not justify confidence intervals or population inference."
+  ],
+  "observed_reference_ties_excluded": 2,
+  "observed_strict_pairs": 251,
+  "observed_total_credits": {
+    "cwr": "122",
+    "direct": "331/2",
+    "inverse_length": "275/2"
+  },
+  "planned_cases": 24,
+  "planned_pairs": 276,
+  "policy": "idest_missing_case_gap_outer_bounds_v1",
+  "reproducer_sha256": "b8686375005f312279ebe623cf05d4020112407dab2b10b05735f79b13884bf8",
+  "source_counts_sha256": "005f7409452790f0a8280f7b455be4d1088493d203ba8d35aa473b2bf4f2824b",
+  "source_publication_commit": "77192c8dab622f89db448d12942bc7365db88973",
+  "unavailable_pairs": 23
+}
