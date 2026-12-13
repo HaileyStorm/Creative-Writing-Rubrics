@@ -184,6 +184,15 @@ cwr show prose.scene
 cwr render-judge --bundle prose.scene --artifact examples/sample_scene.md
 ```
 
+A bundle determines which modules and questions are compiled. A module's `kind`
+and its prose `activation` recommendation do not automatically add it to a
+bundle. For example, `prose.short_form` and `prose.short_story` do not include
+`core.coherence_and_comprehensibility`, even though that module is described
+as broadly applicable. Run `cwr compile <bundle-id>` to inspect the actual
+questions; add a module explicitly in a custom bundle when it is needed.
+Adding questions changes the evaluation contract and can change the score, so
+do not treat results from different bundles as automatically comparable.
+
 Each domain in a custom bundle must have a distinct `domain_id`. Validation and
 compilation reject duplicate IDs because older scorer versions could silently
 combine their questions and use the wrong domain points. Each penalty module must
