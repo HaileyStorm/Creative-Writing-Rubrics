@@ -1,0 +1,428 @@
+{
+  "axes": {
+    "clarity": {
+      "common": 65,
+      "missing_prediction": 0,
+      "missing_reference": 0,
+      "outcomes": {
+        "cwr": {
+          "matches": 48,
+          "opposes": 17,
+          "ties": 0
+        },
+        "direct": {
+          "matches": 41,
+          "opposes": 5,
+          "ties": 19
+        },
+        "words": {
+          "matches": 36,
+          "opposes": 25,
+          "ties": 4
+        }
+      },
+      "pair_credit": {
+        "cwr": {
+          "decimal": 0.7384615384615385,
+          "exact": "48/65"
+        },
+        "direct": {
+          "decimal": 0.7769230769230769,
+          "exact": "101/130"
+        },
+        "words": {
+          "decimal": 0.5846153846153846,
+          "exact": "38/65"
+        }
+      },
+      "paired_differences": {
+        "cwr_minus_direct": {
+          "decimal": -0.038461538461538464,
+          "exact": "-1/26"
+        },
+        "cwr_minus_words": {
+          "decimal": 0.15384615384615385,
+          "exact": "2/13"
+        }
+      },
+      "planned": 66,
+      "reference_tie": 1,
+      "strict_reference": 65
+    },
+    "consistency": {
+      "common": 66,
+      "missing_prediction": 0,
+      "missing_reference": 0,
+      "outcomes": {
+        "cwr": {
+          "matches": 52,
+          "opposes": 14,
+          "ties": 0
+        },
+        "direct": {
+          "matches": 43,
+          "opposes": 8,
+          "ties": 15
+        },
+        "words": {
+          "matches": 34,
+          "opposes": 28,
+          "ties": 4
+        }
+      },
+      "pair_credit": {
+        "cwr": {
+          "decimal": 0.7878787878787878,
+          "exact": "26/33"
+        },
+        "direct": {
+          "decimal": 0.7651515151515151,
+          "exact": "101/132"
+        },
+        "words": {
+          "decimal": 0.5454545454545454,
+          "exact": "6/11"
+        }
+      },
+      "paired_differences": {
+        "cwr_minus_direct": {
+          "decimal": 0.022727272727272728,
+          "exact": "1/44"
+        },
+        "cwr_minus_words": {
+          "decimal": 0.24242424242424243,
+          "exact": "8/33"
+        }
+      },
+      "planned": 66,
+      "reference_tie": 0,
+      "strict_reference": 66
+    },
+    "fluency": {
+      "common": 63,
+      "missing_prediction": 0,
+      "missing_reference": 0,
+      "outcomes": {
+        "cwr": {
+          "matches": 47,
+          "opposes": 16,
+          "ties": 0
+        },
+        "direct": {
+          "matches": 25,
+          "opposes": 10,
+          "ties": 28
+        },
+        "words": {
+          "matches": 27,
+          "opposes": 32,
+          "ties": 4
+        }
+      },
+      "pair_credit": {
+        "cwr": {
+          "decimal": 0.746031746031746,
+          "exact": "47/63"
+        },
+        "direct": {
+          "decimal": 0.6190476190476191,
+          "exact": "13/21"
+        },
+        "words": {
+          "decimal": 0.4603174603174603,
+          "exact": "29/63"
+        }
+      },
+      "paired_differences": {
+        "cwr_minus_direct": {
+          "decimal": 0.12698412698412698,
+          "exact": "8/63"
+        },
+        "cwr_minus_words": {
+          "decimal": 0.2857142857142857,
+          "exact": "2/7"
+        }
+      },
+      "planned": 66,
+      "reference_tie": 3,
+      "strict_reference": 63
+    },
+    "interestingness": {
+      "common": 63,
+      "missing_prediction": 0,
+      "missing_reference": 0,
+      "outcomes": {
+        "cwr": {
+          "matches": 46,
+          "opposes": 17,
+          "ties": 0
+        },
+        "direct": {
+          "matches": 28,
+          "opposes": 11,
+          "ties": 24
+        },
+        "words": {
+          "matches": 33,
+          "opposes": 26,
+          "ties": 4
+        }
+      },
+      "pair_credit": {
+        "cwr": {
+          "decimal": 0.7301587301587301,
+          "exact": "46/63"
+        },
+        "direct": {
+          "decimal": 0.6349206349206349,
+          "exact": "40/63"
+        },
+        "words": {
+          "decimal": 0.5555555555555556,
+          "exact": "5/9"
+        }
+      },
+      "paired_differences": {
+        "cwr_minus_direct": {
+          "decimal": 0.09523809523809523,
+          "exact": "2/21"
+        },
+        "cwr_minus_words": {
+          "decimal": 0.1746031746031746,
+          "exact": "11/63"
+        }
+      },
+      "planned": 66,
+      "reference_tie": 3,
+      "strict_reference": 63
+    },
+    "meaning": {
+      "common": 64,
+      "missing_prediction": 0,
+      "missing_reference": 0,
+      "outcomes": {
+        "cwr": {
+          "matches": 44,
+          "opposes": 20,
+          "ties": 0
+        },
+        "direct": {
+          "matches": 34,
+          "opposes": 5,
+          "ties": 25
+        },
+        "words": {
+          "matches": 34,
+          "opposes": 26,
+          "ties": 4
+        }
+      },
+      "pair_credit": {
+        "cwr": {
+          "decimal": 0.6875,
+          "exact": "11/16"
+        },
+        "direct": {
+          "decimal": 0.7265625,
+          "exact": "93/128"
+        },
+        "words": {
+          "decimal": 0.5625,
+          "exact": "9/16"
+        }
+      },
+      "paired_differences": {
+        "cwr_minus_direct": {
+          "decimal": -0.0390625,
+          "exact": "-5/128"
+        },
+        "cwr_minus_words": {
+          "decimal": 0.125,
+          "exact": "1/8"
+        }
+      },
+      "planned": 66,
+      "reference_tie": 2,
+      "strict_reference": 64
+    },
+    "storyness": {
+      "common": 65,
+      "missing_prediction": 0,
+      "missing_reference": 0,
+      "outcomes": {
+        "cwr": {
+          "matches": 46,
+          "opposes": 19,
+          "ties": 0
+        },
+        "direct": {
+          "matches": 42,
+          "opposes": 8,
+          "ties": 15
+        },
+        "words": {
+          "matches": 31,
+          "opposes": 30,
+          "ties": 4
+        }
+      },
+      "pair_credit": {
+        "cwr": {
+          "decimal": 0.7076923076923077,
+          "exact": "46/65"
+        },
+        "direct": {
+          "decimal": 0.7615384615384615,
+          "exact": "99/130"
+        },
+        "words": {
+          "decimal": 0.5076923076923077,
+          "exact": "33/65"
+        }
+      },
+      "paired_differences": {
+        "cwr_minus_direct": {
+          "decimal": -0.05384615384615385,
+          "exact": "-7/130"
+        },
+        "cwr_minus_words": {
+          "decimal": 0.2,
+          "exact": "1/5"
+        }
+      },
+      "planned": 66,
+      "reference_tie": 1,
+      "strict_reference": 65
+    }
+  },
+  "baseline_prediction_freeze_sha256": "aa8b9ee3d327658a1cad22c50e0be29245b1f9dd221fe0e05cecda092435b7af",
+  "completed_cases": 12,
+  "hard_gate_status_counts": {
+    "VALID": 12
+  },
+  "interestingness_cross": {
+    "common": 53,
+    "outcomes": {
+      "cwr": {
+        "matches": 41,
+        "opposes": 12,
+        "ties": 0
+      },
+      "direct": {
+        "matches": 27,
+        "opposes": 9,
+        "ties": 17
+      },
+      "words": {
+        "matches": 29,
+        "opposes": 21,
+        "ties": 3
+      }
+    },
+    "pair_credit": {
+      "cwr": {
+        "decimal": 0.7735849056603774,
+        "exact": "41/53"
+      },
+      "direct": {
+        "decimal": 0.6698113207547169,
+        "exact": "71/106"
+      },
+      "words": {
+        "decimal": 0.5754716981132075,
+        "exact": "61/106"
+      }
+    },
+    "planned": 54,
+    "reference_tie": 1,
+    "strict_reference": 53
+  },
+  "interestingness_within": {
+    "common": 10,
+    "outcomes": {
+      "cwr": {
+        "matches": 5,
+        "opposes": 5,
+        "ties": 0
+      },
+      "direct": {
+        "matches": 1,
+        "opposes": 2,
+        "ties": 7
+      },
+      "words": {
+        "matches": 4,
+        "opposes": 5,
+        "ties": 1
+      }
+    },
+    "pair_credit": {
+      "cwr": {
+        "decimal": 0.5,
+        "exact": "1/2"
+      },
+      "direct": {
+        "decimal": 0.45,
+        "exact": "9/20"
+      },
+      "words": {
+        "decimal": 0.45,
+        "exact": "9/20"
+      }
+    },
+    "planned": 12,
+    "reference_tie": 2,
+    "strict_reference": 10
+  },
+  "ladder_interestingness": {
+    "common": 63,
+    "outcomes": {
+      "candidate": {
+        "matches": 46,
+        "opposes": 17,
+        "ties": 0
+      },
+      "cwr": {
+        "matches": 46,
+        "opposes": 17,
+        "ties": 0
+      }
+    },
+    "pair_credit": {
+      "candidate": {
+        "decimal": 0.7301587301587301,
+        "exact": "46/63"
+      },
+      "cwr": {
+        "decimal": 0.7301587301587301,
+        "exact": "46/63"
+      }
+    },
+    "paired_differences": {
+      "candidate_minus_cwr": {
+        "decimal": 0.0,
+        "exact": "0"
+      }
+    }
+  },
+  "ladder_prediction_freeze_sha256": "b09e8cfab1c06040fc82f7e1d4d39d1e017540584e9199c9df004a139e569329",
+  "planned_cases": 12,
+  "policy": "shared_character_matched_development_aggregate_v1",
+  "private_analysis_sha256": "f4ad43f31d5db3d2293d67d365a2425c36eb07e7ac8e195f97c3ebc07326fa77",
+  "reader_identity_established": false,
+  "recorded_attempt_starts": 192,
+  "reference_rows": 73,
+  "scorer_status_counts": {
+    "SCORED": 12
+  },
+  "source_condition_counts": {
+    "Human": 3,
+    "random_order": 3,
+    "sent_5_random": 3,
+    "sent_5_same_setting": 3
+  },
+  "weighted_coverage_range": [
+    0.9137,
+    0.9824
+  ]
+}
