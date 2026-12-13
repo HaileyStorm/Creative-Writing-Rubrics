@@ -10,7 +10,7 @@ import itertools
 import json
 import math
 from pathlib import Path
-from . import core, scoring_v2
+from . import core, coverage_boundary, scoring_v2
 
 # Preserve the prior scorer and the reviewed subnormal-coverage correction.
 CORE_SHA256 = '47b7c589f83969d3112bf9db0ba842eac5a63fe5efa8a19249ab44afc8901b3e'
@@ -27,7 +27,10 @@ def require(value, message):
 def _digest(value):
     return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False, separators=(',', ':'), allow_nan=False).encode('utf-8')).hexdigest()
 
-def grouped_completion_envelope(modules, bundle, verdicts, artifact, contract, *, admission_policy='strict_import_v2'):
+def grouped_completion_envelope(modules, bundle, verdicts, artifact, contract, *, admission_policy='strict_import_v2',
+                                coverage_threshold_policy=coverage_boundary.HISTORICAL):
+    if coverage_threshold_policy not in coverage_boundary.POLICIES:
+        raise ValueError('unsupported coverage threshold policy')
     core_sha256 = hashlib.sha256(Path(core.__file__).read_bytes()).hexdigest()
     if core_sha256 not in SUPPORTED_CORE_SHA256:
         raise ValueError('unsupported core implementation')
@@ -42,6 +45,7 @@ def grouped_completion_envelope(modules, bundle, verdicts, artifact, contract, *
     base = {r['question_id']: r['verdict'] for r in verdicts}
     require(set(base) == set(ids), 'verdict membership differs')
     baseline = core.score_bundle(modules, bundle, verdicts, artifact_id=artifact, task_contract=contract)
+    coverage_boundary.apply_policy(baseline, modules, bundle, task_contract=contract, policy=coverage_threshold_policy)
     require(baseline['hard_gate_status'] == 'VALID', 'gate not fixed valid')
     require(all(base[r['question']['id']] != 'CANNOT_ASSESS' for r in compiled['hard_gates']), 'unknown gate')
     domains = defaultdict(list)
@@ -56,6 +60,14 @@ def grouped_completion_envelope(modules, bundle, verdicts, artifact, contract, *
     points = [float(meta[k]['points']) for k in meta]
     require(all(math.isfinite(x) and x >= 0 for x in points) and 0 < sum(points) < 1e100, 'unsupported domain points')
     require(math.isfinite(100.0 / sum(points)), 'unsupported normalization')
+    if coverage_threshold_policy == coverage_boundary.EXACT:
+        # Match core's sequential accumulation, even on Python versions
+        # where built-in sum uses a different floating-point algorithm.
+        observed_capacity = 0.0
+        for value in points:
+            observed_capacity += value
+        require(observed_capacity > 0 and math.isfinite(100.0 / observed_capacity),
+                'unsupported normalization')
     groups = []
     for domain, rows in domains.items():
         # A fixed assessed question keeps this domain active and assessed for
@@ -112,6 +124,7 @@ def grouped_completion_envelope(modules, bundle, verdicts, artifact, contract, *
             for qid, state in zip(unknown, (low, high)[side-1]):
                 by_id[qid]['verdict'] = state
         report = core.score_bundle(modules, bundle, candidate, artifact_id=artifact, task_contract=contract)
+        coverage_boundary.apply_policy(report, modules, bundle, task_contract=contract, policy=coverage_threshold_policy)
         require(report['status'] == 'SCORED' and report['hard_gate_status'] == 'VALID', 'extremum not scored')
         bounds.append(report['final_score']['observed'])
     require(bounds[0] <= bounds[1], 'extrema inverted')
@@ -122,6 +135,11 @@ def grouped_completion_envelope(modules, bundle, verdicts, artifact, contract, *
             'group_assignments_checked': group_work, 'estimated_work_units': estimated * len(selected),
             'maximum_work_units': MAX_WORK_UNITS, 'full_assignments': 3 ** len(all_unknown),
             'fixed_domain_assessment': True, 'fixed_valid_gates': True, 'cross_domain_ladders': False}
+    if coverage_threshold_policy == coverage_boundary.EXACT:
+        result['policy'] = 'guarded_grouped_completion_decimal_coverage_v1'
+        result['coverage_threshold'] = coverage_boundary.binding()
+        result['original_coverage_decision'] = baseline['coverage_decision']
+        result['historical_status_meaning'] = 'original bank under decimal coverage; float status is in original_coverage_decision'
     if admission_policy in ('strict_import_v3', 'strict_import_v4', 'strict_import_v5', 'strict_import_v6', 'strict_import_v7'):
         result['admission'] = admission
     return result

@@ -42,12 +42,14 @@ def _compute(modules, bundle, verdicts, *, artifact_id, task_contract, admission
         if max_cases != MAX_CASES:
             raise ValueError("max_cases applies only to finite completion")
         envelope = scoring_grouped_completion.grouped_completion_envelope(
-            modules, bundle, verdicts, artifact_id, task_contract, admission_policy=admission_policy)
+            modules, bundle, verdicts, artifact_id, task_contract, admission_policy=admission_policy,
+            coverage_threshold_policy=coverage_threshold_policy)
     elif completion_method == "grouped_omitted":
         if max_cases != MAX_CASES:
             raise ValueError("max_cases applies only to finite completion")
         envelope = grouped_omitted_completion.grouped_omitted_envelope(
-            modules, bundle, verdicts, artifact_id, task_contract, admission_policy=admission_policy)
+            modules, bundle, verdicts, artifact_id, task_contract, admission_policy=admission_policy,
+            coverage_threshold_policy=coverage_threshold_policy)
     else:
         raise ValueError("unknown completion method")
     historical = core.score_bundle(modules, bundle, verdicts, artifact_id=artifact_id,
@@ -92,16 +94,14 @@ def readiness(
     controls the finite method. No report or interval input is accepted.
     Returned historical report/readiness retain their old semantics. Opt-in
     rounding_aware adds an enclosure for four-decimal completion endpoints.
-    Explicit decimal coverage is supported for finite completion only; it
-    changes coverage eligibility, not score arithmetic or rounding.
+    Explicit decimal coverage changes coverage eligibility, not score
+    arithmetic or rounding. Grouped methods retain their existing guards.
     """
     _threshold(threshold)
     if type(rounding_aware) is not bool:
         raise ValueError("rounding_aware must be a boolean")
     if coverage_threshold_policy not in coverage_boundary.POLICIES:
         raise ValueError("unsupported coverage threshold policy")
-    if coverage_threshold_policy == coverage_boundary.EXACT and completion_method != "finite":
-        raise ValueError("exact coverage supports finite completion only")
     report, envelope, bounds, reason = _compute(
         modules, bundle, verdicts, artifact_id=artifact_id, task_contract=task_contract,
         admission_policy=admission_policy, max_cases=max_cases, completion_method=completion_method,
@@ -117,7 +117,9 @@ def readiness(
                                      "threshold": threshold, "relation": relation,
                                      "convention": "score >= threshold"}}
     if coverage_threshold_policy == coverage_boundary.EXACT:
-        result['policy'] = 'finite_completion_readiness_decimal_coverage_v1'
+        result['policy'] = {'finite': 'finite_completion_readiness_decimal_coverage_v1',
+                            'grouped': 'grouped_completion_readiness_decimal_coverage_v1',
+                            'grouped_omitted': 'grouped_omitted_completion_readiness_decimal_coverage_v1'}[completion_method]
         result['coverage_threshold'] = coverage_boundary.binding()
         if result['completion_readiness']['reason'] == 'historical_status_not_scored':
             result['completion_readiness']['reason'] = 'original_status_not_scored_under_decimal_coverage'
@@ -155,7 +157,7 @@ def comparison(
     evidence or a model/human preference claim. Touching endpoints do not rank.
     Opt-in rounding_aware adds a conservative comparison without changing the
     original rounded-score relation. Exact coverage applies to both banks and
-    their finite completions; grouped methods remain unsupported.
+    their completions under the selected method's existing guards.
     """
     args = dict(task_contract=task_contract, admission_policy=admission_policy, max_cases=max_cases,
                 completion_method=completion_method, rounding_aware=rounding_aware,
@@ -179,7 +181,9 @@ def comparison(
             "completion_comparison": {"relation": relation, "reason": reason,
                                       "full_context_provenance_established": False}}
     if coverage_threshold_policy == coverage_boundary.EXACT:
-        result['policy'] = 'finite_completion_pair_readiness_decimal_coverage_v1'
+        result['policy'] = {'finite': 'finite_completion_pair_readiness_decimal_coverage_v1',
+                            'grouped': 'grouped_completion_pair_readiness_decimal_coverage_v1',
+                            'grouped_omitted': 'grouped_omitted_completion_pair_readiness_decimal_coverage_v1'}[completion_method]
         result['coverage_threshold'] = coverage_boundary.binding()
         result['historical_comparison_meaning'] = 'original banks under decimal coverage eligibility'
     if rounding_aware:
@@ -226,8 +230,6 @@ def main(argv: Sequence[str] | None = None) -> int:
         parser.error("--threshold applies to one bank; omit it when comparing")
     if args.completion_method in ("grouped", "grouped_omitted") and args.max_cases is not None:
         parser.error("--max-cases applies only to finite completion")
-    if args.coverage_threshold_policy == coverage_boundary.EXACT and args.completion_method != "finite":
-        parser.error("exact coverage supports finite completion only")
 
     def read_input(path):
         if args.input_policy == "historical_v1":

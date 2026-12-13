@@ -35,8 +35,6 @@ def test_exact_policy_applies_to_each_completion(tmp_path):
     assert exact['completion_readiness']['status'] == 'AVAILABLE'
     assert exact['completion_envelope']['coverage_threshold'] == coverage_boundary.binding()
     assert original == (modules, bundle, bank)
-    with pytest.raises(ValueError, match='finite completion only'):
-        completion_readiness.readiness(modules, bundle, bank, artifact_id='invented', completion_method='grouped', coverage_threshold_policy=coverage_boundary.EXACT)
 
 
 def test_verified_pair_requires_both_frozen_exact_bindings(tmp_path, monkeypatch):

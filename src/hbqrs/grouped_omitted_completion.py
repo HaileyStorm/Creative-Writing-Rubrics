@@ -6,7 +6,7 @@ from copy import deepcopy
 import hashlib
 import json
 
-from . import core, scoring_v2, scoring_grouped_completion
+from . import core, coverage_boundary, scoring_v2, scoring_grouped_completion
 
 POLICY = 'guarded_grouped_omitted_completion_v1'
 
@@ -17,7 +17,8 @@ def _digest(value):
 
 
 def grouped_omitted_envelope(modules, bundle, verdicts, artifact_id, task_contract=None, *,
-                             admission_policy='strict_import_v2'):
+                             admission_policy='strict_import_v2',
+                             coverage_threshold_policy=coverage_boundary.HISTORICAL):
     """Evaluate the original admitted bank, allowing omitted selected questions.
 
     Other grouped fixed-gate, fixed-domain and work guards remain in force.
@@ -42,17 +43,28 @@ def grouped_omitted_envelope(modules, bundle, verdicts, artifact_id, task_contra
                           'question_id': qid, 'verdict': 'CANNOT_ASSESS', 'confidence': 0.0,
                           'evidence': [], 'note': 'Scorer-only omitted criterion; no judgment asserted.'})
     historical = core.score_bundle(modules, bundle, verdicts, artifact_id=artifact_id, task_contract=task_contract)
+    coverage_boundary.apply_policy(historical, modules, bundle, task_contract=task_contract, policy=coverage_threshold_policy)
     grouped = scoring_grouped_completion.grouped_completion_envelope(
-        modules, bundle, synthetic, artifact_id, task_contract, admission_policy=admission_policy)
+        modules, bundle, synthetic, artifact_id, task_contract, admission_policy=admission_policy,
+        coverage_threshold_policy=coverage_threshold_policy)
     if (historical['status'] != grouped['historical_status']
             or historical['final_score'] != grouped['historical_final_score']):
         raise ValueError('Synthetic omissions changed the historical score')
+    if (coverage_threshold_policy == coverage_boundary.EXACT
+            and historical['coverage_decision'] != grouped['original_coverage_decision']):
+        raise ValueError('Synthetic omissions changed the coverage decision')
     if original_hash != _digest((modules, bundle, verdicts, artifact_id, task_contract)):
         raise RuntimeError('input mutation detected')
-    return {'policy': POLICY, 'original_input_sha256': original_hash,
+    result = {'policy': POLICY, 'original_input_sha256': original_hash,
             'original_admission': admission, 'omitted_questions': len(omitted),
             'omitted_score_or_gate_questions': sum(r['question']['id'] in omitted and r['role'] != 'supplemental' for r in selected),
             'grouped_envelope': grouped, 'lower': grouped['lower'], 'upper': grouped['upper'],
             'limitations': 'Omitted criteria are scorer-only unassessed inputs, not judgments or evidence. '
                            'Grouped guards apply. Bounds use fixed other verdicts and historical score rounding; '
                            'they are not confidence intervals, proof of human alignment or provider execution.'}
+    if coverage_threshold_policy == coverage_boundary.EXACT:
+        result['policy'] = 'guarded_grouped_omitted_completion_decimal_coverage_v1'
+        result['coverage_threshold'] = coverage_boundary.binding()
+        result['original_coverage_decision'] = historical['coverage_decision']
+        result['limitations'] += ' Coverage eligibility uses the bound decimal policy.'
+    return result

@@ -459,15 +459,20 @@ parsing policy are included in the output. `--max-cases` limits enumeration;
 exceeding it withholds completion bounds. These results retain the fixed-verdict,
 context and evidence limitations below; they do not change historical scores.
 
-Add `--coverage-threshold-policy decimal_coverage_v1` to either finite
-completion command to use exact decimal coverage eligibility for the original
-bank and each synthetic completion. For `--compare`, both banks use that same
+Add `--coverage-threshold-policy decimal_coverage_v1` to either completion
+command to use exact decimal coverage eligibility for the original bank and
+each synthetic completion. The readiness command also supports `grouped` and
+`grouped_omitted` with this option under their existing guards. For `--compare`,
+both banks use that same
 explicit policy; Python's `comparison` accepts `coverage_threshold_policy`
 too. The result records a distinct policy and implementation binding; fields
 named `historical_report` and `historical_comparison` describe the original
 banks under the selected decimal coverage rule in this mode. Score arithmetic
-and rounding remain historical. Grouped methods do not support exact coverage
-and reject this combination. Omitting the option preserves prior behavior.
+and rounding remain historical. Grouped completion requires every domain to
+retain an assessed question, fixed valid gates and the other grouped guards.
+Every scorer-only completion then has all applicable positive verdicts assessed,
+so exact coverage is one; this is not a claim of human or evidence completeness.
+Omitting the option preserves prior behavior.
 
 For banks supported by the guarded grouped API, add
 `--completion-method grouped` to use grouped extrema in the same command,
