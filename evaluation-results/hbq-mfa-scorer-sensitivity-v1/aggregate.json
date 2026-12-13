@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "changed_artifact_scores": 0,
+    "complete_admitted_banks": 14,
+    "observed_leaves": 2380,
+    "projected_verdict_changes": 0,
+    "raw_abstaining_leaves": 258,
+    "scored_banks": 14,
+    "verified_packets": 308
+  },
+  "historically_loaded_unpinned_dependencies_attested": false,
+  "human_values_opened": false,
+  "pairs": {
+    "candidate_ties": 0,
+    "complete": 8,
+    "direction_to_tie": 0,
+    "historical_ties": 0,
+    "reversed": 0,
+    "tie_to_direction": 0,
+    "unchanged": 8
+  },
+  "policy": "mfa_saved_sol_scorer_sensitivity_v1",
+  "private_receipt_sha256": "2012829f7fc92537b99cc1cc63b7483112b0545da9943b91aa5a770161820866",
+  "provider_calls_during_replay": 0,
+  "registered_pairs": 145,
+  "scope": "selected development subset"
+}
