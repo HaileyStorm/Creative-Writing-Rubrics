@@ -1,0 +1,40 @@
+{
+  "candidate_promoted": false,
+  "limitations": [
+    "Availability-selected; reference exposure unknown; not confirmation.",
+    "Pairs share artifacts and may share raters and targets.",
+    "Recomputed predictions match prior aggregate; original individual score bytes not authenticated.",
+    "Baseline and ladder predictions identical; no matched scalar comparator."
+  ],
+  "panels": {
+    "expert": {
+      "accuracy": 0.625,
+      "binary": 24,
+      "correct": 15,
+      "determinate": 24,
+      "equal_pair_accuracy": 0.625,
+      "incorrect": 9,
+      "pairs_with_binary_ballots": 8,
+      "planned": 24,
+      "planned_pairs": 8,
+      "planned_targets": 6
+    },
+    "lay": {
+      "accuracy": 0.50625,
+      "binary": 160,
+      "correct": 81,
+      "determinate": 160,
+      "equal_pair_accuracy": 0.5078320802005013,
+      "incorrect": 79,
+      "pairs_with_binary_ballots": 8,
+      "planned": 160,
+      "planned_pairs": 8,
+      "planned_targets": 6
+    }
+  },
+  "policy": "mfa_saved_sol_selected_preference_development_v1",
+  "prediction_sha256": "3cd8fd55d974bacad678a41deb9d2e64775f1f611aa0120816e8b086c7766c66",
+  "provider_calls": 0,
+  "selected_pairs": 8,
+  "selection_sha256": "395057cc5f9d909d037af8089fe1f300d52c75c8b4912bc00c50c85990e98803"
+}

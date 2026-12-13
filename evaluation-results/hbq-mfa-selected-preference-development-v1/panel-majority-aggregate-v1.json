@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "both_favor_cwr_choice": 3,
+    "both_oppose_cwr_choice": 1,
+    "panel_majorities_agree": 4,
+    "panel_majorities_disagree": 4
+  },
+  "limitations": [
+    "Availability-selected pairs; shared targets, artifacts and potentially raters.",
+    "Majorities are descriptive; no inference about population or human reliability.",
+    "Comparison uses only panels and saved CWR scores; no independent model comparator."
+  ],
+  "pairs": 8,
+  "policy": "mfa_selected_panel_majority_development_v1",
+  "prediction_sha256": "3cd8fd55d974bacad678a41deb9d2e64775f1f611aa0120816e8b086c7766c66",
+  "provider_calls": 0,
+  "source_aggregate_sha256": "bfdb59f93c4919eb382fc12a2faed97d5fe186e53d2ddb0153d8d493762b4675"
+}
