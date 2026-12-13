@@ -142,6 +142,7 @@ def comparison(
     task_contract: Mapping[str, Any] | None = None,
     admission_policy: str = "strict_import_v1", max_cases: int = MAX_CASES,
     completion_method: str = "finite", rounding_aware: bool = False,
+    coverage_threshold_policy: str = coverage_boundary.HISTORICAL,
 ) -> dict[str, Any]:
     """Strictly separate recomputed ranges under shared supplied scorer inputs.
 
@@ -153,13 +154,17 @@ def comparison(
     Independent bank completions cover a Cartesian product, not shared latent
     evidence or a model/human preference claim. Touching endpoints do not rank.
     Opt-in rounding_aware adds a conservative comparison without changing the
-    original rounded-score relation.
+    original rounded-score relation. Exact coverage applies to both banks and
+    their finite completions; grouped methods remain unsupported.
     """
     args = dict(task_contract=task_contract, admission_policy=admission_policy, max_cases=max_cases,
-                completion_method=completion_method, rounding_aware=rounding_aware)
+                completion_method=completion_method, rounding_aware=rounding_aware,
+                coverage_threshold_policy=coverage_threshold_policy)
     left = readiness(modules, bundle, left_verdicts, artifact_id=left_artifact_id, **args)
     right = readiness(modules, bundle, right_verdicts, artifact_id=right_artifact_id, **args)
-    legacy = decision_readiness.interval_comparison(left["historical_report"], right["historical_report"])
+    legacy = decision_readiness.interval_comparison(
+        left["historical_report"], right["historical_report"],
+        require_matching_coverage_policy=coverage_threshold_policy == coverage_boundary.EXACT)
     relation, reason = "INCONCLUSIVE", "completion_ranges_overlap_or_touch"
     a, b = left["completion_readiness"], right["completion_readiness"]
     if legacy["relation"] in ("INELIGIBLE", "INCOMPARABLE"):
@@ -173,6 +178,10 @@ def comparison(
     result = {"policy": POLICY if completion_method == "finite" else OMITTED_POLICY if completion_method == "grouped_omitted" else GROUPED_POLICY, "left": left, "right": right, "historical_comparison": legacy,
             "completion_comparison": {"relation": relation, "reason": reason,
                                       "full_context_provenance_established": False}}
+    if coverage_threshold_policy == coverage_boundary.EXACT:
+        result['policy'] = 'finite_completion_pair_readiness_decimal_coverage_v1'
+        result['coverage_threshold'] = coverage_boundary.binding()
+        result['historical_comparison_meaning'] = 'original banks under decimal coverage eligibility'
     if rounding_aware:
         ar = left["rounding_aware_completion_readiness"]["unrounded_interval_enclosure"]
         br = right["rounding_aware_completion_readiness"]["unrounded_interval_enclosure"]
@@ -208,6 +217,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--max-cases", type=int)
     parser.add_argument("--completion-method", choices=("finite", "grouped", "grouped_omitted"), default="finite")
     parser.add_argument("--rounding-aware", action="store_true", help="Add conservative four-decimal completion enclosures")
+    parser.add_argument("--coverage-threshold-policy", choices=coverage_boundary.POLICIES,
+                        default=coverage_boundary.HISTORICAL, help="opt in to exact decimal coverage eligibility")
     args = parser.parse_args(argv)
     if bool(args.compare) != bool(args.compare_artifact_id):
         parser.error("--compare and --compare-artifact-id must be supplied together")
@@ -215,6 +226,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         parser.error("--threshold applies to one bank; omit it when comparing")
     if args.completion_method in ("grouped", "grouped_omitted") and args.max_cases is not None:
         parser.error("--max-cases applies only to finite completion")
+    if args.coverage_threshold_policy == coverage_boundary.EXACT and args.completion_method != "finite":
+        parser.error("exact coverage supports finite completion only")
 
     def read_input(path):
         if args.input_policy == "historical_v1":
@@ -229,7 +242,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     bundle = core.resolve_bundle(core.load_bundles(bundles_path()), args.bundle)
     options = dict(task_contract=contract, admission_policy=args.admission_policy,
                    max_cases=MAX_CASES if args.max_cases is None else args.max_cases,
-                   completion_method=args.completion_method, rounding_aware=args.rounding_aware)
+                   completion_method=args.completion_method, rounding_aware=args.rounding_aware,
+                   coverage_threshold_policy=args.coverage_threshold_policy)
     other_hash = None
     if args.compare:
         other, other_hash = read_input(args.compare)

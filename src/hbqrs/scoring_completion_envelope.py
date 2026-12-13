@@ -170,6 +170,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument('--input-policy', choices=('historical_v1', *STRICT_INPUT_POLICIES), default='historical_v1',
                         help='structured-file parsing policy for verdicts and any task contract')
     parser.add_argument('--max-cases', type=int, default=MAX_CASES)
+    parser.add_argument('--coverage-threshold-policy', choices=coverage_boundary.POLICIES,
+                        default=coverage_boundary.HISTORICAL, help='opt in to exact decimal coverage eligibility')
     args = parser.parse_args(argv)
     modules = core.load_modules(registry_path())
     bundle = core.resolve_bundle(core.load_bundles(bundles_path()), args.bundle)
@@ -183,7 +185,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     verdicts = core._normalize_verdict_records(data, reject_conflicting_compact_ids=True)
     contract, contract_bytes_hash = read_input(args.task_contract) if args.task_contract else (None, None)
     result = completion_envelope(modules, bundle, verdicts, artifact_id=args.artifact_id,
-                                 task_contract=contract, admission_policy=args.admission_policy, max_cases=args.max_cases)
+                                 task_contract=contract, admission_policy=args.admission_policy, max_cases=args.max_cases,
+                                 coverage_threshold_policy=args.coverage_threshold_policy)
     result['input_file_sha256'] = {'verdicts': verdicts_bytes_hash, 'task_contract': contract_bytes_hash}
     if args.input_policy != 'historical_v1':
         result['input_parsing_policy'] = args.input_policy
