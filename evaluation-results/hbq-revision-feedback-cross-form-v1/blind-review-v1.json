@@ -1,0 +1,38 @@
+{
+  "cases": 6,
+  "comparison_with_saved_judge": {
+    "overall": {
+      "prior_agrees": 4,
+      "prior_differs": 1,
+      "prior_nondecisive": 1
+    },
+    "voice": {
+      "prior_agrees": 4,
+      "prior_nondecisive": 2
+    }
+  },
+  "limits": "Two agents each reviewed three selected synthetic cases; requested model/provider not independently attested. Review is local transcription, not signed transcript. No human references. Distinct judges may differ in instructions and subjective judgments; small retrospective outcome-informed selection cannot establish error rate, causal effect, generalization, or promotion.",
+  "packet_sha256": {
+    "mapping.private.json": "3285d89772cb15d5b6c639c6c95d64cc68d79bc3d9c07a889bba516d0c9a40f7",
+    "packet-1.json": "9debbd370dcb7fb5aaa7260fade9b21a2871c7a84b0d3569f48bc3a21052f7f2",
+    "packet-2.json": "a7f13b012ee2edf8b02a349a06c84afb2ad2cf3d8e29febe7a56dc4a3c2289b1"
+  },
+  "policy": "revision_blind_agent_review_v1",
+  "review_choices": {
+    "overall": {
+      "cwr_derived": 2,
+      "generic": 4
+    },
+    "voice": {
+      "cwr_derived": 4,
+      "generic": 2
+    }
+  },
+  "review_transcription_sha256": "b96026a4665b02ededb2dd3462dfd77afdd89b21b1e2863391b48909cbfc50b9",
+  "reviewer_flagged_introduced_loss": {
+    "cwr_derived": 1,
+    "none": 5
+  },
+  "reviewers": 2,
+  "saved_comparison_sha256": "b4df4846433047846f409664315c974232102e9d69ebcea5492b94111329f268"
+}
