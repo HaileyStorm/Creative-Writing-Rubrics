@@ -1,0 +1,116 @@
+{
+  "analyzer_sha256": "de5fa2c0eb24dec480180982d3b7278bb299317a7692b1f1b6d8737d72021560",
+  "assignments_per_opening": 3125,
+  "comparison": {
+    "equal_opening": {
+      "coherent_cwr_minus_direct_extrema_fixed_42_pairs": [
+        {
+          "decimal": 0.0,
+          "exact": "0"
+        },
+        {
+          "decimal": 0.25333333,
+          "exact": "19/75"
+        }
+      ],
+      "mean_fixed": {
+        "cwr": {
+          "decimal": 0.82,
+          "exact": "41/50"
+        },
+        "cwr_minus_direct": {
+          "decimal": 0.13333333,
+          "exact": "2/15"
+        },
+        "direct": {
+          "decimal": 0.68666667,
+          "exact": "103/150"
+        }
+      },
+      "mean_strict": {
+        "cwr": {
+          "decimal": 0.85555556,
+          "exact": "77/90"
+        },
+        "cwr_minus_direct": {
+          "decimal": 0.14777778,
+          "exact": "133/900"
+        },
+        "direct": {
+          "decimal": 0.70777778,
+          "exact": "637/900"
+        }
+      }
+    },
+    "pooled_pairs": {
+      "coherent_cwr_minus_direct_extrema_fixed_42_pairs": [
+        {
+          "decimal": 0.0,
+          "exact": "0"
+        },
+        {
+          "decimal": 0.26190476,
+          "exact": "11/42"
+        }
+      ],
+      "mean_fixed": {
+        "cwr": {
+          "decimal": 0.80952381,
+          "exact": "17/21"
+        },
+        "cwr_minus_direct": {
+          "decimal": 0.14285714,
+          "exact": "1/7"
+        },
+        "direct": {
+          "decimal": 0.66666667,
+          "exact": "2/3"
+        }
+      },
+      "mean_strict": {
+        "cwr": {
+          "decimal": 0.84210526,
+          "exact": "16/19"
+        },
+        "cwr_minus_direct": {
+          "decimal": 0.15789474,
+          "exact": "3/19"
+        },
+        "direct": {
+          "decimal": 0.68421053,
+          "exact": "13/19"
+        }
+      }
+    }
+  },
+  "fixed_mean_tied_pairs": 4,
+  "fixed_pairs_per_opening_distribution": {
+    "10": 3,
+    "6": 2
+  },
+  "fixed_prediction_present_pairs": 42,
+  "limitations": [
+    "Retrospective finite stress conditional on saved predictions and five entries per story.",
+    "The entries do not identify assessors, report a sampled panel or prove rater independence.",
+    "A reference tie gives both methods half credit; a prediction tie gives that method half credit.",
+    "Neither a confidence interval, missing-score imputation nor population inference."
+  ],
+  "opened_rating_entries_per_story": 5,
+  "openings": 5,
+  "plan_sha256": "6f52089b6e32f8a074ca6e09da2d0e66955cd0e0242414435fb76560e5371b26",
+  "planned_pairs": 50,
+  "planned_stories": 25,
+  "policy": "openmeva_coherent_reference_choice_v1",
+  "prediction_freeze_sha256": "a48b193c5c9d83e8700c515f300c99ad9254d6115f2775c6b901010afe8235d4",
+  "prediction_unavailable_pairs": 8,
+  "reference_direction_sensitivity": {
+    "mean_tie_can_become_strict": 4,
+    "mean_tie_can_go_either_direction": 4,
+    "strict_mean_direction_always_kept": 13,
+    "strict_mean_direction_can_reverse": 3,
+    "strict_mean_direction_can_reverse_and_tie": 3,
+    "strict_mean_direction_can_tie": 25
+  },
+  "selected_reference_projection_sha256": "1429c8a56bc640167e6ba91d2b2f60fc004c05ae500d0aab154a32bf963c4242",
+  "strict_mean_pairs": 38
+}
