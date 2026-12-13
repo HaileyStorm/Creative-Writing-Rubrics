@@ -1,0 +1,176 @@
+{
+  "analyzer_sha256": "98aa9f64ee96f0c4444d9917f31ece184d54492f63f7484084ed19a27fb26c08",
+  "completed": 23,
+  "criterion_counts": {
+    "global_sequence": {
+      "CANNOT_ASSESS": 0,
+      "NO": 0,
+      "NOT_APPLICABLE": 0,
+      "YES": 23,
+      "weight": "3/2"
+    },
+    "intentional_difficulty": {
+      "CANNOT_ASSESS": 0,
+      "NO": 0,
+      "NOT_APPLICABLE": 21,
+      "YES": 2,
+      "weight": "1"
+    },
+    "local_sequence": {
+      "CANNOT_ASSESS": 0,
+      "NO": 0,
+      "NOT_APPLICABLE": 0,
+      "YES": 23,
+      "weight": "3/2"
+    },
+    "no_drift": {
+      "CANNOT_ASSESS": 0,
+      "NO": 0,
+      "NOT_APPLICABLE": 0,
+      "YES": 23,
+      "weight": "2"
+    },
+    "referents": {
+      "CANNOT_ASSESS": 0,
+      "NO": 1,
+      "NOT_APPLICABLE": 0,
+      "YES": 22,
+      "weight": "1"
+    },
+    "sentence_meaning": {
+      "CANNOT_ASSESS": 0,
+      "NO": 0,
+      "NOT_APPLICABLE": 0,
+      "YES": 23,
+      "weight": "3/2"
+    },
+    "transitions": {
+      "CANNOT_ASSESS": 0,
+      "NO": 1,
+      "NOT_APPLICABLE": 0,
+      "YES": 22,
+      "weight": "1"
+    }
+  },
+  "distinct_raw_patterns": 4,
+  "exact_score_counts": {
+    "100": 21,
+    "1500/17": 2
+  },
+  "inputs_sha256": {
+    "bundle": "67aa08ee4e7637b98ee29d786983928f377c824ddc247952a25ed3dd0fa9baa6",
+    "continuation_plan": "0f09e25c5f536a2a5c53fe8c90ec260a031b326349ad192a5f782abd28b4b00b",
+    "core": "47b7c589f83969d3112bf9db0ba842eac5a63fe5efa8a19249ab44afc8901b3e",
+    "freeze": "d5816ada4830e5771a24a110ccc6780c1f4829a7d3ab8cbfb81511cfc2f20413",
+    "join": "1289f71d812eee660719c8b5dd906645bd30164e048888cb656fdbfd28606c6c",
+    "ordered_23_case_cwr_evidence_commitment": "640690f158c627f3bf3f3fea34711458a14bf4030816391fa2ca25adae651f48",
+    "plan": "d72eade5f0fba2878c1b81998b3bbd2e1c583121775a2fc4d4e59e69e7cb2f33",
+    "registry": "81d28c0a84d208fbb67b6af798df22f2eae02d4617b4c95723d8002d39481850",
+    "start": "eb9336a4cffe41423c7b77f41b0960ef9bb27483eee6acf121dd799b66cebdf4",
+    "terminal": "ec3571dc07725396428a07ae3963c7ea8ab86d4d27cc80c9985e74ed77c2ec2f"
+  },
+  "leaf_totals": {
+    "CANNOT_ASSESS": 0,
+    "NO": 2,
+    "NOT_APPLICABLE": 21,
+    "YES": 138
+  },
+  "limits": [
+    "Completed cases only; all 253 prediction pairs before reference filtering.",
+    "Local settled checkpoint and score bindings; provider receipts not replayed.",
+    "No source stories, individual reference means, direct responses or held request bodies opened.",
+    "Saved evidence text was not inspected or exposed. Replay redacts text and compares score-bearing fields only.",
+    "No causal claim about rubric, judge, reader construct or source range restriction."
+  ],
+  "missing_case_1_not_read": true,
+  "pair_ties_prediction_only": {
+    "all_completed_pairs": 253,
+    "exact_score_ties": 211,
+    "exact_ties_different_raw_patterns": 39,
+    "identical_raw_pattern": 172,
+    "rounded_score_ties": 211,
+    "rounding_only_ties": 0
+  },
+  "pattern_counts": [
+    {
+      "applicable_weight": "17/2",
+      "count": 1,
+      "exact_score": "1500/17",
+      "passed_weight": "15/2",
+      "reported_score": 88.2353,
+      "states": [
+        "YES",
+        "NO",
+        "YES",
+        "YES",
+        "YES",
+        "NOT_APPLICABLE",
+        "YES"
+      ]
+    },
+    {
+      "applicable_weight": "17/2",
+      "count": 1,
+      "exact_score": "1500/17",
+      "passed_weight": "15/2",
+      "reported_score": 88.2353,
+      "states": [
+        "YES",
+        "YES",
+        "YES",
+        "YES",
+        "NO",
+        "NOT_APPLICABLE",
+        "YES"
+      ]
+    },
+    {
+      "applicable_weight": "17/2",
+      "count": 19,
+      "exact_score": "100",
+      "passed_weight": "17/2",
+      "reported_score": 100.0,
+      "states": [
+        "YES",
+        "YES",
+        "YES",
+        "YES",
+        "YES",
+        "NOT_APPLICABLE",
+        "YES"
+      ]
+    },
+    {
+      "applicable_weight": "19/2",
+      "count": 2,
+      "exact_score": "100",
+      "passed_weight": "19/2",
+      "reported_score": 100.0,
+      "states": [
+        "YES",
+        "YES",
+        "YES",
+        "YES",
+        "YES",
+        "YES",
+        "YES"
+      ]
+    }
+  ],
+  "pattern_criterion_order": [
+    "sentence_meaning",
+    "referents",
+    "local_sequence",
+    "global_sequence",
+    "transitions",
+    "intentional_difficulty",
+    "no_drift"
+  ],
+  "planned": 24,
+  "policy": "idest_saved_coherence_ceiling_v1",
+  "reported_score_counts": {
+    "100.0": 21,
+    "88.2353": 2
+  },
+  "score_replay_count": 23
+}
