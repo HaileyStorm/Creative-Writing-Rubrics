@@ -24,3 +24,17 @@ python reproduce.py --study-root <private-study-directory> --freeze-sha256 d0060
 ```
 
 The program verifies the exact source bytes and writes a new aggregate. Those bytes and local freezes do not independently authenticate the provider backend, the physical number of transmissions or human presentation. The original reference release did not state a dataset license in the inspected README; the source CSV stays local. The published aggregate does not create new human labels.
+
+## Prompt-group sensitivity
+
+As a post-hoc stability check, we omitted each evaluable prompt group in turn and recalculated the equally weighted difference in pair credit (CWR minus the comparator). For reader liking, CWR minus direct ranged from **+0.042 to +0.092** across the five omissions. CWR minus word count ranged from **−0.108 to +0.175**: it was negative in four omissions and positive in one, compared with −0.020 on all five groups. Thus the sign of that comparison depends on which group is included. On creativity, the CWR-minus-direct difference likewise changed sign across the five omissions (−0.121 to +0.108). The [aggregate sensitivity file](group-sensitivity.json) reports the other dimensions and comparisons.
+
+These ranges are descriptive leave-one-group-out results, not confidence intervals, independent replications, or evidence that one method is generally better. They omit an entire group at a time; groups have different pair counts, one liking group has only one evaluable pair, and remaining pairs share stories and may share readers. Coherence has four evaluable groups; the other dimensions have five. The original group means and missingness are unchanged. This check was chosen after viewing the pilot results and adds no judgments or ratings.
+
+`group_sensitivity.py` takes the exact private aggregate analysis produced by `reproduce.py` and creates a new aggregate file, without reading stories or individual ratings. For example:
+
+```text
+python group_sensitivity.py <private-analysis.json> <new-sensitivity.json>
+```
+
+The script checks the original aggregate's SHA-256, group outcome counts and saved mean credits. It emits only overall differences and ranges across omissions, without individual prompt-group names or reference values.

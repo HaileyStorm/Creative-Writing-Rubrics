@@ -1,0 +1,90 @@
+{
+  "axes": {
+    "coherence": {
+      "comparisons": {
+        "direct": {
+          "full_difference": 0.13541666666666666,
+          "leave_one_group_out_max": 0.2222222222222222,
+          "leave_one_group_out_min": 0.041666666666666664,
+          "negative": 0,
+          "positive": 4,
+          "zero": 0
+        },
+        "words": {
+          "full_difference": 0.10416666666666667,
+          "leave_one_group_out_max": 0.25,
+          "leave_one_group_out_min": 0.027777777777777776,
+          "negative": 0,
+          "positive": 4,
+          "zero": 0
+        }
+      },
+      "groups": 4
+    },
+    "creativity": {
+      "comparisons": {
+        "direct": {
+          "full_difference": 0.0033333333333333335,
+          "leave_one_group_out_max": 0.10833333333333334,
+          "leave_one_group_out_min": -0.12083333333333333,
+          "negative": 2,
+          "positive": 3,
+          "zero": 0
+        },
+        "words": {
+          "full_difference": 0.006666666666666667,
+          "leave_one_group_out_max": 0.09166666666666666,
+          "leave_one_group_out_min": -0.075,
+          "negative": 2,
+          "positive": 3,
+          "zero": 0
+        }
+      },
+      "groups": 5
+    },
+    "grammaticality": {
+      "comparisons": {
+        "direct": {
+          "full_difference": 0.31,
+          "leave_one_group_out_max": 0.4375,
+          "leave_one_group_out_min": 0.1375,
+          "negative": 0,
+          "positive": 5,
+          "zero": 0
+        },
+        "words": {
+          "full_difference": 0.22,
+          "leave_one_group_out_max": 0.275,
+          "leave_one_group_out_min": 0.15,
+          "negative": 0,
+          "positive": 5,
+          "zero": 0
+        }
+      },
+      "groups": 5
+    },
+    "liking": {
+      "comparisons": {
+        "direct": {
+          "full_difference": 0.07333333333333333,
+          "leave_one_group_out_max": 0.09166666666666666,
+          "leave_one_group_out_min": 0.041666666666666664,
+          "negative": 0,
+          "positive": 5,
+          "zero": 0
+        },
+        "words": {
+          "full_difference": -0.02,
+          "leave_one_group_out_max": 0.175,
+          "leave_one_group_out_min": -0.10833333333333334,
+          "negative": 4,
+          "positive": 1,
+          "zero": 0
+        }
+      },
+      "groups": 5
+    }
+  },
+  "policy": "sitw_leave_one_prompt_group_out_v1",
+  "source_analysis_sha256": "9fbf8b7937612a70a9e74d37c1684ad29b30f0d684c106ba7feef25e8cc4b343"
+}
