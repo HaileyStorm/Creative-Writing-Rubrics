@@ -16,10 +16,12 @@ import re
 from typing import Any, Mapping, Sequence
 
 from .core import HBQError
+from .coverage_boundary import EXACT as EXACT_COVERAGE, HISTORICAL as HISTORICAL_COVERAGE
 
 
 POLICY = "descriptive_decision_readiness_v1"
 COMPARISON_POLICY = "strict_interval_comparison_v1"
+MATCHING_COVERAGE_POLICY = "strict_interval_comparison_matching_coverage_v1"
 _STATES = {"YES", "NO", "CANNOT_ASSESS", "NOT_APPLICABLE"}
 
 
@@ -244,9 +246,20 @@ def comparison_question_differences(left: Mapping[str, Any], right: Mapping[str,
             "limitation": "Report-visible membership, module, weight and applicability only; not evidence of error, full context equivalence or a changed comparison decision."}
 
 
+def _coverage_policy(report: Mapping[str, Any]) -> str | None:
+    """Interpret only coverage-policy metadata emitted by the known scorers."""
+    if "coverage_decision" not in report:
+        return HISTORICAL_COVERAGE
+    decision = report["coverage_decision"]
+    if isinstance(decision, Mapping) and decision.get("policy") == EXACT_COVERAGE:
+        return EXACT_COVERAGE
+    return None
+
+
 def interval_comparison(
     left: Mapping[str, Any], right: Mapping[str, Any], *,
     comparison_context_sha256: str | None = None,
+    require_matching_coverage_policy: bool = False,
 ) -> dict[str, Any]:
     """Compare compatible eligible report bounds with strict separation.
 
@@ -270,6 +283,12 @@ def interval_comparison(
         "comparison_context_sha256": comparison_context_sha256,
         "interval_meaning": "rubric_sensitivity_bounds_not_statistical_confidence",
     }
+    left_policy = right_policy = None
+    if require_matching_coverage_policy:
+        left_policy, right_policy = _coverage_policy(left), _coverage_policy(right)
+        result.update(policy=MATCHING_COVERAGE_POLICY,
+                      left_coverage_threshold_policy=left_policy,
+                      right_coverage_threshold_policy=right_policy)
     if not a["eligible"] or not b["eligible"]:
         result.update(relation="INELIGIBLE", reason="hard_gate_invalid_or_unresolved")
     elif any(not report.get("standard") or not report.get("bundle_version") for report in (left, right)):
@@ -284,6 +303,10 @@ def interval_comparison(
         result.update(relation="INCOMPARABLE", reason="report_scoring_context_differs")
     elif (left.get("task_contract") is not None or right.get("task_contract") is not None) and not comparison_context_sha256:
         result.update(relation="INCOMPARABLE", reason="dynamic_task_contract_requires_frozen_context_attestation")
+    elif require_matching_coverage_policy and (left_policy is None or right_policy is None):
+        result.update(relation="INCOMPARABLE", reason="coverage_threshold_policy_unavailable")
+    elif require_matching_coverage_policy and left_policy != right_policy:
+        result.update(relation="INCOMPARABLE", reason="coverage_threshold_policy_differs")
     elif any(report["status"] != "SCORED" for report in (left, right)):
         result.update(reason="report_status_not_scored")
     elif any(item["scalar_interval"]["observed"] is None for item in (a, b)):
@@ -337,9 +360,11 @@ def rounding_aware_readiness(report: Mapping[str, Any], *, threshold: float | No
 
 
 def rounding_aware_comparison(left: Mapping[str, Any], right: Mapping[str, Any], *,
-                              comparison_context_sha256: str | None = None) -> dict[str, Any]:
+                              comparison_context_sha256: str | None = None,
+                              require_matching_coverage_policy: bool = False) -> dict[str, Any]:
     """Conservatively compare reported bounds, preserving all historical gates."""
-    saved = interval_comparison(left, right, comparison_context_sha256=comparison_context_sha256)
+    saved = interval_comparison(left, right, comparison_context_sha256=comparison_context_sha256,
+                                require_matching_coverage_policy=require_matching_coverage_policy)
     a, b = _rounding_interval(left), _rounding_interval(right)
     relation, reason = saved["relation"], saved["reason"]
     if relation in {"LEFT_ABOVE", "RIGHT_ABOVE"}:
@@ -347,7 +372,8 @@ def rounding_aware_comparison(left: Mapping[str, Any], right: Mapping[str, Any],
                      else b["lower"] > a["upper"])
         if not separated:
             relation, reason = "INCONCLUSIVE", "rounding_enclosures_overlap_or_touch"
-    return {"policy": "four_decimal_rounding_comparison_v1",
+    return {"policy": ("four_decimal_rounding_comparison_matching_coverage_v1"
+                       if require_matching_coverage_policy else "four_decimal_rounding_comparison_v1"),
             "assumption": "final_bounds_rounded_to_four_decimals_by_cwr_scorer",
             "left_unrounded_interval_enclosure": a, "right_unrounded_interval_enclosure": b,
             "relation": relation, "reason": reason, "reported_comparison": saved}
@@ -362,6 +388,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--threshold", type=float)
     parser.add_argument("--rounding-aware", action="store_true", help="Add conservative four-decimal rounding enclosures")
     parser.add_argument("--comparison-context-sha256", help="Caller attests both reports share this frozen context")
+    parser.add_argument("--require-matching-coverage-policy", action="store_true",
+                        help="Require matching supported coverage policies, interpreting absent metadata as historical")
     args = parser.parse_args(argv)
     try:
         report_bytes = args.report.read_bytes()
@@ -379,15 +407,19 @@ def main(argv: Sequence[str] | None = None) -> int:
             output["comparison_readiness"] = decision_readiness(other, threshold=args.threshold)
             output["comparison"] = interval_comparison(
                 report, other, comparison_context_sha256=args.comparison_context_sha256,
+                require_matching_coverage_policy=args.require_matching_coverage_policy,
             )
             if args.rounding_aware:
                 output["rounding_aware_comparison"] = rounding_aware_comparison(
                     report, other, comparison_context_sha256=args.comparison_context_sha256,
+                    require_matching_coverage_policy=args.require_matching_coverage_policy,
                 )
             if args.explain:
                 output["comparison_visible_differences"] = comparison_visible_differences(report, other)
             if args.explain_questions:
                 output["comparison_question_differences"] = comparison_question_differences(report, other)
+        elif args.require_matching_coverage_policy:
+            raise HBQError("--require-matching-coverage-policy requires --compare")
         elif args.explain:
             raise HBQError("--explain requires --compare")
         elif args.explain_questions:

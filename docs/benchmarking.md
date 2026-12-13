@@ -229,6 +229,7 @@ Run the optional readiness tool on an existing local v1 or v2 score report:
 ```bash
 python -m hbqrs.decision_readiness score.json --threshold 50
 python -m hbqrs.decision_readiness left.json --compare right.json
+python -m hbqrs.decision_readiness left.json --compare right.json --require-matching-coverage-policy
 ```
 
 The tool reads saved reports without judging or rescoring. It preserves their
@@ -286,18 +287,38 @@ prove that a bound is valid. Missing or unsupported evidence is indeterminate.
 
 Comparison reports `LEFT_ABOVE` or `RIGHT_ABOVE` only for compatible, eligible,
 scored reports with strictly separated bounds. Overlapping or touching bounds
-are inconclusive. Different visible scoring structures, policies, weights or
-applicability make reports incomparable. These checks do not establish shared
-judge, prompt or source conditions. Dynamic task contracts additionally require
+are inconclusive. Different visible scoring structures, `scoring_policy`,
+`scoring_context`, weights or applicability make reports incomparable. The
+historical `strict_interval_comparison_v1` does not compare coverage threshold
+policies. These checks do not establish shared judge, prompt or source
+conditions. Dynamic task contracts additionally require
 `--comparison-context-sha256` with a caller-verified shared frozen-context digest;
 the tool records that attestation without independently verifying it.
+
+Add `--require-matching-coverage-policy` to opt into
+`strict_interval_comparison_matching_coverage_v1`, also available through
+`interval_comparison(..., require_matching_coverage_policy=True)`. It reports
+the two coverage-policy IDs and marks differing or unavailable policies
+incomparable before deciding from status or bounds. An absent `coverage_decision`
+is interpreted as the historical scorer convention, `historical_float_v1`;
+the current explicit supported object names `decimal_coverage_v1`. A present
+value that is not an object, or has a missing or unsupported policy ID, is
+unavailable rather than assumed historical. Only that ID is checked; the rest
+of the decision object is not validated. This interprets report metadata; it
+does not authenticate a report's producer or recheck its arithmetic. Exact
+coverage fractions can legitimately differ
+between artifacts and are not required to match. With `--rounding-aware`, the
+same check also governs the separately named rounding-aware comparison.
+The default comparator and its historical outputs remain unchanged.
 
 To inspect which report-visible fields differ, add `--explain` alongside
 `--compare`. The optional explanation lists both bundle IDs and differing
 field names, including `task_contract`, `domains`, `penalties` and `hard_gates`
 when applicable. It does not print contract or criterion text, change the
-comparison decision, or prove why a field differs. Matching visible fields do
-not establish matching prompts, judge, source, or provenance.
+comparison decision, or prove why a field differs. This historical explanation
+does not list coverage threshold policies; the opt-in matching comparison
+reports those separately. Matching visible fields do not establish matching
+prompts, judge, source, or provenance.
 
 To see which report-visible questions differ, use `--explain-questions` with
 `--compare`. It lists question IDs by domain, penalty or hard-gate role when
