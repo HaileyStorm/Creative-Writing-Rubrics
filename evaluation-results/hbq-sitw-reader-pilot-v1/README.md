@@ -42,3 +42,18 @@ The script checks the original aggregate's SHA-256, group outcome counts and sav
 ## Why the ladder projection did not change this pilot
 
 A provider-free recount of the saved verdicts found one four-threshold ladder in each of the 18 compiled story evaluations. Its 72 raw threshold verdicts were 17 YES and 55 NO; none was CANNOT_ASSESS or NOT_APPLICABLE. No higher threshold was YES after a lower NO, and no higher YES followed an unavailable lower threshold. Accordingly, the frozen projection had no state changes to apply in this sample. These are recorded judge states, not proof that the questions were correctly judged or that the candidate cannot matter on other material. The recount does not add a model vote or independent confirmation.
+
+## Pair-weighted sensitivity
+
+The original results give every evaluable prompt group equal weight. As a post-hoc alternative, the following credits give each evaluable pair equal weight; larger or less-missing groups therefore contribute more. Both summaries use the same pairs and assign half credit to prediction ties.
+
+| Reader dimension | Evaluable pairs | CWR | Direct | Word count |
+| --- | ---: | ---: | ---: | ---: |
+| Liking | 20 | 0.650 | 0.550 | 0.700 |
+| Coherence | 19 | 0.474 | 0.316 | 0.421 |
+| Creativity | 21 | 0.667 | 0.786 | 0.714 |
+| Grammaticality | 18 | 0.833 | 0.750 | 0.611 |
+
+On liking the ordering remains the same, with word count ahead of CWR by 0.050 rather than 0.020. On creativity the direct evaluator is ahead under pair weighting, while CWR had a narrow lead under equal-group weighting. These are different descriptive estimands, not an estimate that one method generally wins. Pairs share stories and prompts and may share readers; this selected, previously exposed sample is too small to establish a population ranking or candidate improvement.
+
+`pair-weighting-v1.json` contains only aggregate outcome counts and credits. Run `python pair_weighting.py <private-analysis.json> <new-output.json>` to reproduce it from the retained, hash-bound analysis. The script reads saved group outcome counts; it does not reopen individual ratings or judgments, replay provider receipts, or establish reader identity.

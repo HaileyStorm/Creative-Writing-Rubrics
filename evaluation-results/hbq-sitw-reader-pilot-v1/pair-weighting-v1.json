@@ -1,0 +1,119 @@
+{
+  "axes": {
+    "coherence": {
+      "evaluable_pairs": 19,
+      "groups": 4,
+      "methods": {
+        "cwr": {
+          "equal_group_credit": 0.4375,
+          "matches": 9,
+          "opposes": 10,
+          "pair_weighted_credit": 0.47368421052631576,
+          "ties": 0
+        },
+        "direct": {
+          "equal_group_credit": 0.3020833333333333,
+          "matches": 2,
+          "opposes": 9,
+          "pair_weighted_credit": 0.3157894736842105,
+          "ties": 8
+        },
+        "words": {
+          "equal_group_credit": 0.3333333333333333,
+          "matches": 8,
+          "opposes": 11,
+          "pair_weighted_credit": 0.42105263157894735,
+          "ties": 0
+        }
+      }
+    },
+    "creativity": {
+      "evaluable_pairs": 21,
+      "groups": 5,
+      "methods": {
+        "cwr": {
+          "equal_group_credit": 0.7666666666666667,
+          "matches": 14,
+          "opposes": 7,
+          "pair_weighted_credit": 0.6666666666666666,
+          "ties": 0
+        },
+        "direct": {
+          "equal_group_credit": 0.7633333333333333,
+          "matches": 12,
+          "opposes": 0,
+          "pair_weighted_credit": 0.7857142857142857,
+          "ties": 9
+        },
+        "words": {
+          "equal_group_credit": 0.76,
+          "matches": 15,
+          "opposes": 6,
+          "pair_weighted_credit": 0.7142857142857143,
+          "ties": 0
+        }
+      }
+    },
+    "grammaticality": {
+      "evaluable_pairs": 18,
+      "groups": 5,
+      "methods": {
+        "cwr": {
+          "equal_group_credit": 0.88,
+          "matches": 15,
+          "opposes": 3,
+          "pair_weighted_credit": 0.8333333333333334,
+          "ties": 0
+        },
+        "direct": {
+          "equal_group_credit": 0.57,
+          "matches": 12,
+          "opposes": 3,
+          "pair_weighted_credit": 0.75,
+          "ties": 3
+        },
+        "words": {
+          "equal_group_credit": 0.66,
+          "matches": 11,
+          "opposes": 7,
+          "pair_weighted_credit": 0.6111111111111112,
+          "ties": 0
+        }
+      }
+    },
+    "liking": {
+      "evaluable_pairs": 20,
+      "groups": 5,
+      "methods": {
+        "cwr": {
+          "equal_group_credit": 0.6666666666666666,
+          "matches": 13,
+          "opposes": 7,
+          "pair_weighted_credit": 0.65,
+          "ties": 0
+        },
+        "direct": {
+          "equal_group_credit": 0.5933333333333334,
+          "matches": 8,
+          "opposes": 6,
+          "pair_weighted_credit": 0.55,
+          "ties": 6
+        },
+        "words": {
+          "equal_group_credit": 0.6866666666666666,
+          "matches": 14,
+          "opposes": 6,
+          "pair_weighted_credit": 0.7,
+          "ties": 0
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Selected previously exposed development sample; pair weighting and equal-group weighting answer different descriptive questions.",
+    "Pairs share stories and prompt groups and may share readers; no confidence interval, independent replication or general ranking follows.",
+    "Only retained group outcome counts are reaggregated; no new judgments or references are read."
+  ],
+  "policy": "sitw_posthoc_pair_weighting_v1",
+  "source_analysis_sha256": "9fbf8b7937612a70a9e74d37c1684ad29b30f0d684c106ba7feef25e8cc4b343"
+}
