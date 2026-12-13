@@ -1,0 +1,480 @@
+{
+  "availability": {
+    "available_pairs_by_arm": {
+      "cwr": 38,
+      "direct": 46,
+      "words": 46
+    },
+    "combined_missing_prediction_pairs": 8,
+    "common_evaluable_pairs": 38,
+    "coverage_max": 0.9842,
+    "coverage_min": 0.8658,
+    "cwr_scores": {
+      "available": 23,
+      "distinct_values": 23,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "missing": 2,
+      "near_ceiling_affine_ge_90": 0,
+      "near_floor_affine_le_10": 0,
+      "original_range": [
+        0,
+        100
+      ],
+      "planned": 25
+    },
+    "direct_scores": {
+      "available": 25,
+      "distinct_values": 2,
+      "exact_ceiling": 0,
+      "exact_floor": 16,
+      "missing": 0,
+      "near_ceiling_affine_ge_90": 0,
+      "near_floor_affine_le_10": 16,
+      "original_range": [
+        1,
+        5
+      ],
+      "planned": 25
+    },
+    "hard_gate_status_counts": {
+      "VALID": 25
+    },
+    "missing_reference_pairs": 0,
+    "planned_pairs": 50,
+    "reference_ties": 4,
+    "scorer_status_counts": {
+      "PROVISIONAL": 2,
+      "SCORED": 23
+    },
+    "strict_reference_pairs": 46,
+    "unavailable_pairs_by_arm": {
+      "cwr": 8,
+      "direct": 0,
+      "words": 0
+    }
+  },
+  "candidate_four_method": {
+    "groups": [
+      {
+        "methods": {
+          "candidate": [
+            5,
+            0,
+            0
+          ],
+          "cwr": [
+            5,
+            0,
+            0
+          ],
+          "direct": [
+            4,
+            1,
+            0
+          ],
+          "words": [
+            2,
+            0,
+            3
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "methods": {
+          "candidate": [
+            6,
+            0,
+            3
+          ],
+          "cwr": [
+            6,
+            0,
+            3
+          ],
+          "direct": [
+            6,
+            3,
+            0
+          ],
+          "words": [
+            6,
+            1,
+            2
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          1,
+          0,
+          9
+        ]
+      },
+      {
+        "methods": {
+          "candidate": [
+            8,
+            0,
+            1
+          ],
+          "cwr": [
+            8,
+            0,
+            1
+          ],
+          "direct": [
+            3,
+            4,
+            2
+          ],
+          "words": [
+            2,
+            0,
+            7
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          1,
+          0,
+          9
+        ]
+      },
+      {
+        "methods": {
+          "candidate": [
+            5,
+            0,
+            1
+          ],
+          "cwr": [
+            5,
+            0,
+            1
+          ],
+          "direct": [
+            3,
+            3,
+            0
+          ],
+          "words": [
+            4,
+            0,
+            2
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          0,
+          4,
+          6
+        ]
+      },
+      {
+        "methods": {
+          "candidate": [
+            8,
+            0,
+            1
+          ],
+          "cwr": [
+            8,
+            0,
+            1
+          ],
+          "direct": [
+            0,
+            9,
+            0
+          ],
+          "words": [
+            4,
+            0,
+            5
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          1,
+          0,
+          9
+        ]
+      }
+    ]
+  },
+  "candidate_two_arm": {
+    "groups": [
+      {
+        "methods": {
+          "candidate": [
+            5,
+            0,
+            0
+          ],
+          "cwr": [
+            5,
+            0,
+            0
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "methods": {
+          "candidate": [
+            6,
+            0,
+            3
+          ],
+          "cwr": [
+            6,
+            0,
+            3
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          1,
+          0,
+          9
+        ]
+      },
+      {
+        "methods": {
+          "candidate": [
+            8,
+            0,
+            1
+          ],
+          "cwr": [
+            8,
+            0,
+            1
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          1,
+          0,
+          9
+        ]
+      },
+      {
+        "methods": {
+          "candidate": [
+            5,
+            0,
+            1
+          ],
+          "cwr": [
+            5,
+            0,
+            1
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          0,
+          4,
+          6
+        ]
+      },
+      {
+        "methods": {
+          "candidate": [
+            8,
+            0,
+            1
+          ],
+          "cwr": [
+            8,
+            0,
+            1
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          1,
+          0,
+          9
+        ]
+      }
+    ]
+  },
+  "method_count_columns": [
+    "matches",
+    "ties",
+    "oppositions"
+  ],
+  "pair_count_columns": [
+    "planned_pairs",
+    "missing_reference_pairs",
+    "reference_ties",
+    "missing_prediction_pairs",
+    "common_evaluable_pairs"
+  ],
+  "primary": {
+    "groups": [
+      {
+        "methods": {
+          "cwr": [
+            5,
+            0,
+            0
+          ],
+          "direct": [
+            4,
+            1,
+            0
+          ],
+          "words": [
+            2,
+            0,
+            3
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "methods": {
+          "cwr": [
+            6,
+            0,
+            3
+          ],
+          "direct": [
+            6,
+            3,
+            0
+          ],
+          "words": [
+            6,
+            1,
+            2
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          1,
+          0,
+          9
+        ]
+      },
+      {
+        "methods": {
+          "cwr": [
+            8,
+            0,
+            1
+          ],
+          "direct": [
+            3,
+            4,
+            2
+          ],
+          "words": [
+            2,
+            0,
+            7
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          1,
+          0,
+          9
+        ]
+      },
+      {
+        "methods": {
+          "cwr": [
+            5,
+            0,
+            1
+          ],
+          "direct": [
+            3,
+            3,
+            0
+          ],
+          "words": [
+            4,
+            0,
+            2
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          0,
+          4,
+          6
+        ]
+      },
+      {
+        "methods": {
+          "cwr": [
+            8,
+            0,
+            1
+          ],
+          "direct": [
+            0,
+            9,
+            0
+          ],
+          "words": [
+            4,
+            0,
+            5
+          ]
+        },
+        "pair_counts": [
+          10,
+          0,
+          1,
+          0,
+          9
+        ]
+      }
+    ]
+  },
+  "study": {
+    "candidate_cases_changed": 0,
+    "completed_stories": 25,
+    "invalid_or_missing_reference_stories": 0,
+    "planned_stories": 25,
+    "valid_rating_array_length_histogram": {
+      "5": 25
+    }
+  }
+}
