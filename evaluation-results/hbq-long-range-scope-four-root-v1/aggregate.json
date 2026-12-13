@@ -1,0 +1,19 @@
+{
+  "decision": "inconclusive",
+  "limitations": [
+    "Four AI-authored roots; repetitions and shared manuscript draws are not independent roots.",
+    "The judge may have supported an assessment in summary-only evidence; absence of an exact quote is not proof that its judgment was wrong.",
+    "A literal quote proves textual occurrence, not semantic support or literary correctness.",
+    "No full-bank score, human validation, population estimate, or candidate promotion follows."
+  ],
+  "manuscript_draws_matching_design_direction": 4,
+  "manuscript_draws_with_literal_quote_witness": 1,
+  "manuscript_roots_with_repeated_draw_sentinel_change": 1,
+  "planned_roots": 4,
+  "planned_slots": 12,
+  "saved_admitted_slots": 12,
+  "source_analysis_sha256": "3077cc881a96a7015735b0dfee7a6d0266ced27095db7d188cb310aee3622cc5",
+  "standalone_baseline_target_not_applicable": 4,
+  "standalone_roots_with_changed_sentinel_in_heading_or_treatment_comparison": 0,
+  "standalone_treatment_structural_exclusions": 4
+}
