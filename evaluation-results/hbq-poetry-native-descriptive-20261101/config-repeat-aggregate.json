@@ -1,0 +1,35 @@
+{
+  "groups": {
+    "other_or_unavailable": {
+      "complete_bank_pairs": 24,
+      "eligible_scalar_pairs": 22,
+      "max_bank_raw_agreement": 1.0,
+      "mean_absolute_eligible_scalar_change": 0.7700363636363654,
+      "mean_bank_raw_agreement": 0.9813312063624173,
+      "min_bank_raw_agreement": 0.9438202247191011,
+      "missing_bank_pairs": 2,
+      "planned": 26
+    },
+    "recorded_same": {
+      "complete_bank_pairs": 10,
+      "eligible_scalar_pairs": 6,
+      "max_bank_raw_agreement": 1.0,
+      "mean_absolute_eligible_scalar_change": 0.2487666666666636,
+      "mean_bank_raw_agreement": 0.9716049382716049,
+      "min_bank_raw_agreement": 0.9135802469135802,
+      "missing_bank_pairs": 0,
+      "planned": 10
+    }
+  },
+  "limits": [
+    "Same poems repeat across contrasts and are not independent.",
+    "Recorded contract/configuration equality does not establish same runtime or provider conditions.",
+    "Groups are observational and not randomized; differences cannot be attributed causally to configuration.",
+    "Complete banks do not imply eligible scalar scores."
+  ],
+  "new_judgments": 0,
+  "policy": "poetry_saved_repeat_configuration_descriptive_v1",
+  "projector_sha256": "401d85355a47388b5628cfc959d405ddf67fe0e4879846ded07c0611d48e78d8",
+  "provider_calls": 0,
+  "source_report_sha256": "4fea1950e29aad7442d37ae0ce9dbdbfc091069e53131261e7455f2e85cc46d7"
+}

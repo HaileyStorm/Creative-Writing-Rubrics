@@ -106,9 +106,13 @@ Thus 10 of 34 complete comparisons have recorded contract/configuration equality
 the other 24 are recorded contrasts. These are dependent comparisons of the same
 12 sentinel poems, not 34 independent poems. Recorded equality does not prove
 identical runtime, account, source or native controls. Complete banks are not the
-same as eligible scalar pairs, and the public aggregate does not cross-tabulate
+same as eligible scalar pairs, and the original `aggregate.json` does not cross-tabulate
 agreement or scalar eligibility by configuration category. These counts do not
 establish the effect of configuration changes or a reliability estimate.
+
+A [configuration-category breakdown](config-repeat-aggregate.json) of the same saved metadata gives mean per-bank raw agreement of 97.16% for 10 complete comparisons with recorded matching contract/configuration and 98.13% for 24 other complete comparisons. The mean absolute scalar change was 0.249 points for six eligible pairs and 0.770 points for 22 eligible pairs, respectively. Two additional comparisons were missing complete banks. These are unweighted descriptive means over dependent comparisons of 12 sentinel poems; group membership differs, and recorded equality does not establish equal runtime or provider conditions. No causal configuration effect, human validity or population reliability follows.
+
+With the exact retained private report, regenerate this breakdown using `python -B config-repeat.py --report <closed1396-report.json> --output <new-aggregate.json>`. It reads the hash-pinned report and projects only saved repeat metadata; it does not score, replay native receipts or make model requests. The private report is not distributed here.
 
 The original report attempt failed at a design-family lookup after saving its
 qualifications. Preparation075 uses opaque family keys; the recovery derives
