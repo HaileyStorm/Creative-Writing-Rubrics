@@ -572,6 +572,7 @@ def _cmd_judge(args: argparse.Namespace) -> int:
         upgrade_legacy_normalization=args.upgrade_legacy_normalization,
         attempt_lifecycle_policy=args.attempt_lifecycle_policy,
         selector_policy=args.selector_policy,
+        verdict_admission_policy=args.verdict_admission_policy,
         coverage_threshold_policy=args.coverage_threshold_policy,
         quote_source_guidance=getattr(args, "clarify_quote_sources", None),
     )
@@ -910,6 +911,8 @@ def build_parser() -> argparse.ArgumentParser:
     )
     judge.add_argument("--weight-profile", help="strict scoring-weight profile JSON/YAML")
     judge.add_argument("--selector-policy", choices=POLICIES, default=None, help="new runs reject duplicate definitions; resume preserves the recorded policy")
+    judge.add_argument("--verdict-admission-policy", choices=(runner.VERDICT_ADMISSION_POLICY,),
+                       help="opt into strict import checks on live verdicts; requires terminal_sidecar_v1")
     judge.add_argument("--coverage-threshold-policy", choices=coverage_boundary.POLICIES, default=None,
                        help="opt-in exact decimal coverage; resume preserves its recorded policy")
     judge.add_argument("--question-id", action="append", default=[], help="limit to a selected leaf; repeatable")

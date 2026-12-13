@@ -86,7 +86,23 @@ change the recorded model-response parsing policy or rewrite saved bytes. The ve
 its generated `verdicts.jsonl` records; the historical policy for raw model
 responses is unchanged.
 Neither the manifest nor this check authenticates a provider response by itself.
-New long-form workflows bind the same policy across route, map, synthesis and
+
+For a new binary `cwr judge` run, pass
+`--verdict-admission-policy strict_import_v7 --attempt-lifecycle-policy terminal_sidecar_v1`.
+It applies the same checks as strict import v7 to each normalized batch before
+accepting it. For a selected task-contract v2 absence gate, it rejects
+NOT_APPLICABLE without converting it to another verdict. A failure of this
+admission check retains the raw response and settles that attempt as rejected.
+It stops the run; the existing attempt is not resent on resume, even when a
+retry allowance remains. Other response failures keep their recorded retry rules.
+The default binary behavior and long-form workflow are unchanged.
+
+Resume inherits the recorded policy and cannot add it to an existing run.
+For independent `verify_binary_run` replay, copy `verdict_admission_policy` into
+the frozen `execution` object when the run records it. Replay revalidates the
+accepted responses under the same policy; a historical run leaves the field
+absent. Source-pinned runs still require their original runner bytes.
+New long-form workflows bind the same response JSON policy across route, map, synthesis and
 binary judging passes. A prior workflow keeps its recorded policy, including
 for its not-yet-started passes. If a resumed workflow and an existing binary
 pass record different policies, resume stops for review instead of switching

@@ -7,7 +7,7 @@ from copy import deepcopy
 import hashlib
 import json
 import math
-from typing import Any, Mapping, Sequence
+from typing import Any, Callable, Mapping, Sequence
 
 from jsonschema import Draft202012Validator
 
@@ -52,7 +52,22 @@ def validate_import_admission(
     """
     if admission_policy == "historical_permissive_v1":
         return None
-    if admission_policy not in IMPORT_ADMISSION_POLICIES:
+    return prepare_import_admission(
+        modules, bundle, artifact_id=artifact_id, task_contract=task_contract,
+        admission_policy=admission_policy,
+    )(verdicts)
+
+
+def prepare_import_admission(
+    modules: Sequence[dict[str, Any]],
+    bundle: dict[str, Any],
+    *,
+    artifact_id: str | None,
+    task_contract: Mapping[str, Any] | None,
+    admission_policy: str,
+) -> Callable[[Sequence[dict[str, Any]]], dict[str, Any]]:
+    """Validate definitions once and return the verdict admission for this bank."""
+    if admission_policy not in IMPORT_ADMISSION_POLICIES[1:]:
         raise core.HBQError(f"Unknown import admission policy: {admission_policy}")
     level = IMPORT_ADMISSION_POLICIES.index(admission_policy)
     definition_schema_bytes = None
@@ -98,7 +113,6 @@ def validate_import_admission(
             qid for qid in binding_ids
             if selected[qid].get("verification", {}).get("method") == "absence"
         }
-    seen: set[str] = set()
     contract_artifact = task_contract.get("artifact_id") if task_contract else None
     if level >= 2:
         for name, value in (("artifact_id", artifact_id), ("task contract artifact_id", contract_artifact)):
@@ -106,66 +120,71 @@ def validate_import_admission(
                 raise core.HBQError(f"{admission_policy}: {name} must be a nonblank string")
     if artifact_id is not None and contract_artifact is not None and artifact_id != contract_artifact:
         raise core.HBQError(f"{admission_policy}: artifact identity disagrees with task contract")
-    imported_artifact = artifact_id if artifact_id is not None else contract_artifact
-    for index, record in enumerate(verdicts):
-        error = next(validator.iter_errors(record), None)
-        if error is not None:
-            location = ".".join(map(str, error.path)) or "record"
-            raise core.HBQError(f"{admission_policy}: record {index} violates verdict schema at {location}")
-        qid = record["question_id"]
-        if qid not in selected:
-            raise core.HBQError(f"{admission_policy}: record {index} is not selected by this bundle")
-        if qid in seen:
-            raise core.HBQError(f"{admission_policy}: duplicate verdict for {qid}")
-        seen.add(qid)
-        if record["bundle_id"] != bundle["bundle_id"]:
-            raise core.HBQError(f"{admission_policy}: bundle identity mismatch for {qid}")
-        if not record["artifact_id"].strip():
-            raise core.HBQError(f"{admission_policy}: empty artifact identity for {qid}")
-        if imported_artifact is None:
-            imported_artifact = record["artifact_id"]
-        if record["artifact_id"] != imported_artifact:
-            raise core.HBQError(f"{admission_policy}: artifact identity mismatch for {qid}")
-        if not math.isfinite(record["confidence"]):
-            raise core.HBQError(f"{admission_policy}: nonfinite confidence for {qid}")
-        policy = selected[qid].get("evidence_policy", {})
-        required = int(policy.get("minimum_references", 0)) if policy.get("required") else 0
-        if record["verdict"] in {"YES", "NO"} and len(record["evidence"]) < required:
-            raise core.HBQError(f"{admission_policy}: {qid} requires {required} evidence references")
-        for evidence in record["evidence"]:
-            if "quote" in evidence or not ({"exact_quote", "summary"} & evidence.keys()):
-                raise core.HBQError(f"{admission_policy}: {qid} requires typed exact_quote or summary evidence")
-        if record["verdict"] == "NOT_APPLICABLE":
-            if qid in always_applicable_gates:
-                raise core.HBQError(f"{admission_policy}: {qid} is a task-contract v2 absence gate and cannot be NOT_APPLICABLE")
-            if not record.get("note", "").strip():
-                raise core.HBQError(f"{admission_policy}: {qid} lacks an activation-condition reason")
-    if level >= 2 and imported_artifact is None:
-        raise core.HBQError(f"{admission_policy}: an artifact identity is required")
-    result = {
-        "policy": admission_policy,
-        "verdict_schema_sha256": hashlib.sha256(schema_bytes).hexdigest(),
-        "validation_scope": "structure_and_declared_evidence_only",
-        "supplied_questions": len(seen),
-        "omitted_questions": len(selected) - len(seen),
-    }
-    if level >= 3:
-        result["validation_scope"] = "task_contract_schema_and_verdict_structure_and_declared_evidence_only"
-        result["task_contract_schema_sha256"] = (
-            hashlib.sha256(contract_schema_bytes).hexdigest() if contract_schema_bytes is not None else None
-        )
-    if level >= 4:
-        result["validation_scope"] = "unique_compiled_criterion_ids_and_task_contract_schema_and_verdict_structure_and_declared_evidence_only"
-        result["compiled_questions"] = len(compiled_questions)
-    if level >= 5:
-        result["validation_scope"] = "rubric_and_bundle_schema_unique_compiled_ids_task_contract_and_verdict_structure"
-        result["rubric_schema_sha256"] = hashlib.sha256(definition_schema_bytes["rubric"]).hexdigest()
-        result["bundle_schema_sha256"] = hashlib.sha256(definition_schema_bytes["bundle"]).hexdigest()
-    if level >= 6:
-        result["validation_scope"] = "unique_rubric_question_ids_" + result["validation_scope"]
-    if admission_policy == STRICT_ABSENCE_ADMISSION:
-        result["validation_scope"] += "_and_v2_absence_gate_applicability"
-    return result
+
+    def admit(verdicts: Sequence[dict[str, Any]]) -> dict[str, Any]:
+        seen: set[str] = set()
+        imported_artifact = artifact_id if artifact_id is not None else contract_artifact
+        for index, record in enumerate(verdicts):
+            error = next(validator.iter_errors(record), None)
+            if error is not None:
+                location = ".".join(map(str, error.path)) or "record"
+                raise core.HBQError(f"{admission_policy}: record {index} violates verdict schema at {location}")
+            qid = record["question_id"]
+            if qid not in selected:
+                raise core.HBQError(f"{admission_policy}: record {index} is not selected by this bundle")
+            if qid in seen:
+                raise core.HBQError(f"{admission_policy}: duplicate verdict for {qid}")
+            seen.add(qid)
+            if record["bundle_id"] != bundle["bundle_id"]:
+                raise core.HBQError(f"{admission_policy}: bundle identity mismatch for {qid}")
+            if not record["artifact_id"].strip():
+                raise core.HBQError(f"{admission_policy}: empty artifact identity for {qid}")
+            if imported_artifact is None:
+                imported_artifact = record["artifact_id"]
+            if record["artifact_id"] != imported_artifact:
+                raise core.HBQError(f"{admission_policy}: artifact identity mismatch for {qid}")
+            if not math.isfinite(record["confidence"]):
+                raise core.HBQError(f"{admission_policy}: nonfinite confidence for {qid}")
+            policy = selected[qid].get("evidence_policy", {})
+            required = int(policy.get("minimum_references", 0)) if policy.get("required") else 0
+            if record["verdict"] in {"YES", "NO"} and len(record["evidence"]) < required:
+                raise core.HBQError(f"{admission_policy}: {qid} requires {required} evidence references")
+            for evidence in record["evidence"]:
+                if "quote" in evidence or not ({"exact_quote", "summary"} & evidence.keys()):
+                    raise core.HBQError(f"{admission_policy}: {qid} requires typed exact_quote or summary evidence")
+            if record["verdict"] == "NOT_APPLICABLE":
+                if qid in always_applicable_gates:
+                    raise core.HBQError(f"{admission_policy}: {qid} is a task-contract v2 absence gate and cannot be NOT_APPLICABLE")
+                if not record.get("note", "").strip():
+                    raise core.HBQError(f"{admission_policy}: {qid} lacks an activation-condition reason")
+        if level >= 2 and imported_artifact is None:
+            raise core.HBQError(f"{admission_policy}: an artifact identity is required")
+        result = {
+            "policy": admission_policy,
+            "verdict_schema_sha256": hashlib.sha256(schema_bytes).hexdigest(),
+            "validation_scope": "structure_and_declared_evidence_only",
+            "supplied_questions": len(seen),
+            "omitted_questions": len(selected) - len(seen),
+        }
+        if level >= 3:
+            result["validation_scope"] = "task_contract_schema_and_verdict_structure_and_declared_evidence_only"
+            result["task_contract_schema_sha256"] = (
+                hashlib.sha256(contract_schema_bytes).hexdigest() if contract_schema_bytes is not None else None
+            )
+        if level >= 4:
+            result["validation_scope"] = "unique_compiled_criterion_ids_and_task_contract_schema_and_verdict_structure_and_declared_evidence_only"
+            result["compiled_questions"] = len(compiled_questions)
+        if level >= 5:
+            result["validation_scope"] = "rubric_and_bundle_schema_unique_compiled_ids_task_contract_and_verdict_structure"
+            result["rubric_schema_sha256"] = hashlib.sha256(definition_schema_bytes["rubric"]).hexdigest()
+            result["bundle_schema_sha256"] = hashlib.sha256(definition_schema_bytes["bundle"]).hexdigest()
+        if level >= 6:
+            result["validation_scope"] = "unique_rubric_question_ids_" + result["validation_scope"]
+        if admission_policy == STRICT_ABSENCE_ADMISSION:
+            result["validation_scope"] += "_and_v2_absence_gate_applicability"
+        return result
+
+    return admit
 
 
 def _weighted_median(values: Sequence[tuple[float, float]]) -> float | None:

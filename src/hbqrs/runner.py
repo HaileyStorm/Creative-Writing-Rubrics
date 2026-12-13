@@ -25,7 +25,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from jsonschema import Draft202012Validator
 
-from . import coverage_boundary
+from . import coverage_boundary, scoring_v2
 from .core import (
     HBQError,
     _write_stream_utf8,
@@ -73,6 +73,7 @@ RESPONSE_JSON_UNIQUE_KEYS_POLICY = "unique_keys_v1"
 RESPONSE_JSON_LEGACY_POLICY = "legacy_last_key_v1"
 RESPONSE_JSON_FINITE_POLICY = "unique_keys_finite_v2"
 RESPONSE_JSON_POLICIES = frozenset({RESPONSE_JSON_LEGACY_POLICY, RESPONSE_JSON_UNIQUE_KEYS_POLICY, RESPONSE_JSON_FINITE_POLICY})
+VERDICT_ADMISSION_POLICY = scoring_v2.STRICT_ABSENCE_ADMISSION
 VALIDATION_FEEDBACK_POLICY = "validation_feedback_retry_v1"
 ATTEMPT_LIFECYCLE_POLICY = "terminal_sidecar_v1"
 ATTEMPT_OUTCOMES = frozenset({
@@ -2770,7 +2771,15 @@ def _attempt_outcome_for_provider_failure(failure: _ProviderAttemptFailure | Non
     return "provider_retryable_failure" if failure is None or failure.retryable else "provider_nonretryable_failure"
 
 
-def _nonretryable_attempt(record: Mapping[str, Any]) -> bool:
+class _VerdictAdmissionFailure(HBQError):
+    """A returned batch failed its opted-in policy; retain it without a resend."""
+
+
+def _nonretryable_attempt(record: Mapping[str, Any], *, strict_verdict_admission: bool = False) -> bool:
+    error = record.get("error")
+    if (strict_verdict_admission and record.get("attempt_outcome") == "schema_or_quote_failure"
+            and isinstance(error, Mapping) and error.get("class") == _VerdictAdmissionFailure.__name__):
+        return True
     return record.get("attempt_outcome") in {"provider_nonretryable_failure", "model_refusal"}
 
 
@@ -3401,12 +3410,14 @@ def _load_checkpoints(
     batch_attempts: int,
     normalization_policy: str | None = EVIDENCE_NORMALIZATION_POLICY,
     response_json_policy: str | None = None,
+    verdict_admission: Callable[[Sequence[dict[str, Any]]], dict[str, Any]] | None = None,
     allow_legacy_rejection_records: bool = False,
     codex_receipt_policy: str | None = None,
     codex_model: str | None = None,
     codex_reasoning: str | None = None,
 ) -> tuple[list[dict[str, Any]], int, str | None]:
     manifest_path = output_dir / "run.json"
+    strict_verdict_admission = False
     if manifest_path.is_file():
         manifest = load_data(manifest_path)
         configuration = manifest.get("configuration") if isinstance(manifest, Mapping) else None
@@ -3418,8 +3429,17 @@ def _load_checkpoints(
         if response_json_policy is not None and response_json_policy != recorded_policy:
             raise HBQError("Checkpoint response JSON policy does not match the run")
         response_json_policy = recorded_policy
+        strict_verdict_admission = "verdict_admission_policy" in configuration
+        if strict_verdict_admission and (
+            configuration["verdict_admission_policy"] != VERDICT_ADMISSION_POLICY
+            or configuration.get("attempt_lifecycle_policy") != ATTEMPT_LIFECYCLE_POLICY
+            or manifest.get("format_version") != 5
+        ):
+            raise HBQError("Unsupported recorded verdict admission configuration")
     elif response_json_policy is None:
         response_json_policy = RESPONSE_JSON_LEGACY_POLICY
+    if strict_verdict_admission != (verdict_admission is not None):
+        raise HBQError("Checkpoint verdict admission does not match the run")
     _validate_recorded_batch_schemas(output_dir)
     _validate_rejected_attempt_store(output_dir)
     response_dir = output_dir / "responses"
@@ -3435,6 +3455,10 @@ def _load_checkpoints(
         if not isinstance(record, dict) or record.get("format_version") not in {1, 2, 3, 4, 5} or record.get("batch") != expected_batch:
             raise HBQError(f"Response checkpoints are not a contiguous ordered sequence at {path.name}")
         checkpoint_format_version = record["format_version"]
+        if strict_verdict_admission and (
+            checkpoint_format_version != 5 or "recovered_from_rejected" in record
+        ):
+            raise HBQError(f"Response checkpoint {path.name} cannot replay the recorded verdict admission policy")
         if record.get("previous_checkpoint_sha256") != previous_sha256:
             raise HBQError(f"Response checkpoint chain is broken at {path.name}")
         prompt_path = path.with_suffix(".prompt.txt.gz")
@@ -3538,6 +3562,11 @@ def _load_checkpoints(
                 recovered = record.get("recovered_from_rejected")
                 if recovered is None:
                     prior = _rejected_records(output_dir, expected_batch)
+                    if strict_verdict_admission and any(
+                        _nonretryable_attempt(rejected, strict_verdict_admission=True)
+                        for _, rejected in prior
+                    ):
+                        raise HBQError(f"Response checkpoint {path.name} follows a terminal nonretryable attempt")
                     if normalization_policy == EVIDENCE_NORMALIZATION_POLICY:
                         effective_prompt, expected_feedback = _feedback_for_rejection(
                             base_prompt=base_prompt,
@@ -3609,6 +3638,8 @@ def _load_checkpoints(
                         normalization_policy=normalization_policy,
                         repair_audit=audit,
                     )
+                    if verdict_admission is not None:
+                        verdict_admission(replayed)
                 except HBQError as exc:
                     raise HBQError(f"Response checkpoint {path.name} raw response cannot be replayed") from exc
                 if replayed != normalized or record.get("normalization_audit") != audit:
@@ -3718,6 +3749,7 @@ def run_judge(
     response_schema_mode: str | None = None,
     codex_receipt_policy: str | None = None,
     response_json_policy: str | None = None,
+    verdict_admission_policy: str | None = None,
     selector_policy: str | None = None,
     codex_model_catalog_path: str | Path | None = None,
     coverage_threshold_policy: str | None = None,
@@ -3892,6 +3924,22 @@ def run_judge(
     selector_policy, record_selector_policy = resolve_selector_policy(
         selector_policy, prior_manifest.get("configuration") if prior_manifest is not None else None)
     admit_bundle_selectors(modules, bundle, selector_policy)
+    if verdict_admission_policy is not None and verdict_admission_policy != VERDICT_ADMISSION_POLICY:
+        raise HBQError("Unsupported judge verdict admission policy")
+    if prior_manifest is not None:
+        prior_configuration = prior_manifest["configuration"]
+        if "verdict_admission_policy" in prior_configuration and (
+            prior_configuration["verdict_admission_policy"] != VERDICT_ADMISSION_POLICY
+            or prior_configuration.get("attempt_lifecycle_policy") != ATTEMPT_LIFECYCLE_POLICY
+            or prior_manifest.get("format_version") != 5
+        ):
+            raise HBQError("Cannot resume: unsupported judge verdict admission configuration")
+        recorded_admission = prior_configuration.get("verdict_admission_policy")
+        if verdict_admission_policy is not None and verdict_admission_policy != recorded_admission:
+            raise HBQError("Cannot resume: judge verdict admission policy changed")
+        verdict_admission_policy = recorded_admission
+    if verdict_admission_policy is not None and attempt_lifecycle_policy != ATTEMPT_LIFECYCLE_POLICY:
+        raise HBQError("Judge verdict admission requires terminal_sidecar_v1")
     requested_response_json_policy = response_json_policy
     if requested_response_json_policy is not None and (
         not isinstance(requested_response_json_policy, str)
@@ -3940,6 +3988,13 @@ def run_judge(
     )
     modules, bundle, weight_audit = materialize_weight_profile(
         modules, bundle, weight_profile
+    )
+    verdict_admission = (
+        scoring_v2.prepare_import_admission(
+            modules, bundle, artifact_id=artifact_id, task_contract=task_contract,
+            admission_policy=verdict_admission_policy,
+        )
+        if verdict_admission_policy is not None else None
     )
     compiled = compile_bundle(modules, bundle, task_contract=task_contract)
     prior_config = prior_manifest.get("configuration") if prior_manifest is not None else None
@@ -4059,6 +4114,8 @@ def run_judge(
             if provider == "nous" else None
         ),
     }
+    if verdict_admission_policy is not None:
+        disclosure_inputs["verdict_admission_policy"] = verdict_admission_policy
     if profile_context_record is not None:
         disclosure_inputs["profile_judge_context"] = {**profile_context_record, "context": profile_judge_context}
     if grok_transport_binding is not None:
@@ -4112,6 +4169,8 @@ def run_judge(
         configuration["selector_policy"] = selector_policy
     if response_json_policy != RESPONSE_JSON_LEGACY_POLICY:
         configuration["response_json_policy"] = response_json_policy
+    if verdict_admission_policy is not None:
+        configuration["verdict_admission_policy"] = verdict_admission_policy
     if response_schema_mode is not None:
         configuration["response_schema_mode"] = response_schema_mode
         configuration["batch_response_schemas"] = batch_schema_records
@@ -4252,6 +4311,7 @@ def run_judge(
         batch_attempts=batch_attempts,
         normalization_policy=active_normalization_policy,
         response_json_policy=response_json_policy,
+        **({"verdict_admission": verdict_admission} if verdict_admission is not None else {}),
         allow_legacy_rejection_records=legacy_rejection_compat,
         **({"codex_receipt_policy": codex_receipt_policy, "codex_model": model,
             "codex_reasoning": reasoning} if codex_receipt_policy is not None else {}),
@@ -4337,7 +4397,8 @@ def run_judge(
         base_prompt_sha256 = _sha256_bytes(prompt_bytes)
         records = _rejected_records(destination, batch_number)
         if attempt_lifecycle_policy == ATTEMPT_LIFECYCLE_POLICY:
-            nonretryable = next((record for _, record in records if _nonretryable_attempt(record)), None)
+            nonretryable = next((record for _, record in records if _nonretryable_attempt(
+                record, strict_verdict_admission=verdict_admission is not None)), None)
             if nonretryable is not None:
                 raise HBQError(
                     f"Batch {batch_number} has a terminal nonretryable attempt; inspect or reconcile its sidecar before a new run"
@@ -4608,7 +4669,7 @@ def run_judge(
                 continue
             try:
                 attempt_repair_audit: list[dict[str, Any]] = []
-                normalized = _normalize_batch(
+                batch_verdicts = _normalize_batch(
                     _parse_model_json(content, policy=response_json_policy),
                     expected_ids=expected,
                     artifact_id=artifact_id,
@@ -4620,6 +4681,12 @@ def run_judge(
                     normalization_policy=active_normalization_policy,
                     repair_audit=attempt_repair_audit,
                 )
+                if verdict_admission is not None:
+                    try:
+                        verdict_admission(batch_verdicts)
+                    except HBQError as exc:
+                        raise _VerdictAdmissionFailure(str(exc)) from exc
+                normalized = batch_verdicts
                 repair_audit = attempt_repair_audit
                 accepted_attempt = attempt_index
                 break
@@ -4653,6 +4720,8 @@ def run_judge(
                         evidence_kind="rejected_attempt",
                         evidence_path=records[-1][0],
                     )
+                if isinstance(exc, _VerdictAdmissionFailure):
+                    raise HBQError(f"Batch {batch_number} verdict admission failed without resend: {exc}") from exc
         if normalized is None:
             detail = str(last_error) if last_error is not None else "no provider or model-output error was recorded"
             raise HBQError(f"Batch {batch_number} exhausted {batch_attempts} cumulative attempts: {detail}")

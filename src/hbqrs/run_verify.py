@@ -97,7 +97,7 @@ def _manifest_record(path: Path) -> dict[str, Any]:
 def _execution(frozen: Mapping[str, Any]) -> dict[str, Any]:
     value = frozen.get("execution")
     required = {"artifact_id", "bundle_id", "batch_size", "batch_attempts", "strict_ai", "provider", "model", "reasoning", "codex_bin"}
-    optional = {"attempt_lifecycle_policy", "response_schema_mode", "response_json_policy", "selector_policy", "prompt_rendering_version"}
+    optional = {"attempt_lifecycle_policy", "response_schema_mode", "response_json_policy", "selector_policy", "prompt_rendering_version", "verdict_admission_policy"}
     if not isinstance(value, Mapping) or not required <= set(value) or not set(value) <= required | optional:
         raise core.HBQError("Frozen execution contract is malformed")
     if not isinstance(value["artifact_id"], str) or not value["artifact_id"] or not isinstance(value["bundle_id"], str) or not value["bundle_id"]:
@@ -114,6 +114,11 @@ def _execution(frozen: Mapping[str, Any]) -> dict[str, Any]:
         raise core.HBQError("Frozen response schema mode is malformed")
     if "response_json_policy" in value and value["response_json_policy"] not in (runner.RESPONSE_JSON_UNIQUE_KEYS_POLICY, runner.RESPONSE_JSON_FINITE_POLICY):
         raise core.HBQError("Frozen response JSON policy is malformed")
+    if "verdict_admission_policy" in value and (
+        value["verdict_admission_policy"] != runner.VERDICT_ADMISSION_POLICY
+        or value.get("attempt_lifecycle_policy") != runner.ATTEMPT_LIFECYCLE_POLICY
+    ):
+        raise core.HBQError("Frozen verdict admission configuration is malformed")
     if "prompt_rendering_version" in value and (type(value["prompt_rendering_version"]) is not int or value["prompt_rendering_version"] not in {runner.LEGACY_PROMPT_RENDERING_VERSION, *runner.MODERN_PROMPT_RENDERING_VERSIONS}):
         raise core.HBQError("Frozen prompt rendering version is malformed")
     if "selector_policy" in value:
@@ -198,6 +203,8 @@ def _configuration(
         configuration["selector_policy"] = execution["selector_policy"]
     if "response_json_policy" in execution:
         configuration["response_json_policy"] = execution["response_json_policy"]
+    if "verdict_admission_policy" in execution:
+        configuration["verdict_admission_policy"] = execution["verdict_admission_policy"]
     if "response_schema_mode" in execution:
         batch_schema_records, _ = runner._batch_schema_plan(
             configuration["question_ids"], execution["batch_size"]
@@ -520,7 +527,19 @@ def verify_binary_run(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[st
         if not _json_equivalent(record.get("batch"), batch) or record.get("question_ids") != expected_ids or prompt != expected_prompt:
             raise core.HBQError("Checkpoint does not bind the exact frozen batch slice and prompt bytes")
         prompt_commitments.append(_relative_commitment(directory, prompt_path))
-    verdicts, checkpoint_count, chain_head = runner._load_checkpoints(directory, artifact_text=artifact_text, context_texts=context_texts, batch_attempts=execution["batch_attempts"], normalization_policy=runner.EVIDENCE_NORMALIZATION_POLICY, response_json_policy=execution.get("response_json_policy", runner.RESPONSE_JSON_LEGACY_POLICY))
+    verdict_admission = (
+        scoring_v2.prepare_import_admission(
+            materialized_modules, materialized_bundle, artifact_id=execution["artifact_id"],
+            task_contract=task, admission_policy=execution["verdict_admission_policy"],
+        )
+        if "verdict_admission_policy" in execution else None
+    )
+    verdicts, checkpoint_count, chain_head = runner._load_checkpoints(
+        directory, artifact_text=artifact_text, context_texts=context_texts,
+        batch_attempts=execution["batch_attempts"], normalization_policy=runner.EVIDENCE_NORMALIZATION_POLICY,
+        response_json_policy=execution.get("response_json_policy", runner.RESPONSE_JSON_LEGACY_POLICY),
+        **({"verdict_admission": verdict_admission} if verdict_admission is not None else {}),
+    )
     persisted = _verdicts_jsonl(directory / "verdicts.jsonl")
     if not _json_equivalent(verdicts, persisted):
         raise core.HBQError("Checkpoint verdicts do not match verdicts.jsonl")

@@ -433,7 +433,8 @@ verdicts is correct.
 The response API opts into a separately identified
 `supplied_complete_response_bank_v6` receipt that binds both selector and import
 policies. The scoring CLI default, previous policies and receipts, v1 task
-contracts, conditional gates, and the live judge runner remain unchanged.
+contracts, and conditional gates remain unchanged. New binary judge runs can
+opt into the same policy; see [Judging](judging.md) for resume and verification.
 
 For a saved verdict bank, the command-line entry point uses the same API and
 defaults to strict structured input and `strict_import_v5` admission:
