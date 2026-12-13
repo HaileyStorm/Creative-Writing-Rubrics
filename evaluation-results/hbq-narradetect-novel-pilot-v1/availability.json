@@ -1,0 +1,83 @@
+{
+  "dimensions": {
+    "agency": {
+      "direct": {
+        "common": {
+          "agreement": 13,
+          "mean_credit": 0.6964285714285714,
+          "n": 28,
+          "opposition": 2,
+          "tie": 13
+        },
+        "cwr_unavailable": {
+          "agreement": 0,
+          "mean_credit": null,
+          "n": 0,
+          "opposition": 0,
+          "tie": 0
+        }
+      },
+      "exclusions": {
+        "reference_missing_or_unsure": 20,
+        "reference_tie": 42
+      },
+      "planned_slots": 90
+    },
+    "event": {
+      "direct": {
+        "common": {
+          "agreement": 5,
+          "mean_credit": 0.9166666666666666,
+          "n": 6,
+          "opposition": 0,
+          "tie": 1
+        },
+        "cwr_unavailable": {
+          "agreement": 12,
+          "mean_credit": 1.0,
+          "n": 12,
+          "opposition": 0,
+          "tie": 0
+        }
+      },
+      "exclusions": {
+        "direct_unsure": 3,
+        "reference_missing_or_unsure": 28,
+        "reference_tie": 41
+      },
+      "planned_slots": 90
+    },
+    "world": {
+      "direct": {
+        "common": {
+          "agreement": 1,
+          "mean_credit": 1.0,
+          "n": 1,
+          "opposition": 0,
+          "tie": 0
+        },
+        "cwr_unavailable": {
+          "agreement": 2,
+          "mean_credit": 0.75,
+          "n": 4,
+          "opposition": 0,
+          "tie": 2
+        }
+      },
+      "exclusions": {
+        "direct_unsure": 15,
+        "reference_missing_or_unsure": 35,
+        "reference_tie": 35
+      },
+      "planned_slots": 90
+    }
+  },
+  "freeze_sha256": "b43c765dbe65aeafd1d3d8be3ef917bd0441926943c237c218318106ba62c5ba",
+  "limitations": [
+    "Selected, exposed development sample; dependent passage/coder slots.",
+    "CWR and human dimensions are different constructs; direct and CWR differ in scale.",
+    "Additional direct-only slots do not support a matched comparison or causal inference."
+  ],
+  "policy": "posthoc_direct_availability_v1",
+  "source_sha256": "35e10c7755bdf1ee611902bae7387af441dd8cae056414c1b1a9d02bb5e42ccd"
+}
