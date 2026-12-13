@@ -97,7 +97,7 @@ def _manifest_record(path: Path) -> dict[str, Any]:
 def _execution(frozen: Mapping[str, Any]) -> dict[str, Any]:
     value = frozen.get("execution")
     required = {"artifact_id", "bundle_id", "batch_size", "batch_attempts", "strict_ai", "provider", "model", "reasoning", "codex_bin"}
-    optional = {"attempt_lifecycle_policy", "response_schema_mode", "response_json_policy", "selector_policy"}
+    optional = {"attempt_lifecycle_policy", "response_schema_mode", "response_json_policy", "selector_policy", "prompt_rendering_version"}
     if not isinstance(value, Mapping) or not required <= set(value) or not set(value) <= required | optional:
         raise core.HBQError("Frozen execution contract is malformed")
     if not isinstance(value["artifact_id"], str) or not value["artifact_id"] or not isinstance(value["bundle_id"], str) or not value["bundle_id"]:
@@ -114,6 +114,8 @@ def _execution(frozen: Mapping[str, Any]) -> dict[str, Any]:
         raise core.HBQError("Frozen response schema mode is malformed")
     if "response_json_policy" in value and value["response_json_policy"] not in (runner.RESPONSE_JSON_UNIQUE_KEYS_POLICY, runner.RESPONSE_JSON_FINITE_POLICY):
         raise core.HBQError("Frozen response JSON policy is malformed")
+    if "prompt_rendering_version" in value and (type(value["prompt_rendering_version"]) is not int or value["prompt_rendering_version"] not in {runner.LEGACY_PROMPT_RENDERING_VERSION, *runner.MODERN_PROMPT_RENDERING_VERSIONS}):
+        raise core.HBQError("Frozen prompt rendering version is malformed")
     if "selector_policy" in value:
         from .selector_integrity import POLICIES
         if not isinstance(value["selector_policy"], str) or value["selector_policy"] not in POLICIES:
@@ -157,7 +159,7 @@ def _configuration(
     binary_prompt = "\n\n".join(str(item["text"]).strip() for item in prompt_records)
     task_context = (
         runner._task_contract_judge_context(task)
-        if task is not None and prompt_rendering_version in {runner.PROMPT_RENDERING_VERSION, runner.PROFILE_PROMPT_RENDERING_VERSION}
+        if task is not None and prompt_rendering_version in runner.MODERN_PROMPT_RENDERING_VERSIONS
         else None
     )
     configuration = {
@@ -202,7 +204,7 @@ def _configuration(
         )
         configuration["response_schema_mode"] = execution["response_schema_mode"]
         configuration["batch_response_schemas"] = batch_schema_records
-    if prompt_rendering_version == runner.PROFILE_PROMPT_RENDERING_VERSION:
+    if prompt_rendering_version in runner.PROFILE_PROMPT_RENDERING_VERSIONS:
         profile_context = runner._bundle_profile_judge_context(bundle, modules)
         if profile_context is None:
             raise core.HBQError("Profile-aware run requires a declared bundle profile")
@@ -210,7 +212,7 @@ def _configuration(
             "policy": "bound_bundle_profile_context_v1",
             "sha256": hashlib.sha256(runner._json_bytes(profile_context)).hexdigest(),
         }
-    if prompt_rendering_version in {runner.PROMPT_RENDERING_VERSION, runner.PROFILE_PROMPT_RENDERING_VERSION}:
+    if prompt_rendering_version in runner.MODERN_PROMPT_RENDERING_VERSIONS:
         configuration.update(
             {
                 "task_contract_judge_context": runner._task_contract_judge_context_record(task_context),
@@ -418,10 +420,15 @@ def verify_binary_run(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[st
         else runner.LEGACY_PROMPT_RENDERING_VERSION
     )
     if type(prompt_rendering_version) is not int or prompt_rendering_version not in {
-        runner.LEGACY_PROMPT_RENDERING_VERSION, runner.PROMPT_RENDERING_VERSION,
-        runner.PROFILE_PROMPT_RENDERING_VERSION,
+        runner.LEGACY_PROMPT_RENDERING_VERSION, *runner.MODERN_PROMPT_RENDERING_VERSIONS,
     } or (manifest_format_version in {4, 5} and prompt_rendering_version == runner.LEGACY_PROMPT_RENDERING_VERSION):
         raise core.HBQError("Unsupported frozen prompt rendering version")
+    if (prompt_rendering_version in runner.QUOTE_GUIDANCE_PROMPT_RENDERING_VERSIONS
+            and execution.get("prompt_rendering_version") != prompt_rendering_version):
+        raise core.HBQError("Frozen prompt rendering version does not bind the run")
+    if ("prompt_rendering_version" in execution
+            and execution["prompt_rendering_version"] != prompt_rendering_version):
+        raise core.HBQError("Frozen prompt rendering version does not bind the run")
     scope_compatibility = (
         _scope_compatibility(
             frozen,
@@ -506,7 +513,7 @@ def verify_binary_run(run_dir: str | Path, frozen: Mapping[str, Any]) -> dict[st
             ),
             profile_judge_context=(
                 runner._bundle_profile_judge_context(materialized_bundle, materialized_modules)
-                if prompt_rendering_version == runner.PROFILE_PROMPT_RENDERING_VERSION else None
+                if prompt_rendering_version in runner.PROFILE_PROMPT_RENDERING_VERSIONS else None
             ),
             prompt_rendering_version=prompt_rendering_version,
         )

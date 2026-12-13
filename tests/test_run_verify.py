@@ -650,3 +650,28 @@ def test_rejects_whitespace_only_rejected_provider_session_after_rebinding(tmp_p
     _refresh_rejected_retry_binding(run, rejected, value)
     with pytest.raises(core.HBQError, match="Rejected provider session is malformed"):
         verify_binary_run(run, frozen)
+
+
+@pytest.mark.parametrize("profile", [False, True])
+def test_verifier_requires_explicit_binding_for_guided_prompt(tmp_path: Path, monkeypatch, profile: bool) -> None:
+    if profile:
+        monkeypatch.setattr(runner, "_bundle_profile_judge_context", lambda *_args: {"fixture": "profile"})
+    real_run_judge = runner.run_judge
+
+    def guided_run(**kwargs):
+        kwargs["quote_source_guidance"] = True
+        return real_run_judge(**kwargs)
+
+    monkeypatch.setattr(runner, "run_judge", guided_run)
+    run, frozen = _fixture(tmp_path, response_schema_mode="batch_question_ids_v1")
+    configuration = json.loads((run / "run.json").read_text(encoding="utf-8"))["configuration"]
+    version = configuration["prompt_rendering_version"]
+    frozen["execution"]["selector_policy"] = configuration["selector_policy"]
+    assert version in runner.QUOTE_GUIDANCE_PROMPT_RENDERING_VERSIONS
+    with pytest.raises(core.HBQError, match="does not bind"):
+        verify_binary_run(run, frozen)
+    frozen["execution"]["prompt_rendering_version"] = version
+    assert verify_binary_run(run, frozen)["verdict_count"] > 0
+    frozen["execution"]["prompt_rendering_version"] = runner.PROMPT_RENDERING_VERSION
+    with pytest.raises(core.HBQError, match="does not bind"):
+        verify_binary_run(run, frozen)

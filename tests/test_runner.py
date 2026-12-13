@@ -3286,3 +3286,52 @@ def test_structured_refusal_is_terminal_only_for_opted_in_v5_runs(tmp_path: Path
         )
     record = json.loads((terminal_dir / "run" / "responses" / "rejected" / "batch-0001" / "attempt-0001.json").read_text(encoding="utf-8"))
     assert record["attempt_outcome"] == "model_refusal"
+
+
+@pytest.mark.parametrize("profile", [False, True])
+def test_quote_guidance_versions_preserve_prior_render_and_strict_grounding(profile: bool) -> None:
+    profile_context = {"name": "selected"} if profile else None
+    common = dict(binary_prompt="Judge.", artifact={"name": "draft", "text": "Story line."},
+                  contexts=[{"name": "brief", "text": "Named context."}],
+                  bundle_id="prose.scene", artifact_id="artifact", questions=[],
+                  task_contract_context={"declared_scope": "single scene"},
+                  profile_judge_context=profile_context)
+    old = runner_module.PROFILE_PROMPT_RENDERING_VERSION if profile else runner_module.PROMPT_RENDERING_VERSION
+    new = (runner_module.PROFILE_QUOTE_GUIDANCE_PROMPT_RENDERING_VERSION if profile
+           else runner_module.QUOTE_GUIDANCE_PROMPT_RENDERING_VERSION)
+    guidance = ("For exact_quote, use only a contiguous verbatim substring of the artifact or a named Context file. "
+                "If support is only in frozen task-contract or bundle-profile data, use summary instead; "
+                "do not quote judge instructions or questions as source evidence.")
+    before = runner_module._render_prompt(**common, prompt_rendering_version=old)
+    after = runner_module._render_prompt(**common, prompt_rendering_version=new)
+    assert guidance not in before and after.replace(guidance + "\n", "", 1) == before
+    payload = {"verdicts": [{"question_id": QUESTION_ID, "verdict": "YES", "confidence": 0.8,
+               "evidence": [{"kind": "exact_quote", "reference": "contract",
+                             "exact_quote": "single scene", "summary": None}], "note": "fixture"}]}
+    kwargs = dict(expected_ids=[QUESTION_ID], artifact_id="artifact", bundle_id="prose.scene",
+                  judge_id="judge", run_id="run", artifact_text="Story line.", context_texts=["Named context."])
+    with pytest.raises(HBQError, match="does not occur verbatim"):
+        _normalize_batch(payload, **kwargs)
+    payload["verdicts"][0]["evidence"][0].update(kind="summary", exact_quote=None, summary="The task is a single scene.")
+    assert len(_normalize_batch(payload, **kwargs)) == 1
+
+
+def test_opt_in_quote_guidance_is_retained_on_resume(tmp_path: Path, fake_openai_endpoint) -> None:
+    base_url, handler = fake_openai_endpoint
+    _run(tmp_path, base_url=base_url, quote_source_guidance=True)
+    config = json.loads((tmp_path / "run" / "run.json").read_text(encoding="utf-8"))["configuration"]
+    assert config["prompt_rendering_version"] == runner_module.QUOTE_GUIDANCE_PROMPT_RENDERING_VERSION
+    with gzip.open(tmp_path / "run" / "responses" / "batch-0001.prompt.txt.gz", "rt", encoding="utf-8") as f:
+        assert "For exact_quote, use only" in f.read()
+    assert handler.calls == 1
+    _run(tmp_path, base_url=base_url, resume=True)
+    assert handler.calls == 1
+    with pytest.raises(HBQError, match="quote source guidance changed"):
+        _run(tmp_path, base_url=base_url, resume=True, quote_source_guidance=False)
+    assert handler.calls == 1
+    legacy = tmp_path / "legacy"
+    legacy.mkdir()
+    _run(legacy, base_url=base_url)
+    with pytest.raises(HBQError, match="quote source guidance changed"):
+        _run(legacy, base_url=base_url, resume=True, quote_source_guidance=True)
+    assert handler.calls == 2

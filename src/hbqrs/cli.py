@@ -512,7 +512,11 @@ def _cmd_render_judge(args: argparse.Namespace) -> int:
             runner._task_contract_judge_context(task_contract) if task_contract is not None else None
         ),
         profile_judge_context=profile_context,
-        prompt_rendering_version=(runner.PROFILE_PROMPT_RENDERING_VERSION if profile_context else runner.PROMPT_RENDERING_VERSION),
+        prompt_rendering_version=(
+            (runner.PROFILE_QUOTE_GUIDANCE_PROMPT_RENDERING_VERSION if profile_context else runner.QUOTE_GUIDANCE_PROMPT_RENDERING_VERSION)
+            if getattr(args, "clarify_quote_sources", False) else
+            (runner.PROFILE_PROMPT_RENDERING_VERSION if profile_context else runner.PROMPT_RENDERING_VERSION)
+        ),
         provider=args.provider,
         model=args.model,
     )
@@ -569,6 +573,7 @@ def _cmd_judge(args: argparse.Namespace) -> int:
         attempt_lifecycle_policy=args.attempt_lifecycle_policy,
         selector_policy=args.selector_policy,
         coverage_threshold_policy=args.coverage_threshold_policy,
+        quote_source_guidance=getattr(args, "clarify_quote_sources", None),
     )
     write_data(None, summary, fmt="json")
     return 0
@@ -758,6 +763,7 @@ def build_parser() -> argparse.ArgumentParser:
     render.add_argument("--artifact-id", help="artifact ID; defaults to the artifact filename stem")
     render.add_argument("--context", action="append", default=[], help="additional UTF-8 context file; repeatable")
     render.add_argument("--strict-ai", action="store_true", help="include the AI-artifact judge prefix")
+    render.add_argument("--clarify-quote-sources", action="store_true", help="use versioned exact-quote source guidance")
     render.add_argument("--provider", choices=["openai", "codex", "grok", "nous"])
     render.add_argument("--model", help="provider model; needed for provider-specific prompt rendering")
     render_selection = render.add_mutually_exclusive_group()
@@ -944,6 +950,7 @@ def build_parser() -> argparse.ArgumentParser:
     judge.add_argument("--artifact-id")
     judge.add_argument("--judge-id")
     judge.add_argument("--strict-ai", action="store_true", help="apply the stricter AI-output judge prefix")
+    judge.add_argument("--clarify-quote-sources", action="store_const", const=True, default=None, help="use versioned exact-quote source guidance")
     judge.set_defaults(func=_cmd_judge)
 
     reconcile = subparsers.add_parser(
