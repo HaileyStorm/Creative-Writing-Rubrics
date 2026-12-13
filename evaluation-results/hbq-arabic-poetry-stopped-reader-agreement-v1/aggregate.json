@@ -1,0 +1,48 @@
+{
+  "axes": {
+    "overall": {
+      "completed_within_prompt_pairs": 20,
+      "counts": {
+        "b_tied_a_strict": 1,
+        "both_strict_opposite_direction": 1,
+        "both_strict_same_direction": 17,
+        "both_tied": 1
+      },
+      "same_direction_given_both_strict": 0.9444444444444444
+    },
+    "quality": {
+      "completed_within_prompt_pairs": 20,
+      "counts": {
+        "a_tied_b_strict": 1,
+        "b_tied_a_strict": 2,
+        "both_strict_same_direction": 14,
+        "both_tied": 3
+      },
+      "same_direction_given_both_strict": 1.0
+    }
+  },
+  "inputs": {
+    "held_sha256": "6e7231b371d64b627fc05bbd0339f24a7567f122c24d4b6d7ffee92501446bf3",
+    "plan_sha256": "093a9d99febbdf334b7c6c9e06866458dd2d195eb7006a3483cd54cb17a3f9c1",
+    "prior_analysis_sha256": "54ad8f69899620ea51621a70a2bffb873177a6c1779ad718690912b128c20d8c",
+    "rater_files_sha256": {
+      "A": "dcfb76a682fcb3d7d706c2f2416efe7f516b7cf011bc5d7551f120129c7a29a5",
+      "B": "c62e2a0271ac23fcd31489cc48e2928372e58db761a14218064e16b5b242bdae"
+    }
+  },
+  "limitations": [
+    "Source IDs do not independently authenticate separate people or their viewing conditions.",
+    "Numeric ratings are treated as within-prompt ordinal comparisons, not direct pairwise ballots.",
+    "The stopped prefix, cases and pairs are dependent and nonrandom; this is not a population estimate or universal human ceiling.",
+    "CSV rows are decoded locally; only aggregate counts are emitted. No new labels or provider calls."
+  ],
+  "policy": "arabic_poetry_stopped_prefix_reader_agreement_v1",
+  "scope": {
+    "completed_cases": 10,
+    "completed_prompt_groups": 2,
+    "incomplete_case_pairs": 30,
+    "planned_cases": 25,
+    "planned_within_prompt_pairs": 50,
+    "source_reader_labels": 2
+  }
+}
