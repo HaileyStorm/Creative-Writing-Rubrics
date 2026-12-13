@@ -1,0 +1,38 @@
+{
+  "dimensions": {
+    "coherence": {
+      "equal_prompt_binary_in_sample_oracle_credit": 0.642,
+      "equal_prompt_cwr_credit": 0.512,
+      "equal_prompt_direct_credit": 0.626,
+      "groups": 5,
+      "matched_slots": 250
+    },
+    "engagement": {
+      "equal_prompt_binary_in_sample_oracle_credit": 0.64,
+      "equal_prompt_cwr_credit": 0.488,
+      "equal_prompt_direct_credit": 0.538,
+      "groups": 5,
+      "matched_slots": 250
+    },
+    "grammar": {
+      "equal_prompt_binary_in_sample_oracle_credit": 0.65,
+      "equal_prompt_cwr_credit": 0.536,
+      "equal_prompt_direct_credit": 0.6140000000000001,
+      "groups": 5,
+      "matched_slots": 250
+    },
+    "language_use": {
+      "equal_prompt_binary_in_sample_oracle_credit": 0.666,
+      "equal_prompt_cwr_credit": 0.434,
+      "equal_prompt_direct_credit": 0.54,
+      "groups": 5,
+      "matched_slots": 250
+    }
+  },
+  "freeze_sha256": "0068e0159fad863c0ff0defb1c27b861f86f2a6a5b9edb681dbd9e08f53ac8d1",
+  "limitations": "Retrospective maximum fitted to these same exposed human ratings; not a generalization estimate, human reliability ceiling, realizable classifier, model result, or proof that the selected CWR leaf and rating measure the same construct. Passage pairs and reviewers are dependent. No individual ratings, assignments, group IDs or passage text are output.",
+  "method": "For each prompt and dimension enumerate all 32 assignments of five passages to a binary score, choosing the assignment maximizing the original half-tie credit on the exact matched reviewer/pair slots. Average group maxima equally.",
+  "policy": "sigma_binary_order_in_sample_oracle_v1",
+  "prior_aggregate_sha256": "a9e896ceddddab3ba9f372e75febfdce7b6adff1839a2ad39be1f3fdf208527f",
+  "source_sha256": "f9df75051663ed73c03ec8b6fdb99a6954da0d97cd7214df2494f45b4715e358"
+}

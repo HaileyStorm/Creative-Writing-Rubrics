@@ -22,3 +22,18 @@ No passage text, individual ratings, writer identifiers or prompt-group identifi
 The four selected CWR leaves all returned YES or NO for all 25 passages; this is completion of these leaves, not full-rubric coverage. The coherence-related causal-chain leaf returned YES on 24 passages and NO on one. Its predictions tied in 230 of the 250 matched reviewer-pair slots; the direct coherence ratings tied in 80. Those slots repeat passage pairs across reviewers and are not 250 independent comparisons. The grammar leaf returned YES on four passages and NO on 21; the other two leaves returned YES on six and seven passages respectively. A three-case, outcome-selected review found the saved exact quotes in their passages; two raised plausible syntax or typo concerns, while one concerned quotation punctuation and its classification under the grammar leaf is debatable. This review does not establish a judgment error rate.
 
 The direct arm used four distinct coherence values but only two engagement values. Across these four mapped dimensions it used no exact 1 or 5 and no values within the bottom or top 10% of its stated 1–5 scale. This describes its score range, not a lack of errors or an overall CWR floor/ceiling. Differences in scale and criterion meaning remain part of the comparison. Run `python concentration.py` next to the published `aggregate.json` to reproduce the counts in `concentration.json`; it uses only the already-published aggregate.
+
+## Retrospective binary-scale sensitivity
+
+To separate the observed judgments from what a binary ordering can represent on this panel, a post-hoc oracle assigns each prompt's five passages to either of two values in all 32 possible ways. It selects the assignment with the highest original half-tie credit on that prompt's same human reviewer/passage-pair slots, then averages the five prompt maxima. The observed CWR and direct results were independently reproduced on the same slots before enumeration.
+
+| Dimension | Observed CWR | Observed direct | Best fitted binary ordering |
+| --- | ---: | ---: | ---: |
+| Grammar | 0.536 | 0.614 | 0.650 |
+| Coherence | 0.512 | 0.626 | 0.642 |
+| Language use | 0.434 | 0.540 | 0.666 |
+| Engagement | 0.488 | 0.538 | 0.640 |
+
+These maxima fit the very human ratings being scored. They are optimistic in-sample mathematical bounds for this particular binary assignment and credit rule, not achievable model performance, a human reliability ceiling, a population estimate, or confirmation that the CWR leaf and human dimension measure the same thing. The observed near-constant causal-chain judgments therefore do not exhaust what a binary split could express on this small panel; the analysis cannot explain why those judgments occurred or establish a better classifier. No new model judgments or human labels were made.
+
+Run `python binary_oracle.py <private-study-directory>` to reproduce `binary-oracle-v1.json` from the pinned private freeze, prior analysis and source. It reads selected ratings and passage bytes in memory but outputs aggregate values only; no assignments, passage text, individual ratings or group IDs are emitted.
