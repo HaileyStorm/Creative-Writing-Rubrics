@@ -1,0 +1,17 @@
+{
+  "contract_version": 2,
+  "contract_id": "invented_standalone_story_scope_v1",
+  "artifact_id": "invented-sectioned-story",
+  "context": {
+    "artifact_kind": "prose_fiction",
+    "declared_scope": "story",
+    "completion_status": "complete",
+    "background": ["The supplied artifact is one complete standalone story. Its numbered headings divide that story; they do not identify separate installments."],
+    "constraints": ["No prior installment or external character sheet is supplied."],
+    "audience": []
+  },
+  "preferences": [],
+  "priorities": [],
+  "weighted_goals": [],
+  "binding_requirements": []
+}

@@ -92,7 +92,7 @@ for its not-yet-started passes. If a resumed workflow and an existing binary
 pass record different policies, resume stops for review instead of switching
 either policy silently.
 
-Use `--task-contract contract.json` when a brief affects scoring or eligibility. It must match `schema/hbq_task_contract.schema.json`; `weighted_goals` affect the task-domain score, while only atomic, objective, explicitly non-negotiable `binding_requirements` become gates. Context, preferences, aspirations, and inferred intent never do. The contract also works with `cwr compile`, `cwr render-judge`, and `cwr score`. `--temperature` is OpenAI-compatible only; `--reasoning` is for Codex, Grok, and Nous, with unsupported combinations failing.
+Use `--task-contract contract.json` when a brief affects scoring or eligibility. It must match the schema for its contract version (`schema/hbq_task_contract.schema.json` for v1 or `schema/hbq_task_contract.v2.schema.json` for v2); `weighted_goals` affect the task-domain score, while only atomic, objective, explicitly non-negotiable `binding_requirements` become gates. Context, preferences, aspirations, and inferred intent never do. The contract also works with `cwr compile`, `cwr render-judge`, and `cwr score`. `--temperature` is OpenAI-compatible only; `--reasoning` is for Codex, Grok, and Nous, with unsupported combinations failing.
 
 For fresh v4 and v5 `judge` runs with a task contract, a bundle whose declared
 artifact type and scope match the contract is accepted directly and recorded
@@ -102,6 +102,17 @@ An intentional mismatch can still use a reviewed-v1
 `--scope-compatibility-override` bound to the artifact, contract and bundle.
 `cwr longform` retains its separately validated route-plan proof. Existing runs
 retain their recorded compatibility evidence and cannot silently switch it.
+
+
+A bundle's allowed scopes describe where it can be used; they do not select
+the actual scope of a particular artifact. When the task supplies that scope,
+use the contract's `context.declared_scope` and background to describe it.
+For example, section headings in one standalone story need not make the
+evaluation a multi-chapter sequence. The
+[story-scope example](../examples/task-contract-story-scope/README.md) renders
+two existing questions separately. The judge still interprets applicability;
+a declaration does not force a verdict, and an absent contract does not
+establish the intended scope.
 
 Historical v1-v4 runs retain byte-exact legacy replay only. If an older direct-run study needs fresh execution under the current prompt or v5 terminal accounting, create a versioned successor with its applicable scope binding and new runtime, prompt, and manifest commitments. Do not rewrite or relabel the predecessor's scripts or evidence.
 
