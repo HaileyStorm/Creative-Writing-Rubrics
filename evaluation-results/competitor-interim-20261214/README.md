@@ -8,6 +8,7 @@ These are **matched comparisons within each row**, not a combined leaderboard. H
 | TTCW, expert means | 29/36 stories; Spearman | 0.686 | Holistic 0.181; Oregon 0.137; compact constant (undefined) | +0.505; +0.550; undefined | same |
 | TTCW, expert-mean order | 36/36 pair comparisons, two orders; direct judge credit | — | Direct 0.847 | unavailable | same |
 | TTCW, expert binary-criterion means | 28 stories; Spearman | 0.712 | Raw type/token ratio 0.781 | −0.069 | [hbq-ttcw-saved-coherence-v1/README.md](../hbq-ttcw-saved-coherence-v1/README.md) |
+| TTCW, same 28 works | 22/36 within-plot pairs; pair-weighted expert-mean credit | 0.9091 | Direct pairwise 0.9091; TTCW14 0.7045; holistic 0.5455; compact 0.5000; Oregon 0.5682 | 0; +0.2045; +0.3636; +0.4091; +0.3409 | [matched aggregate](ttcw_matched_direct.json) |
 | TTCW, same 28 stories | 22 within-plot pairs, 10 plots; equal-plot credit | 0.933 | Raw type/token ratio 0.867 | +0.067 | same |
 | TTCW, same 28 stories | Spearman | 0.712 | Saved adjacent-segment embedding similarity −0.693 | +1.405 | same |
 | TTCW, same 28 expert-mean stories | Spearman | 0.712 | Saved semantic distance 0.400 | +0.312 | [semantic distance](../hbq-ttcw-saved-distance-v1/README.md) |
@@ -38,6 +39,8 @@ These are **matched comparisons within each row**, not a combined leaderboard. H
 | Deep-speare, same eligible excerpts, readability | 37 strict pairs | Image domain 0.8919 | Direct 0.7568 | +0.1351 | same |
 | Sigma, reader grammar | 12 excerpts, six selected strict pairs | Mechanics 0.7500 | Direct 0.6667; word count 0.3333 | +0.0833; +0.4167 | [mechanics study](../hbq-sigma-mechanics-grammar-v1/README.md) |
 | Sigma, source-labeled reviewers, coherence | 25 passages; 250 matched reviewer-pair slots | 0.512 | Direct 0.626 | −0.114 | [hbq-sigma-human-passages-v1/README.md](../hbq-sigma-human-passages-v1/README.md) |
+
+For the TTCW matched pair row, both direct presentation orders were available for each of 22 pairs; two order reversals are treated as ties by the historical averaging rule. CWR and direct have equal aggregate credit but differ on individual pairs. The reference order comes from expert criterion means, not direct human preference votes; 28 of 36 works were available, and shared plots and assessors make pairs dependent. [Aggregate reproducer](ttcw_matched_direct.py) uses the separately retained private aggregate, rather than re-reading individual references.
 
 ## Prospective IDEST comprehensibility screen
 

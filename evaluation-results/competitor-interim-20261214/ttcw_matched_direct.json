@@ -1,0 +1,43 @@
+{
+  "comparable_pairs": 22,
+  "credit": {
+    "compact": {
+      "decimal": 0.5,
+      "exact": "1/2"
+    },
+    "direct": {
+      "decimal": 0.9090909090909091,
+      "exact": "10/11"
+    },
+    "hbq": {
+      "decimal": 0.9090909090909091,
+      "exact": "10/11"
+    },
+    "holistic": {
+      "decimal": 0.5454545454545454,
+      "exact": "6/11"
+    },
+    "oregon": {
+      "decimal": 0.5681818181818182,
+      "exact": "25/44"
+    },
+    "ttcw14": {
+      "decimal": 0.7045454545454546,
+      "exact": "31/44"
+    }
+  },
+  "direct_orders": 44,
+  "direct_vs_cwr_better_tied_worse": {
+    "better": 1,
+    "tied": 19,
+    "worse": 2
+  },
+  "limits": "Retrospective availability-selected development data; expert binary-criterion means, not direct human preferences. Shared plots and assessors, missing cases, and two order reversals limit inference. Equal aggregate credit does not imply identical errors. No independent confirmation or promotion.",
+  "order_reversals": 2,
+  "pair_bearing_plots": 10,
+  "planned_works": 36,
+  "policy": "ttcw_matched_direct_public_summary_v1",
+  "represented_plots": 12,
+  "selected_works": 28,
+  "source_sha256": "5b388c3b7dec80958e0310684226ecc4507b6e2e8cdde781bf1a4c2c2a96723d"
+}
