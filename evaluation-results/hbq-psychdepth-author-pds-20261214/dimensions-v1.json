@@ -1,0 +1,194 @@
+{
+  "bootstrap_draws": 20000,
+  "bootstrap_method": "resample premises and readers with replacement, sharing draws across methods and dimensions",
+  "dimensions": {
+    "authenticity": {
+      "credit": {
+        "adapted_pds": 0.5236666666666666,
+        "cwr": 0.531,
+        "gpt35": 0.5453333333333333,
+        "gpt4": 0.5586666666666666
+      },
+      "credit_exact": {
+        "adapted_pds": "1571/3000",
+        "cwr": "531/1000",
+        "gpt35": "409/750",
+        "gpt4": "419/750"
+      },
+      "model_ties_among_110_pairs": {
+        "adapted_pds": 92,
+        "cwr": 0,
+        "gpt35": 30,
+        "gpt4": 19
+      },
+      "paired_bootstrap_intervals": {
+        "adapted_pds_minus_cwr": [
+          -0.12133333333333333,
+          0.08199999999999999
+        ],
+        "gpt35_minus_cwr": [
+          -0.08333333333333334,
+          0.10933333333333334
+        ],
+        "gpt4_minus_cwr": [
+          -0.10066666666666667,
+          0.14633333333333332
+        ]
+      },
+      "reader_ties_among_550_slots": 139
+    },
+    "emotion_provoking": {
+      "credit": {
+        "adapted_pds": 0.5236666666666666,
+        "cwr": 0.5113333333333333,
+        "gpt35": 0.6133333333333333,
+        "gpt4": 0.605
+      },
+      "credit_exact": {
+        "adapted_pds": "1571/3000",
+        "cwr": "767/1500",
+        "gpt35": "46/75",
+        "gpt4": "121/200"
+      },
+      "model_ties_among_110_pairs": {
+        "adapted_pds": 82,
+        "cwr": 0,
+        "gpt35": 23,
+        "gpt4": 15
+      },
+      "paired_bootstrap_intervals": {
+        "adapted_pds_minus_cwr": [
+          -0.111,
+          0.11633333333333333
+        ],
+        "gpt35_minus_cwr": [
+          0.012666666666666668,
+          0.20133333333333334
+        ],
+        "gpt4_minus_cwr": [
+          -0.012999999999999998,
+          0.205
+        ]
+      },
+      "reader_ties_among_550_slots": 123
+    },
+    "empathy": {
+      "credit": {
+        "adapted_pds": 0.5696666666666667,
+        "cwr": 0.5303333333333333,
+        "gpt35": 0.5733333333333334,
+        "gpt4": 0.537
+      },
+      "credit_exact": {
+        "adapted_pds": "1709/3000",
+        "cwr": "1591/3000",
+        "gpt35": "43/75",
+        "gpt4": "537/1000"
+      },
+      "model_ties_among_110_pairs": {
+        "adapted_pds": 80,
+        "cwr": 0,
+        "gpt35": 27,
+        "gpt4": 17
+      },
+      "paired_bootstrap_intervals": {
+        "adapted_pds_minus_cwr": [
+          -0.057666666666666665,
+          0.12633333333333333
+        ],
+        "gpt35_minus_cwr": [
+          -0.08533333333333333,
+          0.15133333333333332
+        ],
+        "gpt4_minus_cwr": [
+          -0.13866666666666666,
+          0.14066666666666666
+        ]
+      },
+      "reader_ties_among_550_slots": 128
+    },
+    "engagement": {
+      "credit": {
+        "adapted_pds": 0.5066666666666667,
+        "cwr": 0.5286666666666666,
+        "gpt35": 0.5773333333333334,
+        "gpt4": 0.6166666666666667
+      },
+      "credit_exact": {
+        "adapted_pds": "38/75",
+        "cwr": "793/1500",
+        "gpt35": "433/750",
+        "gpt4": "37/60"
+      },
+      "model_ties_among_110_pairs": {
+        "adapted_pds": 105,
+        "cwr": 0,
+        "gpt35": 23,
+        "gpt4": 19
+      },
+      "paired_bootstrap_intervals": {
+        "adapted_pds_minus_cwr": [
+          -0.11,
+          0.04733333333333333
+        ],
+        "gpt35_minus_cwr": [
+          -0.05733333333333333,
+          0.16466666666666666
+        ],
+        "gpt4_minus_cwr": [
+          -0.03199999999999999,
+          0.20199999999999999
+        ]
+      },
+      "reader_ties_among_550_slots": 101
+    },
+    "narrative_complexity": {
+      "credit": {
+        "adapted_pds": 0.5776666666666667,
+        "cwr": 0.5133333333333333,
+        "gpt35": 0.6176666666666667,
+        "gpt4": 0.6286666666666667
+      },
+      "credit_exact": {
+        "adapted_pds": "1733/3000",
+        "cwr": "77/150",
+        "gpt35": "1853/3000",
+        "gpt4": "943/1500"
+      },
+      "model_ties_among_110_pairs": {
+        "adapted_pds": 55,
+        "cwr": 0,
+        "gpt35": 12,
+        "gpt4": 5
+      },
+      "paired_bootstrap_intervals": {
+        "adapted_pds_minus_cwr": [
+          -0.042666666666666665,
+          0.17833333333333334
+        ],
+        "gpt35_minus_cwr": [
+          -0.025,
+          0.256
+        ],
+        "gpt4_minus_cwr": [
+          -0.019666666666666666,
+          0.26466666666666666
+        ]
+      },
+      "reader_ties_among_550_slots": 121
+    }
+  },
+  "limitations": [
+    "Post-hoc multiple comparisons on the previously exposed nonrandom development panel.",
+    "CWR overall score and individual PDS dimensions address different constructs.",
+    "Historical GPT evaluators differ in model, prompt, three-persona budget and potentially text presentation from Sol.",
+    "Conditional bootstrap assumes exchangeability, and does not address missing cases, source encoding, or population uncertainty."
+  ],
+  "policy": "psychdepth_author_pds_dimension_diagnostic_v1",
+  "premises": 10,
+  "reader_pair_slots_per_dimension": 550,
+  "readers": 5,
+  "seed": 20261214,
+  "stories": 51,
+  "within_premise_pairs": 110
+}

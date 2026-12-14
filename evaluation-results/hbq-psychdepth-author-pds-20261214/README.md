@@ -55,6 +55,48 @@ individual outputs and any inference about backend identity are separate from
 this aggregate. No stories, individual scores, reader ratings or prompts are
 published here.
 
+## Per-dimension diagnostic
+
+As a post-hoc diagnostic, each method was compared with each reader's rating
+on the corresponding PDS dimension, on the same 110 pairs and 550 reader-pair
+slots. Entries show equal-premise credit, with the number of model-tied pairs in
+parentheses. CWR is its **overall** score repeated against each reference; the
+PDS methods use the corresponding component. The constructs therefore differ.
+
+| Reader dimension | CWR | Sol PDS adaptation | Author GPT-4 | Author GPT-3.5 | Reader-tied slots |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Authenticity | 0.5310 (0) | 0.5237 (92) | 0.5587 (19) | 0.5453 (30) | 139 |
+| Empathy | 0.5303 (0) | 0.5697 (80) | 0.5370 (17) | 0.5733 (27) | 128 |
+| Engagement | 0.5287 (0) | 0.5067 (105) | 0.6167 (19) | 0.5773 (23) | 101 |
+| Emotion provoked | 0.5113 (0) | 0.5237 (82) | 0.6050 (15) | 0.6133 (23) | 123 |
+| Narrative complexity | 0.5133 (0) | 0.5777 (55) | 0.6287 (5) | 0.6177 (12) | 121 |
+
+The single-response Sol adaptation assigned 50 of 51 stories engagement 2/5
+and one story 1/5, accounting for its 105 tied pairs. CWR produced no ties on
+these pairs but still had modest reader agreement; resolution alone is not
+accuracy. Historical author GPT-4's three-persona **mean** tied 19 engagement
+pairs, while its individual personas tied 41–57 each. The mean scored 0.6167,
+compared with 0.5707–0.5860 for the individual personas. Across all five
+dimensions and both historical models, their three-persona mean tied fewer
+pairs than each contributing persona. This is a descriptive calculation on the
+same saved outputs, not a new controlled evaluation of averaging or evidence
+that more calls will improve another task.
+
+The dimension comparisons were chosen after seeing the panel. The
+[aggregate](dimensions-v1.json) supplies conditional paired premise-and-reader
+bootstrap intervals for each contrast; they are unadjusted for multiple
+comparisons, assume exchangeability of the observed units, and do not cover
+missing cases, source encoding or the choice of analysis. They should not be
+read as independent confirmations. The [persona aggregate](persona-resolution-v1.json)
+contains the matching single-persona ranges. The broad CWR score, specific PDS
+components, model settings, prompts and number of calls differ, so these
+results cannot identify a causal rubric or model effect.
+
+With the same private inputs, `python -B dimensions.py --visual-root
+<retained-visualization-root> --author-source-root <author-csv-directory>`
+reproduces the dimension aggregate. After placing the pinned `dimensions-v1.json`
+in that author-source directory, the same arguments to `persona_resolution.py`
+reproduce the persona aggregate. Both emit aggregates only.
 ## Reproduction
 
 [aggregate.json](aggregate.json) contains only aggregate counts, summaries and
