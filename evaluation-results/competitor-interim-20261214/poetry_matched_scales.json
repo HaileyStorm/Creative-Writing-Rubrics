@@ -1,0 +1,33 @@
+{
+  "completed": 11,
+  "cwr_scale": [
+    0,
+    100
+  ],
+  "direct_scale": [
+    1,
+    7
+  ],
+  "limits": "Selected previously examined development data; different constructs and one held case. Counts do not establish alignment, calibration or independent confirmation. No reference ratings read.",
+  "methods": {
+    "cwr": {
+      "exact_ceiling": 1,
+      "exact_floor": 0,
+      "near_ceiling": 10,
+      "near_floor": 0,
+      "ties": 36
+    },
+    "direct": {
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "ties": 31
+    }
+  },
+  "near_endpoint_definition": "outer ten percent of native scale, inclusive",
+  "pairs": 55,
+  "planned": 12,
+  "policy": "poetry_matched_scale_usage_v1",
+  "prediction_inventory_sha256": "a0c5a7b2084a74d3672468abe48ace249bf8452facd26498c36204bc128f2c61"
+}
