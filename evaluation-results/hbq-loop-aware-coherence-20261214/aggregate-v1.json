@@ -1,0 +1,77 @@
+{
+  "analysis_sha256": "b02b12210f4750a3b732dc3865fc72cd7212baedf6006519bc15936091f4c568",
+  "bootstrap": "2000 paired context resamples, seed 20261214; descriptive only",
+  "join_sha256": "a8551009eb0d1f4ae06d91874139784e9497bfd35ba030c70320e3ae6e688351",
+  "limitation": "Repetition-enriched, previously opened development data; four contexts per population; released scalar aggregation unspecified.",
+  "plan_sha256": "c0e9f6bf38da55d61b30a9ec94a36f1c7ad61afc34f88c4a18eb3ffc0cc10cb0",
+  "policy": "loop_judge_development_aggregate_v1",
+  "populations": {
+    "crowdsource": {
+      "common_cases": 16,
+      "counts": {
+        "baseline_correct": 16,
+        "baseline_ties": 1,
+        "baseline_wrong": 5,
+        "new_correct": 17,
+        "new_wrong": 5,
+        "reference_ties": 2,
+        "strict_pairs": 22
+      },
+      "equal_context_credit": {
+        "baseline": 0.75,
+        "new": 0.7833333333333333
+      },
+      "evaluable_contexts": 4,
+      "new_minus_baseline": {
+        "difference": 0.03333333333333333,
+        "paired_context_bootstrap_95_percent": [
+          -0.125,
+          0.225
+        ]
+      },
+      "planned_cases": 16,
+      "planned_contexts": 4,
+      "planned_pairs": 24,
+      "recurrence_categories_all_completed": {
+        "functional": 4,
+        "none": 9,
+        "unproductive_loop": 3
+      }
+    },
+    "inhouse": {
+      "common_cases": 16,
+      "counts": {
+        "baseline_correct": 14,
+        "baseline_ties": 2,
+        "baseline_wrong": 8,
+        "new_correct": 16,
+        "new_ties": 4,
+        "new_wrong": 4,
+        "strict_pairs": 24
+      },
+      "equal_context_credit": {
+        "baseline": 0.625,
+        "new": 0.75
+      },
+      "evaluable_contexts": 4,
+      "new_minus_baseline": {
+        "difference": 0.125,
+        "paired_context_bootstrap_95_percent": [
+          -0.041666666666666664,
+          0.3125
+        ]
+      },
+      "planned_cases": 16,
+      "planned_contexts": 4,
+      "planned_pairs": 24,
+      "recurrence_categories_all_completed": {
+        "functional": 3,
+        "none": 8,
+        "unclear": 1,
+        "unproductive_loop": 4
+      }
+    }
+  },
+  "prediction_sha256": "e40731c8e07b03c03aa7379a8331f55fec0ef50dd63c903e571536abe202aee5",
+  "terminal_sha256": "1a87206019cd273f14a400d8ea1a1b7d4657a93df5cdb24a300ba37b18720c4c"
+}

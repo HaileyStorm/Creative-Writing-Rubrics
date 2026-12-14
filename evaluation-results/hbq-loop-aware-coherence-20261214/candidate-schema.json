@@ -1,0 +1,31 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "coherence": {
+      "maximum": 5,
+      "minimum": 1,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "recurrence": {
+      "enum": [
+        "none",
+        "functional",
+        "unproductive_loop",
+        "unclear"
+      ],
+      "type": "string"
+    }
+  },
+  "required": [
+    "coherence",
+    "recurrence",
+    "reason"
+  ],
+  "type": "object"
+}
