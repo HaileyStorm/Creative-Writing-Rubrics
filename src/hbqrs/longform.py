@@ -154,9 +154,9 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
     if not isinstance(artifact_id, str) or not artifact_id:
         raise HBQError("artifact_id must be a non-empty string")
 
-    if type(segmentation_version) is not int or segmentation_version not in {2, 3, 4, 5, 6, 7, 8}:
+    if type(segmentation_version) is not int or segmentation_version not in {2, 3, 4, 5, 6, 7, 8, 9}:
         raise HBQError("Unsupported long-form segmentation version")
-    heading_pattern = {2: _CHAPTER_HEADING, 3: _CHAPTER_HEADING_V3, 4: _CHAPTER_HEADING_V4, 5: _CHAPTER_HEADING_V4, 6: _CHAPTER_HEADING_V4, 7: _CHAPTER_HEADING_V4, 8: _CHAPTER_HEADING_V4}[segmentation_version]
+    heading_pattern = {2: _CHAPTER_HEADING, 3: _CHAPTER_HEADING_V3, 4: _CHAPTER_HEADING_V4, 5: _CHAPTER_HEADING_V4, 6: _CHAPTER_HEADING_V4, 7: _CHAPTER_HEADING_V4, 8: _CHAPTER_HEADING_V4, 9: _CHAPTER_HEADING_V4}[segmentation_version]
 
     lines = text.splitlines(keepends=True)
     starts: list[int] = []
@@ -171,11 +171,11 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
             heading_ends[offset] = offset + len(line)
         offset += len(line)
 
-    if segmentation_version in {4, 5, 6, 7, 8} and len(starts) >= 3:
+    if segmentation_version in {4, 5, 6, 7, 8, 9} and len(starts) >= 3:
         # A compact list of headings followed by the same numbered headings
         # later is likely a table of contents. Preserve its text as front matter.
         def has_contents_prefix(pos: int) -> bool:
-            if segmentation_version not in {5, 6, 7, 8}:
+            if segmentation_version not in {5, 6, 7, 8, 9}:
                 return False
             prefix = text[max(0, pos - 2000):pos].splitlines()
             for index in range(len(prefix) - 1, -1, -1):
@@ -245,9 +245,9 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
             return ignored
 
         ignored = contents_entries(False)
-        if segmentation_version in {5, 6, 7, 8}:
+        if segmentation_version in {5, 6, 7, 8, 9}:
             ignored |= contents_entries(True)
-        if segmentation_version in {6, 7, 8}:
+        if segmentation_version in {6, 7, 8, 9}:
             # Some contents lines put an unpunctuated title after the number.
             # A hyphen in a number can make just those entries look like a
             # regular heading. Match a whole explicit list against later,
@@ -292,7 +292,7 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
         headings = {pos: heading for pos, heading in headings.items() if pos not in ignored}
 
     roman_chapters = False
-    if segmentation_version == 8 and not any(
+    if segmentation_version in {8, 9} and not any(
         (_numbered_heading_identity(headings[pos]) or (None,))[0] == "chapter"
         for pos in starts
     ):
@@ -318,7 +318,7 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
                 headings[pos] = number
             starts.sort()
 
-    if segmentation_version in {7, 8} and (roman_chapters or any(
+    if segmentation_version in {7, 8, 9} and (roman_chapters or any(
         (_numbered_heading_identity(headings[pos]) or (None,))[0] == "chapter"
         for pos in starts
     )):
@@ -327,6 +327,49 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
         starts = [pos for pos in starts if
                   (_numbered_heading_identity(headings[pos]) or (None,))[0] not in {"book", "part"}]
         headings = {pos: headings[pos] for pos in starts}
+
+    if segmentation_version == 9:
+        # Opt-in: attach a parent heading and its brief formatted epigraph to
+        # the first chapter of that part, rather than the preceding chapter.
+        # This deliberately recognizes a narrow print convention, not document
+        # hierarchy or all possible epigraphs. Ambiguous matches stay unchanged.
+        parent = re.compile(
+            r"(?:part|book|phase)[ \t]+(?:[0-9]+|[ivxlcdm]+|"
+            r"one|two|three|four|five|six|seven|eight|nine|ten|"
+            r"first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth)\.?",
+            re.IGNORECASE,
+        )
+        candidates: dict[int, list[tuple[int, bool]]] = {}
+        cursor = 0
+        for index, line in enumerate(lines):
+            visible = line.rstrip("\r\n")
+            if (parent.fullmatch(visible) and (index == 0 or not lines[index - 1].strip())):
+                chapter = next((start for start in starts if start > cursor), None)
+                if chapter is not None and chapter - (cursor + len(line)) <= 1200:
+                    identity = _numbered_heading_identity(headings[chapter])
+                    first_chapter = (identity in {("chapter", "1"), ("chapter", "i"),
+                                                   ("chapter", "one"), ("chapter", "first")}
+                                     or (roman_chapters and headings[chapter] == "I"))
+                    gap = text[cursor + len(line):chapter].splitlines()
+                    between = [part.strip() for part in gap if part.strip()]
+                    separated = bool(gap) and not gap[0].strip() and not gap[-1].strip()
+                    quote = (bool(between) and
+                             ((between[0].startswith('_"') and between[0].endswith('"_')) or
+                              (between[0].startswith('_“') and between[0].endswith('”_'))) and
+                             bool(between[0][2:-2].strip()))
+                    epigraph = (separated and (not between or
+                                (len(between) in {1, 2} and quote and
+                                 (len(between) == 1 or
+                                  (between[1].startswith("--") and bool(between[1][2:].strip()))))))
+                    if first_chapter:
+                        candidates.setdefault(chapter, []).append((cursor, epigraph))
+            cursor += len(line)
+        for chapter, parents in candidates.items():
+            if len(parents) == 1 and parents[0][1]:
+                pos = parents[0][0]
+                starts[starts.index(chapter)] = pos
+                headings[pos] = headings.pop(chapter)
+        starts.sort()
 
     kinds: dict[int, str] = {}
     if starts:
@@ -1766,8 +1809,16 @@ def render_local_scores_svg(report: Mapping[str, Any], *, title: str = "Local sc
     _validate_schema(
         report, _schema("hbq_long_form_workflow_report.schema.json"), "Long-form workflow report"
     )
+    results = report["local_results"]
+    labels = [result["label"] for result in results]
+    if len(set(labels)) != len(labels):
+        # Repeated printed chapter names are valid (for example numbering
+        # restarts in a later part). Disambiguate only this single-work chart;
+        # keep report labels and multi-series alignment semantics unchanged.
+        results = [{**result, "label": f"Local {i}: {result['label']}"}
+                   for i, result in enumerate(results, 1)]
     return render_chapter_comparison_svg(
-        [{"name": report["artifact"]["artifact_id"], "results": report["local_results"]}], title=title
+        [{"name": report["artifact"]["artifact_id"], "results": results}], title=title
     )
 
 

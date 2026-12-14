@@ -1300,8 +1300,8 @@ def run_longform_judge(
     for selector_bundle in available_bundles:
         admit_bundle_selectors(modules, selector_bundle, selector_policy)
     artifact_id = artifact_id or source_path.stem
-    if segmentation_version is not None and (type(segmentation_version) is not int or segmentation_version not in {6, 7, 8}):
-        raise HBQError("Explicit segmentation version must be 6, 7, or 8")
+    if segmentation_version is not None and (type(segmentation_version) is not int or segmentation_version not in {6, 7, 8, 9}):
+        raise HBQError("Explicit segmentation version must be 6, 7, 8, or 9")
     if selector_prior_configuration is not None:
         recorded_segmentation = selector_prior_configuration.get("segmentation_version", 2)
         if segmentation_version is not None and segmentation_version != recorded_segmentation:
