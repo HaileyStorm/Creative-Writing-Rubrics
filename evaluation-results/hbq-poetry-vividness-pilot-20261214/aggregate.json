@@ -1,0 +1,71 @@
+{
+  "common_new_arm_pairs": 55,
+  "common_new_arm_scored_poems": 11,
+  "methods": {
+    "direct": {
+      "correct": 29,
+      "missing_pairs": 0,
+      "reversed": 10,
+      "ties": 16
+    },
+    "direct_appeal": {
+      "correct": 10,
+      "missing_pairs": 0,
+      "reversed": 14,
+      "ties": 31
+    },
+    "image_confidence": {
+      "correct": 28,
+      "missing_pairs": 0,
+      "reversed": 27,
+      "ties": 0
+    },
+    "image_domain": {
+      "correct": 0,
+      "missing_pairs": 0,
+      "reversed": 0,
+      "ties": 55
+    },
+    "ordinal": {
+      "correct": 24,
+      "missing_pairs": 0,
+      "reversed": 9,
+      "ties": 22
+    },
+    "whole_cwr": {
+      "correct": 7,
+      "missing_pairs": 0,
+      "reversed": 12,
+      "ties": 36
+    }
+  },
+  "missing_reference_pairs": 0,
+  "new_arm_ratings": {
+    "direct": {
+      "level_counts": {
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 4,
+        "5": 1,
+        "6": 5,
+        "7": 0
+      },
+      "scored_poems": 11
+    },
+    "ordinal": {
+      "level_counts": {
+        "0": 1,
+        "1": 1,
+        "2": 7,
+        "3": 2
+      },
+      "scored_poems": 11
+    }
+  },
+  "planned_pairs": 55,
+  "planned_poems": 11,
+  "source_aggregate_sha256": "9bb058ad35b679c805801cc3d35d808a34df183f4dee1f66ae5e978aa4b29b95",
+  "strict_reference_pairs": 55,
+  "tied_reference_pairs": 0
+}
