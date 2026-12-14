@@ -278,6 +278,18 @@ For a historical report affected by the ladder limitation above, a separated
 bound or threshold result is not a guaranteed conclusion about every possible
 resolution of the unassessed verdicts.
 
+For a separate hypothetical binary-resolution range, run
+`python -m hbqrs.binary_resolution_envelope <bundle-id> <verdicts-file>`,
+optionally adding `--task-contract <file>`. This opt-in diagnostic uses the
+existing scorer on all-NO and all-YES completions of `CANNOT_ASSESS` and
+missing selected verdicts, keeping existing `NOT_APPLICABLE` states fixed.
+For nonnegative scoring weights these endpoints bound the reported scalar
+over all such binary completions, including historical ladder normalization.
+They do not cover changing applicability, qualify evidence, establish hard-gate
+validity, provide a statistical confidence interval, or predict human judgment.
+The completions are hypothetical, not new evaluator verdicts; original scores
+and no-resend records are unchanged. This is not candidate promotion.
+
 To inspect saved HBQ-RS reports for one recognizable ladder-risk pattern, run
 `python -m hbqrs.decision_readiness_advisory score.json --threshold 50`, optionally
 adding `--compare other-score.json`. This recomputes the existing readiness
