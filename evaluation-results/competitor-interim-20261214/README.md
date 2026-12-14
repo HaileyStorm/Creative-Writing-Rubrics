@@ -64,7 +64,7 @@ A follow-up fixed-confidence control assigns 0.9 to every assessed YES and 0.1 t
 
 The later [IDEST within-source holdout](../hbq-idest-comprehensibility-holdout-20261214/README.md) met its fixed practical screen, but is not external confirmation: the projection, canonical and direct methods tie on 36, 307 and 212 of 368 strict pairs; each of projection and canonical has 64/70 scores within the top 10%. Spanish projection credit is 0.4769 versus 0.8846 for inverse length. The held cases remain excluded; confidence is not shown calibrated and the original 49-case process join remains unavailable.
 
-The [poetry vividness pilot](../hbq-poetry-vividness-pilot-20261214/README.md) is a previously examined 11-poem development panel; its anchored and direct methods use different scales and evidence requirements. The anchored method missed its +0.05 screen, and historical whole-CWR and aesthetic-appeal results target broader constructs.
+The [poetry vividness pilot](../hbq-poetry-vividness-pilot-20261214/README.md) is a previously examined 11-poem development panel; its anchored and direct methods use different scales and evidence requirements. The anchored method missed its +0.05 screen. Removing each poem in turn gave anchored-minus-direct differences from −0.0778 to 0; a post-hoc poem bootstrap gave a descriptive interval of −0.1961 to +0.1200, conditional on the observed reader means. Historical whole-CWR and aesthetic-appeal results target broader constructs.
 
 ## Ties, floor/ceiling and missingness
 

@@ -38,6 +38,8 @@ comparable. The historical CWR image criteria measure broader imagery
 properties, while aesthetic appeal and whole CWR address broader judgments.
 The confidence projection does not establish calibrated confidence.
 
+A post-hoc poem-level sensitivity analysis omitted each poem in turn. The anchored-minus-direct credit difference ranged from **−0.0778 to 0**, with ten negative results and one tie; none met the +0.05 screen. A descriptive 10,000-draw poem bootstrap gave a 95% percentile range of **−0.1961 to +0.1200**. It resamples poems and conditions on the observed reader means; it does not capture reader or population uncertainty, and the small exposed panel limits interpretation. [Aggregate](sensitivity-v1.json); reproduce with `python -B sensitivity_v1.py <private-study-root>` using the retained prediction freeze, original analysis and reader projection.
+
 This is a small development panel with prior exposure to both poems and reader
 ratings. The pairs reuse poems and the ratings may share readers. The model and
 human procedures differ, so the result does not establish a population advantage

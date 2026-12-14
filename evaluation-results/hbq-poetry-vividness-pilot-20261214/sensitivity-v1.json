@@ -1,0 +1,32 @@
+{
+  "full_pairs": 55,
+  "leave_one_poem_out": {
+    "at_least_005": 0,
+    "max_exact": "0",
+    "min_exact": "-7/90",
+    "negative": 10,
+    "pairs_per_run": 45,
+    "positive": 0,
+    "runs": 11,
+    "zero": 1
+  },
+  "limitations": [
+    "Post-hoc, previously exposed 11-poem development sample, not independent confirmation.",
+    "Bootstrap resamples poems, conditions on the observed shared reader means, and does not estimate reader or population uncertainty.",
+    "Ordinal and direct conditions differ in prompt, evidence requirements and scale resolution."
+  ],
+  "ordinal_minus_direct_exact": "-2/55",
+  "poem_bootstrap": {
+    "interval_method": "sorted zero-based indices 249 and 9749 when 10000 valid draws",
+    "lower": -0.19607843137254902,
+    "requested_draws": 10000,
+    "seed": 20261214,
+    "upper": 0.12,
+    "valid_draws": 10000
+  },
+  "poems": 11,
+  "policy": "poetry_vividness_poem_level_sensitivity_v1",
+  "source_aggregate_sha256": "9bb058ad35b679c805801cc3d35d808a34df183f4dee1f66ae5e978aa4b29b95",
+  "source_freeze_sha256": "646e829745bd43029c4baa0c2002ae29caf43da53363a3a7b164300e8b551fd8",
+  "source_reference_sha256": "d29421b2d77f3046522ddd0925de27ffcc5d3675c13bff0fe3358b82e2a2678f"
+}
