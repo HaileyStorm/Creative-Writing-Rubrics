@@ -1,0 +1,115 @@
+{
+  "input_sha256": "852bce7352fab0f6d341c9d9249bf0bd4bf844f4522cbf3f6669188f584b03ae",
+  "leaf_count": 178,
+  "verdict_files_checked": 10,
+  "within_arm": {
+    "hbq_batched_24": {
+      "all_five_same_state": {
+        "YES": 134,
+        "NO": 6,
+        "CANNOT_ASSESS": 4,
+        "NOT_APPLICABLE": 6
+      },
+      "matrix": {
+        "YES": {
+          "YES": 1376,
+          "NO": 38,
+          "CANNOT_ASSESS": 30,
+          "NOT_APPLICABLE": 0
+        },
+        "NO": {
+          "YES": 20,
+          "NO": 111,
+          "CANNOT_ASSESS": 2,
+          "NOT_APPLICABLE": 0
+        },
+        "CANNOT_ASSESS": {
+          "YES": 10,
+          "NO": 2,
+          "CANNOT_ASSESS": 88,
+          "NOT_APPLICABLE": 16
+        },
+        "NOT_APPLICABLE": {
+          "YES": 6,
+          "NO": 0,
+          "CANNOT_ASSESS": 16,
+          "NOT_APPLICABLE": 65
+        }
+      },
+      "pair_observations": 1780,
+      "same_state": 1640,
+      "both_definite": 1545,
+      "both_definite_same": 1487
+    },
+    "hbq_single_batch": {
+      "all_five_same_state": {
+        "YES": 133,
+        "NO": 12,
+        "CANNOT_ASSESS": 11,
+        "NOT_APPLICABLE": 4
+      },
+      "matrix": {
+        "YES": {
+          "YES": 1360,
+          "NO": 23,
+          "CANNOT_ASSESS": 36,
+          "NOT_APPLICABLE": 0
+        },
+        "NO": {
+          "YES": 9,
+          "NO": 145,
+          "CANNOT_ASSESS": 6,
+          "NOT_APPLICABLE": 0
+        },
+        "CANNOT_ASSESS": {
+          "YES": 0,
+          "NO": 0,
+          "CANNOT_ASSESS": 137,
+          "NOT_APPLICABLE": 6
+        },
+        "NOT_APPLICABLE": {
+          "YES": 0,
+          "NO": 0,
+          "CANNOT_ASSESS": 6,
+          "NOT_APPLICABLE": 52
+        }
+      },
+      "pair_observations": 1780,
+      "same_state": 1694,
+      "both_definite": 1537,
+      "both_definite_same": 1505
+    }
+  },
+  "between_arms_all_cross_repeat_pairs": {
+    "matrix": {
+      "YES": {
+        "YES": 3406,
+        "NO": 89,
+        "CANNOT_ASSESS": 60,
+        "NOT_APPLICABLE": 15
+      },
+      "NO": {
+        "YES": 39,
+        "NO": 313,
+        "CANNOT_ASSESS": 3,
+        "NOT_APPLICABLE": 0
+      },
+      "CANNOT_ASSESS": {
+        "YES": 40,
+        "NO": 8,
+        "CANNOT_ASSESS": 264,
+        "NOT_APPLICABLE": 3
+      },
+      "NOT_APPLICABLE": {
+        "YES": 0,
+        "NO": 0,
+        "CANNOT_ASSESS": 83,
+        "NOT_APPLICABLE": 127
+      }
+    },
+    "pair_observations": 4450,
+    "same_state": 4110,
+    "both_definite": 3847,
+    "both_definite_same": 3719
+  }
+}
