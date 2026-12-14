@@ -1,0 +1,106 @@
+{
+  "limitation": "Post-hoc hypothesis chosen after inspecting examples; context bootstrap is descriptive, and repetition may be intentional. Not independent confirmation or a rubric change.",
+  "method": "Casefold, extract Unicode word tokens with optional internal apostrophe; repeated-window fraction is (four-token windows minus distinct four-token windows) / all four-token windows. Rank lower repetition higher.",
+  "policy": "nextchapter_posthoc_repeated_4gram_control_v1",
+  "populations": {
+    "crowdsource": {
+      "both_wrong_corrected_distinct_contexts": 5,
+      "both_wrong_corrected_distinct_lower_reference_stories": 5,
+      "common_cases": 47,
+      "contexts": 12,
+      "equal_context_credit": {
+        "canonical": 0.7611111111111111,
+        "confidence_projection": 0.7833333333333333,
+        "direct": 0.7888888888888889,
+        "lower_repetition": 0.6375
+      },
+      "lower_repetition_minus": {
+        "canonical": {
+          "difference": -0.12361111111111112,
+          "paired_context_bootstrap_95_percent": [
+            -0.2777777777777778,
+            0.0375
+          ]
+        },
+        "direct": {
+          "difference": -0.15138888888888888,
+          "paired_context_bootstrap_95_percent": [
+            -0.31527777777777777,
+            0.025
+          ]
+        }
+      },
+      "pair_counts": {
+        "both_judges_wrong": 10,
+        "canonical_correct": 45,
+        "canonical_ties": 3,
+        "canonical_wrong": 13,
+        "confidence_projection_correct": 48,
+        "confidence_projection_wrong": 13,
+        "direct_correct": 46,
+        "direct_ties": 5,
+        "direct_wrong": 10,
+        "lower_repetition_correct": 26,
+        "lower_repetition_ties": 25,
+        "lower_repetition_wrong": 10,
+        "reference_ties": 8,
+        "repetition_on_both_wrong_correct": 9,
+        "repetition_on_both_wrong_wrong": 1,
+        "strict_pairs": 61
+      }
+    },
+    "inhouse": {
+      "both_wrong_corrected_distinct_contexts": 4,
+      "both_wrong_corrected_distinct_lower_reference_stories": 4,
+      "common_cases": 48,
+      "contexts": 12,
+      "equal_context_credit": {
+        "canonical": 0.7319444444444444,
+        "confidence_projection": 0.7472222222222222,
+        "direct": 0.7638888888888888,
+        "lower_repetition": 0.5916666666666667
+      },
+      "lower_repetition_minus": {
+        "canonical": {
+          "difference": -0.14027777777777778,
+          "paired_context_bootstrap_95_percent": [
+            -0.32083333333333336,
+            0.041666666666666664
+          ]
+        },
+        "direct": {
+          "difference": -0.17222222222222222,
+          "paired_context_bootstrap_95_percent": [
+            -0.3277777777777778,
+            -0.019444444444444445
+          ]
+        }
+      },
+      "pair_counts": {
+        "both_judges_wrong": 12,
+        "canonical_correct": 46,
+        "canonical_ties": 6,
+        "canonical_wrong": 16,
+        "confidence_projection_correct": 50,
+        "confidence_projection_wrong": 18,
+        "direct_correct": 48,
+        "direct_ties": 7,
+        "direct_wrong": 13,
+        "lower_repetition_correct": 27,
+        "lower_repetition_ties": 27,
+        "lower_repetition_wrong": 14,
+        "reference_ties": 4,
+        "repetition_on_both_wrong_correct": 8,
+        "repetition_on_both_wrong_ties": 3,
+        "repetition_on_both_wrong_wrong": 1,
+        "strict_pairs": 68
+      }
+    }
+  },
+  "source_sha256": {
+    "aggregate-released_scalar_coherence_v1.json": "a510d0ea7f2b68cf9132e0383fbd7082f81334b8e5dc41faa9773e6d8d9bb07b",
+    "predictions-v1.private.json": "a5b4dc12beb8e896119adf5c33103dd5772941b68b0fe570e76b39afdc4fe1da",
+    "prepared-private-v1/plan.json": "bc1f1bca1c62b4910d528c529359c59e3aa84a1c3fde7620da6dfcfed0fc6978",
+    "references-released_scalar_coherence_v1.private.json": "779199442f2f3c0dc0d3413858cf2fc95208d5fdd463710bc9f4e2885b051a67"
+  }
+}
