@@ -16,6 +16,7 @@ These are **matched comparisons within each row**, not a combined leaderboard. H
 | PsychDepth, same 53 | Story-level Spearman with reader mean | 0.09870 | Adapted PDS 0.49010 | −0.39140 | same |
 | PsychDepth, 51-story current-runtime subset | 110 pairs; equal-premise credit | 0.5457 | PDS 0.6030; word count 0.5943 | −0.0573; −0.0486 | same |
 | PsychDepth, same 51 | 110 pairs; equal-premise credit | 0.5457 | Raw type/token ratio 0.4917 | +0.0540 | [lexical controls](../hbq-psychdepth-reader-alignment-v1/lexical-controls-v1.json) |
+| PsychDepth, same 51 and five readers | 110/158 pairs, 550/790 reader slots; equal-premise credit | 0.5457 | Author GPT-4 PDS 0.6307; GPT-3.5 PDS 0.6300 | −0.0850; −0.0843 | [historical matched outputs](../hbq-psychdepth-author-pds-20261214/README.md) |
 | English poetry, reader aesthetic appeal | 11/12 poems; Spearman | −0.270 | Direct 1–7 appeal evaluator +0.387; post-hoc TTR +0.270 | −0.657; −0.540 | [hbq-poetry-reader-alignment-v1/README.md](../hbq-poetry-reader-alignment-v1/README.md) |
 | English poetry, same 11 | 55 dependent pairs; credit | 0.436 | Direct 0.609 | −0.173 | same |
 | Stories in the Wild, reader liking | 17/18 CWR; 20/25 planned pairs, five groups; equal-group credit | 0.667 | Direct 0.593; word count 0.687 | +0.074; −0.020 | [hbq-sitw-reader-pilot-v1/README.md](../hbq-sitw-reader-pilot-v1/README.md) |

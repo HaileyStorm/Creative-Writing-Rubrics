@@ -1,0 +1,93 @@
+{
+  "author_dimensions_per_persona": 5,
+  "author_personas_per_story": 3,
+  "equal_premise_reader_credit": {
+    "adapted_pds": 0.603,
+    "cwr": 0.5456666666666666,
+    "gpt35": 0.63,
+    "gpt4": 0.6306666666666667
+  },
+  "equal_premise_reader_credit_exact": {
+    "adapted_pds": "603/1000",
+    "cwr": "1637/3000",
+    "gpt35": "63/100",
+    "gpt4": "473/750"
+  },
+  "limits": [
+    "Post-hoc previously exposed development panel; reader, premise and story dependencies remain.",
+    "Author-published historical GPT-4 and GPT-3.5 outputs are distinct from current Sol/high and have no independently authenticated provider receipts here.",
+    "Source rows match story ID, author-model label and strategy, but do not bind exact model-visible text or participant display.",
+    "Equal-weight mean of three personas and five dimensions is our analysis choice, not necessarily the authors' reported aggregation.",
+    "Bootstrap conditions on selected cases and observed readers; exchangeability is an assumption, and missing cases and historical C1 encoding remain unaddressed."
+  ],
+  "paired_bootstrap": {
+    "draws": 20000,
+    "intervals": {
+      "gpt35_minus_cwr": [
+        -0.04066666666666666,
+        0.2016666666666667
+      ],
+      "gpt4_minus_cwr": [
+        -0.059333333333333335,
+        0.21866666666666668
+      ]
+    },
+    "method": "resample ten premises and five readers with replacement; same reader draws across premises",
+    "percentile_indices_zero_based": [
+      499,
+      19499
+    ],
+    "seed": 20261214
+  },
+  "policy": "psychdepth_author_pds_matched_development_v1",
+  "premises": 10,
+  "reader_pair_slots": 550,
+  "scales": {
+    "adapted_pds": {
+      "count": 51,
+      "distinct": 6,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 4,
+      "spearman_reader_mean": 0.5024524546475678,
+      "within_premise_tied_pairs": 31
+    },
+    "cwr": {
+      "count": 51,
+      "distinct": 51,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "spearman_reader_mean": 0.08098504630636964,
+      "within_premise_tied_pairs": 0
+    },
+    "gpt35": {
+      "count": 51,
+      "distinct": 26,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "spearman_reader_mean": 0.4338791006752796,
+      "within_premise_tied_pairs": 6
+    },
+    "gpt4": {
+      "count": 51,
+      "distinct": 29,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "spearman_reader_mean": 0.5435413543268284,
+      "within_premise_tied_pairs": 1
+    }
+  },
+  "source_pins": {
+    "gpt35": "864241376cd881b8c7dc84dd5fb478a6cc26c1bb285552c48b159f9d7d9b1cae",
+    "gpt4": "57a9f73f31558a6ac42c9fa471908d01e8125d3d5706c2aedb994200cf529aee"
+  },
+  "stories": 51,
+  "within_premise_pairs": 110
+}
