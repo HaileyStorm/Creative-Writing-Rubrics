@@ -1,0 +1,9 @@
+# Pre-unblinding amendment: released scalar coherence result
+
+The original protocol's target, the arithmetic mean of three independently verified released ratings per generation, is unavailable from the two pinned public WritingPrompts annotation files. A structural-only examination found exactly one numeric `scores.coherence` scalar in each of the 80 generated rows in each file; no scalar values or individual ratings were decoded or retained in that examination. The paper documents three annotators per story and a 1–5 scale, but the released scalar's aggregation is unspecified. It must not be described as a verified three-rater mean.
+
+This amendment names a separate comparison, **released scalar coherence result, aggregation unspecified**. As its target, take the exact published numeric coherence scalar in [1, 5] per matching case. Exclude missing, nonnumeric, nonfinite or out-of-range values without imputation. Neither detect nor reconstruct the original three ratings. The original three-rating comparison remains unavailable and its protocol is unchanged.
+
+Keep the frozen cohort, model predictions and omissions, crowd primary population, in-house secondary population, common-case within-context pair rules, controls, thresholds, and 2,000 paired context bootstrap draws (seed 20261214). Do not pool populations or treat this as a second opportunity to pass the original target. The model prediction freeze and original joined evidence must validate before decoding the released scalar values, and only the chosen 96 cases' coherence scalars may be decoded. Release only aggregates; the author repository's access does not establish redistribution rights for the input texts, ratings, or private outputs.
+
+Sources: [paper §5](https://arxiv.org/html/2301.09790v3#S5); [pinned author release](https://github.com/ZhuohanX/TheNextChapter/tree/71e061e7d88412aec1c1c364e82b711c1e832739/HumanEvaluation).
