@@ -370,6 +370,30 @@ def _unique_json_object(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
     return result
 
 
+def _codex_event_failure_hint(events: str) -> str | None:
+    """Describe a recognized terminal event without copying untrusted event text."""
+    if len(events) > 2 * 1024 * 1024:
+        return None
+    failed = []
+    try:
+        for line in events.splitlines():
+            if not line.strip():
+                continue
+            event = json.loads(line, object_pairs_hook=_unique_json_object)
+            if not isinstance(event, dict):
+                return None
+            if event.get("type") == "turn.completed":
+                return None
+            if event.get("type") == "turn.failed":
+                failed.append(event.get("error"))
+    except (ValueError, HBQError, RecursionError):
+        return None
+    if (len(failed) == 1 and isinstance(failed[0], dict)
+            and failed[0].get("message") == "Selected model is at capacity. Please try a different model."):
+        return "Codex reported that the selected model is at capacity"
+    return None
+
+
 def _finite_json_float(value: str) -> float:
     result = float(value)
     if not math.isfinite(result):
@@ -824,7 +848,9 @@ def _call_codex(
             detail = stderr[error_start : error_start + 4000].strip()
         else:
             lines = [line.strip() for line in stderr.splitlines() if line.strip()]
-            detail = "\n".join(lines[-12:])[:4000] or "no structured provider error was reported"
+            detail = "\n".join(lines[-12:])[:4000] or (
+                _codex_event_failure_hint(stdout) if capture_jsonl_events else None
+            ) or "no structured provider error was reported"
         content = message_path.read_text(encoding="utf-8") if message_path.is_file() else stdout or None
         lower_detail = detail.lower()
         input_too_large = bool(

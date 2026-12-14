@@ -1782,6 +1782,28 @@ def test_native_codex_timeout_preserves_events_and_is_not_retryable(tmp_path: Pa
     assert (tmp_path / "responses" / "batch-0001.attempt-0001.events.jsonl").read_bytes() == partial
 
 
+def test_native_codex_capacity_event_is_reported_without_retry(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("CODEX_HOME", str(tmp_path / "home"))
+    schema = tmp_path / "schema.json"
+    schema.write_text("{}", encoding="utf-8")
+    events = (b'{"type":"thread.started"}\n'
+              b'{"type":"turn.failed","error":{"message":"Selected model is at capacity. Please try a different model."}}\n')
+    calls = []
+
+    def failed(argv: list[str], **_kwargs: object) -> subprocess.CompletedProcess[bytes]:
+        calls.append(argv)
+        return subprocess.CompletedProcess(argv, 1, stdout=events, stderr=b"")
+
+    monkeypatch.setattr(runner_module.subprocess, "run", failed)
+    with pytest.raises(runner_module._ProviderAttemptFailure, match="selected model is at capacity") as failure:
+        _call_codex(executable="codex-fixture", model="gpt-6.1-sol", reasoning="high", prompt="judge this",
+                    output_dir=tmp_path, response_schema=schema, batch_number=1, timeout=10,
+                    codex_receipt_policy=runner_module.codex_receipts.POLICY)
+    assert failure.value.retryable is False
+    assert len(calls) == 1
+    assert (tmp_path / "responses" / "batch-0001.attempt-0001.events.jsonl").read_bytes() == events
+
+
 def test_codex_capture_preserves_raw_events_and_tool_free_json_argv(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
