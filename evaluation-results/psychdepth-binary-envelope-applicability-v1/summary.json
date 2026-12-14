@@ -1,0 +1,36 @@
+{
+  "cases": 51,
+  "differing_applicability_criteria_per_pair": {
+    "maximum": 19,
+    "median": 7.0,
+    "minimum": 0
+  },
+  "existing_historical_comparator_on_separated_pairs": [
+    {
+      "count": 103,
+      "reason": "report_scoring_context_differs",
+      "relation": "INCOMPARABLE"
+    },
+    {
+      "count": 1,
+      "reason": "strictly_separated_bounds",
+      "relation": "LEFT_ABOVE"
+    }
+  ],
+  "freeze_sha256": "dfd4f04e874a9886c2aa976e384645d00973b7f1ebb1b08746671e361bcd0296",
+  "limitations": [
+    "Selected, previously exposed development cohort; pairs share stories and premises.",
+    "Binary ranges assume fixed known verdicts and NOT_APPLICABLE states; they do not include other applicability resolutions.",
+    "Membership checks saved domain and penalty identities and NOT_APPLICABLE flags only.",
+    "Matching membership does not establish matching prompt, evidence, weights or full context.",
+    "The existing comparator evaluates historical saved intervals, not the separate binary ranges.",
+    "Numeric separation is not proof of valid comparison or human alignment."
+  ],
+  "overlap_different_applicability": 6,
+  "overlap_same_applicability": 0,
+  "policy": "psychdepth_reported_applicability_audit_v1",
+  "premises": 10,
+  "separated_different_applicability": 103,
+  "separated_same_applicability": 1,
+  "within_premise_pairs": 110
+}
