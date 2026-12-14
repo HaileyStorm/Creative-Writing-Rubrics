@@ -1,0 +1,92 @@
+{
+  "availability_conditioned_arm_credit": {
+    "compact": {
+      "denominator": 6,
+      "numerator": 1
+    },
+    "cwr": {
+      "denominator": 3,
+      "numerator": 2
+    }
+  },
+  "availability_conditioned_compact_minus_cwr": {
+    "denominator": 2,
+    "numerator": -1
+  },
+  "complete_groups": 1,
+  "limits": [
+    "One of five planned groups completed; missing-data bounds are not confidence intervals.",
+    "Historical development exposure, dependent pairs and source-assessor uncertainty limit interpretation.",
+    "Four-profile score distributions are not the three-case matched comparison.",
+    "No provider authenticity, remote settlement, independent confirmation or promotion is implied."
+  ],
+  "observed_majority_pairs_per_arm": 3,
+  "planned_compact_minus_cwr_completion_bounds": [
+    {
+      "denominator": 10,
+      "numerator": -9
+    },
+    {
+      "denominator": 10,
+      "numerator": 7
+    }
+  ],
+  "planned_groups": 5,
+  "planned_majority_pairs_per_arm": 15,
+  "policy": "lamp_partial_matched_public_projection_v1",
+  "score_distributions_all_four_admitted_profiles": {
+    "compact": {
+      "ceiling": 0,
+      "distinct_scores": 2,
+      "floor": 0,
+      "items_in_ties": 3,
+      "largest_equal_value_block": 3,
+      "maximum": {
+        "denominator": 1,
+        "numerator": 3
+      },
+      "mean": {
+        "denominator": 4,
+        "numerator": 11
+      },
+      "minimum": {
+        "denominator": 1,
+        "numerator": 2
+      },
+      "n": 4,
+      "native_bounds": [
+        1,
+        5
+      ],
+      "tied_unordered_pairs": 3,
+      "unordered_pair_denominator": 6
+    },
+    "cwr": {
+      "ceiling": 0,
+      "distinct_scores": 4,
+      "floor": 0,
+      "items_in_ties": 0,
+      "largest_equal_value_block": 1,
+      "maximum": {
+        "denominator": 10000,
+        "numerator": 817089
+      },
+      "mean": {
+        "denominator": 40000,
+        "numerator": 3010321
+      },
+      "minimum": {
+        "denominator": 10000,
+        "numerator": 689757
+      },
+      "n": 4,
+      "native_bounds": [
+        0,
+        100
+      ],
+      "tied_unordered_pairs": 0,
+      "unordered_pair_denominator": 6
+    }
+  },
+  "source_aggregate_sha256": "1e5a0fdc6320032e25aa48f00a30ab4415d2c26fda1049339096fccabb4a7a7d"
+}
