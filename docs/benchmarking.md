@@ -280,7 +280,9 @@ resolution of the unassessed verdicts.
 
 For a separate hypothetical binary-resolution range, run
 `python -m hbqrs.binary_resolution_envelope <bundle-id> <verdicts-file>`,
-optionally adding `--task-contract <file>`. This opt-in diagnostic uses the
+optionally adding `--task-contract <file>` and `--weight-profile <file>`.
+Inputs use the unique-keys, finite-number parser; without a profile, the
+bundle's default weights apply. This opt-in diagnostic uses the
 existing scorer on all-NO and all-YES completions of `CANNOT_ASSESS` and
 missing selected verdicts, keeping existing `NOT_APPLICABLE` states fixed.
 For nonnegative scoring weights these endpoints bound the reported scalar

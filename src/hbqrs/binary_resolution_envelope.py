@@ -6,15 +6,15 @@ not evaluator verdicts. No reported score or previous receipt is modified.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import math
 from pathlib import Path
 from typing import Any, Mapping, Sequence
 
-import yaml
 from hbqrs import core
 from hbqrs.paths import bundles_path, registry_path
+from hbqrs.strict_input import load_structured_input
+from hbqrs.weights import materialize_weight_profile
 
 POLICY = "binary_resolution_envelope_v1"
 
@@ -80,31 +80,30 @@ def main() -> None:
     parser.add_argument("bundle", help="Existing bundle ID")
     parser.add_argument("verdicts", type=Path, help="Existing verdict file")
     parser.add_argument("--task-contract", type=Path)
+    parser.add_argument("--weight-profile", type=Path)
     args = parser.parse_args()
     try:
-        def decode(path: Path, raw: bytes):
-            text = raw.decode("utf-8")
-            if path.suffix.lower() == ".jsonl":
-                return [json.loads(line) for line in text.splitlines() if line.strip()]
-            if path.suffix.lower() == ".json":
-                return json.loads(text)
-            if path.suffix.lower() in {".yaml", ".yml"}:
-                return yaml.safe_load(text)
-            raise ValueError("expected JSON, JSONL, YAML, or YML")
-        raw = args.verdicts.read_bytes()
-        rows = core._normalize_verdict_records(decode(args.verdicts, raw))
-        contract_raw = None if args.task_contract is None else args.task_contract.read_bytes()
-        contract = None if contract_raw is None else decode(args.task_contract, contract_raw)
-        if contract is not None and not isinstance(contract, Mapping):
+        value, verdict_input = load_structured_input(args.verdicts)
+        rows = core._normalize_verdict_records(value, reject_conflicting_compact_ids=True)
+        contract, contract_input = (None, None) if args.task_contract is None else load_structured_input(args.task_contract)
+        if args.task_contract is not None and not isinstance(contract, Mapping):
             raise ValueError("task contract must be an object")
+        profile, profile_input = (None, None) if args.weight_profile is None else load_structured_input(args.weight_profile)
+        if args.weight_profile is not None and not isinstance(profile, Mapping):
+            raise ValueError("weight profile must be an object")
         modules = core.load_modules(registry_path())
         bundle = core.resolve_bundle(core.load_bundles(bundles_path()), args.bundle)
+        if profile is not None:
+            modules, bundle, _ = materialize_weight_profile(modules, bundle, profile)
         result = envelope(modules, bundle, rows, task_contract=contract)
-        result["inputs"] = {"bundle_id": args.bundle, "verdicts_file_sha256": hashlib.sha256(raw).hexdigest()}
-        if contract_raw is not None:
-            result["inputs"]["task_contract_file_sha256"] = hashlib.sha256(contract_raw).hexdigest()
+        result["inputs"] = {"bundle_id": args.bundle, "verdicts_file_sha256": verdict_input["sha256"],
+                            "structured_input_policy": verdict_input["policy"]}
+        if contract_input is not None:
+            result["inputs"]["task_contract_file_sha256"] = contract_input["sha256"]
+        if profile_input is not None:
+            result["inputs"]["weight_profile_file_sha256"] = profile_input["sha256"]
         print(json.dumps(result, indent=2, allow_nan=False))
-    except (OSError, ValueError, yaml.YAMLError) as error:
+    except (OSError, ValueError) as error:
         parser.exit(2, f"binary resolution envelope: {error}\n")
 
 
