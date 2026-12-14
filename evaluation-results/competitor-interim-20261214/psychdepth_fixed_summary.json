@@ -1,0 +1,57 @@
+{
+  "analyzed_stories": 51,
+  "control": "Assign .9 to assessed YES and .1 to assessed NO, except ladder-forced NO stays zero. Preserve original weights, eligibility, coverage, gates and penalty deductions. The .9 constant is arbitrary and not fitted.",
+  "equal_premise_credit": {
+    "adapted_pds": {
+      "decimal": 0.603,
+      "exact": "603/1000"
+    },
+    "canonical": {
+      "decimal": 0.5456666666666666,
+      "exact": "1637/3000"
+    },
+    "fixed_09": {
+      "decimal": 0.5456666666666666,
+      "exact": "1637/3000"
+    },
+    "projection": {
+      "decimal": 0.5363333333333333,
+      "exact": "1609/3000"
+    },
+    "word_count": {
+      "decimal": 0.5943333333333334,
+      "exact": "1783/3000"
+    }
+  },
+  "fixed_vs_canonical_order": {
+    "both_tied": 0,
+    "same_direction": 110,
+    "strict_reversal": 0,
+    "tie_created": 0,
+    "tie_resolved": 0
+  },
+  "limitations": [
+    "Selected exposed stories, repeated readers and premises are dependent; this is not independent confirmation.",
+    "Fixed compression changes the relative influence of unchanged penalties; this result does not test every possible constant or calibrate confidence.",
+    "Adapted PDS is closer to the reader instrument; construct and encoding limitations remain."
+  ],
+  "planned_stories": 61,
+  "policy": "psychdepth_fixed_confidence_public_summary_v1",
+  "premises": 10,
+  "reader_pair_slots": 550,
+  "readers": 5,
+  "scope": "Post-hoc replay of saved full-rubric judgments against previously opened reader values; no new votes.",
+  "source_aggregate_sha256": "ab8d7dfb64b0c7297759dd9cb42ebf54ccc7fa19a2549699e7f5aaf12b999233",
+  "variable_minus_fixed": {
+    "decimal": -0.009333333333333334,
+    "exact": "-7/750"
+  },
+  "variable_vs_fixed_order": {
+    "both_tied": 0,
+    "same_direction": 107,
+    "strict_reversal": 3,
+    "tie_created": 0,
+    "tie_resolved": 0
+  },
+  "within_premise_pairs": 110
+}
