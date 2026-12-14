@@ -14,6 +14,8 @@ produced no eligible paired scalar. This does not show that changing the
 ladder would solve the coverage problem, or that the missing assessments were
 caused by any one feature of the inputs.
 
+A post-hoc diagnosis found that 230 of the 413 `CANNOT_ASSESS` states belonged to the task-context and form domains. Recomputing coverage after hypothetically removing both domains still left most excerpts below the original 0.88 threshold. This is arithmetic on the same saved verdicts: it is not a new model run, a valid replacement score, or proof of the reason for any judgment. Removing domains also changes what the score would mean. `python coverage_diagnostic.py PRIVATE_FREEZE.json PRIVATE_COMPILED_BUNDLE.json` reproduces these aggregate findings from the pinned private inputs without opening expert ratings.
+
 The comparison used a fixed selection from the [Deep-speare expert release](https://github.com/jhlau/deepspeare/blob/08bd93ee5b023f6097261a51845929deb86296cd/evaluation_annotation/README.md).
 The [study paper](https://aclanthology.org/P18-1181.pdf) describes one
 literature professor who was also a coauthor, rather than an expert panel.
