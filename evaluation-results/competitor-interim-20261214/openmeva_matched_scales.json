@@ -1,0 +1,33 @@
+{
+  "completed_cases": 25,
+  "cwr": {
+    "cases": 23,
+    "distinct_scores": 23,
+    "exact_ceiling": 0,
+    "exact_floor": 0,
+    "near_ceiling_10_percent": 0,
+    "near_floor_10_percent": 0,
+    "tied_within_opening_pairs": 0
+  },
+  "direct": {
+    "cases": 23,
+    "distinct_scores": 2,
+    "exact_ceiling": 0,
+    "exact_floor": 14,
+    "near_ceiling_10_percent": 0,
+    "near_floor_10_percent": 14,
+    "tied_within_opening_pairs": 23
+  },
+  "limits": [
+    "Both distributions use the same scored cases; provisional CWR cases are excluded.",
+    "Pair ties here precede filtering reference ties and differ from the 38-pair alignment sample.",
+    "Existing frozen predictions and receipts are retained; no human reference or provider is read.",
+    "Small, selected development data do not establish accuracy, provider authenticity or independent confirmation."
+  ],
+  "matched_numeric_cases": 23,
+  "planned_cases": 25,
+  "policy": "openmeva_same_scored_cases_scale_v1",
+  "prediction_freeze_sha256": "a48b193c5c9d83e8700c515f300c99ad9254d6115f2775c6b901010afe8235d4",
+  "scored_openings": 5,
+  "within_opening_pairs_before_reference_filter": 42
+}
