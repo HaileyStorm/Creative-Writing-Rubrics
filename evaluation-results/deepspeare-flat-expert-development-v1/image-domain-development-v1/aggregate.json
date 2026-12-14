@@ -1,0 +1,41 @@
+{
+  "all_cases": 12,
+  "axes": {
+    "emotion": {
+      "direct_matches": 28,
+      "direct_opposes": 4,
+      "direct_ties": 3,
+      "direct_unavailable": 0,
+      "image_matches": 27,
+      "image_opposes": 4,
+      "image_ties": 4,
+      "reference_ties": 10,
+      "strict_reference_pairs": 35
+    },
+    "readability": {
+      "direct_matches": 21,
+      "direct_opposes": 2,
+      "direct_ties": 14,
+      "direct_unavailable": 0,
+      "image_matches": 31,
+      "image_opposes": 2,
+      "image_ties": 4,
+      "reference_ties": 8,
+      "strict_reference_pairs": 37
+    }
+  },
+  "eligible_cases": 10,
+  "eligible_pairs": 45,
+  "input_hashes": {
+    "projection": "e9f85fcd0d097b48f51a3cb54ee96c4fe80c1846304215aa3d6faee9cef04f51",
+    "reference": "ce117e339afa86aeadf62db17c673119a5e1406012b17f076a27121ab07f40c4"
+  },
+  "limitations": [
+    "Post-hoc selection on an already exposed development cohort.",
+    "Image and language are not the expert emotion/readability constructs.",
+    "Pairwise comparisons share poems and a single expert; not independent confirmation.",
+    "Domain-only score is not a full CWR score or eligible candidate promotion."
+  ],
+  "planned_pairs": 66,
+  "policy": "image_domain_retrospective_comparison_v1"
+}
