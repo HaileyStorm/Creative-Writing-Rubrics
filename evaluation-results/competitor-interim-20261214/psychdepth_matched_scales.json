@@ -1,0 +1,38 @@
+{
+  "all_story_pairs": 1378,
+  "cwr_0_to_100": {
+    "all_story_pair_ties": 0,
+    "exact_ceiling": 0,
+    "exact_floor": 0,
+    "maximum": 67.4997,
+    "minimum": 29.5401,
+    "near_ceiling_10pct": 0,
+    "near_floor_10pct": 0,
+    "same_premise_pair_ties": 0
+  },
+  "limits": [
+    "Both scores come from the same previously exposed complete-case panel.",
+    "PDS is a single-model five-dimension adaptation; its composite is not the full CWR construct.",
+    "Endpoint occupancy and ties describe scale use, not validity, causation or independent confirmation.",
+    "A retained manifest and hashes bind outputs, not historical backend authenticity."
+  ],
+  "manifest_sha256": "8e0bb85e7cdf1d5872ecfdbd83153ab4a037e18956ec8c592d87b3a993988cc3",
+  "matched_stories": 53,
+  "new_model_calls": false,
+  "pds_composite_1_to_5": {
+    "all_story_pair_ties": 411,
+    "exact_ceiling": 0,
+    "exact_floor": 0,
+    "maximum": 2.4,
+    "minimum": 1.4,
+    "near_ceiling_10pct": 0,
+    "near_floor_10pct": 4,
+    "same_premise_pair_ties": 34
+  },
+  "planned_stories": 61,
+  "policy": "psychdepth_matched_score_distribution_v1",
+  "premises": 10,
+  "queue_sha256": "01d42a591297d1826e0ea8fe5be4538df0f863639a2323db5ebba23a746c8736",
+  "reader_values_opened": false,
+  "same_premise_pairs": 120
+}
