@@ -1,0 +1,64 @@
+{
+  "bootstrap_difference_95pct": [
+    -0.033127798899208805,
+    -0.021360853113175093
+  ],
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261215,
+  "cases": 35,
+  "confidence_minus_canonical_mae": {
+    "decimal": -0.02692088259373925,
+    "exact": "-782590057/29070000000"
+  },
+  "equal_language_mean_absolute_error": {
+    "canonical": {
+      "decimal": 0.19192769000833335,
+      "exact": "23031322801/120000000000"
+    },
+    "confidence_projection": {
+      "decimal": 0.1650068074145941,
+      "exact": "19186991566169/116280000000000"
+    },
+    "direct": {
+      "decimal": 0.12779370111944444,
+      "exact": "46005732403/360000000000"
+    },
+    "fixed_midpoint": {
+      "decimal": 0.304150743325,
+      "exact": "12166029733/40000000000"
+    }
+  },
+  "equal_language_signed_error": {
+    "canonical": {
+      "decimal": 0.19192769000833335,
+      "exact": "23031322801/120000000000"
+    },
+    "confidence_projection": {
+      "decimal": 0.1650068074145941,
+      "exact": "19186991566169/116280000000000"
+    },
+    "direct": {
+      "decimal": 0.12779370111944444,
+      "exact": "46005732403/360000000000"
+    },
+    "fixed_midpoint": {
+      "decimal": -0.304150743325,
+      "exact": "-12166029733/40000000000"
+    }
+  },
+  "freeze_sha256": "b1d47dcbce4355b6261be8228e63bb32d7ffc32bfe8a887bba24adc92349f057",
+  "language_groups": 6,
+  "limits": [
+    "Post-hoc scale-error comparison, not the prespecified rank primary.",
+    "Confidence estimates verdict correctness, not directly the expected reader scale; this is not a calibration certificate.",
+    "Affine normalization assumes comparable endpoints and spacing; methods and reader constructs differ.",
+    "Stories share readers; language-stratified case bootstrap omits rater and source uncertainty.",
+    "Examples and historical exposure are not exhaustively known; no full-rubric confirmation or promotion."
+  ],
+  "mapping": "CWR/100; projection unchanged; direct and reader means mapped as (x-1)/8; fixed midpoint 0.5.",
+  "new_provider_calls": false,
+  "new_reference_values_opened": false,
+  "policy": "idest_prospective_posthoc_absolute_scale_v1",
+  "primary_aggregate_sha256": "62a72bffceedd1a2ffaa8d32beff67c1d86ec0ea813afc65b5e51cb0ef6bffba",
+  "reference_sha256": "4ebfd4787696ea4f22266393c52411aca5a7adb512301f7e76312c74fb8f68e2"
+}
