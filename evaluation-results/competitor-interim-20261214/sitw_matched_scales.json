@@ -1,0 +1,83 @@
+{
+  "cwr_available_stories": 17,
+  "cwr_global": {
+    "all_pairs_tied": 0,
+    "at_ceiling": 0,
+    "at_floor": 0,
+    "distinct_scores": 17,
+    "max_possible": 100,
+    "min_possible": 0,
+    "near_ceiling": 0,
+    "near_floor": 0,
+    "within_prompt_pairs_tied": 0
+  },
+  "direct": {
+    "coherence": {
+      "all_pairs_tied": 41,
+      "at_ceiling": 0,
+      "at_floor": 0,
+      "distinct_scores": 3,
+      "max_possible": 7,
+      "min_possible": 1,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "within_prompt_pairs_tied": 8
+    },
+    "creativity": {
+      "all_pairs_tied": 52,
+      "at_ceiling": 0,
+      "at_floor": 0,
+      "distinct_scores": 4,
+      "max_possible": 7,
+      "min_possible": 1,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "within_prompt_pairs_tied": 10
+    },
+    "grammaticality": {
+      "all_pairs_tied": 27,
+      "at_ceiling": 0,
+      "at_floor": 0,
+      "distinct_scores": 5,
+      "max_possible": 7,
+      "min_possible": 1,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "within_prompt_pairs_tied": 4
+    },
+    "liking": {
+      "all_pairs_tied": 57,
+      "at_ceiling": 0,
+      "at_floor": 0,
+      "distinct_scores": 3,
+      "max_possible": 7,
+      "min_possible": 1,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "within_prompt_pairs_tied": 7
+    }
+  },
+  "direct_available_stories": 18,
+  "limitations": [
+    "Endpoints and ties use predictions from the same available stories only. Near endpoints include the outer 10 percent of the scale.",
+    "Pairs are unordered and share stories; the within-prompt subset is before reference filtering. It is not the 20-pair strict-reference liking analysis.",
+    "CWR is global; direct provides ratings on distinct axes. Ties on differently spaced scales do not measure equivalent precision.",
+    "Word count has no fixed endpoints. The selected, previously exposed development cohort is not independent confirmation."
+  ],
+  "matched_all_pairs": 136,
+  "matched_stories": 17,
+  "matched_within_prompt_pairs": 22,
+  "planned_all_pairs": 153,
+  "planned_stories": 18,
+  "planned_within_prompt_pairs": 25,
+  "policy": "sitw_matched_prediction_scales_v1",
+  "source": {
+    "freeze_sha256": "d006098e1ce8faae6d04381f70e4fc203c48a6db88c4060f597226efd0e6453f",
+    "plan_sha256": "1393c77fd58e0be0634f2f29b2e3a5d14c72d52715dcde009b5545bbe2edf030",
+    "selection_sha256": "cca7804ee1f37a30e5c16b7f9b6cc022e32222c43ab3018f62a2b81f6aebd12a"
+  },
+  "word_count": {
+    "all_pairs_tied": 1,
+    "within_prompt_pairs_tied": 0
+  }
+}
