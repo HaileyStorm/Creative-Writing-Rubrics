@@ -1,0 +1,102 @@
+{
+  "limitation": "Post-hoc within-context pairs share cases; released reference scalar aggregation is unspecified.",
+  "near_endpoint_definition": "at or within 10% of each declared score range",
+  "policy": "nextchapter_posthoc_paired_disagreement_v1",
+  "populations": {
+    "crowdsource": {
+      "canonical_by_direct": {
+        "correct_correct": 43,
+        "correct_tie": 2,
+        "correct_wrong": 0,
+        "tie_correct": 2,
+        "tie_tie": 1,
+        "tie_wrong": 0,
+        "wrong_correct": 1,
+        "wrong_tie": 2,
+        "wrong_wrong": 10
+      },
+      "canonical_direct_opposite_strict": 1,
+      "common_cases": 47,
+      "context_credit_comparison": {
+        "canonical_higher": 1,
+        "direct_higher": 5,
+        "equal": 6
+      },
+      "matched_case_extremes": {
+        "canonical": {
+          "exact_ceiling": 11,
+          "exact_floor": 11,
+          "n": 47,
+          "near_ceiling": 11,
+          "near_floor": 11
+        },
+        "confidence_projection": {
+          "exact_ceiling": 0,
+          "exact_floor": 0,
+          "n": 47,
+          "near_ceiling": 11,
+          "near_floor": 11
+        },
+        "direct": {
+          "exact_ceiling": 13,
+          "exact_floor": 1,
+          "n": 47,
+          "near_ceiling": 13,
+          "near_floor": 1
+        }
+      },
+      "reference_ties": 8,
+      "strict_pairs": 61
+    },
+    "inhouse": {
+      "canonical_by_direct": {
+        "correct_correct": 44,
+        "correct_tie": 1,
+        "correct_wrong": 1,
+        "tie_correct": 2,
+        "tie_tie": 4,
+        "tie_wrong": 0,
+        "wrong_correct": 2,
+        "wrong_tie": 2,
+        "wrong_wrong": 12
+      },
+      "canonical_direct_opposite_strict": 3,
+      "common_cases": 48,
+      "context_credit_comparison": {
+        "canonical_higher": 2,
+        "direct_higher": 4,
+        "equal": 6
+      },
+      "matched_case_extremes": {
+        "canonical": {
+          "exact_ceiling": 14,
+          "exact_floor": 14,
+          "n": 48,
+          "near_ceiling": 14,
+          "near_floor": 14
+        },
+        "confidence_projection": {
+          "exact_ceiling": 0,
+          "exact_floor": 0,
+          "n": 48,
+          "near_ceiling": 12,
+          "near_floor": 14
+        },
+        "direct": {
+          "exact_ceiling": 11,
+          "exact_floor": 1,
+          "n": 48,
+          "near_ceiling": 11,
+          "near_floor": 1
+        }
+      },
+      "reference_ties": 4,
+      "strict_pairs": 68
+    }
+  },
+  "source_sha256": {
+    "aggregate-released_scalar_coherence_v1.json": "a510d0ea7f2b68cf9132e0383fbd7082f81334b8e5dc41faa9773e6d8d9bb07b",
+    "predictions-v1.private.json": "a5b4dc12beb8e896119adf5c33103dd5772941b68b0fe570e76b39afdc4fe1da",
+    "references-released_scalar_coherence_v1.private.json": "779199442f2f3c0dc0d3413858cf2fc95208d5fdd463710bc9f4e2885b051a67"
+  }
+}
