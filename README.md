@@ -18,6 +18,8 @@ and bundle IDs are the public contract.
 
 ## What the public evidence says
 
+The [interim matched competitor comparison](evaluation-results/competitor-interim-20261214/README.md) brings together favorable and unfavorable results, simple baselines, missingness and score saturation. For example, on a selected 51-story PsychDepth subset, CWR agreement was 0.546 versus 0.603 for an adapted psychological-depth judge and 0.594 for word count. On 11 English poems, direct aesthetic appeal correlated more closely with reader appeal than CWR. A separate seven-criterion comprehensibility projection passed its within-source screen, while remaining uneven across languages. These are different, exposed or exposure-qualified panels; they do not establish a general ranking or independent whole-system validation.
+
 The strongest public evidence is deliberately bounded:
 
 - The [HF32 frozen-candidate pilot](evaluation-results/hbq-hf32-frozen708-human-reference-v1/) closes the 32-work human-reference evaluation. The candidate changed none of the 27 complete HBQ banks. Matched HBQ/TTCW14 correlations use the same 19 works on each separate expert and nonexpert axis; the small signed differences have conditional sensitivity ranges crossing zero. These findings do not support promotion, superiority or a general winner claim.
@@ -163,11 +165,20 @@ The live release-facing work is narrower than the historical experiment log:
 
 ## Install and try it
 
-Install the exact CWR 1.3.0 source revision:
+Install the development snapshot that matches the CLI options documented below:
 
 ```bash
-pip install "git+https://github.com/HaileyStorm/Creative-Writing-Rubrics.git@3d8ebcd7ff5682b9ed117c5c198fb810a9083f35"
+pip install "git+https://github.com/HaileyStorm/Creative-Writing-Rubrics.git@3819d39d17604c740da6d928d46a676ac9860ae3"
 ```
+
+This is a source snapshot after the CWR 1.3.0 release, not a new release; its
+package version still reads 1.3.0. If an earlier 1.3.0 is already installed,
+use `--force-reinstall` to replace it and check `cwr score --help`.
+
+For historical reproduction, the original [CWR 1.3.0 release](https://github.com/HaileyStorm/Creative-Writing-Rubrics/commit/3d8ebcd7ff5682b9ed117c5c198fb810a9083f35)
+is available at its exact revision, but it does not support the newer strict
+import and input-policy options shown below. Use the revision and inputs recorded
+by each historical study when replaying its results.
 
 From a clone, install development dependencies with `pip install -e ".[dev]"`.
 HANNA prompt-development work additionally uses
