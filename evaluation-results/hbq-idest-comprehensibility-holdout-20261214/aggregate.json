@@ -1,0 +1,328 @@
+{
+  "bootstrap": {
+    "draws_planned": 2000,
+    "draws_usable": 2000,
+    "equal_language_credit_intervals": {
+      "canonical": [
+        0.5222291149710504,
+        0.61219118795059
+      ],
+      "confidence_projection": [
+        0.5835298555856027,
+        0.7548661931973709
+      ],
+      "direct": [
+        0.5498848294106915,
+        0.6758550755044034
+      ],
+      "inverse_words": [
+        0.5036174940280117,
+        0.6725169065942875
+      ]
+    },
+    "paired_difference_intervals": {
+      "candidate_minus_canonical": [
+        0.020603302754235484,
+        0.18492870416367685
+      ],
+      "candidate_minus_direct": [
+        -0.02200285954913136,
+        0.1280619086715146
+      ]
+    },
+    "seed": 20261214
+  },
+  "candidate_minus_canonical": 0.10606048389067257,
+  "candidate_minus_direct": 0.05487124103476305,
+  "case_states": {
+    "completed": 70,
+    "held": 2
+  },
+  "common_cases_with_reference": 70,
+  "common_predictions": 70,
+  "equal_language_credit": {
+    "canonical": 0.5664270914270915,
+    "confidence_projection": 0.672487575317764,
+    "direct": 0.617616334283001,
+    "inverse_words": 0.590836644138531
+  },
+  "equal_language_credit_exact": {
+    "canonical": "87479/154440",
+    "confidence_projection": "305807/454740",
+    "direct": "13007/21060",
+    "inverse_words": "4836187/8185320"
+  },
+  "original_join_established": false,
+  "pairs_missing_prediction": 22,
+  "pairs_missing_reference_only": 0,
+  "per_language": {
+    "Finnish": {
+      "cases_with_reference": 11,
+      "common_predictions": 11,
+      "completed_cases": 11,
+      "methods": {
+        "canonical": {
+          "credit": 0.5,
+          "match": 0,
+          "opposite": 0,
+          "tie": 53
+        },
+        "confidence_projection": {
+          "credit": 0.5566037735849056,
+          "match": 16,
+          "opposite": 10,
+          "tie": 27
+        },
+        "direct": {
+          "credit": 0.5,
+          "match": 0,
+          "opposite": 0,
+          "tie": 53
+        },
+        "inverse_words": {
+          "credit": 0.5660377358490566,
+          "match": 29,
+          "opposite": 22,
+          "tie": 2
+        }
+      },
+      "pairs_missing_prediction": 11,
+      "pairs_missing_reference_only": 0,
+      "planned_cases": 12,
+      "planned_pairs": 66,
+      "reference_ties": 2,
+      "strict_reference_pairs": 53
+    },
+    "French": {
+      "cases_with_reference": 11,
+      "common_predictions": 11,
+      "completed_cases": 11,
+      "methods": {
+        "canonical": {
+          "credit": 0.6388888888888888,
+          "match": 17,
+          "opposite": 2,
+          "tie": 35
+        },
+        "confidence_projection": {
+          "credit": 0.75,
+          "match": 40,
+          "opposite": 13,
+          "tie": 1
+        },
+        "direct": {
+          "credit": 0.6851851851851852,
+          "match": 27,
+          "opposite": 7,
+          "tie": 20
+        },
+        "inverse_words": {
+          "credit": 0.5555555555555556,
+          "match": 30,
+          "opposite": 24,
+          "tie": 0
+        }
+      },
+      "pairs_missing_prediction": 11,
+      "pairs_missing_reference_only": 0,
+      "planned_cases": 12,
+      "planned_pairs": 66,
+      "reference_ties": 1,
+      "strict_reference_pairs": 54
+    },
+    "German": {
+      "cases_with_reference": 12,
+      "common_predictions": 12,
+      "completed_cases": 12,
+      "methods": {
+        "canonical": {
+          "credit": 0.5538461538461539,
+          "match": 9,
+          "opposite": 2,
+          "tie": 54
+        },
+        "confidence_projection": {
+          "credit": 0.7923076923076923,
+          "match": 51,
+          "opposite": 13,
+          "tie": 1
+        },
+        "direct": {
+          "credit": 0.7153846153846154,
+          "match": 30,
+          "opposite": 2,
+          "tie": 33
+        },
+        "inverse_words": {
+          "credit": 0.6384615384615384,
+          "match": 41,
+          "opposite": 23,
+          "tie": 1
+        }
+      },
+      "pairs_missing_prediction": 0,
+      "pairs_missing_reference_only": 0,
+      "planned_cases": 12,
+      "planned_pairs": 66,
+      "reference_ties": 1,
+      "strict_reference_pairs": 65
+    },
+    "Portuguese": {
+      "cases_with_reference": 12,
+      "common_predictions": 12,
+      "completed_cases": 12,
+      "methods": {
+        "canonical": {
+          "credit": 0.5846153846153846,
+          "match": 11,
+          "opposite": 0,
+          "tie": 54
+        },
+        "confidence_projection": {
+          "credit": 0.8,
+          "match": 52,
+          "opposite": 13,
+          "tie": 0
+        },
+        "direct": {
+          "credit": 0.7153846153846154,
+          "match": 36,
+          "opposite": 8,
+          "tie": 21
+        },
+        "inverse_words": {
+          "credit": 0.4230769230769231,
+          "match": 27,
+          "opposite": 37,
+          "tie": 1
+        }
+      },
+      "pairs_missing_prediction": 0,
+      "pairs_missing_reference_only": 0,
+      "planned_cases": 12,
+      "planned_pairs": 66,
+      "reference_ties": 1,
+      "strict_reference_pairs": 65
+    },
+    "Spanish": {
+      "cases_with_reference": 12,
+      "common_predictions": 12,
+      "completed_cases": 12,
+      "methods": {
+        "canonical": {
+          "credit": 0.5,
+          "match": 0,
+          "opposite": 0,
+          "tie": 65
+        },
+        "confidence_projection": {
+          "credit": 0.47692307692307695,
+          "match": 28,
+          "opposite": 31,
+          "tie": 6
+        },
+        "direct": {
+          "credit": 0.4230769230769231,
+          "match": 0,
+          "opposite": 10,
+          "tie": 55
+        },
+        "inverse_words": {
+          "credit": 0.8846153846153846,
+          "match": 57,
+          "opposite": 7,
+          "tie": 1
+        }
+      },
+      "pairs_missing_prediction": 0,
+      "pairs_missing_reference_only": 0,
+      "planned_cases": 12,
+      "planned_pairs": 66,
+      "reference_ties": 1,
+      "strict_reference_pairs": 65
+    },
+    "Turkish": {
+      "cases_with_reference": 12,
+      "common_predictions": 12,
+      "completed_cases": 12,
+      "methods": {
+        "canonical": {
+          "credit": 0.6212121212121212,
+          "match": 18,
+          "opposite": 2,
+          "tie": 46
+        },
+        "confidence_projection": {
+          "credit": 0.6590909090909091,
+          "match": 43,
+          "opposite": 22,
+          "tie": 1
+        },
+        "direct": {
+          "credit": 0.6666666666666666,
+          "match": 29,
+          "opposite": 7,
+          "tie": 30
+        },
+        "inverse_words": {
+          "credit": 0.4772727272727273,
+          "match": 31,
+          "opposite": 34,
+          "tie": 1
+        }
+      },
+      "pairs_missing_prediction": 0,
+      "pairs_missing_reference_only": 0,
+      "planned_cases": 12,
+      "planned_pairs": 66,
+      "reference_ties": 0,
+      "strict_reference_pairs": 66
+    }
+  },
+  "planned_cases": 72,
+  "planned_within_language_pairs": 396,
+  "policy": "idest_holdout_combined_public_aggregate_v1",
+  "pooled_pair_counts": {
+    "canonical": {
+      "match": 55,
+      "opposite": 6,
+      "tie": 307
+    },
+    "confidence_projection": {
+      "match": 230,
+      "opposite": 102,
+      "tie": 36
+    },
+    "direct": {
+      "match": 122,
+      "opposite": 34,
+      "tie": 212
+    },
+    "inverse_words": {
+      "match": 215,
+      "opposite": 147,
+      "tie": 6
+    }
+  },
+  "practical_screen_met": true,
+  "reference_ties": 6,
+  "score_occupancy": {
+    "canonical": {
+      "count": 70,
+      "near_ceiling": 64,
+      "near_floor": 0
+    },
+    "confidence_projection": {
+      "count": 70,
+      "near_ceiling": 64,
+      "near_floor": 0
+    },
+    "direct": {
+      "count": 70,
+      "near_ceiling": 37,
+      "near_floor": 0
+    }
+  },
+  "source_aggregate_sha256": "accf6b7ee8c619267b3033f8eef53a714f0888f5ef13f0bd835d950ede55e2e9",
+  "strict_reference_pairs": 368
+}
