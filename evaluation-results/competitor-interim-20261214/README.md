@@ -49,6 +49,12 @@ The projection and canonical scores use the **same judgments**. Canonical/projec
 
 With the retained private freeze and selected-reference projection, reproduce the aggregate with `python idest_prospective_reproduce.py <private-study-root> --freeze-sha256 b1d47dcbce4355b6261be8228e63bb32d7ffc32bfe8a887bba24adc92349f057 --reference-sha256 4ebfd4787696ea4f22266393c52411aca5a7adb512301f7e76312c74fb8f68e2`. Those private inputs are not published.
 
+## Full-rubric confidence diagnostic on PsychDepth
+
+A separate **post-hoc** replay tests the same uncalibrated confidence idea over the full saved CWR rubric on 51 previously analyzed PsychDepth stories. Using the existing five readers, ten premises and 110 within-premise pairs, equal-premise reader agreement was **0.5363 for the projection, 0.5457 for canonical CWR, 0.6030 for adapted PDS, and 0.5943 for word count**. The projection reversed three pair orderings and resolved no ties; its difference from canonical was −0.0093. Omitting one premise at a time gives −0.0148 to −0.0030; this descriptive range is not a confidence interval.
+
+The replay held assessed criteria, compiled weights, coverage, hard gates and observed penalties fixed. It independently reproduced all 51 saved score surfaces. The PDS adaptation more closely matches the human instrument; the selected development panel shares stories, readers and premises and has known encoding and construct limitations. This result argues against this particular full-rubric projection on these data; it does not establish confidence calibration, independent confirmation or that all confidence-based methods fail. [Aggregate summary](psychdepth_confidence_summary.json) and [summary reproducer](psychdepth_confidence_summary.py) project the separately retained private aggregate; they do not themselves replay the original scoring inputs.
+
 ## Ties, floor/ceiling and missingness
 
 - Near floor/ceiling means the lowest/highest 10% of each stated scale, after affine mapping to 0–100; exact endpoints are separately identified. Use the same thresholds per side. Unreported means unavailable in the cited matched aggregate, not zero.

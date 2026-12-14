@@ -1,0 +1,62 @@
+{
+  "analyzed_stories": 51,
+  "equal_premise_credit": {
+    "adapted_pds": {
+      "decimal": 0.603,
+      "exact": "603/1000"
+    },
+    "canonical": {
+      "decimal": 0.5456666666666666,
+      "exact": "1637/3000"
+    },
+    "projection": {
+      "decimal": 0.5363333333333333,
+      "exact": "1609/3000"
+    },
+    "word_count": {
+      "decimal": 0.5943333333333334,
+      "exact": "1783/3000"
+    }
+  },
+  "leave_one_premise_out_difference": {
+    "decimal": {
+      "max": -0.002962962962962963,
+      "min": -0.014814814814814815
+    },
+    "exact": {
+      "max": "-2/675",
+      "min": "-2/135"
+    }
+  },
+  "limits": [
+    "Five repeated readers and ten premises are dependent; subset is selected and previously exposed.",
+    "Confidence is not established as a calibrated probability; fixed penalties and original applicability remain.",
+    "PDS is closer to the reference instrument; potential encoding differences and unavailable cases limit interpretation.",
+    "A negative diagnostic does not establish that all confidence methods fail or support promotion."
+  ],
+  "planned_stories": 61,
+  "policy": "psychdepth_confidence_public_summary_v1",
+  "prediction_pair_ties": {
+    "adapted_pds": 31,
+    "canonical": 0,
+    "projection": 0,
+    "word_count": 0
+  },
+  "premises": 10,
+  "projection_minus_canonical": {
+    "decimal": -0.009333333333333334,
+    "exact": "-7/750"
+  },
+  "projection_vs_canonical_order": {
+    "both_tied": 0,
+    "same_direction": 107,
+    "strict_reversal": 3,
+    "tie_created": 0,
+    "tie_resolved": 0
+  },
+  "reader_count": 5,
+  "reader_pair_slots": 550,
+  "scope": "Post-hoc scorer-only replay of saved full-rubric judgments and previously opened readers; no new votes.",
+  "source_aggregate_sha256": "739811eb8446fd62dd0b44f64a629267feb928212e476d768b3e1d3ab7400351",
+  "within_premise_pairs": 110
+}
