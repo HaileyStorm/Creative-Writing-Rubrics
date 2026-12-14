@@ -55,6 +55,41 @@ individual outputs and any inference about backend identity are separate from
 this aggregate. No stories, individual scores, reader ratings or prompts are
 published here.
 
+## Persona variation in the composite
+
+The author files contain three differently instructed personas per historical
+model and story. On the same 51 stories, five-reader composite and 110 pairs,
+the following post-hoc comparison uses each persona's five-dimension mean and
+compares it with the mean of all three personas' scores. The average single
+credit weights each of the three personas equally; it is not a single call.
+
+| Historical model | Single-persona credit range | Average single credit | Three-persona mean credit | Single-persona tied pairs | Mean-score tied pairs |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| GPT-4 | 0.6000–0.6393 | 0.6142 | 0.6307 | 6–19 | 1 |
+| GPT-3.5 | 0.5763–0.5970 | 0.5881 | 0.6300 | 14–27 | 6 |
+
+For each model, at least two personas gave opposite strict orders on 42 of 110
+pairs. These need not be the same 42 pairs between models. GPT-4 personas all
+strictly agreed on 50 pairs; GPT-3.5 personas did so on 41. Remaining pairs
+include ties. The mean score reduces ties, but on this panel it did not exceed
+the strongest single GPT-4 persona's credit.
+
+A paired, post-hoc premise-and-reader bootstrap of mean-score credit minus the
+average individual-persona credit gives a conditional 95% percentile range of
+−0.0276 to +0.0569 for GPT-4 and −0.0006 to +0.0936 for GPT-3.5. These ranges
+condition on the selected cases, readers and the three fixed personas; they do
+not resample personas, resolve missing cases or establish population effects.
+The personas are different instructions, not repeated calls under one prompt,
+so this is instruction sensitivity rather than a same-prompt repeatability
+estimate. Averaging uses three outputs instead of one and cannot be interpreted
+as an equal-cost improvement. All findings use previously examined development
+references and the original source has no exact model-input/display binding.
+
+[Aggregate](composite-personas-v1.json). With the same retained private inputs,
+`python -B composite_personas.py --visual-root <retained-visualization-root>
+--author-source-root <author-csv-directory>` reproduces the comparison; it
+requires the retained `aggregate-v1.json` in that directory. A separate local
+recount using component sums reproduced the credits, ties and pair-order counts.
 ## Per-dimension diagnostic
 
 As a post-hoc diagnostic, each method was compared with each reader's rating

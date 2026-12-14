@@ -1,0 +1,71 @@
+{
+  "bootstrap": {
+    "draws": 20000,
+    "method": "paired resampling of ten premises and five readers with replacement; same readers across premises",
+    "note": "random stream is sequential by model; interval does not resample personas",
+    "seed": 20261214
+  },
+  "limitations": [
+    "Post-hoc previously exposed selected panel; no same-prompt repeated model calls.",
+    "Personas are different instructions, not interchangeable repetitions; average-single is a descriptive comparator.",
+    "The three-persona mean uses three saved responses versus one; model, prompt, runtime, source display and costs are not controlled against Sol.",
+    "Bootstrap conditions on observed cases and personas, assumes premise/reader exchangeability, and excludes missing-case and population uncertainty."
+  ],
+  "models": {
+    "gpt35": {
+      "average_single_persona_credit": 0.5881111111111111,
+      "mean_absolute_persona_difference_on_1_to_5_scale": 0.5359477124183006,
+      "mean_minus_average_single_bootstrap": [
+        -0.0005555555555555567,
+        0.09355555555555556
+      ],
+      "mean_minus_average_single_exact": "377/9000",
+      "persona_pair_order": {
+        "all_tied": 2,
+        "partial_ties": 25,
+        "strict_opposition": 42,
+        "strict_unanimity": 41
+      },
+      "single_persona_credit_range": [
+        0.5763333333333334,
+        0.597
+      ],
+      "single_persona_tied_pair_range": [
+        14,
+        27
+      ],
+      "three_persona_mean_credit": 0.63,
+      "three_persona_mean_tied_pairs": 6
+    },
+    "gpt4": {
+      "average_single_persona_credit": 0.6142222222222222,
+      "mean_absolute_persona_difference_on_1_to_5_scale": 0.38300653594771245,
+      "mean_minus_average_single_bootstrap": [
+        -0.027555555555555552,
+        0.05688888888888889
+      ],
+      "mean_minus_average_single_exact": "37/2250",
+      "persona_pair_order": {
+        "partial_ties": 18,
+        "strict_opposition": 42,
+        "strict_unanimity": 50
+      },
+      "single_persona_credit_range": [
+        0.6,
+        0.6393333333333333
+      ],
+      "single_persona_tied_pair_range": [
+        6,
+        19
+      ],
+      "three_persona_mean_credit": 0.6306666666666667,
+      "three_persona_mean_tied_pairs": 1
+    }
+  },
+  "policy": "psychdepth_author_composite_persona_v1",
+  "premises": 10,
+  "reader_pair_slots": 550,
+  "readers": 5,
+  "stories": 51,
+  "within_premise_pairs": 110
+}
