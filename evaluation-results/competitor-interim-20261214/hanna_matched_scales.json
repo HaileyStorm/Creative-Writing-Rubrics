@@ -1,0 +1,38 @@
+{
+  "all_story_pairs": 45,
+  "compact_1_to_5": {
+    "all_story_pair_ties": 36,
+    "exact_ceiling": 0,
+    "exact_floor": 9,
+    "maximum": 2.0,
+    "minimum": 1.0,
+    "near_ceiling_10pct": 0,
+    "near_floor_10pct": 9,
+    "same_prompt_pair_ties": 2
+  },
+  "cwr_0_to_100": {
+    "all_story_pair_ties": 0,
+    "exact_ceiling": 0,
+    "exact_floor": 0,
+    "maximum": 39.9209,
+    "minimum": 5.5431,
+    "near_ceiling_10pct": 0,
+    "near_floor_10pct": 3,
+    "same_prompt_pair_ties": 0
+  },
+  "limits": [
+    "Selected, previously exposed development cohort; two held cases and a prompt group remain missing.",
+    "Compact overall and CWR score do not measure the six human dimensions identically.",
+    "Source-bound saved scores are not native replay, backend authentication or independent confirmation."
+  ],
+  "matched_prompt_groups": 7,
+  "matched_stories": 10,
+  "new_model_calls": false,
+  "planned_prompt_groups": 8,
+  "planned_stories": 12,
+  "policy": "hanna_matched10_score_distribution_v1",
+  "reader_values_opened": false,
+  "same_prompt_pairs": 3,
+  "source_analysis_sha256": "fce311fab7e91e0abf7377bd8b431268d14e9a56d57056e78556c4391860e26d",
+  "source_study_sha256": "6c03681b49f2e9dcb74cf4943139ef9e07810f69aa2ed5467fbd209d4450e276"
+}

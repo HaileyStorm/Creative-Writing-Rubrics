@@ -1,0 +1,267 @@
+{
+  "bootstrap": {
+    "draws_planned": 2000,
+    "draws_usable": 1998,
+    "equal_language_credit_intervals": {
+      "canonical": [
+        0.47619047619047616,
+        0.5833333333333334
+      ],
+      "confidence_projection": [
+        0.469017094017094,
+        0.7706552706552706
+      ],
+      "direct": [
+        0.52501665001665,
+        0.716991341991342
+      ],
+      "inverse_words": [
+        0.4126984126984127,
+        0.765079365079365
+      ]
+    },
+    "paired_difference_intervals": {
+      "candidate_minus_canonical": [
+        -0.04469373219373218,
+        0.2611855736855736
+      ],
+      "candidate_minus_direct": [
+        -0.18425324675324672,
+        0.16997169497169495
+      ]
+    },
+    "seed": 20261214
+  },
+  "candidate_minus_canonical": 0.1111111111111111,
+  "candidate_minus_direct": 0.002777777777777778,
+  "common_cases_with_reference": 35,
+  "completed_cases": 35,
+  "equal_language_credit": {
+    "canonical": 0.5166666666666667,
+    "confidence_projection": 0.6277777777777778,
+    "direct": 0.625,
+    "inverse_words": 0.6
+  },
+  "freeze_sha256": "b1d47dcbce4355b6261be8228e63bb32d7ffc32bfe8a887bba24adc92349f057",
+  "limitations": [
+    "Uncalibrated confidence interpretation; not a full-rubric assessment.",
+    "Bootstrap resamples cases within each language; shared readers and source selection limit inference.",
+    "Published examples and earlier exposure are not exhaustively known; no candidate promotion follows.",
+    "Missing predictions and references are not model or reader ties."
+  ],
+  "per_language": {
+    "Finnish": {
+      "cases": 6,
+      "methods": {
+        "canonical": {
+          "credit": 0.5,
+          "tie": 15
+        },
+        "confidence_projection": {
+          "credit": 0.5666666666666667,
+          "match": 7,
+          "opposite": 5,
+          "tie": 3
+        },
+        "direct": {
+          "credit": 0.5,
+          "tie": 15
+        },
+        "inverse_words": {
+          "credit": 0.26666666666666666,
+          "match": 4,
+          "opposite": 11
+        }
+      },
+      "possible_pairs": 15,
+      "reference_ties": 0
+    },
+    "French": {
+      "cases": 5,
+      "methods": {
+        "canonical": {
+          "credit": 0.6,
+          "match": 3,
+          "opposite": 1,
+          "tie": 6
+        },
+        "confidence_projection": {
+          "credit": 0.7,
+          "match": 7,
+          "opposite": 3
+        },
+        "direct": {
+          "credit": 0.85,
+          "match": 7,
+          "tie": 3
+        },
+        "inverse_words": {
+          "credit": 0.6,
+          "match": 6,
+          "opposite": 4
+        }
+      },
+      "possible_pairs": 10,
+      "reference_ties": 0
+    },
+    "German": {
+      "cases": 6,
+      "methods": {
+        "canonical": {
+          "credit": 0.5,
+          "tie": 15
+        },
+        "confidence_projection": {
+          "credit": 0.6666666666666666,
+          "match": 8,
+          "opposite": 3,
+          "tie": 4
+        },
+        "direct": {
+          "credit": 0.6666666666666666,
+          "match": 5,
+          "tie": 10
+        },
+        "inverse_words": {
+          "credit": 0.6666666666666666,
+          "match": 10,
+          "opposite": 5
+        }
+      },
+      "possible_pairs": 15,
+      "reference_ties": 0
+    },
+    "Portuguese": {
+      "cases": 6,
+      "methods": {
+        "canonical": {
+          "credit": 0.5,
+          "tie": 15
+        },
+        "confidence_projection": {
+          "credit": 0.6666666666666666,
+          "match": 10,
+          "opposite": 5
+        },
+        "direct": {
+          "credit": 0.6,
+          "match": 4,
+          "opposite": 1,
+          "tie": 10
+        },
+        "inverse_words": {
+          "credit": 0.6,
+          "match": 9,
+          "opposite": 6
+        }
+      },
+      "possible_pairs": 15,
+      "reference_ties": 0
+    },
+    "Spanish": {
+      "cases": 6,
+      "methods": {
+        "canonical": {
+          "credit": 0.5,
+          "tie": 15
+        },
+        "confidence_projection": {
+          "credit": 0.3,
+          "match": 4,
+          "opposite": 10,
+          "tie": 1
+        },
+        "direct": {
+          "credit": 0.36666666666666664,
+          "match": 2,
+          "opposite": 6,
+          "tie": 7
+        },
+        "inverse_words": {
+          "credit": 0.7333333333333333,
+          "match": 11,
+          "opposite": 4
+        }
+      },
+      "possible_pairs": 15,
+      "reference_ties": 0
+    },
+    "Turkish": {
+      "cases": 6,
+      "methods": {
+        "canonical": {
+          "credit": 0.5,
+          "tie": 15
+        },
+        "confidence_projection": {
+          "credit": 0.8666666666666667,
+          "match": 13,
+          "opposite": 2
+        },
+        "direct": {
+          "credit": 0.7666666666666667,
+          "match": 8,
+          "tie": 7
+        },
+        "inverse_words": {
+          "credit": 0.7333333333333333,
+          "match": 11,
+          "opposite": 4
+        }
+      },
+      "possible_pairs": 15,
+      "reference_ties": 0
+    }
+  },
+  "planned_cases": 36,
+  "planned_within_language_pairs": 90,
+  "policy": "idest_prospective_comprehensibility_comparison_v2",
+  "pooled_pair_counts": {
+    "canonical": {
+      "match": 3,
+      "opposite": 1,
+      "tie": 81
+    },
+    "confidence_projection": {
+      "match": 49,
+      "opposite": 28,
+      "tie": 8
+    },
+    "direct": {
+      "match": 26,
+      "opposite": 7,
+      "tie": 52
+    },
+    "inverse_words": {
+      "match": 51,
+      "opposite": 34
+    }
+  },
+  "practical_screen_enough_common_cases": true,
+  "practical_screen_met": true,
+  "reference_missing": 0,
+  "reference_sha256": "4ebfd4787696ea4f22266393c52411aca5a7adb512301f7e76312c74fb8f68e2",
+  "score_occupancy": {
+    "canonical": {
+      "count": 35,
+      "maximum": 100.0,
+      "minimum": 88.2353,
+      "near_ceiling": 34,
+      "near_floor": 0
+    },
+    "confidence_projection": {
+      "count": 35,
+      "maximum": 0.99,
+      "minimum": 0.8535294117647059,
+      "near_ceiling": 33,
+      "near_floor": 0
+    },
+    "direct": {
+      "count": 35,
+      "maximum": 9.0,
+      "minimum": 7.0,
+      "near_ceiling": 19,
+      "near_floor": 0
+    }
+  }
+}
