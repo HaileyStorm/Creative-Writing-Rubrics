@@ -1,0 +1,36 @@
+{
+  "cases": 51,
+  "common_assessed_fraction": {
+    "maximum": 0.9316770186335404,
+    "median": 0.8509316770186336,
+    "minimum": 0.782608695652174
+  },
+  "limitations": [
+    "Post-hoc development analysis; ratings and outcomes were previously exposed.",
+    "Each pair is scored using its own common-assessed criteria and displayed rounded weights, not the original complete rubric.",
+    "A whole holistic ladder is omitted unless both reports assessed all four thresholds.",
+    "Missing scoring groups and pair-specific coverage change the construct; predictions need not be transitive.",
+    "Matching assessed labels is not proof of equal source, judge interpretation, or unbiased applicability.",
+    "Pairs share stories, prompts and readers; differences of average ratings are not direct preference votes.",
+    "No independent confirmation, human-validity inference, provider execution or promotion follows."
+  ],
+  "pair_directions_changed": 3,
+  "pairs": 110,
+  "pairs_with_empty_scoring_group": 0,
+  "pairs_with_full_holistic_ladder": 110,
+  "policy": "psychdepth_common_assessed_pair_reader_exploration_v1",
+  "premises": 10,
+  "reader_comparisons": {
+    "common": {
+      "match": 275,
+      "opposite": 246,
+      "reader_tie": 29
+    },
+    "original": {
+      "match": 281,
+      "opposite": 240,
+      "reader_tie": 29
+    }
+  },
+  "reader_pair_slots": 550
+}
