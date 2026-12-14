@@ -1,0 +1,77 @@
+{
+  "comparison_bundle_sha256": "711ec8c63886bda119de68ac03eb202ffb2136eaa0200db17ac03de6eb15e704",
+  "confidence_projection": {
+    "agrees": 15,
+    "half_tie_credit": 0.2727272727272727,
+    "human_mean_tie": 0,
+    "model_tie": 0,
+    "opposes": 40
+  },
+  "direct_aa": {
+    "agrees": 18,
+    "half_tie_credit": 0.6090909090909091,
+    "human_mean_tie": 0,
+    "model_tie": 31,
+    "opposes": 6
+  },
+  "image_domain": {
+    "agrees": 0,
+    "half_tie_credit": 0.5,
+    "human_mean_tie": 0,
+    "model_tie": 55,
+    "opposes": 0
+  },
+  "image_verdict_states": {
+    "YES": 66
+  },
+  "imagery_reference": {
+    "confidence_projection": {
+      "agrees": 28,
+      "half_tie_credit": 0.509090909090909,
+      "human_mean_tie": 0,
+      "model_tie": 0,
+      "opposes": 27
+    },
+    "direct_appeal": {
+      "agrees": 10,
+      "half_tie_credit": 0.4636363636363636,
+      "human_mean_tie": 0,
+      "model_tie": 31,
+      "opposes": 14
+    },
+    "image_domain": {
+      "agrees": 0,
+      "half_tie_credit": 0.5,
+      "human_mean_tie": 0,
+      "model_tie": 55,
+      "opposes": 0
+    },
+    "whole_cwr": {
+      "agrees": 7,
+      "half_tie_credit": 0.45454545454545453,
+      "human_mean_tie": 0,
+      "model_tie": 36,
+      "opposes": 12
+    }
+  },
+  "limits": "Post-hoc, already-exposed development data; overlapping readers and dependent poem pairs. Image criteria IDs and weights match the later comparison bundle; historical wording and presented context are not established identical. Reader imagery and appeal need not have identical meaning to the rubric image and language criteria, and direct appeal targets a different construct from imagery. One planned poem is missing. No prospective validation, new judgments or promotion.",
+  "method": "For assessed image questions, weight YES by confidence and NO by one minus confidence, divide by assessed weight; preserve the domain coverage selection. Confidence is a self-report, not a calibrated probability.",
+  "missing_or_unqualified_planned": 1,
+  "pairs": 55,
+  "planned": 12,
+  "prediction_gate_sha256": "a0c5a7b2084a74d3672468abe48ace249bf8452facd26498c36204bc128f2c61",
+  "prior_analysis_sha256": "e9582bc74dc7721401a6e5c4f7027f0d9888d1c9a0c19a44a15ba15ae2e9199f",
+  "projection_unique_scores": 11,
+  "qualified_domain_coverage_0_88": 11,
+  "reference_projection_sha256": "d29421b2d77f3046522ddd0925de27ffcc5d3675c13bff0fe3358b82e2a2678f",
+  "scored": 11,
+  "study": "poetry_image_confidence_vs_imagery_posthoc_v1",
+  "unique_image_scores": 1,
+  "whole_cwr": {
+    "agrees": 6,
+    "half_tie_credit": 0.43636363636363634,
+    "human_mean_tie": 0,
+    "model_tie": 36,
+    "opposes": 13
+  }
+}
