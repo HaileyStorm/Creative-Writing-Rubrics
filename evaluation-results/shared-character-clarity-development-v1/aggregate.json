@@ -1,0 +1,16 @@
+{
+  "cases": 12,
+  "common_strict_pairs": 65,
+  "half_credit_agreement": {
+    "direct_judge": "101/130",
+    "full_cwr": "48/65",
+    "seven_leaf_canonical": "89/130",
+    "seven_leaf_confidence_heuristic": "51/65",
+    "word_count": "38/65"
+  },
+  "heuristic_minus_direct": "1/130",
+  "heuristic_minus_seven_leaf_canonical": "1/10",
+  "planned_pairs": 66,
+  "policy": "shared_character_matched_clarity_aggregate_v1",
+  "reference_ties": 1
+}
