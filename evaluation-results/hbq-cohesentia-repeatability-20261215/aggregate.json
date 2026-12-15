@@ -1,0 +1,108 @@
+{
+  "completed_cases": 12,
+  "identical_leaf_states": 77,
+  "leaf_positions": 84,
+  "leaf_state_transitions": {
+    "CANNOT_ASSESS->CANNOT_ASSESS": 2,
+    "NO->CANNOT_ASSESS": 2,
+    "NO->NO": 13,
+    "NO->NOT_APPLICABLE": 1,
+    "NO->YES": 2,
+    "NOT_APPLICABLE->NOT_APPLICABLE": 6,
+    "YES->NO": 2,
+    "YES->YES": 56
+  },
+  "limitations": [
+    "Post-result selected 6 ceiling and 6 below-ceiling cases; not representative or independent human validation.",
+    "One same-model replicate; shared cases and pair orders are dependent.",
+    "Captured settings and local completion do not prove backend identity or remote settlement."
+  ],
+  "methods": {
+    "canonical": {
+      "first_exact_ceiling": 6,
+      "first_near_ceiling": 6,
+      "matched_cases": 12,
+      "max_absolute_change": 14.5511,
+      "mean_absolute_change": 3.9989749999999997,
+      "pair_order_changes": {
+        "both_tied": 15,
+        "direction_to_tie": 7,
+        "same_direction": 44
+      },
+      "second_exact_ceiling": 7,
+      "second_near_ceiling": 7
+    },
+    "direct": {
+      "first_exact_ceiling": 0,
+      "first_near_ceiling": 5,
+      "matched_cases": 12,
+      "max_absolute_change": 5.0,
+      "mean_absolute_change": 1.3333333333333333,
+      "pair_order_changes": {
+        "direction_to_tie": 1,
+        "reversed": 1,
+        "same_direction": 63,
+        "tie_to_direction": 1
+      },
+      "second_exact_ceiling": 1,
+      "second_near_ceiling": 5
+    },
+    "projection": {
+      "first_exact_ceiling": 0,
+      "first_near_ceiling": 5,
+      "matched_cases": 12,
+      "max_absolute_change": 0.10659442724458204,
+      "mean_absolute_change": 0.03602941176470588,
+      "pair_order_changes": {
+        "both_tied": 3,
+        "reversed": 2,
+        "same_direction": 61
+      },
+      "second_exact_ceiling": 0,
+      "second_near_ceiling": 6
+    }
+  },
+  "planned_cases": 12,
+  "policy": "cohesentia_repeatability_analysis_v1",
+  "prediction_sha256": "590d27927a27ac3da7b30d2c27d6f3ce05904acba78aa5d32dc00cbd37997372",
+  "strata": {
+    "below_ceiling": {
+      "cases": 6,
+      "identical_leaf_states": 35,
+      "leaf_positions": 42,
+      "mean_absolute_change": {
+        "canonical": {
+          "mean": 7.99795,
+          "n": 6
+        },
+        "direct": {
+          "mean": 1.0,
+          "n": 6
+        },
+        "projection": {
+          "mean": 0.06333333333333334,
+          "n": 6
+        }
+      }
+    },
+    "ceiling": {
+      "cases": 6,
+      "identical_leaf_states": 42,
+      "leaf_positions": 42,
+      "mean_absolute_change": {
+        "canonical": {
+          "mean": 0.0,
+          "n": 6
+        },
+        "direct": {
+          "mean": 1.6666666666666667,
+          "n": 6
+        },
+        "projection": {
+          "mean": 0.008725490196078432,
+          "n": 6
+        }
+      }
+    }
+  }
+}

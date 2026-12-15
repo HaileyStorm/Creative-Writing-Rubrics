@@ -1,0 +1,19 @@
+# CoheSentia coherence: paired repeatability
+
+On 12 intentionally selected stories, one repeat using the same requested model and prompts reproduced **77 of 84 criterion states**. Among the 66 story pairs, the canonical score retained the same strict order for 44, tied both times for 15 and changed from a strict order to a tie for seven. No strict pair reversed. The direct coherence rating reversed one pair, and the confidence projection reversed two. Pair observations share stories and are not independent.
+
+| Method | Mean / maximum absolute score change | Same strict order | Tied both | Strict to tie | Tie to strict | Reversed | Exact ceiling, first / repeat |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Canonical CWR, 0–100 | 4.00 / 14.55 | 44 | 15 | 7 | 0 | 0 | 6 / 7 |
+| Confidence projection, 0–1 | 0.0360 / 0.1066 | 61 | 3 | 0 | 0 | 2 | 0 / 0 |
+| Direct coherence, 0–100 | 1.33 / 5 | 63 | 0 | 1 | 1 | 1 | 0 / 1 |
+
+Near-ceiling counts (the upper inclusive 10% of each range) were 6/7 canonical, 5/6 confidence and 5/5 direct, first/repeat. Each method covers all 12 cases and all 66 unordered pairs. The confidence projection is computed from the same seven CWR judgments; its confidence is not known to be calibrated. Its 0–1 changes cannot be compared directly to 0–100 changes.
+
+This sample deliberately included six prior maximum-score cases and six below maximum, selected after the earlier results were known. All 42 leaf states in the first stratum repeated, versus 35 of 42 in the second; mean canonical changes were 0 and 8.00 points respectively. These are conditional, small-sample descriptions, not population rates. The previous human results were not used here as new validation, and repeated model judgments are neither independent human judgments nor inter-model reliability.
+
+Both passes used the same title, story, prompt, schema, requested Sol/high settings and tools-disabled launch recipe. The original repeat process joined successfully; all 24 new native receipts were replayed. Native global instructions were included and title-display/source-pretraining uncertainty remains. These observations do not prove provider backend identity or remote settlement.
+
+The original analysis wrote its prediction freeze after receipt replay, then failed because a local variable was reused. The corrected analysis replays the same saved receipts, verifies that freeze byte-for-byte, and produces the aggregate without any further model calls. Both versions and the failure are retained locally.
+
+[Aggregate](aggregate.json) · [Frozen protocol](PROTOCOL.md). With the separately retained private prediction freeze, run `python -B recount.py PATH` to independently recount the verdict and pair-order totals and check them against the aggregate. The private freeze includes individual records and is not published. See the [49-story human comparison](../hbq-cohesentia-coherence-20261215/) for the distinct alignment study.
