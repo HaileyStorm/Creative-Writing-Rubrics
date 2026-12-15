@@ -1,0 +1,222 @@
+{
+  "analysis_sha256": "7aa2ef45a192695164d51cea045d71198efbb8b85575cf5d01dd4ac0fc5f9c24",
+  "development_screen_passed": false,
+  "limitations": "Source-distinct public benchmark; unknown pretraining/historical exposure, partial human presentation, shared rater uncertainty, 49 selected test stories and post-hoc source development. No promotion follows.",
+  "plan_sha256": "f4dc18b91bd2d416c4af6737735495f2ecbe221b3bc2f010b03694493e4a3c47",
+  "planned_cases": 49,
+  "policy": "cohesentia_matched_analysis_v1",
+  "prediction_sha256": "4ebd9c4b3eed0b2a8e71425caf0e00614314c68d1ea70a39edf62048e8ae47e6",
+  "reference_sha256": "81b55120a400ad64035c8c8507bf92780b6366a4c36d693243aa2d9343239652",
+  "result": {
+    "holistic": {
+      "all_pairs": 1176,
+      "counts": {
+        "canonical": {
+          "correct": 649,
+          "tie": 93,
+          "wrong": 73
+        },
+        "direct": {
+          "correct": 740,
+          "tie": 10,
+          "wrong": 65
+        },
+        "projection": {
+          "correct": 735,
+          "wrong": 80
+        },
+        "words": {
+          "correct": 469,
+          "tie": 5,
+          "wrong": 341
+        }
+      },
+      "differences": {
+        "projection_minus_canonical": {
+          "difference": 0.04846625766871171,
+          "story_bootstrap_95_percent": [
+            0.004866180048661801,
+            0.10481099656357389
+          ],
+          "usable_draws": 10000
+        },
+        "projection_minus_direct": {
+          "difference": -0.012269938650306789,
+          "story_bootstrap_95_percent": [
+            -0.06143552311435523,
+            0.031914893617021274
+          ],
+          "usable_draws": 10000
+        }
+      },
+      "distribution": {
+        "canonical": {
+          "distinct": 18,
+          "exact_ceiling": 24,
+          "exact_floor": 2,
+          "max": 100.0,
+          "min": 0.0,
+          "n": 49,
+          "near_ceiling": 24,
+          "near_floor": 2
+        },
+        "direct": {
+          "distinct": 29,
+          "exact_ceiling": 3,
+          "exact_floor": 0,
+          "max": 100.0,
+          "min": 22.0,
+          "n": 49,
+          "near_ceiling": 22,
+          "near_floor": 0
+        },
+        "projection": {
+          "distinct": 39,
+          "exact_ceiling": 0,
+          "exact_floor": 0,
+          "max": 0.99,
+          "min": 0.02157894736842105,
+          "n": 49,
+          "near_ceiling": 23,
+          "near_floor": 2
+        },
+        "reference": {
+          "distinct": 5,
+          "exact_ceiling": 24,
+          "exact_floor": 4,
+          "max": 5.0,
+          "min": 1.0,
+          "n": 49,
+          "near_ceiling": 24,
+          "near_floor": 4
+        },
+        "words": {
+          "distinct": 42,
+          "max": 207.0,
+          "min": 55.0,
+          "n": 49
+        }
+      },
+      "matched_cases": 49,
+      "pair_credit": {
+        "canonical": 0.8533742331288343,
+        "direct": 0.9141104294478528,
+        "projection": 0.901840490797546,
+        "words": 0.5785276073619632
+      },
+      "reference_ties": 361,
+      "spearman": {
+        "canonical": 0.763308278343832,
+        "direct": 0.832908131095375,
+        "projection": 0.807044455565567,
+        "words": 0.17584279301408523
+      },
+      "strict_reference_pairs": 815
+    },
+    "incremental": {
+      "all_pairs": 1176,
+      "counts": {
+        "canonical": {
+          "correct": 625,
+          "tie": 53,
+          "wrong": 76
+        },
+        "direct": {
+          "correct": 687,
+          "tie": 5,
+          "wrong": 62
+        },
+        "projection": {
+          "correct": 673,
+          "wrong": 81
+        },
+        "words": {
+          "correct": 431,
+          "tie": 5,
+          "wrong": 318
+        }
+      },
+      "differences": {
+        "projection_minus_canonical": {
+          "difference": 0.02851458885941649,
+          "story_bootstrap_95_percent": [
+            -0.006232686980609419,
+            0.07851851851851852
+          ],
+          "usable_draws": 10000
+        },
+        "projection_minus_direct": {
+          "difference": -0.021883289124668415,
+          "story_bootstrap_95_percent": [
+            -0.06105990783410138,
+            0.013910355486862442
+          ],
+          "usable_draws": 10000
+        }
+      },
+      "distribution": {
+        "canonical": {
+          "distinct": 18,
+          "exact_ceiling": 24,
+          "exact_floor": 2,
+          "max": 100.0,
+          "min": 0.0,
+          "n": 49,
+          "near_ceiling": 24,
+          "near_floor": 2
+        },
+        "direct": {
+          "distinct": 29,
+          "exact_ceiling": 3,
+          "exact_floor": 0,
+          "max": 100.0,
+          "min": 22.0,
+          "n": 49,
+          "near_ceiling": 22,
+          "near_floor": 0
+        },
+        "projection": {
+          "distinct": 39,
+          "exact_ceiling": 0,
+          "exact_floor": 0,
+          "max": 0.99,
+          "min": 0.02157894736842105,
+          "n": 49,
+          "near_ceiling": 23,
+          "near_floor": 2
+        },
+        "reference": {
+          "distinct": 5,
+          "exact_ceiling": 27,
+          "exact_floor": 3,
+          "max": 5.0,
+          "min": 1.0,
+          "n": 49,
+          "near_ceiling": 27,
+          "near_floor": 3
+        },
+        "words": {
+          "distinct": 42,
+          "max": 207.0,
+          "min": 55.0,
+          "n": 49
+        }
+      },
+      "matched_cases": 49,
+      "pair_credit": {
+        "canonical": 0.8640583554376657,
+        "direct": 0.9144562334217506,
+        "projection": 0.8925729442970822,
+        "words": 0.5749336870026526
+      },
+      "reference_ties": 422,
+      "spearman": {
+        "canonical": 0.7776083106027928,
+        "direct": 0.821997257483433,
+        "projection": 0.7938771813244253,
+        "words": 0.14447766688723668
+      },
+      "strict_reference_pairs": 754
+    }
+  }
+}
