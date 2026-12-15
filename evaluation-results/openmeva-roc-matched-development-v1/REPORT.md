@@ -21,3 +21,11 @@ This is development evidence. Earlier source examples were seen and their openin
 Run `python -B reproduce.py` to derive the table, denominators, candidate contrasts, and availability summary from the staged aggregate counts. The bundle contains no individual ratings, model scores, story text, or opening identifiers.
 
 Source: [OpenMEVA paper](https://aclanthology.org/2021.acl-long.500/) and [author repository](https://github.com/thu-coai/OpenMEVA). The paper describes quality-control filtering of rating assignments, so the retained references are conditional on that process. The saved aggregate counts reproduce the reported arithmetic; reproducing the original model judgments requires the separately retained private inputs and receipts.
+
+## Post-hoc direct-first comparison
+
+On the same 38 strict-reference pairs, a direct-first rule uses the direct overall rating when it differs and the saved full CWR score only when the direct ratings tie. It gives **83.3%** equal-opening credit (31 matches, no ties, seven oppositions), compared with **85.6%** for CWR alone and **70.8%** for the direct rating. Breaking direct ties by favoring the longer continuation gives **74.4%**. The direct-first/CWR rule is lower than CWR by 2.2 percentage points on this sample; it resolves the 20 direct ties but preserves direct's strict orders. CWR scores are already distinct on these pairs, so CWR-first with direct as a tie-break would be identical to CWR alone.
+
+This rule was selected after the references were opened and reuses the existing model judgments. It evaluates overall quality against the source's overall-quality references, not coherence-specific judgments. The 38 pairs draw on at most 23 scored continuations and only five openings; the same reference, selection, missingness and rater limits above apply. It is not an independent test, new vote or evidence that the hybrid generalizes. The two missing CWR cases remain excluded.
+
+[Aggregate](direct_tiebreak.json); with the retained private prediction and selected-reference files, reproduce using `python -B direct_tiebreak.py --study-root <private-study-root> --output <new-file.json>`. The script checks their exact frozen hashes and reproduces the original CWR pair counts before calculating the exploratory blends.

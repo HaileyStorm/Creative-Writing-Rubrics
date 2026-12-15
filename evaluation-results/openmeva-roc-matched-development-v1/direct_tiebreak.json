@@ -1,0 +1,38 @@
+{
+  "limitation": "Post-hoc comparison on the same exposed development data and saved judgments; not independent validation.",
+  "methods": {
+    "cwr": {
+      "equal_opening_credit": 0.8555555555555555,
+      "matches": 32,
+      "oppositions": 6,
+      "ties": 0
+    },
+    "direct": {
+      "equal_opening_credit": 0.7077777777777777,
+      "matches": 16,
+      "oppositions": 2,
+      "ties": 20
+    },
+    "direct_then_cwr": {
+      "equal_opening_credit": 0.8333333333333334,
+      "matches": 31,
+      "oppositions": 7,
+      "ties": 0
+    },
+    "direct_then_longer": {
+      "equal_opening_credit": 0.7444444444444445,
+      "matches": 26,
+      "oppositions": 11,
+      "ties": 1
+    },
+    "words": {
+      "equal_opening_credit": 0.4911111111111111,
+      "matches": 18,
+      "oppositions": 19,
+      "ties": 1
+    }
+  },
+  "missing_prediction_pairs": 8,
+  "planned_pairs": 50,
+  "reference_ties": 4
+}
