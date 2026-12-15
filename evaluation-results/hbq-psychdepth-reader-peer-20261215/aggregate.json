@@ -1,0 +1,272 @@
+{
+  "dimensions": {
+    "authenticity": {
+      "all_reader_ties": 139,
+      "equal_premise_credit": {
+        "cwr": 0.531,
+        "other_readers_mean": 0.539,
+        "pds": 0.5236666666666666
+      },
+      "leave_one_premise_out_model_minus_peer_range": {
+        "cwr": [
+          -0.023703703703703703,
+          0.023703703703703703
+        ],
+        "pds": [
+          -0.03111111111111111,
+          -0.004814814814814815
+        ]
+      },
+      "strict_pooled": {
+        "cwr": {
+          "agree": 215,
+          "credit": 0.5231143552311436,
+          "n": 411,
+          "opposite": 196,
+          "tie": 0
+        },
+        "other_readers_mean": {
+          "agree": 213,
+          "credit": 0.5608272506082725,
+          "n": 411,
+          "opposite": 163,
+          "tie": 35
+        },
+        "pds": {
+          "agree": 49,
+          "credit": 0.537712895377129,
+          "n": 411,
+          "opposite": 18,
+          "tie": 344
+        }
+      },
+      "strict_reader_slots": 411
+    },
+    "composite": {
+      "all_reader_ties": 29,
+      "equal_premise_credit": {
+        "cwr": 0.5456666666666666,
+        "other_readers_mean": 0.654,
+        "pds": 0.603
+      },
+      "leave_one_premise_out_model_minus_peer_range": {
+        "cwr": [
+          -0.13148148148148148,
+          -0.07592592592592592
+        ],
+        "pds": [
+          -0.0737037037037037,
+          0.013703703703703704
+        ]
+      },
+      "strict_pooled": {
+        "cwr": {
+          "agree": 281,
+          "credit": 0.5393474088291746,
+          "n": 521,
+          "opposite": 240,
+          "tie": 0
+        },
+        "other_readers_mean": {
+          "agree": 337,
+          "credit": 0.6525911708253359,
+          "n": 521,
+          "opposite": 178,
+          "tie": 6
+        },
+        "pds": {
+          "agree": 263,
+          "credit": 0.6487523992322457,
+          "n": 521,
+          "opposite": 108,
+          "tie": 150
+        }
+      },
+      "strict_reader_slots": 521
+    },
+    "emotion_provoking": {
+      "all_reader_ties": 123,
+      "equal_premise_credit": {
+        "cwr": 0.5113333333333333,
+        "other_readers_mean": 0.564,
+        "pds": 0.5236666666666666
+      },
+      "leave_one_premise_out_model_minus_peer_range": {
+        "cwr": [
+          -0.0862962962962963,
+          -0.026296296296296297
+        ],
+        "pds": [
+          -0.06888888888888889,
+          -0.011481481481481481
+        ]
+      },
+      "strict_pooled": {
+        "cwr": {
+          "agree": 219,
+          "credit": 0.5128805620608899,
+          "n": 427,
+          "opposite": 208,
+          "tie": 0
+        },
+        "other_readers_mean": {
+          "agree": 231,
+          "credit": 0.5807962529274004,
+          "n": 427,
+          "opposite": 162,
+          "tie": 34
+        },
+        "pds": {
+          "agree": 74,
+          "credit": 0.5480093676814989,
+          "n": 427,
+          "opposite": 33,
+          "tie": 320
+        }
+      },
+      "strict_reader_slots": 427
+    },
+    "empathy": {
+      "all_reader_ties": 128,
+      "equal_premise_credit": {
+        "cwr": 0.5303333333333333,
+        "other_readers_mean": 0.605,
+        "pds": 0.5696666666666667
+      },
+      "leave_one_premise_out_model_minus_peer_range": {
+        "cwr": [
+          -0.09592592592592593,
+          -0.052592592592592594
+        ],
+        "pds": [
+          -0.05592592592592593,
+          -0.005925925925925926
+        ]
+      },
+      "strict_pooled": {
+        "cwr": {
+          "agree": 217,
+          "credit": 0.514218009478673,
+          "n": 422,
+          "opposite": 205,
+          "tie": 0
+        },
+        "other_readers_mean": {
+          "agree": 237,
+          "credit": 0.6172985781990521,
+          "n": 422,
+          "opposite": 138,
+          "tie": 47
+        },
+        "pds": {
+          "agree": 96,
+          "credit": 0.5864928909952607,
+          "n": 422,
+          "opposite": 23,
+          "tie": 303
+        }
+      },
+      "strict_reader_slots": 422
+    },
+    "engagement": {
+      "all_reader_ties": 101,
+      "equal_premise_credit": {
+        "cwr": 0.5286666666666666,
+        "other_readers_mean": 0.6376666666666667,
+        "pds": 0.5066666666666667
+      },
+      "leave_one_premise_out_model_minus_peer_range": {
+        "cwr": [
+          -0.13592592592592592,
+          -0.08407407407407408
+        ],
+        "pds": [
+          -0.14925925925925926,
+          -0.10481481481481482
+        ]
+      },
+      "strict_pooled": {
+        "cwr": {
+          "agree": 242,
+          "credit": 0.5389755011135857,
+          "n": 449,
+          "opposite": 207,
+          "tie": 0
+        },
+        "other_readers_mean": {
+          "agree": 286,
+          "credit": 0.6670378619153675,
+          "n": 449,
+          "opposite": 136,
+          "tie": 27
+        },
+        "pds": {
+          "agree": 15,
+          "credit": 0.5111358574610245,
+          "n": 449,
+          "opposite": 5,
+          "tie": 429
+        }
+      },
+      "strict_reader_slots": 449
+    },
+    "narrative_complexity": {
+      "all_reader_ties": 121,
+      "equal_premise_credit": {
+        "cwr": 0.5133333333333333,
+        "other_readers_mean": 0.5903333333333334,
+        "pds": 0.5776666666666667
+      },
+      "leave_one_premise_out_model_minus_peer_range": {
+        "cwr": [
+          -0.1111111111111111,
+          -0.044814814814814814
+        ],
+        "pds": [
+          -0.032962962962962965,
+          0.0044444444444444444
+        ]
+      },
+      "strict_pooled": {
+        "cwr": {
+          "agree": 223,
+          "credit": 0.5198135198135199,
+          "n": 429,
+          "opposite": 206,
+          "tie": 0
+        },
+        "other_readers_mean": {
+          "agree": 247,
+          "credit": 0.6165501165501166,
+          "n": 429,
+          "opposite": 147,
+          "tie": 35
+        },
+        "pds": {
+          "agree": 156,
+          "credit": 0.6083916083916084,
+          "n": 429,
+          "opposite": 63,
+          "tie": 210
+        }
+      },
+      "strict_reader_slots": 429
+    }
+  },
+  "limits": [
+    "Post-hoc development analysis, not a human ceiling, new human labels, independent confirmation or proof of population performance.",
+    "Readers and stories recur; peer means and held-reader scores are dependent.",
+    "Models and peers receive different information and answer in different ways; presentation and encoding differences remain.",
+    "Ten premises, five readers and missing cases limit inference; leave-one-premise-out ranges are sensitivity ranges, not confidence intervals."
+  ],
+  "method": "Half credit for a model/peer or evaluated-reader tie. Main credit averages slots within each premise then weights the ten premises equally; secondary comparison pools only strict evaluated-reader slots.",
+  "pairs": 110,
+  "peer_definition": "Mean of the four other readers for the same two stories and dimension; composite is the within-reader mean of five dimensions. The evaluated reader is excluded.",
+  "planned_pairs": 158,
+  "planned_stories": 61,
+  "policy": "psychdepth_leave_one_reader_peer_reference_v1",
+  "premises": 10,
+  "reader_pair_slots_per_dimension": 550,
+  "readers": 5,
+  "stories": 51
+}
