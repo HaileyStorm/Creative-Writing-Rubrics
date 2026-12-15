@@ -1,0 +1,17 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "vividness": {
+      "maximum": 7,
+      "minimum": 1,
+      "type": [
+        "integer",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "vividness"
+  ],
+  "type": "object"
+}

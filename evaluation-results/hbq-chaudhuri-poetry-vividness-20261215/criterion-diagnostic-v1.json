@@ -1,0 +1,104 @@
+{
+  "all_cases": {
+    "canonical": {
+      "agree": 61,
+      "cases": 25,
+      "credit": 0.45484949832775917,
+      "opposite": 88,
+      "reader_ties": 1,
+      "strict_pairs": 299,
+      "ties": 150
+    },
+    "confidence": {
+      "agree": 162,
+      "cases": 25,
+      "credit": 0.5418060200668896,
+      "opposite": 137,
+      "reader_ties": 1,
+      "strict_pairs": 299,
+      "ties": 0
+    },
+    "direct": {
+      "agree": 192,
+      "cases": 25,
+      "credit": 0.7424749163879598,
+      "opposite": 47,
+      "reader_ties": 1,
+      "strict_pairs": 299,
+      "ties": 60
+    }
+  },
+  "criterion_states": {
+    "compression": {
+      "YES": 25
+    },
+    "diction": {
+      "NO": 1,
+      "YES": 24
+    },
+    "figurative": {
+      "NO": 1,
+      "NOT_APPLICABLE": 1,
+      "YES": 23
+    },
+    "image_concrete": {
+      "NOT_APPLICABLE": 2,
+      "YES": 23
+    },
+    "image_relation": {
+      "NOT_APPLICABLE": 1,
+      "YES": 24
+    },
+    "no_cliche": {
+      "NO": 7,
+      "YES": 18
+    }
+  },
+  "image_only_common_subset": {
+    "canonical": {
+      "agree": 60,
+      "cases": 24,
+      "credit": 0.4618181818181818,
+      "opposite": 81,
+      "reader_ties": 1,
+      "strict_pairs": 275,
+      "ties": 134
+    },
+    "confidence": {
+      "agree": 146,
+      "cases": 24,
+      "credit": 0.5309090909090909,
+      "opposite": 129,
+      "reader_ties": 1,
+      "strict_pairs": 275,
+      "ties": 0
+    },
+    "direct": {
+      "agree": 170,
+      "cases": 24,
+      "credit": 0.7236363636363636,
+      "opposite": 47,
+      "reader_ties": 1,
+      "strict_pairs": 275,
+      "ties": 58
+    },
+    "image_only": {
+      "agree": 0,
+      "cases": 24,
+      "credit": 0.5,
+      "opposite": 0,
+      "reader_ties": 1,
+      "strict_pairs": 275,
+      "ties": 275
+    }
+  },
+  "limits": [
+    "Post-hoc analysis on exposed reader data; not a preregistered or independent confirmation.",
+    "The two-leaf projection reuses saved judgments and weights; it is not a standalone judgment or full rubric.",
+    "Confidence is self-reported and uncalibrated; score or numerical resolution alone does not establish quality.",
+    "Repeated readers and dependent pairs, exposure and uncertain historical presentation limit inference."
+  ],
+  "policy": "chaudhuri_criterion_diagnostic_v1",
+  "prediction_sha256": "2ac0e25e51f05994005514d7ded8e1caf28eccfa448f5a5d439813f9a1a47e47",
+  "reference_sha256": "820644d012289f40cf6179aa2771c97a81e42aa37e5aafbe57f51afa9a68e208"
+}
