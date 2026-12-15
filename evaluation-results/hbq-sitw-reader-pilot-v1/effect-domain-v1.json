@@ -1,0 +1,224 @@
+{
+  "axes": {
+    "coherence": {
+      "effect_minus": {
+        "cwr": -0.052083333333333336,
+        "direct": 0.08333333333333333,
+        "words": 0.052083333333333336
+      },
+      "effect_minus_group_bootstrap_95": {
+        "cwr": [
+          -0.14583333333333334,
+          0.041666666666666664
+        ],
+        "direct": [
+          -0.16666666666666666,
+          0.3541666666666667
+        ],
+        "words": [
+          -0.3125,
+          0.2916666666666667
+        ]
+      },
+      "groups": 4,
+      "methods": {
+        "cwr": {
+          "correct": 9,
+          "equal_group_credit": 0.4375,
+          "opposite": 10,
+          "tie": 0
+        },
+        "direct": {
+          "correct": 2,
+          "equal_group_credit": 0.3020833333333333,
+          "opposite": 9,
+          "tie": 8
+        },
+        "effect": {
+          "correct": 7,
+          "equal_group_credit": 0.3854166666666667,
+          "opposite": 10,
+          "tie": 2
+        },
+        "words": {
+          "correct": 8,
+          "equal_group_credit": 0.3333333333333333,
+          "opposite": 11,
+          "tie": 0
+        }
+      },
+      "missing_pairs": 3,
+      "planned_pairs": 25,
+      "reference_ties": 3,
+      "strict_common_pairs": 19
+    },
+    "creativity": {
+      "effect_minus": {
+        "cwr": -0.31666666666666665,
+        "direct": -0.31333333333333335,
+        "words": -0.31
+      },
+      "effect_minus_group_bootstrap_95": {
+        "cwr": [
+          -0.7,
+          0.0
+        ],
+        "direct": [
+          -0.43333333333333335,
+          -0.14666666666666667
+        ],
+        "words": [
+          -0.7166666666666667,
+          0.08
+        ]
+      },
+      "groups": 5,
+      "methods": {
+        "cwr": {
+          "correct": 14,
+          "equal_group_credit": 0.7666666666666667,
+          "opposite": 7,
+          "tie": 0
+        },
+        "direct": {
+          "correct": 12,
+          "equal_group_credit": 0.7633333333333333,
+          "opposite": 0,
+          "tie": 9
+        },
+        "effect": {
+          "correct": 9,
+          "equal_group_credit": 0.45,
+          "opposite": 10,
+          "tie": 2
+        },
+        "words": {
+          "correct": 15,
+          "equal_group_credit": 0.76,
+          "opposite": 6,
+          "tie": 0
+        }
+      },
+      "missing_pairs": 3,
+      "planned_pairs": 25,
+      "reference_ties": 1,
+      "strict_common_pairs": 21
+    },
+    "grammaticality": {
+      "effect_minus": {
+        "cwr": -0.2,
+        "direct": 0.11,
+        "words": 0.02
+      },
+      "effect_minus_group_bootstrap_95": {
+        "cwr": [
+          -0.64,
+          0.16
+        ],
+        "direct": [
+          -0.24,
+          0.48
+        ],
+        "words": [
+          -0.52,
+          0.46
+        ]
+      },
+      "groups": 5,
+      "methods": {
+        "cwr": {
+          "correct": 15,
+          "equal_group_credit": 0.88,
+          "opposite": 3,
+          "tie": 0
+        },
+        "direct": {
+          "correct": 12,
+          "equal_group_credit": 0.57,
+          "opposite": 3,
+          "tie": 3
+        },
+        "effect": {
+          "correct": 13,
+          "equal_group_credit": 0.68,
+          "opposite": 3,
+          "tie": 2
+        },
+        "words": {
+          "correct": 11,
+          "equal_group_credit": 0.66,
+          "opposite": 7,
+          "tie": 0
+        }
+      },
+      "missing_pairs": 3,
+      "planned_pairs": 25,
+      "reference_ties": 4,
+      "strict_common_pairs": 18
+    },
+    "liking": {
+      "effect_minus": {
+        "cwr": -0.22333333333333333,
+        "direct": -0.15,
+        "words": -0.24333333333333335
+      },
+      "effect_minus_group_bootstrap_95": {
+        "cwr": [
+          -0.65,
+          0.12
+        ],
+        "direct": [
+          -0.6,
+          0.2
+        ],
+        "words": [
+          -0.69,
+          0.20333333333333334
+        ]
+      },
+      "groups": 5,
+      "methods": {
+        "cwr": {
+          "correct": 13,
+          "equal_group_credit": 0.6666666666666666,
+          "opposite": 7,
+          "tie": 0
+        },
+        "direct": {
+          "correct": 8,
+          "equal_group_credit": 0.5933333333333334,
+          "opposite": 6,
+          "tie": 6
+        },
+        "effect": {
+          "correct": 10,
+          "equal_group_credit": 0.44333333333333336,
+          "opposite": 8,
+          "tie": 2
+        },
+        "words": {
+          "correct": 14,
+          "equal_group_credit": 0.6866666666666666,
+          "opposite": 6,
+          "tie": 0
+        }
+      },
+      "missing_pairs": 3,
+      "planned_pairs": 25,
+      "reference_ties": 2,
+      "strict_common_pairs": 20
+    }
+  },
+  "common_scored_cases": 17,
+  "input_sha256": {
+    "compiled_reference_bundle": "6ee6d26974197f7ec0af8646376ff14c4df38001339de3d0e36afc8b48e6deda",
+    "freeze": "d006098e1ce8faae6d04381f70e4fc203c48a6db88c4060f597226efd0e6453f",
+    "prior": "9fbf8b7937612a70a9e74d37c1684ad29b30f0d684c106ba7feef25e8cc4b343",
+    "projector": "ec681885ad886d4ef1f968013bdb60cc937631ca92b5b00b128d2ccf5b3f6dc6",
+    "reference": "a244cf3157ed76f1cc48917d5c92af953ce79ef2774f2223b724248741f935dd",
+    "reproducer": "87d1c33e72ec7797c76d110cca6b2cf611cd389967a9ba2e02c1cc39b1a37f78"
+  },
+  "limits": "Post-hoc selected development comparison using previously exposed references and saved full-rubric judgments. Effect uses nominal points without overall penalties; a shorter or standalone prompt is not tested. Prompt groups, stories and readers recur; group bootstrap conditions on this sample and fixed reader means. Not independent confirmation or a promotion.",
+  "planned_cases": 18,
+  "policy": "sitw_effect_domain_development_v1"
+}
