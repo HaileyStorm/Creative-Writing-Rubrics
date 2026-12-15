@@ -1,0 +1,29 @@
+{
+  "condition_participant_counts": {
+    "audio": 78,
+    "combined": 81,
+    "text": 87
+  },
+  "condition_row_counts": {
+    "audio": 1248,
+    "combined": 1296,
+    "text": 1392
+  },
+  "data_rows": 3936,
+  "demographics_rows": 246,
+  "distinct_data_participant_keys": 246,
+  "distinct_demographics_keys": 246,
+  "distinct_poem_keys": 16,
+  "duplicate_participant_condition_poem_rows": 0,
+  "exact_stored_key_intersection": 246,
+  "limitations": [
+    "Stored key matches do not independently establish identity or eligibility.",
+    "Rows include participants apparently excluded from published analyses.",
+    "No rating values, source text, eligibility flags or number-to-poem mapping verified."
+  ],
+  "participant_condition_groups": 246,
+  "participant_condition_groups_with_all_16_poems": 246,
+  "participant_identifiers_output": false,
+  "rating_cells_interpreted": false,
+  "source_sha256": "e9197d58e9f806cccc994f7db12b5de087f02e38bb1bb941c49f2ae0231df348"
+}
