@@ -1,0 +1,202 @@
+{
+  "comparisons": {
+    "canonical": {
+      "correct": 301,
+      "credit": 0.6580779944289693,
+      "opposite": 74,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 343,
+      "unavailable": 0
+    },
+    "direct": {
+      "correct": 439,
+      "credit": 0.7889972144846796,
+      "opposite": 24,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 255,
+      "unavailable": 0
+    },
+    "full": {
+      "correct": 563,
+      "credit": 0.8071030640668524,
+      "opposite": 122,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 33,
+      "unavailable": 0
+    },
+    "only:core.coherence_and_comprehensibility.global_sequence": {
+      "correct": 530,
+      "credit": 0.8384401114206128,
+      "opposite": 44,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 144,
+      "unavailable": 0
+    },
+    "only:core.coherence_and_comprehensibility.intentional_difficulty": {
+      "correct": 1,
+      "credit": 1.0,
+      "opposite": 0,
+      "reference_tie": 62,
+      "strict_pairs": 1,
+      "tie": 0,
+      "unavailable": 717
+    },
+    "only:core.coherence_and_comprehensibility.local_sequence": {
+      "correct": 547,
+      "credit": 0.8454038997214485,
+      "opposite": 51,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 120,
+      "unavailable": 0
+    },
+    "only:core.coherence_and_comprehensibility.no_drift": {
+      "correct": 467,
+      "credit": 0.7973537604456824,
+      "opposite": 40,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 211,
+      "unavailable": 0
+    },
+    "only:core.coherence_and_comprehensibility.referents": {
+      "correct": 424,
+      "credit": 0.7200557103064067,
+      "opposite": 108,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 186,
+      "unavailable": 0
+    },
+    "only:core.coherence_and_comprehensibility.sentence_meaning": {
+      "correct": 485,
+      "credit": 0.7736768802228412,
+      "opposite": 92,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 141,
+      "unavailable": 0
+    },
+    "only:core.coherence_and_comprehensibility.transitions": {
+      "correct": 532,
+      "credit": 0.7952646239554317,
+      "opposite": 108,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 78,
+      "unavailable": 0
+    },
+    "without:core.coherence_and_comprehensibility.global_sequence": {
+      "correct": 559,
+      "credit": 0.8015320334261838,
+      "opposite": 126,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 33,
+      "unavailable": 0
+    },
+    "without:core.coherence_and_comprehensibility.intentional_difficulty": {
+      "correct": 564,
+      "credit": 0.8084958217270195,
+      "opposite": 121,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 33,
+      "unavailable": 0
+    },
+    "without:core.coherence_and_comprehensibility.local_sequence": {
+      "correct": 556,
+      "credit": 0.7980501392757661,
+      "opposite": 128,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 34,
+      "unavailable": 0
+    },
+    "without:core.coherence_and_comprehensibility.no_drift": {
+      "correct": 562,
+      "credit": 0.8057103064066853,
+      "opposite": 123,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 33,
+      "unavailable": 0
+    },
+    "without:core.coherence_and_comprehensibility.referents": {
+      "correct": 564,
+      "credit": 0.8126740947075209,
+      "opposite": 115,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 39,
+      "unavailable": 0
+    },
+    "without:core.coherence_and_comprehensibility.sentence_meaning": {
+      "correct": 564,
+      "credit": 0.8147632311977716,
+      "opposite": 112,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 42,
+      "unavailable": 0
+    },
+    "without:core.coherence_and_comprehensibility.transitions": {
+      "correct": 564,
+      "credit": 0.8196378830083565,
+      "opposite": 105,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 49,
+      "unavailable": 0
+    },
+    "words": {
+      "correct": 318,
+      "credit": 0.4533426183844011,
+      "opposite": 385,
+      "reference_tie": 62,
+      "strict_pairs": 718,
+      "tie": 15,
+      "unavailable": 0
+    }
+  },
+  "limits": "Post-hoc single-source descriptive comparison, not a candidate selection, causal effect, calibration, independent dataset claim, or proof of improvement.",
+  "policy": "plotguided_criterion_diagnostic_v1",
+  "prediction_sha256": "9ef1bf259c831ca399a4ac474e32d58fa6b1192898f635ee120a85bfc106e173",
+  "question_states": {
+    "core.coherence_and_comprehensibility.global_sequence": {
+      "NO": 4,
+      "YES": 36
+    },
+    "core.coherence_and_comprehensibility.intentional_difficulty": {
+      "CANNOT_ASSESS": 6,
+      "NO": 1,
+      "NOT_APPLICABLE": 32,
+      "YES": 1
+    },
+    "core.coherence_and_comprehensibility.local_sequence": {
+      "NO": 7,
+      "YES": 33
+    },
+    "core.coherence_and_comprehensibility.no_drift": {
+      "NO": 1,
+      "YES": 39
+    },
+    "core.coherence_and_comprehensibility.referents": {
+      "NO": 3,
+      "YES": 37
+    },
+    "core.coherence_and_comprehensibility.sentence_meaning": {
+      "NO": 8,
+      "YES": 32
+    },
+    "core.coherence_and_comprehensibility.transitions": {
+      "NO": 4,
+      "YES": 36
+    }
+  },
+  "reference_sha256": "ef01d35f253c852268e8360b15c2606a77f45cef095c841ebfcdff0666598591"
+}

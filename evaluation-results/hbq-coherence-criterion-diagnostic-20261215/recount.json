@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "full": {
+      "correct": 735,
+      "opposite": 80,
+      "tie": 0
+    },
+    "without_referents": {
+      "correct": 739,
+      "opposite": 76,
+      "tie": 0
+    }
+  },
+  "intentional_difficulty": {
+    "CANNOT_ASSESS": 8,
+    "NO": 9,
+    "NOT_APPLICABLE": 29,
+    "YES": 3
+  },
+  "policy": "cohesentia_criterion_recount_v1"
+}

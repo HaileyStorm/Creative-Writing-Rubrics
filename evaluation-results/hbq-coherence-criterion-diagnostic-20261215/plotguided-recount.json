@@ -1,0 +1,14 @@
+{
+  "intentional_difficulty": {
+    "CANNOT_ASSESS": 6,
+    "NO": 1,
+    "NOT_APPLICABLE": 32,
+    "YES": 1
+  },
+  "local_sequence": {
+    "correct": 547,
+    "opposite": 51,
+    "reference_tie": 62,
+    "tie": 120
+  }
+}
