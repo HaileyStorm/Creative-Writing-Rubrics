@@ -1,0 +1,235 @@
+{
+  "case_comparison_projection_vs_direct": {
+    "direct_closer": 29,
+    "projection_closer": 41
+  },
+  "cases": 70,
+  "equal_language_mean_absolute_error": {
+    "canonical": 0.18688384882891415,
+    "direct": 0.13558242037657828,
+    "midpoint": 0.2974720829892677,
+    "projection": 0.16316990187485342
+  },
+  "excluded_held_cases": 2,
+  "limitations": [
+    "Post-hoc affine scale comparison; interval spacing and equal endpoints are assumptions.",
+    "Not a calibration test of probability or an independent-source validation.",
+    "Bootstrap resamples stories within language, not readers, sources or selection.",
+    "Two held cases remain missing and shared readers may induce dependence."
+  ],
+  "paired_bootstrap": {
+    "draws": 5000,
+    "intervals": {
+      "projection_minus_canonical": [
+        -0.027702248577102292,
+        -0.01997629272602183
+      ],
+      "projection_minus_direct": [
+        0.014734887575444852,
+        0.040164333610730955
+      ]
+    },
+    "seed": 20261215
+  },
+  "per_language": {
+    "Finnish": {
+      "cases": 11,
+      "methods": {
+        "canonical": {
+          "above": 11,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.12188533060227273,
+          "mean_difference": 0.12188533060227273
+        },
+        "direct": {
+          "above": 11,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.12188533060227273,
+          "mean_difference": 0.12188533060227273
+        },
+        "midpoint": {
+          "above": 0,
+          "below": 11,
+          "equal": 0,
+          "mae": 0.37811466939772725,
+          "mean_difference": -0.37811466939772725
+        },
+        "projection": {
+          "above": 11,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.109158057875,
+          "mean_difference": 0.109158057875
+        }
+      }
+    },
+    "French": {
+      "cases": 11,
+      "methods": {
+        "canonical": {
+          "above": 11,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.17560605532954546,
+          "mean_difference": 0.17560605532954546
+        },
+        "direct": {
+          "above": 11,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.11509387351136363,
+          "mean_difference": 0.11509387351136363
+        },
+        "midpoint": {
+          "above": 0,
+          "below": 11,
+          "equal": 0,
+          "mae": 0.29399703557954543,
+          "mean_difference": -0.29399703557954543
+        },
+        "projection": {
+          "above": 11,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.15191909163689135,
+          "mean_difference": 0.15191909163689135
+        }
+      }
+    },
+    "German": {
+      "cases": 12,
+      "methods": {
+        "canonical": {
+          "above": 12,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.21610098835416666,
+          "mean_difference": 0.21610098835416666
+        },
+        "direct": {
+          "above": 12,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.1425715716875,
+          "mean_difference": 0.1425715716875
+        },
+        "midpoint": {
+          "above": 0,
+          "below": 12,
+          "equal": 0,
+          "mae": 0.2740950949791667,
+          "mean_difference": -0.2740950949791667
+        },
+        "projection": {
+          "above": 12,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.18900862019111198,
+          "mean_difference": 0.18900862019111198
+        }
+      }
+    },
+    "Portuguese": {
+      "cases": 12,
+      "methods": {
+        "canonical": {
+          "above": 12,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.21706232925,
+          "mean_difference": 0.21706232925
+        },
+        "direct": {
+          "above": 12,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.13311624591666665,
+          "mean_difference": 0.13311624591666665
+        },
+        "midpoint": {
+          "above": 0,
+          "below": 12,
+          "equal": 0,
+          "mae": 0.27313375408333335,
+          "mean_difference": -0.27313375408333335
+        },
+        "projection": {
+          "above": 12,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.18155922837280702,
+          "mean_difference": 0.18155922837280702
+        }
+      }
+    },
+    "Spanish": {
+      "cases": 12,
+      "methods": {
+        "canonical": {
+          "above": 12,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.16708841130208332,
+          "mean_difference": 0.16708841130208332
+        },
+        "direct": {
+          "above": 11,
+          "below": 1,
+          "equal": 0,
+          "mae": 0.15840785573958333,
+          "mean_difference": 0.15667174463541667
+        },
+        "midpoint": {
+          "above": 0,
+          "below": 12,
+          "equal": 0,
+          "mae": 0.33291158869791665,
+          "mean_difference": -0.33291158869791665
+        },
+        "projection": {
+          "above": 12,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.15199037208639707,
+          "mean_difference": 0.15199037208639707
+        }
+      }
+    },
+    "Turkish": {
+      "cases": 12,
+      "methods": {
+        "canonical": {
+          "above": 12,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.22355997813541667,
+          "mean_difference": 0.22355997813541667
+        },
+        "direct": {
+          "above": 12,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.14241964480208333,
+          "mean_difference": 0.14241964480208333
+        },
+        "midpoint": {
+          "above": 0,
+          "below": 12,
+          "equal": 0,
+          "mae": 0.23258035519791667,
+          "mean_difference": -0.23258035519791667
+        },
+        "projection": {
+          "above": 12,
+          "below": 0,
+          "equal": 0,
+          "mae": 0.19538404108691307,
+          "mean_difference": 0.19538404108691307
+        }
+      }
+    }
+  },
+  "planned_cases": 72
+}
