@@ -215,6 +215,30 @@ to an unavailable source are different evidence questions; see the
 
 Before publishing an evaluation of private material, review the entire report and its context for information that could identify or reveal the source. Quotes, notes, evidence summaries, references, task-contract fields, local paths, and run metadata can all contain private details; removing quotes alone is not sufficient. Redact or omit sensitive fields and consider what the remaining verdicts and breakdowns reveal together. Keep the original report private, and publish only the material appropriate for the intended audience.
 
+## Review the recorded judgments
+
+To read the judge's questions, notes and evidence together, compile the same
+bundle used by the run, with the same task contract and weight profile if any:
+
+```bash
+cwr compile prose.short_form --task-contract contract.json -o compiled.json
+python -m hbqrs.editorial_findings --compiled compiled.json \
+  --run ../cwr-runs/my-run/run.json --verdicts ../cwr-runs/my-run/verdicts.jsonl
+```
+
+Use the bundle ID, catalog revision and contract that actually produced the
+run. The view checks the compiled bundle and run configuration hashes and
+question identities; it does not authenticate the verdict file or verify the
+judge's evidence. It shows NO, CANNOT_ASSESS and missing judgments first,
+with counts for every state. Add `--include-yes` to show YES observations,
+or `--json` for all selected observations, including NOT_APPLICABLE.
+Supplemental questions remain labeled by role; a NO is not automatically an
+error or an instruction to revise. Review the specific question, note and
+evidence in context. This is an optional presentation of existing judgments:
+it does not change the score, establish human alignment or generate advice.
+Its output can contain private source excerpts and should be handled like the
+run directory.
+
 ## Long-form work
 
 `cwr longform` automates the protocol while keeping every phase inspectable and resumable:
