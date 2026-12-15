@@ -1,0 +1,32 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "quote": {
+      "maxLength": 500,
+      "type": "string"
+    },
+    "rating": {
+      "maximum": 7,
+      "minimum": 1,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "stronger": {
+      "maxLength": 500,
+      "type": "string"
+    },
+    "weaker": {
+      "maxLength": 500,
+      "type": "string"
+    }
+  },
+  "required": [
+    "quote",
+    "weaker",
+    "stronger",
+    "rating"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,51 @@
+{
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261215,
+  "bootstrap_unit": "matched pair",
+  "candidate_minus": {
+    "cwr": -0.16666666666666663,
+    "direct": 0.0
+  },
+  "candidate_score_distribution": {
+    "available": 26,
+    "ceiling": 0,
+    "distinct": 4,
+    "floor": 0
+  },
+  "human_ties": 1,
+  "limits": [
+    "Outcome-exposed prior cohort and reference means; not independent confirmation.",
+    "Only 13 completed pairs; shared readers and source selection are not modeled by the pair bootstrap.",
+    "Different complete elicitation methods and scales; hypothetical changes do not establish meaningful equivalence."
+  ],
+  "matched_pairs": 12,
+  "mean_credit": {
+    "candidate": 0.375,
+    "cwr": 0.5416666666666666,
+    "direct": 0.375,
+    "pairwise": 0.4166666666666667
+  },
+  "missing_pairs": 0,
+  "model_ties": {
+    "candidate": 1,
+    "cwr": 11,
+    "direct": 3
+  },
+  "pair_bootstrap_95": {
+    "cwr": [
+      -0.4583333333333333,
+      0.125
+    ],
+    "direct": [
+      -0.16666666666666666,
+      0.16666666666666666
+    ]
+  },
+  "plan_sha256": "a0f38f0a936afcbb775d6f35f6bf915e4b3e19a97ad6c6b34f65e7180ff80e35",
+  "planned_cases": 26,
+  "policy": "counterfactual_imagery_development_analysis_v1",
+  "prediction_sha256": "1364c09d71ed3abcf5a619ab460ff277cacad56051ebf277481a58673b6968f9",
+  "prior_prediction_sha256": "4166e29ade216899e7576541422f12d4de1826c1916a1af588989c57da09c4f5",
+  "prior_reference_sha256": "c2551e3f5ad6b1de119f85aa91d4198dbd184ddda5499e7b5cc5decc66f93ff9",
+  "quote_cases": 26
+}
