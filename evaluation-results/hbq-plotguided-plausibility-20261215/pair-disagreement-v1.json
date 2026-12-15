@@ -1,0 +1,91 @@
+{
+  "buckets": {
+    "canonical_correct": {
+      "pairs": 301,
+      "projection_correct": 301,
+      "projection_minus_baseline_half_credits": 0,
+      "projection_opposite": 0,
+      "projection_tie": 0
+    },
+    "canonical_opposite": {
+      "pairs": 74,
+      "projection_correct": 0,
+      "projection_minus_baseline_half_credits": 0,
+      "projection_opposite": 74,
+      "projection_tie": 0
+    },
+    "canonical_tie": {
+      "pairs": 343,
+      "projection_correct": 262,
+      "projection_minus_baseline_half_credits": 214,
+      "projection_opposite": 48,
+      "projection_tie": 33
+    },
+    "direct_correct": {
+      "pairs": 439,
+      "projection_correct": 412,
+      "projection_minus_baseline_half_credits": -54,
+      "projection_opposite": 27,
+      "projection_tie": 0
+    },
+    "direct_opposite": {
+      "pairs": 24,
+      "projection_correct": 1,
+      "projection_minus_baseline_half_credits": 2,
+      "projection_opposite": 23,
+      "projection_tie": 0
+    },
+    "direct_tie": {
+      "pairs": 255,
+      "projection_correct": 150,
+      "projection_minus_baseline_half_credits": 78,
+      "projection_opposite": 72,
+      "projection_tie": 33
+    }
+  },
+  "canonical_by_projection": {
+    "correct": {
+      "correct": 301,
+      "opposite": 0,
+      "tie": 0
+    },
+    "opposite": {
+      "correct": 0,
+      "opposite": 74,
+      "tie": 0
+    },
+    "tie": {
+      "correct": 262,
+      "opposite": 48,
+      "tie": 33
+    }
+  },
+  "direct_by_projection": {
+    "correct": {
+      "correct": 412,
+      "opposite": 27,
+      "tie": 0
+    },
+    "opposite": {
+      "correct": 1,
+      "opposite": 23,
+      "tie": 0
+    },
+    "tie": {
+      "correct": 150,
+      "opposite": 72,
+      "tie": 33
+    }
+  },
+  "human_mean_ties": 62,
+  "limits": [
+    "Post-hoc descriptive analysis of fixed exposed outcomes; source model, prompts and scales differ.",
+    "Pairs share stories and readers and are not independent.",
+    "These are orderings derived from reader means, not direct human pairwise judgments."
+  ],
+  "matched_cases": 40,
+  "policy": "plotguided_pair_disagreement_v1",
+  "prediction_sha256": "9ef1bf259c831ca399a4ac474e32d58fa6b1192898f635ee120a85bfc106e173",
+  "reference_sha256": "ef01d35f253c852268e8360b15c2606a77f45cef095c841ebfcdff0666598591",
+  "strict_reference_pairs": 718
+}
