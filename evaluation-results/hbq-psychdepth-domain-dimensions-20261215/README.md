@@ -57,3 +57,38 @@ A separately written float-based local recount reproduced the character,
 effect, overall and PDS point credits for all five dimensions; it did not
 independently reproduce the bootstrap. No individual text, judgment or reader
 rating is published in this report.
+
+## Follow-up on the previously examined Dryad reader set
+
+As a separate post-hoc check, we applied the effect-domain comparison to 30
+already-scored Dryad development stories and their previously opened reader
+means. The effect domain was selected from the PsychDepth result above; this
+is a different source but not an unused prospective confirmation set.
+
+| Reader mean | CWR overall pair credit | CWR effect pair credit | Difference | Conditional 95% interval |
+| --- | ---: | ---: | ---: | ---: |
+| Well written | 0.6126 | 0.6310 | +0.0184 | −0.0806 to +0.1133 |
+| Enjoyed | 0.6322 | 0.6506 | +0.0184 | −0.0760 to +0.1077 |
+
+Each row covers all 435 story pairs, with half credit for a tie on either side.
+Effect ties four model pairs and overall ties none; the reader means tie five
+pairs for well-written and four for enjoyed. Spearman correlations against
+reader means are 0.3419/0.3813 for overall/effect on well-written, and
+0.3773/0.4227 on enjoyed. On their respective scales, overall has 30 distinct
+scores and one value in the top 10%; effect has 27 distinct scores, two in the bottom 10% (one at the
+floor), four in the top 10%, and two of those exactly at the ceiling.
+
+The ranges are 10,000 paired story-bootstrap percentile intervals, conditional
+on the released reader means. Shared readers, source selection, cross-prompt
+pairs and unknown historical presentation are not captured. Scores come from
+a state-only replay of the pinned current scorer with synthetic evidence,
+not authenticated original execution. The small point differences and wide
+ranges do not establish an improvement or justify changing the rubric.
+
+[Dryad aggregate](dryad-effect-v2.json). With the retained private inputs,
+`python -B dryad_effect.py --visual-root <retained-visualization-root>
+--output <new-output.json>` reproduces it. A separate recount using the prior
+pair-credit helper matched both methods and axes; it did not independently
+reproduce the bootstrap. Earlier [Dryad comparisons and controls](../hbq-dryad-sol-dev30-development-20261023/)
+provide broader context. No individual story, score or reader rating is
+published.

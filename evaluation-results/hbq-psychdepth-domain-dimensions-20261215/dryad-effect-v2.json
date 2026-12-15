@@ -1,0 +1,96 @@
+{
+  "axes": {
+    "enjoyed": {
+      "counts": {
+        "effect": {
+          "correct": 279,
+          "tie": 8,
+          "wrong": 148
+        },
+        "overall": {
+          "correct": 273,
+          "tie": 4,
+          "wrong": 158
+        }
+      },
+      "effect_minus_overall": 0.01839080459770115,
+      "model_ties": {
+        "effect": 4,
+        "overall": 0
+      },
+      "pair_credit": {
+        "effect": 0.6505747126436782,
+        "overall": 0.632183908045977
+      },
+      "paired_story_bootstrap_95_percent": [
+        -0.07598039215686274,
+        0.1076555023923445
+      ],
+      "reference_ties": 4,
+      "rho": {
+        "effect": 0.4226700839028336,
+        "overall": 0.3772535428287276
+      },
+      "usable_draws": 10000
+    },
+    "well_written": {
+      "counts": {
+        "effect": {
+          "correct": 270,
+          "tie": 9,
+          "wrong": 156
+        },
+        "overall": {
+          "correct": 264,
+          "tie": 5,
+          "wrong": 166
+        }
+      },
+      "effect_minus_overall": 0.01839080459770115,
+      "model_ties": {
+        "effect": 4,
+        "overall": 0
+      },
+      "pair_credit": {
+        "effect": 0.6310344827586207,
+        "overall": 0.6126436781609196
+      },
+      "paired_story_bootstrap_95_percent": [
+        -0.08056872037914692,
+        0.11325301204819277
+      ],
+      "reference_ties": 5,
+      "rho": {
+        "effect": 0.38133422666608563,
+        "overall": 0.3419413051091544
+      },
+      "usable_draws": 10000
+    }
+  },
+  "bootstrap": "10000 paired story resamples, seed 20261215; conditional on released reader means",
+  "limitations": [
+    "Post-hoc on a previously opened selected development cohort; effect chosen from a separate prior PsychDepth analysis.",
+    "Reader means share an unknown dependency structure and need not be independent across stories.",
+    "Effect is normalized domain points without overall penalties; synthetic state-only replay on pinned current source is not historical-provider authentication.",
+    "Story selection, reader/model presentation, rounding and source provenance remain limited; no promotion or general superiority follows."
+  ],
+  "pairs": 435,
+  "policy": "dryad_effect_domain_check_v2",
+  "score_distribution": {
+    "effect": {
+      "distinct": 27,
+      "exact_ceiling": 2,
+      "exact_floor": 1,
+      "near_ceiling": 4,
+      "near_floor": 2
+    },
+    "overall": {
+      "distinct": 30,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "near_ceiling": 1,
+      "near_floor": 0
+    }
+  },
+  "stories": 30
+}
