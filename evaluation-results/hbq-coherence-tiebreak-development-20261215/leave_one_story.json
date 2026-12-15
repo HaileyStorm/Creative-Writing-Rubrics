@@ -1,0 +1,62 @@
+{
+  "cohesentia": {
+    "direct": {
+      "leave_one_out_max": 0.00258732212160414,
+      "leave_one_out_min": -0.0006435006435006435,
+      "negative": 1,
+      "observed_difference": 0.001226993865030675,
+      "positive": 48,
+      "stories": 49,
+      "zero": 0
+    },
+    "direct_then_longer": {
+      "leave_one_out_max": 0.0038809831824062097,
+      "leave_one_out_min": -0.00129366106080207,
+      "negative": 2,
+      "observed_difference": 0.001226993865030675,
+      "positive": 43,
+      "stories": 49,
+      "zero": 4
+    }
+  },
+  "cohesentia_followup": {
+    "direct": {
+      "leave_one_out_max": 0.02666666666666667,
+      "leave_one_out_min": 0.010666666666666666,
+      "negative": 0,
+      "observed_difference": 0.0199501246882793,
+      "positive": 32,
+      "stories": 32,
+      "zero": 0
+    },
+    "direct_then_longer": {
+      "leave_one_out_max": 0.0160857908847185,
+      "leave_one_out_min": -0.013404825737265416,
+      "negative": 1,
+      "observed_difference": 0.007481296758104738,
+      "positive": 30,
+      "stories": 32,
+      "zero": 1
+    }
+  },
+  "plotguided": {
+    "direct": {
+      "leave_one_out_max": 0.06322674418604651,
+      "leave_one_out_min": 0.04618768328445748,
+      "negative": 0,
+      "observed_difference": 0.054317548746518104,
+      "positive": 40,
+      "stories": 40,
+      "zero": 0
+    },
+    "direct_then_longer": {
+      "leave_one_out_max": 0.04941860465116279,
+      "leave_one_out_min": 0.016129032258064516,
+      "negative": 0,
+      "observed_difference": 0.036211699164345405,
+      "positive": 40,
+      "stories": 40,
+      "zero": 0
+    }
+  }
+}
