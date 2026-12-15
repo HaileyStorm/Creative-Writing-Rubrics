@@ -1,0 +1,45 @@
+{
+  "common_support_minmax": {
+    "domain_questions": [
+      143,
+      143
+    ],
+    "domain_shared_assessed": [
+      136,
+      139
+    ],
+    "inactive_common_domains": [
+      0,
+      0
+    ],
+    "inactive_common_penalty_groups": [
+      0,
+      0
+    ],
+    "penalty_questions": [
+      18,
+      18
+    ],
+    "penalty_shared_assessed": [
+      16,
+      17
+    ]
+  },
+  "completed_pairs": 7,
+  "counts": {
+    "directions_changed": 1,
+    "directions_same": 6,
+    "point_losses": 4,
+    "point_wins": 3,
+    "shared_losses": 5,
+    "shared_wins": 2
+  },
+  "fully_assessed_pairs_score_reproduction": 0,
+  "limits": [
+    "Post-hoc seven selected pairs with known references, not confirmation.",
+    "Drops any criterion not assessed YES/NO for both artifacts; meaningful differing applicability and penalties may be excluded.",
+    "Support differs by pair: projected numbers are conditional comparisons, not original CWR scores or comparable across pairs.",
+    "Report-visible weights and groups do not authenticate full context or original model calls."
+  ],
+  "policy": "wpb_shared_assessed_criteria_exploratory_v1"
+}

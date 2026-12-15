@@ -18,3 +18,11 @@ Question-differences-v1.json contains the aggregate criterion counts. Run python
 ## Limit of a single-criterion correction
 
 Each of the six pairs with applicability differences has at least two such differences. Long-range repetition differs in three pairs. Therefore, if only that criterion's differences were resolved while all other recorded states stayed fixed, 14 of the 17 differences would remain and all six pairs would still have at least one. This is a counterfactual on the saved inventory, not a prediction of how a changed prompt or system would affect other judgments. The counts do not establish that any particular original judgment was wrong or that the pairs would otherwise be comparable.
+
+## Post-hoc shared-assessed-criteria sensitivity
+
+A separate exploratory calculation compared each pair using only questions both reports assessed YES or NO, applying their original domain weights and penalty caps to that shared subset. It produced a direction for all seven pairs, but agreed with the already-open preferences on **2/7**, compared with **3/7** for the original point-score directions. Six directions stayed the same and one changed from correct to incorrect. The shared subsets contained 136–139 of 143 domain questions and 16–17 of 18 penalty questions per pair; all domains and penalty groups retained at least one shared question.
+
+This is an outcome-exposed seven-pair diagnostic, not evidence to change the scorer. Excluded applicability differences can themselves be meaningful, and each pair has a different subset. The resulting conditional scores are neither the original full scores nor directly comparable across pairs. A numerical direction here does not establish full-context comparability, valid evidence or improvement. Recomputing this formula with each report compared to itself reproduced all 14 saved rounded observed scores, but that check does not establish the validity of excluding differing criteria.
+
+[Aggregate](shared-assessed-sensitivity-v1.json). With the retained private WPB directory and reference file, `python -B shared-assessed-sensitivity.py PRIVATE_WPB_DIR PRIVATE_REFERENCE_JSON` reproduces the aggregate; only aggregate counts are printed. It reuses the saved reports and selected reference records and does not replay provider receipts.
