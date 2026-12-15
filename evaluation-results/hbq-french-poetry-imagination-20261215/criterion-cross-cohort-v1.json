@@ -1,0 +1,63 @@
+{
+  "english_cases": 26,
+  "english_prediction_sha256": "4166e29ade216899e7576541422f12d4de1826c1916a1af588989c57da09c4f5",
+  "french_cases": 19,
+  "french_prediction_sha256": "80ab55958e3e16f1fa9e327933ad9b332268acbfdf221669903e4b564d9e75ca",
+  "limitations": [
+    "Different cohorts, poem forms, generator sources, source contexts, reference constructs and prior exposure; not a controlled language test.",
+    "English counts cover all 26 completed poems, not only the 24 poems in strict human-reference pairs.",
+    "The same six question definitions were judged in separate model calls; constant states do not prove correctness or cause."
+  ],
+  "policy": "poetry_criterion_cross_cohort_v1",
+  "states": {
+    "english": {
+      "compression": {
+        "YES": 26
+      },
+      "diction": {
+        "YES": 26
+      },
+      "figurative": {
+        "NOT_APPLICABLE": 8,
+        "YES": 18
+      },
+      "image_concrete": {
+        "YES": 26
+      },
+      "image_relation": {
+        "YES": 26
+      },
+      "no_cliche": {
+        "NO": 1,
+        "YES": 25
+      }
+    },
+    "french": {
+      "compression": {
+        "NO": 17,
+        "YES": 2
+      },
+      "diction": {
+        "NO": 19
+      },
+      "figurative": {
+        "NO": 7,
+        "NOT_APPLICABLE": 4,
+        "YES": 8
+      },
+      "image_concrete": {
+        "NO": 3,
+        "NOT_APPLICABLE": 1,
+        "YES": 15
+      },
+      "image_relation": {
+        "NO": 5,
+        "NOT_APPLICABLE": 1,
+        "YES": 13
+      },
+      "no_cliche": {
+        "NO": 19
+      }
+    }
+  }
+}

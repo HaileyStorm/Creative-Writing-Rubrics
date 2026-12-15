@@ -1,0 +1,216 @@
+{
+  "cases": 19,
+  "criterion_states": {
+    "compression": {
+      "NO": 17,
+      "YES": 2
+    },
+    "diction": {
+      "NO": 19
+    },
+    "figurative": {
+      "NO": 7,
+      "NOT_APPLICABLE": 4,
+      "YES": 8
+    },
+    "image_concrete": {
+      "NO": 3,
+      "NOT_APPLICABLE": 1,
+      "YES": 15
+    },
+    "image_relation": {
+      "NO": 5,
+      "NOT_APPLICABLE": 1,
+      "YES": 13
+    },
+    "no_cliche": {
+      "NO": 19
+    }
+  },
+  "limits": [
+    "Post-hoc criteria and aggregates selected after reader results; no heldout validation.",
+    "Subset scores reuse saved verdicts and weights, exclude unassessed leaves, and are not full CWR scores.",
+    "Imagination is broader than sensory imagery; shared poems and raters create dependent comparisons.",
+    "One source case is held and source survey-column mapping is inferred."
+  ],
+  "matched_image_subset": {
+    "canonical": {
+      "cases": 18,
+      "correct": 58,
+      "credit": 0.4965753424657534,
+      "human_ties": 7,
+      "opposite": 59,
+      "spearman": 0.02958633389361198,
+      "strict_pairs": 146,
+      "ties": 29
+    },
+    "direct": {
+      "cases": 18,
+      "correct": 80,
+      "credit": 0.702054794520548,
+      "human_ties": 7,
+      "opposite": 21,
+      "spearman": 0.5996445158298884,
+      "strict_pairs": 146,
+      "ties": 45
+    },
+    "full_confidence": {
+      "cases": 18,
+      "correct": 70,
+      "credit": 0.4794520547945205,
+      "human_ties": 7,
+      "opposite": 76,
+      "spearman": -0.0373060199730911,
+      "strict_pairs": 146,
+      "ties": 0
+    },
+    "image_confidence": {
+      "cases": 18,
+      "correct": 73,
+      "credit": 0.5102739726027398,
+      "human_ties": 7,
+      "opposite": 70,
+      "spearman": 0.07372809254605675,
+      "strict_pairs": 146,
+      "ties": 3
+    },
+    "image_only": {
+      "cases": 18,
+      "correct": 47,
+      "credit": 0.5616438356164384,
+      "human_ties": 7,
+      "opposite": 29,
+      "spearman": 0.23269940679767084,
+      "strict_pairs": 146,
+      "ties": 70
+    }
+  },
+  "policy": "french_criterion_diagnostic_v1",
+  "prediction_sha256": "80ab55958e3e16f1fa9e327933ad9b332268acbfdf221669903e4b564d9e75ca",
+  "reference_sha256": "6bd7746c170ca7bf28c2250b8db8bc65814de6abc60c1203f6795fd5db7a1472",
+  "results": {
+    "canonical": {
+      "cases": 19,
+      "correct": 63,
+      "credit": 0.48148148148148145,
+      "human_ties": 9,
+      "opposite": 69,
+      "spearman": -0.02457694743372419,
+      "strict_pairs": 162,
+      "ties": 30
+    },
+    "compression": {
+      "cases": 19,
+      "correct": 5,
+      "credit": 0.42592592592592593,
+      "human_ties": 9,
+      "opposite": 29,
+      "spearman": -0.37756055418058665,
+      "strict_pairs": 162,
+      "ties": 128
+    },
+    "diction": {
+      "cases": 19,
+      "correct": 0,
+      "credit": 0.5,
+      "human_ties": 9,
+      "opposite": 0,
+      "spearman": null,
+      "strict_pairs": 162,
+      "ties": 162
+    },
+    "direct": {
+      "cases": 19,
+      "correct": 85,
+      "credit": 0.6759259259259259,
+      "human_ties": 9,
+      "opposite": 28,
+      "spearman": 0.5193169857959493,
+      "strict_pairs": 162,
+      "ties": 49
+    },
+    "figurative": {
+      "cases": 15,
+      "correct": 18,
+      "credit": 0.42424242424242425,
+      "human_ties": 6,
+      "opposite": 33,
+      "spearman": -0.23343464481996165,
+      "strict_pairs": 99,
+      "ties": 48
+    },
+    "image_concrete": {
+      "cases": 18,
+      "correct": 26,
+      "credit": 0.5342465753424658,
+      "human_ties": 7,
+      "opposite": 16,
+      "spearman": 0.14426245016127676,
+      "strict_pairs": 146,
+      "ties": 104
+    },
+    "image_confidence": {
+      "cases": 18,
+      "correct": 73,
+      "credit": 0.5102739726027398,
+      "human_ties": 7,
+      "opposite": 70,
+      "spearman": 0.07372809254605675,
+      "strict_pairs": 146,
+      "ties": 3
+    },
+    "image_only": {
+      "cases": 18,
+      "correct": 47,
+      "credit": 0.5616438356164384,
+      "human_ties": 7,
+      "opposite": 29,
+      "spearman": 0.23269940679767084,
+      "strict_pairs": 146,
+      "ties": 70
+    },
+    "image_relation": {
+      "cases": 18,
+      "correct": 45,
+      "credit": 0.5993150684931506,
+      "human_ties": 7,
+      "opposite": 16,
+      "spearman": 0.3480974809439076,
+      "strict_pairs": 146,
+      "ties": 85
+    },
+    "language_only": {
+      "cases": 19,
+      "correct": 37,
+      "credit": 0.4444444444444444,
+      "human_ties": 9,
+      "opposite": 55,
+      "spearman": -0.1615210732070055,
+      "strict_pairs": 162,
+      "ties": 70
+    },
+    "no_cliche": {
+      "cases": 19,
+      "correct": 0,
+      "credit": 0.5,
+      "human_ties": 9,
+      "opposite": 0,
+      "spearman": null,
+      "strict_pairs": 162,
+      "ties": 162
+    }
+  },
+  "saved_note_literal_counts": {
+    "diction": {
+      "at_least_one_verbatim_poem_quote": 19,
+      "mentions_generic_or_general": 4,
+      "notes": 19
+    },
+    "no_cliche": {
+      "at_least_one_verbatim_poem_quote": 19,
+      "mentions_generic_or_general": 10,
+      "mentions_nature": 1,
+      "notes": 19
+    }
+  }
+}
