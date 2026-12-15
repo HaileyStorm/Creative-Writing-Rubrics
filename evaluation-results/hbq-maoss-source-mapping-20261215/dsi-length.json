@@ -1,0 +1,27 @@
+{
+  "excluded": {
+    "unmatched_text_or_id": 5
+  },
+  "human_rating_fields_decoded": false,
+  "limitations": [
+    "Association with length is indirect evidence only; it does not independently reconstruct DSI or prove that adjacent scores are correctly assigned.",
+    "This is a post-hoc diagnostic on the entire source file, not a model-versus-human evaluation or independent confirmation.",
+    "Full workbook and CSV were read as bytes, but only workbook ID/story and CSV ID/story/DSI fields were decoded."
+  ],
+  "pearson": {
+    "dsi_vs_exact_story_characters": 0.6997652997903383,
+    "dsi_vs_exact_story_words": 0.6456364136502399,
+    "dsi_vs_id_joined_story_characters": 0.008928443104747554,
+    "dsi_vs_id_joined_story_words": 0.01070496000691429
+  },
+  "policy": "maoss_dsi_length_alignment_diagnostic_v1",
+  "rows": 147,
+  "source_csv_sha256": "a8d79a368575e2f51b7f6da9f9b3e148e210313fa6c1fcb31242491406616e00",
+  "spearman": {
+    "dsi_vs_exact_story_characters": 0.7046837369410425,
+    "dsi_vs_exact_story_words": 0.6299204526610259,
+    "dsi_vs_id_joined_story_characters": 0.015234630310281903,
+    "dsi_vs_id_joined_story_words": 0.032042562767695945
+  },
+  "workbook_sha256": "cfa5bb5f00ebd4b425083012302e34c177ad9da69e1910714f5233c9c4625e19"
+}
