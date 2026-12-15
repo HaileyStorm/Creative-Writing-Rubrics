@@ -1,0 +1,96 @@
+{
+  "common": {
+    "direct": {
+      "agree": 3,
+      "credit": 0.6,
+      "n": 5,
+      "opposite": 2,
+      "tie": 0
+    },
+    "feature": {
+      "agree": 4,
+      "credit": 0.8,
+      "n": 5,
+      "opposite": 1,
+      "tie": 0
+    },
+    "length": {
+      "agree": 3,
+      "credit": 0.6,
+      "n": 5,
+      "opposite": 2,
+      "tie": 0
+    }
+  },
+  "completed_pairs": 23,
+  "conditional_pair_bootstrap_95_feature_minus_direct": [
+    0.0,
+    0.6
+  ],
+  "design_sha256": "2e5f5c185c18350116ba3cb623716b46a65dd01c37cdb430ed8dad81ac10f9ec",
+  "feature_minus_direct": 0.2,
+  "feature_minus_length": 0.2,
+  "limits": "Single reader per pair and possibly shared reviewers; same source as exploratory pilot; one-attempt missingness preserved. Conditional pair bootstrap is not independent-reader inference. Narrow screen is not source-independent validation or a release decision.",
+  "metadata": {
+    "direct_order_discordant": 4,
+    "eligible_pairs": 11,
+    "q1_missing": 0,
+    "q1_strict": 15,
+    "q1_tie": 8
+  },
+  "missing_pair_ordinals": [
+    1
+  ],
+  "per_method": {
+    "direct": {
+      "agree": 7,
+      "credit": 0.5833333333333334,
+      "n": 12,
+      "opposite": 5,
+      "tie": 0
+    },
+    "feature": {
+      "agree": 5,
+      "credit": 0.7142857142857143,
+      "n": 7,
+      "opposite": 2,
+      "tie": 0
+    },
+    "length": {
+      "agree": 9,
+      "credit": 0.6,
+      "n": 15,
+      "opposite": 6,
+      "tie": 0
+    }
+  },
+  "plan_sha256": "5bd61cbd95e99416ec5de1bfc030e37d73efc8fb0807238143215d97c6ad1a08",
+  "planned_pairs": 24,
+  "policy": "doc_outline_holdout_continuation_analysis_v1",
+  "prediction_sha256": "cc77e0faca331ccb488186da8742696e6af703d3e943796ed0dcdb16fc54081b",
+  "reference_sha256": "db7eabebe6ddb7c9d24e04802d2db0f307364fe85c9379c386233df915929fe6",
+  "scale": {
+    "ceiling": 0,
+    "eligible": 30,
+    "floor": 0,
+    "near_ceiling_ge_90": 1,
+    "near_floor_le_10": 0
+  },
+  "screen": "insufficient",
+  "secondary_q5": {
+    "feature": {
+      "agree": 4,
+      "credit": 0.8,
+      "n": 5,
+      "opposite": 1,
+      "tie": 0
+    },
+    "length": {
+      "agree": 6,
+      "credit": 0.5454545454545454,
+      "n": 11,
+      "opposite": 5,
+      "tie": 0
+    }
+  }
+}

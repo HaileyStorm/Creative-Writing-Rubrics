@@ -25,3 +25,47 @@ Frozen private selection SHA-256: `ae03cb5bc2a3a72435dd85e7e4aebaa69d8f164e2293c
 ## Incomplete continuation fallback
 
 After the continuation began, and before inspecting its predictions or selected reader answers for this amendment, we prepared an exploratory fallback for a stopped run. If the original worker joins with a failure, completed pairs may be verified and frozen before their selected reader answers are opened; the unfinished pair and held requests remain excluded. Any such report will show the original 24-pair denominator, missing pairs, matched comparisons and ties. It will not evaluate the original feasibility screen or present the partial prefix as confirmation. If the run completes, the original full-run analysis remains the planned analysis.
+
+## Continuation result
+
+The continuation completed **23 of 24 planned pairs**; the interrupted first
+pair remains excluded. All 230 saved continuation request receipts were replayed
+and predictions frozen before the 23 selected reader answers were projected.
+The original command session joined with exit code zero. These are local receipt
+and process observations, not proof of provider backend identity or settlement.
+
+Only **11 pairs** had two eligible standalone-bundle scores. Eligibility required
+`SCORED`, a valid hard gate, at least 0.9 coverage and all four domains active.
+Among the 46 completed outlines, 30 individual scores met those rules. The
+single-reader interest question distinguished 15 pairs and tied eight. Only
+**five** strict-reader pairs had both eligible bundle scores and a consistent
+two-order direct judgment. This falls short of the prespecified minimum of
+18 eligible pairs and eight common strict pairs, so the screen is **insufficient**.
+
+| Same five strict-reader pairs | Agree | Opposite | Pair credit |
+| --- | ---: | ---: | ---: |
+| Standalone bundle | 4 | 1 | 0.80 |
+| Direct pair judge | 3 | 2 | 0.60 |
+| Longer outline | 3 | 2 | 0.60 |
+
+All three methods had zero ties on this matched subset. Across all available
+strict-reader pairs, the bundle agreed on 5/7, the direct judge on 7/12, and
+length on 9/15; those denominators differ and are not a head-to-head comparison.
+Four of 23 direct judgments were inconsistent between presentation orders.
+The bundle-minus-direct matched difference was +0.20, with a descriptive
+5,000-draw pair-bootstrap interval of [0.00, 0.60]. Five pairs are too few for
+a reliable performance conclusion, and resampling pairs does not account for
+shared readers or other source dependence.
+
+The source and task are the same as the earlier exploratory pilot; source-wide
+findings were already known and reader overlap or model-training exposure cannot
+be excluded. This is neither independent-source confirmation nor a reason to
+promote the bundle. The failed original request remains held and was not resent.
+
+The [aggregate](continuation-analysis-v1.json) and
+[analysis source](analyze_continuation_v1.py) contain no individual outlines,
+reader answers or model responses. Reproducing the analysis requires the
+separately retained private frozen plan, predictions, references and design,
+placed with the analysis source under their original filenames; the analysis
+writes a new output exclusively. The aggregate and source do not independently
+replay the native receipts or authenticate the source's reader annotations.
