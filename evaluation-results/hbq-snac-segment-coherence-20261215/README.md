@@ -72,3 +72,27 @@ SHA-256 values in the aggregate, then run `recount.py` in a fresh copy; both
 use create-only outputs. Individual source text, quotations, judgments and
 reader records remain private. The source paper identifies the dataset license
 as CC BY-SA 4.0, which does not itself settle all underlying work rights.
+
+## Post-hoc combination of quotations
+
+Using the same 17 eligible segments, we combined the exact, uniquely locatable
+CWR and direct-judge quotation spans by union. Mean mark-overlap precision /
+recall / F1 was **0.194 / 0.284 / 0.207**, compared with **0.243 / 0.267 /
+0.227** for CWR alone and **0.179 / 0.198 / 0.154** for direct alone. The
+intersection scored 0.228 / 0.181 / 0.174. The unchanged whole-segment
+baseline scored 0.406 / 1.000 / 0.535. Union improved F1 over CWR in one
+segment, tied in 14 and worsened it in two; its mean difference was −0.0205
+with a descriptive segment-bootstrap range of −0.1022 to +0.0407. Against
+whole-segment it was −0.3284 [−0.4802, −0.1777].
+
+This is a post-hoc exploration on the already opened reference marks, not
+an independent test or a new judgment. It uses two model calls rather than
+one, and combining the existing outputs is not evidence that the marks or
+quotations explain the true error. With only 17 selected eligible segments,
+reused readers and unknown vote semantics, the result does not establish
+population performance. It does not meet the earlier practical screen or
+support a scoring change. [Aggregate](quote-combination-v1.json); run
+`python -B analyze_quote_combination.py --study-root <private-study-root>
+--output <new-file.json>` to reproduce from the retained, hash-pinned inputs.
+The published aggregate contains no story text, quotations or individual
+ratings.

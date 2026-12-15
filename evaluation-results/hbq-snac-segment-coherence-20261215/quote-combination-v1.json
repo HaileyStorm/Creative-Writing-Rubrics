@@ -1,0 +1,71 @@
+{
+  "eligible_segments": 17,
+  "exclusions": {
+    "invalid_mark": 2,
+    "no_mark": 5
+  },
+  "limits": "Post-hoc on exposed references; two calls; released marks are incomplete, pairs and raters may be dependent, and 17 selected eligible segments do not support generalization or promotion.",
+  "macro": {
+    "cwr": {
+      "f1": 0.22732481576756974,
+      "precision": 0.2427671149628783,
+      "recall": 0.26738118594835963
+    },
+    "direct": {
+      "f1": 0.15368829692133099,
+      "precision": 0.1789308312756017,
+      "recall": 0.1975734337876663
+    },
+    "intersection": {
+      "f1": 0.1741947762482921,
+      "precision": 0.2280588434517637,
+      "recall": 0.18054645205480224
+    },
+    "union": {
+      "f1": 0.20681833644060862,
+      "precision": 0.19363910278671634,
+      "recall": 0.28440816768122373
+    },
+    "whole_segment": {
+      "f1": 0.5352026629270048,
+      "precision": 0.40626933382506814,
+      "recall": 1.0
+    }
+  },
+  "planned_segments": 24,
+  "policy": "snac_quote_union_development_v1",
+  "predictions_sha256": "1e39031a436429ad954d10869099617b3030d48b94260bd76ff6c06d4e9e1117",
+  "references_sha256": "4dc40f3d6552e780c3a6d26c884c42d83293544d3814a1209dfa0d2b555c3727",
+  "union_minus": {
+    "cwr": {
+      "bootstrap_95_percentile": [
+        -0.10220079033333591,
+        0.040681352352452585
+      ],
+      "losses": 2,
+      "mean": -0.02050647932696111,
+      "ties": 14,
+      "wins": 1
+    },
+    "direct": {
+      "bootstrap_95_percentile": [
+        -0.010637255800899617,
+        0.14194478929978688
+      ],
+      "losses": 2,
+      "mean": 0.05313003951927765,
+      "ties": 13,
+      "wins": 2
+    },
+    "whole_segment": {
+      "bootstrap_95_percentile": [
+        -0.4802204395545909,
+        -0.17769490651446163
+      ],
+      "losses": 14,
+      "mean": -0.3283843264863961,
+      "ties": 1,
+      "wins": 2
+    }
+  }
+}
