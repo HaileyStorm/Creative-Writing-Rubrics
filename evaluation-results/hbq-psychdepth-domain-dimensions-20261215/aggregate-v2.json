@@ -1,0 +1,328 @@
+{
+  "bootstrap": "10000 paired crossed premise and reader resamples; seed 20261215; unadjusted and conditional",
+  "dimensions": {
+    "authenticity": {
+      "credits": {
+        "character": 0.5573333333333333,
+        "cwr": 0.531,
+        "effect": 0.5846666666666667,
+        "fresh": 0.5593333333333333,
+        "holistic": 0.5136666666666667,
+        "language": 0.5213333333333333,
+        "mechanics": 0.405,
+        "movement": 0.5573333333333333,
+        "pds": 0.5236666666666666,
+        "setting": 0.5693333333333334,
+        "task": 0.5696666666666667
+      },
+      "credits_exact": {
+        "character": "209/375",
+        "cwr": "531/1000",
+        "effect": "877/1500",
+        "fresh": "839/1500",
+        "holistic": "1541/3000",
+        "language": "391/750",
+        "mechanics": "81/200",
+        "movement": "209/375",
+        "pds": "1571/3000",
+        "setting": "427/750",
+        "task": "1709/3000"
+      },
+      "focal_paired_crossed_intervals": {
+        "character_minus_cwr": [
+          -0.078,
+          0.132
+        ],
+        "character_minus_pds": [
+          -0.085,
+          0.158
+        ],
+        "effect_minus_cwr": [
+          -0.05566666666666666,
+          0.14533333333333334
+        ],
+        "effect_minus_pds": [
+          -0.01133333333333333,
+          0.13666666666666666
+        ]
+      },
+      "human_ties_among_550_slots": 139,
+      "model_ties_among_110_pairs": {
+        "character": 4,
+        "cwr": 0,
+        "effect": 16,
+        "fresh": 17,
+        "holistic": 101,
+        "language": 1,
+        "mechanics": 15,
+        "movement": 4,
+        "pds": 92,
+        "setting": 6,
+        "task": 0
+      }
+    },
+    "emotion_provoking": {
+      "credits": {
+        "character": 0.554,
+        "cwr": 0.5113333333333333,
+        "effect": 0.562,
+        "fresh": 0.541,
+        "holistic": 0.5193333333333333,
+        "language": 0.501,
+        "mechanics": 0.4093333333333333,
+        "movement": 0.5473333333333333,
+        "pds": 0.5236666666666666,
+        "setting": 0.536,
+        "task": 0.55
+      },
+      "credits_exact": {
+        "character": "277/500",
+        "cwr": "767/1500",
+        "effect": "281/500",
+        "fresh": "541/1000",
+        "holistic": "779/1500",
+        "language": "501/1000",
+        "mechanics": "307/750",
+        "movement": "821/1500",
+        "pds": "1571/3000",
+        "setting": "67/125",
+        "task": "11/20"
+      },
+      "focal_paired_crossed_intervals": {
+        "character_minus_cwr": [
+          -0.04666666666666667,
+          0.158
+        ],
+        "character_minus_pds": [
+          -0.09666666666666666,
+          0.17
+        ],
+        "effect_minus_cwr": [
+          -0.042666666666666665,
+          0.129
+        ],
+        "effect_minus_pds": [
+          -0.06533333333333333,
+          0.14733333333333332
+        ]
+      },
+      "human_ties_among_550_slots": 123,
+      "model_ties_among_110_pairs": {
+        "character": 4,
+        "cwr": 0,
+        "effect": 16,
+        "fresh": 17,
+        "holistic": 101,
+        "language": 1,
+        "mechanics": 15,
+        "movement": 4,
+        "pds": 82,
+        "setting": 6,
+        "task": 0
+      }
+    },
+    "empathy": {
+      "credits": {
+        "character": 0.555,
+        "cwr": 0.5303333333333333,
+        "effect": 0.5973333333333334,
+        "fresh": 0.5613333333333334,
+        "holistic": 0.5126666666666667,
+        "language": 0.4866666666666667,
+        "mechanics": 0.414,
+        "movement": 0.593,
+        "pds": 0.5696666666666667,
+        "setting": 0.5336666666666666,
+        "task": 0.5856666666666667
+      },
+      "credits_exact": {
+        "character": "111/200",
+        "cwr": "1591/3000",
+        "effect": "224/375",
+        "fresh": "421/750",
+        "holistic": "769/1500",
+        "language": "73/150",
+        "mechanics": "207/500",
+        "movement": "593/1000",
+        "pds": "1709/3000",
+        "setting": "1601/3000",
+        "task": "1757/3000"
+      },
+      "focal_paired_crossed_intervals": {
+        "character_minus_cwr": [
+          -0.07533333333333334,
+          0.13
+        ],
+        "character_minus_pds": [
+          -0.114,
+          0.08133333333333333
+        ],
+        "effect_minus_cwr": [
+          -0.01633333333333333,
+          0.157
+        ],
+        "effect_minus_pds": [
+          -0.06133333333333333,
+          0.11866666666666666
+        ]
+      },
+      "human_ties_among_550_slots": 128,
+      "model_ties_among_110_pairs": {
+        "character": 4,
+        "cwr": 0,
+        "effect": 16,
+        "fresh": 17,
+        "holistic": 101,
+        "language": 1,
+        "mechanics": 15,
+        "movement": 4,
+        "pds": 80,
+        "setting": 6,
+        "task": 0
+      }
+    },
+    "engagement": {
+      "credits": {
+        "character": 0.5543333333333333,
+        "cwr": 0.5286666666666666,
+        "effect": 0.607,
+        "fresh": 0.5776666666666667,
+        "holistic": 0.5116666666666667,
+        "language": 0.49633333333333335,
+        "mechanics": 0.373,
+        "movement": 0.579,
+        "pds": 0.5066666666666667,
+        "setting": 0.5716666666666667,
+        "task": 0.6026666666666667
+      },
+      "credits_exact": {
+        "character": "1663/3000",
+        "cwr": "793/1500",
+        "effect": "607/1000",
+        "fresh": "1733/3000",
+        "holistic": "307/600",
+        "language": "1489/3000",
+        "mechanics": "373/1000",
+        "movement": "579/1000",
+        "pds": "38/75",
+        "setting": "343/600",
+        "task": "226/375"
+      },
+      "focal_paired_crossed_intervals": {
+        "character_minus_cwr": [
+          -0.055,
+          0.11333333333333334
+        ],
+        "character_minus_pds": [
+          -0.050666666666666665,
+          0.14166666666666666
+        ],
+        "effect_minus_cwr": [
+          -0.0029999999999999975,
+          0.15833333333333333
+        ],
+        "effect_minus_pds": [
+          0.0036666666666666666,
+          0.192
+        ]
+      },
+      "human_ties_among_550_slots": 101,
+      "model_ties_among_110_pairs": {
+        "character": 4,
+        "cwr": 0,
+        "effect": 16,
+        "fresh": 17,
+        "holistic": 101,
+        "language": 1,
+        "mechanics": 15,
+        "movement": 4,
+        "pds": 105,
+        "setting": 6,
+        "task": 0
+      }
+    },
+    "narrative_complexity": {
+      "credits": {
+        "character": 0.5456666666666666,
+        "cwr": 0.5133333333333333,
+        "effect": 0.565,
+        "fresh": 0.5243333333333333,
+        "holistic": 0.511,
+        "language": 0.4683333333333333,
+        "mechanics": 0.399,
+        "movement": 0.5613333333333334,
+        "pds": 0.5776666666666667,
+        "setting": 0.5273333333333333,
+        "task": 0.5513333333333333
+      },
+      "credits_exact": {
+        "character": "1637/3000",
+        "cwr": "77/150",
+        "effect": "113/200",
+        "fresh": "1573/3000",
+        "holistic": "511/1000",
+        "language": "281/600",
+        "mechanics": "399/1000",
+        "movement": "421/750",
+        "pds": "1733/3000",
+        "setting": "791/1500",
+        "task": "827/1500"
+      },
+      "focal_paired_crossed_intervals": {
+        "character_minus_cwr": [
+          -0.057,
+          0.12833333333333333
+        ],
+        "character_minus_pds": [
+          -0.12533333333333332,
+          0.05
+        ],
+        "effect_minus_cwr": [
+          -0.035333333333333335,
+          0.142
+        ],
+        "effect_minus_pds": [
+          -0.15333333333333335,
+          0.10433333333333333
+        ]
+      },
+      "human_ties_among_550_slots": 121,
+      "model_ties_among_110_pairs": {
+        "character": 4,
+        "cwr": 0,
+        "effect": 16,
+        "fresh": 17,
+        "holistic": 101,
+        "language": 1,
+        "mechanics": 15,
+        "movement": 4,
+        "pds": 55,
+        "setting": 6,
+        "task": 0
+      }
+    }
+  },
+  "domains": [
+    "task",
+    "character",
+    "movement",
+    "language",
+    "setting",
+    "effect",
+    "fresh",
+    "mechanics",
+    "holistic"
+  ],
+  "limitations": [
+    "Post-hoc 45 overlapping domain-by-dimension comparisons on an already exposed, nonrandom panel.",
+    "CWR domain scores normalize saved observed points by nominal points; applicability and question coverage vary. Domain scores do not include overall penalties and are not independent judgments.",
+    "Different constructs, prompts, batch sizes, model contexts, source display and encoding limit comparisons.",
+    "Repeated stories and readers mean pair slots are dependent. No causal, population, human-validation or promotion claim follows."
+  ],
+  "pairs": 110,
+  "policy": "psychdepth_domain_dimension_diagnostic_v2",
+  "premises": 10,
+  "reader_pair_slots_per_dimension": 550,
+  "readers": 5,
+  "stories": 51
+}

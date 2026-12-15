@@ -149,3 +149,5 @@ and [GPT-3.5](https://github.com/PlusLabNLP/psychdepth/blob/dcdbb4fa2ae63fc347cd
 The inputs needed to reconstruct the CWR/reader joins remain local. An independent
 local direct-CSV recount matched the four exact credits and tie counts; neither
 calculation authenticates the historical author calls or reader display.
+
+A [post-hoc CWR domain comparison](../hbq-psychdepth-domain-dimensions-20261215/) also examines the same five reader dimensions and reports the complete domain matrix and its limitations.
