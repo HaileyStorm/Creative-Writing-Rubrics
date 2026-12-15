@@ -12,4 +12,12 @@ The first collection attempt stopped on the first outline of the first pair when
 
 The original source outlines, prompts, individual responses and ratings remain private. The exact selected inputs, request plan and failure evidence are retained locally.
 
+Windows power-event timestamps show two Modern Standby intervals overlapping the timed-out batch, including a lid-triggered entry. This is a plausible contributing circumstance, not proof of the cause.
+
+## Prespecified continuation
+
+A separate continuation is prepared for the original pairs 2–24 only: 23 pairs and 230 planned single-attempt requests. It excludes the entire first pair and preserves the failed request and all earlier evidence. It retains the original model, inputs, scoring, comparator, analysis rules and thresholds, including the 18-of-24 eligibility requirement; missingness remains 1/24 even if every remaining pair completes. No selected reader answers or comparative results were used to select this continuation. The continuation plan was recorded before these new requests; it is not an independent-source study.
+
+Private continuation specification SHA-256: `2c7813436508bca2ddf89de0b4b07eaf910fb2656c3dfecf730ee466fb9ad6d7`.
+
 Frozen private selection SHA-256: `ae03cb5bc2a3a72435dd85e7e4aebaa69d8f164e2293c948a7b811649702d420`. Prepared request plan SHA-256: `5bd61cbd95e99416ec5de1bfc030e37d73efc8fb0807238143215d97c6ad1a08`. Published experimental bundle SHA-256: `d693b1f5549b3e1c3b42c471af5fe246e8f7d3ff0236ba078eca89e0a447535e`. The original 16-pair selection was reproduced and excluded before this reserve was created.
