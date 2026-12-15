@@ -1,0 +1,70 @@
+{
+  "cannot_assess_by_question_and_observed_eligibility": {
+    "core.length_and_scope_fit.no_padding": {
+      "eligible": 4,
+      "provisional": 3
+    },
+    "core.length_and_scope_fit.no_underbuild": {
+      "eligible": 3,
+      "provisional": 2
+    },
+    "craft.narrative.character_arc.baseline": {
+      "provisional": 5
+    },
+    "craft.narrative.character_arc.consequences": {
+      "eligible": 1,
+      "provisional": 5
+    },
+    "craft.narrative.character_arc.end_state": {
+      "eligible": 7,
+      "provisional": 10
+    },
+    "craft.narrative.character_arc.rate": {
+      "eligible": 14,
+      "provisional": 16
+    },
+    "craft.narrative.character_arc.resistance": {
+      "eligible": 7,
+      "provisional": 11
+    },
+    "craft.narrative.character_arc.turns": {
+      "provisional": 6
+    },
+    "craft.narrative.plot_and_causality.no_convenience": {
+      "eligible": 6,
+      "provisional": 9
+    }
+  },
+  "completed_outlines": 46,
+  "completed_pairs": 23,
+  "domains_with_cannot_assess": {
+    "arcs": 33,
+    "causality": 15,
+    "task": 7
+  },
+  "inactive_domains": 0,
+  "limits": "Hypothetical scenarios only change whether previously unassessed weight counts as assessed. They do not establish the correct verdict, model ability, improved quality, actual eligibility, human alignment, or a valid change to the frozen study.",
+  "missing_original_pairs": 1,
+  "planned_pairs": 24,
+  "policy": "outline_coverage_diagnosis_v1",
+  "predictions_sha256": "cc77e0faca331ccb488186da8742696e6af703d3e943796ed0dcdb16fc54081b",
+  "provisional_outlines": 16,
+  "scenarios": {
+    "observed": {
+      "eligible_outlines": 30,
+      "eligible_pairs": 11
+    },
+    "resolve_all_arc_unknowns": {
+      "eligible_outlines": 46,
+      "eligible_pairs": 23
+    },
+    "resolve_all_causality_unknowns": {
+      "eligible_outlines": 36,
+      "eligible_pairs": 15
+    },
+    "resolve_rate_only": {
+      "eligible_outlines": 40,
+      "eligible_pairs": 18
+    }
+  }
+}

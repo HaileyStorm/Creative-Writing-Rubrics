@@ -69,3 +69,37 @@ separately retained private frozen plan, predictions, references and design,
 placed with the analysis source under their original filenames; the analysis
 writes a new output exclusively. The aggregate and source do not independently
 replay the native receipts or authenticate the source's reader annotations.
+
+
+## Why coverage was insufficient
+
+All 16 nonqualifying outlines had `PROVISIONAL` status because coverage was
+below 0.90; all four domains were active on all 46 outlines. The character-arc
+domain contained an unassessed question in 33 outlines, compared with 15 for
+causality and seven for task/scope. These categories overlap.
+
+The arc-rate question was `CANNOT_ASSESS` in **all 16 provisional outlines**
+and 14 of the 30 eligible outlines. Two other arc questions were unassessed
+in 10 or more provisional outlines: resistance (11) and end state (10). The
+causality question about contrived outcomes was unassessed
+in nine. An unassessed answer can be appropriate when the outline does not
+contain the needed information; these counts do not establish a wrong judgment.
+
+As a **post-hoc mathematical sensitivity**, suppose the rate-of-change
+question's missing weight could be validly assessed, while every other saved
+verdict stayed fixed. Ten of the 16 provisional outlines would meet the
+coverage cutoff, and availability would rise from 11 to 18 of the 23 completed
+pairs. Resolving *all* currently unassessed character-arc weight in the same
+hypothetical would yield 46 of 46 outlines and 23 pairs. These are coverage
+calculations only: no question has actually been reassessed, and they do not
+show whether the information exists, which answer is correct, whether scores
+or human alignment would improve, or whether the original feasibility screen
+would pass. The held first pair is still missing. The practical next test is
+whether an outline-specific arc question can be answered reliably from this
+kind of input without treating absent evidence as a positive or negative fact.
+
+The [aggregate](coverage-diagnosis-v1.json) and
+[reproducer](coverage_diagnosis_v1.py) use the previously frozen, receipt-replayed
+private predictions. They do not use reader answers and do not include outlines
+or individual model responses. They do not independently reauthenticate those
+receipts. Original outcomes and the 0.90 threshold remain unchanged.
