@@ -30,3 +30,20 @@ The ranking result does not establish that the projection's values match readers
 A paired 5,000-draw story bootstrap within each language gives descriptive 95% percentile ranges of **+0.0147 to +0.0402** for projection-minus-direct error and **−0.0277 to −0.0200** for projection-minus-canonical error. These are conditional on the selected stories and fixed reader means; readers, source selection and the two held cases are not resampled. The comparison was chosen after the ranking results and assumes the endpoints and spacing of different scales can be aligned. The projection is built from self-reported confidence rather than a requested reader rating. These figures do not establish probability calibration, population-wide error, or independent confirmation.
 
 The [aggregate](absolute_scale.json) and [reproducer](absolute_scale.py) use only the previously frozen private predictions and selected reader means. To reproduce: `python -B absolute_scale.py --study-root <private-study-root> --output <new-file.json>`. No new model judgments or reader ratings were collected.
+
+## Post-hoc source-specific offset
+
+We fitted one global offset using the earlier 35-story IDEST development sample: the equal-language mean of reader-minus-projection was **−0.1650** on the mapped 0–1 scale. We then applied that same offset to the 70 later stories, clipping to 0–1. As a stronger simple control, we also fitted a **constant reader mean of 0.8042** on the same earlier sample. No judge model was retrained.
+
+| Predictor on later 70 stories | Equal-language mean absolute error |
+| --- | ---: |
+| Original confidence projection | 0.1632 |
+| Projection plus earlier-sample offset | 0.0488 |
+| Earlier-sample constant reader mean | 0.0632 |
+| Direct rating | 0.1356 |
+
+No later case was clipped, so the offset changed no within-language pair order or ranking credit. A paired 5,000-draw bootstrap resampling stories separately in each cohort and language, and refitting the offset and constant each draw, gave a descriptive 95% range of **−0.0222 to −0.0076** for shifted-minus-constant error and **−0.1007 to −0.0711** versus direct. The shift's error was below the constant in each observed language group.
+
+This analysis was designed **after both sets of reader outcomes were already open**. The later stories are text-distinct, but the same source, populations, rating scale and possibly readers are shared; it is not independent confirmation. The offset uses human reference data and is not available for an unrelated source without such data. The affine mapping assumes comparable endpoints and spacing; the bootstrap does not resample readers or sources. It demonstrates that a source-specific offset can improve this descriptive scale match, not a generally calibrated probability or a deployable correction. The earlier ranking screen, missing cases, and all original predictions remain unchanged.
+
+[Aggregate](source_shift.json); with both retained private study directories, reproduce with `python -B source_shift.py --training-root <earlier-study> --holdout-root <holdout-study> --output <new-file.json>`. The script verifies the frozen input hashes and exact-text non-overlap; it does not authenticate rater independence or provider execution.

@@ -1,0 +1,83 @@
+{
+  "bootstrap": {
+    "draws": 5000,
+    "intervals": {
+      "shifted_minus_constant": [
+        -0.02219586554285937,
+        -0.007557537060210333
+      ],
+      "shifted_minus_direct": [
+        -0.1006912683802691,
+        -0.07106844721152447
+      ],
+      "shifted_minus_projection": [
+        -0.12563374626587892,
+        -0.09986510734152412
+      ]
+    },
+    "seed": 20261215
+  },
+  "changed_within_language_pairs": 0,
+  "clipped_later_cases": 0,
+  "later_cases": 70,
+  "later_mae": {
+    "constant": 0.06319562672316918,
+    "direct": 0.13558242037657828,
+    "projection": 0.16316990187485342,
+    "shifted": 0.048847913122406245
+  },
+  "later_mae_per_language": {
+    "Finnish": {
+      "constant": 0.07396392607272723,
+      "direct": 0.12188533060227275,
+      "projection": 0.109158057875,
+      "shifted": 0.05584874953959406
+    },
+    "French": {
+      "constant": 0.04977377619545453,
+      "direct": 0.11509387351136363,
+      "projection": 0.15191909163689135,
+      "shifted": 0.04128195204567186
+    },
+    "German": {
+      "constant": 0.05629046242083333,
+      "direct": 0.1425715716875,
+      "projection": 0.18900862019111198,
+      "shifted": 0.048374697259912836
+    },
+    "Portuguese": {
+      "constant": 0.059667549266666696,
+      "direct": 0.13311624591666668,
+      "projection": 0.18155922837280702,
+      "shifted": 0.03972050885846807
+    },
+    "Spanish": {
+      "constant": 0.049495637327083314,
+      "direct": 0.15840785573958335,
+      "projection": 0.15199037208639707,
+      "shifted": 0.04593375408762255
+    },
+    "Turkish": {
+      "constant": 0.08998240905624999,
+      "direct": 0.14241964480208333,
+      "projection": 0.19538404108691307,
+      "shifted": 0.06192781694316809
+    }
+  },
+  "limitations": [
+    "Post-hoc, same-source analysis; later outcomes were already open when designed.",
+    "Correction and constant fitted on earlier reader means; no judge model trained.",
+    "Scale mapping assumes comparable 0\u20131 endpoints and intervals.",
+    "Story bootstrap refits the shift but not reader, source or selection uncertainty.",
+    "Shared raters or source effects may span both cohorts; not independent validation."
+  ],
+  "training_cases": 35,
+  "training_correction": -0.16500680741459406,
+  "training_mae": {
+    "constant": 0.05615046038583333,
+    "direct": 0.12779370111944444,
+    "projection": 0.16500680741459406,
+    "shifted": 0.05093025369378255
+  },
+  "training_reference_constant": 0.804150743325
+}
