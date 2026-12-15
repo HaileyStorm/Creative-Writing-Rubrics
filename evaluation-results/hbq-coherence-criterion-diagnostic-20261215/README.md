@@ -1,10 +1,10 @@
 # Which coherence criteria distinguish these stories?
 
-An exploratory replay of two completed comparisons suggests a narrower
+An exploratory replay of completed comparisons suggests a narrower
 local-sequence signal is worth testing, but it does not establish that removing
 criteria would improve CWR. The signal performed better than the full
-confidence projection on one panel and worse on the other. It was selected
-after seeing both panels' human references.
+confidence projection on some panels and worse on others. It was selected
+after seeing the human references.
 
 The original studies applied the same seven-question CWR comprehensibility
 diagnostic to [49 CoheSentia stories](../hbq-cohesentia-coherence-20261215/README.md)
@@ -21,6 +21,16 @@ probability.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | CoheSentia | 815 / 1,176 | 0.8534 | 0.9018 | 0.8736 | 0.9141 |
 | Plot-guided | 718 / 780 | 0.6581 | 0.8071 | 0.8454 | 0.7890 |
+
+In a further replay of [Next Chapter](../hbq-nextchapter-coherence-20261214/README.md),
+the crowd panel has 47/48 usable stories and 61 strict pairs across 12 contexts:
+equal-context credits are 0.7611 canonical, 0.7833 full projection, 0.8028
+local sequence and 0.7889 direct. The in-house panel has 48/48 stories and 68
+strict pairs across 12 contexts: the respective credits are 0.7319, 0.7472,
+0.6958 and 0.7639. These are averages over contexts rather than pooled-pair
+credits, and the source's released scalar aggregation is unspecified. The
+opposite direction across these panels is another reason not to treat the
+Plot-guided result as a general advantage.
 
 Values are ordering credit: a matching order earns 1, a model tie earns 0.5,
 and an opposite order earns 0; reference ties are excluded. The CoheSentia
@@ -50,10 +60,11 @@ confirmation, a revised rubric, or a release decision. A shorter prompt may
 change the judgment; this analysis cannot measure that effect or any savings.
 
 [CoheSentia aggregate](aggregate.json) · [Plot-guided aggregate](plotguided.json)
-· [CoheSentia recount](recount.json) · [Plot-guided recount](plotguided-recount.json).
+· [Next Chapter aggregate](nextchapter.json) · [CoheSentia recount](recount.json)
+· [Plot-guided recount](plotguided-recount.json).
 The recounts independently verify the highlighted pair partitions and
 intentional-difficulty state counts, not provider execution or every
-alternative. The four accompanying scripts reproduce these aggregate-only
+alternative. The accompanying scripts reproduce these aggregate-only
 outputs from the separately retained private study directories; preserve their
 hash-bound input files and the sibling directory names referenced by the
 scripts. No individual stories, reader values or model quotations are included.

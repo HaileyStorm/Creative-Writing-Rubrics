@@ -1,0 +1,99 @@
+{
+  "intentional_difficulty_states": {
+    "CANNOT_ASSESS": 35,
+    "NO": 28,
+    "NOT_APPLICABLE": 19,
+    "YES": 13
+  },
+  "limits": "Post-hoc already opened source; score is extracted from a seven-question prompt. Each context contributes equally; pairs share stories and readers.",
+  "policy": "nextchapter_criterion_diagnostic_v1",
+  "populations": {
+    "crowdsource": {
+      "cases": 47,
+      "contexts": 12,
+      "human_ties": 8,
+      "methods": {
+        "canonical": {
+          "counts": {
+            "correct": 45,
+            "opposite": 13,
+            "tie": 3
+          },
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7611111111111111
+        },
+        "direct": {
+          "counts": {
+            "correct": 46,
+            "opposite": 10,
+            "tie": 5
+          },
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7888888888888889
+        },
+        "full": {
+          "counts": {
+            "correct": 48,
+            "opposite": 13
+          },
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7833333333333333
+        },
+        "local": {
+          "counts": {
+            "correct": 50,
+            "opposite": 11
+          },
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.8027777777777778
+        }
+      },
+      "strict_pairs": 61
+    },
+    "inhouse": {
+      "cases": 48,
+      "contexts": 12,
+      "human_ties": 4,
+      "methods": {
+        "canonical": {
+          "counts": {
+            "correct": 46,
+            "opposite": 16,
+            "tie": 6
+          },
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7319444444444444
+        },
+        "direct": {
+          "counts": {
+            "correct": 48,
+            "opposite": 13,
+            "tie": 7
+          },
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7638888888888888
+        },
+        "full": {
+          "counts": {
+            "correct": 50,
+            "opposite": 18
+          },
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7472222222222222
+        },
+        "local": {
+          "counts": {
+            "correct": 45,
+            "opposite": 19,
+            "tie": 4
+          },
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.6958333333333333
+        }
+      },
+      "strict_pairs": 68
+    }
+  },
+  "prediction_sha256": "a5b4dc12beb8e896119adf5c33103dd5772941b68b0fe570e76b39afdc4fe1da",
+  "reference_sha256": "779199442f2f3c0dc0d3413858cf2fc95208d5fdd463710bc9f4e2885b051a67"
+}
