@@ -1,0 +1,17 @@
+# Experimental outline-planning bundle
+
+This optional bundle is a research starting point for a single plot outline and its premise when the intended form and length are not specified. It selects existing task/scope, skeleton, causal-plot and character-arc questions. It omits the skeleton's intended-form/length proportion question and the full bundle's audience, prose pacing, holistic and project-fidelity domains. It has no penalty modules. These omissions do not mean the missing qualities are unimportant, and this is not a complete outline-quality or reader-interest score.
+
+The bundle is deliberately separate from the default catalog: it is used only when a caller explicitly supplies this file. It does not modify `default.coarse_outline`, historical scores or automatic routing. Do not use it when the task supplies a meaningful form or length requirement; use a suitable full or custom evaluation instead.
+
+From the repository root, compile it with the normal CLI:
+
+```bash
+cwr --bundles examples/experimental-outline-planning/bundles.json compile experimental.unspecified_outline_planning_v1 -o outline-packet.json
+```
+
+The regular scorer can reallocate points from an entirely inactive domain. **`SCORED` alone therefore does not establish that all four domains were assessed.** The exploratory comparison below required each of the four domains to be active, valid hard gates and at least 0.90 weighted coverage. Inspect the individual domain coverage, applicability and evidence before interpreting any score. The 0.90 threshold is an operational convention, not a calibrated measure of reliability.
+
+The bundle follows a post-hoc projection of existing full-rubric judgments. On 30 selected short outlines the projection was available on 22; on only two strict reader-preference pairs with an order-consistent direct comparison, both methods agreed with the reader. Those counts are too small to establish an advantage. The bundle's actual judge prompt is shorter and may elicit different verdicts; it has not been evaluated as a standalone prompt, validated on an independent human-reference cohort, or shown to improve alignment, cross-form validity or revision utility. See the [development study](../../evaluation-results/hbq-doc-plot-preference-20261215/README.md).
+
+The default bundle and previously saved reports remain the appropriate source for their original evaluation. This example is not a new release or a replacement for the canonical rubric. Retain the exact bundle, task contract and input provenance for any separate experiment.
