@@ -1,0 +1,161 @@
+{
+  "cwr_coverage_max": 1.0,
+  "cwr_coverage_min": 1.0,
+  "direct_minus_cwr": 0.28762541806020064,
+  "direct_minus_cwr_poem_bootstrap_95": [
+    0.14335664335664333,
+    0.42013888888888884
+  ],
+  "direct_minus_words": 0.03177257525083612,
+  "distributions": {
+    "canonical": {
+      "all_available": {
+        "available": 25,
+        "ceiling": 17,
+        "distinct_values": 4,
+        "floor": 0,
+        "maximum": 100.0,
+        "minimum": 63.1579,
+        "near_ceiling": 17,
+        "near_floor": 0
+      },
+      "matched": {
+        "available": 25,
+        "ceiling": 17,
+        "distinct_values": 4,
+        "floor": 0,
+        "maximum": 100.0,
+        "minimum": 63.1579,
+        "near_ceiling": 17,
+        "near_floor": 0
+      }
+    },
+    "direct": {
+      "all_available": {
+        "available": 25,
+        "ceiling": 0,
+        "distinct_values": 5,
+        "floor": 0,
+        "maximum": 6.0,
+        "minimum": 2.0,
+        "near_ceiling": 0,
+        "near_floor": 0
+      },
+      "matched": {
+        "available": 25,
+        "ceiling": 0,
+        "distinct_values": 5,
+        "floor": 0,
+        "maximum": 6.0,
+        "minimum": 2.0,
+        "near_ceiling": 0,
+        "near_floor": 0
+      }
+    },
+    "source_dsi": {
+      "all_available": {
+        "available": 25,
+        "distinct_values": 8,
+        "maximum": 0.82,
+        "minimum": 0.67
+      },
+      "matched": {
+        "available": 25,
+        "distinct_values": 8,
+        "maximum": 0.82,
+        "minimum": 0.67
+      }
+    },
+    "source_ld": {
+      "all_available": {
+        "available": 25,
+        "distinct_values": 17,
+        "maximum": 0.97,
+        "minimum": 0.5
+      },
+      "matched": {
+        "available": 25,
+        "distinct_values": 17,
+        "maximum": 0.97,
+        "minimum": 0.5
+      }
+    },
+    "words": {
+      "all_available": {
+        "available": 25,
+        "distinct_values": 21,
+        "maximum": 72.0,
+        "minimum": 26.0
+      },
+      "matched": {
+        "available": 25,
+        "distinct_values": 21,
+        "maximum": 72.0,
+        "minimum": 26.0
+      }
+    }
+  },
+  "duplicated_rows_excluded": 4,
+  "lexical_sha256": "b0a691600e24552afba5d7b77659d52be0d3f28cbd6b38f8d06b370e1d38ae64",
+  "limitations": [
+    "Repeated readers and dependent pairs; resampling is conditional on poems and observed reader means.",
+    "PDF extraction does not authenticate historical presentation; model and human protocols differ.",
+    "No expert, full-rubric, causal, independent-confirmation or release claim."
+  ],
+  "matched_poems": 25,
+  "methods_common_pairs": {
+    "canonical": {
+      "agree": 61,
+      "credit": 0.45484949832775917,
+      "opposite": 88,
+      "reference_ties": 1,
+      "strict_pairs": 299,
+      "ties": 150
+    },
+    "direct": {
+      "agree": 192,
+      "credit": 0.7424749163879598,
+      "opposite": 47,
+      "reference_ties": 1,
+      "strict_pairs": 299,
+      "ties": 60
+    },
+    "source_dsi": {
+      "agree": 129,
+      "credit": 0.5250836120401338,
+      "opposite": 114,
+      "reference_ties": 1,
+      "strict_pairs": 299,
+      "ties": 56
+    },
+    "source_ld": {
+      "agree": 77,
+      "credit": 0.27424749163879597,
+      "opposite": 212,
+      "reference_ties": 1,
+      "strict_pairs": 299,
+      "ties": 10
+    },
+    "words": {
+      "agree": 210,
+      "credit": 0.7107023411371237,
+      "opposite": 84,
+      "reference_ties": 1,
+      "strict_pairs": 299,
+      "ties": 5
+    }
+  },
+  "missing_reference_keys": 2,
+  "planned_poems": 25,
+  "policy": "chaudhuri_poetry_vividness_analysis_v1",
+  "prediction_sha256": "2ac0e25e51f05994005514d7ded8e1caf28eccfa448f5a5d439813f9a1a47e47",
+  "reference_sha256": "820644d012289f40cf6179aa2771c97a81e42aa37e5aafbe57f51afa9a68e208",
+  "screen": "passed",
+  "secondary_controls": [
+    "Source LD and DSI values were exposed before selection; higher-is-more-vivid is a descriptive assumption."
+  ],
+  "valid_rating_counts": {
+    "92": 1,
+    "96": 24
+  }
+}
