@@ -1,0 +1,36 @@
+{
+  "coverage_threshold": 0.9,
+  "excluded_question_states": {
+    "also_without_authoritative_outline": {
+      "CANNOT_ASSESS": 48,
+      "NO": 2,
+      "NOT_APPLICABLE": 40
+    },
+    "without_manuscript_and_ledger": {
+      "CANNOT_ASSESS": 31,
+      "NOT_APPLICABLE": 29
+    }
+  },
+  "limitations": "Post-hoc recomputation of coverage from reported weights and saved verdicts; not rescoring, new judgments, human alignment, a candidate admission policy, or authorization to alter original statuses.",
+  "outlines": 30,
+  "pairs": 15,
+  "policy": "doc_outline_coverage_subset_sensitivity_v1",
+  "prediction_sha256": "324257298df306a14e57b62326457fbaf2a58c3ec3ffd849c5d74046ab04b236",
+  "summary": {
+    "also_without_authoritative_outline": {
+      "eligible_outlines": 9,
+      "eligible_pairs": 3,
+      "near_threshold": 0
+    },
+    "baseline": {
+      "eligible_outlines": 6,
+      "eligible_pairs": 1,
+      "near_threshold": 0
+    },
+    "without_manuscript_and_ledger": {
+      "eligible_outlines": 9,
+      "eligible_pairs": 3,
+      "near_threshold": 0
+    }
+  }
+}

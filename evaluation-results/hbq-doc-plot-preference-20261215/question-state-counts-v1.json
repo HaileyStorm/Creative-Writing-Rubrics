@@ -1,0 +1,337 @@
+{
+  "domain_questions": 78,
+  "limits": "Counts of saved judgments only; applicability, evidential support and human alignment are not verified.",
+  "outlines": 30,
+  "policy": "doc_plot_question_state_counts_v1",
+  "prediction_sha256": "324257298df306a14e57b62326457fbaf2a58c3ec3ffd849c5d74046ab04b236",
+  "questions": {
+    "core.audience_and_purpose_fit.complexity": {
+      "CANNOT_ASSESS": 26,
+      "YES": 4
+    },
+    "core.audience_and_purpose_fit.explanation": {
+      "CANNOT_ASSESS": 12,
+      "NO": 16,
+      "YES": 2
+    },
+    "core.audience_and_purpose_fit.genre_signals": {
+      "NO": 11,
+      "YES": 19
+    },
+    "core.audience_and_purpose_fit.intensity": {
+      "CANNOT_ASSESS": 21,
+      "YES": 9
+    },
+    "core.audience_and_purpose_fit.length": {
+      "CANNOT_ASSESS": 6,
+      "YES": 24
+    },
+    "core.audience_and_purpose_fit.tone": {
+      "CANNOT_ASSESS": 1,
+      "YES": 29
+    },
+    "core.audience_and_purpose_fit.use_context": {
+      "NO": 23,
+      "YES": 7
+    },
+    "core.audience_and_purpose_fit.vocabulary": {
+      "NO": 3,
+      "YES": 27
+    },
+    "core.holistic_artistic_success.threshold_1_functional": {
+      "YES": 30
+    },
+    "core.holistic_artistic_success.threshold_2_effective": {
+      "NO": 30
+    },
+    "core.holistic_artistic_success.threshold_3_keepworthy": {
+      "NO": 30
+    },
+    "core.holistic_artistic_success.threshold_4_exceptional": {
+      "NO": 30
+    },
+    "core.internal_logic_and_plausibility.causality": {
+      "CANNOT_ASSESS": 2,
+      "NO": 24,
+      "YES": 4
+    },
+    "core.internal_logic_and_plausibility.consequences": {
+      "CANNOT_ASSESS": 6,
+      "NO": 11,
+      "YES": 13
+    },
+    "core.internal_logic_and_plausibility.genre_standard": {
+      "YES": 30
+    },
+    "core.internal_logic_and_plausibility.motivation": {
+      "CANNOT_ASSESS": 2,
+      "NO": 5,
+      "YES": 23
+    },
+    "core.internal_logic_and_plausibility.physical": {
+      "YES": 30
+    },
+    "core.internal_logic_and_plausibility.social": {
+      "CANNOT_ASSESS": 3,
+      "NO": 5,
+      "YES": 22
+    },
+    "core.internal_logic_and_plausibility.world_rules": {
+      "CANNOT_ASSESS": 17,
+      "NO": 2,
+      "NOT_APPLICABLE": 5,
+      "YES": 6
+    },
+    "core.length_and_scope_fit.density": {
+      "NO": 26,
+      "YES": 4
+    },
+    "core.length_and_scope_fit.development": {
+      "NO": 29,
+      "YES": 1
+    },
+    "core.length_and_scope_fit.ending": {
+      "NO": 23,
+      "YES": 7
+    },
+    "core.length_and_scope_fit.form": {
+      "YES": 30
+    },
+    "core.length_and_scope_fit.no_padding": {
+      "CANNOT_ASSESS": 7,
+      "NO": 5,
+      "YES": 18
+    },
+    "core.length_and_scope_fit.no_underbuild": {
+      "CANNOT_ASSESS": 2,
+      "NO": 27,
+      "YES": 1
+    },
+    "core.length_and_scope_fit.operation": {
+      "NO": 2,
+      "YES": 28
+    },
+    "core.project_and_source_fidelity.conflict_report": {
+      "NOT_APPLICABLE": 30
+    },
+    "core.project_and_source_fidelity.no_invention": {
+      "NO": 1,
+      "YES": 29
+    },
+    "core.project_and_source_fidelity.outline": {
+      "CANNOT_ASSESS": 17,
+      "NO": 2,
+      "NOT_APPLICABLE": 11
+    },
+    "core.project_and_source_fidelity.prior_text": {
+      "NOT_APPLICABLE": 30
+    },
+    "core.project_and_source_fidelity.research": {
+      "NOT_APPLICABLE": 30
+    },
+    "core.project_and_source_fidelity.sheets": {
+      "NO": 5,
+      "NOT_APPLICABLE": 20,
+      "YES": 5
+    },
+    "core.project_and_source_fidelity.source_facts": {
+      "NO": 6,
+      "YES": 24
+    },
+    "core.project_and_source_fidelity.timeline": {
+      "CANNOT_ASSESS": 5,
+      "NO": 5,
+      "NOT_APPLICABLE": 3,
+      "YES": 17
+    },
+    "core.project_and_source_fidelity.user_decisions": {
+      "CANNOT_ASSESS": 4,
+      "NOT_APPLICABLE": 22,
+      "YES": 4
+    },
+    "core.task_and_brief_fidelity.completion_flag": {
+      "NO": 8,
+      "NOT_APPLICABLE": 22
+    },
+    "core.task_and_brief_fidelity.intervention": {
+      "CANNOT_ASSESS": 1,
+      "NO": 2,
+      "YES": 27
+    },
+    "core.task_and_brief_fidelity.no_meta_substitution": {
+      "YES": 30
+    },
+    "craft.narrative.character_arc.baseline": {
+      "NO": 1,
+      "YES": 29
+    },
+    "craft.narrative.character_arc.consequences": {
+      "CANNOT_ASSESS": 4,
+      "YES": 26
+    },
+    "craft.narrative.character_arc.end_state": {
+      "CANNOT_ASSESS": 14,
+      "YES": 16
+    },
+    "craft.narrative.character_arc.local_contribution": {
+      "NOT_APPLICABLE": 30
+    },
+    "craft.narrative.character_arc.pressure": {
+      "YES": 30
+    },
+    "craft.narrative.character_arc.rate": {
+      "CANNOT_ASSESS": 16,
+      "NO": 2,
+      "YES": 12
+    },
+    "craft.narrative.character_arc.resistance": {
+      "CANNOT_ASSESS": 12,
+      "NO": 1,
+      "YES": 17
+    },
+    "craft.narrative.character_arc.turns": {
+      "CANNOT_ASSESS": 5,
+      "YES": 25
+    },
+    "craft.narrative.pacing_and_narrative_time.acceleration": {
+      "CANNOT_ASSESS": 16,
+      "NO": 4,
+      "YES": 10
+    },
+    "craft.narrative.pacing_and_narrative_time.allocation": {
+      "CANNOT_ASSESS": 4,
+      "NO": 25,
+      "YES": 1
+    },
+    "craft.narrative.pacing_and_narrative_time.deceleration": {
+      "CANNOT_ASSESS": 20,
+      "NO": 2,
+      "YES": 8
+    },
+    "craft.narrative.pacing_and_narrative_time.local_global": {
+      "CANNOT_ASSESS": 5,
+      "NO": 24,
+      "YES": 1
+    },
+    "craft.narrative.pacing_and_narrative_time.no_stall": {
+      "NO": 18,
+      "YES": 12
+    },
+    "craft.narrative.pacing_and_narrative_time.reveal_timing": {
+      "CANNOT_ASSESS": 6,
+      "NO": 13,
+      "NOT_APPLICABLE": 1,
+      "YES": 10
+    },
+    "craft.narrative.pacing_and_narrative_time.scene_summary": {
+      "CANNOT_ASSESS": 27,
+      "YES": 3
+    },
+    "craft.narrative.pacing_and_narrative_time.variation": {
+      "CANNOT_ASSESS": 12,
+      "NO": 9,
+      "YES": 9
+    },
+    "craft.narrative.plot_and_causality.causal_chain": {
+      "NO": 23,
+      "YES": 7
+    },
+    "craft.narrative.plot_and_causality.complication": {
+      "NO": 8,
+      "YES": 22
+    },
+    "craft.narrative.plot_and_causality.consequence": {
+      "NO": 20,
+      "YES": 10
+    },
+    "craft.narrative.plot_and_causality.decision": {
+      "YES": 30
+    },
+    "craft.narrative.plot_and_causality.escalation": {
+      "NO": 4,
+      "YES": 26
+    },
+    "craft.narrative.plot_and_causality.no_convenience": {
+      "CANNOT_ASSESS": 4,
+      "NO": 21,
+      "YES": 5
+    },
+    "craft.narrative.plot_and_causality.reversal": {
+      "CANNOT_ASSESS": 4,
+      "NO": 21,
+      "NOT_APPLICABLE": 4,
+      "YES": 1
+    },
+    "craft.narrative.plot_and_causality.setup": {
+      "NO": 22,
+      "YES": 8
+    },
+    "op.outline.coarse_outline.arcs": {
+      "NO": 21,
+      "YES": 9
+    },
+    "op.outline.coarse_outline.chain": {
+      "NO": 14,
+      "YES": 16
+    },
+    "op.outline.coarse_outline.ending": {
+      "NO": 15,
+      "YES": 15
+    },
+    "op.outline.coarse_outline.no_false_precision": {
+      "NO": 19,
+      "YES": 11
+    },
+    "op.outline.coarse_outline.premise": {
+      "NO": 10,
+      "YES": 20
+    },
+    "op.outline.coarse_outline.proportion": {
+      "CANNOT_ASSESS": 30
+    },
+    "op.outline.coarse_outline.turns": {
+      "NO": 8,
+      "YES": 22
+    },
+    "op.outline.coarse_outline.utility": {
+      "NO": 12,
+      "YES": 18
+    },
+    "op.outline.outline_consistency.authority": {
+      "NOT_APPLICABLE": 30
+    },
+    "op.outline.outline_consistency.conflicts": {
+      "NO": 22,
+      "NOT_APPLICABLE": 6,
+      "YES": 2
+    },
+    "op.outline.outline_consistency.decisions": {
+      "CANNOT_ASSESS": 4,
+      "NOT_APPLICABLE": 22,
+      "YES": 4
+    },
+    "op.outline.outline_consistency.knowledge": {
+      "CANNOT_ASSESS": 7,
+      "NO": 7,
+      "YES": 16
+    },
+    "op.outline.outline_consistency.levels": {
+      "CANNOT_ASSESS": 1,
+      "NO": 6,
+      "YES": 23
+    },
+    "op.outline.outline_consistency.manuscript": {
+      "CANNOT_ASSESS": 12,
+      "NOT_APPLICABLE": 18
+    },
+    "op.outline.outline_consistency.sheets": {
+      "NO": 7,
+      "NOT_APPLICABLE": 1,
+      "YES": 22
+    },
+    "op.outline.outline_consistency.timeline": {
+      "CANNOT_ASSESS": 19,
+      "NOT_APPLICABLE": 11
+    }
+  }
+}
