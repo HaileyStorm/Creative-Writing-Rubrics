@@ -1,0 +1,66 @@
+{
+  "human_ties": 9,
+  "matched": 19,
+  "pair_partitions": {
+    "canonical": {
+      "correct": 63,
+      "opposite": 69,
+      "tie": 30
+    },
+    "direct": {
+      "correct": 85,
+      "opposite": 28,
+      "tie": 49
+    },
+    "projection": {
+      "correct": 76,
+      "opposite": 86,
+      "tie": 0
+    },
+    "words": {
+      "correct": 95,
+      "opposite": 61,
+      "tie": 6
+    }
+  },
+  "policy": "french_poetry_independent_recount_v1",
+  "prediction_sha256": "80ab55958e3e16f1fa9e327933ad9b332268acbfdf221669903e4b564d9e75ca",
+  "reference_sha256": "6bd7746c170ca7bf28c2250b8db8bc65814de6abc60c1203f6795fd5db7a1472",
+  "score_distributions": {
+    "canonical": {
+      "distinct": 7,
+      "exact_ceiling": 0,
+      "exact_floor": 2,
+      "near_ceiling": 0,
+      "near_floor": 2
+    },
+    "direct": {
+      "distinct": 3,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 0
+    },
+    "projection": {
+      "distinct": 19,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 1
+    },
+    "reference": {
+      "distinct": 12,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 0
+    }
+  },
+  "spearman": {
+    "canonical": -0.02457694743372419,
+    "direct": 0.5193169857959493,
+    "projection": -0.0784495776864399,
+    "words": 0.2699962401078973
+  },
+  "strict_pairs": 162
+}
