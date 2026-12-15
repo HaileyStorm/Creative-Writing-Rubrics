@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "exact_text_and_original_index_agree": 147,
+    "exact_text_different_id": 146,
+    "exact_text_found": 147,
+    "id_and_exact_text_same": 1,
+    "id_found": 152,
+    "normalized_text_and_original_index_agree": 151,
+    "normalized_text_found": 151,
+    "rows": 152,
+    "selected_exact_text_and_index_agree": 47,
+    "selected_exact_text_different_id": 47,
+    "selected_exact_text_found": 47
+  },
+  "csv_sha256": "a8d79a368575e2f51b7f6da9f9b3e148e210313fa6c1fcb31242491406616e00",
+  "notes": [
+    "Complete input bytes are read, but CSV rating and DSI fields are redacted before text decoding; workbook parsing selects only ID and story cells.",
+    "Index is interpreted as the zero-based workbook data row.",
+    "Text and index agreement do not establish DSI calculation provenance, author intent, or which ID namespace is authoritative."
+  ],
+  "policy": "maoss_cross_file_mapping_audit_v1",
+  "rating_and_dsi_values_decoded": false,
+  "selection_sha256": "5ef99e46276bf92092cca3d36ea35da6e7fc97b77ab8472093172ac48b300762",
+  "workbook_sha256": "cfa5bb5f00ebd4b425083012302e34c177ad9da69e1910714f5233c9c4625e19"
+}
