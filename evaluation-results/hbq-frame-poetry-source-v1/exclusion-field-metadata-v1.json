@@ -1,0 +1,24 @@
+{
+  "field_value_counts": {
+    "Condition": {
+      "audio": 78,
+      "combined": 81,
+      "text": 87
+    },
+    "Lang": {
+      "": 2,
+      "<other>": 11,
+      "english": 233
+    },
+    "Recog": {
+      "": 15,
+      "<other>": 98,
+      "no": 133
+    }
+  },
+  "individual_identifiers_or_ratings_output": false,
+  "limitations": [
+    "Unknown values suppressed; labels do not establish manuscript exclusion rules."
+  ],
+  "source_sha256": "e9197d58e9f806cccc994f7db12b5de087f02e38bb1bb941c49f2ae0231df348"
+}

@@ -1,0 +1,56 @@
+{
+  "complete_form_pairs_by_language": {
+    "CN": {
+      "paired_observations": 1033,
+      "paired_readers_per_poem_range": [
+        72,
+        75
+      ],
+      "poems": 14
+    },
+    "EN": {
+      "paired_observations": 710,
+      "paired_readers_per_poem_range": [
+        68,
+        73
+      ],
+      "poems": 10
+    }
+  },
+  "distinct_participant_keys": 75,
+  "distinct_poem_keys": 24,
+  "duplicate_participant_language_form_poem_rows": 0,
+  "expected_full_matrix_rows": 3600,
+  "form_row_counts": {
+    "Para": 1758,
+    "Poem": 1783
+  },
+  "language_row_counts": {
+    "CN": 2083,
+    "EN": 1458
+  },
+  "limitations": [
+    "Identifiers are stored keys, not verified stimulus texts or personal identities.",
+    "No individual ratings, poems, use rights, prior exposure or reference alignment verified."
+  ],
+  "participant_or_poem_identifiers_output": false,
+  "poem_key_character_length_range": [
+    8,
+    14
+  ],
+  "poem_keys_per_language_form": {
+    "('CN', 'Para')": 14,
+    "('CN', 'Poem')": 14,
+    "('EN', 'Para')": 10,
+    "('EN', 'Poem')": 10
+  },
+  "rating_values_interpreted": false,
+  "row_xml_parsed": true,
+  "rows": 3541,
+  "rows_with_imagery_cell_value_present": 3541,
+  "source_sha256": "89855eda2d06fa553cf60a975ccdd1217ef434cc85ec24af0df63f3bdd6ead2c",
+  "theme_row_counts": {
+    "Idyll": 1761,
+    "Love": 1780
+  }
+}
