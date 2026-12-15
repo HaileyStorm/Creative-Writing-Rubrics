@@ -1,0 +1,187 @@
+{
+  "aggregate_sha256": "6ce1e5dc28285182067bca8369efb2769f107464f4552106c8cc215ff5298265",
+  "analysis_sha256": "1b1ee1f7a338e174dfda3d7efc446ea2959991d32b049fd12b8eccf4f969c03c",
+  "limits": "Recounts tie-break direction and context aggregation using shared source loading and score-projection code; does not independently authenticate source receipts or reader values.",
+  "partitions": {
+    "cohesentia": {
+      "direct": {
+        "correct": 740,
+        "opposite": 65,
+        "tie": 10
+      },
+      "direct_then_full": {
+        "correct": 746,
+        "opposite": 69
+      },
+      "direct_then_local": {
+        "correct": 740,
+        "opposite": 73,
+        "tie": 2
+      },
+      "direct_then_longer": {
+        "correct": 745,
+        "opposite": 70
+      },
+      "direct_then_shorter": {
+        "correct": 745,
+        "opposite": 70
+      },
+      "longer": {
+        "correct": 469,
+        "opposite": 341,
+        "tie": 5
+      },
+      "shorter": {
+        "correct": 341,
+        "opposite": 469,
+        "tie": 5
+      }
+    },
+    "cohesentia_followup": {
+      "direct": {
+        "correct": 296,
+        "opposite": 29,
+        "tie": 76
+      },
+      "direct_then_full": {
+        "correct": 342,
+        "opposite": 59
+      },
+      "direct_then_local": {
+        "correct": 339,
+        "opposite": 60,
+        "tie": 2
+      },
+      "direct_then_longer": {
+        "correct": 339,
+        "opposite": 62
+      },
+      "direct_then_shorter": {
+        "correct": 329,
+        "opposite": 72
+      },
+      "longer": {
+        "correct": 171,
+        "opposite": 227,
+        "tie": 3
+      },
+      "shorter": {
+        "correct": 227,
+        "opposite": 171,
+        "tie": 3
+      }
+    },
+    "crowdsource": {
+      "direct": {
+        "correct": 46,
+        "opposite": 10,
+        "tie": 5
+      },
+      "direct_then_full": {
+        "correct": 49,
+        "opposite": 12,
+        "tie": 0
+      },
+      "direct_then_local": {
+        "correct": 49,
+        "opposite": 12,
+        "tie": 0
+      },
+      "direct_then_longer": {
+        "correct": 49,
+        "opposite": 12,
+        "tie": 0
+      },
+      "direct_then_shorter": {
+        "correct": 48,
+        "opposite": 13,
+        "tie": 0
+      },
+      "longer": {
+        "correct": 28,
+        "opposite": 33,
+        "tie": 0
+      },
+      "shorter": {
+        "correct": 33,
+        "opposite": 28,
+        "tie": 0
+      }
+    },
+    "inhouse": {
+      "direct": {
+        "correct": 48,
+        "opposite": 13,
+        "tie": 7
+      },
+      "direct_then_full": {
+        "correct": 52,
+        "opposite": 16,
+        "tie": 0
+      },
+      "direct_then_local": {
+        "correct": 49,
+        "opposite": 18,
+        "tie": 1
+      },
+      "direct_then_longer": {
+        "correct": 52,
+        "opposite": 16,
+        "tie": 0
+      },
+      "direct_then_shorter": {
+        "correct": 51,
+        "opposite": 17,
+        "tie": 0
+      },
+      "longer": {
+        "correct": 36,
+        "opposite": 32,
+        "tie": 0
+      },
+      "shorter": {
+        "correct": 32,
+        "opposite": 36,
+        "tie": 0
+      }
+    },
+    "plotguided": {
+      "direct": {
+        "correct": 439,
+        "opposite": 24,
+        "tie": 255
+      },
+      "direct_then_full": {
+        "correct": 589,
+        "opposite": 96,
+        "tie": 33
+      },
+      "direct_then_local": {
+        "correct": 570,
+        "opposite": 47,
+        "tie": 101
+      },
+      "direct_then_longer": {
+        "correct": 578,
+        "opposite": 137,
+        "tie": 3
+      },
+      "direct_then_shorter": {
+        "correct": 552,
+        "opposite": 163,
+        "tie": 3
+      },
+      "longer": {
+        "correct": 318,
+        "opposite": 385,
+        "tie": 15
+      },
+      "shorter": {
+        "correct": 385,
+        "opposite": 318,
+        "tie": 15
+      }
+    }
+  },
+  "policy": "coherence_direct_tiebreak_independent_tuple_recount_v1"
+}

@@ -1,0 +1,328 @@
+{
+  "cohesentia": {
+    "methods": {
+      "direct": {
+        "correct": 740,
+        "credit": 0.9141104294478528,
+        "opposite": 65,
+        "strict_pairs": 815,
+        "tie": 10
+      },
+      "direct_then_full": {
+        "correct": 746,
+        "credit": 0.9153374233128835,
+        "opposite": 69,
+        "strict_pairs": 815,
+        "tie": 0
+      },
+      "direct_then_local": {
+        "correct": 740,
+        "credit": 0.90920245398773,
+        "opposite": 73,
+        "strict_pairs": 815,
+        "tie": 2
+      },
+      "direct_then_longer": {
+        "correct": 745,
+        "credit": 0.9141104294478528,
+        "opposite": 70,
+        "strict_pairs": 815,
+        "tie": 0
+      },
+      "direct_then_shorter": {
+        "correct": 745,
+        "credit": 0.9141104294478528,
+        "opposite": 70,
+        "strict_pairs": 815,
+        "tie": 0
+      },
+      "longer": {
+        "correct": 469,
+        "credit": 0.5785276073619632,
+        "opposite": 341,
+        "strict_pairs": 815,
+        "tie": 5
+      },
+      "shorter": {
+        "correct": 341,
+        "credit": 0.4214723926380368,
+        "opposite": 469,
+        "strict_pairs": 815,
+        "tie": 5
+      }
+    },
+    "reference_ties": 361
+  },
+  "cohesentia_followup": {
+    "methods": {
+      "direct": {
+        "correct": 296,
+        "credit": 0.8329177057356608,
+        "opposite": 29,
+        "strict_pairs": 401,
+        "tie": 76
+      },
+      "direct_then_full": {
+        "correct": 342,
+        "credit": 0.8528678304239401,
+        "opposite": 59,
+        "strict_pairs": 401,
+        "tie": 0
+      },
+      "direct_then_local": {
+        "correct": 339,
+        "credit": 0.8478802992518704,
+        "opposite": 60,
+        "strict_pairs": 401,
+        "tie": 2
+      },
+      "direct_then_longer": {
+        "correct": 339,
+        "credit": 0.8453865336658354,
+        "opposite": 62,
+        "strict_pairs": 401,
+        "tie": 0
+      },
+      "direct_then_shorter": {
+        "correct": 329,
+        "credit": 0.8204488778054863,
+        "opposite": 72,
+        "strict_pairs": 401,
+        "tie": 0
+      },
+      "longer": {
+        "correct": 171,
+        "credit": 0.43017456359102246,
+        "opposite": 227,
+        "strict_pairs": 401,
+        "tie": 3
+      },
+      "shorter": {
+        "correct": 227,
+        "credit": 0.5698254364089775,
+        "opposite": 171,
+        "strict_pairs": 401,
+        "tie": 3
+      }
+    },
+    "reference_ties": 95
+  },
+  "limits": [
+    "Exploratory rules selected after references and previous criterion comparisons were observed; not preregistered, prospective, calibrated, or a promotion basis.",
+    "The local criterion comes from the original seven-question prompt, not a standalone evaluation.",
+    "Shared stories and readers make pair observations dependent; Next Chapter averages contexts equally.",
+    "Confidence is self-reported and is not an established probability; methods do not identify causes."
+  ],
+  "nextchapter": {
+    "crowdsource": {
+      "cases": 47,
+      "contexts": 12,
+      "methods": {
+        "direct": {
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7888888888888889,
+          "pooled_counts": {
+            "correct": 46,
+            "opposite": 10,
+            "strict_pairs": 61,
+            "tie": 5
+          }
+        },
+        "direct_then_full": {
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7999999999999999,
+          "pooled_counts": {
+            "correct": 49,
+            "opposite": 12,
+            "strict_pairs": 61,
+            "tie": 0
+          }
+        },
+        "direct_then_local": {
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7999999999999999,
+          "pooled_counts": {
+            "correct": 49,
+            "opposite": 12,
+            "strict_pairs": 61,
+            "tie": 0
+          }
+        },
+        "direct_then_longer": {
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7972222222222222,
+          "pooled_counts": {
+            "correct": 49,
+            "opposite": 12,
+            "strict_pairs": 61,
+            "tie": 0
+          }
+        },
+        "direct_then_shorter": {
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7805555555555556,
+          "pooled_counts": {
+            "correct": 48,
+            "opposite": 13,
+            "strict_pairs": 61,
+            "tie": 0
+          }
+        },
+        "longer": {
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.45,
+          "pooled_counts": {
+            "correct": 28,
+            "opposite": 33,
+            "strict_pairs": 61,
+            "tie": 0
+          }
+        },
+        "shorter": {
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.5499999999999999,
+          "pooled_counts": {
+            "correct": 33,
+            "opposite": 28,
+            "strict_pairs": 61,
+            "tie": 0
+          }
+        }
+      },
+      "reference_ties": 8
+    },
+    "inhouse": {
+      "cases": 48,
+      "contexts": 12,
+      "methods": {
+        "direct": {
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7638888888888888,
+          "pooled_counts": {
+            "correct": 48,
+            "opposite": 13,
+            "strict_pairs": 68,
+            "tie": 7
+          }
+        },
+        "direct_then_full": {
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7722222222222221,
+          "pooled_counts": {
+            "correct": 52,
+            "opposite": 16,
+            "strict_pairs": 68,
+            "tie": 0
+          }
+        },
+        "direct_then_local": {
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7319444444444444,
+          "pooled_counts": {
+            "correct": 49,
+            "opposite": 18,
+            "strict_pairs": 68,
+            "tie": 1
+          }
+        },
+        "direct_then_longer": {
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.775,
+          "pooled_counts": {
+            "correct": 52,
+            "opposite": 16,
+            "strict_pairs": 68,
+            "tie": 0
+          }
+        },
+        "direct_then_shorter": {
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7527777777777778,
+          "pooled_counts": {
+            "correct": 51,
+            "opposite": 17,
+            "strict_pairs": 68,
+            "tie": 0
+          }
+        },
+        "longer": {
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.5333333333333333,
+          "pooled_counts": {
+            "correct": 36,
+            "opposite": 32,
+            "strict_pairs": 68,
+            "tie": 0
+          }
+        },
+        "shorter": {
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.4666666666666666,
+          "pooled_counts": {
+            "correct": 32,
+            "opposite": 36,
+            "strict_pairs": 68,
+            "tie": 0
+          }
+        }
+      },
+      "reference_ties": 4
+    }
+  },
+  "plotguided": {
+    "methods": {
+      "direct": {
+        "correct": 439,
+        "credit": 0.7889972144846796,
+        "opposite": 24,
+        "strict_pairs": 718,
+        "tie": 255
+      },
+      "direct_then_full": {
+        "correct": 589,
+        "credit": 0.8433147632311978,
+        "opposite": 96,
+        "strict_pairs": 718,
+        "tie": 33
+      },
+      "direct_then_local": {
+        "correct": 570,
+        "credit": 0.8642061281337048,
+        "opposite": 47,
+        "strict_pairs": 718,
+        "tie": 101
+      },
+      "direct_then_longer": {
+        "correct": 578,
+        "credit": 0.8071030640668524,
+        "opposite": 137,
+        "strict_pairs": 718,
+        "tie": 3
+      },
+      "direct_then_shorter": {
+        "correct": 552,
+        "credit": 0.770891364902507,
+        "opposite": 163,
+        "strict_pairs": 718,
+        "tie": 3
+      },
+      "longer": {
+        "correct": 318,
+        "credit": 0.4533426183844011,
+        "opposite": 385,
+        "strict_pairs": 718,
+        "tie": 15
+      },
+      "shorter": {
+        "correct": 385,
+        "credit": 0.5466573816155988,
+        "opposite": 318,
+        "strict_pairs": 718,
+        "tie": 15
+      }
+    },
+    "reference_ties": 62
+  },
+  "policy": "coherence_direct_local_tiebreak_development_v2",
+  "rule": "Use direct-judgment ordering when strict; when direct ties, use the local-sequence or full confidence projection, retaining a tie if unavailable or equal."
+}
