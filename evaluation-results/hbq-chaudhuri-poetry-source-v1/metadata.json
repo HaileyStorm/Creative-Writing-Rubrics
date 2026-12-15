@@ -1,0 +1,43 @@
+{
+  "complete_participant_poem_matrix": false,
+  "details_poem_keys": 25,
+  "details_rows": 25,
+  "distinct_participant_poem_pairs": 2398,
+  "distinct_poems_with_duplicate_keys": 1,
+  "distinct_poems_with_missing_keys": 1,
+  "duplicate_participant_poem_rows": 2,
+  "duplicated_keys": 2,
+  "exact_stored_poem_key_intersection": 25,
+  "first_lines_on_exactly_one_page": 25,
+  "limitations": [
+    "Key agreement does not authenticate historical presentation.",
+    "Page-level title/first-line matching does not establish full text identity or reuse rights.",
+    "No numerical reader ratings, source-population exposure or prior-request overlap assessed."
+  ],
+  "matching_normalization": "NFKC, casefold, retain alphanumeric characters",
+  "missing_participant_poem_keys": 2,
+  "participant_ids_output": false,
+  "participant_keys": 96,
+  "participants_with_both": 0,
+  "participants_with_duplicates": 2,
+  "participants_with_missing": 2,
+  "pdf_page_count": 7,
+  "poem_text_output": false,
+  "poems_with_both_duplicate_and_missing_keys": 1,
+  "rating_poem_keys": 25,
+  "rating_rows": 2400,
+  "reader_ratings_interpreted": false,
+  "single_record_participant_counts_per_poem": {
+    "92": 1,
+    "96": 24
+  },
+  "source_sha256": {
+    "DATASET.xlsx": "3a3509c775e7ba010e81c2eebbab7482eec76258f7b0bbeccab00315b25959f7",
+    "Stimuli.pdf": "1d6e474962908741f3b254fa5eb76559ad2ba181e5bb5967ab5cec871d224fc3",
+    "Stimuli_Details.xlsx": "d15b6d04350100520e2d99cf41bea67aec86050d638ef949cc76341272255288"
+  },
+  "titles_on_exactly_one_page": 24,
+  "titles_on_multiple_pages": 1,
+  "titles_on_no_page": 0,
+  "unique_title_and_first_line_on_same_page": 24
+}
