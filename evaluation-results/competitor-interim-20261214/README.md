@@ -17,6 +17,8 @@ These are **matched comparisons within each row**, not a combined leaderboard. H
 | PsychDepth, 51-story current-runtime subset | 110 pairs; equal-premise credit | 0.5457 | PDS 0.6030; word count 0.5943 | −0.0573; −0.0486 | same |
 | PsychDepth, same 51 | 110 pairs; equal-premise credit | 0.5457 | Raw type/token ratio 0.4917 | +0.0540 | [lexical controls](../hbq-psychdepth-reader-alignment-v1/lexical-controls-v1.json) |
 | PsychDepth, same 51 and five readers | 110/158 pairs, 550/790 reader slots; equal-premise credit | 0.5457 | Author GPT-4 PDS 0.6307; GPT-3.5 PDS 0.6300 | −0.0850; −0.0843 | [historical matched outputs](../hbq-psychdepth-author-pds-20261214/README.md) |
+| PsychDepth, same 51, reader empathy | 422 strict reader slots; pooled credit, 303 PDS ties | 0.514 | Adapted PDS 0.586 | −0.072 | [tie diagnostic](../hbq-psychdepth-tie-conditioning-20261215/README.md) |
+| PsychDepth empathy, PDS-untied subset | 119 of 422 strict reader slots, selected by PDS | 0.622 | Adapted PDS 0.807 | −0.185 | same; conditional, not representative |
 | French generated poetry, crowd imagination | 19/20 poems, 162 strict pairs | Six-leaf canonical 0.4815; confidence projection 0.4691 | Direct 0.6759; word count 0.6049 | CWR − direct −0.1944 | [matched diagnostic](../hbq-french-poetry-imagination-20261215/README.md) |
 | English poetry, reader aesthetic appeal | 11/12 poems; Spearman | −0.270 | Direct 1–7 appeal evaluator +0.387; post-hoc TTR +0.270 | −0.657; −0.540 | [hbq-poetry-reader-alignment-v1/README.md](../hbq-poetry-reader-alignment-v1/README.md) |
 | English poetry, same 11 | 55 dependent pairs; credit | 0.436 | Direct 0.609 | −0.173 | same |

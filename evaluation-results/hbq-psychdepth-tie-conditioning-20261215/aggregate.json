@@ -1,0 +1,299 @@
+{
+  "dimensions": {
+    "authenticity": {
+      "model_tied_pairs": {
+        "cwr": 0,
+        "effect": 16,
+        "pds": 92
+      },
+      "pds_untied_strict_reader_slots": 67,
+      "reader_tied_slots": 139,
+      "strict_all": {
+        "cwr": {
+          "correct": 215,
+          "credit": 0.5231143552311436,
+          "n": 411,
+          "ties": 0,
+          "wrong": 196
+        },
+        "effect": {
+          "correct": 227,
+          "credit": 0.6228710462287105,
+          "n": 411,
+          "ties": 58,
+          "wrong": 126
+        },
+        "pds": {
+          "correct": 49,
+          "credit": 0.537712895377129,
+          "n": 411,
+          "ties": 344,
+          "wrong": 18
+        }
+      },
+      "strict_pds_untied_common": {
+        "cwr": {
+          "correct": 42,
+          "credit": 0.6268656716417911,
+          "n": 67,
+          "ties": 0,
+          "wrong": 25
+        },
+        "effect": {
+          "correct": 42,
+          "credit": 0.7089552238805971,
+          "n": 67,
+          "ties": 11,
+          "wrong": 14
+        },
+        "pds": {
+          "correct": 49,
+          "credit": 0.7313432835820896,
+          "n": 67,
+          "ties": 0,
+          "wrong": 18
+        }
+      },
+      "strict_reader_slots": 411
+    },
+    "emotion_provoking": {
+      "model_tied_pairs": {
+        "cwr": 0,
+        "effect": 16,
+        "pds": 82
+      },
+      "pds_untied_strict_reader_slots": 107,
+      "reader_tied_slots": 123,
+      "strict_all": {
+        "cwr": {
+          "correct": 219,
+          "credit": 0.5128805620608899,
+          "n": 427,
+          "ties": 0,
+          "wrong": 208
+        },
+        "effect": {
+          "correct": 220,
+          "credit": 0.5971896955503513,
+          "n": 427,
+          "ties": 70,
+          "wrong": 137
+        },
+        "pds": {
+          "correct": 74,
+          "credit": 0.5480093676814989,
+          "n": 427,
+          "ties": 320,
+          "wrong": 33
+        }
+      },
+      "strict_pds_untied_common": {
+        "cwr": {
+          "correct": 60,
+          "credit": 0.5607476635514018,
+          "n": 107,
+          "ties": 0,
+          "wrong": 47
+        },
+        "effect": {
+          "correct": 66,
+          "credit": 0.6588785046728972,
+          "n": 107,
+          "ties": 9,
+          "wrong": 32
+        },
+        "pds": {
+          "correct": 74,
+          "credit": 0.6915887850467289,
+          "n": 107,
+          "ties": 0,
+          "wrong": 33
+        }
+      },
+      "strict_reader_slots": 427
+    },
+    "empathy": {
+      "model_tied_pairs": {
+        "cwr": 0,
+        "effect": 16,
+        "pds": 80
+      },
+      "pds_untied_strict_reader_slots": 119,
+      "reader_tied_slots": 128,
+      "strict_all": {
+        "cwr": {
+          "correct": 217,
+          "credit": 0.514218009478673,
+          "n": 422,
+          "ties": 0,
+          "wrong": 205
+        },
+        "effect": {
+          "correct": 230,
+          "credit": 0.6125592417061612,
+          "n": 422,
+          "ties": 57,
+          "wrong": 135
+        },
+        "pds": {
+          "correct": 96,
+          "credit": 0.5864928909952607,
+          "n": 422,
+          "ties": 303,
+          "wrong": 23
+        }
+      },
+      "strict_pds_untied_common": {
+        "cwr": {
+          "correct": 74,
+          "credit": 0.6218487394957983,
+          "n": 119,
+          "ties": 0,
+          "wrong": 45
+        },
+        "effect": {
+          "correct": 69,
+          "credit": 0.6848739495798319,
+          "n": 119,
+          "ties": 25,
+          "wrong": 25
+        },
+        "pds": {
+          "correct": 96,
+          "credit": 0.8067226890756303,
+          "n": 119,
+          "ties": 0,
+          "wrong": 23
+        }
+      },
+      "strict_reader_slots": 422
+    },
+    "engagement": {
+      "model_tied_pairs": {
+        "cwr": 0,
+        "effect": 16,
+        "pds": 105
+      },
+      "pds_untied_strict_reader_slots": 20,
+      "reader_tied_slots": 101,
+      "strict_all": {
+        "cwr": {
+          "correct": 242,
+          "credit": 0.5389755011135857,
+          "n": 449,
+          "ties": 0,
+          "wrong": 207
+        },
+        "effect": {
+          "correct": 253,
+          "credit": 0.6369710467706013,
+          "n": 449,
+          "ties": 66,
+          "wrong": 130
+        },
+        "pds": {
+          "correct": 15,
+          "credit": 0.5111358574610245,
+          "n": 449,
+          "ties": 429,
+          "wrong": 5
+        }
+      },
+      "strict_pds_untied_common": {
+        "cwr": {
+          "correct": 15,
+          "credit": 0.75,
+          "n": 20,
+          "ties": 0,
+          "wrong": 5
+        },
+        "effect": {
+          "correct": 12,
+          "credit": 0.6,
+          "n": 20,
+          "ties": 0,
+          "wrong": 8
+        },
+        "pds": {
+          "correct": 15,
+          "credit": 0.75,
+          "n": 20,
+          "ties": 0,
+          "wrong": 5
+        }
+      },
+      "strict_reader_slots": 449
+    },
+    "narrative_complexity": {
+      "model_tied_pairs": {
+        "cwr": 0,
+        "effect": 16,
+        "pds": 55
+      },
+      "pds_untied_strict_reader_slots": 219,
+      "reader_tied_slots": 121,
+      "strict_all": {
+        "cwr": {
+          "correct": 223,
+          "credit": 0.5198135198135199,
+          "n": 429,
+          "ties": 0,
+          "wrong": 206
+        },
+        "effect": {
+          "correct": 221,
+          "credit": 0.5874125874125874,
+          "n": 429,
+          "ties": 62,
+          "wrong": 146
+        },
+        "pds": {
+          "correct": 156,
+          "credit": 0.6083916083916084,
+          "n": 429,
+          "ties": 210,
+          "wrong": 63
+        }
+      },
+      "strict_pds_untied_common": {
+        "cwr": {
+          "correct": 119,
+          "credit": 0.54337899543379,
+          "n": 219,
+          "ties": 0,
+          "wrong": 100
+        },
+        "effect": {
+          "correct": 117,
+          "credit": 0.6073059360730594,
+          "n": 219,
+          "ties": 32,
+          "wrong": 70
+        },
+        "pds": {
+          "correct": 156,
+          "credit": 0.7123287671232876,
+          "n": 219,
+          "ties": 0,
+          "wrong": 63
+        }
+      },
+      "strict_reader_slots": 429
+    }
+  },
+  "limits": [
+    "Strict reader slots and PDS-decisive subsets are not representative random samples; per-dimension denominators differ.",
+    "Repeated readers and shared stories/premises make slots dependent; pooled weighting is not the original equal-premise weighting.",
+    "This is an exposed development dataset with exploratory dimensional comparisons, different prompt/construct/scale and unresolved source presentation and encoding.",
+    "No new ratings, model calls, prospective validation or evidence of causation."
+  ],
+  "pairs": 110,
+  "planned_pairs": 158,
+  "planned_stories": 61,
+  "policy": "psychdepth_tie_conditioning_diagnostic_v1",
+  "premises": 10,
+  "reader_pair_slots_per_dimension": 550,
+  "readers": 5,
+  "scope": "Post-hoc pooled slot credits on same 51 stories; common subset is selected by PDS non-tie and strict reader direction.",
+  "stories": 51
+}
