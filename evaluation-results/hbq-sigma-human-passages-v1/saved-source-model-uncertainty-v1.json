@@ -1,0 +1,698 @@
+{
+  "limitations": "All five groups have 50 slots. Ties include either a reviewer or a model tie and cannot be interpreted as model ties. Groups, passages, and reviewers are selected and reused; the five-group bootstrap is descriptive, unstable, and does not establish population uncertainty. Source-model labels and inputs are not independently authenticated; cross-passage reviewer-label linkage is unverified. CWR leaves and source dimensions differ. No new model or reader judgments.",
+  "policy": "sigma_saved_source_models_matched_uncertainty_v1",
+  "private_source_sha256": "a9e896ceddddab3ba9f372e75febfdce7b6adff1839a2ad39be1f3fdf208527f",
+  "public_aggregate_sha256": "d7f1661f5a991b3b104bd780990c85005185c0a9070db7db08490d0f23554c41",
+  "results": {
+    "coherence": {
+      "gemini-2.0-flash": {
+        "cwr_minus_source": {
+          "decimal": -0.08,
+          "exact": "-2/25"
+        },
+        "groups": 5,
+        "matched_pair_reviewer_slots": 250,
+        "methods": {
+          "cwr": {
+            "counts": {
+              "agreement": 11,
+              "either_tie": 234,
+              "opposition": 5
+            },
+            "mean_credit": {
+              "decimal": 0.512,
+              "exact": "64/125"
+            }
+          },
+          "direct": {
+            "counts": {
+              "agreement": 93,
+              "either_tie": 127,
+              "opposition": 30
+            },
+            "mean_credit": {
+              "decimal": 0.626,
+              "exact": "313/500"
+            }
+          },
+          "source_model": {
+            "counts": {
+              "agreement": 86,
+              "either_tie": 124,
+              "opposition": 40
+            },
+            "mean_credit": {
+              "decimal": 0.592,
+              "exact": "74/125"
+            }
+          }
+        },
+        "paired_group_bootstrap": {
+          "draws": 3125,
+          "lower": {
+            "decimal": -0.12,
+            "exact": "-3/25"
+          },
+          "method": "enumerated prompt-cluster percentile bootstrap",
+          "percentile_index_rule": "floor((n-1)*p)",
+          "upper": {
+            "decimal": -0.042,
+            "exact": "-21/500"
+          }
+        },
+        "planned_cases": 25
+      },
+      "gemini-3.8-flash": {
+        "cwr_minus_source": {
+          "decimal": -0.088,
+          "exact": "-11/125"
+        },
+        "groups": 5,
+        "matched_pair_reviewer_slots": 250,
+        "methods": {
+          "cwr": {
+            "counts": {
+              "agreement": 11,
+              "either_tie": 234,
+              "opposition": 5
+            },
+            "mean_credit": {
+              "decimal": 0.512,
+              "exact": "64/125"
+            }
+          },
+          "direct": {
+            "counts": {
+              "agreement": 93,
+              "either_tie": 127,
+              "opposition": 30
+            },
+            "mean_credit": {
+              "decimal": 0.626,
+              "exact": "313/500"
+            }
+          },
+          "source_model": {
+            "counts": {
+              "agreement": 112,
+              "either_tie": 76,
+              "opposition": 62
+            },
+            "mean_credit": {
+              "decimal": 0.6,
+              "exact": "3/5"
+            }
+          }
+        },
+        "paired_group_bootstrap": {
+          "draws": 3125,
+          "lower": {
+            "decimal": -0.142,
+            "exact": "-71/500"
+          },
+          "method": "enumerated prompt-cluster percentile bootstrap",
+          "percentile_index_rule": "floor((n-1)*p)",
+          "upper": {
+            "decimal": -0.014,
+            "exact": "-7/500"
+          }
+        },
+        "planned_cases": 25
+      },
+      "gpt-4o": {
+        "cwr_minus_source": {
+          "decimal": -0.108,
+          "exact": "-27/250"
+        },
+        "groups": 5,
+        "matched_pair_reviewer_slots": 250,
+        "methods": {
+          "cwr": {
+            "counts": {
+              "agreement": 11,
+              "either_tie": 234,
+              "opposition": 5
+            },
+            "mean_credit": {
+              "decimal": 0.512,
+              "exact": "64/125"
+            }
+          },
+          "direct": {
+            "counts": {
+              "agreement": 93,
+              "either_tie": 127,
+              "opposition": 30
+            },
+            "mean_credit": {
+              "decimal": 0.626,
+              "exact": "313/500"
+            }
+          },
+          "source_model": {
+            "counts": {
+              "agreement": 110,
+              "either_tie": 90,
+              "opposition": 50
+            },
+            "mean_credit": {
+              "decimal": 0.62,
+              "exact": "31/50"
+            }
+          }
+        },
+        "paired_group_bootstrap": {
+          "draws": 3125,
+          "lower": {
+            "decimal": -0.122,
+            "exact": "-61/500"
+          },
+          "method": "enumerated prompt-cluster percentile bootstrap",
+          "percentile_index_rule": "floor((n-1)*p)",
+          "upper": {
+            "decimal": -0.092,
+            "exact": "-23/250"
+          }
+        },
+        "planned_cases": 25
+      },
+      "gpt-5.6-terra": {
+        "cwr_minus_source": {
+          "decimal": -0.114,
+          "exact": "-57/500"
+        },
+        "groups": 5,
+        "matched_pair_reviewer_slots": 250,
+        "methods": {
+          "cwr": {
+            "counts": {
+              "agreement": 11,
+              "either_tie": 234,
+              "opposition": 5
+            },
+            "mean_credit": {
+              "decimal": 0.512,
+              "exact": "64/125"
+            }
+          },
+          "direct": {
+            "counts": {
+              "agreement": 93,
+              "either_tie": 127,
+              "opposition": 30
+            },
+            "mean_credit": {
+              "decimal": 0.626,
+              "exact": "313/500"
+            }
+          },
+          "source_model": {
+            "counts": {
+              "agreement": 118,
+              "either_tie": 77,
+              "opposition": 55
+            },
+            "mean_credit": {
+              "decimal": 0.626,
+              "exact": "313/500"
+            }
+          }
+        },
+        "paired_group_bootstrap": {
+          "draws": 3125,
+          "lower": {
+            "decimal": -0.166,
+            "exact": "-83/500"
+          },
+          "method": "enumerated prompt-cluster percentile bootstrap",
+          "percentile_index_rule": "floor((n-1)*p)",
+          "upper": {
+            "decimal": -0.06,
+            "exact": "-3/50"
+          }
+        },
+        "planned_cases": 25
+      }
+    },
+    "grammar": {
+      "gemini-2.0-flash": {
+        "cwr_minus_source": {
+          "decimal": -0.082,
+          "exact": "-41/500"
+        },
+        "groups": 5,
+        "matched_pair_reviewer_slots": 250,
+        "methods": {
+          "cwr": {
+            "counts": {
+              "agreement": 30,
+              "either_tie": 208,
+              "opposition": 12
+            },
+            "mean_credit": {
+              "decimal": 0.536,
+              "exact": "67/125"
+            }
+          },
+          "direct": {
+            "counts": {
+              "agreement": 101,
+              "either_tie": 105,
+              "opposition": 44
+            },
+            "mean_credit": {
+              "decimal": 0.614,
+              "exact": "307/500"
+            }
+          },
+          "source_model": {
+            "counts": {
+              "agreement": 82,
+              "either_tie": 145,
+              "opposition": 23
+            },
+            "mean_credit": {
+              "decimal": 0.618,
+              "exact": "309/500"
+            }
+          }
+        },
+        "paired_group_bootstrap": {
+          "draws": 3125,
+          "lower": {
+            "decimal": -0.124,
+            "exact": "-31/250"
+          },
+          "method": "enumerated prompt-cluster percentile bootstrap",
+          "percentile_index_rule": "floor((n-1)*p)",
+          "upper": {
+            "decimal": -0.042,
+            "exact": "-21/500"
+          }
+        },
+        "planned_cases": 25
+      },
+      "gemini-3.8-flash": {
+        "cwr_minus_source": {
+          "decimal": -0.096,
+          "exact": "-12/125"
+        },
+        "groups": 5,
+        "matched_pair_reviewer_slots": 250,
+        "methods": {
+          "cwr": {
+            "counts": {
+              "agreement": 30,
+              "either_tie": 208,
+              "opposition": 12
+            },
+            "mean_credit": {
+              "decimal": 0.536,
+              "exact": "67/125"
+            }
+          },
+          "direct": {
+            "counts": {
+              "agreement": 101,
+              "either_tie": 105,
+              "opposition": 44
+            },
+            "mean_credit": {
+              "decimal": 0.614,
+              "exact": "307/500"
+            }
+          },
+          "source_model": {
+            "counts": {
+              "agreement": 110,
+              "either_tie": 96,
+              "opposition": 44
+            },
+            "mean_credit": {
+              "decimal": 0.632,
+              "exact": "79/125"
+            }
+          }
+        },
+        "paired_group_bootstrap": {
+          "draws": 3125,
+          "lower": {
+            "decimal": -0.13,
+            "exact": "-13/100"
+          },
+          "method": "enumerated prompt-cluster percentile bootstrap",
+          "percentile_index_rule": "floor((n-1)*p)",
+          "upper": {
+            "decimal": -0.05,
+            "exact": "-1/20"
+          }
+        },
+        "planned_cases": 25
+      },
+      "gpt-4o": {
+        "cwr_minus_source": {
+          "decimal": -0.104,
+          "exact": "-13/125"
+        },
+        "groups": 5,
+        "matched_pair_reviewer_slots": 250,
+        "methods": {
+          "cwr": {
+            "counts": {
+              "agreement": 30,
+              "either_tie": 208,
+              "opposition": 12
+            },
+            "mean_credit": {
+              "decimal": 0.536,
+              "exact": "67/125"
+            }
+          },
+          "direct": {
+            "counts": {
+              "agreement": 101,
+              "either_tie": 105,
+              "opposition": 44
+            },
+            "mean_credit": {
+              "decimal": 0.614,
+              "exact": "307/500"
+            }
+          },
+          "source_model": {
+            "counts": {
+              "agreement": 98,
+              "either_tie": 124,
+              "opposition": 28
+            },
+            "mean_credit": {
+              "decimal": 0.64,
+              "exact": "16/25"
+            }
+          }
+        },
+        "paired_group_bootstrap": {
+          "draws": 3125,
+          "lower": {
+            "decimal": -0.126,
+            "exact": "-63/500"
+          },
+          "method": "enumerated prompt-cluster percentile bootstrap",
+          "percentile_index_rule": "floor((n-1)*p)",
+          "upper": {
+            "decimal": -0.082,
+            "exact": "-41/500"
+          }
+        },
+        "planned_cases": 25
+      },
+      "gpt-5.6-terra": {
+        "cwr_minus_source": {
+          "decimal": -0.09,
+          "exact": "-9/100"
+        },
+        "groups": 5,
+        "matched_pair_reviewer_slots": 250,
+        "methods": {
+          "cwr": {
+            "counts": {
+              "agreement": 30,
+              "either_tie": 208,
+              "opposition": 12
+            },
+            "mean_credit": {
+              "decimal": 0.536,
+              "exact": "67/125"
+            }
+          },
+          "direct": {
+            "counts": {
+              "agreement": 101,
+              "either_tie": 105,
+              "opposition": 44
+            },
+            "mean_credit": {
+              "decimal": 0.614,
+              "exact": "307/500"
+            }
+          },
+          "source_model": {
+            "counts": {
+              "agreement": 108,
+              "either_tie": 97,
+              "opposition": 45
+            },
+            "mean_credit": {
+              "decimal": 0.626,
+              "exact": "313/500"
+            }
+          }
+        },
+        "paired_group_bootstrap": {
+          "draws": 3125,
+          "lower": {
+            "decimal": -0.122,
+            "exact": "-61/500"
+          },
+          "method": "enumerated prompt-cluster percentile bootstrap",
+          "percentile_index_rule": "floor((n-1)*p)",
+          "upper": {
+            "decimal": -0.05,
+            "exact": "-1/20"
+          }
+        },
+        "planned_cases": 25
+      }
+    },
+    "language_use": {
+      "gemini-2.0-flash": {
+        "cwr_minus_source": {
+          "decimal": -0.196,
+          "exact": "-49/250"
+        },
+        "groups": 5,
+        "matched_pair_reviewer_slots": 250,
+        "methods": {
+          "cwr": {
+            "counts": {
+              "agreement": 20,
+              "either_tie": 177,
+              "opposition": 53
+            },
+            "mean_credit": {
+              "decimal": 0.434,
+              "exact": "217/500"
+            }
+          },
+          "direct": {
+            "counts": {
+              "agreement": 71,
+              "either_tie": 128,
+              "opposition": 51
+            },
+            "mean_credit": {
+              "decimal": 0.54,
+              "exact": "27/50"
+            }
+          },
+          "source_model": {
+            "counts": {
+              "agreement": 90,
+              "either_tie": 135,
+              "opposition": 25
+            },
+            "mean_credit": {
+              "decimal": 0.63,
+              "exact": "63/100"
+            }
+          }
+        },
+        "paired_group_bootstrap": {
+          "draws": 3125,
+          "lower": {
+            "decimal": -0.312,
+            "exact": "-39/125"
+          },
+          "method": "enumerated prompt-cluster percentile bootstrap",
+          "percentile_index_rule": "floor((n-1)*p)",
+          "upper": {
+            "decimal": -0.094,
+            "exact": "-47/500"
+          }
+        },
+        "planned_cases": 25
+      },
+      "gemini-3.8-flash": {
+        "cwr_minus_source": {
+          "decimal": -0.19,
+          "exact": "-19/100"
+        },
+        "groups": 5,
+        "matched_pair_reviewer_slots": 250,
+        "methods": {
+          "cwr": {
+            "counts": {
+              "agreement": 20,
+              "either_tie": 177,
+              "opposition": 53
+            },
+            "mean_credit": {
+              "decimal": 0.434,
+              "exact": "217/500"
+            }
+          },
+          "direct": {
+            "counts": {
+              "agreement": 71,
+              "either_tie": 128,
+              "opposition": 51
+            },
+            "mean_credit": {
+              "decimal": 0.54,
+              "exact": "27/50"
+            }
+          },
+          "source_model": {
+            "counts": {
+              "agreement": 125,
+              "either_tie": 62,
+              "opposition": 63
+            },
+            "mean_credit": {
+              "decimal": 0.624,
+              "exact": "78/125"
+            }
+          }
+        },
+        "paired_group_bootstrap": {
+          "draws": 3125,
+          "lower": {
+            "decimal": -0.24,
+            "exact": "-6/25"
+          },
+          "method": "enumerated prompt-cluster percentile bootstrap",
+          "percentile_index_rule": "floor((n-1)*p)",
+          "upper": {
+            "decimal": -0.14,
+            "exact": "-7/50"
+          }
+        },
+        "planned_cases": 25
+      },
+      "gpt-4o": {
+        "cwr_minus_source": {
+          "decimal": -0.204,
+          "exact": "-51/250"
+        },
+        "groups": 5,
+        "matched_pair_reviewer_slots": 250,
+        "methods": {
+          "cwr": {
+            "counts": {
+              "agreement": 20,
+              "either_tie": 177,
+              "opposition": 53
+            },
+            "mean_credit": {
+              "decimal": 0.434,
+              "exact": "217/500"
+            }
+          },
+          "direct": {
+            "counts": {
+              "agreement": 71,
+              "either_tie": 128,
+              "opposition": 51
+            },
+            "mean_credit": {
+              "decimal": 0.54,
+              "exact": "27/50"
+            }
+          },
+          "source_model": {
+            "counts": {
+              "agreement": 119,
+              "either_tie": 81,
+              "opposition": 50
+            },
+            "mean_credit": {
+              "decimal": 0.638,
+              "exact": "319/500"
+            }
+          }
+        },
+        "paired_group_bootstrap": {
+          "draws": 3125,
+          "lower": {
+            "decimal": -0.304,
+            "exact": "-38/125"
+          },
+          "method": "enumerated prompt-cluster percentile bootstrap",
+          "percentile_index_rule": "floor((n-1)*p)",
+          "upper": {
+            "decimal": -0.128,
+            "exact": "-16/125"
+          }
+        },
+        "planned_cases": 25
+      },
+      "gpt-5.6-terra": {
+        "cwr_minus_source": {
+          "decimal": -0.158,
+          "exact": "-79/500"
+        },
+        "groups": 5,
+        "matched_pair_reviewer_slots": 250,
+        "methods": {
+          "cwr": {
+            "counts": {
+              "agreement": 20,
+              "either_tie": 177,
+              "opposition": 53
+            },
+            "mean_credit": {
+              "decimal": 0.434,
+              "exact": "217/500"
+            }
+          },
+          "direct": {
+            "counts": {
+              "agreement": 71,
+              "either_tie": 128,
+              "opposition": 51
+            },
+            "mean_credit": {
+              "decimal": 0.54,
+              "exact": "27/50"
+            }
+          },
+          "source_model": {
+            "counts": {
+              "agreement": 115,
+              "either_tie": 66,
+              "opposition": 69
+            },
+            "mean_credit": {
+              "decimal": 0.592,
+              "exact": "74/125"
+            }
+          }
+        },
+        "paired_group_bootstrap": {
+          "draws": 3125,
+          "lower": {
+            "decimal": -0.192,
+            "exact": "-24/125"
+          },
+          "method": "enumerated prompt-cluster percentile bootstrap",
+          "percentile_index_rule": "floor((n-1)*p)",
+          "upper": {
+            "decimal": -0.124,
+            "exact": "-31/250"
+          }
+        },
+        "planned_cases": 25
+      }
+    }
+  }
+}
