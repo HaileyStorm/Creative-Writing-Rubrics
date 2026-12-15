@@ -1,0 +1,240 @@
+{
+  "analysis_sha256": "a3f676982a60b2dfaa645f57150518e836c4c0da769fac45e867c1129376415c",
+  "author_model_common_subset": {
+    "all_pairs": 780,
+    "counts": {
+      "author": {
+        "correct": 534,
+        "wrong": 184
+      },
+      "canonical": {
+        "correct": 301,
+        "tie": 343,
+        "wrong": 74
+      },
+      "direct": {
+        "correct": 439,
+        "tie": 255,
+        "wrong": 24
+      },
+      "projection": {
+        "correct": 563,
+        "tie": 33,
+        "wrong": 122
+      },
+      "words": {
+        "correct": 318,
+        "tie": 15,
+        "wrong": 385
+      }
+    },
+    "differences": {
+      "projection_minus_canonical": {
+        "difference": 0.1490250696378831,
+        "story_bootstrap_95_percent": [
+          0.07434402332361516,
+          0.23061224489795917
+        ],
+        "usable_draws": 10000
+      },
+      "projection_minus_direct": {
+        "difference": 0.01810584958217276,
+        "story_bootstrap_95_percent": [
+          -0.0436046511627907,
+          0.07586705202312138
+        ],
+        "usable_draws": 10000
+      }
+    },
+    "distribution": {
+      "author": {
+        "distinct": 40,
+        "max": 0.9998075366020203,
+        "min": 1.9312048607389443e-05,
+        "n": 40
+      },
+      "canonical": {
+        "distinct": 9,
+        "exact_ceiling": 28,
+        "exact_floor": 0,
+        "max": 100.0,
+        "min": 11.7647,
+        "n": 40,
+        "near_ceiling": 28,
+        "near_floor": 0
+      },
+      "direct": {
+        "distinct": 4,
+        "exact_ceiling": 23,
+        "exact_floor": 0,
+        "max": 5.0,
+        "min": 2.0,
+        "n": 40,
+        "near_ceiling": 23,
+        "near_floor": 0
+      },
+      "projection": {
+        "distinct": 29,
+        "exact_ceiling": 0,
+        "exact_floor": 0,
+        "max": 0.9982352941176471,
+        "min": 0.14411764705882352,
+        "n": 40,
+        "near_ceiling": 26,
+        "near_floor": 0
+      },
+      "reference": {
+        "distinct": 18,
+        "exact_ceiling": 10,
+        "exact_floor": 0,
+        "max": 5.0,
+        "min": 0.6,
+        "n": 40,
+        "near_ceiling": 15,
+        "near_floor": 0
+      },
+      "words": {
+        "distinct": 26,
+        "max": 73.0,
+        "min": 37.0,
+        "n": 40
+      }
+    },
+    "matched_cases": 40,
+    "pair_credit": {
+      "author": 0.7437325905292479,
+      "canonical": 0.6580779944289693,
+      "direct": 0.7889972144846796,
+      "projection": 0.8071030640668524,
+      "words": 0.4533426183844011
+    },
+    "reference_ties": 62,
+    "spearman": {
+      "author": 0.649152372601305,
+      "canonical": 0.5227028011187949,
+      "direct": 0.8416571673524724,
+      "projection": 0.7755111166436089,
+      "words": -0.14303086602918588
+    },
+    "strict_reference_pairs": 718
+  },
+  "limitations": [
+    "Selected separate source study; possible corpus, rater and model pretraining overlap.",
+    "Plausibility and seven-leaf coherence are distinct constructs, not general literary quality.",
+    "Five source ratings per story; story pairs and possibly raters are dependent.",
+    "Confidence projection is not a calibrated probability or an independent vote."
+  ],
+  "plan_sha256": "8a2b350a10019b8dc227ca5aa5694b85bfc506b846cd1210ca75c8b5f896c5b5",
+  "planned_cases": 40,
+  "planned_pairs": 780,
+  "policy": "plotguided_plausibility_analysis_v1",
+  "practical_transfer_screen_passed": true,
+  "prediction_sha256": "9ef1bf259c831ca399a4ac474e32d58fa6b1192898f635ee120a85bfc106e173",
+  "primary": {
+    "all_pairs": 780,
+    "counts": {
+      "canonical": {
+        "correct": 301,
+        "tie": 343,
+        "wrong": 74
+      },
+      "direct": {
+        "correct": 439,
+        "tie": 255,
+        "wrong": 24
+      },
+      "projection": {
+        "correct": 563,
+        "tie": 33,
+        "wrong": 122
+      },
+      "words": {
+        "correct": 318,
+        "tie": 15,
+        "wrong": 385
+      }
+    },
+    "differences": {
+      "projection_minus_canonical": {
+        "difference": 0.1490250696378831,
+        "story_bootstrap_95_percent": [
+          0.07434402332361516,
+          0.23061224489795917
+        ],
+        "usable_draws": 10000
+      },
+      "projection_minus_direct": {
+        "difference": 0.01810584958217276,
+        "story_bootstrap_95_percent": [
+          -0.0436046511627907,
+          0.07586705202312138
+        ],
+        "usable_draws": 10000
+      }
+    },
+    "distribution": {
+      "canonical": {
+        "distinct": 9,
+        "exact_ceiling": 28,
+        "exact_floor": 0,
+        "max": 100.0,
+        "min": 11.7647,
+        "n": 40,
+        "near_ceiling": 28,
+        "near_floor": 0
+      },
+      "direct": {
+        "distinct": 4,
+        "exact_ceiling": 23,
+        "exact_floor": 0,
+        "max": 5.0,
+        "min": 2.0,
+        "n": 40,
+        "near_ceiling": 23,
+        "near_floor": 0
+      },
+      "projection": {
+        "distinct": 29,
+        "exact_ceiling": 0,
+        "exact_floor": 0,
+        "max": 0.9982352941176471,
+        "min": 0.14411764705882352,
+        "n": 40,
+        "near_ceiling": 26,
+        "near_floor": 0
+      },
+      "reference": {
+        "distinct": 18,
+        "exact_ceiling": 10,
+        "exact_floor": 0,
+        "max": 5.0,
+        "min": 0.6,
+        "n": 40,
+        "near_ceiling": 15,
+        "near_floor": 0
+      },
+      "words": {
+        "distinct": 26,
+        "max": 73.0,
+        "min": 37.0,
+        "n": 40
+      }
+    },
+    "matched_cases": 40,
+    "pair_credit": {
+      "canonical": 0.6580779944289693,
+      "direct": 0.7889972144846796,
+      "projection": 0.8071030640668524,
+      "words": 0.4533426183844011
+    },
+    "reference_ties": 62,
+    "spearman": {
+      "canonical": 0.5227028011187949,
+      "direct": 0.8416571673524724,
+      "projection": 0.7755111166436089,
+      "words": -0.14303086602918588
+    },
+    "strict_reference_pairs": 718
+  },
+  "reference_sha256": "ef01d35f253c852268e8360b15c2606a77f45cef095c841ebfcdff0666598591"
+}

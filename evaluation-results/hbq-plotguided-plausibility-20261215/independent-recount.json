@@ -1,0 +1,59 @@
+{
+  "cases": 40,
+  "human_ties": 62,
+  "limitations": "Recounts saved values, not original provider execution, reader independence or bootstrap intervals.",
+  "methods": {
+    "author": {
+      "counts": {
+        "correct": 534,
+        "tie": 0,
+        "wrong": 184
+      },
+      "pair_credit": 0.7437325905292479,
+      "spearman": 0.649152372601305
+    },
+    "canonical": {
+      "counts": {
+        "correct": 301,
+        "tie": 343,
+        "wrong": 74
+      },
+      "pair_credit": 0.6580779944289693,
+      "spearman": 0.5227028011187949
+    },
+    "direct": {
+      "counts": {
+        "correct": 439,
+        "tie": 255,
+        "wrong": 24
+      },
+      "pair_credit": 0.7889972144846796,
+      "spearman": 0.8416571673524724
+    },
+    "projection": {
+      "counts": {
+        "correct": 563,
+        "tie": 33,
+        "wrong": 122
+      },
+      "pair_credit": 0.8071030640668524,
+      "spearman": 0.7755111166436089
+    },
+    "words": {
+      "counts": {
+        "correct": 318,
+        "tie": 15,
+        "wrong": 385
+      },
+      "pair_credit": 0.4533426183844011,
+      "spearman": -0.14303086602918588
+    }
+  },
+  "policy": "plotguided_independent_pair_recount_v1",
+  "source_sha256": {
+    "aggregate-v1.json": "473ed0c529cd55979152c6e73fa63721493cf0f6059c2d0cfa03e9fdff08c411",
+    "predictions-v1.private.json": "9ef1bf259c831ca399a4ac474e32d58fa6b1192898f635ee120a85bfc106e173",
+    "references-v1.private.json": "ef01d35f253c852268e8360b15c2606a77f45cef095c841ebfcdff0666598591"
+  },
+  "strict_pairs": 718
+}
