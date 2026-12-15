@@ -1,0 +1,10 @@
+{
+  "completed_outlines": 46,
+  "limitation": "Saved model judgments only; a turn's causal preparation differs from the pacing of change. These counts do not justify substituting one criterion for the other or establish human agreement.",
+  "other_rate_verdicts": 16,
+  "policy": "outline_arc_rate_overlap_v1",
+  "rate_unassessed_turns_no": 4,
+  "rate_unassessed_turns_unassessed": 6,
+  "rate_unassessed_turns_yes": 20,
+  "source_sha256": "cc77e0faca331ccb488186da8742696e6af703d3e943796ed0dcdb16fc54081b"
+}

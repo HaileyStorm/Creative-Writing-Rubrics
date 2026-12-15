@@ -103,3 +103,28 @@ The [aggregate](coverage-diagnosis-v1.json) and
 private predictions. They do not use reader answers and do not include outlines
 or individual model responses. They do not independently reauthenticate those
 receipts. Original outcomes and the 0.90 threshold remain unchanged.
+
+
+## Arc pacing and causal preparation
+
+The original bundle already asks whether major character turns follow from
+experience, choice, revelation or consequence. Among the 30 outlines where
+arc rate was `CANNOT_ASSESS`, that existing turns question was YES for 20,
+NO for four and also `CANNOT_ASSESS` for six. Replacing the rate question
+with a question about whether a change is causally prepared would therefore
+largely duplicate a criterion already present. The [aggregate](arc-rate-overlap-v1.json)
+and [reproducer](arc_rate_overlap_v1.py) use saved model verdicts, not reader
+answers; they do not prove whether those verdicts are correct.
+
+An independent agent reviewed four nonrandom completed outlines: the first two
+with unassessed arc rate and the first two with assessed arc rate. Both
+unassessed examples lacked a clear character transition. The assessed examples
+provided a change and some preparation, but did not firmly establish how much
+narrative time or space would be devoted to that change. This is a small agent
+assessment, not human ground truth. It supports distinguishing *why* a change
+occurs from *how its pace fits the planned scope*. A future supplemental
+outline-specific pacing question could use stated beat or scene placement when
+available and retain `CANNOT_ASSESS` for ambiguous changes or insufficient
+placement. No model test has shown that this wording improves coverage,
+reliability or human alignment, and it is not a replacement for the frozen
+bundle or its results.
