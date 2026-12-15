@@ -21,3 +21,7 @@ A separate continuation is prepared for the original pairs 2–24 only: 23 pairs
 Private continuation specification SHA-256: `2c7813436508bca2ddf89de0b4b07eaf910fb2656c3dfecf730ee466fb9ad6d7`.
 
 Frozen private selection SHA-256: `ae03cb5bc2a3a72435dd85e7e4aebaa69d8f164e2293c948a7b811649702d420`. Prepared request plan SHA-256: `5bd61cbd95e99416ec5de1bfc030e37d73efc8fb0807238143215d97c6ad1a08`. Published experimental bundle SHA-256: `d693b1f5549b3e1c3b42c471af5fe246e8f7d3ff0236ba078eca89e0a447535e`. The original 16-pair selection was reproduced and excluded before this reserve was created.
+
+## Incomplete continuation fallback
+
+After the continuation began, and before inspecting its predictions or selected reader answers for this amendment, we prepared an exploratory fallback for a stopped run. If the original worker joins with a failure, completed pairs may be verified and frozen before their selected reader answers are opened; the unfinished pair and held requests remain excluded. Any such report will show the original 24-pair denominator, missing pairs, matched comparisons and ties. It will not evaluate the original feasibility screen or present the partial prefix as confirmation. If the run completes, the original full-run analysis remains the planned analysis.
