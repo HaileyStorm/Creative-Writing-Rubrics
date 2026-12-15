@@ -1,0 +1,44 @@
+{
+  "cases": 6,
+  "condition_x": "existing arc-rate question",
+  "condition_y": "proposed outline-specific pacing question",
+  "counts": {
+    "x": {
+      "CANNOT_ASSESS": 2,
+      "NO": 1,
+      "NOT_APPLICABLE": 1,
+      "YES": 2
+    },
+    "y": {
+      "CANNOT_ASSESS": 2,
+      "NO": 1,
+      "NOT_APPLICABLE": 2,
+      "YES": 1
+    }
+  },
+  "limitation": "Synthetic diagnostic, one request per wording; no human-reference validation or canonical score change.",
+  "policy": "invented_outline_arc_rate_diagnostic_v1",
+  "requests": 2,
+  "response_sha256": {
+    "x": "0d2904e067174274f3bcfa512d510873e840b6a6e3505bfe178381d72dbf2b51",
+    "y": "931f1535a6cfd202091ef98ab5f5cfcde803b59efe18af19ae81e892a6f0821e"
+  },
+  "verdicts": {
+    "x": {
+      "A": "YES",
+      "B": "NO",
+      "C": "CANNOT_ASSESS",
+      "D": "CANNOT_ASSESS",
+      "E": "YES",
+      "F": "NOT_APPLICABLE"
+    },
+    "y": {
+      "A": "YES",
+      "B": "NO",
+      "C": "CANNOT_ASSESS",
+      "D": "CANNOT_ASSESS",
+      "E": "NOT_APPLICABLE",
+      "F": "NOT_APPLICABLE"
+    }
+  }
+}
