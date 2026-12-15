@@ -1,0 +1,41 @@
+{
+  "coverage_max": 0.9406,
+  "coverage_min": 0.7665,
+  "pair_score_eligibility": {
+    "both_scored": 1,
+    "neither_scored": 10,
+    "one_scored": 4
+  },
+  "policy": "doc_plot_coverage_recount_v1",
+  "prediction_sha256": "324257298df306a14e57b62326457fbaf2a58c3ec3ffd849c5d74046ab04b236",
+  "q1": {
+    "strict": 10,
+    "tie_or_missing": 5
+  },
+  "q1_outcomes": {
+    "direct_agree": 4,
+    "direct_discordant": 4,
+    "direct_opposite": 2,
+    "length_agree": 6,
+    "length_other": 4
+  },
+  "reference_sha256": "e53ceeee4805b650d447aec3f82ae0e432dea8c2d8dc9a051bf55eaa02f71f66",
+  "scored_outlines": {
+    "PROVISIONAL": 24,
+    "SCORED": 6
+  },
+  "unassessed_in_provisional_by_domain_and_state": {
+    "arcs:CANNOT_ASSESS": 51,
+    "arcs:NOT_APPLICABLE": 24,
+    "causality:CANNOT_ASSESS": 7,
+    "causality:NOT_APPLICABLE": 3,
+    "project:CANNOT_ASSESS": 61,
+    "project:NOT_APPLICABLE": 186,
+    "promise:CANNOT_ASSESS": 52,
+    "proportion:CANNOT_ASSESS": 102,
+    "proportion:NOT_APPLICABLE": 3,
+    "skeleton:CANNOT_ASSESS": 24,
+    "task:CANNOT_ASSESS": 9,
+    "task:NOT_APPLICABLE": 17
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "amendment_sha256": "92c1ea767a1e23edf83c6295598c3e3fe7540d509d67491583c1a339f5a92db1",
+  "common_strict_pairs": 0,
+  "completed_pairs": 15,
+  "cwr_minus_direct_common": null,
+  "cwr_scale": {
+    "ceiling_exact": 0,
+    "distinct": 6,
+    "eligible": 6,
+    "floor_exact": 0,
+    "near_ceiling_ge_90": 0,
+    "near_floor_le_10": 0
+  },
+  "cwr_status_counts": {
+    "PROVISIONAL": 24,
+    "SCORED": 6
+  },
+  "direct_choices_and_order": {
+    "both_order_strict_agreement": 10,
+    "both_order_tie": 0,
+    "forward_first_plot": 5,
+    "forward_second_plot": 10,
+    "missing": 0,
+    "order_discordant": 5,
+    "reverse_both_bad": 1,
+    "reverse_first_plot": 5,
+    "reverse_second_plot": 9
+  },
+  "human_reference_counts": {
+    "q1_both_bad": 3,
+    "q1_both_good": 2,
+    "q1_plot_a": 4,
+    "q1_plot_b": 6,
+    "q5_both_bad": 2,
+    "q5_both_good": 2,
+    "q5_plot_a": 5,
+    "q5_plot_b": 6
+  },
+  "limitations": [
+    "Single reviewer per pair; readers may repeat and samples share generation process.",
+    "Fifteen of sixteen planned pairs completed; pair 3 was interrupted and is missing. These pairs are exploratory and not independent confirmation.",
+    "CWR overall, direct plot interest and source human judgments are different measurement conditions.",
+    "Character domain versus Q5 is a construct-mismatched secondary comparison.",
+    "Bootstrap resamples pairs, not reviewers; it is conditional and may understate dependence.",
+    "Source aggregate order imbalance was known before the added position controls."
+  ],
+  "missing_pair": 3,
+  "plan_sha256": "ab5f7cc1346cd62f5ff0a06a57ec0e20df0eb5b327f6015359d61d589d111e07",
+  "planned_outlines": 32,
+  "planned_pairs": 16,
+  "policy": "doc_plot_analysis_v1",
+  "prediction_sha256": "324257298df306a14e57b62326457fbaf2a58c3ec3ffd849c5d74046ab04b236",
+  "primary_common_subset": {
+    "always_a": {
+      "agree": 0,
+      "discordant": 0,
+      "opposite": 0,
+      "pair_credit": null,
+      "prediction_missing": 0,
+      "prediction_tie": 0,
+      "reference_missing": 0,
+      "reference_tie": 0,
+      "strict_scored": 0
+    },
+    "always_b": {
+      "agree": 0,
+      "discordant": 0,
+      "opposite": 0,
+      "pair_credit": null,
+      "prediction_missing": 0,
+      "prediction_tie": 0,
+      "reference_missing": 0,
+      "reference_tie": 0,
+      "strict_scored": 0
+    },
+    "cwr": {
+      "agree": 0,
+      "discordant": 0,
+      "opposite": 0,
+      "pair_credit": null,
+      "prediction_missing": 0,
+      "prediction_tie": 0,
+      "reference_missing": 0,
+      "reference_tie": 0,
+      "strict_scored": 0
+    },
+    "direct_both": {
+      "agree": 0,
+      "discordant": 0,
+      "opposite": 0,
+      "pair_credit": null,
+      "prediction_missing": 0,
+      "prediction_tie": 0,
+      "reference_missing": 0,
+      "reference_tie": 0,
+      "strict_scored": 0
+    },
+    "direct_forward": {
+      "agree": 0,
+      "discordant": 0,
+      "opposite": 0,
+      "pair_credit": null,
+      "prediction_missing": 0,
+      "prediction_tie": 0,
+      "reference_missing": 0,
+      "reference_tie": 0,
+      "strict_scored": 0
+    },
+    "direct_reverse": {
+      "agree": 0,
+      "discordant": 0,
+      "opposite": 0,
+      "pair_credit": null,
+      "prediction_missing": 0,
+      "prediction_tie": 0,
+      "reference_missing": 0,
+      "reference_tie": 0,
+      "strict_scored": 0
+    },
+    "length": {
+      "agree": 0,
+      "discordant": 0,
+      "opposite": 0,
+      "pair_credit": null,
+      "prediction_missing": 0,
+      "prediction_tie": 0,
+      "reference_missing": 0,
+      "reference_tie": 0,
+      "strict_scored": 0
+    }
+  },
+  "primary_per_method": {
+    "always_a": {
+      "agree": 4,
+      "discordant": 0,
+      "opposite": 6,
+      "pair_credit": 0.4,
+      "prediction_missing": 0,
+      "prediction_tie": 0,
+      "reference_missing": 0,
+      "reference_tie": 5,
+      "strict_scored": 10
+    },
+    "always_b": {
+      "agree": 6,
+      "discordant": 0,
+      "opposite": 4,
+      "pair_credit": 0.6,
+      "prediction_missing": 0,
+      "prediction_tie": 0,
+      "reference_missing": 0,
+      "reference_tie": 5,
+      "strict_scored": 10
+    },
+    "cwr": {
+      "agree": 0,
+      "discordant": 0,
+      "opposite": 0,
+      "pair_credit": null,
+      "prediction_missing": 10,
+      "prediction_tie": 0,
+      "reference_missing": 0,
+      "reference_tie": 5,
+      "strict_scored": 0
+    },
+    "direct_both": {
+      "agree": 4,
+      "discordant": 4,
+      "opposite": 2,
+      "pair_credit": 0.6666666666666666,
+      "prediction_missing": 0,
+      "prediction_tie": 0,
+      "reference_missing": 0,
+      "reference_tie": 5,
+      "strict_scored": 6
+    },
+    "direct_forward": {
+      "agree": 7,
+      "discordant": 0,
+      "opposite": 3,
+      "pair_credit": 0.7,
+      "prediction_missing": 0,
+      "prediction_tie": 0,
+      "reference_missing": 0,
+      "reference_tie": 5,
+      "strict_scored": 10
+    },
+    "direct_reverse": {
+      "agree": 5,
+      "discordant": 0,
+      "opposite": 4,
+      "pair_credit": 0.55,
+      "prediction_missing": 0,
+      "prediction_tie": 1,
+      "reference_missing": 0,
+      "reference_tie": 5,
+      "strict_scored": 10
+    },
+    "length": {
+      "agree": 6,
+      "discordant": 0,
+      "opposite": 4,
+      "pair_credit": 0.6,
+      "prediction_missing": 0,
+      "prediction_tie": 0,
+      "reference_missing": 0,
+      "reference_tie": 5,
+      "strict_scored": 10
+    }
+  },
+  "reference_sha256": "e53ceeee4805b650d447aec3f82ae0e432dea8c2d8dc9a051bf55eaa02f71f66",
+  "secondary_q5_character": {
+    "agree": 0,
+    "discordant": 0,
+    "opposite": 0,
+    "pair_credit": null,
+    "prediction_missing": 11,
+    "prediction_tie": 0,
+    "reference_missing": 0,
+    "reference_tie": 4,
+    "strict_scored": 0
+  },
+  "secondary_q5_length": {
+    "agree": 6,
+    "discordant": 0,
+    "opposite": 5,
+    "pair_credit": 0.5454545454545454,
+    "prediction_missing": 0,
+    "prediction_tie": 0,
+    "reference_missing": 0,
+    "reference_tie": 4,
+    "strict_scored": 11
+  },
+  "vocabulary_sha256": "11c9cf96f27c03bb77a1c17d4408100665daac9dcd9a964e33cf43aa84597707"
+}
