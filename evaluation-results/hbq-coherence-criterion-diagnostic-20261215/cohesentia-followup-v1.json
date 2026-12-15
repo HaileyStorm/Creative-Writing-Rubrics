@@ -1,0 +1,120 @@
+{
+  "cases": 32,
+  "limits": "Post-hoc same-source analysis with shared stories and possibly shared readers. The candidate was not the predeclared primary. Outputs reuse full-prompt judgments; they do not show behavior of a shorter prompt, causation, or a promotion.",
+  "policy": "cohesentia_followup_referents_ablation_v1",
+  "referents_states": {
+    "NO": 10,
+    "YES": 22
+  },
+  "results": {
+    "holistic": {
+      "human_ties": 95,
+      "methods": {
+        "direct": {
+          "correct": 296,
+          "credit": 0.8329177057356608,
+          "opposite": 29,
+          "tie": 76,
+          "unavailable": 0
+        },
+        "direct_full": {
+          "correct": 342,
+          "credit": 0.8528678304239401,
+          "opposite": 59,
+          "tie": 0,
+          "unavailable": 0
+        },
+        "direct_without": {
+          "correct": 342,
+          "credit": 0.8541147132169576,
+          "opposite": 58,
+          "tie": 1,
+          "unavailable": 0
+        },
+        "full": {
+          "correct": 341,
+          "credit": 0.8503740648379052,
+          "opposite": 60,
+          "tie": 0,
+          "unavailable": 0
+        },
+        "local": {
+          "correct": 330,
+          "credit": 0.830423940149626,
+          "opposite": 65,
+          "tie": 6,
+          "unavailable": 0
+        },
+        "without_referents": {
+          "correct": 339,
+          "credit": 0.8466334164588528,
+          "opposite": 61,
+          "tie": 1,
+          "unavailable": 0
+        }
+      },
+      "strict_pairs": 401,
+      "without_minus_full_bootstrap_95": [
+        -0.03007518796992481,
+        0.022222222222222223
+      ]
+    },
+    "incremental": {
+      "human_ties": 150,
+      "methods": {
+        "direct": {
+          "correct": 249,
+          "credit": 0.8121387283236994,
+          "opposite": 33,
+          "tie": 64,
+          "unavailable": 0
+        },
+        "direct_full": {
+          "correct": 302,
+          "credit": 0.8728323699421965,
+          "opposite": 44,
+          "tie": 0,
+          "unavailable": 0
+        },
+        "direct_without": {
+          "correct": 300,
+          "credit": 0.8684971098265896,
+          "opposite": 45,
+          "tie": 1,
+          "unavailable": 0
+        },
+        "full": {
+          "correct": 303,
+          "credit": 0.8757225433526011,
+          "opposite": 43,
+          "tie": 0,
+          "unavailable": 0
+        },
+        "local": {
+          "correct": 302,
+          "credit": 0.8815028901734104,
+          "opposite": 38,
+          "tie": 6,
+          "unavailable": 0
+        },
+        "without_referents": {
+          "correct": 298,
+          "credit": 0.8627167630057804,
+          "opposite": 47,
+          "tie": 1,
+          "unavailable": 0
+        }
+      },
+      "strict_pairs": 346,
+      "without_minus_full_bootstrap_95": [
+        -0.05144694533762058,
+        0.011627906976744186
+      ]
+    }
+  },
+  "source_sha256": {
+    "predictions-v1.private.json": "68f97e64e4d0885867ef27f8208e3955067a3dcef6f2ce5fd841dd7e039eea3c",
+    "prepared-v1/plan.json": "24bee391a135469e02d480e3bf352ca9183fb5fe59e7d8798501c23e779d35b9",
+    "references-v1.private.json": "3fa14cf5ae07e7d1ea068373a3dd6b739cddff7a638aeea68b7132fb96d417ae"
+  }
+}

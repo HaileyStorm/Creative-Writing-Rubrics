@@ -68,3 +68,18 @@ alternative. The accompanying scripts reproduce these aggregate-only
 outputs from the separately retained private study directories; preserve their
 hash-bound input files and the sibling directory names referenced by the
 scripts. No individual stories, reader values or model quotations are included.
+
+## Referents ablation on the later CoheSentia sample
+
+Removing the referents criterion helped slightly in the earlier 49-story exploratory analysis, but did **not** help on the later 32-story sample. This is a post-hoc reuse of the later sample's existing full-prompt judgments and human references; the ablation was not that study's predeclared primary.
+
+| Reference | Strict / all pairs | Full confidence projection | Without referents | Local sequence only | Direct judge |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Holistic coherence | 401 / 496 | 0.8504 | 0.8466 | 0.8304 | 0.8329 |
+| Incremental coherence | 346 / 496 | 0.8757 | 0.8627 | 0.8815 | 0.8121 |
+
+Reader-mean ties account for the other 95 and 150 pairs. On holistic coherence, the full projection had 341 correct and 60 reversed orders; without referents it had 339 correct, one tie and 61 reversed. On incremental coherence the corresponding partitions were 303/0/43 and 298/1/47. The referents verdict was YES in 22 stories and NO in 10. A 5,000-draw paired story bootstrap gives descriptive 95% ranges for the ablation minus full of **−0.0301 to +0.0222** on holistic and **−0.0514 to +0.0116** on incremental coherence. Both ranges condition on these selected stories and fixed reader means; shared raters and source sampling are not resampled.
+
+These opposite point directions across the two same-source samples do not establish that referents is necessary or that removing it causes worse judgments. Removing a component from saved scores does not simulate a shorter prompt or new judgments. The samples, annotators and prior exposures may overlap, and the incremental and holistic targets are related. This result does not change the earlier failed prospective screen, qualify as independent confirmation, or justify changing the canonical rubric. See the [later study](../hbq-cohesentia-direct-tiebreak-20261215/prospective/README.md) for its original design and missingness.
+
+[Aggregate](cohesentia-followup-v1.json) contains only counts and source commitments. With the separately retained private later-study directory, `python -B cohesentia_followup_ablation.py --source PATH --output NEW.json` reproduces it, and `python -B cohesentia_followup_recount.py --source PATH --aggregate NEW.json` independently recounts the focused pair directions. The recount does not verify the bootstrap or authenticate original provider execution.
