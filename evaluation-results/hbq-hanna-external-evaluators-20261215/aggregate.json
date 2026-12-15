@@ -1,0 +1,95 @@
+{
+  "counts": {
+    "compact": {
+      "agree": 0,
+      "credit": 0.25,
+      "n": 2,
+      "opposite": 1,
+      "tie": 1
+    },
+    "cwr": {
+      "agree": 1,
+      "credit": 0.5,
+      "n": 2,
+      "opposite": 1,
+      "tie": 0
+    },
+    "w_gemini-pro-analyze-rate": {
+      "agree": 1,
+      "credit": 0.5,
+      "n": 2,
+      "opposite": 1,
+      "tie": 0
+    },
+    "w_gemini-pro-rate-explain": {
+      "agree": 2,
+      "credit": 1.0,
+      "n": 2,
+      "opposite": 0,
+      "tie": 0
+    },
+    "w_gemini-pro-score-only": {
+      "agree": 1,
+      "credit": 0.5,
+      "n": 2,
+      "opposite": 1,
+      "tie": 0
+    },
+    "w_gpt-3.5-turbo-0125": {
+      "agree": 1,
+      "credit": 0.5,
+      "n": 2,
+      "opposite": 1,
+      "tie": 0
+    },
+    "w_gpt-3.5-turbo-0125-analyze-rate": {
+      "agree": 2,
+      "credit": 1.0,
+      "n": 2,
+      "opposite": 0,
+      "tie": 0
+    },
+    "w_gpt3.5_rate_explain": {
+      "agree": 2,
+      "credit": 1.0,
+      "n": 2,
+      "opposite": 0,
+      "tie": 0
+    }
+  },
+  "human_composite_ties_excluded": 1,
+  "limitations": [
+    "Only three previously exposed, availability-selected pairs; shared readers, prompts and dimensions.",
+    "Reference is equal-weighted average of six reader-rating dimensions, not six independent human votes or expert quality.",
+    "Third-party task identified by exact prompt/generator labels and the original source has one story per selected prompt/generator; third-party prompt construction/text identity is not independently attested.",
+    "Third-party evaluates two stories twice and randomly breaks equal sums; reported binary labels hide model ties.",
+    "Historical GPT/Gemini pairwise prompts and models differ from CWR/compact scalar judgments; no native third-party receipts.",
+    "Not unused confirmation, a population estimate, or a promotion."
+  ],
+  "matched_scalar_endpoints": {
+    "compact": {
+      "ceiling": 0,
+      "floor": 3,
+      "n": 4,
+      "near_ceiling": 0,
+      "near_floor": 3
+    },
+    "cwr": {
+      "ceiling": 0,
+      "floor": 0,
+      "n": 4,
+      "near_ceiling": 0,
+      "near_floor": 1
+    }
+  },
+  "planned_matched_pairs": 3,
+  "policy": "hanna_three_pair_external_evaluator_development_v1",
+  "provider_contact": false,
+  "source_pins": [
+    "94a4b938348a076db2d389ffc1420b62412020f34790ff76fbad6424e2d70716",
+    "65c826784c6eddc390acc2ad8c755b8313e85a5112facbee619e152aefb38687",
+    "8dba697c24d3e07056822c246ec1401d3008dab09a797dd07035fa4b08339603"
+  ],
+  "strict_composite_pairs": 2,
+  "third_party_human_direction_disagreements": 0
+}
