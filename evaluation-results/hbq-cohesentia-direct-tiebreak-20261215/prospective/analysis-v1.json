@@ -1,0 +1,221 @@
+{
+  "amendment_sha256": "6f45d25fae10a1902a28594b264f90364b58008ddf1db3b5b9847e0066ca85bb",
+  "holistic": {
+    "bootstrap": {
+      "direct": {
+        "percentile_95": [
+          -0.025798525798525797,
+          0.060723514211886306
+        ],
+        "usable": 10000
+      },
+      "direct_then_words": {
+        "percentile_95": [
+          -0.05384615384615385,
+          0.07692307692307693
+        ],
+        "usable": 10000
+      }
+    },
+    "candidate_minus": {
+      "direct": 0.0199501246882793,
+      "direct_then_words": 0.007481296758104738
+    },
+    "case_states": {
+      "reference_accepted": 32
+    },
+    "common_cases": 32,
+    "coverage": {
+      "cwr_max": 1.0,
+      "cwr_min": 0.8947,
+      "direct_assessed": 32
+    },
+    "direct_tie_break": {
+      "correct": 46,
+      "opposite": 30
+    },
+    "human_ties": 95,
+    "methods": {
+      "candidate": {
+        "correct": 342,
+        "credit": 0.8528678304239401,
+        "opposite": 59,
+        "tie": 0
+      },
+      "canonical": {
+        "correct": 327,
+        "credit": 0.8341645885286783,
+        "opposite": 59,
+        "tie": 15
+      },
+      "direct": {
+        "correct": 296,
+        "credit": 0.8329177057356608,
+        "opposite": 29,
+        "tie": 76
+      },
+      "direct_then_words": {
+        "correct": 339,
+        "credit": 0.8453865336658354,
+        "opposite": 62,
+        "tie": 0
+      },
+      "projection": {
+        "correct": 341,
+        "credit": 0.8503740648379052,
+        "opposite": 60,
+        "tie": 0
+      },
+      "words": {
+        "correct": 171,
+        "credit": 0.43017456359102246,
+        "opposite": 227,
+        "tie": 3
+      }
+    },
+    "planned_cases": 32,
+    "scale_counts": {
+      "canonical": {
+        "ceiling": 10,
+        "floor": 3,
+        "n": 32,
+        "near_ceiling": 10,
+        "near_floor": 3
+      },
+      "direct": {
+        "ceiling": 9,
+        "floor": 0,
+        "n": 32,
+        "near_ceiling": 9,
+        "near_floor": 0
+      },
+      "human": {
+        "ceiling": 9,
+        "floor": 6,
+        "n": 32,
+        "near_ceiling": 9,
+        "near_floor": 6
+      },
+      "projection": {
+        "ceiling": 0,
+        "floor": 0,
+        "n": 32,
+        "near_ceiling": 10,
+        "near_floor": 3
+      }
+    },
+    "screen": "fail",
+    "strict_pairs": 401
+  },
+  "incremental": {
+    "bootstrap": {
+      "direct": {
+        "percentile_95": [
+          0.009234828496042216,
+          0.11666666666666667
+        ],
+        "usable": 10000
+      },
+      "direct_then_words": {
+        "percentile_95": [
+          -0.002840909090909091,
+          0.10220994475138122
+        ],
+        "usable": 10000
+      }
+    },
+    "candidate_minus": {
+      "direct": 0.06069364161849711,
+      "direct_then_words": 0.046242774566473986
+    },
+    "case_states": {
+      "reference_accepted": 32
+    },
+    "common_cases": 32,
+    "coverage": {
+      "cwr_max": 1.0,
+      "cwr_min": 0.8947,
+      "direct_assessed": 32
+    },
+    "direct_tie_break": {
+      "correct": 53,
+      "opposite": 11
+    },
+    "human_ties": 150,
+    "methods": {
+      "candidate": {
+        "correct": 302,
+        "credit": 0.8728323699421965,
+        "opposite": 44,
+        "tie": 0
+      },
+      "canonical": {
+        "correct": 301,
+        "credit": 0.8786127167630058,
+        "opposite": 39,
+        "tie": 6
+      },
+      "direct": {
+        "correct": 249,
+        "credit": 0.8121387283236994,
+        "opposite": 33,
+        "tie": 64
+      },
+      "direct_then_words": {
+        "correct": 286,
+        "credit": 0.8265895953757225,
+        "opposite": 60,
+        "tie": 0
+      },
+      "projection": {
+        "correct": 303,
+        "credit": 0.8757225433526011,
+        "opposite": 43,
+        "tie": 0
+      },
+      "words": {
+        "correct": 153,
+        "credit": 0.44653179190751446,
+        "opposite": 190,
+        "tie": 3
+      }
+    },
+    "planned_cases": 32,
+    "scale_counts": {
+      "canonical": {
+        "ceiling": 10,
+        "floor": 3,
+        "n": 32,
+        "near_ceiling": 10,
+        "near_floor": 3
+      },
+      "direct": {
+        "ceiling": 9,
+        "floor": 0,
+        "n": 32,
+        "near_ceiling": 9,
+        "near_floor": 0
+      },
+      "human": {
+        "ceiling": 15,
+        "floor": 1,
+        "n": 32,
+        "near_ceiling": 15,
+        "near_floor": 1
+      },
+      "projection": {
+        "ceiling": 0,
+        "floor": 0,
+        "n": 32,
+        "near_ceiling": 10,
+        "near_floor": 3
+      }
+    },
+    "strict_pairs": 346
+  },
+  "limits": "Same-source, possibly shared raters; post-hoc candidate selection; human scores and model outputs may have historical/pretraining exposure. Bootstrap resamples stories conditionally, not readers. No promotion follows.",
+  "plan_sha256": "24bee391a135469e02d480e3bf352ca9183fb5fe59e7d8798501c23e779d35b9",
+  "policy": "cohesentia_direct_tiebreak_analysis_v1",
+  "prediction_sha256": "68f97e64e4d0885867ef27f8208e3955067a3dcef6f2ce5fd841dd7e039eea3c",
+  "reference_sha256": "3fa14cf5ae07e7d1ea068373a3dd6b739cddff7a638aeea68b7132fb96d417ae"
+}

@@ -30,9 +30,9 @@ The selected input manifest has SHA-256
 `5b199d709fbeb89455f88ca84a2c7ea656875367358c8e52fef04bb61313ede9`;
 the frozen 64-request plan has SHA-256
 `24bee391a135469e02d480e3bf352ca9183fb5fe59e7d8798501c23e779d35b9`.
-The original serial grading run has started; **no outcome is asserted here**.
-Predictions must be saved and their native receipts replayed before selected
-human references are decoded. The source contains a nonstandard `NaN` token;
+The serial grading run completed; its [prospective result](prospective/README.md) did not meet the predeclared primary screen.
+Predictions were saved and their native receipts replayed before selected
+human references were decoded. The source contains a nonstandard `NaN` token;
 any nonfinite selected reference will be treated as missing or invalid.
 Individual source texts, model responses and reader records remain local.
 
@@ -40,4 +40,4 @@ This is a same-source follow-up after a test-split analysis, with potentially
 shared raters, publicly available data and unknown historical or model-training
 exposure. It is not independent-source confirmation or evidence about general
 literary quality. The source repository does not provide a verified dataset
-license; this publication includes only the protocol and aggregate statistics.
+license; this publication includes only the protocol, analysis code and aggregate statistics.

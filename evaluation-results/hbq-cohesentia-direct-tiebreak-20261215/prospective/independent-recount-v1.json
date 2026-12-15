@@ -1,0 +1,78 @@
+{
+  "holistic": {
+    "at_least_two_hundredths": false,
+    "candidate_minus_direct_exact": "8/401",
+    "counts": {
+      "candidate": {
+        "correct": 342,
+        "opposite": 59,
+        "tie": 0
+      },
+      "canonical": {
+        "correct": 327,
+        "opposite": 59,
+        "tie": 15
+      },
+      "direct": {
+        "correct": 296,
+        "opposite": 29,
+        "tie": 76
+      },
+      "direct_then_words": {
+        "correct": 339,
+        "opposite": 62,
+        "tie": 0
+      },
+      "projection": {
+        "correct": 341,
+        "opposite": 60,
+        "tie": 0
+      },
+      "words": {
+        "correct": 171,
+        "opposite": 227,
+        "tie": 3
+      }
+    },
+    "human_ties": 95,
+    "strict_pairs": 401
+  },
+  "incremental": {
+    "at_least_two_hundredths": true,
+    "candidate_minus_direct_exact": "21/346",
+    "counts": {
+      "candidate": {
+        "correct": 302,
+        "opposite": 44,
+        "tie": 0
+      },
+      "canonical": {
+        "correct": 301,
+        "opposite": 39,
+        "tie": 6
+      },
+      "direct": {
+        "correct": 249,
+        "opposite": 33,
+        "tie": 64
+      },
+      "direct_then_words": {
+        "correct": 286,
+        "opposite": 60,
+        "tie": 0
+      },
+      "projection": {
+        "correct": 303,
+        "opposite": 43,
+        "tie": 0
+      },
+      "words": {
+        "correct": 153,
+        "opposite": 190,
+        "tie": 3
+      }
+    },
+    "human_ties": 150,
+    "strict_pairs": 346
+  }
+}
