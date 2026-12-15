@@ -168,12 +168,13 @@ The live release-facing work is narrower than the historical experiment log:
 Install the development snapshot that matches the CLI options documented below:
 
 ```bash
-pip install "git+https://github.com/HaileyStorm/Creative-Writing-Rubrics.git@3819d39d17604c740da6d928d46a676ac9860ae3"
+pip install "git+https://github.com/HaileyStorm/Creative-Writing-Rubrics.git@cf9f87bb9714b23d5f5ed662d2aa227c6db739a6"
 ```
 
 This is a source snapshot after the CWR 1.3.0 release, not a new release; its
 package version still reads 1.3.0. If an earlier 1.3.0 is already installed,
 use `--force-reinstall` to replace it and check `cwr score --help`.
+This snapshot also includes the optional [experimental comprehensibility ranking feature](docs/benchmarking.md#experimental-comprehensibility-ranking); it does not change the canonical score.
 
 For historical reproduction, the original [CWR 1.3.0 release](https://github.com/HaileyStorm/Creative-Writing-Rubrics/commit/3d8ebcd7ff5682b9ed117c5c198fb810a9083f35)
 is available at its exact revision, but it does not support the newer strict
