@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "overlapping_bounds": 12,
+    "reference_ties_or_missing": 5,
+    "strict_bounds_order": 3,
+    "strict_reference_agree": 1,
+    "strict_reference_no_order": 8,
+    "strict_reference_oppose": 1,
+    "strict_reference_pairs": 10
+  },
+  "minimum_nonoverlap_gap": 0.12159999999998661,
+  "policy": "doc_plot_interval_sensitivity_v1",
+  "prediction_sha256": "324257298df306a14e57b62326457fbaf2a58c3ec3ffd849c5d74046ab04b236",
+  "reference_sha256": "e53ceeee4805b650d447aec3f82ae0e432dea8c2d8dc9a051bf55eaa02f71f66"
+}
