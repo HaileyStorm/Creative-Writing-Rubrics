@@ -1,0 +1,186 @@
+{
+  "limits": "Unmarked does not mean correct; vote semantics, source exposure, reconstruction and shared raters limit interpretation. Conditional paired bootstrap is not population uncertainty.",
+  "method": "Equal-summary macro overlap of Python Unicode code-point intervals against released marks; no-quote precision and F1 are zero.",
+  "policy": "snac_overlap_analysis_v1",
+  "predictions_sha256": "1e39031a436429ad954d10869099617b3030d48b94260bd76ff6c06d4e9e1117",
+  "primary": {
+    "annotation_categories_all_votes": {
+      "CharE": 14,
+      "CorefE": 5,
+      "GramE": 3,
+      "InconE": 4,
+      "RefE": 10,
+      "RepE": 3,
+      "SceneE": 10
+    },
+    "case_quote_coverage": {
+      "cwr": 7,
+      "direct": 11
+    },
+    "classification": {
+      "all_marked": {
+        "marked_correct": 19,
+        "unmarked_incorrect": 5
+      },
+      "cwr": {
+        "marked_correct": 8,
+        "marked_incorrect": 11,
+        "unmarked_correct": 3,
+        "unmarked_incorrect": 2
+      },
+      "direct": {
+        "marked_correct": 7,
+        "marked_incorrect": 12,
+        "unmarked_correct": 3,
+        "unmarked_incorrect": 2
+      }
+    },
+    "exclusions_and_eligible": {
+      "ambiguous_or_missing_reference": 2,
+      "eligible": 17,
+      "no_reference_mark": 5
+    },
+    "macro": {
+      "cwr": {
+        "f1": 0.22732481576756974,
+        "precision": 0.2427671149628783,
+        "recall": 0.26738118594835963
+      },
+      "direct": {
+        "f1": 0.15368829692133099,
+        "precision": 0.1789308312756017,
+        "recall": 0.1975734337876663
+      },
+      "whole_segment": {
+        "f1": 0.5352026629270048,
+        "precision": 0.40626933382506814,
+        "recall": 1.0
+      }
+    },
+    "mean_marked_fraction": 0.40626933382506814,
+    "minimum_votes": 1,
+    "paired_differences": {
+      "cwr_minus_direct": {
+        "bootstrap_95_percentile": [
+          -0.021121802543097874,
+          0.1851767544842764
+        ],
+        "mean": 0.07363651884623876
+      },
+      "cwr_minus_whole_segment": {
+        "bootstrap_95_percentile": [
+          -0.4912896967314865,
+          -0.09393303278518086
+        ],
+        "mean": -0.307877847159435
+      }
+    },
+    "quote_occurrences": {
+      "cwr": {
+        "missing": 3,
+        "total": 23,
+        "unique": 20
+      },
+      "direct": {
+        "total": 23,
+        "unique": 23
+      }
+    },
+    "screen": "insufficient",
+    "segment_classes": {
+      "marked": 19,
+      "unmarked": 5
+    },
+    "total": 24
+  },
+  "references_sha256": "4dc40f3d6552e780c3a6d26c884c42d83293544d3814a1209dfa0d2b555c3727",
+  "votes_at_least_2": {
+    "annotation_categories_all_votes": {
+      "CharE": 14,
+      "CorefE": 5,
+      "GramE": 3,
+      "InconE": 4,
+      "RefE": 10,
+      "RepE": 3,
+      "SceneE": 10
+    },
+    "case_quote_coverage": {
+      "cwr": 3,
+      "direct": 5
+    },
+    "classification": {
+      "all_marked": {
+        "marked_correct": 7,
+        "unmarked_incorrect": 17
+      },
+      "cwr": {
+        "marked_correct": 3,
+        "marked_incorrect": 4,
+        "unmarked_correct": 10,
+        "unmarked_incorrect": 7
+      },
+      "direct": {
+        "marked_correct": 5,
+        "marked_incorrect": 2,
+        "unmarked_correct": 13,
+        "unmarked_incorrect": 4
+      }
+    },
+    "exclusions_and_eligible": {
+      "ambiguous_or_missing_reference": 1,
+      "eligible": 6,
+      "no_reference_mark": 17
+    },
+    "macro": {
+      "cwr": {
+        "f1": 0.123921867072552,
+        "precision": 0.0929681194511703,
+        "recall": 0.21768707482993196
+      },
+      "direct": {
+        "f1": 0.24723402246766732,
+        "precision": 0.23178269355888093,
+        "recall": 0.3745498199279712
+      },
+      "whole_segment": {
+        "f1": 0.3127013503398099,
+        "precision": 0.20549581336517228,
+        "recall": 1.0
+      }
+    },
+    "mean_marked_fraction": 0.20549581336517228,
+    "minimum_votes": 2,
+    "paired_differences": {
+      "cwr_minus_direct": {
+        "bootstrap_95_percentile": [
+          -0.2908606614086066,
+          -0.00043267566632052
+        ],
+        "mean": -0.12331215539511532
+      },
+      "cwr_minus_whole_segment": {
+        "bootstrap_95_percentile": [
+          -0.3883056663643132,
+          -0.01674988542540856
+        ],
+        "mean": -0.1887794832672579
+      }
+    },
+    "quote_occurrences": {
+      "cwr": {
+        "missing": 3,
+        "total": 23,
+        "unique": 20
+      },
+      "direct": {
+        "total": 23,
+        "unique": 23
+      }
+    },
+    "segment_classes": {
+      "marked": 7,
+      "unmarked": 17
+    },
+    "total": 24
+  }
+}

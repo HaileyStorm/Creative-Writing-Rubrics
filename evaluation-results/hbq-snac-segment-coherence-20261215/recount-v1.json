@@ -1,0 +1,51 @@
+{
+  "policy": "snac_interval_recount_v1",
+  "results": {
+    "1": {
+      "abstain": {
+        "cwr": 0,
+        "direct": 0
+      },
+      "classes": {
+        "marked": 19,
+        "unmarked": 5
+      },
+      "correct": {
+        "all_marked": 19,
+        "cwr": 11,
+        "direct": 10
+      },
+      "eligible": 17,
+      "macro_f1": {
+        "cwr": 0.22732481576756972,
+        "direct": 0.15368829692133096,
+        "whole_segment": 0.5352026629270048
+      },
+      "no_mark": 5,
+      "unusable_reference": 2
+    },
+    "2": {
+      "abstain": {
+        "cwr": 0,
+        "direct": 0
+      },
+      "classes": {
+        "marked": 7,
+        "unmarked": 17
+      },
+      "correct": {
+        "all_marked": 7,
+        "cwr": 13,
+        "direct": 18
+      },
+      "eligible": 6,
+      "macro_f1": {
+        "cwr": 0.123921867072552,
+        "direct": 0.24723402246766735,
+        "whole_segment": 0.3127013503398099
+      },
+      "no_mark": 17,
+      "unusable_reference": 1
+    }
+  }
+}
