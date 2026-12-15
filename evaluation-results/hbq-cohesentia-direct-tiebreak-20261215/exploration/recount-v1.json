@@ -1,0 +1,34 @@
+{
+  "cohorts": {
+    "cohesentia": {
+      "direct_tie_partition": {
+        "full_correct": 6,
+        "full_opposite": 4
+      },
+      "hybrid_equal_context_credit": 0.9153374233128835
+    },
+    "nextchapter_crowdsource": {
+      "direct_tie_partition": {
+        "full_correct": 3,
+        "full_opposite": 2
+      },
+      "hybrid_equal_context_credit": 0.8
+    },
+    "nextchapter_inhouse": {
+      "direct_tie_partition": {
+        "full_correct": 4,
+        "full_opposite": 3
+      },
+      "hybrid_equal_context_credit": 0.7722222222222223
+    },
+    "plotguided": {
+      "direct_tie_partition": {
+        "full_correct": 150,
+        "full_opposite": 72,
+        "full_tie": 33
+      },
+      "hybrid_equal_context_credit": 0.8433147632311978
+    }
+  },
+  "policy": "direct_first_hybrid_recount_v1"
+}

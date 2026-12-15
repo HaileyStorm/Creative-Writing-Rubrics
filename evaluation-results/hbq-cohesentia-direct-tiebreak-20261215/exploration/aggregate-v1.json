@@ -1,0 +1,261 @@
+{
+  "limits": "Post-hoc selection on opened references; hybrid combines two separately elicited outputs, does not correct direct strict-order errors, and pair observations are dependent. Next Chapter weights contexts equally. No calibrated probabilities, causal claim, independent confirmation or rubric promotion.",
+  "policy": "direct_first_coherence_hybrid_exploration_v1",
+  "results": {
+    "cohesentia": {
+      "cases": 49,
+      "contexts": 1,
+      "direct_tied_partition": {
+        "full_correct": 6,
+        "full_opposite": 4,
+        "local_opposite": 8,
+        "local_tie": 2
+      },
+      "methods": {
+        "direct": {
+          "correct": 740,
+          "eligible_contexts": 1,
+          "equal_context_credit": 0.9141104294478528,
+          "missing": 0,
+          "opposite": 65,
+          "pooled_credit": 0.9141104294478528,
+          "strict_pairs": 815,
+          "tie": 10
+        },
+        "direct_then_full": {
+          "correct": 746,
+          "eligible_contexts": 1,
+          "equal_context_credit": 0.9153374233128835,
+          "missing": 0,
+          "opposite": 69,
+          "pooled_credit": 0.9153374233128835,
+          "strict_pairs": 815,
+          "tie": 0
+        },
+        "direct_then_local": {
+          "correct": 740,
+          "eligible_contexts": 1,
+          "equal_context_credit": 0.90920245398773,
+          "missing": 0,
+          "opposite": 73,
+          "pooled_credit": 0.90920245398773,
+          "strict_pairs": 815,
+          "tie": 2
+        },
+        "full": {
+          "correct": 735,
+          "eligible_contexts": 1,
+          "equal_context_credit": 0.901840490797546,
+          "missing": 0,
+          "opposite": 80,
+          "pooled_credit": 0.901840490797546,
+          "strict_pairs": 815,
+          "tie": 0
+        },
+        "local": {
+          "correct": 704,
+          "eligible_contexts": 1,
+          "equal_context_credit": 0.8736196319018404,
+          "missing": 0,
+          "opposite": 95,
+          "pooled_credit": 0.8736196319018404,
+          "strict_pairs": 815,
+          "tie": 16
+        }
+      },
+      "reference_ties": 361
+    },
+    "nextchapter_crowdsource": {
+      "cases": 47,
+      "contexts": 12,
+      "direct_tied_partition": {
+        "full_correct": 3,
+        "full_opposite": 2,
+        "local_correct": 3,
+        "local_opposite": 2
+      },
+      "methods": {
+        "direct": {
+          "correct": 46,
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7888888888888889,
+          "missing": 0,
+          "opposite": 10,
+          "pooled_credit": 0.7950819672131147,
+          "strict_pairs": 61,
+          "tie": 5
+        },
+        "direct_then_full": {
+          "correct": 49,
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.8,
+          "missing": 0,
+          "opposite": 12,
+          "pooled_credit": 0.8032786885245902,
+          "strict_pairs": 61,
+          "tie": 0
+        },
+        "direct_then_local": {
+          "correct": 49,
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.8,
+          "missing": 0,
+          "opposite": 12,
+          "pooled_credit": 0.8032786885245902,
+          "strict_pairs": 61,
+          "tie": 0
+        },
+        "full": {
+          "correct": 48,
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7833333333333333,
+          "missing": 0,
+          "opposite": 13,
+          "pooled_credit": 0.7868852459016393,
+          "strict_pairs": 61,
+          "tie": 0
+        },
+        "local": {
+          "correct": 50,
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.8027777777777778,
+          "missing": 0,
+          "opposite": 11,
+          "pooled_credit": 0.819672131147541,
+          "strict_pairs": 61,
+          "tie": 0
+        }
+      },
+      "reference_ties": 8
+    },
+    "nextchapter_inhouse": {
+      "cases": 48,
+      "contexts": 12,
+      "direct_tied_partition": {
+        "full_correct": 4,
+        "full_opposite": 3,
+        "local_correct": 1,
+        "local_opposite": 5,
+        "local_tie": 1
+      },
+      "methods": {
+        "direct": {
+          "correct": 48,
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7638888888888888,
+          "missing": 0,
+          "opposite": 13,
+          "pooled_credit": 0.7573529411764706,
+          "strict_pairs": 68,
+          "tie": 7
+        },
+        "direct_then_full": {
+          "correct": 52,
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7722222222222223,
+          "missing": 0,
+          "opposite": 16,
+          "pooled_credit": 0.7647058823529411,
+          "strict_pairs": 68,
+          "tie": 0
+        },
+        "direct_then_local": {
+          "correct": 49,
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7319444444444444,
+          "missing": 0,
+          "opposite": 18,
+          "pooled_credit": 0.7279411764705882,
+          "strict_pairs": 68,
+          "tie": 1
+        },
+        "full": {
+          "correct": 50,
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.7472222222222222,
+          "missing": 0,
+          "opposite": 18,
+          "pooled_credit": 0.7352941176470589,
+          "strict_pairs": 68,
+          "tie": 0
+        },
+        "local": {
+          "correct": 45,
+          "eligible_contexts": 12,
+          "equal_context_credit": 0.6958333333333333,
+          "missing": 0,
+          "opposite": 19,
+          "pooled_credit": 0.6911764705882353,
+          "strict_pairs": 68,
+          "tie": 4
+        }
+      },
+      "reference_ties": 4
+    },
+    "plotguided": {
+      "cases": 40,
+      "contexts": 1,
+      "direct_tied_partition": {
+        "full_correct": 150,
+        "full_opposite": 72,
+        "full_tie": 33,
+        "local_correct": 131,
+        "local_opposite": 23,
+        "local_tie": 101
+      },
+      "methods": {
+        "direct": {
+          "correct": 439,
+          "eligible_contexts": 1,
+          "equal_context_credit": 0.7889972144846796,
+          "missing": 0,
+          "opposite": 24,
+          "pooled_credit": 0.7889972144846796,
+          "strict_pairs": 718,
+          "tie": 255
+        },
+        "direct_then_full": {
+          "correct": 589,
+          "eligible_contexts": 1,
+          "equal_context_credit": 0.8433147632311978,
+          "missing": 0,
+          "opposite": 96,
+          "pooled_credit": 0.8433147632311978,
+          "strict_pairs": 718,
+          "tie": 33
+        },
+        "direct_then_local": {
+          "correct": 570,
+          "eligible_contexts": 1,
+          "equal_context_credit": 0.8642061281337048,
+          "missing": 0,
+          "opposite": 47,
+          "pooled_credit": 0.8642061281337048,
+          "strict_pairs": 718,
+          "tie": 101
+        },
+        "full": {
+          "correct": 563,
+          "eligible_contexts": 1,
+          "equal_context_credit": 0.8071030640668524,
+          "missing": 0,
+          "opposite": 122,
+          "pooled_credit": 0.8071030640668524,
+          "strict_pairs": 718,
+          "tie": 33
+        },
+        "local": {
+          "correct": 547,
+          "eligible_contexts": 1,
+          "equal_context_credit": 0.8454038997214485,
+          "missing": 0,
+          "opposite": 51,
+          "pooled_credit": 0.8454038997214485,
+          "strict_pairs": 718,
+          "tie": 120
+        }
+      },
+      "reference_ties": 62
+    }
+  }
+}
