@@ -1,0 +1,71 @@
+{
+  "aggregate_sha256": "0a03081ff8c53ffb90598812a93eb13e4145451a5ae229663a5d19e239c9c77b",
+  "policy": "independent_roc_recount_v1",
+  "populations": {
+    "crowdsource": {
+      "canonical": {
+        "baseline": "42309/64064",
+        "candidate": "12307/17472",
+        "canonical": "41675/64064"
+      },
+      "main": {
+        "baseline": "42309/64064",
+        "candidate": "12307/17472",
+        "lower_repetition": "8101/14784",
+        "shorter": "87697/192192"
+      },
+      "practical_screen": {
+        "available": true,
+        "candidate_gain_threshold": 0.05,
+        "minimum_qualifying_contexts": 6,
+        "passes": false
+      },
+      "reference_ties": 17,
+      "strata": {
+        "high_repetition": {
+          "baseline": "395/616",
+          "candidate": "79/112",
+          "lower_repetition": "335/616",
+          "shorter": "555/1232"
+        },
+        "remaining_hash": {
+          "baseline": "1979/2912",
+          "candidate": "6145/8736",
+          "lower_repetition": "53/96",
+          "shorter": "4037/8736"
+        }
+      },
+      "strict_pairs": 103
+    },
+    "inhouse": {
+      "canonical": {
+        "baseline": "151/192",
+        "candidate": "1939/2496",
+        "canonical": "2137/2912"
+      },
+      "main": {
+        "baseline": "151/192",
+        "candidate": "1939/2496",
+        "lower_repetition": "671/1344",
+        "shorter": "73/112"
+      },
+      "practical_screen": null,
+      "reference_ties": 14,
+      "strata": {
+        "high_repetition": {
+          "baseline": "257/336",
+          "candidate": "171/224",
+          "lower_repetition": "335/672",
+          "shorter": "247/336"
+        },
+        "remaining_hash": {
+          "baseline": "181/224",
+          "candidate": "863/1092",
+          "lower_repetition": "1/2",
+          "shorter": "191/336"
+        }
+      },
+      "strict_pairs": 106
+    }
+  }
+}
