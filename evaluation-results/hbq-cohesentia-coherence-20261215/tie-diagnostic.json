@@ -1,0 +1,314 @@
+{
+  "analysis_sha256": "94ec11b8620a2696bae25e2c4f684ec96ec6032f6f28e09846f1ffd358126010",
+  "limitations": "Post-hoc decomposition of an already exposed, small, single-source cohort. Groups are defined by the canonical score and observed human ordering; pair observations share stories. These are not causal effects, independent samples, or a prospective candidate test.",
+  "policy": "cohesentia_tie_diagnostic_v1",
+  "results": {
+    "holistic": {
+      "groups": {
+        "all": {
+          "methods": {
+            "canonical": {
+              "correct": 649,
+              "credit": 0.8533742331288343,
+              "tie": 93,
+              "wrong": 73
+            },
+            "direct": {
+              "correct": 740,
+              "credit": 0.9141104294478528,
+              "tie": 10,
+              "wrong": 65
+            },
+            "projection": {
+              "correct": 735,
+              "credit": 0.901840490797546,
+              "tie": 0,
+              "wrong": 80
+            },
+            "words": {
+              "correct": 469,
+              "credit": 0.5785276073619632,
+              "tie": 5,
+              "wrong": 341
+            }
+          },
+          "strict_pairs": 815
+        },
+        "canonical_ceiling_tie": {
+          "methods": {
+            "canonical": {
+              "correct": 0,
+              "credit": 0.5,
+              "tie": 85,
+              "wrong": 0
+            },
+            "direct": {
+              "correct": 78,
+              "credit": 0.9176470588235294,
+              "tie": 0,
+              "wrong": 7
+            },
+            "projection": {
+              "correct": 81,
+              "credit": 0.9529411764705882,
+              "tie": 0,
+              "wrong": 4
+            },
+            "words": {
+              "correct": 61,
+              "credit": 0.7235294117647059,
+              "tie": 1,
+              "wrong": 23
+            }
+          },
+          "strict_pairs": 85
+        },
+        "canonical_other_tie": {
+          "methods": {
+            "canonical": {
+              "correct": 0,
+              "credit": 0.5,
+              "tie": 8,
+              "wrong": 0
+            },
+            "direct": {
+              "correct": 3,
+              "credit": 0.375,
+              "tie": 0,
+              "wrong": 5
+            },
+            "projection": {
+              "correct": 4,
+              "credit": 0.5,
+              "tie": 0,
+              "wrong": 4
+            },
+            "words": {
+              "correct": 6,
+              "credit": 0.75,
+              "tie": 0,
+              "wrong": 2
+            }
+          },
+          "strict_pairs": 8
+        },
+        "canonical_strict_correct": {
+          "methods": {
+            "canonical": {
+              "correct": 649,
+              "credit": 1.0,
+              "tie": 0,
+              "wrong": 0
+            },
+            "direct": {
+              "correct": 630,
+              "credit": 0.9745762711864406,
+              "tie": 5,
+              "wrong": 14
+            },
+            "projection": {
+              "correct": 646,
+              "credit": 0.9953775038520801,
+              "tie": 0,
+              "wrong": 3
+            },
+            "words": {
+              "correct": 342,
+              "credit": 0.5300462249614792,
+              "tie": 4,
+              "wrong": 303
+            }
+          },
+          "strict_pairs": 649
+        },
+        "canonical_strict_wrong": {
+          "methods": {
+            "canonical": {
+              "correct": 0,
+              "credit": 0.0,
+              "tie": 0,
+              "wrong": 73
+            },
+            "direct": {
+              "correct": 29,
+              "credit": 0.4315068493150685,
+              "tie": 5,
+              "wrong": 39
+            },
+            "projection": {
+              "correct": 4,
+              "credit": 0.0547945205479452,
+              "tie": 0,
+              "wrong": 69
+            },
+            "words": {
+              "correct": 60,
+              "credit": 0.821917808219178,
+              "tie": 0,
+              "wrong": 13
+            }
+          },
+          "strict_pairs": 73
+        }
+      },
+      "human_ties": 361,
+      "matched_cases": 49
+    },
+    "incremental": {
+      "groups": {
+        "all": {
+          "methods": {
+            "canonical": {
+              "correct": 625,
+              "credit": 0.8640583554376657,
+              "tie": 53,
+              "wrong": 76
+            },
+            "direct": {
+              "correct": 687,
+              "credit": 0.9144562334217506,
+              "tie": 5,
+              "wrong": 62
+            },
+            "projection": {
+              "correct": 673,
+              "credit": 0.8925729442970822,
+              "tie": 0,
+              "wrong": 81
+            },
+            "words": {
+              "correct": 431,
+              "credit": 0.5749336870026526,
+              "tie": 5,
+              "wrong": 318
+            }
+          },
+          "strict_pairs": 754
+        },
+        "canonical_ceiling_tie": {
+          "methods": {
+            "canonical": {
+              "correct": 0,
+              "credit": 0.5,
+              "tie": 45,
+              "wrong": 0
+            },
+            "direct": {
+              "correct": 45,
+              "credit": 1.0,
+              "tie": 0,
+              "wrong": 0
+            },
+            "projection": {
+              "correct": 44,
+              "credit": 0.9777777777777777,
+              "tie": 0,
+              "wrong": 1
+            },
+            "words": {
+              "correct": 39,
+              "credit": 0.8777777777777778,
+              "tie": 1,
+              "wrong": 5
+            }
+          },
+          "strict_pairs": 45
+        },
+        "canonical_other_tie": {
+          "methods": {
+            "canonical": {
+              "correct": 0,
+              "credit": 0.5,
+              "tie": 8,
+              "wrong": 0
+            },
+            "direct": {
+              "correct": 5,
+              "credit": 0.625,
+              "tie": 0,
+              "wrong": 3
+            },
+            "projection": {
+              "correct": 4,
+              "credit": 0.5,
+              "tie": 0,
+              "wrong": 4
+            },
+            "words": {
+              "correct": 8,
+              "credit": 1.0,
+              "tie": 0,
+              "wrong": 0
+            }
+          },
+          "strict_pairs": 8
+        },
+        "canonical_strict_correct": {
+          "methods": {
+            "canonical": {
+              "correct": 625,
+              "credit": 1.0,
+              "tie": 0,
+              "wrong": 0
+            },
+            "direct": {
+              "correct": 608,
+              "credit": 0.9752,
+              "tie": 3,
+              "wrong": 14
+            },
+            "projection": {
+              "correct": 623,
+              "credit": 0.9968,
+              "tie": 0,
+              "wrong": 2
+            },
+            "words": {
+              "correct": 327,
+              "credit": 0.5264,
+              "tie": 4,
+              "wrong": 294
+            }
+          },
+          "strict_pairs": 625
+        },
+        "canonical_strict_wrong": {
+          "methods": {
+            "canonical": {
+              "correct": 0,
+              "credit": 0.0,
+              "tie": 0,
+              "wrong": 76
+            },
+            "direct": {
+              "correct": 29,
+              "credit": 0.39473684210526316,
+              "tie": 2,
+              "wrong": 45
+            },
+            "projection": {
+              "correct": 2,
+              "credit": 0.02631578947368421,
+              "tie": 0,
+              "wrong": 74
+            },
+            "words": {
+              "correct": 57,
+              "credit": 0.75,
+              "tie": 0,
+              "wrong": 19
+            }
+          },
+          "strict_pairs": 76
+        }
+      },
+      "human_ties": 422,
+      "matched_cases": 49
+    }
+  },
+  "source_sha256": {
+    "predictions-v1.private.json": "4ebd9c4b3eed0b2a8e71425caf0e00614314c68d1ea70a39edf62048e8ae47e6",
+    "prepared-v1/plan.json": "f4dc18b91bd2d416c4af6737735495f2ecbe221b3bc2f010b03694493e4a3c47",
+    "references-v1.private.json": "81b55120a400ad64035c8c8507bf92780b6366a4c36d693243aa2d9343239652"
+  }
+}

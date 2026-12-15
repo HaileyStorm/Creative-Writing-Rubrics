@@ -43,6 +43,21 @@ the direct judge had three exact and 22 near its ceiling. “Near” means withi
 also put 24 at its highest of five categories and four at its lowest. These
 distributions and the 361 human ties matter when interpreting ranking credit.
 
+## Exploratory diagnosis of score ties
+
+After the human results were opened, we partitioned the 815 holistic human-distinguished pairs by the original canonical score and its agreement with humans. Each cell below is **correct / tied / opposite** relative to the human ordering. These pair groups share stories and are defined using the observed canonical score and human ordering; they are descriptive, not independent experiments.
+
+| Pair group | Pairs | Canonical | Confidence projection | Direct judge | Word count |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Both canonical scores at ceiling | 85 | 0 / 85 / 0 | 81 / 0 / 4 | 78 / 0 / 7 | 61 / 1 / 23 |
+| Other canonical ties | 8 | 0 / 8 / 0 | 4 / 0 / 4 | 3 / 0 / 5 | 6 / 0 / 2 |
+| Canonical strict order correct | 649 | 649 / 0 / 0 | 646 / 0 / 3 | 630 / 5 / 14 | 342 / 4 / 303 |
+| Canonical strict order opposite | 73 | 0 / 0 / 73 | 4 / 0 / 69 | 29 / 5 / 39 | 60 / 0 / 13 |
+
+The 24 ceiling-scored stories produced 276 within-group pairs: humans tied 191 and distinguished the 85 above. With half credit for model ties, the projection's total advantage over canonical was 39.5 pair credits; 38.5 came from the 85 ceiling ties. Its confidence ordering therefore mostly resolved ceiling ties in this sample while retaining most canonical errors. The direct judge and word count also did well in that ceiling subset. Word count's high accuracy on the canonical-error subset is a result of conditioning on those errors and does not imply it is the better overall judge; across all 815 pairs it scored 0.5785 against canonical's 0.8534.
+
+This is a post-hoc, single-source explanation of the observed scores, not proof of causation, calibrated confidence or performance on new stories. Human consensus, story length and source construction can all affect the result. No new judgments or labels were collected, and the original prospective screen remains failed. [Aggregate](tie-diagnostic.json) · [Reproducer](tie-diagnostic.py): provide the already retained private study directory as `--source` and a fresh directory as `--output`. The script checks the frozen input hashes and identities and emits aggregate counts only.
+
 ## Scope and reproduction
 
 [CoheSentia](https://aclanthology.org/2023.emnlp-main.324/) comprises short,
