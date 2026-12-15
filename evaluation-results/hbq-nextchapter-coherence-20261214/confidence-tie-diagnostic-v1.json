@@ -1,0 +1,250 @@
+{
+  "analysis_sha256": "c4e0671bc78230dbad3d6cba065f05ecae40ba59b2ae9d7094916bfcf6dc0eea",
+  "limitations": "Post-hoc decomposition of already exposed results. Pair groups depend on observed model and reader outcomes, share stories and contexts, and are not independent tests or causal explanations.",
+  "policy": "nextchapter_coherence_pair_decomposition_v1",
+  "populations": {
+    "crowdsource": {
+      "common_cases": 47,
+      "equal_context_credit": {
+        "canonical": 0.76111111,
+        "confidence_projection": 0.78333333,
+        "direct": 0.78888889,
+        "shorter_word_count": 0.55
+      },
+      "evaluable_contexts": 12,
+      "group_delta_contribution": {
+        "canonical_correct": 0.0,
+        "canonical_wrong": 0.0,
+        "ceiling_tie": 0.0,
+        "other_tie": 0.02222222
+      },
+      "human_ties": 8,
+      "pooled_pair_groups": {
+        "canonical_correct": {
+          "methods": {
+            "canonical": {
+              "correct": 45,
+              "tie": 0,
+              "wrong": 0
+            },
+            "confidence_projection": {
+              "correct": 45,
+              "tie": 0,
+              "wrong": 0
+            },
+            "direct": {
+              "correct": 43,
+              "tie": 2,
+              "wrong": 0
+            },
+            "shorter_word_count": {
+              "correct": 25,
+              "tie": 0,
+              "wrong": 20
+            }
+          },
+          "strict_pairs": 45
+        },
+        "canonical_wrong": {
+          "methods": {
+            "canonical": {
+              "correct": 0,
+              "tie": 0,
+              "wrong": 13
+            },
+            "confidence_projection": {
+              "correct": 0,
+              "tie": 0,
+              "wrong": 13
+            },
+            "direct": {
+              "correct": 1,
+              "tie": 2,
+              "wrong": 10
+            },
+            "shorter_word_count": {
+              "correct": 6,
+              "tie": 0,
+              "wrong": 7
+            }
+          },
+          "strict_pairs": 13
+        },
+        "ceiling_tie": {
+          "methods": {
+            "canonical": {
+              "correct": 0,
+              "tie": 0,
+              "wrong": 0
+            },
+            "confidence_projection": {
+              "correct": 0,
+              "tie": 0,
+              "wrong": 0
+            },
+            "direct": {
+              "correct": 0,
+              "tie": 0,
+              "wrong": 0
+            },
+            "shorter_word_count": {
+              "correct": 0,
+              "tie": 0,
+              "wrong": 0
+            }
+          },
+          "strict_pairs": 0
+        },
+        "other_tie": {
+          "methods": {
+            "canonical": {
+              "correct": 0,
+              "tie": 3,
+              "wrong": 0
+            },
+            "confidence_projection": {
+              "correct": 3,
+              "tie": 0,
+              "wrong": 0
+            },
+            "direct": {
+              "correct": 2,
+              "tie": 1,
+              "wrong": 0
+            },
+            "shorter_word_count": {
+              "correct": 2,
+              "tie": 0,
+              "wrong": 1
+            }
+          },
+          "strict_pairs": 3
+        }
+      }
+    },
+    "inhouse": {
+      "common_cases": 48,
+      "equal_context_credit": {
+        "canonical": 0.73194444,
+        "confidence_projection": 0.74722222,
+        "direct": 0.76388889,
+        "shorter_word_count": 0.46666667
+      },
+      "evaluable_contexts": 12,
+      "group_delta_contribution": {
+        "canonical_correct": 0.0,
+        "canonical_wrong": 0.0,
+        "ceiling_tie": 0.01527778,
+        "other_tie": 0.0
+      },
+      "human_ties": 4,
+      "pooled_pair_groups": {
+        "canonical_correct": {
+          "methods": {
+            "canonical": {
+              "correct": 46,
+              "tie": 0,
+              "wrong": 0
+            },
+            "confidence_projection": {
+              "correct": 46,
+              "tie": 0,
+              "wrong": 0
+            },
+            "direct": {
+              "correct": 44,
+              "tie": 1,
+              "wrong": 1
+            },
+            "shorter_word_count": {
+              "correct": 29,
+              "tie": 0,
+              "wrong": 17
+            }
+          },
+          "strict_pairs": 46
+        },
+        "canonical_wrong": {
+          "methods": {
+            "canonical": {
+              "correct": 0,
+              "tie": 0,
+              "wrong": 16
+            },
+            "confidence_projection": {
+              "correct": 0,
+              "tie": 0,
+              "wrong": 16
+            },
+            "direct": {
+              "correct": 2,
+              "tie": 2,
+              "wrong": 12
+            },
+            "shorter_word_count": {
+              "correct": 0,
+              "tie": 0,
+              "wrong": 16
+            }
+          },
+          "strict_pairs": 16
+        },
+        "ceiling_tie": {
+          "methods": {
+            "canonical": {
+              "correct": 0,
+              "tie": 2,
+              "wrong": 0
+            },
+            "confidence_projection": {
+              "correct": 2,
+              "tie": 0,
+              "wrong": 0
+            },
+            "direct": {
+              "correct": 1,
+              "tie": 1,
+              "wrong": 0
+            },
+            "shorter_word_count": {
+              "correct": 0,
+              "tie": 0,
+              "wrong": 2
+            }
+          },
+          "strict_pairs": 2
+        },
+        "other_tie": {
+          "methods": {
+            "canonical": {
+              "correct": 0,
+              "tie": 4,
+              "wrong": 0
+            },
+            "confidence_projection": {
+              "correct": 2,
+              "tie": 0,
+              "wrong": 2
+            },
+            "direct": {
+              "correct": 1,
+              "tie": 3,
+              "wrong": 0
+            },
+            "shorter_word_count": {
+              "correct": 3,
+              "tie": 0,
+              "wrong": 1
+            }
+          },
+          "strict_pairs": 4
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "aggregate-released_scalar_coherence_v1.json": "a510d0ea7f2b68cf9132e0383fbd7082f81334b8e5dc41faa9773e6d8d9bb07b",
+    "predictions-v1.private.json": "a5b4dc12beb8e896119adf5c33103dd5772941b68b0fe570e76b39afdc4fe1da",
+    "references-released_scalar_coherence_v1.private.json": "779199442f2f3c0dc0d3413858cf2fc95208d5fdd463710bc9f4e2885b051a67"
+  }
+}
