@@ -1,0 +1,110 @@
+{
+  "bootstrap": {
+    "draws": 10000,
+    "projection_minus": {
+      "canonical": [
+        -0.2916666666666667,
+        0.25
+      ],
+      "direct": [
+        -0.125,
+        0.375
+      ],
+      "pairwise": [
+        -0.16666666666666666,
+        0.3333333333333333
+      ]
+    },
+    "reader_means_fixed": true,
+    "seed": 20261215,
+    "unit": "matched_poem_pair"
+  },
+  "counts": {
+    "canonical_correct": 1,
+    "canonical_tie": 11,
+    "canonical_wrong": 0,
+    "direct_correct": 3,
+    "direct_tie": 3,
+    "direct_wrong": 6,
+    "projection_correct": 6,
+    "projection_tie": 0,
+    "projection_wrong": 6,
+    "reference_ties": 1,
+    "resolved_correct": 5,
+    "resolved_wrong": 6
+  },
+  "input_sha256": {
+    "aggregate-combined-v1.json": "7ab9bf6ac85113bf75982b46e4bf834c4a475912b5844127d13be98086bca400",
+    "cwr-prepared-v1/plan.json": "3ff893eb84ddc1bdf5f85c871ede1107674f8692d25ff6f920f438d540e5710e",
+    "predictions-combined-v1.private.json": "4166e29ade216899e7576541422f12d4de1826c1916a1af588989c57da09c4f5",
+    "prepared-v1/manifest.private.json": "eb9f5856324f6b896c062c6040b3a9176dc0df2ef54e63a46efac15b549b8d69",
+    "references-combined-v1.private.json": "c2551e3f5ad6b1de119f85aa91d4198dbd184ddda5499e7b5cc5decc66f93ff9"
+  },
+  "limits": "Post-hoc after the same reference values were opened. Confidence is self-reported, not a calibrated probability. Selected pairs share readers; source, prompt, exposure and missing held pair limitations remain. Not a prospective confirmation or full-rubric result.",
+  "matched_score_endpoints": {
+    "canonical": {
+      "distinct": 2,
+      "exact_ceiling": 23,
+      "exact_floor": 0,
+      "n": 24,
+      "near_ceiling": 23,
+      "near_floor": 0
+    },
+    "direct": {
+      "distinct": 4,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "n": 24,
+      "near_ceiling": 0,
+      "near_floor": 0
+    },
+    "projection": {
+      "distinct": 23,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "n": 24,
+      "near_ceiling": 19,
+      "near_floor": 0
+    }
+  },
+  "mean_credit": {
+    "canonical": {
+      "decimal": 0.5416666666666666,
+      "exact": "13/24"
+    },
+    "direct": {
+      "decimal": 0.375,
+      "exact": "3/8"
+    },
+    "pairwise": {
+      "decimal": 0.4166666666666667,
+      "exact": "5/12"
+    },
+    "projection": {
+      "decimal": 0.5,
+      "exact": "1/2"
+    }
+  },
+  "method": "For assessed leaves, confidence for YES and 1-confidence for NO, weighted by original leaf weights and divided by assessed weight.",
+  "policy": "poetry_imagery_confidence_posthoc_v1",
+  "projection_minus": {
+    "canonical": {
+      "decimal": -0.041666666666666664,
+      "exact": "-1/24"
+    },
+    "direct": {
+      "decimal": 0.125,
+      "exact": "1/8"
+    },
+    "pairwise": {
+      "decimal": 0.08333333333333333,
+      "exact": "1/12"
+    }
+  },
+  "strict_pairs": 12,
+  "verdict_state_counts_all_26_poems": {
+    "NO": 1,
+    "NOT_APPLICABLE": 8,
+    "YES": 147
+  }
+}

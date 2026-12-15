@@ -1,0 +1,1 @@
+{"counts": {"correct": 6, "reference_tie": 1, "wrong": 6}, "scope": "Float arithmetic recount of existing frozen records; no bootstrap or native replay.", "strict_pairs": 12}
