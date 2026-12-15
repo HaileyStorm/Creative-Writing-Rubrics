@@ -12,6 +12,14 @@ cwr --bundles examples/experimental-outline-planning/bundles.json compile experi
 
 The regular scorer can reallocate points from an entirely inactive domain. **`SCORED` alone therefore does not establish that all four domains were assessed.** The exploratory comparison below required each of the four domains to be active, valid hard gates and at least 0.90 weighted coverage. Inspect the individual domain coverage, applicability and evidence before interpreting any score. The 0.90 threshold is an operational convention, not a calibrated measure of reliability.
 
+For this specific experimental bundle, the optional interpreter applies that reported-field rule to an existing score report:
+
+```bash
+python -m hbqrs.experimental_outline_planning outline-score.json
+```
+
+It returns `eligible: true` and the reported score only when the report is `SCORED`, hard gates are valid, reported coverage is at least 0.90, and all four expected domains are active with observed scores. Otherwise it returns `eligible: false`, a null score and reasons. It refuses a different bundle version or unexpected domain structure. The input hash identifies the file examined; the interpreter does not authenticate the report, check that the outline lacks a supplied length or form requirement, or validate the quality of evidence. It does not change the canonical score or any historical result.
+
 The bundle follows a post-hoc projection of existing full-rubric judgments. On 30 selected short outlines the projection was available on 22; on only two strict reader-preference pairs with an order-consistent direct comparison, both methods agreed with the reader. Those counts are too small to establish an advantage. The bundle's actual judge prompt is shorter and may elicit different verdicts; it has not been evaluated as a standalone prompt, validated on an independent human-reference cohort, or shown to improve alignment, cross-form validity or revision utility. See the [development study](../../evaluation-results/hbq-doc-plot-preference-20261215/README.md).
 
 The default bundle and previously saved reports remain the appropriate source for their original evaluation. This example is not a new release or a replacement for the canonical rubric. Retain the exact bundle, task contract and input provenance for any separate experiment.
