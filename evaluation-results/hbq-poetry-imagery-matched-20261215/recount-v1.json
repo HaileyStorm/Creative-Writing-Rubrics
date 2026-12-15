@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "cwr_ties": 11,
+    "direct_ties": 3,
+    "orientation_reversals": 0,
+    "orientation_same_strict": 12,
+    "reference_ties": 1,
+    "strict": 12
+  },
+  "credits": {
+    "cwr": "13/2",
+    "direct": "9/2",
+    "pairwise": "5"
+  },
+  "exact_ceiling_counts": {
+    "cwr_ceiling": 23,
+    "direct_ceiling": 0
+  },
+  "inputs": {
+    "aggregate-combined-v1.json": "7ab9bf6ac85113bf75982b46e4bf834c4a475912b5844127d13be98086bca400",
+    "predictions-combined-v1.private.json": "4166e29ade216899e7576541422f12d4de1826c1916a1af588989c57da09c4f5",
+    "prepared-v1/manifest.private.json": "eb9f5856324f6b896c062c6040b3a9176dc0df2ef54e63a46efac15b549b8d69",
+    "references-combined-v1.private.json": "c2551e3f5ad6b1de119f85aa91d4198dbd184ddda5499e7b5cc5decc66f93ff9"
+  },
+  "prediction_matched_pairs": 13,
+  "scope": "Independent rational recount of saved matched records; does not independently verify bootstrap or native provider."
+}

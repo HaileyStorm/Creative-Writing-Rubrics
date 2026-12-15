@@ -1,0 +1,154 @@
+{
+  "admitted_attempts": 78,
+  "admitted_by_kind": {
+    "cwr": 26,
+    "direct": 26,
+    "pair": 26
+  },
+  "bootstrap": {
+    "draws": 10000,
+    "paired_difference_intervals": {
+      "candidate_minus_cwr": [
+        -0.4166666666666667,
+        0.16666666666666666
+      ],
+      "candidate_minus_direct": [
+        -0.16666666666666666,
+        0.25
+      ]
+    },
+    "percentile_indices": "floor((n-1)*p)",
+    "reader_means_fixed": true,
+    "seed": 20261214,
+    "unit": "matched_poem_pair"
+  },
+  "by_source_type": {
+    "H": {
+      "mean_credit": {
+        "candidate": {
+          "decimal": 0.5,
+          "exact": "1/2"
+        },
+        "cwr": {
+          "decimal": 0.5,
+          "exact": "1/2"
+        },
+        "direct": {
+          "decimal": 0.25,
+          "exact": "1/4"
+        }
+      },
+      "strict_pairs": 6
+    },
+    "S": {
+      "mean_credit": {
+        "candidate": {
+          "decimal": 0.3333333333333333,
+          "exact": "1/3"
+        },
+        "cwr": {
+          "decimal": 0.5833333333333334,
+          "exact": "7/12"
+        },
+        "direct": {
+          "decimal": 0.5,
+          "exact": "1/2"
+        }
+      },
+      "strict_pairs": 6
+    }
+  },
+  "candidate_minus": {
+    "cwr": {
+      "decimal": -0.125,
+      "exact": "-1/8"
+    },
+    "direct": {
+      "decimal": 0.041666666666666664,
+      "exact": "1/24"
+    }
+  },
+  "exploratory_screen": "not_met",
+  "full_completion": false,
+  "limits": "Small same-source exploratory sample, shared readers, selected source types, unverified individual presentation and prior exposure; pair01 reference was opened before suffix collection, though suffix reference values were not opened before prediction freeze. Pair02 is excluded after capacity failure. No pristine holdout, full-rubric or population validation. Pairwise arm has no scalar endpoint.",
+  "matched_score_endpoints": {
+    "cwr": {
+      "distinct": 2,
+      "exact_ceiling": 23,
+      "exact_floor": 0,
+      "n": 24,
+      "near_ceiling": 23,
+      "near_floor": 0
+    },
+    "direct": {
+      "distinct": 4,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "n": 24,
+      "near_ceiling": 0,
+      "near_floor": 0
+    },
+    "reader_mean": {
+      "distinct": 24,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "n": 24,
+      "near_ceiling": 0,
+      "near_floor": 0
+    }
+  },
+  "mean_credit": {
+    "ab": {
+      "decimal": 0.4166666666666667,
+      "exact": "5/12"
+    },
+    "ba": {
+      "decimal": 0.4166666666666667,
+      "exact": "5/12"
+    },
+    "candidate": {
+      "decimal": 0.4166666666666667,
+      "exact": "5/12"
+    },
+    "cwr": {
+      "decimal": 0.5416666666666666,
+      "exact": "13/24"
+    },
+    "direct": {
+      "decimal": 0.375,
+      "exact": "3/8"
+    }
+  },
+  "missing_prediction_pairs": 1,
+  "missing_reference_pairs": 0,
+  "model_ties": {
+    "cwr": 11,
+    "direct": 3
+  },
+  "pairwise_orientation": {
+    "ab_tie": 0,
+    "ba_tie": 0,
+    "both_tie": 0,
+    "one_tie": 0,
+    "same_strict": 12,
+    "strict_reversal": 0
+  },
+  "planned_attempts": 84,
+  "planned_pairs": 14,
+  "planned_poems": 28,
+  "policy": "poetry_imagery_combined_matched_aggregate_v1",
+  "prediction_matched_pairs": 13,
+  "prediction_sha256": "4166e29ade216899e7576541422f12d4de1826c1916a1af588989c57da09c4f5",
+  "protocol_sha256": "283e1f1569186c0c8c56897ee34fa61db91b24e70b3f5fb12a3826d08c993b78",
+  "reference_sha256": "c2551e3f5ad6b1de119f85aa91d4198dbd184ddda5499e7b5cc5decc66f93ff9",
+  "reference_ties": 1,
+  "strict_matched_pairs": 12,
+  "valid_reader_count_projected_cases": {
+    "max": 51,
+    "min": 47
+  },
+  "valid_reader_count_strict_matched_cases": {
+    "max": 51,
+    "min": 47
+  }
+}
