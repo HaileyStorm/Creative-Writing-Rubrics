@@ -20,6 +20,20 @@ The source workbook has 96 participant keys and 25 poem keys, but two participan
 
 The [source and preregistered protocol](../hbq-chaudhuri-poetry-source-v1/README.md) describe extraction and selection. [analysis-v1.json](analysis-v1.json) contains only aggregate results and input commitments. With the retained private prediction freeze, reference projection and lexical baseline alongside [analyze.py](analyze.py), run it with their exact hashes shown in the aggregate. A separately written [recount](independent_recount.py) independently reproduces each pair partition from those same private inputs. Neither reproducer contacts a provider. A successful local receipt replay establishes the recorded execution and output bindings, not independent provider-backend identity or remote settlement.
 
+## Reader-level comparison
+
+The same frozen predictions can also be compared with each reader separately. After excluding both rows of the two duplicate participant–poem keys, there are 2,396 valid ratings from 96 reader keys on the 25 poems. For each reader, the comparison excludes that reader's tied ratings and gives tied predictions half credit. The 21,685 strict reader–pair slots share poems and readers; another 7,019 slots are reader ties. The table averages each reader's pair credit equally.
+
+| Prediction for a reader | Equal-reader pair credit | Prediction ties on strict slots |
+| --- | ---: | ---: |
+| Six-leaf CWR image score | 0.4919 | 10,958 |
+| Direct vividness | 0.6513 | 4,167 |
+| Word count | 0.6246 | 347 |
+| Mean of the other available readers | 0.6809 | 99 |
+
+The peer comparison uses roughly 91–95 other ratings per poem, so it is neither a single-reader comparison nor a human ceiling. Direct minus peer equal-reader credit is −0.0297; a 2,000-draw reader bootstrap gives a conditional 95% interval of −0.0435 to −0.0154. This resamples readers while conditioning on the fixed poems and observed peer means, which overlap across readers; it does not establish population generalization. Against the individual 1–7 ratings, mean absolute errors are 1.315 for direct, 1.158 for peer mean and 1.437 for a constant 4. These differ from errors against poem means and do not establish individual-reader calibration.
+
+This is a post-hoc analysis of the same previously exposed development study, with different model and human presentation. It does not add readers or model calls. The [aggregate](reader-level-v1.json), [reproducer](reader_level_v1.py) and [separate pooled recount](reader_level_recount.py) use the original workbook and frozen predictions privately; none outputs participant keys, individual ratings or poem text.
 ## Post-hoc absolute error
 
 On the same 25 poems, the direct 1–7 judgments differ from the readers' mean ratings by **0.745 points on average**; a constant midpoint of 4 differs by 0.883 points. Their mean signed errors (model or constant minus reader mean) are −0.204 and −0.724, respectively. Direct minus midpoint mean absolute error is −0.1375 points; a 2,000-draw poem bootstrap gives a conditional 95% percentile interval of −0.4075 to +0.1533. This resamples poems while treating the observed reader means as fixed; it is not a population or reader-sampling guarantee. These estimates are post hoc on previously exposed development data and do not establish calibrated individual-reader predictions.

@@ -1,0 +1,63 @@
+{
+  "conditional_reader_bootstrap_direct_minus_peer_95": [
+    -0.04347135587117306,
+    -0.015436188598946732
+  ],
+  "direct_minus_peer_equal_reader_credit": -0.029666223437377282,
+  "duplicate_rows_excluded": 4,
+  "individual_rating_mae": {
+    "direct": 1.3146911519198665,
+    "fixed_midpoint": 1.4373956594323873,
+    "leave_one_reader_out_mean": 1.157665030690248
+  },
+  "individual_records_output": false,
+  "invalid_singleton_ratings": 0,
+  "limitations": [
+    "Post-hoc analysis of exposed development data; same fixed poems and direct model outputs for all readers.",
+    "Peer prediction averages all other available readers for each poem and is not a single-reader estimate or a human ceiling.",
+    "Reader bootstrap conditions on these poems and the observed peer means; overlapping reader-poem pairs are dependent.",
+    "Reader and model presentation differ; source text rights and historical display remain qualified."
+  ],
+  "methods": {
+    "cwr": {
+      "agree": 5155,
+      "equal_reader_credit": 0.49191579498586685,
+      "model_ties": 10958,
+      "oppose": 5572,
+      "pooled_credit": 0.49038505879640304,
+      "strict_reader_pair_slots": 21685
+    },
+    "direct": {
+      "agree": 12001,
+      "equal_reader_credit": 0.6512572095336852,
+      "model_ties": 4167,
+      "oppose": 5517,
+      "pooled_credit": 0.6495042656213973,
+      "strict_reader_pair_slots": 21685
+    },
+    "leave_one_reader_out_mean": {
+      "agree": 14708,
+      "equal_reader_credit": 0.6809234329710624,
+      "model_ties": 99,
+      "oppose": 6878,
+      "pooled_credit": 0.6805395434632234,
+      "strict_reader_pair_slots": 21685
+    },
+    "word_count": {
+      "agree": 13385,
+      "equal_reader_credit": 0.6245834042048065,
+      "model_ties": 347,
+      "oppose": 7953,
+      "pooled_credit": 0.6252478671893014,
+      "strict_reader_pair_slots": 21685
+    }
+  },
+  "participants": 96,
+  "poems": 25,
+  "policy": "chaudhuri_reader_level_posthoc_v1",
+  "prediction_sha256": "2ac0e25e51f05994005514d7ded8e1caf28eccfa448f5a5d439813f9a1a47e47",
+  "reader_tied_pair_slots": 7019,
+  "reference_sha256": "820644d012289f40cf6179aa2771c97a81e42aa37e5aafbe57f51afa9a68e208",
+  "source_sha256": "3a3509c775e7ba010e81c2eebbab7482eec76258f7b0bbeccab00315b25959f7",
+  "valid_singleton_ratings": 2396
+}
