@@ -1,0 +1,51 @@
+{
+  "direct_emotion": {
+    "all_case_pair_ties": 13,
+    "all_case_pairs": 45,
+    "exact_ceiling": 0,
+    "exact_floor": 0,
+    "maximum": 4,
+    "minimum": 2,
+    "n": 10,
+    "scale": [
+      1,
+      5
+    ],
+    "within_lower_10_percent": 0,
+    "within_upper_10_percent": 0
+  },
+  "direct_readability": {
+    "all_case_pair_ties": 18,
+    "all_case_pairs": 45,
+    "exact_ceiling": 0,
+    "exact_floor": 1,
+    "maximum": 3,
+    "minimum": 1,
+    "n": 10,
+    "scale": [
+      1,
+      5
+    ],
+    "within_lower_10_percent": 1,
+    "within_upper_10_percent": 0
+  },
+  "image_domain": {
+    "all_case_pair_ties": 7,
+    "all_case_pairs": 45,
+    "exact_ceiling": 3,
+    "exact_floor": 0,
+    "maximum": 18.0,
+    "minimum": 2.8421,
+    "n": 10,
+    "scale": [
+      0,
+      18
+    ],
+    "within_lower_10_percent": 0,
+    "within_upper_10_percent": 3
+  },
+  "scope": "Retrospective flattened excerpts; one expert; image domain is not the same construct as direct emotion or readability.",
+  "selection": "Same ten of twelve excerpts passing the post-hoc image-domain coverage threshold of 0.88",
+  "source_projection_sha256": "e9f85fcd0d097b48f51a3cb54ee96c4fe80c1846304215aa3d6faee9cef04f51",
+  "tie_denominator": "All 45 pairs of the ten selected excerpts, regardless of expert reference ties."
+}
