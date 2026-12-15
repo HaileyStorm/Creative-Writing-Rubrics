@@ -1,0 +1,42 @@
+{
+  "conditional_poem_bootstrap_direct_minus_midpoint_mae_95": [
+    -0.4075,
+    0.15333333333333332
+  ],
+  "direct_minus_fixed_midpoint_mae": -0.13749999999999996,
+  "individual_values_output": false,
+  "limitations": [
+    "Post-hoc, exposed development data; not independent validation or evidence of individual-reader calibration.",
+    "Reader means share participants and differ from separate title-bearing model evaluations.",
+    "CWR linear 0\u2013100 to 1\u20137 mapping is an arbitrary descriptive rescaling, not a claimed calibrated scale.",
+    "Poem bootstrap conditions on the observed reader means."
+  ],
+  "matched": 25,
+  "methods": {
+    "cwr_linear_0_100_to_1_7": {
+      "exact_agreement_with_reader_mean": 0,
+      "mean_absolute_error": 1.8571695246376811,
+      "mean_error": 1.8461607779710145,
+      "n": 25,
+      "root_mean_square_error": 2.082488337985706
+    },
+    "direct": {
+      "exact_agreement_with_reader_mean": 0,
+      "mean_absolute_error": 0.7451992753623189,
+      "mean_error": -0.2043659420289855,
+      "n": 25,
+      "root_mean_square_error": 0.9156259800811688
+    },
+    "fixed_midpoint_4": {
+      "exact_agreement_with_reader_mean": 0,
+      "mean_absolute_error": 0.8826992753623188,
+      "mean_error": -0.7243659420289855,
+      "n": 25,
+      "root_mean_square_error": 0.9706198120054895
+    }
+  },
+  "planned": 25,
+  "policy": "chaudhuri_poetry_posthoc_scale_comparison_v1",
+  "prediction_sha256": "2ac0e25e51f05994005514d7ded8e1caf28eccfa448f5a5d439813f9a1a47e47",
+  "reference_sha256": "820644d012289f40cf6179aa2771c97a81e42aa37e5aafbe57f51afa9a68e208"
+}
