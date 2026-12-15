@@ -23,4 +23,6 @@ The 18 source rows were located with a bounded search of the three previously se
 
 [Aggregate](aggregate.json) contains no individual stories, identifiers, predictions or human ratings. With the separately retained private visualization root, `python -B analyze.py --visualization-root ROOT --output NEW_FILE.json` reproduces it after checking the retained source, selected-reference and score bindings. The public files alone cannot reproduce the study or authenticate the external evaluator calls. No new provider request was made for this comparison.
 
+A separate [matched text-control comparison](../hbq-hanna-saved-text-controls-20261215/README.md) adds length, type-token ratio and saved adjacent-sentence similarity on the ten-story panel.
+
 Sources: [Gao et al., methods and appendix](https://arxiv.org/html/2411.04424) and [HANNA-LLMEval data card](https://huggingface.co/datasets/bay-calibration-llm-evaluators/hanna-annotated-latest/raw/main/README.md); [prior matched CWR panel](../hbq-hanna-matched10-development-v1/README.md).

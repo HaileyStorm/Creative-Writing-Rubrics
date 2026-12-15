@@ -1,0 +1,218 @@
+{
+  "all_pairs": {
+    "coherence": {
+      "human_ties_excluded": 6,
+      "methods": {
+        "adjacent_similarity": {
+          "agree": 19,
+          "credit": 0.48717948717948717,
+          "opposite": 20,
+          "tie": 0
+        },
+        "compact": {
+          "agree": 0,
+          "credit": 0.3974358974358974,
+          "opposite": 8,
+          "tie": 31
+        },
+        "cwr": {
+          "agree": 10,
+          "credit": 0.2564102564102564,
+          "opposite": 29,
+          "tie": 0
+        },
+        "length": {
+          "agree": 35,
+          "credit": 0.9102564102564102,
+          "opposite": 3,
+          "tie": 1
+        },
+        "ttr": {
+          "agree": 10,
+          "credit": 0.2564102564102564,
+          "opposite": 29,
+          "tie": 0
+        }
+      },
+      "planned_pairs": 45,
+      "strict_pairs": 39
+    },
+    "composite": {
+      "human_ties_excluded": 2,
+      "methods": {
+        "adjacent_similarity": {
+          "agree": 18,
+          "credit": 0.4186046511627907,
+          "opposite": 25,
+          "tie": 0
+        },
+        "compact": {
+          "agree": 0,
+          "credit": 0.3953488372093023,
+          "opposite": 9,
+          "tie": 34
+        },
+        "cwr": {
+          "agree": 11,
+          "credit": 0.2558139534883721,
+          "opposite": 32,
+          "tie": 0
+        },
+        "length": {
+          "agree": 34,
+          "credit": 0.8023255813953488,
+          "opposite": 8,
+          "tie": 1
+        },
+        "ttr": {
+          "agree": 18,
+          "credit": 0.4186046511627907,
+          "opposite": 25,
+          "tie": 0
+        }
+      },
+      "planned_pairs": 45,
+      "strict_pairs": 43
+    }
+  },
+  "definition": "Length and TTR use casefolded Unicode regex word tokens; adjacent similarity is the previously saved local_coherence_embeddings feature. Higher is preferred for all three.",
+  "endpoints": {
+    "coherence": {
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 0
+    },
+    "compact": {
+      "exact_ceiling": 0,
+      "exact_floor": 9,
+      "near_ceiling": 0,
+      "near_floor": 9
+    },
+    "composite": {
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 0
+    },
+    "cwr": {
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 3
+    }
+  },
+  "length_words": {
+    "maximum": 386,
+    "minimum": 44
+  },
+  "limits": [
+    "Previously opened, availability-selected development cohort with 2/12 missing; shared stories, prompts and raters.",
+    "Composite averages six different reader constructs; coherence is separate. All-pairs includes comparisons across prompts.",
+    "CWR, compact and similarity use different contexts, constructs and scales. Text hash matches do not authenticate third-party metric execution.",
+    "TTR is length-sensitive; none of the controls establishes literary quality or independent confirmation."
+  ],
+  "original_planned_stories": 12,
+  "policy": "hanna_matched10_saved_controls_v1",
+  "prompt_groups": 7,
+  "same_prompt": {
+    "coherence": {
+      "human_ties_excluded": 1,
+      "methods": {
+        "adjacent_similarity": {
+          "agree": 1,
+          "credit": 0.5,
+          "opposite": 1,
+          "tie": 0
+        },
+        "compact": {
+          "agree": 0,
+          "credit": 0.25,
+          "opposite": 1,
+          "tie": 1
+        },
+        "cwr": {
+          "agree": 1,
+          "credit": 0.5,
+          "opposite": 1,
+          "tie": 0
+        },
+        "length": {
+          "agree": 2,
+          "credit": 1.0,
+          "opposite": 0,
+          "tie": 0
+        },
+        "ttr": {
+          "agree": 0,
+          "credit": 0.0,
+          "opposite": 2,
+          "tie": 0
+        }
+      },
+      "planned_pairs": 3,
+      "strict_pairs": 2
+    },
+    "composite": {
+      "human_ties_excluded": 1,
+      "methods": {
+        "adjacent_similarity": {
+          "agree": 0,
+          "credit": 0.0,
+          "opposite": 2,
+          "tie": 0
+        },
+        "compact": {
+          "agree": 0,
+          "credit": 0.25,
+          "opposite": 1,
+          "tie": 1
+        },
+        "cwr": {
+          "agree": 1,
+          "credit": 0.5,
+          "opposite": 1,
+          "tie": 0
+        },
+        "length": {
+          "agree": 1,
+          "credit": 0.5,
+          "opposite": 1,
+          "tie": 0
+        },
+        "ttr": {
+          "agree": 1,
+          "credit": 0.5,
+          "opposite": 1,
+          "tie": 0
+        }
+      },
+      "planned_pairs": 3,
+      "strict_pairs": 2
+    }
+  },
+  "spearman": {
+    "coherence": {
+      "adjacent_similarity": -0.08670767080511405,
+      "compact": -0.47437871130988,
+      "cwr": -0.5759866703482576,
+      "length": 0.8759284757666262,
+      "ttr": -0.5697932652907494
+    },
+    "composite": {
+      "adjacent_similarity": -0.2073209273284954,
+      "compact": -0.5254270830780441,
+      "cwr": -0.5487906899871938,
+      "length": 0.7125415581517833,
+      "ttr": -0.2073209273284954
+    }
+  },
+  "stories": 10,
+  "unique_values": {
+    "adjacent_similarity": 10,
+    "compact": 2,
+    "cwr": 10,
+    "length": 9,
+    "ttr": 10
+  }
+}
