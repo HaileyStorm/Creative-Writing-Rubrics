@@ -27,3 +27,36 @@ The full CWR tie-break's gain over direct coherence was positive after removing 
 These are descriptive leave-one-story-out checks of the same exposed data, not confidence intervals or independent replication. Each removal also removes all pairs involving that story; it does not address repeated raters, other dependencies, source selection or the post-hoc choice of rule. Next Chapter's context-grouped panels are not included in this particular check. The original prospective follow-up screen still failed, and no candidate is promoted.
 
 [leave_one_story.json](leave_one_story.json) contains exact counts and differences. To reproduce with the retained private inputs, run `python -B leave_one_story.py --visual-root <visualization-root> --output <new-file.json>` from this directory. The script reuses the existing source binding and projection code; it does not independently verify model or human provenance.
+
+## Sign-preserving confidence sensitivity
+
+The published confidence projection maps a YES to confidence `c` and a NO
+to `1-c`, so confidence below 0.5 can reverse the verdict's apparent direction.
+As a post-hoc alternative, we mapped YES to `(1+c)/2` and NO to `(1-c)/2`,
+retaining the original weights and excluding unassessed questions. These are
+heuristic ranking values, not calibrated probabilities; zero confidence maps
+either verdict to 0.5.
+
+| Exposed panel | Existing projection | Sign-preserving alternative | Direct |
+| --- | ---: | ---: | ---: |
+| CoheSentia, 49 stories / 815 strict pairs | 0.9018 | 0.8994 | 0.9141 |
+| CoheSentia follow-up, 32 / 401 | 0.8504 | 0.8454 | 0.8329 |
+| Plot-guided, 40 / 718 | 0.8071 | 0.8071 | 0.7890 |
+| Next Chapter crowd, 47 cases / 12 contexts | 0.7833 | 0.7833 | 0.7889 |
+| Next Chapter in-house, 48 cases / 12 contexts | 0.7472 | 0.7472 | 0.7639 |
+
+The sign-preserving alternative did not improve these rank comparisons.
+Among the 1,366 assessed criterion judgments, none had confidence at or
+below 0.5, so these data do not exercise the reversal case that motivated
+the alternative. The 95 Next Chapter cases are compared by equal-context
+mean, as in the original study; the other panels use strict-pair credit.
+Pairs share stories and readers, the panels and outcomes were already exposed,
+and the alternative was chosen after earlier results. This is not independent
+confirmation or a basis for changing the scoring rule.
+
+[Aggregate](confidence-sign-screen.json); with the retained private study
+directories, reproduce with `python -B confidence_sign_screen.py
+--evaluation-root <evaluation-results> --visual-root <visualization-root>
+--output <new-file.json>`. The loader verifies the earlier source and its
+frozen prediction, score and reference hashes. No source text, individual
+judgments or reader ratings appear in the aggregate.

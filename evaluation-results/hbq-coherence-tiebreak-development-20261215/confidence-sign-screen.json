@@ -1,0 +1,101 @@
+{
+  "assessed_confidence_census": {
+    "assessed": 1366,
+    "below_half": 0,
+    "equal_half": 0,
+    "no": 503
+  },
+  "cohesentia": {
+    "direct": {
+      "cases": 49,
+      "credit": 0.9141104294478528,
+      "strict_pairs": 815,
+      "ties": 10
+    },
+    "existing": {
+      "cases": 49,
+      "credit": 0.901840490797546,
+      "strict_pairs": 815,
+      "ties": 0
+    },
+    "sign_preserving": {
+      "cases": 49,
+      "credit": 0.8993865030674847,
+      "strict_pairs": 815,
+      "ties": 0
+    }
+  },
+  "cohesentia_followup": {
+    "direct": {
+      "cases": 32,
+      "credit": 0.8329177057356608,
+      "strict_pairs": 401,
+      "ties": 76
+    },
+    "existing": {
+      "cases": 32,
+      "credit": 0.8503740648379052,
+      "strict_pairs": 401,
+      "ties": 0
+    },
+    "sign_preserving": {
+      "cases": 32,
+      "credit": 0.8453865336658354,
+      "strict_pairs": 401,
+      "ties": 0
+    }
+  },
+  "formula": "YES: (1+c)/2; NO: (1-c)/2; original weights; unassessed excluded.",
+  "limits": "Post-hoc on previously exposed references, not an independent test or calibrated probability. The Next Chapter summary weights contexts equally; shared cases and readers make pairs dependent.",
+  "nextchapter": {
+    "existing": {
+      "crowd": {
+        "cases": 47,
+        "contexts": 12,
+        "equal_context_credit": 0.7833333333333333,
+        "strict_pairs": 61
+      },
+      "inhouse": {
+        "cases": 48,
+        "contexts": 12,
+        "equal_context_credit": 0.7472222222222222,
+        "strict_pairs": 68
+      }
+    },
+    "sign_preserving": {
+      "crowd": {
+        "cases": 47,
+        "contexts": 12,
+        "equal_context_credit": 0.7833333333333333,
+        "strict_pairs": 61
+      },
+      "inhouse": {
+        "cases": 48,
+        "contexts": 12,
+        "equal_context_credit": 0.7472222222222222,
+        "strict_pairs": 68
+      }
+    }
+  },
+  "plotguided": {
+    "direct": {
+      "cases": 40,
+      "credit": 0.7889972144846796,
+      "strict_pairs": 718,
+      "ties": 255
+    },
+    "existing": {
+      "cases": 40,
+      "credit": 0.8071030640668524,
+      "strict_pairs": 718,
+      "ties": 33
+    },
+    "sign_preserving": {
+      "cases": 40,
+      "credit": 0.8071030640668524,
+      "strict_pairs": 718,
+      "ties": 33
+    }
+  },
+  "policy": "sign_preserving_confidence_development_v1"
+}
