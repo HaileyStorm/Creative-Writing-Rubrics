@@ -1,0 +1,124 @@
+{
+  "analysis_sha256": "4d770d8c10f8d86d2e540b7d590d745fb9f0fa7ce7227305e80a8fec97453c78",
+  "bootstrap": {
+    "difference_95_percent": {
+      "author_minus_other_four_readers": [
+        -0.17524334383051818,
+        -0.02356734174915993
+      ],
+      "canonical_minus_other_four_readers": [
+        -0.26286850725315863,
+        -0.051694663297160694
+      ],
+      "direct_minus_other_four_readers": [
+        -0.07437986469775223,
+        0.010526764405046027
+      ],
+      "projection_minus_direct": [
+        -0.03930681370618354,
+        0.050890196378085124
+      ],
+      "projection_minus_other_four_readers": [
+        -0.08853006681514476,
+        0.030444481163251817
+      ],
+      "words_minus_other_four_readers": [
+        -0.512801471108282,
+        -0.2452305843473036
+      ]
+    },
+    "draws": 2000,
+    "unit": "stories, with selected worker ratings held fixed"
+  },
+  "cases": 40,
+  "limitations": "Post-hoc comparison to held-out single ratings, with repeated stories and workers. Paired ratings usually come from different people. Other-four means use each story independently and are not a human ceiling. Story bootstrap holds these workers and ratings fixed; not a representative population or judge independence claim.",
+  "planned_rating_pair_slots": 19500,
+  "policy": "plotguided_cross_rater_heldout_slots_v1",
+  "same_worker_methods": {
+    "author": {
+      "correct": 1343,
+      "credit": 0.737912087912088,
+      "tie": 0,
+      "wrong": 477
+    },
+    "canonical": {
+      "correct": 864,
+      "credit": 0.6832417582417583,
+      "tie": 759,
+      "wrong": 197
+    },
+    "direct": {
+      "correct": 1248,
+      "credit": 0.8156593406593406,
+      "tie": 473,
+      "wrong": 99
+    },
+    "other_four_readers": {
+      "correct": 1501,
+      "credit": 0.8513736263736263,
+      "tie": 97,
+      "wrong": 222
+    },
+    "projection": {
+      "correct": 1469,
+      "credit": 0.8181318681318681,
+      "tie": 40,
+      "wrong": 311
+    },
+    "words": {
+      "correct": 830,
+      "credit": 0.4675824175824176,
+      "tie": 42,
+      "wrong": 948
+    }
+  },
+  "same_worker_strict_slots": 1820,
+  "same_worker_tied_slots": 978,
+  "slot_methods": {
+    "author": {
+      "correct": 9673,
+      "credit": 0.7447070598198475,
+      "tie": 0,
+      "wrong": 3316
+    },
+    "canonical": {
+      "correct": 6289,
+      "credit": 0.6881207175302179,
+      "tie": 5298,
+      "wrong": 1402
+    },
+    "direct": {
+      "correct": 8792,
+      "credit": 0.8079143890984679,
+      "tie": 3404,
+      "wrong": 793
+    },
+    "other_four_readers": {
+      "correct": 10571,
+      "credit": 0.8424436061282624,
+      "tie": 743,
+      "wrong": 1675
+    },
+    "projection": {
+      "correct": 10443,
+      "credit": 0.8159981522827008,
+      "tie": 312,
+      "wrong": 2234
+    },
+    "words": {
+      "correct": 5882,
+      "credit": 0.46408499499576567,
+      "tie": 292,
+      "wrong": 6815
+    }
+  },
+  "source_sha256": {
+    "human-source.private.csv": "ad99523a5dd4cb57e984e7d6111db89b20265613a31b5ff7b42a966ec6a59bfc",
+    "predictions-v1.private.json": "9ef1bf259c831ca399a4ac474e32d58fa6b1192898f635ee120a85bfc106e173",
+    "prepared-v2/plan.json": "8a2b350a10019b8dc227ca5aa5694b85bfc506b846cd1210ca75c8b5f896c5b5",
+    "references-v1.private.json": "ef01d35f253c852268e8360b15c2606a77f45cef095c841ebfcdff0666598591"
+  },
+  "strict_rating_pair_slots": 12989,
+  "tied_rating_pair_slots": 6511,
+  "unordered_story_pairs": 780
+}
