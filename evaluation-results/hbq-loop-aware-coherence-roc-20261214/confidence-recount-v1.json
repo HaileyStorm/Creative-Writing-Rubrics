@@ -1,0 +1,28 @@
+{
+  "aggregate_sha256": "819bd847c222b23bd3f7de9cd43f45fdd23f6a500cd3f34926e289712d9ad0bb",
+  "policy": "independent_roc_confidence_recount_v1",
+  "populations": {
+    "crowdsource": {
+      "credits": {
+        "canonical": "41675/64064",
+        "direct": "42309/64064",
+        "projection": "76315/96096"
+      },
+      "resolved": {
+        "resolved_correct": 40,
+        "resolved_wrong": 12
+      }
+    },
+    "inhouse": {
+      "credits": {
+        "canonical": "2137/2912",
+        "direct": "151/192",
+        "projection": "2397/2912"
+      },
+      "resolved": {
+        "resolved_correct": 25,
+        "resolved_wrong": 6
+      }
+    }
+  }
+}

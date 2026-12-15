@@ -25,3 +25,25 @@ On the strict crowd pairs, CWR tied 53/103, original direct 43/103 and the candi
 All 288 logical judgments completed locally, and their saved native receipts were replayed before the 96 selected scalar values were projected. A separately written exact-Fraction recount checked the matched partitions, both strata and equal-context credits. This evidence does not establish backend identity, exact physical transmission count, source-reader independence or the original display. The 96-story [aggregate](aggregate-v1.json) and [independent recount](independent-recount-v1.json) contain summaries only. With the retained private study directory, `python recount.py PRIVATE_STUDY_DIR` reproduces the latter after checking its frozen hashes. It reads the selected private inputs and reference values in memory but emits only aggregates; it does not independently replay native receipts or the bootstrap. No story, individual model score, rationale or reader value is published.
 
 The original [development screen](../hbq-loop-aware-coherence-20261214/README.md) and [pre-reference protocol](../hbq-loop-aware-coherence-20261214/FOLLOW-UP-PROTOCOL.md) remain available. No canonical rubric or release decision changed.
+
+## Post-hoc confidence-based scoring comparison
+
+A separately defined confidence projection of the **same seven saved CWR verdicts** was included in the prediction freeze before the selected reference scalars were read. The decision to compare it on this ROC panel was made after the primary result, so this is a post-hoc secondary analysis. It uses each reported confidence as if it were the probability that the binary answer is correct, then averages those values with criterion weights over assessed criteria. That assumption is not established calibration, and this projection is not the canonical score.
+
+| Population | Cases / strict pairs | Canonical | Confidence projection | Original direct | Repetition-aware direct |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Crowd | 48/48, 103/120 | 0.6505 | 0.7942 | 0.6604 | 0.7044 |
+| In-house | 48/48, 106/120 | 0.7339 | 0.8231 | 0.7865 | 0.7768 |
+
+The point estimates use the same matched cases and equal-context half-tie credit as the primary table. On the 103 strict crowd pairs, canonical tied 53; the projection resolved 52 of those ties, agreeing with the released scalar direction on 40 and opposing it on 12. On 106 in-house pairs, it resolved 31 of 33 canonical ties, agreeing on 25 and opposing on six. No strict canonical ordering reversed on these pairs. Pair counts reuse stories and do not constitute independent votes.
+
+| Population | Projection − canonical | Projection − original direct | Projection − repetition-aware |
+| --- | ---: | ---: | ---: |
+| Crowd | +0.1436 [+0.0530, +0.2614] | +0.1337 [+0.0089, +0.2758] | +0.0898 [+0.0252, +0.1580] |
+| In-house | +0.0893 [+0.0231, +0.1648] | +0.0367 [-0.0141, +0.0903] | +0.0463 [-0.0193, +0.1062] |
+
+Brackets are descriptive 95% paired-context bootstrap intervals from 10,000 resamples. They reflect only eight selected contexts per panel, not population uncertainty or reader-sampling variability. The analysis was chosen after observing the primary results and involves multiple comparisons. Four contexts per panel were deliberately repetition-enriched; the remaining four were hash-selected from the eligible remainder. See the [aggregate](confidence-posthoc-v2.json) for stratum results and [independent recount](confidence-recount-v1.json) for exact overall credits and tie-resolution counts.
+
+The projection had no exact scale endpoints, but 29/48 crowd and 27/48 in-house scores lay within the upper 10% of its 0–1 range. The original CWR score had 32/48 and 28/48 at or near its 100-point maximum. Changing scale does not establish absolute calibration. Same-source exposure, unknown reader-scalar aggregation and display, differing model prompts and constructs, and shared observations limit interpretation. The encouraging ranking result motivates a properly frozen prospective comparison; it does not promote a scoring rule.
+
+`python confidence_posthoc.py --study-root PRIVATE_STUDY_DIR --output NEW_FILE.json` reproduces the aggregate from exact retained prediction/reference/plan/primary-aggregate hashes. It reads private scores and references, emits aggregates only and does not itself replay the native receipts. The source listing may have Git-normalized line endings; frozen inputs and historical originals remain local.
