@@ -1,0 +1,206 @@
+{
+  "axes": {
+    "clarity": {
+      "credit": {
+        "cwr": 0.7384615384615385,
+        "direct": 0.7769230769230769,
+        "effect": 0.6230769230769231,
+        "words": 0.5846153846153846
+      },
+      "outcomes": {
+        "cwr": {
+          "matches": 48,
+          "opposes": 17,
+          "ties": 0
+        },
+        "direct": {
+          "matches": 41,
+          "opposes": 5,
+          "ties": 19
+        },
+        "effect": {
+          "matches": 40,
+          "opposes": 24,
+          "ties": 1
+        },
+        "words": {
+          "matches": 36,
+          "opposes": 25,
+          "ties": 4
+        }
+      },
+      "strict_pairs": 65
+    },
+    "consistency": {
+      "credit": {
+        "cwr": 0.7878787878787878,
+        "direct": 0.7651515151515151,
+        "effect": 0.6742424242424242,
+        "words": 0.5454545454545454
+      },
+      "outcomes": {
+        "cwr": {
+          "matches": 52,
+          "opposes": 14,
+          "ties": 0
+        },
+        "direct": {
+          "matches": 43,
+          "opposes": 8,
+          "ties": 15
+        },
+        "effect": {
+          "matches": 44,
+          "opposes": 21,
+          "ties": 1
+        },
+        "words": {
+          "matches": 34,
+          "opposes": 28,
+          "ties": 4
+        }
+      },
+      "strict_pairs": 66
+    },
+    "fluency": {
+      "credit": {
+        "cwr": 0.746031746031746,
+        "direct": 0.6190476190476191,
+        "effect": 0.626984126984127,
+        "words": 0.4603174603174603
+      },
+      "outcomes": {
+        "cwr": {
+          "matches": 47,
+          "opposes": 16,
+          "ties": 0
+        },
+        "direct": {
+          "matches": 25,
+          "opposes": 10,
+          "ties": 28
+        },
+        "effect": {
+          "matches": 39,
+          "opposes": 23,
+          "ties": 1
+        },
+        "words": {
+          "matches": 27,
+          "opposes": 32,
+          "ties": 4
+        }
+      },
+      "strict_pairs": 63
+    },
+    "interestingness": {
+      "credit": {
+        "cwr": 0.7301587301587301,
+        "direct": 0.6349206349206349,
+        "effect": 0.6111111111111112,
+        "words": 0.5555555555555556
+      },
+      "outcomes": {
+        "cwr": {
+          "matches": 46,
+          "opposes": 17,
+          "ties": 0
+        },
+        "direct": {
+          "matches": 28,
+          "opposes": 11,
+          "ties": 24
+        },
+        "effect": {
+          "matches": 38,
+          "opposes": 24,
+          "ties": 1
+        },
+        "words": {
+          "matches": 33,
+          "opposes": 26,
+          "ties": 4
+        }
+      },
+      "strict_pairs": 63
+    },
+    "meaning": {
+      "credit": {
+        "cwr": 0.6875,
+        "direct": 0.7265625,
+        "effect": 0.6015625,
+        "words": 0.5625
+      },
+      "outcomes": {
+        "cwr": {
+          "matches": 44,
+          "opposes": 20,
+          "ties": 0
+        },
+        "direct": {
+          "matches": 34,
+          "opposes": 5,
+          "ties": 25
+        },
+        "effect": {
+          "matches": 38,
+          "opposes": 25,
+          "ties": 1
+        },
+        "words": {
+          "matches": 34,
+          "opposes": 26,
+          "ties": 4
+        }
+      },
+      "strict_pairs": 64
+    },
+    "storyness": {
+      "credit": {
+        "cwr": 0.7076923076923077,
+        "direct": 0.7615384615384615,
+        "effect": 0.5615384615384615,
+        "words": 0.5076923076923077
+      },
+      "outcomes": {
+        "cwr": {
+          "matches": 46,
+          "opposes": 19,
+          "ties": 0
+        },
+        "direct": {
+          "matches": 42,
+          "opposes": 8,
+          "ties": 15
+        },
+        "effect": {
+          "matches": 36,
+          "opposes": 28,
+          "ties": 1
+        },
+        "words": {
+          "matches": 31,
+          "opposes": 30,
+          "ties": 4
+        }
+      },
+      "strict_pairs": 65
+    }
+  },
+  "bootstrap_usable": 10000,
+  "effect_minus_cwr_interestingness_story_bootstrap_95": [
+    -0.2982456140350877,
+    0.01694915254237288
+  ],
+  "limitations": [
+    "Post-hoc selected and exposed 12-story development panel; nine stories were modified.",
+    "Pairs share stories; source reader identities and exact display are uncertain.",
+    "Effect is normalized saved observed points, omits overall penalties and is not a separate judgment.",
+    "Story bootstrap does not model reader dependence, source selection or other uncertainty.",
+    "No provider call, new reader label, candidate promotion or independent confirmation."
+  ],
+  "policy": "shared_character_effect_diagnostic_v1",
+  "prior_analysis_sha256": "f4ad43f31d5db3d2293d67d365a2425c36eb07e7ac8e195f97c3ebc07326fa77",
+  "prior_prediction_freeze_sha256": "aa8b9ee3d327658a1cad22c50e0be29245b1f9dd221fe0e05cecda092435b7af",
+  "stories": 12
+}
