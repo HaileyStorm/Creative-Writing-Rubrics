@@ -1,0 +1,80 @@
+{
+  "dimensions": {
+    "authenticity": {
+      "heldout_selected_per_dimension": 0.538,
+      "heldout_selected_shared": 0.514,
+      "overall": 0.531,
+      "pds": 0.5236666666666666,
+      "posthoc_effect": 0.5846666666666667,
+      "selected_domain_counts": {
+        "character": 1,
+        "effect": 9
+      }
+    },
+    "emotion_provoking": {
+      "heldout_selected_per_dimension": 0.481,
+      "heldout_selected_shared": 0.5113333333333333,
+      "overall": 0.5113333333333333,
+      "pds": 0.5236666666666666,
+      "posthoc_effect": 0.562,
+      "selected_domain_counts": {
+        "character": 3,
+        "effect": 6,
+        "movement": 1
+      }
+    },
+    "empathy": {
+      "heldout_selected_per_dimension": 0.5546666666666666,
+      "heldout_selected_shared": 0.5366666666666666,
+      "overall": 0.5303333333333333,
+      "pds": 0.5696666666666667,
+      "posthoc_effect": 0.5973333333333334,
+      "selected_domain_counts": {
+        "effect": 7,
+        "movement": 3
+      }
+    },
+    "engagement": {
+      "heldout_selected_per_dimension": 0.5916666666666667,
+      "heldout_selected_shared": 0.5423333333333333,
+      "overall": 0.5286666666666666,
+      "pds": 0.5066666666666667,
+      "posthoc_effect": 0.607,
+      "selected_domain_counts": {
+        "effect": 9,
+        "task": 1
+      }
+    },
+    "narrative_complexity": {
+      "heldout_selected_per_dimension": 0.4716666666666667,
+      "heldout_selected_shared": 0.5203333333333333,
+      "overall": 0.5133333333333333,
+      "pds": 0.5776666666666667,
+      "posthoc_effect": 0.565,
+      "selected_domain_counts": {
+        "character": 2,
+        "effect": 6,
+        "movement": 2
+      }
+    }
+  },
+  "limits": [
+    "Retrospective on already exposed development data, not prospective confirmation or a promotion criterion.",
+    "The same five readers appear in every fold; training folds overlap and pair slots are dependent.",
+    "Ten premise folds, 51 stories and five dimensions are too small to establish population performance.",
+    "PDS and CWR domains differ in construct, prompt, scale and coverage; domain selection reuses full-bank verdicts and omits total-score penalties.",
+    "Effect was previously selected on the full panel and is an optimistic reference, not a held-out comparator."
+  ],
+  "method": "For each held-out premise, choose the domain with greatest equal-premise, equal-reader credit on the other nine; deterministic alphabetical tie break. Shared selector averages the five dimensions. Evaluate on the omitted premise with the same five readers.",
+  "pairs": 110,
+  "policy": "psychdepth_leave_one_premise_out_exploratory_v1",
+  "premises": 10,
+  "readers": 5,
+  "shared_selected_domain_counts": {
+    "character": 1,
+    "effect": 8,
+    "movement": 1
+  },
+  "source_sha256": "05bd50851bb3ee0ed5ed213ddf214d63f1a88fc96d4615a0021518d253b46a3d",
+  "stories": 51
+}
