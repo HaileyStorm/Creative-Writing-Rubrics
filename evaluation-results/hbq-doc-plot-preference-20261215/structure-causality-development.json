@@ -1,0 +1,47 @@
+{
+  "availability": {
+    "feature_pair_available": 9,
+    "feature_pair_missing": 6,
+    "reference_tie_or_missing": 5,
+    "strict_reference": 10,
+    "strict_reference_direct_discordant": 4,
+    "strict_reference_feature_missing": 5
+  },
+  "common_strict": {
+    "direct": {
+      "agree": 2,
+      "credit": 0.6666666666666666,
+      "n": 3,
+      "opposite": 1,
+      "tie": 0
+    },
+    "feature": {
+      "agree": 2,
+      "credit": 0.6666666666666666,
+      "n": 3,
+      "opposite": 1,
+      "tie": 0
+    },
+    "length": {
+      "agree": 1,
+      "credit": 0.3333333333333333,
+      "n": 3,
+      "opposite": 2,
+      "tie": 0
+    }
+  },
+  "feature_all_strict": {
+    "agree": 3,
+    "credit": 0.6,
+    "n": 5,
+    "opposite": 2,
+    "tie": 0
+  },
+  "input_sha256": {
+    "predictions-continuation-v1.private.json": "324257298df306a14e57b62326457fbaf2a58c3ec3ffd849c5d74046ab04b236",
+    "references-continuation-v1.private.json": "e53ceeee4805b650d447aec3f82ae0e432dea8c2d8dc9a051bf55eaa02f71f66",
+    "structure-causality-freeze.private.json": "c08cb6f6dde5bb04d6c6543c22319b7d356687f7b2981e05234982d9a7c1ac7c"
+  },
+  "limitations": "Post-hoc feature using saved full-rubric judgments and previously opened reference aggregate; small, selected, single-reader pairs with possible shared readers. Not a standalone prompt, independently confirmed improvement or canonical score.",
+  "policy": "doc_outline_structure_causality_development_v1"
+}
