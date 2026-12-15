@@ -20,7 +20,10 @@ These are **matched comparisons within each row**, not a combined leaderboard. H
 | French generated poetry, crowd imagination | 19/20 poems, 162 strict pairs | Six-leaf canonical 0.4815; confidence projection 0.4691 | Direct 0.6759; word count 0.6049 | CWR − direct −0.1944 | [matched diagnostic](../hbq-french-poetry-imagination-20261215/README.md) |
 | English poetry, reader aesthetic appeal | 11/12 poems; Spearman | −0.270 | Direct 1–7 appeal evaluator +0.387; post-hoc TTR +0.270 | −0.657; −0.540 | [hbq-poetry-reader-alignment-v1/README.md](../hbq-poetry-reader-alignment-v1/README.md) |
 | English poetry, same 11 | 55 dependent pairs; credit | 0.436 | Direct 0.609 | −0.173 | same |
-| Stories in the Wild, reader liking | 17/18 CWR; 20/25 planned pairs, five groups; equal-group credit | 0.667 | Direct 0.593; word count 0.687 | +0.074; −0.020 | [hbq-sitw-reader-pilot-v1/README.md](../hbq-sitw-reader-pilot-v1/README.md) |
+| Stories in the Wild, reader liking | 17/18 CWR; 20/25 pairs, five groups; equal-group credit | 0.667 | Effect 0.443; direct 0.593; words 0.687 | Effect − CWR −0.223 | [matched comparison](../hbq-sitw-reader-pilot-v1/README.md#post-hoc-effect-domain-comparison) |
+| Stories in the Wild, reader coherence | Same 17; 19/25 pairs, four groups | 0.438 | Effect 0.385; direct 0.302; words 0.333 | Effect − CWR −0.052 | same |
+| Stories in the Wild, reader creativity | Same 17; 21/25 pairs, five groups | 0.767 | Effect 0.450; direct 0.763; words 0.760 | Effect − CWR −0.317 | same |
+| Stories in the Wild, reader grammaticality | Same 17; 18/25 pairs, five groups | 0.880 | Effect 0.680; direct 0.570; words 0.660 | Effect − CWR −0.200 | same |
 | Shared-Character, reader interestingness | 12/12 stories, 63/66 strict pairs | 0.7302 | Direct 0.6349; word count 0.5556 | +0.0952; +0.1746 | [matched study](../shared-character-matched-development-v1/REPORT.md) |
 | Shared-Character, reader clarity | Same 12 stories, 65/66 strict pairs | Full CWR 0.7385 | Direct 0.7769; words 0.5846 | −0.0385; +0.1538 | [clarity study](../shared-character-clarity-development-v1/README.md) |
 | Shared-Character, same clarity pairs | Seven-leaf development arm | Canonical 0.6846; confidence heuristic 0.7846 | Direct 0.7769 | −0.0923; +0.0077 | same |
@@ -175,3 +178,5 @@ Index v16 adds the same-pair counterfactual imagery comparison and the SNaC segm
 Index v17 adds the 32-story prospective CoheSentia follow-up, checks both human-reference pair partitions and credits against the independent recount, and preserves its failed primary screen and score distributions. It remains same-source evidence, not a full benchmark.
 
 Index v18 adds the same-story CWR and TTCW14 repeat aggregates, with their distinct denominators and missingness. Run `python evaluation-results/competitor-interim-20261214/benchmark_index_v18.py --evaluation-root evaluation-results`. It verifies the two published source hashes and agreement counts; it does not replay individual judgments.
+
+Index v19 adds all four matched Stories in the Wild reader dimensions and the post-hoc effect-domain projection, including pair partitions and group-bootstrap sensitivities. Run `python evaluation-results/competitor-interim-20261214/benchmark_index_v19.py --evaluation-root evaluation-results`. These are previously exposed development cases, and the effect score reuses full-rubric judgments; it is not a separate judge or independent confirmation.
