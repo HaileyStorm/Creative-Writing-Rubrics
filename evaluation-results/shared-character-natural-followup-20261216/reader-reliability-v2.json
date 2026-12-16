@@ -1,0 +1,73 @@
+{
+  "cases": 32,
+  "inputs_sha256": {
+    "aggregate.json": "24bf66fde1e98524e2b1564185ed7649378d867994123166265d7c554f5e3804",
+    "predictions.private.json": "82a2e17c5064590ce0490c08b09c827bf205d8eb6f4bb763b7fbd0c5cc21b032",
+    "reference": "0d8742afe2d30503900fcd3801ee41a485e54ac6916818cfde50e8a1ddccb3b7",
+    "selection.private.json": "bc1e58b1e9aaecb257473937213f31249d5dbd72d978abf50ccec0fa5d6f69d1"
+  },
+  "limitations": [
+    "Post-hoc on the same stories and previously opened references.",
+    "Rating-pair slots reuse stories and potentially readers; rater identities unavailable.",
+    "Peer means exclude each selected rating, not all ratings by that person on other stories.",
+    "Peer means use multiple ratings and are not a single-reader comparison or human ceiling.",
+    "Individual-rating ordering is not an elicited pairwise vote.",
+    "Random-split percentiles describe dependent partitions of this fixed panel, not a confidence interval."
+  ],
+  "methods": {
+    "direct": {
+      "agree": 2558,
+      "credit": "3449/6789",
+      "oppose": 2340,
+      "tie": 8680
+    },
+    "direct_then_longer": {
+      "agree": 6703,
+      "credit": "2275/4526",
+      "oppose": 6631,
+      "tie": 244
+    },
+    "direct_then_seven": {
+      "agree": 6404,
+      "credit": "1148/2263",
+      "oppose": 6206,
+      "tie": 968
+    },
+    "longer": {
+      "agree": 6622,
+      "credit": "4511/9052",
+      "oppose": 6667,
+      "tie": 289
+    },
+    "other_ratings_mean": {
+      "agree": 5810,
+      "credit": "4199/9052",
+      "oppose": 6791,
+      "tie": 977
+    },
+    "seven": {
+      "agree": 6372,
+      "credit": "13729/27156",
+      "oppose": 6221,
+      "tie": 985
+    }
+  },
+  "policy": "natural_clarity_rating_pair_reliability_v1",
+  "random_split": {
+    "first_group_size": "floor(n/2) within each story",
+    "second_half_credit_median": 0.4599771167048055,
+    "second_half_credit_p025": 0.37176470588235294,
+    "second_half_credit_p975": 0.5610328638497653,
+    "seed": 20261216,
+    "splits": 1000,
+    "strict_first_half_pairs_max": 453,
+    "strict_first_half_pairs_min": 345
+  },
+  "ratings": 199,
+  "strict_rating_pair_slots": 13578,
+  "tied_rating_pair_slots": 5593,
+  "within_story_rating_pairs": {
+    "different": 401,
+    "same": 129
+  }
+}
