@@ -1,0 +1,17 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "coherence": {
+      "maximum": 100,
+      "minimum": 0,
+      "type": [
+        "integer",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "coherence"
+  ],
+  "type": "object"
+}

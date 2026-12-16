@@ -176,6 +176,7 @@ package version still reads 1.3.0. If an earlier 1.3.0 is already installed,
 use `--force-reinstall` to replace it and check `cwr score --help`.
 This snapshot also includes the optional [experimental comprehensibility ranking feature](docs/benchmarking.md#experimental-comprehensibility-ranking); it does not change the canonical score.
 For a separate, experimental reader-oriented imagery judgment, the [direct poetry-vividness companion](examples/poetry-vividness-direct/README.md) provides a Python interface for a caller-supplied evaluator. It reports a 1–7 result or abstention separately from canonical CWR scores; the linked evidence is mixed and remains development-only.
+For a separate coherence judgment, the [experimental direct story-coherence companion](examples/direct-story-coherence/README.md) exposes the studied 0–100 prompt through a caller-supplied evaluator. It is newer than the pinned snapshot above: install from a checkout containing this companion to use it. It remains distinct from CWR scores and its evidence is source-specific.
 
 For historical reproduction, the original [CWR 1.3.0 release](https://github.com/HaileyStorm/Creative-Writing-Rubrics/commit/3d8ebcd7ff5682b9ed117c5c198fb810a9083f35)
 is available at its exact revision, but it does not support the newer strict
