@@ -1,0 +1,29 @@
+{
+  "condition_rows": {
+    "AI": 2370,
+    "human": 2290,
+    "nothing": 2300
+  },
+  "data_rows": 6960,
+  "distinct_poem_ids": 10,
+  "distinct_poet_labels": 10,
+  "duplicate_reader_poem_keys": 0,
+  "id_to_single_poet": 10,
+  "poet_to_single_id": 10,
+  "policy": "porter_machery_identity_inspection_v1",
+  "ratings_interpreted": false,
+  "reader_count": 696,
+  "reader_mixed_condition_count": 0,
+  "reader_poem_count_distribution": {
+    "10": 696
+  },
+  "source_sha256": {
+    "data": "4c0442ace467845c06633d36e9b7f1afc55a6985e3e978d59005b902521d70de",
+    "poems": "1744de5d8e380f0987de74ddad8f54858cc3bdabbe3680c0fac88881acac83b6",
+    "qsf": "ce46f10ef87723414d6962cfd1c402c067a6c24bf1cf8ef9648e54c7cf0b0c02"
+  },
+  "survey_loop_index_matches": 4,
+  "survey_poem_questions": 10,
+  "survey_text_unique_document_matches": 10,
+  "survey_to_data_export_id_matches": 10
+}
