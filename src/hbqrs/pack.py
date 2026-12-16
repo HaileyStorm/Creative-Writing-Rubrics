@@ -9,7 +9,7 @@ from typing import Any
 
 import yaml
 
-from .core import walk_tree
+from .core import HBQError, walk_tree
 from .paths import book_root
 
 
@@ -49,7 +49,10 @@ def _load_yaml_records(directory: Path, *, skip_prefixes: tuple[str, ...] = ()) 
             continue
         loaded = yaml.safe_load(path.read_text(encoding="utf-8"))
         if isinstance(loaded, list):
-            records.extend(item for item in loaded if isinstance(item, dict))
+            for index, item in enumerate(loaded, 1):
+                if not isinstance(item, dict):
+                    raise HBQError(f"Expected a mapping in {path} at list item {index}")
+                records.append(item)
         elif isinstance(loaded, dict):
             records.append(loaded)
         else:
