@@ -72,7 +72,7 @@ These are **matched comparisons within each row**, not a combined leaderboard. H
 | NarraDetect, event / world | 6/90 and 1/90 slots respectively | 0.500 / 1.000 | Direct 0.917 / 1.000 | −0.417 / 0.000 | same |
 | Deep-speare, one poetry expert, emotion | 10/12 domain-eligible excerpts; 35 strict pairs | Image domain 0.8286 | Direct 0.8429 | −0.0143 | [domain study](../deepspeare-flat-expert-development-v1/image-domain-development-v1/README.md) |
 | Deep-speare, same eligible excerpts, readability | 37 strict pairs | Image domain 0.8919 | Direct 0.7568 | +0.1351 | same |
-| Sigma, reader-mean engagement | 25/25 within-prompt pairs, five groups; equal-prompt credit | Voice-pull leaf 0.46 | Two-order pairwise 0.48; direct 0.52; words 0.50 | Pairwise − direct −0.04; screen failed | [paired engagement](../hbq-sigma-engagement-pairwise-20261216/README.md); prior references exposed |
+| Sigma, reader-mean engagement | 25/25 within-prompt pairs, five groups; equal-prompt credit | Voice-pull leaf 0.46 | Two-order pairwise 0.48; direct 0.52; words 0.50 | Pairwise − direct −0.04; prompt-bootstrap [−0.28, +0.18]; screen failed | [paired engagement](../hbq-sigma-engagement-pairwise-20261216/README.md); prior references exposed |
 | Sigma, reader grammar | 12 excerpts, six selected strict pairs | Mechanics 0.7500 | Direct 0.6667; word count 0.3333 | +0.0833; +0.4167 | [mechanics study](../hbq-sigma-mechanics-grammar-v1/README.md) |
 | Sigma, source-labeled reviewers, coherence | 25 passages; 250 matched reviewer-pair slots | 0.512 | Direct 0.626 | −0.114 | [hbq-sigma-human-passages-v1/README.md](../hbq-sigma-human-passages-v1/README.md) |
 

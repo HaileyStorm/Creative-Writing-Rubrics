@@ -1,0 +1,50 @@
+{
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261216,
+  "limits": "Post-hoc on five previously exposed prompts; pairs share texts and readers. Prompt resampling does not cover reader, corpus or model variation. Source reviewer identity is not authenticated.",
+  "order_categories": {
+    "reversal_first": 1,
+    "reversal_second": 2,
+    "stable": 22
+  },
+  "pairs": 25,
+  "pairwise_minus": {
+    "cwr": {
+      "difference": 0.02,
+      "leave_one_prompt_out_max": 0.1,
+      "leave_one_prompt_out_min": -0.05,
+      "prompt_bootstrap_95_percent": [
+        -0.16,
+        0.2
+      ]
+    },
+    "direct": {
+      "difference": -0.04,
+      "leave_one_prompt_out_max": 0.075,
+      "leave_one_prompt_out_min": -0.125,
+      "prompt_bootstrap_95_percent": [
+        -0.28,
+        0.18
+      ]
+    },
+    "words": {
+      "difference": -0.02,
+      "leave_one_prompt_out_max": 0.025,
+      "leave_one_prompt_out_min": -0.05,
+      "prompt_bootstrap_95_percent": [
+        -0.12,
+        0.06
+      ]
+    }
+  },
+  "policy": "sigma_engagement_order_sensitivity_v1",
+  "prediction_sha256": "9157f68bcbd3b0852e754b97c6878c26854a0a15aca6240e7230d32036805097",
+  "presentation_choices": {
+    "ab_A": 12,
+    "ab_B": 13,
+    "ba_A": 12,
+    "ba_B": 13
+  },
+  "prompt_groups": 5,
+  "source_aggregate_sha256": "f9bad4e4d2935eb3a0ec4e6b4fe1b4822161ab46ff5456090b812ddbeb04d6b5"
+}
