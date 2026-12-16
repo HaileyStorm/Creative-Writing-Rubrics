@@ -1,0 +1,53 @@
+{
+  "analysis": "posthoc_literal_feedback_and_editor_changes_v1",
+  "cases": 4,
+  "cwr_cases_by_editor_output_and_prior_no_count": [
+    {
+      "cases": 1,
+      "editor_output": "changed",
+      "prior_no_count": 4
+    },
+    {
+      "cases": 2,
+      "editor_output": "unchanged",
+      "prior_no_count": 0
+    },
+    {
+      "cases": 1,
+      "editor_output": "unchanged",
+      "prior_no_count": 2
+    }
+  ],
+  "limitations": [
+    "post-hoc literal coding",
+    "four outcome-selected synthetic cases",
+    "not a human quality evaluation",
+    "unchanged output was permitted"
+  ],
+  "rows": [
+    {
+      "arm": "cwr_informed",
+      "count": 1,
+      "editor_output": "changed",
+      "feedback_code": "explicit_change_suggestion"
+    },
+    {
+      "arm": "cwr_informed",
+      "count": 3,
+      "editor_output": "unchanged",
+      "feedback_code": "explicit_no_change"
+    },
+    {
+      "arm": "generic",
+      "count": 2,
+      "editor_output": "changed",
+      "feedback_code": "explicit_change_suggestion"
+    },
+    {
+      "arm": "generic",
+      "count": 2,
+      "editor_output": "unchanged",
+      "feedback_code": "explicit_no_change"
+    }
+  ]
+}
