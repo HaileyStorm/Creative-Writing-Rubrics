@@ -1,0 +1,168 @@
+{
+  "all_original_pairs": {
+    "baseline": {
+      "agree": 11,
+      "half_tie_credit": 0.5625,
+      "n": 24,
+      "opposite": 8,
+      "tie": 5
+    },
+    "child20": {
+      "agree": 11,
+      "half_tie_credit": 0.4583333333333333,
+      "n": 24,
+      "opposite": 13,
+      "tie": 0
+    }
+  },
+  "bootstrap_resamples": 3000,
+  "bootstrap_unit": "prompt pair",
+  "human_composite_ties_excluded": 0,
+  "limitations": [
+    "Retrospective convenience subset; existing opened reader references, not independent confirmation.",
+    "Third-party labels have different model, prompts and pairwise presentation; exact text/model execution is not independently authenticated.",
+    "External labels are binary and ties are randomly broken; they do not reveal the true tie rate or score floor/ceiling.",
+    "Bootstrap resamples prompt pairs, not individual raters; uncertainty omits model and human annotation variability."
+  ],
+  "matched_methods": {
+    "baseline": {
+      "agree": 11,
+      "half_tie_credit": 0.5909090909090909,
+      "n": 22,
+      "opposite": 7,
+      "tie": 4
+    },
+    "child20": {
+      "agree": 10,
+      "half_tie_credit": 0.45454545454545453,
+      "n": 22,
+      "opposite": 12,
+      "tie": 0
+    },
+    "w_gemini-pro-analyze-rate": {
+      "agree": 13,
+      "half_tie_credit": 0.5909090909090909,
+      "n": 22,
+      "opposite": 9,
+      "tie": 0
+    },
+    "w_gemini-pro-rate-explain": {
+      "agree": 16,
+      "half_tie_credit": 0.7272727272727273,
+      "n": 22,
+      "opposite": 6,
+      "tie": 0
+    },
+    "w_gemini-pro-score-only": {
+      "agree": 16,
+      "half_tie_credit": 0.7272727272727273,
+      "n": 22,
+      "opposite": 6,
+      "tie": 0
+    },
+    "w_gpt-3.5-turbo-0125": {
+      "agree": 15,
+      "half_tie_credit": 0.6818181818181818,
+      "n": 22,
+      "opposite": 7,
+      "tie": 0
+    },
+    "w_gpt-3.5-turbo-0125-analyze-rate": {
+      "agree": 16,
+      "half_tie_credit": 0.7272727272727273,
+      "n": 22,
+      "opposite": 6,
+      "tie": 0
+    },
+    "w_gpt3.5_rate_explain": {
+      "agree": 13,
+      "half_tie_credit": 0.5909090909090909,
+      "n": 22,
+      "opposite": 9,
+      "tie": 0
+    }
+  },
+  "matched_pairs": 22,
+  "matched_scalar_composites": {
+    "baseline": {
+      "ceiling": 0,
+      "floor": 0,
+      "maximum": 12.0,
+      "minimum": 2.5,
+      "n": 44,
+      "near_ceiling_ge_27": 0,
+      "near_floor_le_3": 2
+    },
+    "child20": {
+      "ceiling": 0,
+      "floor": 0,
+      "maximum": 14.0,
+      "minimum": 6.7,
+      "n": 44,
+      "near_ceiling_ge_27": 0,
+      "near_floor_le_3": 0
+    }
+  },
+  "original_source_sha256": "ef59054d27fa32def06cfdc57243b1dd09c7e71f40b6d9d43fecfbf60e59026b",
+  "paired_bootstrap_difference_vs_baseline_95pct": {
+    "child20": [
+      -0.3409090909090909,
+      0.09090909090909091
+    ],
+    "w_gemini-pro-analyze-rate": [
+      -0.25,
+      0.2727272727272727
+    ],
+    "w_gemini-pro-rate-explain": [
+      -0.11363636363636363,
+      0.38636363636363635
+    ],
+    "w_gemini-pro-score-only": [
+      -0.09090909090909091,
+      0.36363636363636365
+    ],
+    "w_gpt-3.5-turbo-0125": [
+      -0.18181818181818182,
+      0.36363636363636365
+    ],
+    "w_gpt-3.5-turbo-0125-analyze-rate": [
+      -0.11363636363636363,
+      0.38636363636363635
+    ],
+    "w_gpt3.5_rate_explain": [
+      -0.2727272727272727,
+      0.3181818181818182
+    ]
+  },
+  "planned_pairs": 24,
+  "policy": "hanna_balanced24_external_pairwise_development_v1",
+  "provider_inference_performed": false,
+  "selection_sha256": "99715984acdcf98605304889764158fc54e4fa4d5223609bc99c73471587e835",
+  "source_identity_unique": true,
+  "source_pair_record_sha256": {
+    "01": "74da033d35aad4656f3e09b3b0614264976287caf2ef400761069a2a4c54f15c",
+    "02": "7253dc91c72f897f8405bb4aa7db8e297c69f9e8a334ad370954d3dc44366418",
+    "03": "08fef2655c207991df6f1bd935c4161c0596f680ccfb227a9272c037cbb04c0a",
+    "04": "b05bb01e46b75fbe416e28e5bbbb4c3c5c14627ce6ab03fb57a72f946d300f9d",
+    "05": "b78a310f67e1cfe6a0d0b1f1531b6afe2cafd665f2574a63417c16b6a8fb646a",
+    "06": "a40fd6fa47aaee1ee9e373560a6d0ce41b53ad6b5e72b358e4b49068c9dd0360",
+    "08": "147bfd10459d32da7ae61b044b5ab8e8f5e6d66fa183ab95cbb7ba284077215b",
+    "10": "91980f4326deb5028bf684c91d9e0b2f04a3a8770b488863fdbf76b4eea0c3eb",
+    "11": "354fad4e940f495ad6d3d0216b039c6fd76e7826db40a3cb255d9225805efe2b",
+    "12": "42e10356322d0bbaa47352a163860a9fbdf56f95100ebb797f961a9f80f7991e",
+    "13": "31ab79b290bbbc1c81246e962ba7aa560139b31e3dc5c98df711406a6302caf4",
+    "14": "4cbfc5745986a9e950598c5eb6c80c133c7bbd2a316cd926e561120cda622e0d",
+    "15": "fae9b863e4977db979243aa4dd64e406a5ceed5375d0dd0916cecb247ec59559",
+    "16": "1fb8ab36fa052bf5d3b5dd9243ad63f18278ad945b95e546152e911fd0b18133",
+    "17": "4c2f940fe13f780c65bbb31ef0919a966d017120e2ddd66451a356fe49c6ad8c",
+    "18": "2d301dfa7301736fd5170bec55ba9d95da7201e3a015a07041c3817a6ffefcc1",
+    "19": "3afbee02d68afef7386e61269db1e2de70464b0de55c39a6658f8272b34ec9aa",
+    "20": "509a37ba3767f4bb1bc167c932439ab7a587a1925c70e4e199b3bd67b182e28c",
+    "21": "2e95431ec05ee2a22bebc8661057a2903d2918e427be61be2b0ce00bbdbbf03d",
+    "22": "97e44e9c1af69959b89e25d5d82e2849280cf2158a3bce345f7ac8292af4b27c",
+    "23": "e59fe2e1e768c1660175983c293cc47f182bffc41a2602fdd967e5d591497632",
+    "24": "dc44afab5079548968e3d73400cae2a7521458ded341aa91c9bfb3a0db544a4c"
+  },
+  "third_party_human_direction_disagreements": 0,
+  "unmatched_pairs": 2
+}
