@@ -180,6 +180,17 @@ The [poetry vividness pilot](../hbq-poetry-vividness-pilot-20261214/README.md) i
 - French poetry: on the same 19/20 poems, six-leaf canonical has 2/19 exact and near floors and 0/19 near ceilings; its confidence projection has 1/19 near floor and 0/19 near ceiling, and direct imagination has 0/19 near either endpoint. Their ties on the 162 strict reader-mean pairs are 30, 0 and 49 respectively. The first case is held; the reader-question mapping and multilingual construct remain qualified. [Source](../hbq-french-poetry-imagination-20261215/README.md).
 - Other cells do not yet have consistently scoped comparable floor/ceiling and tie summaries in this table. The source reports, not a zero placeholder, remain authoritative. Baselines and later HBQ arms, overlapping cohorts, historical endpoints, source-provided methods and fixed controls must not be collapsed into one model.
 
+## Revision utility versus generic instruction
+
+The [held-back four-story revision study](../cwr-guided-revision-gain-v6-heldout-result-v1/README.md) compares one CWR-guided revision with a revision made from the same generic instruction **without feedback** for each source. The historical generator produced both arms; blinded Sol and Grok judges scored the source and both descendants using separate non-CWR holistic and compact instruments. The 60 replayed receipts comprise four CWR feedbacks, eight revisions and 48 endpoint judgments.
+
+| Blinded judge | Guided minus generic, holistic (1–7) | Guided minus generic, compact (1–5) |
+| --- | ---: | ---: |
+| Sol | +1.00 | +0.75 |
+| Grok | +0.75 | 0.00 |
+
+These are mean score-point differences across four matched sources, not human judgments; the two endpoints and scales are not pooled. The generic arm did **not** receive an independently written generic-feedback packet, so this is not the stronger matched-feedback comparison. The sample is very small, per-source directions and uncertainty are not available in the public aggregate, and the historical Grok writer also served as one judge. Sol contact cardinality remains unproven. These results do not establish general revision utility, an advantage over strong generic feedback, human preference or release readiness. The separate [P5 development study](../cwr-ai-revision-utility-p5-v1/README.md) produced both CWR and generic-feedback revisions but has no completed blinded endpoint evaluation; its edit-distance observations measure wording change, not quality.
+
 ## Repeatability and available unmatched controls
 
 The [same three selected short stories](../hbq-p2-repeatability-pooled-20261115/README.md) also have a matched-source TTCW14 adaptation repeat: across three cycles, CWR repeated **1,480 of 1,554 observed criterion states** (95.24%; 48 of 1,602 planned comparisons missing), while TTCW14 repeated **124 of 126 test states** (98.41%; nine complete banks). Six CWR agreements were `CANNOT_ASSESS` in both cycles. For TTCW14, seven of nine within-story score comparisons were unchanged and none of nine repeated story-pair rankings reversed or tied. The question sets, prompts and scales differ, and the comparisons reuse stories and outputs; these percentages do not establish a fair reliability ranking or human validity. [CWR source](../hbq-p2-repeatability-pooled-20261115/README.md); [TTCW adaptation source](../hbq-p2-repeatability-pooled-20261115/README-ttcw.md).
