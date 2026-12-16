@@ -1,0 +1,137 @@
+{
+  "input_sha256": {
+    "inputs.private.json": "1183825b062958109575e0ee8a13115f41bd7bea6f719fdac9565add747f6769",
+    "predictions-v1.private.json": "4ebd9c4b3eed0b2a8e71425caf0e00614314c68d1ea70a39edf62048e8ae47e6",
+    "references-v1.private.json": "81b55120a400ad64035c8c8507bf92780b6366a4c36d693243aa2d9343239652",
+    "source-text-only.private.jsonl": "b0f627fcdff4772ef69e64eb3964f2eca4ea92dc2411854db11f2d883d6e5f02",
+    "source-textdescriptives-only.private.jsonl": "856ea88f802ab12eb00fdebf50418612ec181fa89e5cf20d9ed30d967c065234"
+  },
+  "limitations": "Post-hoc same publicly exposed CoheSentia cases, not independent confirmation; published features use cleaned texts and sometimes truncate them. Original source uses en_core_web_sm; feature values not independently recomputed. CWR and direct saw full texts and possibly title. Bootstrap is conditional on these stories, not a population guarantee.",
+  "matched_unique": 49,
+  "policy": "cohesentia_existing_textdescriptives_v1",
+  "results": {
+    "holistic": {
+      "counts": {
+        "canonical": {
+          "correct": 649,
+          "tie": 93,
+          "wrong": 73
+        },
+        "direct": {
+          "correct": 740,
+          "tie": 10,
+          "wrong": 65
+        },
+        "first": {
+          "correct": 386,
+          "wrong": 429
+        },
+        "projection": {
+          "correct": 735,
+          "wrong": 80
+        },
+        "second": {
+          "correct": 436,
+          "wrong": 379
+        },
+        "words": {
+          "correct": 469,
+          "tie": 5,
+          "wrong": 341
+        }
+      },
+      "differences": {
+        "first_minus_direct": {
+          "conditional_story_bootstrap_95_percent": [
+            -0.5967741935483871,
+            -0.29831387808041504
+          ],
+          "estimate": -0.44049079754601234,
+          "usable_draws": 3000
+        },
+        "second_minus_direct": {
+          "conditional_story_bootstrap_95_percent": [
+            -0.5070153061224489,
+            -0.2596491228070175
+          ],
+          "estimate": -0.37914110429447856,
+          "usable_draws": 3000
+        }
+      },
+      "n": 49,
+      "pair_credit": {
+        "canonical": 0.8533742331288343,
+        "direct": 0.9141104294478528,
+        "first": 0.4736196319018405,
+        "projection": 0.901840490797546,
+        "second": 0.5349693251533743,
+        "words": 0.5785276073619632
+      },
+      "reference_ties": 361,
+      "strict_pairs": 815
+    },
+    "incremental": {
+      "counts": {
+        "canonical": {
+          "correct": 625,
+          "tie": 53,
+          "wrong": 76
+        },
+        "direct": {
+          "correct": 687,
+          "tie": 5,
+          "wrong": 62
+        },
+        "first": {
+          "correct": 290,
+          "wrong": 464
+        },
+        "projection": {
+          "correct": 673,
+          "wrong": 81
+        },
+        "second": {
+          "correct": 358,
+          "wrong": 396
+        },
+        "words": {
+          "correct": 431,
+          "tie": 5,
+          "wrong": 318
+        }
+      },
+      "differences": {
+        "first_minus_direct": {
+          "conditional_story_bootstrap_95_percent": [
+            -0.6717095310136157,
+            -0.3956043956043956
+          ],
+          "estimate": -0.529840848806366,
+          "usable_draws": 3000
+        },
+        "second_minus_direct": {
+          "conditional_story_bootstrap_95_percent": [
+            -0.5944055944055944,
+            -0.2885714285714286
+          ],
+          "estimate": -0.4396551724137931,
+          "usable_draws": 3000
+        }
+      },
+      "n": 49,
+      "pair_credit": {
+        "canonical": 0.8640583554376657,
+        "direct": 0.9144562334217506,
+        "first": 0.38461538461538464,
+        "projection": 0.8925729442970822,
+        "second": 0.47480106100795755,
+        "words": 0.5749336870026526
+      },
+      "reference_ties": 422,
+      "strict_pairs": 754
+    }
+  },
+  "source_features_blob": "0d2ce0a74f26eaa57599e3d872655b0662141a01",
+  "source_text_blob": "b8f493ec93c8c8d3f4a7fd6893c78f5e7b711896",
+  "truncated_before_features": 3
+}
