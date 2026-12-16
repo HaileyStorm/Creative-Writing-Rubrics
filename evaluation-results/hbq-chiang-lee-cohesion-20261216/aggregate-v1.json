@@ -1,0 +1,78 @@
+{
+  "bootstrap_95_percent": {
+    "direct": [
+      0.0,
+      0.0
+    ],
+    "length": [
+      0.3,
+      0.75
+    ]
+  },
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261216,
+  "candidate_minus_direct": 0.0,
+  "candidate_minus_length": 0.55,
+  "human_ties": 4,
+  "invalid_reference_cases": 0,
+  "limitations": "24 related prompt pairs; shared teachers; source/pretraining exposure and construct differences remain.",
+  "methods": {
+    "canonical": {
+      "agree": 19,
+      "credit": 0.95,
+      "oppose": 1,
+      "tie": 0
+    },
+    "direct": {
+      "agree": 19,
+      "credit": 0.95,
+      "oppose": 1,
+      "tie": 0
+    },
+    "direct_then_projection": {
+      "agree": 19,
+      "credit": 0.95,
+      "oppose": 1,
+      "tie": 0
+    },
+    "length": {
+      "agree": 8,
+      "credit": 0.4,
+      "oppose": 12,
+      "tie": 0
+    }
+  },
+  "missing_pairs": 0,
+  "planned_pairs": 24,
+  "policy": "chiang_cohesion_analysis_v1",
+  "prediction_sha256": "01d9e84738c5a9626be2092ced2b5b61385f6efee8916068d8b0c75bcc86753a",
+  "preliminary_screen_passed": false,
+  "reference_sha256": "40f0337ba1f084a003c06cbae41cb1998d4354da48cfc4309b1214c69e4eaed0",
+  "scales": {
+    "canonical": {
+      "ceiling": 21,
+      "distinct": 13,
+      "floor": 13,
+      "n": 48,
+      "near_ceiling": 21,
+      "near_floor": 13
+    },
+    "direct": {
+      "ceiling": 20,
+      "distinct": 4,
+      "floor": 0,
+      "n": 48,
+      "near_ceiling": 20,
+      "near_floor": 0
+    },
+    "projection": {
+      "ceiling": 0,
+      "distinct": 46,
+      "floor": 0,
+      "n": 48,
+      "near_ceiling": 21,
+      "near_floor": 13
+    }
+  },
+  "strict_common_pairs": 20
+}
