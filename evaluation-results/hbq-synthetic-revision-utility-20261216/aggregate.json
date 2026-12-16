@@ -1,0 +1,57 @@
+{
+  "case_outcomes": {
+    "both_generic": 1,
+    "exact_identical_tie": 2,
+    "order_disagreement": 1
+  },
+  "completed_cases": 4,
+  "display_position_choices": {
+    "A": 3,
+    "B": 1
+  },
+  "editor_freeze_sha256": "9693e6267c7699bcbd68dc63ad6f567c731486c788baa9f610ce0e8fdd7382fd",
+  "exact_identical_ties": 2,
+  "feedback_word_counts": {
+    "cwr": {
+      "maximum": 87,
+      "median": 83.5,
+      "minimum": 74
+    },
+    "generic": {
+      "maximum": 96,
+      "median": 83.0,
+      "minimum": 68
+    }
+  },
+  "individual_order_judgments": {
+    "cwr": 1,
+    "generic": 3
+  },
+  "judgment_freeze_sha256": "e52a29d21396737d270cb66489d100734c25f30ef193c9957f6a21aca1abc57c",
+  "limitations": [
+    "Four deliberately selected synthetic passages, after prior outcomes; no human labels.",
+    "Same model generated critiques and revisions and judged the results in separate calls.",
+    "Model judgment is not independent human preference or proof of literary improvement.",
+    "Identical revisions are deterministic ties; the outcome-informed amendment preceded model judging.",
+    "Two orders share source and revisions and are not independent observations.",
+    "Edit distance measures change magnitude, not quality or semantic fidelity."
+  ],
+  "mean_word_count": {
+    "cwr": 52.75,
+    "generic": 51.75
+  },
+  "median_whitespace_token_edit_distance_ratio": {
+    "cwr": 0.0,
+    "generic": 0.01818181818181818
+  },
+  "model_judged_distinct_cases": 2,
+  "model_judgments": 4,
+  "planned_cases": 4,
+  "policy": "synthetic_revision_utility_pilot_v2",
+  "predeclared_screen": "at least three both-order CWR wins and zero both-order generic wins",
+  "screen": "fail",
+  "unchanged_revisions_by_arm": {
+    "cwr": 3,
+    "generic": 2
+  }
+}
