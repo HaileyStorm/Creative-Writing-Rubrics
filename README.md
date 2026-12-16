@@ -168,7 +168,7 @@ The live release-facing work is narrower than the historical experiment log:
 Install the development snapshot that matches the CLI options documented below:
 
 ```bash
-pip install "git+https://github.com/HaileyStorm/Creative-Writing-Rubrics.git@4135197ce68ca90075326181abf36f65aff0bbc6"
+pip install "git+https://github.com/HaileyStorm/Creative-Writing-Rubrics.git@680d32e854cbfe8f30d812d5e4a49f14ba8863c0"
 ```
 
 This is a source snapshot after the CWR 1.3.0 release, not a new release; its
