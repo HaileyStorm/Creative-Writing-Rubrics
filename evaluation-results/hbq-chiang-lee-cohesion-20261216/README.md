@@ -13,6 +13,10 @@ The 24 planned prompt groups each contained two scored fragments. All 48 fragmen
 
 On the same 48 fragments, canonical CWR had 13 exact floors and 21 exact ceilings on its 0–100 scale; direct had no floors and 20 ceilings on 1–5. The CWR confidence projection had no exact endpoints, but 13 values in the bottom 10% and 21 in the top 10%. The canonical endpoint counts are also its near-endpoint counts; the direct ceiling counts are also its near-ceiling counts. Direct had four distinct scores, canonical 13, projection 46. These are a selected cohesion module and different scales, not calibrated full-system scores.
 
+## Shared-error diagnostic
+
+On the same 20 strict teacher-mean pairs, direct and canonical CWR chose the same ordering every time: both agreed on 19 and both opposed the teacher mean on the same one. Direct and word count disagreed on 11/20. This post-hoc overlap rules out an error-complementarity gain from combining direct and canonical on these pairs, but does not establish why they agreed or whether they would agree on a different cohort. Four teacher-mean ties remain outside this diagnostic. Reproduce aggregate counts with `python error_overlap.py <private-study-directory>` using the retained, hash-checked predictions and references.
+
 ## Design and limits
 
 The public mixed-order replication data accompanying [Chiang and Lee (2023)](https://aclanthology.org/2023.acl-long.870/) include ratings by three ESL-certified teachers. We selected 24 exactly-two-story prompt groups by a fixed salted prompt hash, before interpreting selected rating values. Five known displayed example groups and exact matches to the pinned HANNA inputs were excluded. The selected texts were assessed without the prompt, matching the study's stated cohesion-stage context; this does not establish identical full experimental conditions. The seven-leaf and direct judgments used the current-account Sol/high, tools-disabled, single-attempt collection path. Retained local receipts were replayed before the selected cohesion ratings were projected; that replay is not independent authentication of the backend.
