@@ -1,5 +1,7 @@
 # Prospective AI revision utility: development outputs and blind evaluation freeze
 
+**Later evidence:** The freeze narrative below is a historical snapshot. The subsequent [later-cycle analysis](../hbq-revision-utility-later-cycles-v1/README.md) reports a completed blinded, tools-qualified subset with strong generic feedback: one story and one poem in a clean stratum and one excerpt with a disclosed generic-execution exception. The original twelve-root program remains incomplete.
+
 Three fresh native OpenAI Sol/high conversations generated 18 distinct first drafts: six short stories, six bounded novel excerpts and six free-verse poems. All passed the frozen mechanical schema, identity, word/line/context bounds and exact preservation-anchor checks. This does not establish creative quality or revision utility. Full native journals and verbatim finals are retained locally.
 
 The protocol assigns 12 roots to development and six to held-back confirmation before generation. Development texts are in `originals-development.json`; held-back prose stays local. Their generators and custody controller can see their sources, so source invisibility is not claimed. Preservation anchors are generator proposals, not literary or human labels.
