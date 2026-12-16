@@ -1,0 +1,45 @@
+{
+  "direct_minus_length": 0.03177257525083612,
+  "groups": {
+    "both_tie": {
+      "direct_tie": 2,
+      "length_tie": 2,
+      "pairs": 2
+    },
+    "direct_tie": {
+      "direct_tie": 58,
+      "length_agree": 31,
+      "length_oppose": 27,
+      "pairs": 58
+    },
+    "length_tie": {
+      "direct_agree": 3,
+      "length_tie": 3,
+      "pairs": 3
+    },
+    "opposite": {
+      "direct_agree": 32,
+      "direct_oppose": 22,
+      "length_agree": 22,
+      "length_oppose": 32,
+      "pairs": 54
+    },
+    "same_direction": {
+      "direct_agree": 157,
+      "direct_oppose": 25,
+      "length_agree": 157,
+      "length_oppose": 25,
+      "pairs": 182
+    }
+  },
+  "limitations": "Post-hoc exposed development cohort; pairs share poems and readers, and bootstrap conditions on observed reader means. Different model and human contexts. Not a causal, independent-confirmation, or population claim.",
+  "poem_bootstrap_95": [
+    -0.10104529616724739,
+    0.15331010452961671
+  ],
+  "poems": 25,
+  "policy": "posthoc_direct_length_disagreement_v1",
+  "prediction_sha256": "2ac0e25e51f05994005514d7ded8e1caf28eccfa448f5a5d439813f9a1a47e47",
+  "reference_sha256": "820644d012289f40cf6179aa2771c97a81e42aa37e5aafbe57f51afa9a68e208",
+  "strict_reference_pairs": 299
+}
