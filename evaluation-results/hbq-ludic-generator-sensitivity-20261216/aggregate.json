@@ -1,0 +1,500 @@
+{
+  "conditional_bootstrap": {
+    "confidence_minus_canonical_intervals": {
+      "different_generator": {
+        "omitted_no_strict_pairs": 0,
+        "percentile_95_interval": [
+          0.0404004329004329,
+          0.1561712846347607
+        ],
+        "valid_draws": 5000
+      },
+      "same_generator": {
+        "omitted_no_strict_pairs": 0,
+        "percentile_95_interval": [
+          -0.19022999775885255,
+          -0.005205676020408201
+        ],
+        "valid_draws": 5000
+      }
+    },
+    "draws": 5000,
+    "resampling_unit": "story within each observed generator",
+    "seed": 20261216
+  },
+  "input_sha256": {
+    "aggregate-v1.json": "d4b0c6b776498f0d12c97f03afc10b7947753469eb404a5f2b7a19991947848d",
+    "ludicmetrics_dataset_v1.1.0.zip": "8a6eb34c0b27d892257e9fb3003c770d342c44deeefa6b1f16faac92fe8829e0",
+    "predictions-freeze-v1.json": "365862f2e43124bb6c22cda39cc7e0a271f29017e69ca07f6d74fe84291f5c3f",
+    "reference-projection-v1.json": "b1cb0785617f1b42692f616f4c60f4a6932751b7f75557e13b5a5b487595cf82"
+  },
+  "limits": [
+    "Retrospective analysis of previously exposed expert means and model predictions",
+    "Pairs share stories; experts may rate multiple stories and are not resampled",
+    "Bootstrap intervals condition on the selected generator groups and fixed expert means",
+    "One setting; small groups; no causal, independent confirmation or general quality claim"
+  ],
+  "matched_cases": 33,
+  "partitions": {
+    "cell_id": {
+      "different": {
+        "methods": {
+          "canonical": {
+            "correct": 154,
+            "credit": 0.5392376681614349,
+            "tie": 173,
+            "wrong": 119
+          },
+          "confidence": {
+            "correct": 273,
+            "credit": 0.6121076233183856,
+            "tie": 0,
+            "wrong": 173
+          },
+          "direct": {
+            "correct": 283,
+            "credit": 0.7488789237668162,
+            "tie": 102,
+            "wrong": 61
+          },
+          "lpi": {
+            "correct": 247,
+            "credit": 0.6132286995515696,
+            "tie": 53,
+            "wrong": 146
+          },
+          "word_count": {
+            "correct": 200,
+            "credit": 0.45403587443946186,
+            "tie": 5,
+            "wrong": 241
+          }
+        },
+        "pairs": 474,
+        "reference_ties": 28,
+        "strict_pairs": 446
+      },
+      "same": {
+        "methods": {
+          "canonical": {
+            "correct": 8,
+            "credit": 0.33653846153846156,
+            "tie": 19,
+            "wrong": 25
+          },
+          "confidence": {
+            "correct": 13,
+            "credit": 0.25,
+            "tie": 0,
+            "wrong": 39
+          },
+          "direct": {
+            "correct": 10,
+            "credit": 0.4807692307692308,
+            "tie": 30,
+            "wrong": 12
+          },
+          "lpi": {
+            "correct": 19,
+            "credit": 0.46153846153846156,
+            "tie": 10,
+            "wrong": 23
+          },
+          "word_count": {
+            "correct": 25,
+            "credit": 0.4807692307692308,
+            "tie": 0,
+            "wrong": 27
+          }
+        },
+        "pairs": 54,
+        "reference_ties": 2,
+        "strict_pairs": 52
+      }
+    },
+    "gating_arm": {
+      "different": {
+        "methods": {
+          "canonical": {
+            "correct": 85,
+            "credit": 0.5403225806451613,
+            "tie": 98,
+            "wrong": 65
+          },
+          "confidence": {
+            "correct": 147,
+            "credit": 0.592741935483871,
+            "tie": 0,
+            "wrong": 101
+          },
+          "direct": {
+            "correct": 155,
+            "credit": 0.7338709677419355,
+            "tie": 54,
+            "wrong": 39
+          },
+          "lpi": {
+            "correct": 132,
+            "credit": 0.5907258064516129,
+            "tie": 29,
+            "wrong": 87
+          },
+          "word_count": {
+            "correct": 107,
+            "credit": 0.43951612903225806,
+            "tie": 4,
+            "wrong": 137
+          }
+        },
+        "pairs": 266,
+        "reference_ties": 18,
+        "strict_pairs": 248
+      },
+      "same": {
+        "methods": {
+          "canonical": {
+            "correct": 77,
+            "credit": 0.496,
+            "tie": 94,
+            "wrong": 79
+          },
+          "confidence": {
+            "correct": 139,
+            "credit": 0.556,
+            "tie": 0,
+            "wrong": 111
+          },
+          "direct": {
+            "correct": 138,
+            "credit": 0.708,
+            "tie": 78,
+            "wrong": 34
+          },
+          "lpi": {
+            "correct": 134,
+            "credit": 0.604,
+            "tie": 34,
+            "wrong": 82
+          },
+          "word_count": {
+            "correct": 118,
+            "credit": 0.474,
+            "tie": 1,
+            "wrong": 131
+          }
+        },
+        "pairs": 262,
+        "reference_ties": 12,
+        "strict_pairs": 250
+      }
+    },
+    "generator": {
+      "different": {
+        "methods": {
+          "canonical": {
+            "correct": 146,
+            "credit": 0.5677749360613811,
+            "tie": 152,
+            "wrong": 93
+          },
+          "confidence": {
+            "correct": 260,
+            "credit": 0.6649616368286445,
+            "tie": 0,
+            "wrong": 131
+          },
+          "direct": {
+            "correct": 258,
+            "credit": 0.7659846547314578,
+            "tie": 83,
+            "wrong": 50
+          },
+          "lpi": {
+            "correct": 226,
+            "credit": 0.6355498721227621,
+            "tie": 45,
+            "wrong": 120
+          },
+          "word_count": {
+            "correct": 172,
+            "credit": 0.4462915601023018,
+            "tie": 5,
+            "wrong": 214
+          }
+        },
+        "pairs": 411,
+        "reference_ties": 20,
+        "strict_pairs": 391
+      },
+      "same": {
+        "methods": {
+          "canonical": {
+            "correct": 16,
+            "credit": 0.3364485981308411,
+            "tie": 40,
+            "wrong": 51
+          },
+          "confidence": {
+            "correct": 26,
+            "credit": 0.24299065420560748,
+            "tie": 0,
+            "wrong": 81
+          },
+          "direct": {
+            "correct": 35,
+            "credit": 0.5560747663551402,
+            "tie": 49,
+            "wrong": 23
+          },
+          "lpi": {
+            "correct": 40,
+            "credit": 0.45794392523364486,
+            "tie": 18,
+            "wrong": 49
+          },
+          "word_count": {
+            "correct": 53,
+            "credit": 0.4953271028037383,
+            "tie": 0,
+            "wrong": 54
+          }
+        },
+        "pairs": 117,
+        "reference_ties": 10,
+        "strict_pairs": 107
+      }
+    }
+  },
+  "planned_cases": 36,
+  "policy": "ludic_posthoc_design_group_analysis_v1",
+  "pooled": {
+    "methods": {
+      "canonical": {
+        "correct": 162,
+        "credit": 0.5180722891566265,
+        "tie": 192,
+        "wrong": 144
+      },
+      "confidence": {
+        "correct": 286,
+        "credit": 0.5742971887550201,
+        "tie": 0,
+        "wrong": 212
+      },
+      "direct": {
+        "correct": 293,
+        "credit": 0.7208835341365462,
+        "tie": 132,
+        "wrong": 73
+      },
+      "lpi": {
+        "correct": 266,
+        "credit": 0.5973895582329317,
+        "tie": 63,
+        "wrong": 169
+      },
+      "word_count": {
+        "correct": 225,
+        "credit": 0.4568273092369478,
+        "tie": 5,
+        "wrong": 268
+      }
+    },
+    "pairs": 528,
+    "reference_ties": 30,
+    "strict_pairs": 498
+  },
+  "pooled_reproduces_original": true,
+  "within_each_generator": {
+    "claude-opus-4-7": {
+      "methods": {
+        "canonical": {
+          "correct": 2,
+          "credit": 0.25,
+          "tie": 13,
+          "wrong": 19
+        },
+        "confidence": {
+          "correct": 7,
+          "credit": 0.20588235294117646,
+          "tie": 0,
+          "wrong": 27
+        },
+        "direct": {
+          "correct": 11,
+          "credit": 0.5441176470588235,
+          "tie": 15,
+          "wrong": 8
+        },
+        "lpi": {
+          "correct": 11,
+          "credit": 0.47058823529411764,
+          "tie": 10,
+          "wrong": 13
+        },
+        "word_count": {
+          "correct": 11,
+          "credit": 0.3235294117647059,
+          "tie": 0,
+          "wrong": 23
+        }
+      },
+      "pairs": 36,
+      "reference_ties": 2,
+      "stories": 9,
+      "strict_pairs": 34
+    },
+    "llama3.1:8b": {
+      "methods": {
+        "canonical": {
+          "correct": 7,
+          "credit": 0.27884615384615385,
+          "tie": 15,
+          "wrong": 30
+        },
+        "confidence": {
+          "correct": 9,
+          "credit": 0.17307692307692307,
+          "tie": 0,
+          "wrong": 43
+        },
+        "direct": {
+          "correct": 16,
+          "credit": 0.5576923076923077,
+          "tie": 26,
+          "wrong": 10
+        },
+        "lpi": {
+          "correct": 18,
+          "credit": 0.38461538461538464,
+          "tie": 4,
+          "wrong": 30
+        },
+        "word_count": {
+          "correct": 32,
+          "credit": 0.6153846153846154,
+          "tie": 0,
+          "wrong": 20
+        }
+      },
+      "pairs": 55,
+      "reference_ties": 3,
+      "stories": 11,
+      "strict_pairs": 52
+    },
+    "qwen3:14b": {
+      "methods": {
+        "canonical": {
+          "correct": 0,
+          "credit": 0.5,
+          "tie": 1,
+          "wrong": 0
+        },
+        "confidence": {
+          "correct": 0,
+          "credit": 0.0,
+          "tie": 0,
+          "wrong": 1
+        },
+        "direct": {
+          "correct": 1,
+          "credit": 1.0,
+          "tie": 0,
+          "wrong": 0
+        },
+        "lpi": {
+          "correct": 0,
+          "credit": 0.0,
+          "tie": 0,
+          "wrong": 1
+        },
+        "word_count": {
+          "correct": 0,
+          "credit": 0.0,
+          "tie": 0,
+          "wrong": 1
+        }
+      },
+      "pairs": 1,
+      "reference_ties": 0,
+      "stories": 2,
+      "strict_pairs": 1
+    },
+    "qwen3:4b": {
+      "methods": {
+        "canonical": {
+          "correct": 3,
+          "credit": 0.5555555555555556,
+          "tie": 4,
+          "wrong": 2
+        },
+        "confidence": {
+          "correct": 4,
+          "credit": 0.4444444444444444,
+          "tie": 0,
+          "wrong": 5
+        },
+        "direct": {
+          "correct": 2,
+          "credit": 0.5,
+          "tie": 5,
+          "wrong": 2
+        },
+        "lpi": {
+          "correct": 4,
+          "credit": 0.6111111111111112,
+          "tie": 3,
+          "wrong": 2
+        },
+        "word_count": {
+          "correct": 4,
+          "credit": 0.4444444444444444,
+          "tie": 0,
+          "wrong": 5
+        }
+      },
+      "pairs": 10,
+      "reference_ties": 1,
+      "stories": 5,
+      "strict_pairs": 9
+    },
+    "qwen3:8b": {
+      "methods": {
+        "canonical": {
+          "correct": 4,
+          "credit": 0.6818181818181818,
+          "tie": 7,
+          "wrong": 0
+        },
+        "confidence": {
+          "correct": 6,
+          "credit": 0.5454545454545454,
+          "tie": 0,
+          "wrong": 5
+        },
+        "direct": {
+          "correct": 5,
+          "credit": 0.5909090909090909,
+          "tie": 3,
+          "wrong": 3
+        },
+        "lpi": {
+          "correct": 7,
+          "credit": 0.6818181818181818,
+          "tie": 1,
+          "wrong": 3
+        },
+        "word_count": {
+          "correct": 6,
+          "credit": 0.5454545454545454,
+          "tie": 0,
+          "wrong": 5
+        }
+      },
+      "pairs": 15,
+      "reference_ties": 4,
+      "stories": 6,
+      "strict_pairs": 11
+    }
+  }
+}

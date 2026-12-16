@@ -1,0 +1,157 @@
+{
+  "all_pairs": {
+    "cwr": {
+      "assessed_pairs": 6,
+      "planned_pairs": 6,
+      "reversal": 0,
+      "tie": 1,
+      "unavailable": 0,
+      "win": 5
+    },
+    "direct": {
+      "assessed_pairs": 6,
+      "planned_pairs": 6,
+      "reversal": 0,
+      "tie": 1,
+      "unavailable": 0,
+      "win": 5
+    },
+    "sensory": {
+      "assessed_pairs": 6,
+      "planned_pairs": 6,
+      "reversal": 0,
+      "tie": 0,
+      "unavailable": 0,
+      "win": 6
+    },
+    "words": {
+      "assessed_pairs": 6,
+      "planned_pairs": 6,
+      "reversal": 4,
+      "tie": 1,
+      "unavailable": 0,
+      "win": 1
+    }
+  },
+  "analyzer_sha256": "9eea130dc6565f231cc8b5f73e5682bde37b8904704ef0e05a42310f3bf4fb2c",
+  "blind_agent_agreements": 6,
+  "blind_agent_ambiguous_pairs": 0,
+  "cwr_assessment_state_counts": {
+    "form.poetry.general_poetry.compression": {
+      "NO": 4,
+      "YES": 8
+    },
+    "form.poetry.general_poetry.diction": {
+      "NO": 2,
+      "YES": 10
+    },
+    "form.poetry.general_poetry.figurative": {
+      "NOT_APPLICABLE": 4,
+      "YES": 8
+    },
+    "form.poetry.general_poetry.image_concrete": {
+      "YES": 12
+    },
+    "form.poetry.general_poetry.image_relation": {
+      "YES": 12
+    },
+    "form.poetry.general_poetry.no_cliche": {
+      "NO": 4,
+      "YES": 8
+    }
+  },
+  "joint_outcome_counts": [
+    {
+      "cwr": "tie",
+      "direct": "win",
+      "pairs": 1,
+      "sensory": "win",
+      "word_count_relation": "more_specific_shorter",
+      "words": "reversal"
+    },
+    {
+      "cwr": "win",
+      "direct": "tie",
+      "pairs": 1,
+      "sensory": "win",
+      "word_count_relation": "more_specific_shorter",
+      "words": "reversal"
+    },
+    {
+      "cwr": "win",
+      "direct": "win",
+      "pairs": 2,
+      "sensory": "win",
+      "word_count_relation": "more_specific_shorter",
+      "words": "reversal"
+    },
+    {
+      "cwr": "win",
+      "direct": "win",
+      "pairs": 1,
+      "sensory": "win",
+      "word_count_relation": "equal",
+      "words": "tie"
+    },
+    {
+      "cwr": "win",
+      "direct": "win",
+      "pairs": 1,
+      "sensory": "win",
+      "word_count_relation": "more_specific_longer",
+      "words": "win"
+    }
+  ],
+  "limitations": [
+    "Six synthetic author-directed comparisons, one requested model and no human reference.",
+    "Form, meaning, wording and length can change with sensory details; scope is not aesthetic quality.",
+    "Agent direction review is not human evidence. The screen cannot establish generalization or promotion."
+  ],
+  "plan_sha256": "67774c77dda24982e0ee9afcc75ba544338ecae3bd035d776731f79f27cb581f",
+  "policy": "synthetic_poetry_sensory_anchor_aggregate_v1",
+  "predictions_sha256": "3781ced891424bdd1784ea40866a4ccd101976560c471e1989fdf7f45b166a2a",
+  "screen": {
+    "complete_model_pair_comparison": true,
+    "criteria": {
+      "at_least_four_intended_orderings": true,
+      "at_least_one_more_win_than_each_model_comparator": true,
+      "at_least_two_intended_orderings_when_more_specific_is_shorter": true,
+      "at_most_one_reversal": true
+    },
+    "status": "pass"
+  },
+  "shorter_more_specific_pairs": {
+    "cwr": {
+      "assessed_pairs": 4,
+      "planned_pairs": 4,
+      "reversal": 0,
+      "tie": 1,
+      "unavailable": 0,
+      "win": 3
+    },
+    "direct": {
+      "assessed_pairs": 4,
+      "planned_pairs": 4,
+      "reversal": 0,
+      "tie": 1,
+      "unavailable": 0,
+      "win": 3
+    },
+    "sensory": {
+      "assessed_pairs": 4,
+      "planned_pairs": 4,
+      "reversal": 0,
+      "tie": 0,
+      "unavailable": 0,
+      "win": 4
+    },
+    "words": {
+      "assessed_pairs": 4,
+      "planned_pairs": 4,
+      "reversal": 4,
+      "tie": 0,
+      "unavailable": 0,
+      "win": 0
+    }
+  }
+}
