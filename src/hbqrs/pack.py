@@ -13,6 +13,30 @@ from .core import HBQError, walk_tree
 from .paths import book_root
 
 
+class _DuplicateYamlKey(ValueError):
+    pass
+
+
+class _UniqueExplicitKeyLoader(yaml.SafeLoader):
+    """Reject explicit duplicates while retaining YAML merge precedence."""
+
+    def construct_mapping(self, node: yaml.nodes.MappingNode, deep: bool = False) -> dict[Any, Any]:
+        if isinstance(node, yaml.nodes.MappingNode):
+            seen: set[Any] = set()
+            for key_node, _ in node.value:
+                if key_node.tag == "tag:yaml.org,2002:merge":
+                    continue
+                key = self.construct_object(key_node, deep=deep)
+                try:
+                    if key in seen:
+                        raise _DuplicateYamlKey()
+                    seen.add(key)
+                except TypeError:
+                    # Let SafeLoader report unsupported unhashable keys as usual.
+                    pass
+        return super().construct_mapping(node, deep=deep)
+
+
 class _NoAliasDumper(yaml.SafeDumper):
     def ignore_aliases(self, data: Any) -> bool:
         return True
@@ -47,7 +71,10 @@ def _load_yaml_records(directory: Path, *, skip_prefixes: tuple[str, ...] = ()) 
     for path in sorted(directory.glob("*.yaml")):
         if path.name.startswith(skip_prefixes):
             continue
-        loaded = yaml.safe_load(path.read_text(encoding="utf-8"))
+        try:
+            loaded = yaml.load(path.read_text(encoding="utf-8"), Loader=_UniqueExplicitKeyLoader)
+        except _DuplicateYamlKey:
+            raise HBQError(f"Duplicate explicit YAML mapping key in {path}") from None
         if isinstance(loaded, list):
             for index, item in enumerate(loaded, 1):
                 if not isinstance(item, dict):

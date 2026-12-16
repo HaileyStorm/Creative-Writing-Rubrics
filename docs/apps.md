@@ -16,7 +16,7 @@ The shared prefix (`JUDGE_PREFIX.md` + compiled packet) is large and stable. Cac
 
 ## Custom modules
 
-Add a YAML file under `registry/modules/`, then `cwr pack` to rebuild aggregates. A file may contain a mapping or a list of mappings; a non-mapping list item stops packing before aggregates are written. Validate with `cwr validate`. A criterion has one scoring owner: do not add a second leaf for the same proposition.
+Add a YAML file under `registry/modules/`, then `cwr pack` to rebuild aggregates. A file may contain a mapping or a list of mappings; a non-mapping list item or a duplicate explicit YAML key stops packing before aggregates are written. YAML merge overrides remain supported. Validate with `cwr validate`. A criterion has one scoring owner: do not add a second leaf for the same proposition.
 
 User overlays may change activation, interpretation, evidence scope, or weight. They must not create a second score for the same `criterion_key`.
 
