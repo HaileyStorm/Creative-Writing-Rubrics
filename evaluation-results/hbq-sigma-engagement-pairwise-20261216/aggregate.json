@@ -1,0 +1,128 @@
+{
+  "exploratory_screen": {
+    "also_at_least": [
+      "cwr",
+      "words"
+    ],
+    "minimum_gain_over_direct": "1/20",
+    "minimum_groups": 4,
+    "minimum_pairs": 20,
+    "status": "does_not_pass_exploratory_screen"
+  },
+  "human_ties": {
+    "mean": 1,
+    "same_label": 24
+  },
+  "limits": "Exposed development sample; five prompt groups and repeated passages/readers. Same reviewer label is not authenticated cross-passage identity. Human and model contexts and constructs differ. Not independent confirmation, backend authentication or candidate promotion.",
+  "mean_reference": {
+    "matched_slots": 25,
+    "methods": {
+      "cwr": {
+        "counts": {
+          "agreement": 5,
+          "either_tie": 13,
+          "opposition": 7,
+          "prediction_ties": 13
+        },
+        "equal_prompt_credit": 0.46,
+        "equal_prompt_credit_exact": "23/50",
+        "groups_with_comparisons": 5
+      },
+      "direct": {
+        "counts": {
+          "agreement": 4,
+          "either_tie": 18,
+          "opposition": 3,
+          "prediction_ties": 17
+        },
+        "equal_prompt_credit": 0.52,
+        "equal_prompt_credit_exact": "13/25",
+        "groups_with_comparisons": 5
+      },
+      "pairwise": {
+        "counts": {
+          "agreement": 10,
+          "either_tie": 4,
+          "opposition": 11,
+          "prediction_ties": 3
+        },
+        "equal_prompt_credit": 0.48,
+        "equal_prompt_credit_exact": "12/25",
+        "groups_with_comparisons": 5
+      },
+      "words": {
+        "counts": {
+          "agreement": 12,
+          "either_tie": 1,
+          "opposition": 12,
+          "prediction_ties": 0
+        },
+        "equal_prompt_credit": 0.5,
+        "equal_prompt_credit_exact": "1/2",
+        "groups_with_comparisons": 5
+      }
+    }
+  },
+  "order_categories": {
+    "strict_agreement": 22,
+    "strict_reversal": 3
+  },
+  "planned_pairs": 25,
+  "policy": "sigma_engagement_pairwise_analysis_v1",
+  "predictions_sha256": "9157f68bcbd3b0852e754b97c6878c26854a0a15aca6240e7230d32036805097",
+  "prior_input_sha256": {
+    "freeze": "0068e0159fad863c0ff0defb1c27b861f86f2a6a5b9edb681dbd9e08f53ac8d1",
+    "original_plan": "b17f83dd07686986f053a5b1e52c7b0d70fb60d442a881e7a2541938ed214f8d",
+    "pairs": "0d721e361c06a49b570f22b851d8fb2079937b20d96298915b7872a6fda881ee",
+    "source": "f9df75051663ed73c03ec8b6fdb99a6954da0d97cd7214df2494f45b4715e358"
+  },
+  "same_label_sensitivity": {
+    "matched_slots": 125,
+    "methods": {
+      "cwr": {
+        "counts": {
+          "agreement": 24,
+          "either_tie": 71,
+          "opposition": 30,
+          "prediction_ties": 65
+        },
+        "equal_prompt_credit": 0.476,
+        "equal_prompt_credit_exact": "119/250",
+        "groups_with_comparisons": 5
+      },
+      "direct": {
+        "counts": {
+          "agreement": 17,
+          "either_tie": 92,
+          "opposition": 16,
+          "prediction_ties": 85
+        },
+        "equal_prompt_credit": 0.504,
+        "equal_prompt_credit_exact": "63/125",
+        "groups_with_comparisons": 5
+      },
+      "pairwise": {
+        "counts": {
+          "agreement": 45,
+          "either_tie": 35,
+          "opposition": 45,
+          "prediction_ties": 15
+        },
+        "equal_prompt_credit": 0.5,
+        "equal_prompt_credit_exact": "1/2",
+        "groups_with_comparisons": 5
+      },
+      "words": {
+        "counts": {
+          "agreement": 52,
+          "either_tie": 24,
+          "opposition": 49,
+          "prediction_ties": 0
+        },
+        "equal_prompt_credit": 0.512,
+        "equal_prompt_credit_exact": "64/125",
+        "groups_with_comparisons": 5
+      }
+    }
+  }
+}
