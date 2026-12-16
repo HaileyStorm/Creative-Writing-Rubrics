@@ -1,0 +1,67 @@
+{
+  "completed_cases": 6,
+  "earlier_comparisons": {
+    "canonical": {
+      "tie": 3
+    },
+    "confidence_projection": {
+      "loop_higher": 1,
+      "progress_higher": 2
+    },
+    "direct": {
+      "tie": 3
+    }
+  },
+  "earlier_lexical_controls": {
+    "fewer_repeated_windows": {
+      "progress_higher": 3
+    },
+    "shorter": {
+      "loop_higher": 2,
+      "progress_higher": 1
+    }
+  },
+  "economy_aggregate_sha256": "7abb1fc0f2ab952f1151bc6603c6c126255df114c7d602cc313e2f3a56088ddb",
+  "economy_coverage": {
+    "at_maximum": 4,
+    "available": 6,
+    "planned": 6,
+    "upper_ten_percent": 4
+  },
+  "economy_plan_sha256": "475b8f514db5d3f9b07c14af9448f6ec09a458e49f3b99efd7c7c21240621927",
+  "economy_predictions_sha256": "cde2e86a6dc7d6694331445c1aeea702b1ef9cf95a4936db969057c059a7d954",
+  "economy_score_comparisons": {
+    "progress_higher": 2,
+    "tie": 1
+  },
+  "economy_transitions": [
+    {
+      "loop": "NO",
+      "pairs": 2,
+      "progress": "YES",
+      "question_id": "core.economy_and_relevance.earns_place"
+    },
+    {
+      "loop": "NO",
+      "pairs": 1,
+      "progress": "YES",
+      "question_id": "core.economy_and_relevance.functional_repetition"
+    },
+    {
+      "loop": "NO",
+      "pairs": 1,
+      "progress": "YES",
+      "question_id": "core.economy_and_relevance.length_fit"
+    },
+    {
+      "loop": "NO",
+      "pairs": 2,
+      "progress": "YES",
+      "question_id": "core.economy_and_relevance.no_restatement"
+    }
+  ],
+  "limitations": "Outcome-informed three-pair synthetic diagnostic; not human alignment, full-rubric score, or proof that deliberate repetition is bad.",
+  "planned_pairs": 3,
+  "policy": "refrain_economy_public_summary_v1",
+  "prior_summary_sha256": "caa8ce1296ee5374ac0234ca7ee50c73cc166faf6a6756a78cbc6c0c000a5b49"
+}
