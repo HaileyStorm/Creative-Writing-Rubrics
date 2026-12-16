@@ -1,0 +1,96 @@
+{
+  "completed_cases": 6,
+  "limits": "Three AI-authored pairs and independent agent review, not human labels, independent confirmation, or a full-rubric quality score.",
+  "pairs": [
+    {
+      "criterion_transitions": [],
+      "functional_repeat_fraction": 0.06451612903225806,
+      "functional_score": 100.0,
+      "functional_words": 65,
+      "outcome": "tie",
+      "pair": "A",
+      "state": "complete",
+      "static_repeat_fraction": 0.3968253968253968,
+      "static_score": 100.0,
+      "static_words": 66
+    },
+    {
+      "criterion_transitions": [
+        {
+          "functional": "YES",
+          "question_id": "core.economy_and_relevance.earns_place",
+          "static": "NO"
+        },
+        {
+          "functional": "YES",
+          "question_id": "core.economy_and_relevance.functional_repetition",
+          "static": "NO"
+        },
+        {
+          "functional": "YES",
+          "question_id": "core.economy_and_relevance.length_fit",
+          "static": "NO"
+        },
+        {
+          "functional": "YES",
+          "question_id": "core.economy_and_relevance.no_restatement",
+          "static": "NO"
+        }
+      ],
+      "functional_repeat_fraction": 0.0,
+      "functional_score": 100.0,
+      "functional_words": 58,
+      "outcome": "functional_higher",
+      "pair": "B",
+      "state": "complete",
+      "static_repeat_fraction": 0.31666666666666665,
+      "static_score": 21.0526,
+      "static_words": 63
+    },
+    {
+      "criterion_transitions": [],
+      "functional_repeat_fraction": 0.05263157894736842,
+      "functional_score": 100.0,
+      "functional_words": 60,
+      "outcome": "tie",
+      "pair": "C",
+      "state": "complete",
+      "static_repeat_fraction": 0.3898305084745763,
+      "static_score": 100.0,
+      "static_words": 62
+    }
+  ],
+  "planned_pairs": 3,
+  "policy": "refrain_function_analysis_v1",
+  "score_comparisons": {
+    "functional_higher": 1,
+    "tie": 2
+  },
+  "source_aggregate_sha256": "1cc07ee61405580166e8b0a40e15fb7f40a519fc924d020a87c4b45c08b2de3c",
+  "transition_counts": [
+    {
+      "functional": "YES",
+      "pairs": 1,
+      "question_id": "core.economy_and_relevance.earns_place",
+      "static": "NO"
+    },
+    {
+      "functional": "YES",
+      "pairs": 1,
+      "question_id": "core.economy_and_relevance.functional_repetition",
+      "static": "NO"
+    },
+    {
+      "functional": "YES",
+      "pairs": 1,
+      "question_id": "core.economy_and_relevance.length_fit",
+      "static": "NO"
+    },
+    {
+      "functional": "YES",
+      "pairs": 1,
+      "question_id": "core.economy_and_relevance.no_restatement",
+      "static": "NO"
+    }
+  ]
+}
