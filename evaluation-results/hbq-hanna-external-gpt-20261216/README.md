@@ -1,0 +1,25 @@
+# HANNA: saved GPT and Qwen comparisons
+
+Two further saved GPT result files match all 15 stories in the [previous Qwen comparison](../hbq-hanna-external-qwen-20261216/README.md), by exact prompt and story. On this same selected panel, the externally reported single-dimension-with-reason scores had the lowest mean absolute error against the original three-reader means. The two existing Sol judges were direct six-dimension evaluations, **not canonical CWR scores**. This is a small, post-hoc development comparison, not a prospective validation or general ranking.
+
+The 15/48 stories cover 14/24 prompt groups; only one group contributes both of its stories. All seven methods have all six values for every story. To prevent the two-story group from receiving double weight, errors are averaged within each prompt group, then equally across groups and the six dimensions. Lower error is better.
+
+| Method | Mean absolute error |
+| --- | ---: |
+| Prior direct baseline, 0–5 | 1.0694 |
+| Baseline plus one, clipped to 1–5 | 0.6766 |
+| Prior child20 direct judge, 0–5 | 0.7401 |
+| Reported fine-tuned Qwen, 1–5 | 0.6071 |
+| Reported GPT, one dimension with reason, 1–5 | 0.4742 |
+| Reported GPT, all dimensions together, 1–5 | 0.6488 |
+| Constant 3 | 0.9286 |
+
+The baseline-plus-one rule was chosen after earlier development results. The single-dimension GPT score minus child20 is −0.2659; a 2,000-draw prompt-group bootstrap gives a conditional 95% range of [−0.3909, −0.1508]. Against Qwen the difference is −0.1329 [−0.2976, +0.0139]. The batch-minus-child20 difference is −0.0913 [−0.2718, +0.0813]. These resamples describe uncertainty conditional on these 14 groups, observed references and selection; they do not establish a population improvement, and the dimensions share stories and readers.
+
+As a separate descriptive ranking, the six dimensions are averaged per story. Of 105 possible pairs, one human composite is tied, leaving 104 strict pairs; almost all cross prompts. Half-credit for predicted ties yields baseline 0.6442 (63 correct/8 tied/33 opposite), child20 0.6731 (67/6/31), Qwen 0.6442 (64/6/34), single-dimension GPT 0.6779 (60/21/23), batch GPT 0.7692 (77/6/21), and constant 3 0.5000 (104 ties). The only within-prompt strict pair is too little to rank methods. The scores mix distinct constructs and MAE and pair ordering answer different questions.
+
+The single and batch GPT files contain 90/90 valid values; respectively 16/90 and 23/90 are at their stated floor of 1, with zero at their stated ceiling of 5. On the prior 0–5 scale the baseline has 3/90 exact floors, 14/90 within the lowest tenth, and no ceilings; child20 has 0 floors, 4 near floors and no ceilings. Qwen has 12/90 floors and no ceilings on its stated 1–5 scale. Near-floor and near-ceiling use the outer 10% of each method's stated scale; the six dimensions are pooled only for this descriptive count. Individual dimension errors, all method partitions, additional intervals and coverage appear in [aggregate.json](aggregate.json).
+
+The [source README](https://github.com/cromonHarry/hanna-story-evaluator/blob/a0f64d8eddc971e8207d82f0658dce29f06a8913/README.md) describes GPT-4o-mini batch scoring and a fine-tuned single-dimension-with-reason result. However, its [saved single-reason script](https://github.com/cromonHarry/hanna-story-evaluator/blob/a0f64d8eddc971e8207d82f0658dce29f06a8913/scripts/eval_single_reason.py) has an empty model variable. The filename and README do not authenticate the historical model, fine-tuned status, calls or prompts; these are source-reported GPT results. The project says Qwen was fine-tuned. Its stated training inputs include all 15 matched prompts but none of the 15 exact matched story texts; that check does not authenticate training or rule out other overlap. GPT training membership was not independently checked. Other exposure and source/model presentation remain uncertain. Invalid Qwen zeros would be excluded; none occurred in this matched sample. Source human means in both GPT files match our saved means within 0.00005 on all 180 fields.
+
+No new model or human judgment was collected. Private stories, individual scores and rationales are not published. [Analysis code](analyze_matched.py) checks pinned saved source files, matches exact inputs, decodes external numeric results only for the previously opened selected stories, uses the original selectively projected human references, and writes aggregate statistics. During a separate format check, the first record in each of the three external files was decoded transiently, including its numeric fields; only field names and types were displayed, and those identities were not recorded. The same files had also been decoded in an earlier check. It requires the same separately retained private files as the earlier Qwen comparison and must not run with Python optimization, because that historical reader uses assertions. The source records are third-party reports, not authenticated native call receipts.

@@ -1,0 +1,324 @@
+{
+  "all_six_qwen_scores_usable": 15,
+  "common_complete_stories": 15,
+  "complete_two_story_groups": 1,
+  "composite_all_pairs": {
+    "human_ties": 1,
+    "methods": {
+      "baseline": {
+        "agree": 63,
+        "credit": 0.6442307692307693,
+        "oppose": 33,
+        "tie": 8
+      },
+      "baseline_plus_one": {
+        "agree": 63,
+        "credit": 0.6442307692307693,
+        "oppose": 33,
+        "tie": 8
+      },
+      "child20": {
+        "agree": 67,
+        "credit": 0.6730769230769231,
+        "oppose": 31,
+        "tie": 6
+      },
+      "fixed_3": {
+        "agree": 0,
+        "credit": 0.5,
+        "oppose": 0,
+        "tie": 104
+      },
+      "gpt_batch": {
+        "agree": 77,
+        "credit": 0.7692307692307693,
+        "oppose": 21,
+        "tie": 6
+      },
+      "gpt_single": {
+        "agree": 60,
+        "credit": 0.6778846153846154,
+        "oppose": 23,
+        "tie": 21
+      },
+      "qwen": {
+        "agree": 64,
+        "credit": 0.6442307692307693,
+        "oppose": 34,
+        "tie": 6
+      }
+    },
+    "planned_pairs": 105,
+    "strict_pairs": 104
+  },
+  "composite_within_prompt_pairs": {
+    "human_ties": 0,
+    "methods": {
+      "baseline": {
+        "agree": 1,
+        "credit": 1.0,
+        "oppose": 0,
+        "tie": 0
+      },
+      "baseline_plus_one": {
+        "agree": 1,
+        "credit": 1.0,
+        "oppose": 0,
+        "tie": 0
+      },
+      "child20": {
+        "agree": 0,
+        "credit": 0.0,
+        "oppose": 1,
+        "tie": 0
+      },
+      "fixed_3": {
+        "agree": 0,
+        "credit": 0.5,
+        "oppose": 0,
+        "tie": 1
+      },
+      "gpt_batch": {
+        "agree": 0,
+        "credit": 0.0,
+        "oppose": 1,
+        "tie": 0
+      },
+      "gpt_single": {
+        "agree": 0,
+        "credit": 0.0,
+        "oppose": 1,
+        "tie": 0
+      },
+      "qwen": {
+        "agree": 0,
+        "credit": 0.5,
+        "oppose": 0,
+        "tie": 1
+      }
+    },
+    "planned_pairs": 1,
+    "strict_pairs": 1
+  },
+  "endpoints": {
+    "baseline": {
+      "available": 90,
+      "ceiling": 0,
+      "floor": 3,
+      "near_ceiling": 0,
+      "near_floor": 14,
+      "scale_max": 5,
+      "scale_min": 0
+    },
+    "baseline_plus_one": {
+      "available": 90,
+      "ceiling": 0,
+      "floor": 3,
+      "near_ceiling": 0,
+      "near_floor": 3,
+      "scale_max": 5,
+      "scale_min": 1
+    },
+    "child20": {
+      "available": 90,
+      "ceiling": 0,
+      "floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 4,
+      "scale_max": 5,
+      "scale_min": 0
+    },
+    "fixed_3": {
+      "available": 90,
+      "ceiling": 0,
+      "floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "scale_max": 5,
+      "scale_min": 1
+    },
+    "gpt_batch": {
+      "available": 90,
+      "ceiling": 0,
+      "floor": 23,
+      "near_ceiling": 0,
+      "near_floor": 23,
+      "scale_max": 5,
+      "scale_min": 1
+    },
+    "gpt_single": {
+      "available": 90,
+      "ceiling": 0,
+      "floor": 16,
+      "near_ceiling": 0,
+      "near_floor": 16,
+      "scale_max": 5,
+      "scale_min": 1
+    },
+    "qwen": {
+      "available": 90,
+      "ceiling": 0,
+      "floor": 12,
+      "near_ceiling": 0,
+      "near_floor": 12,
+      "scale_max": 5,
+      "scale_min": 1
+    }
+  },
+  "equal_dimension_mean_mae": {
+    "baseline": 1.0694444444444444,
+    "baseline_plus_one": 0.6765873015873015,
+    "child20": 0.7400793650793651,
+    "fixed_3": 0.9285714285714285,
+    "gpt_batch": 0.6488095238095238,
+    "gpt_single": 0.47420634920634924,
+    "qwen": 0.6071428571428572
+  },
+  "equal_prompt_group_dimension_mae": {
+    "baseline": {
+      "Coherence": 1.75,
+      "Complexity": 0.9523809523809524,
+      "Empathy": 0.9761904761904762,
+      "Engagement": 1.1904761904761905,
+      "Relevance": 0.9047619047619048,
+      "Surprise": 0.6428571428571429
+    },
+    "baseline_plus_one": {
+      "Coherence": 0.9166666666666666,
+      "Complexity": 0.6666666666666666,
+      "Empathy": 0.5952380952380952,
+      "Engagement": 0.5238095238095238,
+      "Relevance": 0.5952380952380952,
+      "Surprise": 0.7619047619047619
+    },
+    "child20": {
+      "Coherence": 0.8571428571428571,
+      "Complexity": 0.6130952380952381,
+      "Empathy": 0.6190476190476191,
+      "Engagement": 0.8511904761904762,
+      "Relevance": 0.8452380952380952,
+      "Surprise": 0.6547619047619048
+    },
+    "fixed_3": {
+      "Coherence": 0.5238095238095238,
+      "Complexity": 1.0714285714285714,
+      "Empathy": 1.1071428571428572,
+      "Engagement": 0.8809523809523809,
+      "Relevance": 0.7023809523809524,
+      "Surprise": 1.2857142857142858
+    },
+    "gpt_batch": {
+      "Coherence": 0.9285714285714285,
+      "Complexity": 0.6428571428571428,
+      "Empathy": 0.75,
+      "Engagement": 0.3571428571428572,
+      "Relevance": 0.380952380952381,
+      "Surprise": 0.8333333333333334
+    },
+    "gpt_single": {
+      "Coherence": 0.5714285714285714,
+      "Complexity": 0.44047619047619047,
+      "Empathy": 0.5595238095238095,
+      "Engagement": 0.40476190476190477,
+      "Relevance": 0.48809523809523814,
+      "Surprise": 0.380952380952381
+    },
+    "qwen": {
+      "Coherence": 0.6190476190476191,
+      "Complexity": 0.5238095238095238,
+      "Empathy": 0.7023809523809524,
+      "Engagement": 0.7857142857142857,
+      "Relevance": 0.6071428571428572,
+      "Surprise": 0.40476190476190477
+    }
+  },
+  "exact_prompt_and_story_matches": 15,
+  "external_git_blob": "565031e71ef771614c31f09e3d8c7ec144dc22a4",
+  "external_gpt_exact_matches": {
+    "gpt_batch": 15,
+    "gpt_single": 15
+  },
+  "external_human_field_count": 90,
+  "external_human_fields_exact_match_count": 36,
+  "external_human_fields_within_0_00005_count": 90,
+  "external_human_fields_within_1e-9_count": 36,
+  "external_human_max_absolute_difference": 3.33333333335e-05,
+  "external_minus_comparator_group_bootstrap_95": {
+    "gpt_batch_minus_baseline_plus_one": [
+      -0.17261904761904762,
+      0.12698412698412698
+    ],
+    "gpt_batch_minus_child20": [
+      -0.2718253968253968,
+      0.08134920634920637
+    ],
+    "gpt_batch_minus_fixed_3": [
+      -0.625,
+      0.02380952380952383
+    ],
+    "gpt_batch_minus_qwen": [
+      -0.19047619047619047,
+      0.2341269841269841
+    ],
+    "gpt_single_minus_baseline_plus_one": [
+      -0.30753968253968256,
+      -0.10119047619047618
+    ],
+    "gpt_single_minus_child20": [
+      -0.39087301587301587,
+      -0.15079365079365079
+    ],
+    "gpt_single_minus_fixed_3": [
+      -0.7559523809523809,
+      -0.1884920634920635
+    ],
+    "gpt_single_minus_gpt_batch": [
+      -0.31746031746031744,
+      -0.043650793650793634
+    ],
+    "gpt_single_minus_qwen": [
+      -0.2976190476190476,
+      0.01388888888888889
+    ],
+    "qwen_minus_baseline_plus_one": [
+      -0.2063492063492063,
+      0.10119047619047618
+    ],
+    "qwen_minus_child20": [
+      -0.3115079365079365,
+      0.0476190476190476
+    ],
+    "qwen_minus_fixed_3": [
+      -0.5793650793650794,
+      -0.06746031746031747
+    ],
+    "qwen_minus_gpt_batch": [
+      -0.23412698412698413,
+      0.19047619047619044
+    ]
+  },
+  "external_records": 212,
+  "external_repo_commit": "a0f64d8eddc971e8207d82f0658dce29f06a8913",
+  "external_results_sha256": "982ec97634a2e52234389b9fd159486c67a683dbba719a3bf5a47e6563366624",
+  "gpt_missing_or_invalid": {},
+  "gpt_source_sha256": {
+    "gpt_batch": "f4b80792638ce729d4d8243e3ebe47a0f0dc6ab71d900cf1d6a2cf07edc32284",
+    "gpt_single": "db11a2d346e48981ec47b64314fda36349b4692b7264504dc7d746a3744e94a8"
+  },
+  "input_sha256": "42cbd56e3f35b48957279fdfb075f25346373210909e23136740346b8f864f25",
+  "limitations": [
+    "Post-hoc overlap of previously exposed human references and two prior six-dimension direct evaluators; not canonical CWR.",
+    "External file declares scores; model, train/test separation and execution are not independently authenticated.",
+    "Baseline and child20 use 0\u20135 while the reported GPT and Qwen results use 1\u20135; prompts, configurations and presentations may differ.",
+    "Stories and dimensions share prompts and raters; only complete prompt groups permit within-prompt pairing.",
+    "Source code says exhausted failed Qwen parses become zeros; these are excluded rather than treated as scores.",
+    "The README describes fine-tuned GPT-4o-mini for the single-reason file, but the saved script uses an empty model variable; execution and fine-tuned status are unverified."
+  ],
+  "matched_prompt_groups": 14,
+  "original_native_admission_gate_sha256": "7bf3bd6134d2b705bef69f716c8e2c884cb03f3e6e2d6b774ba450c428d7fb51",
+  "planned_balanced_stories": 48,
+  "policy": "hanna_external_gpt_qwen_matched_development_v1",
+  "private_reference_sha256": "442c564da1933b5e5b444046748db88dfce6725b23a87bba099e524167102410",
+  "qwen_zero_or_invalid_story_count": 0,
+  "terminal_manifest_sha256": "7bef0609d22ec085f23c8216a8ac3a7fefd937335f1538161f57092e1e6f0ee2"
+}
