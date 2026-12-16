@@ -34,6 +34,8 @@ Use the stack as a *structured* judge, not as a single scalar disguised as truth
 - **Observed score:** the deterministic score from assessed applicable criteria after capped penalties. Report it with coverage and controls, never alone.
 - **Bounds:** `lower` and `upper` describe the scorer's sensitivity to unresolved `CANNOT_ASSESS` criteria. They are not confidence intervals or error bars. In the historical scorer, a lower unassessed ladder threshold can suppress a higher `YES` before bounds are computed; resolving the lower threshold may restore that `YES` and produce a score above the reported upper bound. Do not treat these historical bounds as a guaranteed envelope of all resolved scores.
 
+For YES/NO verdicts, a scalar evidence value without a length is reported and treated as missing evidence instead of crashing; the input file remains unchanged and the vote is retained. Other historical permissive input behavior is unchanged; use a strict import policy when evidence structure must be validated.
+
 For an existing report, `python -m hbqrs.context_hints score.json` optionally
 identifies unassessed audience/use and length/operation questions for which
 known task context may be useful. It does not determine why a judge could not

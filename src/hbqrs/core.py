@@ -898,10 +898,18 @@ def _get_verdict(
     evidence = verdict.get("evidence") or []
     policy = question.get("evidence_policy", {})
     required_refs = int(policy.get("minimum_references", 0)) if policy.get("required") else 0
-    if state in {"YES", "NO"} and len(evidence) < required_refs:
-        issues.append(
-            f"Verdict {state} for {question_id} has {len(evidence)} evidence references; {required_refs} required"
-        )
+    if state in {"YES", "NO"}:
+        try:
+            evidence_count = len(evidence)
+        except TypeError:
+            issues.append(f"Verdict for {question_id} has non-list evidence; treated as no evidence")
+            evidence = []
+            verdict["evidence"] = evidence
+            evidence_count = 0
+        if evidence_count < required_refs:
+            issues.append(
+                f"Verdict {state} for {question_id} has {evidence_count} evidence references; {required_refs} required"
+            )
     if state == "NOT_APPLICABLE" and not str(verdict.get("note", "")).strip():
         issues.append(f"NOT_APPLICABLE verdict for {question_id} lacks an activation-condition reason")
     raw_confidence = verdict.get("confidence", 0.0)
