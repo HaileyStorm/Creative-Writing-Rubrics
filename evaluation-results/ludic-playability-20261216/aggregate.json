@@ -1,0 +1,110 @@
+{
+  "bootstrap": {
+    "confidence_minus_intervals": {
+      "canonical": [
+        -0.010697278911564622,
+        0.1171741939652387
+      ],
+      "direct": [
+        -0.2807377049180328,
+        -0.008886930983847312
+      ],
+      "lpi": [
+        -0.14766249367464465,
+        0.0955343971282454
+      ]
+    },
+    "draws": 5000,
+    "omitted_no_strict_pairs": 0,
+    "seed": 20261216
+  },
+  "endpoints": {
+    "canonical": {
+      "ceiling_exact": 6,
+      "ceiling_within_10_percent": 6,
+      "floor_exact": 0,
+      "floor_within_10_percent": 0
+    },
+    "confidence": {
+      "ceiling_exact": 0,
+      "ceiling_within_10_percent": 6,
+      "floor_exact": 0,
+      "floor_within_10_percent": 0
+    },
+    "direct": {
+      "ceiling_exact": 5,
+      "ceiling_within_10_percent": 5,
+      "floor_exact": 0,
+      "floor_within_10_percent": 0
+    },
+    "lpi": {
+      "ceiling_exact": 0,
+      "ceiling_within_10_percent": 0,
+      "floor_exact": 0,
+      "floor_within_10_percent": 0
+    },
+    "reference": {
+      "ceiling_exact": 0,
+      "ceiling_within_10_percent": 1,
+      "floor_exact": 0,
+      "floor_within_10_percent": 0
+    }
+  },
+  "freeze_sha256": "365862f2e43124bb6c22cda39cc7e0a271f29017e69ca07f6d74fe84291f5c3f",
+  "limitations": "Task-specific and post-processing comparison; story and rater dependence, source selection, one game setting, model context and prior exposure remain. LPI is supplied, not independently replayed. Confidence is uncalibrated.",
+  "matched_cases": 33,
+  "methods": {
+    "canonical": {
+      "correct": 162,
+      "credit": 0.5180722891566265,
+      "reference_ties": 30,
+      "strict_pairs": 498,
+      "tie": 192,
+      "wrong": 144
+    },
+    "confidence": {
+      "correct": 286,
+      "credit": 0.5742971887550201,
+      "reference_ties": 30,
+      "strict_pairs": 498,
+      "tie": 0,
+      "wrong": 212
+    },
+    "direct": {
+      "correct": 293,
+      "credit": 0.7208835341365462,
+      "reference_ties": 30,
+      "strict_pairs": 498,
+      "tie": 132,
+      "wrong": 73
+    },
+    "lpi": {
+      "correct": 266,
+      "credit": 0.5973895582329317,
+      "reference_ties": 30,
+      "strict_pairs": 498,
+      "tie": 63,
+      "wrong": 169
+    },
+    "word_count": {
+      "correct": 225,
+      "credit": 0.4568273092369478,
+      "reference_ties": 30,
+      "strict_pairs": 498,
+      "tie": 5,
+      "wrong": 268
+    }
+  },
+  "missing_reasons_nonexclusive": {
+    "insufficient_raters": 3
+  },
+  "plan_sha256": "19b69ea739cd4f8efb59d64db30014802cfa567467273e68e23da612306afef3",
+  "planned_cases": 36,
+  "policy": "ludic_playability_analysis_v1",
+  "reference_sha256": "b1cb0785617f1b42692f616f4c60f4a6932751b7f75557e13b5a5b487595cf82",
+  "score_status_all_cases": {
+    "PROVISIONAL": 1,
+    "SCORED": 35
+  },
+  "screen": "fail"
+}
