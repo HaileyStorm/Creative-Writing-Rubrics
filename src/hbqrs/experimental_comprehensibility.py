@@ -49,12 +49,15 @@ def project(report: Mapping[str, Any]) -> dict[str, Any]:
         raise ValueError('seven comprehensibility questions must occur once in one domain')
     numerator = denominator = Fraction()
     assessed = 0
+    assessment = {}
     for row in matches[0]:
         state = row.get('verdict')
         if state in ('NOT_APPLICABLE', 'CANNOT_ASSESS'):
+            assessment[row['question_id']] = state
             continue
         if state not in ('YES', 'NO'):
             raise ValueError('unsupported verdict')
+        assessment[row['question_id']] = 'ASSESSED'
         confidence = _number(row.get('confidence'), 'confidence')
         weight = _number(row.get('weight'), 'weight')
         if not 0 <= confidence <= 1 or weight < 0:
@@ -69,6 +72,7 @@ def project(report: Mapping[str, Any]) -> dict[str, Any]:
         'projection_fraction': str(value) if value is not None else None,
         'assessed_questions': assessed,
         'total_questions': 7,
+        'assessment_by_question': dict(sorted(assessment.items())),
         'limitations': ('Experimental relative ranking feature only; confidence is not calibrated. '
                         'Not a canonical score, probability, human judgment, or whole-work evaluation.'),
     }
