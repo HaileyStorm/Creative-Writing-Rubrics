@@ -12,6 +12,20 @@ Near-ceiling counts (the upper inclusive 10% of each range) were 6/7 canonical, 
 
 This sample deliberately included six prior maximum-score cases and six below maximum, selected after the earlier results were known. All 42 leaf states in the first stratum repeated, versus 35 of 42 in the second; mean canonical changes were 0 and 8.00 points respectively. These are conditional, small-sample descriptions, not population rates. The previous human results were not used here as new validation, and repeated model judgments are neither independent human judgments nor inter-model reliability.
 
+## Alignment on the repeated subset
+
+A post-hoc comparison uses the **same trained-rater holistic means** and both saved passes for these 12 stories. Of 66 pairs, 21 reference ties are excluded. On the remaining 45, agreement/tie/opposition counts were:
+
+| Method | First pass | Repeat |
+| --- | ---: | ---: |
+| Canonical CWR | 30 / 9 / 6 (credit 23/30) | 30 / 11 / 4 (71/90) |
+| Confidence projection | 39 / 0 / 6 (13/15) | 40 / 0 / 5 (8/9) |
+| Direct judge | 39 / 0 / 6 (13/15) | 38 / 0 / 7 (38/45) |
+
+Agreement receives one credit, a model tie half, and opposition zero. The projection exceeds canonical by 4.5 and 4.5 credits on the two passes; versus direct it ties on the first and gains two credits on the repeat. This is a small, outcome-selected subset with dependent pairs and the same reference ratings. It is not an independent candidate confirmation, a calibration test, a population estimate, or evidence of a new human judgment. The projection is derived from the same verdicts as the canonical arm.
+
+[Aggregate](human-repeat-alignment.json) · [Reproducer](human-repeat-analysis.py). With the four retained private inputs, supply `--repeat`, `--plan`, `--first`, and `--reference` paths; the source verifies their fixed hashes and joins. No individual story, prediction or rating is emitted.
+
 Both passes used the same title, story, prompt, schema, requested Sol/high settings and tools-disabled launch recipe. The original repeat process joined successfully; all 24 new native receipts were replayed. Native global instructions were included and title-display/source-pretraining uncertainty remains. These observations do not prove provider backend identity or remote settlement.
 
 The original analysis wrote its prediction freeze after receipt replay, then failed because a local variable was reused. The corrected analysis replays the same saved receipts, verifies that freeze byte-for-byte, and produces the aggregate without any further model calls. Both versions and the failure are retained locally.

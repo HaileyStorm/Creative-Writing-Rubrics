@@ -1,0 +1,53 @@
+{
+  "inputs_sha256": {
+    "first": "4ebd9c4b3eed0b2a8e71425caf0e00614314c68d1ea70a39edf62048e8ae47e6",
+    "plan": "18cc8f39b2c8bb61dfbd70aea66e36e8f9258fa21ccdddefe7c8f13c84f49f63",
+    "reference": "81b55120a400ad64035c8c8507bf92780b6366a4c36d693243aa2d9343239652",
+    "repeat": "590d27927a27ac3da7b30d2c27d6f3ce05904acba78aa5d32dc00cbd37997372"
+  },
+  "limitations": "Post-hoc 12-story sample selected after first scores, balanced six original-ceiling and six below-ceiling. Both passes are the same requested model and reuse stories and trained-rater means. This is not a population estimate, calibration test, independent validation, or new human judgment.",
+  "matched_cases": 12,
+  "methods": {
+    "first_canonical": {
+      "correct": 30,
+      "credit": "23/30",
+      "tie": 9,
+      "wrong": 6
+    },
+    "first_direct": {
+      "correct": 39,
+      "credit": "13/15",
+      "tie": 0,
+      "wrong": 6
+    },
+    "first_projection": {
+      "correct": 39,
+      "credit": "13/15",
+      "tie": 0,
+      "wrong": 6
+    },
+    "second_canonical": {
+      "correct": 30,
+      "credit": "71/90",
+      "tie": 11,
+      "wrong": 4
+    },
+    "second_direct": {
+      "correct": 38,
+      "credit": "38/45",
+      "tie": 0,
+      "wrong": 7
+    },
+    "second_projection": {
+      "correct": 40,
+      "credit": "8/9",
+      "tie": 0,
+      "wrong": 5
+    }
+  },
+  "pairs": 66,
+  "planned_cases": 12,
+  "policy": "cohesentia_repeat_human_alignment_v1",
+  "reference_ties": 21,
+  "strict_reference_pairs": 45
+}
