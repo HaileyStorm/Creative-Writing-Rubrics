@@ -1,0 +1,113 @@
+{
+  "author_model_separate_support": {
+    "agree": 555,
+    "cases": 40,
+    "credit": 0.8234421364985163,
+    "oppose": 119,
+    "strict_pairs": 674,
+    "tie": 0
+  },
+  "bootstrap_95_percent_candidate_minus": {
+    "direct": [
+      -0.037480063795853266,
+      0.05289139633286319
+    ],
+    "direct_then_longer": [
+      -0.044141252006420544,
+      0.09166666666666666
+    ]
+  },
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261216,
+  "direct_ties_on_strict_pairs": 165,
+  "limits": "Same-source follow-up after prior results; source answers earlier parsed; shared readers/stories, prior and training exposure, and construct differences remain. Not a promotion or independent-source confirmation.",
+  "local_tiebreak_on_strict_reference_direct_ties": {
+    "available_equal": 51,
+    "available_resolved": 114,
+    "unavailable": 0
+  },
+  "methods": {
+    "canonical": {
+      "agree": 488,
+      "credit": 0.8219584569732937,
+      "credit_exact": "277/337",
+      "oppose": 54,
+      "tie": 132
+    },
+    "direct": {
+      "agree": 501,
+      "credit": 0.865727002967359,
+      "credit_exact": "1167/1348",
+      "oppose": 8,
+      "tie": 165
+    },
+    "direct_then_full": {
+      "agree": 592,
+      "credit": 0.8864985163204748,
+      "credit_exact": "1195/1348",
+      "oppose": 71,
+      "tie": 11
+    },
+    "direct_then_local": {
+      "agree": 561,
+      "credit": 0.8701780415430267,
+      "credit_exact": "1173/1348",
+      "oppose": 62,
+      "tie": 51
+    },
+    "direct_then_longer": {
+      "agree": 567,
+      "credit": 0.8464391691394659,
+      "credit_exact": "1141/1348",
+      "oppose": 100,
+      "tie": 7
+    },
+    "longer": {
+      "agree": 203,
+      "credit": 0.3115727002967359,
+      "credit_exact": "105/337",
+      "oppose": 457,
+      "tie": 14
+    }
+  },
+  "missing_cases": 0,
+  "missing_pairs": 0,
+  "plan_sha256": "03ce57d62a207949af24cc56b48ef123f5ae75bec29dfe1cb0e949ad29a13375",
+  "planned_cases": 40,
+  "planned_pairs": 780,
+  "policy": "plotguided_local_followup_analysis_v1",
+  "prediction_sha256": "ff1455c30d7f2a27b7e445b34a7f7e984f24877238309fa8fcdafa21e80480fe",
+  "reference_sha256": "31c2c8ae72b9c10b01fb3cec86789ecd6d8b8926b07bc3a6d0d684d67049c4c4",
+  "reference_ties": 106,
+  "run_status": "completed",
+  "scales": {
+    "canonical": {
+      "ceiling": 21,
+      "distinct": 10,
+      "floor": 3,
+      "n": 40,
+      "near_ceiling": 21,
+      "near_floor": 3
+    },
+    "direct": {
+      "ceiling": 20,
+      "distinct": 4,
+      "floor": 0,
+      "n": 40,
+      "near_ceiling": 20,
+      "near_floor": 0
+    },
+    "projection": {
+      "ceiling": 0,
+      "distinct": 32,
+      "floor": 0,
+      "n": 40,
+      "near_ceiling": 21,
+      "near_floor": 3
+    }
+  },
+  "screen": "failed",
+  "strict_common_pairs": 674,
+  "strict_direct_order_reversals": 0,
+  "usable_cases": 40
+}
