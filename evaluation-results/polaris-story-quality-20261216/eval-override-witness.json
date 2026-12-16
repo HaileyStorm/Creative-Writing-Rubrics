@@ -1,0 +1,18 @@
+{
+  "evaluation_override_scores": [
+    20,
+    19
+  ],
+  "limits": "Synthetic code-path witness; no observed provider result or historical study impact established.",
+  "method": "actual upstream parser and inference AST with invented schema-valid records",
+  "model_reported_scores": [
+    12,
+    19
+  ],
+  "order_reversed": true,
+  "penalty_totals": [
+    8,
+    0
+  ],
+  "upstream_commit": "50177c1854d83ef9d93339ba7d87e95583e73340"
+}
