@@ -904,8 +904,16 @@ def _get_verdict(
         )
     if state == "NOT_APPLICABLE" and not str(verdict.get("note", "")).strip():
         issues.append(f"NOT_APPLICABLE verdict for {question_id} lacks an activation-condition reason")
+    raw_confidence = verdict.get("confidence", 0.0)
     try:
-        confidence = float(verdict.get("confidence", 0.0))
+        confidence = float(raw_confidence)
+    except OverflowError:
+        if isinstance(raw_confidence, int):
+            confidence = 1.0 if raw_confidence > 0 else 0.0
+            issues.append(f"Verdict for {question_id} has confidence outside 0..1")
+        else:
+            confidence = 0.0
+            issues.append(f"Verdict for {question_id} has nonnumeric confidence")
     except (TypeError, ValueError):
         confidence = 0.0
         issues.append(f"Verdict for {question_id} has nonnumeric confidence")

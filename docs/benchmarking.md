@@ -92,6 +92,8 @@ authenticity, model identity, or that a paired request actually swapped inputs.
 
 ## Confidence diagnostics
 
+The permissive scorer reports out-of-range confidence and clamps it to 0–1, including integer values too large to convert to a float. This is input handling, not evidence that confidence is calibrated. Strict import policies may reject invalid input instead.
+
 `report.confidence` remains for compatibility. It is the legacy domain-point-weighted mean across assessed domains, not an effective-leaf calculation.
 
 Versioned score reports carry the optional `confidence_diagnostics` field. Unversioned `score.json` files remain v1 evidence; current runner surfaces leave those parents untouched and atomically write a hash-bound `score.v2.json` descendant. V2 reports secondary role diagnostics for `domain`, `hard_gate`, `penalty`, and `supplemental` leaves using effective leaf weights. They never change the canonical score, coverage, penalties, gates, bounds, or status. An empty or wholly unassessed role has `null` ratios and is rendered as **Not observed**.
