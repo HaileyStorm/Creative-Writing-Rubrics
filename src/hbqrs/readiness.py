@@ -31,6 +31,28 @@ def _read_json(path: Path, *, input_policy: str) -> tuple[str, Mapping[str, Any]
     return hashlib.sha256(payload).hexdigest(), value
 
 
+def _score_assessment_fields(score: Mapping[str, Any]) -> dict[str, Any]:
+    """Project raw score fields without deriving eligibility from rounded coverage."""
+    def in_range(value: Any, maximum: int) -> bool:
+        return type(value) in (int, float) and 0 <= value <= maximum
+
+    interval = score.get("final_score")
+    final_score = None
+    if isinstance(interval, Mapping) and {"observed", "lower", "upper"} <= interval.keys():
+        observed, lower, upper = (interval[key] for key in ("observed", "lower", "upper"))
+        if ((observed is None and lower is None and upper is None)
+                or (in_range(lower, 100) and in_range(upper, 100) and lower <= upper
+                    and (observed is None or (in_range(observed, 100) and lower <= observed <= upper)))):
+            final_score = {"observed": observed, "lower": lower, "upper": upper}
+    coverage = score.get("coverage")
+    minimum_coverage = score.get("minimum_coverage")
+    return {
+        "coverage": coverage if in_range(coverage, 1) else None,
+        "minimum_coverage": minimum_coverage if in_range(minimum_coverage, 1) else None,
+        "final_score": final_score,
+    }
+
+
 def workflow_scorer_readiness(output_dir: str | Path, *, input_policy: str = "historical_v1") -> dict[str, Any]:
     """Derive a source-bound view; strict parsing is optional for new reads."""
     if input_policy not in {"historical_v1", *STRICT_INPUT_POLICIES}:
@@ -54,7 +76,8 @@ def workflow_scorer_readiness(output_dir: str | Path, *, input_policy: str = "hi
     output = []
     for scope_id, folder, result, expected_artifact, expected_bundle in scopes:
         item = {"scope_id": scope_id, "control_state": result["control_state"] if result else None,
-                "scorer_status": None, "source_score_sha256": None, "reason": None}
+                "scorer_status": None, "source_score_sha256": None, "reason": None,
+                **_score_assessment_fields({})}
         source = directory / ".private" / "evaluations" / folder / "score.json"
         if result is None:
             item["reason"] = "report_has_no_score"
@@ -80,6 +103,7 @@ def workflow_scorer_readiness(output_dir: str | Path, *, input_policy: str = "hi
             if any(key not in normalized or normalized[key] != value for key, value in result.items()):
                 raise HBQError(f"Saved score differs from workflow report: {source}")
             item["source_score_sha256"] = score_sha256
+            item.update(_score_assessment_fields(score))
             if "status" not in score:
                 item["reason"] = "scorer_status_missing"
             else:

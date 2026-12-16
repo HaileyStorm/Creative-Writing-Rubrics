@@ -942,6 +942,17 @@ provider verification. It does not establish that a summary supports the
 verdict or that a repaired quote makes the verdict wrong. A partial run may
 have further batches, and no historical score or evidence is changed.
 
+In completed `cwr longform` output, `status` still describes the whole-work
+hard gate. Use `scorer_status` to see whether scoring is complete or provisional;
+a valid hard gate can accompany a provisional score. The `score_assessments` list shows both states,
+weighted coverage, minimum coverage, and the saved final score for each
+evaluated scope. A null observation can still have lower and upper bounds.
+
+For an existing run, use `cwr workflow-readiness OUTPUT_DIR` to read the
+same fields from its saved score files without resuming or grading again.
+Missing score files are reported as unavailable. The frozen report and
+summary files retain their original format.
+
 Long-form segmentation version 6 retains version 5's handling of compact numbered contents lists, wrapped repeated title lines and repeated standalone prologue, epilogue, interlude or afterword entries. With an explicit contents label, it also recognizes entries where an unpunctuated title follows a chapter number, provided at least three distinct list identities match later standalone headings. This handles, for example, hyphenated written numbers in the Project Gutenberg edition of *Little Women*. Source text stays in front matter, which may still be eligible for local evaluation. Detection remains heuristic: inspect all units and scope, including nested headings and front matter, before judging. Recorded versions 2 through 5 remain available for workflow resume and proof reconstruction; new workflows record version 6.
 
 Long-form segmentation version 3 recognizes numbered chapter, part and book headings (digits, Roman numerals, single letters and common number words) rather than arbitrary words following those prefixes. This avoids treating prose such as `book then. ...` as a heading, but custom named headings without a recognized number may require explicit editing or another structure. Prior version 2 workflows keep their recorded segmentation during resume and proof verification; their saved artifacts are not rewritten. Version 3 remains available for earlier workflows. Segmentation remains a heuristic: inspect its units before judging.
