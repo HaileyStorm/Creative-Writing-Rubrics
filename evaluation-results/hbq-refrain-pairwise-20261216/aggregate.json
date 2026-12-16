@@ -1,0 +1,29 @@
+{
+  "limitations": [
+    "Three synthetic, outcome-exposed pairs; intended distinction is not a human quality reference.",
+    "Comparative question was designed after seeing previous outcomes and is narrower than overall writing quality.",
+    "A blind agent previously noted plausible artistic purposes for the static variants; repetition itself is not a defect.",
+    "The lexical control also selected the intended functional variant in all pairs; no causal interpretation or general superiority follows."
+  ],
+  "order_choices": {
+    "functional": 6
+  },
+  "orders": 6,
+  "pairs": 3,
+  "plan_sha256": "90f418c5d5f6d2b58387aa871a9e0c96ca5dad2e650dd8a6fa5cf8a5a77b50df",
+  "policy": "refrain_pairwise_synthetic_development_v1",
+  "prediction_sha256": "c85859973fbc134d394f7ef1c7c559d6c53db72e5b6107bd8cad7db194bd2166",
+  "prior_aggregate_sha256": "1cc07ee61405580166e8b0a40e15fb7f40a519fc924d020a87c4b45c08b2de3c",
+  "prior_economy_outcomes": {
+    "functional_higher": 1,
+    "tie": 2
+  },
+  "prior_economy_vs_pairwise": {
+    "functional_higher__same_functional": 1,
+    "tie__same_functional": 2
+  },
+  "prior_repetition_control": "Lower repeated-four-word-window fraction favored the intended functional variant in all three.",
+  "two_order_consistency": {
+    "functional": 3
+  }
+}
