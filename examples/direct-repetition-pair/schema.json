@@ -1,0 +1,22 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "choice": {
+      "enum": [
+        "A",
+        "B",
+        "TIE",
+        "CANNOT_ASSESS"
+      ],
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "choice",
+    "reason"
+  ],
+  "type": "object"
+}
