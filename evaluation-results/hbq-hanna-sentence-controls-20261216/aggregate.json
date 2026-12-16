@@ -1,0 +1,133 @@
+{
+  "all_story_pairs": {
+    "methods": {
+      "baseline": {
+        "agree": 261,
+        "credit": 0.49266247379454925,
+        "oppose": 275,
+        "tie": 418
+      },
+      "child20": {
+        "agree": 329,
+        "credit": 0.44077568134171907,
+        "oppose": 442,
+        "tie": 183
+      },
+      "first": {
+        "agree": 332,
+        "credit": 0.3480083857442348,
+        "oppose": 622,
+        "tie": 0
+      },
+      "second": {
+        "agree": 316,
+        "credit": 0.3312368972746331,
+        "oppose": 638,
+        "tie": 0
+      },
+      "words": {
+        "agree": 534,
+        "credit": 0.5634171907756813,
+        "oppose": 413,
+        "tie": 7
+      }
+    },
+    "reference_ties": 174,
+    "strict_pairs": 954
+  },
+  "complete_groups": 24,
+  "direct_coherence_score_distribution": {
+    "baseline": {
+      "count": 48,
+      "reported_coverage": 48,
+      "score_0": 0,
+      "score_5": 0,
+      "score_at_least_4": 0,
+      "score_at_most_1": 42
+    },
+    "child20": {
+      "count": 48,
+      "reported_coverage": 48,
+      "score_0": 0,
+      "score_5": 0,
+      "score_at_least_4": 3,
+      "score_at_most_1": 7
+    }
+  },
+  "excluded": {},
+  "input_sha256": "42cbd56e3f35b48957279fdfb075f25346373210909e23136740346b8f864f25",
+  "limitations": [
+    "Development sample with previously opened references, not independent confirmation.",
+    "External features use cleaned and often truncated texts; direct judges received original text.",
+    "Reported sentence similarities were reused, not independently computed; source uses en_core_web_sm.",
+    "Prior baseline and child20 are direct six-dimension judges, not canonical CWR.",
+    "Within-prompt pairs share readers and prompts; group bootstrap is conditional on this selected panel."
+  ],
+  "matched_groups": 24,
+  "matched_stories": 48,
+  "maximum_removed_characters": 341,
+  "planned_groups": 24,
+  "planned_stories": 48,
+  "policy": "hanna_saved_sentence_controls_v1",
+  "reference_sha256": "442c564da1933b5e5b444046748db88dfce6725b23a87bba099e524167102410",
+  "source_feature_git_blob": "0d2ce0a74f26eaa57599e3d872655b0662141a01",
+  "source_text_git_blob": "b8f493ec93c8c8d3f4a7fd6893c78f5e7b711896",
+  "terminal_manifest_sha256": "7bef0609d22ec085f23c8216a8ac3a7fefd937335f1538161f57092e1e6f0ee2",
+  "truncated_more_than_10_characters": 19,
+  "truncated_more_than_50_characters": 8,
+  "truncated_stories": 31,
+  "within_prompt": {
+    "methods": {
+      "baseline": {
+        "agree": 2,
+        "credit": 0.4166666666666667,
+        "oppose": 5,
+        "tie": 11
+      },
+      "child20": {
+        "agree": 7,
+        "credit": 0.4166666666666667,
+        "oppose": 10,
+        "tie": 1
+      },
+      "first": {
+        "agree": 7,
+        "credit": 0.3888888888888889,
+        "oppose": 11,
+        "tie": 0
+      },
+      "second": {
+        "agree": 9,
+        "credit": 0.5,
+        "oppose": 9,
+        "tie": 0
+      },
+      "words": {
+        "agree": 11,
+        "credit": 0.6111111111111112,
+        "oppose": 7,
+        "tie": 0
+      }
+    },
+    "reference_ties": 6,
+    "strict_pairs": 18
+  },
+  "within_prompt_differences": {
+    "first_minus_child20": {
+      "group_bootstrap_95": [
+        -0.3333333333333333,
+        0.3
+      ],
+      "point": -0.02777777777777779,
+      "usable_draws": 3000
+    },
+    "second_minus_child20": {
+      "group_bootstrap_95": [
+        -0.17857142857142858,
+        0.35294117647058826
+      ],
+      "point": 0.08333333333333331,
+      "usable_draws": 3000
+    }
+  }
+}
