@@ -1,0 +1,60 @@
+{
+  "comparisons": {
+    "canonical": {
+      "tie": 3
+    },
+    "confidence_projection": {
+      "loop_higher": 1,
+      "progress_higher": 2
+    },
+    "direct": {
+      "tie": 3
+    }
+  },
+  "completed_cases": 6,
+  "completed_pairs": 3,
+  "criterion_transitions": [
+    {
+      "loop": "NOT_APPLICABLE",
+      "pairs": 1,
+      "progress": "YES",
+      "question_id": "core.coherence_and_comprehensibility.intentional_difficulty"
+    }
+  ],
+  "lexical_controls": {
+    "fewer_repeated_windows": {
+      "progress_higher": 3
+    },
+    "shorter": {
+      "loop_higher": 2,
+      "progress_higher": 1
+    }
+  },
+  "lexical_controls_sha256": "26e9b3db0453751accb4120f3e90ded0785c67f1bbd9b62160822fa5fdc37637",
+  "limitations": "Three experimenter-authored artificial pairs and expected directions; no independent human ratings, calibration, population estimate, or candidate promotion. Wording and length differences may affect scores.",
+  "plan_sha256": "b30897edde4b63a5bb5fd8091a1766762dac6fa9e10c68c356749ecfc2878d0b",
+  "planned_pairs": 3,
+  "policy": "refrain_loop_public_summary_v1",
+  "prediction_sha256": "ccd7dd003331bc94cb4aa10f5967a5b00ac0b61c67763f20ae9d151a3a7b4735",
+  "private_aggregate_sha256": "1163536766612b7095f56935de468f1b044059ba1f5518d57f9c94518660b60a",
+  "score_saturation": {
+    "canonical": {
+      "assessed": 6,
+      "at_maximum": 6,
+      "planned": 6,
+      "upper_ten_percent": 6
+    },
+    "confidence_projection": {
+      "assessed": 6,
+      "at_maximum": 0,
+      "planned": 6,
+      "upper_ten_percent": 6
+    },
+    "direct": {
+      "assessed": 6,
+      "at_maximum": 6,
+      "planned": 6,
+      "upper_ten_percent": 6
+    }
+  }
+}
