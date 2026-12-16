@@ -1,0 +1,24 @@
+{
+  "arms": {
+    "cwr_informed": {
+      "identical_to_original": 3,
+      "original_preferred_both_orders": 1
+    },
+    "generic": {
+      "identical_to_original": 2,
+      "original_preferred_both_orders": 2
+    }
+  },
+  "judged_changed_revisions": 3,
+  "judgment_freeze_sha256": "d0ea879c9cd34dac91ca54416ca13e7bd7d7ecf5340aa25d6f586b9627c67ba6",
+  "limitations": [
+    "outcome-informed synthetic cases",
+    "same-model editor and judge",
+    "original reference discloses original status",
+    "not human preference or independent confirmation"
+  ],
+  "model_comparisons": 6,
+  "plan_sha256": "764bd83dab5970f582e1a5b52e392244aed6588402cb2508c24862290c5522f2",
+  "policy": "posthoc_original_revision_comparison_v1",
+  "source_cases": 4
+}
