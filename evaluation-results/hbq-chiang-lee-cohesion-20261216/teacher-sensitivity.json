@@ -1,0 +1,113 @@
+{
+  "cross_story_group_pattern": {
+    "all_nine_strict_same_direction": 6,
+    "all_tied": 1,
+    "one_strict_direction_with_ties": 8,
+    "strict_both_directions": 9
+  },
+  "cross_story_rating_pairs": {
+    "all": {
+      "groups": 24,
+      "methods": {
+        "canonical": {
+          "agree": 134,
+          "model_tie": 0,
+          "oppose": 17
+        },
+        "direct": {
+          "agree": 134,
+          "model_tie": 0,
+          "oppose": 17
+        },
+        "length": {
+          "agree": 60,
+          "model_tie": 0,
+          "oppose": 91
+        }
+      },
+      "reference_tie": 65,
+      "strict": 151
+    },
+    "strict_mean": {
+      "groups": 20,
+      "methods": {
+        "canonical": {
+          "agree": 127,
+          "model_tie": 0,
+          "oppose": 10
+        },
+        "direct": {
+          "agree": 127,
+          "model_tie": 0,
+          "oppose": 10
+        },
+        "length": {
+          "agree": 53,
+          "model_tie": 0,
+          "oppose": 84
+        }
+      },
+      "reference_tie": 43,
+      "strict": 137
+    },
+    "tied_mean": {
+      "groups": 4,
+      "methods": {
+        "canonical": {
+          "agree": 7,
+          "model_tie": 0,
+          "oppose": 7
+        },
+        "direct": {
+          "agree": 7,
+          "model_tie": 0,
+          "oppose": 7
+        },
+        "length": {
+          "agree": 7,
+          "model_tie": 0,
+          "oppose": 7
+        }
+      },
+      "reference_tie": 22,
+      "strict": 14
+    }
+  },
+  "input_sha256": {
+    "predictions": "01d9e84738c5a9626be2092ced2b5b61385f6efee8916068d8b0c75bcc86753a",
+    "references": "40f0337ba1f084a003c06cbae41cb1998d4354da48cfc4309b1214c69e4eaed0"
+  },
+  "limitations": "Three-by-three comparisons are cross-story rating-value pairs, not identified same-teacher judgments or independent observations. Cohort, teachers and prompts are shared; this is descriptive sensitivity, not independent confirmation or an upper bound on model performance.",
+  "mean_strict_group_comparison": {
+    "canonical": {
+      "agree": 19,
+      "model_tie": 0,
+      "oppose": 1
+    },
+    "direct": {
+      "agree": 19,
+      "model_tie": 0,
+      "oppose": 1
+    },
+    "length": {
+      "agree": 8,
+      "model_tie": 0,
+      "oppose": 12
+    }
+  },
+  "policy": "chiang_teacher_rating_sensitivity_v1",
+  "prompt_group_count": 24,
+  "story_count": 48,
+  "within_story_rater_pair_absolute_gap_histogram": {
+    "0": 67,
+    "1": 59,
+    "2": 15,
+    "3": 3
+  },
+  "within_story_rating_span_histogram": {
+    "0": 14,
+    "1": 21,
+    "2": 11,
+    "3": 2
+  }
+}
