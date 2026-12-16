@@ -1,0 +1,41 @@
+{
+  "comparisons": {
+    "canonical": {
+      "consistent_higher": 3
+    },
+    "confidence_projection": {
+      "consistent_higher": 3
+    },
+    "direct": {
+      "consistent_higher": 3
+    }
+  },
+  "completed_cases": 6,
+  "completed_pairs": 3,
+  "criterion_transitions": [
+    {
+      "consistent": "YES",
+      "inconsistent": "NO",
+      "pairs": 3,
+      "question_id": "core.coherence_and_comprehensibility.global_sequence"
+    },
+    {
+      "consistent": "NOT_APPLICABLE",
+      "inconsistent": "CANNOT_ASSESS",
+      "pairs": 3,
+      "question_id": "core.coherence_and_comprehensibility.intentional_difficulty"
+    },
+    {
+      "consistent": "YES",
+      "inconsistent": "NO",
+      "pairs": 3,
+      "question_id": "core.coherence_and_comprehensibility.local_sequence"
+    }
+  ],
+  "limitations": "Three experimenter-authored artificial pairs and expected directions; no independent human ratings, calibration, population estimate, or candidate promotion. Wording and length differences may affect scores.",
+  "plan_sha256": "7c64585f7161df443577ba8cc13d73034b87c5f5f8ed18e26d0c84aa737805bc",
+  "planned_pairs": 3,
+  "policy": "controlled_coherence_public_summary_v1",
+  "prediction_sha256": "da04ad3ec215a9ee903e90a5107b903e210611e9c9d4c83ab35b5782c49cdd40",
+  "private_aggregate_sha256": "4f480065a74dd5d2d5082db75f21a36816140593befe80a189f9df4a5df613ba"
+}

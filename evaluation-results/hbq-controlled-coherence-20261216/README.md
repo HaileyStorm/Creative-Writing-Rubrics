@@ -1,0 +1,11 @@
+# Controlled coherence sensitivity
+
+The existing CWR comprehensibility bank, its experimental confidence projection, and a direct 0–5 plausibility judgment each ranked the consistent version higher in all **three of three** deliberately constructed pairs. The six passages test a key transfer, a water-level calculation, and a deadline. These are simple experimenter-authored controls, not independently rated stories or evidence of human alignment.
+
+Each pair changed a word or short phrase while preserving the other context. One pair differed by one whitespace-separated word and the other two had equal word counts. The experimenter specified the expected direction before the judgments; wording, content, and ordinary model variation remain possible explanations for differences. Three pairs cannot establish general performance, calibration, causal isolation, or a useful improvement over either comparator.
+
+All six CWR batches and six direct judgments completed on the existing serial Sol/high lane. The retained prediction freezer replayed all 12 native receipts after the original process joined. The local- and global-sequence criteria changed from NO on each inconsistent version to YES on its consistent version. Intentional difficulty changed from CANNOT_ASSESS to NOT_APPLICABLE in all three pairs; this applicability change can also affect aggregation. These observations do not prove that every contradiction was identified for the right reason, or that other criteria contributed nothing through confidence or weights.
+
+The confidence projection is an experimental alternative, not a promoted default. The [human-reference coherence comparison](../hbq-plotguided-local-followup-20261216/) remains the more relevant alignment evidence and did not meet its preselected improvement screen. The synthetic result does not overturn that negative result.
+
+`summary.json` contains aggregate comparison and transition counts. `project_public.py` reconstructs it from the hash-bound private aggregate, which is retained locally with the source passages, prompts, original outputs, and receipts; it does not itself rerun native receipt verification. No human ratings or private records are published. The SHA-256 commitments are in the summary. This is a sensitivity diagnostic, not a candidate promotion or general release claim.
