@@ -1,0 +1,107 @@
+{
+  "bootstrap_draws": 2000,
+  "cases": 25,
+  "different_cliche_verdict": {
+    "methods": {
+      "canonical": {
+        "agree": 57,
+        "credit": 0.4523809523809524,
+        "credit_exact": "19/42",
+        "oppose": 69,
+        "strict_reader_pairs": 126,
+        "ties": 0
+      },
+      "direct": {
+        "agree": 81,
+        "credit": 0.7341269841269841,
+        "credit_exact": "185/252",
+        "oppose": 22,
+        "strict_reader_pairs": 126,
+        "ties": 23
+      },
+      "masked": {
+        "agree": 9,
+        "credit": 0.4801587301587302,
+        "credit_exact": "121/252",
+        "oppose": 14,
+        "strict_reader_pairs": 126,
+        "ties": 103
+      }
+    },
+    "reader_ties": 0
+  },
+  "limitations": [
+    "Post-hoc arithmetic on the same previously exposed 25-poem panel, not a new judge or independent test.",
+    "The poem bootstrap conditions on the selected poems and their observed reader means; shared readers and reference uncertainty are not resampled.",
+    "No-cliche and reader vividness are different constructs; this does not establish criterion correctness or justify changing the rubric."
+  ],
+  "masked_minus_canonical": 0.011705685618729096,
+  "masked_minus_canonical_exact": "7/598",
+  "overall": {
+    "methods": {
+      "canonical": {
+        "agree": 61,
+        "credit": 0.45484949832775917,
+        "credit_exact": "136/299",
+        "oppose": 88,
+        "strict_reader_pairs": 299,
+        "ties": 150
+      },
+      "direct": {
+        "agree": 192,
+        "credit": 0.7424749163879598,
+        "credit_exact": "222/299",
+        "oppose": 47,
+        "strict_reader_pairs": 299,
+        "ties": 60
+      },
+      "masked": {
+        "agree": 13,
+        "credit": 0.4665551839464883,
+        "credit_exact": "279/598",
+        "oppose": 33,
+        "strict_reader_pairs": 299,
+        "ties": 253
+      }
+    },
+    "reader_ties": 1
+  },
+  "poem_bootstrap_95": [
+    -0.11591695501730104,
+    0.13588850174216027
+  ],
+  "policy": "poetry_cliche_mask_alignment_v1",
+  "prediction_sha256": "2ac0e25e51f05994005514d7ded8e1caf28eccfa448f5a5d439813f9a1a47e47",
+  "provider_contact": false,
+  "reference_sha256": "820644d012289f40cf6179aa2771c97a81e42aa37e5aafbe57f51afa9a68e208",
+  "same_cliche_verdict": {
+    "methods": {
+      "canonical": {
+        "agree": 4,
+        "credit": 0.45664739884393063,
+        "credit_exact": "79/173",
+        "oppose": 19,
+        "strict_reader_pairs": 173,
+        "ties": 150
+      },
+      "direct": {
+        "agree": 111,
+        "credit": 0.7485549132947977,
+        "credit_exact": "259/346",
+        "oppose": 25,
+        "strict_reader_pairs": 173,
+        "ties": 37
+      },
+      "masked": {
+        "agree": 4,
+        "credit": 0.45664739884393063,
+        "credit_exact": "79/173",
+        "oppose": 19,
+        "strict_reader_pairs": 173,
+        "ties": 150
+      }
+    },
+    "reader_ties": 1
+  },
+  "seed": 20261216
+}
