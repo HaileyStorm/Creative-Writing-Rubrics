@@ -1,0 +1,52 @@
+{
+  "completed_arms": 8,
+  "criterion_transitions": {
+    "form.poetry.general_poetry.compression": {
+      "YES->YES": 2
+    },
+    "form.poetry.general_poetry.diction": {
+      "NO->YES": 1,
+      "YES->YES": 1
+    },
+    "form.poetry.general_poetry.figurative": {
+      "NOT_APPLICABLE->YES": 1,
+      "YES->YES": 1
+    },
+    "form.poetry.general_poetry.image_concrete": {
+      "YES->YES": 2
+    },
+    "form.poetry.general_poetry.image_relation": {
+      "YES->YES": 2
+    },
+    "form.poetry.general_poetry.no_cliche": {
+      "NO->NO": 1,
+      "NO->YES": 1
+    }
+  },
+  "families": 2,
+  "limitations": "Two experimenter-authored pairs; no human ratings. The rewrites change wording, length and content as well as sensory detail. One judgment per arm; no independent validation, causal isolation, generalization or promotion follows.",
+  "planned_arms": 8,
+  "poems": 4,
+  "policy": "synthetic_imagery_aggregate_projection_v1",
+  "score_differences": {
+    "canonical": {
+      "range": [
+        21.0526,
+        22.6974
+      ],
+      "tied": 0,
+      "vivid_higher": 2,
+      "vivid_lower": 0
+    },
+    "direct": {
+      "range": [
+        2.0,
+        3.0
+      ],
+      "tied": 0,
+      "vivid_higher": 2,
+      "vivid_lower": 0
+    }
+  },
+  "source_sha256": "952591566318de2834471b9fe9d2814ec7ee4c237086665f1ba3091cd212eb2b"
+}

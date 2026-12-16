@@ -51,6 +51,16 @@ On the same 299 strict reader-mean pairs, the direct rating and word count point
 
 Across all pairs the direct-minus-length credit difference is +0.0318. A 2,000-draw poem bootstrap gives a conditional 95% interval of −0.1010 to +0.1533, treating the observed reader means as fixed. This exposed, post-hoc panel is compatible with an advantage for either method; it does not establish that the direct judge adds predictive value beyond the strong length control in new data. Pairs share poems and readers; model and human presentation differed. No new reader data or model calls were needed. [Aggregate](direct-length-disagreement-v1.json) and [reproducer](direct_length_disagreement_v1.py) use the original private prediction and reference files identified by hash, and do not emit texts, individual ratings, or participant identities.
 
+## Synthetic edit sensitivity
+
+A separate, small controlled diagnostic used two newly authored event families, each with a plain and a deliberately more sensory rewrite. All four poems received the existing six-question CWR image-and-language batch and the direct 1–7 vividness question; all eight first-attempt arms completed. Both methods scored the intended sensory rewrite higher in **2/2** families. The CWR increases ranged from 21.0526 to 22.6974 points on its 0–100 scale; direct vividness increased by two to three points on its 1–7 scale.
+
+Both image-specific criteria, concrete imagery and image relationships, were **YES for all four versions**. The observed CWR score changes coincided instead with changes in diction, figurative-language applicability and the no-cliché criterion; compression remained YES. This gives a concrete example of score sensitivity while the two imagery leaves remain constant. It does not show that those leaves were wrong: a simple concrete image or relationship can meet a binary criterion even when a rewrite is more vivid.
+
+The same experimenter authored the two pairs and specified the expected direction; the rewrites change wording, length and details as well as sensory content. There are no human ratings, independent authors, repeated judgments or statistical estimates. These two artificial pairs cannot establish causal attribution, human preference, generalization or an improved rubric. The existing runner checked the recorded Sol/high tools-off receipt path; no independent provider-backend identity or physical send count is claimed.
+
+[Aggregate](synthetic-imagery-edits.json) · [Aggregate projector](project_synthetic_edits.py). The projector requires the retained private, hash-bound analysis and emits no poem text or individual responses; it does not independently replay provider execution.
+
 ## What differentiates the saved scores?
 
 The no-cliché criterion was marked NO in seven of the 25 saved six-question assessments; six of those seven have no other NO. In a post-hoc arithmetic projection that removes that criterion while holding every other saved verdict and original weight fixed, **23 of 25 poems score 100 and two score 80** on the remaining assessed criteria. The original six-question score has 149 strict orderings among all 300 poem pairs; the projection has 46. Of the original strict orderings, 103 become ties and six reverse. These are model-score comparisons across all pairs, including the one reader-mean tie, not reader-alignment counts.
