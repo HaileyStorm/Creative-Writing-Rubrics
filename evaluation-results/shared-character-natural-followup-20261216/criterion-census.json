@@ -1,0 +1,86 @@
+{
+  "cases": 32,
+  "criteria": {
+    "core.coherence_and_comprehensibility.global_sequence": {
+      "assessed_confidence_counts": {
+        "0.97": 3,
+        "0.98": 5,
+        "0.99": 24
+      },
+      "states": {
+        "YES": 32
+      }
+    },
+    "core.coherence_and_comprehensibility.intentional_difficulty": {
+      "assessed_confidence_counts": {},
+      "states": {
+        "NOT_APPLICABLE": 32
+      }
+    },
+    "core.coherence_and_comprehensibility.local_sequence": {
+      "assessed_confidence_counts": {
+        "0.94": 1,
+        "0.95": 1,
+        "0.97": 2,
+        "0.98": 5,
+        "0.99": 23
+      },
+      "states": {
+        "YES": 32
+      }
+    },
+    "core.coherence_and_comprehensibility.no_drift": {
+      "assessed_confidence_counts": {
+        "0.98": 3,
+        "0.99": 29
+      },
+      "states": {
+        "YES": 32
+      }
+    },
+    "core.coherence_and_comprehensibility.referents": {
+      "assessed_confidence_counts": {
+        "0.81": 1,
+        "0.92": 1,
+        "0.96": 2,
+        "0.97": 4,
+        "0.98": 3,
+        "0.99": 21
+      },
+      "states": {
+        "YES": 32
+      }
+    },
+    "core.coherence_and_comprehensibility.sentence_meaning": {
+      "assessed_confidence_counts": {
+        "0.88": 2,
+        "0.9": 2,
+        "0.92": 1,
+        "0.96": 1,
+        "0.97": 2,
+        "0.98": 3,
+        "0.99": 20,
+        "1.0": 1
+      },
+      "states": {
+        "NO": 4,
+        "YES": 28
+      }
+    },
+    "core.coherence_and_comprehensibility.transitions": {
+      "assessed_confidence_counts": {
+        "0.95": 3,
+        "0.96": 2,
+        "0.97": 3,
+        "0.98": 8,
+        "0.99": 16
+      },
+      "states": {
+        "YES": 32
+      }
+    }
+  },
+  "freeze_sha256": "82a2e17c5064590ce0490c08b09c827bf205d8eb6f4bb763b7fbd0c5cc21b032",
+  "limits": "Descriptive same-model same-panel judgments, not criterion redundancy, calibration, causal explanation, or generalization.",
+  "observations": 224
+}
