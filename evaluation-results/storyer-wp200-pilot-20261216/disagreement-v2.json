@@ -1,0 +1,45 @@
+{
+  "comparisons": {
+    "cwr_vs_direct": {
+      "left_correct": 0,
+      "left_correct_when_right_ties": 4,
+      "left_ties_right_strict": 0,
+      "right_correct": 5,
+      "right_correct_when_left_ties": 0,
+      "right_ties_left_strict": 10,
+      "same_prediction": 32,
+      "strict_disagreements": 5
+    },
+    "cwr_vs_words": {
+      "left_correct": 8,
+      "left_correct_when_right_ties": 0,
+      "left_ties_right_strict": 0,
+      "right_correct": 11,
+      "right_correct_when_left_ties": 0,
+      "right_ties_left_strict": 0,
+      "same_prediction": 28,
+      "strict_disagreements": 19
+    },
+    "direct_vs_words": {
+      "left_correct": 5,
+      "left_correct_when_right_ties": 0,
+      "left_ties_right_strict": 10,
+      "right_correct": 4,
+      "right_correct_when_left_ties": 3,
+      "right_ties_left_strict": 0,
+      "same_prediction": 28,
+      "strict_disagreements": 9
+    }
+  },
+  "completed_stories": 11,
+  "limitations": "Post-hoc conditional pair subsets on selected, already exposed stories and author-file reference values; pairs share stories and are dependent. Not a causal mechanism, independent confirmation, or evidence that any rule generalizes. Case 32 remains held.",
+  "planned_stories": 12,
+  "policy": "storyer_matched_disagreements_v2",
+  "predicted_pair_credits": {
+    "cwr": "29",
+    "direct": "35",
+    "words": "32"
+  },
+  "reference_tied_pairs": 8,
+  "strict_reference_pairs": 47
+}

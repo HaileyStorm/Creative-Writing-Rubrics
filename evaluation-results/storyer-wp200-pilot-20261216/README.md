@@ -13,6 +13,14 @@ Pair credit awards one point for agreement with the reference order and half a p
 
 The mechanics-omission projection changed two pair directions and improved credit by 2/47 = 0.043 over baseline, below the preselected 0.05 improvement threshold; it also fell below direct and word count. Its preselected screen therefore failed. A second frozen ladder projection gave the same ranking and pair credit as baseline in these cases. Both are fixed-verdict development projections, not new model judgments or a production rubric change.
 
+## Where predictions disagree
+
+This post-hoc diagnostic partitions the same 47 strict-reference pairs. When CWR and direct made opposite strict choices, direct agreed with the released reference in all **5/5** and CWR in **0/5**. Direct tied on 10 further pairs where CWR made a strict choice: CWR agreed on four and opposed six. Therefore a hypothetical direct-first, CWR-on-ties rule would receive **34/47**, versus direct alone **35/47**, on this sample. It was selected after these outcomes were opened and is not a proposed production rule.
+
+CWR and word count made opposite strict choices on **19** pairs; CWR agreed on eight and word count on eleven. Direct and word count made opposite strict choices on nine pairs, agreeing on five and four respectively. Direct also tied ten times when word count was strict; word count agreed on three of those ten. Disagreement subsets are conditioned on the methods and share stories, so these small counts do not establish a general advantage, explain its cause or constitute independent confirmation.
+
+[Aggregate](disagreement-v2.json) · [Reproducer](disagreement.py). Run `python disagreement.py --study-dir <private-study-dir> --source-dir <pinned-source-dir> --output <new-output.json>` with the same retained inputs described below.
+
 ## Story-level sensitivity
 
 A 10,000-draw paired bootstrap resampling the eleven matched stories gives a CWR-minus-direct pair-credit difference of −0.128 with conditional 95% percentile range [−0.371, +0.056], and CWR-minus-words −0.064 [−0.389, +0.242]. The analysis preserves the paired predictions within each sampled story, omits tied reference pairs and independently reproduces the observed 29/47, 35/47 and 32/47 counts. These ranges condition on the selected sample, the released reference values and fixed model judgments; they do not account for reader sampling, the missing case or uncertainty in source presentation, and are not population confidence guarantees.
