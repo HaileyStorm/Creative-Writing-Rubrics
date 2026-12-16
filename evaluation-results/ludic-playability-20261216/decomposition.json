@@ -1,0 +1,86 @@
+{
+  "canonical_by_alternative": {
+    "confidence": {
+      "correct__correct": 162,
+      "tie__correct": 124,
+      "tie__wrong": 68,
+      "wrong__wrong": 144
+    },
+    "direct": {
+      "correct__correct": 116,
+      "correct__tie": 33,
+      "correct__wrong": 13,
+      "tie__correct": 110,
+      "tie__tie": 47,
+      "tie__wrong": 35,
+      "wrong__correct": 67,
+      "wrong__tie": 52,
+      "wrong__wrong": 25
+    },
+    "lpi": {
+      "correct__correct": 130,
+      "correct__tie": 14,
+      "correct__wrong": 18,
+      "tie__correct": 96,
+      "tie__tie": 31,
+      "tie__wrong": 65,
+      "wrong__correct": 40,
+      "wrong__tie": 18,
+      "wrong__wrong": 86
+    },
+    "words": {
+      "correct__correct": 76,
+      "correct__tie": 3,
+      "correct__wrong": 83,
+      "tie__correct": 83,
+      "tie__tie": 2,
+      "tie__wrong": 107,
+      "wrong__correct": 66,
+      "wrong__wrong": 78
+    }
+  },
+  "criterion_state_counts": {
+    "artifact.support.character_sheet.agency": {
+      "YES": 33
+    },
+    "artifact.support.character_sheet.arc": {
+      "CANNOT_ASSESS": 1,
+      "NO": 5,
+      "YES": 27
+    },
+    "artifact.support.character_sheet.behavior": {
+      "YES": 33
+    },
+    "artifact.support.character_sheet.consistency": {
+      "NO": 5,
+      "YES": 28
+    },
+    "artifact.support.character_sheet.contradiction": {
+      "YES": 33
+    },
+    "artifact.support.character_sheet.relationships": {
+      "YES": 33
+    },
+    "artifact.support.character_sheet.specificity": {
+      "YES": 33
+    },
+    "artifact.support.character_sheet.utility": {
+      "YES": 33
+    },
+    "artifact.support.character_sheet.voice": {
+      "CANNOT_ASSESS": 2,
+      "NO": 26,
+      "YES": 5
+    }
+  },
+  "frozen_inputs": {
+    "aggregate-v1.json": "d4b0c6b776498f0d12c97f03afc10b7947753469eb404a5f2b7a19991947848d",
+    "predictions-freeze-v1.json": "365862f2e43124bb6c22cda39cc7e0a271f29017e69ca07f6d74fe84291f5c3f",
+    "reference-projection-v1.json": "b1cb0785617f1b42692f616f4c60f4a6932751b7f75557e13b5a5b487595cf82"
+  },
+  "limitations": "Post-hoc descriptive analysis of previously exposed ratings and judgments. Pairs share cases and raters may overlap. Criteria are character-sheet checks, not direct playability measurements. No independent confirmation or causal attribution.",
+  "matched_cases": 33,
+  "policy": "ludic_posthoc_error_decomposition_v1",
+  "reference_ties": 30,
+  "strict_pairs": 498
+}
