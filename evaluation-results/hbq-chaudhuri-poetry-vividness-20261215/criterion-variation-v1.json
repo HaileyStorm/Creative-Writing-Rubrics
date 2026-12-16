@@ -1,0 +1,70 @@
+{
+  "cases": 25,
+  "fixed_weights": {
+    "compression": "2.25",
+    "diction": "2.25",
+    "figurative": "2.25",
+    "image_concrete": "2.25",
+    "image_relation": "2.25",
+    "no_cliche": "3.0"
+  },
+  "groups_by_no_cliche_verdict": {
+    "NO": {
+      "canonical_score_counts": {
+        "1200/19": 1,
+        "1500/19": 6
+      },
+      "cases": 7,
+      "cases_with_other_no": 1,
+      "direct_score_counts": {
+        "2": 1,
+        "4": 3,
+        "5": 2,
+        "6": 1
+      },
+      "without_cliche_score_counts": {
+        "100": 6,
+        "80": 1
+      }
+    },
+    "YES": {
+      "canonical_score_counts": {
+        "100": 17,
+        "1600/19": 1
+      },
+      "cases": 18,
+      "cases_with_other_no": 1,
+      "direct_score_counts": {
+        "2": 2,
+        "3": 3,
+        "4": 1,
+        "5": 6,
+        "6": 6
+      },
+      "without_cliche_score_counts": {
+        "100": 17,
+        "80": 1
+      }
+    }
+  },
+  "limitations": [
+    "Removing a criterion is a post-hoc arithmetic projection over the same saved verdicts, not a new rubric judgment.",
+    "Direct vividness and no-cliche assess different constructs; their distributions do not establish correctness.",
+    "Selected poems and pairs are dependent, and this does not establish human alignment or causation."
+  ],
+  "model_only_pair_counts": {
+    "all": 300,
+    "base_strict": 149,
+    "base_tie": 151,
+    "different_cliche_and_base_strict": 126,
+    "different_cliche_verdict": 126,
+    "strict_reversal": 6,
+    "strict_to_tie": 103,
+    "without_strict": 46,
+    "without_tie": 254
+  },
+  "policy": "poetry_saved_verdict_variation_v1",
+  "prediction_sha256": "2ac0e25e51f05994005514d7ded8e1caf28eccfa448f5a5d439813f9a1a47e47",
+  "provider_contact": false,
+  "reader_reference_opened": false
+}
