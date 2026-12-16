@@ -1,0 +1,102 @@
+{
+  "cohorts": {
+    "all_development": {
+      "results": {
+        "cwr_feedback_quotes": {
+          "cwr_exclusive_quotes_absent": 10,
+          "cwr_quotes_absent": 17,
+          "cwr_roots_any_absent": 11,
+          "duplicate_issue_quotes": 0,
+          "exclusive_quotes": 13,
+          "generic_exclusive_quotes_absent": 2,
+          "generic_quotes_absent": 9,
+          "generic_roots_any_absent": 8,
+          "quotes_repeated_in_original": 0,
+          "roots_with_exclusive_quotes": 11,
+          "unique_issue_quotes": 23
+        },
+        "cwr_feedback_root_comparison": {
+          "equal": 5,
+          "matched_arm_more": 7,
+          "other_arm_more": 0
+        },
+        "generic_feedback_quotes": {
+          "cwr_exclusive_quotes_absent": 2,
+          "cwr_quotes_absent": 9,
+          "cwr_roots_any_absent": 8,
+          "duplicate_issue_quotes": 0,
+          "exclusive_quotes": 14,
+          "generic_exclusive_quotes_absent": 10,
+          "generic_quotes_absent": 17,
+          "generic_roots_any_absent": 11,
+          "quotes_repeated_in_original": 0,
+          "roots_with_exclusive_quotes": 12,
+          "unique_issue_quotes": 24
+        },
+        "generic_feedback_root_comparison": {
+          "equal": 5,
+          "matched_arm_more": 7,
+          "other_arm_more": 0
+        }
+      },
+      "roots": 12,
+      "shared_exact_quotes": 10
+    },
+    "clean_execution": {
+      "results": {
+        "cwr_feedback_quotes": {
+          "cwr_exclusive_quotes_absent": 7,
+          "cwr_quotes_absent": 12,
+          "cwr_roots_any_absent": 7,
+          "duplicate_issue_quotes": 0,
+          "exclusive_quotes": 8,
+          "generic_exclusive_quotes_absent": 2,
+          "generic_quotes_absent": 7,
+          "generic_roots_any_absent": 6,
+          "quotes_repeated_in_original": 0,
+          "roots_with_exclusive_quotes": 7,
+          "unique_issue_quotes": 15
+        },
+        "cwr_feedback_root_comparison": {
+          "equal": 4,
+          "matched_arm_more": 4,
+          "other_arm_more": 0
+        },
+        "generic_feedback_quotes": {
+          "cwr_exclusive_quotes_absent": 2,
+          "cwr_quotes_absent": 7,
+          "cwr_roots_any_absent": 6,
+          "duplicate_issue_quotes": 0,
+          "exclusive_quotes": 9,
+          "generic_exclusive_quotes_absent": 8,
+          "generic_quotes_absent": 13,
+          "generic_roots_any_absent": 7,
+          "quotes_repeated_in_original": 0,
+          "roots_with_exclusive_quotes": 8,
+          "unique_issue_quotes": 16
+        },
+        "generic_feedback_root_comparison": {
+          "equal": 3,
+          "matched_arm_more": 5,
+          "other_arm_more": 0
+        }
+      },
+      "roots": 8,
+      "shared_exact_quotes": 7
+    }
+  },
+  "inputs_sha256": {
+    "feedback-development.json": "6bfa5d37bb749760fcf55fc7bc8815d251ff3c76ce99e549ce5c55f693c3e412",
+    "originals-development.json": "ce93d077f0543466f2bf602b3b2801496590a70fbc1fd2c8a61b621d157bf2a2",
+    "revisions-development.json": "3785df7cd277d4a36b91af24f956e9bde9bc2c229c89d4dffc68f9142c48b162",
+    "revisions-summary.json": "c5d7289c9b6c81e9552452f9960826f2839c94caef5432c9c57099a0f2685687"
+  },
+  "limitations": [
+    "Post-hoc selected synthetic development roots, not human validation or a controlled causal estimate.",
+    "Exact substring absence can reflect wording, punctuation, deletion, relocation or transcription; it does not establish that an issue was fixed or quality improved.",
+    "Feedback arms identify potentially different or overlapping passages. Quotes within a root are dependent; root comparisons use each root equally.",
+    "The four excerpt roots have the documented generic-arm execution exception; clean subset excludes all four.",
+    "Revisions were produced by the same provider/model family as feedback; no new evaluation or model contact."
+  ],
+  "policy": "p5_revision_exact_quote_persistence_v1"
+}
