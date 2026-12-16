@@ -1,0 +1,37 @@
+{
+  "blind_agent_review": "Eight intended classifications matched; alternative artistic readings were noted.",
+  "control_sha256": "2289c6ac6d4abbc18e6c631779be4c67e65efedf2d12d522ae312bae3cb187fc",
+  "counterexample": {
+    "economy": "tie",
+    "lower_repetition": "static",
+    "paired_two_order": "functional"
+  },
+  "economy_endpoints_0_100": {
+    "ceiling": 6
+  },
+  "economy_pair_outcomes": {
+    "functional": 2,
+    "tie": 2
+  },
+  "economy_predictions_sha256": "d15039e32757b5765bfe9daea55413ec0b84051633cb4516ca7c240632180965",
+  "limitations": [
+    "Four constructed pairs and an agent review are not human-quality labels or independent confirmation.",
+    "Only one pair reverses the lexical cue; format and question content differ.",
+    "Repeated words can have valid literary function; intended role change is not overall artistic merit."
+  ],
+  "lower_repetition_pair_outcomes": {
+    "functional": 3,
+    "static": 1
+  },
+  "pair_orders": 8,
+  "paired_order_choices": {
+    "functional": 8
+  },
+  "paired_predictions_sha256": "5159e06c4af3abf58e322f5992384f69d1cb3d4772f17f2532770f6a442914b5",
+  "paired_two_order_outcomes": {
+    "functional": 4
+  },
+  "pairs": 4,
+  "policy": "refrain_confound_synthetic_development_v1",
+  "stories": 8
+}
