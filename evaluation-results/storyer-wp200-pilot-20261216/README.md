@@ -13,6 +13,12 @@ Pair credit awards one point for agreement with the reference order and half a p
 
 The mechanics-omission projection changed two pair directions and improved credit by 2/47 = 0.043 over baseline, below the preselected 0.05 improvement threshold; it also fell below direct and word count. Its preselected screen therefore failed. A second frozen ladder projection gave the same ranking and pair credit as baseline in these cases. Both are fixed-verdict development projections, not new model judgments or a production rubric change.
 
+## Matched score distributions
+
+Among the same eleven stories, CWR produced eleven distinct values and no ties among all 55 story pairs. None was at or within 5% of either endpoint of its 0–100 scale. The direct 1–5 rating used four values: two scores of 1, three of 2, four of 3 and two of 4. Thus two of eleven were at the floor, none at the ceiling, and eleven of 55 pairs tied; ten of those ties occur among the 47 strict-reference pairs in the table above. With a discrete 1–5 scale the inclusive 5%-of-range endpoint count equals the exact endpoint count. Word count has no fixed scale endpoints. This selected development sample does not establish population saturation or calibrated quality.
+
+[Aggregate](score-distribution.json) · [Reproducer](score_distribution.py). Run `python score_distribution.py <private-prediction-freeze.json>` using the retained, hash-pinned freeze; output contains aggregate counts only.
+
 ## Where predictions disagree
 
 This post-hoc diagnostic partitions the same 47 strict-reference pairs. When CWR and direct made opposite strict choices, direct agreed with the released reference in all **5/5** and CWR in **0/5**. Direct tied on 10 further pairs where CWR made a strict choice: CWR agreed on four and opposed six. Therefore a hypothetical direct-first, CWR-on-ties rule would receive **34/47**, versus direct alone **35/47**, on this sample. It was selected after these outcomes were opened and is not a proposed production rule.

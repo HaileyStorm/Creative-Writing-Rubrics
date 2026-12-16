@@ -1,0 +1,41 @@
+{
+  "freeze_sha256": "f4a9cfe0d6dbc754cbf91b3966be444bc995381bc985da6d6850756f318a8941",
+  "limitations": "Same selected development sample, not calibrated quality, population saturation, or independent confirmation. Near-endpoint thresholds are inclusive. The direct scale is discrete; word count has no fixed scale endpoints. Pair ties include reference ties.",
+  "matched": 11,
+  "planned": 12,
+  "policy": "storyer_matched_score_distribution_v1",
+  "scales": {
+    "cwr": {
+      "distinct": 11,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "n": 11,
+      "scale": [
+        0,
+        100
+      ],
+      "tied_pairs_all_55": 0,
+      "within_5_percent_ceiling": 0,
+      "within_5_percent_floor": 0
+    },
+    "direct": {
+      "distinct": 4,
+      "exact_ceiling": 0,
+      "exact_floor": 2,
+      "n": 11,
+      "scale": [
+        1,
+        5
+      ],
+      "score_counts": {
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 2
+      },
+      "tied_pairs_all_55": 11,
+      "within_5_percent_ceiling": 0,
+      "within_5_percent_floor": 2
+    }
+  }
+}
