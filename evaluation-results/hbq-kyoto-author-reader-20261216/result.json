@@ -1,0 +1,1106 @@
+{
+  "human_rows": 115,
+  "stories": 12,
+  "model_conditions": [
+    {
+      "label": "GPT-4.1",
+      "model_id": "gpt-4.1",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.4747010960639216,
+          "mean": 5.5,
+          "floor_1": 0,
+          "ceiling_7": 0,
+          "unique": 2,
+          "tied_pairs": 39,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 22,
+            "opposite": 5,
+            "model_ties": 38,
+            "tie_half_credit": 0.6307692307692307
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 7,
+            "opposite": 2,
+            "model_ties": 9,
+            "tie_half_credit": 0.6388888888888888
+          }
+        },
+        "V_Style": {
+          "rho": 0.4475633910915675,
+          "mean": 6.5,
+          "floor_1": 0,
+          "ceiling_7": 9,
+          "unique": 2,
+          "tied_pairs": 39,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 21,
+            "opposite": 5,
+            "model_ties": 38,
+            "tie_half_credit": 0.625
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 8,
+            "opposite": 1,
+            "model_ties": 9,
+            "tie_half_credit": 0.6944444444444444
+          }
+        }
+      }
+    },
+    {
+      "label": "GPT-5.4 (high reasoning)",
+      "model_id": "gpt-5.4",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.3843858292672456,
+          "mean": 5.25,
+          "floor_1": 0,
+          "ceiling_7": 0,
+          "unique": 4,
+          "tied_pairs": 29,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 26,
+            "opposite": 11,
+            "model_ties": 28,
+            "tie_half_credit": 0.6153846153846154
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 7,
+            "opposite": 4,
+            "model_ties": 7,
+            "tie_half_credit": 0.5833333333333334
+          }
+        },
+        "V_Style": {
+          "rho": 0.27683883470930076,
+          "mean": 6.0,
+          "floor_1": 0,
+          "ceiling_7": 5,
+          "unique": 4,
+          "tied_pairs": 17,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 30,
+            "opposite": 18,
+            "model_ties": 16,
+            "tie_half_credit": 0.59375
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 10,
+            "opposite": 5,
+            "model_ties": 3,
+            "tie_half_credit": 0.6388888888888888
+          }
+        }
+      }
+    },
+    {
+      "label": "GPT-5.4 (medium reasoning)",
+      "model_id": "gpt-5.4",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.5303144222973238,
+          "mean": 5.333333333333333,
+          "floor_1": 0,
+          "ceiling_7": 0,
+          "unique": 3,
+          "tied_pairs": 37,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 24,
+            "opposite": 5,
+            "model_ties": 36,
+            "tie_half_credit": 0.6461538461538462
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 7,
+            "opposite": 2,
+            "model_ties": 9,
+            "tie_half_credit": 0.6388888888888888
+          }
+        },
+        "V_Style": {
+          "rho": 0.22614965744152937,
+          "mean": 5.916666666666667,
+          "floor_1": 0,
+          "ceiling_7": 5,
+          "unique": 3,
+          "tied_pairs": 19,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 28,
+            "opposite": 18,
+            "model_ties": 18,
+            "tie_half_credit": 0.578125
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 10,
+            "opposite": 5,
+            "model_ties": 3,
+            "tie_half_credit": 0.6388888888888888
+          }
+        }
+      }
+    },
+    {
+      "label": "GPT-5.4 (no reasoning)",
+      "model_id": "gpt-5.4",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.4462218579164041,
+          "mean": 5.416666666666667,
+          "floor_1": 0,
+          "ceiling_7": 0,
+          "unique": 3,
+          "tied_pairs": 31,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 26,
+            "opposite": 9,
+            "model_ties": 30,
+            "tie_half_credit": 0.6307692307692307
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 8,
+            "opposite": 3,
+            "model_ties": 7,
+            "tie_half_credit": 0.6388888888888888
+          }
+        },
+        "V_Style": {
+          "rho": 0.23923269547533685,
+          "mean": 5.833333333333333,
+          "floor_1": 0,
+          "ceiling_7": 4,
+          "unique": 3,
+          "tied_pairs": 19,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 28,
+            "opposite": 18,
+            "model_ties": 18,
+            "tie_half_credit": 0.578125
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 10,
+            "opposite": 5,
+            "model_ties": 3,
+            "tie_half_credit": 0.6388888888888888
+          }
+        }
+      }
+    },
+    {
+      "label": "Gemini 2.5 Pro",
+      "model_id": "gemini-2.5-pro",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.5054710423544255,
+          "mean": 6.083333333333333,
+          "floor_1": 0,
+          "ceiling_7": 7,
+          "unique": 3,
+          "tied_pairs": 25,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 32,
+            "opposite": 9,
+            "model_ties": 24,
+            "tie_half_credit": 0.676923076923077
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 10,
+            "opposite": 3,
+            "model_ties": 5,
+            "tie_half_credit": 0.6944444444444444
+          }
+        },
+        "V_Style": {
+          "rho": 0.22750947975915572,
+          "mean": 6.833333333333333,
+          "floor_1": 0,
+          "ceiling_7": 10,
+          "unique": 2,
+          "tied_pairs": 46,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 13,
+            "opposite": 6,
+            "model_ties": 45,
+            "tie_half_credit": 0.5546875
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 5,
+            "opposite": 1,
+            "model_ties": 12,
+            "tie_half_credit": 0.6111111111111112
+          }
+        }
+      }
+    },
+    {
+      "label": "Gemini 2.5 Pro (budget=128)",
+      "model_id": "gemini-2.5-pro",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.4462218579164041,
+          "mean": 6.583333333333333,
+          "floor_1": 0,
+          "ceiling_7": 8,
+          "unique": 3,
+          "tied_pairs": 31,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 26,
+            "opposite": 9,
+            "model_ties": 30,
+            "tie_half_credit": 0.6307692307692307
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 8,
+            "opposite": 2,
+            "model_ties": 8,
+            "tie_half_credit": 0.6666666666666666
+          }
+        },
+        "V_Style": {
+          "rho": 0.4475633910915675,
+          "mean": 6.75,
+          "floor_1": 0,
+          "ceiling_7": 9,
+          "unique": 2,
+          "tied_pairs": 39,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 21,
+            "opposite": 5,
+            "model_ties": 38,
+            "tie_half_credit": 0.625
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 8,
+            "opposite": 1,
+            "model_ties": 9,
+            "tie_half_credit": 0.6944444444444444
+          }
+        }
+      }
+    },
+    {
+      "label": "Gemini 2.5 Pro (budget=32768)",
+      "model_id": "gemini-2.5-pro",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.2596894231408512,
+          "mean": 6.333333333333333,
+          "floor_1": 0,
+          "ceiling_7": 8,
+          "unique": 3,
+          "tied_pairs": 30,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 23,
+            "opposite": 13,
+            "model_ties": 29,
+            "tie_half_credit": 0.5769230769230769
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 6,
+            "opposite": 4,
+            "model_ties": 8,
+            "tie_half_credit": 0.5555555555555556
+          }
+        },
+        "V_Style": {
+          "rho": 0.37880238982021225,
+          "mean": 6.666666666666667,
+          "floor_1": 0,
+          "ceiling_7": 9,
+          "unique": 3,
+          "tied_pairs": 37,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 21,
+            "opposite": 7,
+            "model_ties": 36,
+            "tie_half_credit": 0.609375
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 8,
+            "opposite": 1,
+            "model_ties": 9,
+            "tie_half_credit": 0.6944444444444444
+          }
+        }
+      }
+    },
+    {
+      "label": "Gemini 3 Pro Preview",
+      "model_id": "gemini-3-pro-preview",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.5241171578766745,
+          "mean": 5.25,
+          "floor_1": 0,
+          "ceiling_7": 0,
+          "unique": 4,
+          "tied_pairs": 36,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 24,
+            "opposite": 6,
+            "model_ties": 35,
+            "tie_half_credit": 0.6384615384615384
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 7,
+            "opposite": 2,
+            "model_ties": 9,
+            "tie_half_credit": 0.6388888888888888
+          }
+        },
+        "V_Style": {
+          "rho": 0.2564010683884799,
+          "mean": 5.916666666666667,
+          "floor_1": 0,
+          "ceiling_7": 4,
+          "unique": 4,
+          "tied_pairs": 17,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 29,
+            "opposite": 19,
+            "model_ties": 16,
+            "tie_half_credit": 0.578125
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 9,
+            "opposite": 6,
+            "model_ties": 3,
+            "tie_half_credit": 0.5833333333333334
+          }
+        }
+      }
+    },
+    {
+      "label": "Gemini 3 Pro Preview (budget=128)",
+      "model_id": "gemini-3-pro-preview",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.36976245532773083,
+          "mean": 5.5,
+          "floor_1": 0,
+          "ceiling_7": 1,
+          "unique": 4,
+          "tied_pairs": 29,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 25,
+            "opposite": 11,
+            "model_ties": 29,
+            "tie_half_credit": 0.6076923076923076
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 8,
+            "opposite": 3,
+            "model_ties": 7,
+            "tie_half_credit": 0.6388888888888888
+          }
+        },
+        "V_Style": {
+          "rho": 0.23596330206765903,
+          "mean": 6.0,
+          "floor_1": 0,
+          "ceiling_7": 4,
+          "unique": 4,
+          "tied_pairs": 17,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 29,
+            "opposite": 19,
+            "model_ties": 16,
+            "tie_half_credit": 0.578125
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 9,
+            "opposite": 6,
+            "model_ties": 3,
+            "tie_half_credit": 0.5833333333333334
+          }
+        }
+      }
+    },
+    {
+      "label": "Gemini 3.1 Pro (high)",
+      "model_id": "gemini-3.1-pro-preview",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.5241171578766745,
+          "mean": 5.5,
+          "floor_1": 0,
+          "ceiling_7": 0,
+          "unique": 4,
+          "tied_pairs": 36,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 24,
+            "opposite": 6,
+            "model_ties": 35,
+            "tie_half_credit": 0.6384615384615384
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 7,
+            "opposite": 2,
+            "model_ties": 9,
+            "tie_half_credit": 0.6388888888888888
+          }
+        },
+        "V_Style": {
+          "rho": 0.15133286975101903,
+          "mean": 5.916666666666667,
+          "floor_1": 0,
+          "ceiling_7": 3,
+          "unique": 4,
+          "tied_pairs": 19,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 26,
+            "opposite": 20,
+            "model_ties": 18,
+            "tie_half_credit": 0.546875
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 9,
+            "opposite": 6,
+            "model_ties": 3,
+            "tie_half_credit": 0.5833333333333334
+          }
+        }
+      }
+    },
+    {
+      "label": "Gemini 3.1 Pro (low)",
+      "model_id": "gemini-3.1-pro-preview",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.6643189875379572,
+          "mean": 5.416666666666667,
+          "floor_1": 0,
+          "ceiling_7": 0,
+          "unique": 4,
+          "tied_pairs": 29,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 32,
+            "opposite": 5,
+            "model_ties": 28,
+            "tie_half_credit": 0.7076923076923077
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 9,
+            "opposite": 2,
+            "model_ties": 7,
+            "tie_half_credit": 0.6944444444444444
+          }
+        },
+        "V_Style": {
+          "rho": 0.36622741731993896,
+          "mean": 5.75,
+          "floor_1": 0,
+          "ceiling_7": 1,
+          "unique": 4,
+          "tied_pairs": 29,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 25,
+            "opposite": 10,
+            "model_ties": 29,
+            "tie_half_credit": 0.6171875
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 8,
+            "opposite": 3,
+            "model_ties": 7,
+            "tie_half_credit": 0.6388888888888888
+          }
+        }
+      }
+    },
+    {
+      "label": "Gemini 3.1 Pro (medium)",
+      "model_id": "gemini-3.1-pro-preview",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.2875403029791138,
+          "mean": 5.333333333333333,
+          "floor_1": 0,
+          "ceiling_7": 0,
+          "unique": 3,
+          "tied_pairs": 27,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 25,
+            "opposite": 14,
+            "model_ties": 26,
+            "tie_half_credit": 0.5846153846153846
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 7,
+            "opposite": 4,
+            "model_ties": 7,
+            "tie_half_credit": 0.5833333333333334
+          }
+        },
+        "V_Style": {
+          "rho": 0.15133286975101903,
+          "mean": 5.916666666666667,
+          "floor_1": 0,
+          "ceiling_7": 3,
+          "unique": 4,
+          "tied_pairs": 19,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 26,
+            "opposite": 20,
+            "model_ties": 18,
+            "tie_half_credit": 0.546875
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 9,
+            "opposite": 6,
+            "model_ties": 3,
+            "tie_half_credit": 0.5833333333333334
+          }
+        }
+      }
+    },
+    {
+      "label": "Llama 3.1 70B",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.2928009619133792,
+          "mean": 5.25,
+          "floor_1": 0,
+          "ceiling_7": 2,
+          "unique": 5,
+          "tied_pairs": 17,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 30,
+            "opposite": 18,
+            "model_ties": 17,
+            "tie_half_credit": 0.5923076923076923
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 9,
+            "opposite": 5,
+            "model_ties": 4,
+            "tie_half_credit": 0.6111111111111112
+          }
+        },
+        "V_Style": {
+          "rho": 0.37880238982021225,
+          "mean": 6.666666666666667,
+          "floor_1": 0,
+          "ceiling_7": 9,
+          "unique": 3,
+          "tied_pairs": 37,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 21,
+            "opposite": 7,
+            "model_ties": 36,
+            "tie_half_credit": 0.609375
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 8,
+            "opposite": 1,
+            "model_ties": 9,
+            "tie_half_credit": 0.6944444444444444
+          }
+        }
+      }
+    },
+    {
+      "label": "Llama 3.1 8B",
+      "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.26113167749133537,
+          "mean": 4.5,
+          "floor_1": 0,
+          "ceiling_7": 0,
+          "unique": 4,
+          "tied_pairs": 29,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 23,
+            "opposite": 13,
+            "model_ties": 29,
+            "tie_half_credit": 0.5769230769230769
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 7,
+            "opposite": 4,
+            "model_ties": 7,
+            "tie_half_credit": 0.5833333333333334
+          }
+        },
+        "V_Style": {
+          "rho": 0.38226530128090397,
+          "mean": 6.5,
+          "floor_1": 0,
+          "ceiling_7": 9,
+          "unique": 4,
+          "tied_pairs": 36,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 22,
+            "opposite": 7,
+            "model_ties": 35,
+            "tie_half_credit": 0.6171875
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 8,
+            "opposite": 1,
+            "model_ties": 9,
+            "tie_half_credit": 0.6944444444444444
+          }
+        }
+      }
+    },
+    {
+      "label": "Phi-4 (standard)",
+      "model_id": "microsoft/phi-4",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.06882472016116853,
+          "mean": 5.333333333333333,
+          "floor_1": 0,
+          "ceiling_7": 0,
+          "unique": 3,
+          "tied_pairs": 22,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 23,
+            "opposite": 21,
+            "model_ties": 21,
+            "tie_half_credit": 0.5153846153846153
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 7,
+            "opposite": 7,
+            "model_ties": 4,
+            "tie_half_credit": 0.5
+          }
+        },
+        "V_Style": {
+          "rho": 0.11990802421981804,
+          "mean": 6.0,
+          "floor_1": 0,
+          "ceiling_7": 3,
+          "unique": 3,
+          "tied_pairs": 21,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 24,
+            "opposite": 20,
+            "model_ties": 20,
+            "tie_half_credit": 0.53125
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 9,
+            "opposite": 6,
+            "model_ties": 3,
+            "tie_half_credit": 0.5833333333333334
+          }
+        }
+      }
+    },
+    {
+      "label": "Qwen 3 32B (thinking_off)",
+      "model_id": "Qwen/Qwen3-32B",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.4363246196821853,
+          "mean": 6.0,
+          "floor_1": 0,
+          "ceiling_7": 6,
+          "unique": 4,
+          "tied_pairs": 18,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 34,
+            "opposite": 13,
+            "model_ties": 18,
+            "tie_half_credit": 0.6615384615384615
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 10,
+            "opposite": 4,
+            "model_ties": 4,
+            "tie_half_credit": 0.6666666666666666
+          }
+        },
+        "V_Style": {
+          "rho": 0.24458860969514112,
+          "mean": 6.583333333333333,
+          "floor_1": 0,
+          "ceiling_7": 8,
+          "unique": 3,
+          "tied_pairs": 31,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 22,
+            "opposite": 12,
+            "model_ties": 30,
+            "tie_half_credit": 0.578125
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 7,
+            "opposite": 3,
+            "model_ties": 8,
+            "tie_half_credit": 0.6111111111111112
+          }
+        }
+      }
+    },
+    {
+      "label": "Qwen 3 32B (thinking_on)",
+      "model_id": "Qwen/Qwen3-32B",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.5834853024210577,
+          "mean": 6.166666666666667,
+          "floor_1": 0,
+          "ceiling_7": 8,
+          "unique": 5,
+          "tied_pairs": 28,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 31,
+            "opposite": 7,
+            "model_ties": 27,
+            "tie_half_credit": 0.6846153846153846
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 9,
+            "opposite": 2,
+            "model_ties": 7,
+            "tie_half_credit": 0.6944444444444444
+          }
+        },
+        "V_Style": {
+          "rho": 0.4827420699538071,
+          "mean": 6.583333333333333,
+          "floor_1": 0,
+          "ceiling_7": 9,
+          "unique": 3,
+          "tied_pairs": 37,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 23,
+            "opposite": 5,
+            "model_ties": 36,
+            "tie_half_credit": 0.640625
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 8,
+            "opposite": 1,
+            "model_ties": 9,
+            "tie_half_credit": 0.6944444444444444
+          }
+        }
+      }
+    },
+    {
+      "label": "Qwen 3 8B (thinking_off)",
+      "model_id": "Qwen/Qwen3-8B",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.2064741604835056,
+          "mean": 5.833333333333333,
+          "floor_1": 0,
+          "ceiling_7": 2,
+          "unique": 3,
+          "tied_pairs": 22,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 26,
+            "opposite": 17,
+            "model_ties": 22,
+            "tie_half_credit": 0.5692307692307692
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 8,
+            "opposite": 5,
+            "model_ties": 5,
+            "tie_half_credit": 0.5833333333333334
+          }
+        },
+        "V_Style": {
+          "rho": 0.19689786601852566,
+          "mean": 6.75,
+          "floor_1": 0,
+          "ceiling_7": 10,
+          "unique": 3,
+          "tied_pairs": 45,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 13,
+            "opposite": 7,
+            "model_ties": 44,
+            "tie_half_credit": 0.546875
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 5,
+            "opposite": 1,
+            "model_ties": 12,
+            "tie_half_credit": 0.6111111111111112
+          }
+        }
+      }
+    },
+    {
+      "label": "Qwen 3 8B (thinking_on)",
+      "model_id": "Qwen/Qwen3-8B",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.27359422722270776,
+          "mean": 5.75,
+          "floor_1": 0,
+          "ceiling_7": 3,
+          "unique": 3,
+          "tied_pairs": 21,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 28,
+            "opposite": 17,
+            "model_ties": 20,
+            "tie_half_credit": 0.5846153846153846
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 9,
+            "opposite": 6,
+            "model_ties": 3,
+            "tie_half_credit": 0.5833333333333334
+          }
+        },
+        "V_Style": {
+          "rho": 0.4329269677157226,
+          "mean": 6.5,
+          "floor_1": 0,
+          "ceiling_7": 9,
+          "unique": 4,
+          "tied_pairs": 36,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 22,
+            "opposite": 7,
+            "model_ties": 35,
+            "tie_half_credit": 0.6171875
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 8,
+            "opposite": 1,
+            "model_ties": 9,
+            "tie_half_credit": 0.6944444444444444
+          }
+        }
+      }
+    },
+    {
+      "label": "o4-mini (reasoning)",
+      "model_id": "o4-mini",
+      "n": 12,
+      "axes": {
+        "O_Enjoyment": {
+          "rho": 0.31706247666934423,
+          "mean": 5.083333333333333,
+          "floor_1": 0,
+          "ceiling_7": 0,
+          "unique": 5,
+          "tied_pairs": 22,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 1,
+            "same": 28,
+            "opposite": 16,
+            "model_ties": 21,
+            "tie_half_credit": 0.5923076923076923
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 8,
+            "opposite": 5,
+            "model_ties": 5,
+            "tie_half_credit": 0.5833333333333334
+          }
+        },
+        "V_Style": {
+          "rho": 0.24604903486459692,
+          "mean": 5.666666666666667,
+          "floor_1": 0,
+          "ceiling_7": 4,
+          "unique": 5,
+          "tied_pairs": 13,
+          "all_pairs": {
+            "pairs": 66,
+            "reference_ties": 2,
+            "same": 31,
+            "opposite": 21,
+            "model_ties": 12,
+            "tie_half_credit": 0.578125
+          },
+          "within_topic_pairs": {
+            "pairs": 18,
+            "reference_ties": 0,
+            "same": 10,
+            "opposite": 6,
+            "model_ties": 2,
+            "tie_half_credit": 0.6111111111111112
+          }
+        }
+      }
+    }
+  ]
+}
