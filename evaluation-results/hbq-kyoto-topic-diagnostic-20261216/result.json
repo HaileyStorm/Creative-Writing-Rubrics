@@ -1,0 +1,1451 @@
+{
+  "stories": 12,
+  "topics": 3,
+  "reader_rows": 115,
+  "methods": {
+    "author:GPT-4.1|gpt-4.1": {
+      "O_Enjoyment": {
+        "rho": 0.4747010960639216,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 7,
+          "oppose": 2,
+          "method_ties": 9,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6388888888888888
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 15,
+          "oppose": 3,
+          "method_ties": 29,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.6276595744680851
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 22,
+          "oppose": 5,
+          "method_ties": 38,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.6307692307692307
+        }
+      },
+      "V_Style": {
+        "rho": 0.4475633910915675,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 8,
+          "oppose": 1,
+          "method_ties": 9,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6944444444444444
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 13,
+          "oppose": 4,
+          "method_ties": 29,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5978260869565217
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 21,
+          "oppose": 5,
+          "method_ties": 38,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.625
+        }
+      }
+    },
+    "author:GPT-5.4 (high reasoning)|gpt-5.4": {
+      "O_Enjoyment": {
+        "rho": 0.3843858292672456,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 7,
+          "oppose": 4,
+          "method_ties": 7,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5833333333333334
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 19,
+          "oppose": 7,
+          "method_ties": 21,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.6276595744680851
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 26,
+          "oppose": 11,
+          "method_ties": 28,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.6153846153846154
+        }
+      },
+      "V_Style": {
+        "rho": 0.27683883470930076,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 10,
+          "oppose": 5,
+          "method_ties": 3,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6388888888888888
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 20,
+          "oppose": 13,
+          "method_ties": 13,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5760869565217391
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 30,
+          "oppose": 18,
+          "method_ties": 16,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.59375
+        }
+      }
+    },
+    "author:GPT-5.4 (medium reasoning)|gpt-5.4": {
+      "O_Enjoyment": {
+        "rho": 0.5303144222973238,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 7,
+          "oppose": 2,
+          "method_ties": 9,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6388888888888888
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 17,
+          "oppose": 3,
+          "method_ties": 27,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.648936170212766
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 24,
+          "oppose": 5,
+          "method_ties": 36,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.6461538461538462
+        }
+      },
+      "V_Style": {
+        "rho": 0.22614965744152937,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 10,
+          "oppose": 5,
+          "method_ties": 3,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6388888888888888
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 18,
+          "oppose": 13,
+          "method_ties": 15,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5543478260869565
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 28,
+          "oppose": 18,
+          "method_ties": 18,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.578125
+        }
+      }
+    },
+    "author:GPT-5.4 (no reasoning)|gpt-5.4": {
+      "O_Enjoyment": {
+        "rho": 0.4462218579164041,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 8,
+          "oppose": 3,
+          "method_ties": 7,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6388888888888888
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 18,
+          "oppose": 6,
+          "method_ties": 23,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.6276595744680851
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 26,
+          "oppose": 9,
+          "method_ties": 30,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.6307692307692307
+        }
+      },
+      "V_Style": {
+        "rho": 0.23923269547533685,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 10,
+          "oppose": 5,
+          "method_ties": 3,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6388888888888888
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 18,
+          "oppose": 13,
+          "method_ties": 15,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5543478260869565
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 28,
+          "oppose": 18,
+          "method_ties": 18,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.578125
+        }
+      }
+    },
+    "author:Gemini 2.5 Pro (budget=128)|gemini-2.5-pro": {
+      "O_Enjoyment": {
+        "rho": 0.4462218579164041,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 8,
+          "oppose": 2,
+          "method_ties": 8,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6666666666666666
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 18,
+          "oppose": 7,
+          "method_ties": 22,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.6170212765957447
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 26,
+          "oppose": 9,
+          "method_ties": 30,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.6307692307692307
+        }
+      },
+      "V_Style": {
+        "rho": 0.4475633910915675,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 8,
+          "oppose": 1,
+          "method_ties": 9,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6944444444444444
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 13,
+          "oppose": 4,
+          "method_ties": 29,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5978260869565217
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 21,
+          "oppose": 5,
+          "method_ties": 38,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.625
+        }
+      }
+    },
+    "author:Gemini 2.5 Pro (budget=32768)|gemini-2.5-pro": {
+      "O_Enjoyment": {
+        "rho": 0.2596894231408512,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 6,
+          "oppose": 4,
+          "method_ties": 8,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5555555555555556
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 17,
+          "oppose": 9,
+          "method_ties": 21,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.5851063829787234
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 23,
+          "oppose": 13,
+          "method_ties": 29,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.5769230769230769
+        }
+      },
+      "V_Style": {
+        "rho": 0.37880238982021225,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 8,
+          "oppose": 1,
+          "method_ties": 9,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6944444444444444
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 13,
+          "oppose": 6,
+          "method_ties": 27,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5760869565217391
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 21,
+          "oppose": 7,
+          "method_ties": 36,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.609375
+        }
+      }
+    },
+    "author:Gemini 2.5 Pro|gemini-2.5-pro": {
+      "O_Enjoyment": {
+        "rho": 0.5054710423544255,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 10,
+          "oppose": 3,
+          "method_ties": 5,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6944444444444444
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 22,
+          "oppose": 6,
+          "method_ties": 19,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.6702127659574468
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 32,
+          "oppose": 9,
+          "method_ties": 24,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.676923076923077
+        }
+      },
+      "V_Style": {
+        "rho": 0.22750947975915572,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 5,
+          "oppose": 1,
+          "method_ties": 12,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6111111111111112
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 8,
+          "oppose": 5,
+          "method_ties": 33,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.532608695652174
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 13,
+          "oppose": 6,
+          "method_ties": 45,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.5546875
+        }
+      }
+    },
+    "author:Gemini 3 Pro Preview (budget=128)|gemini-3-pro-preview": {
+      "O_Enjoyment": {
+        "rho": 0.36976245532773083,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 8,
+          "oppose": 3,
+          "method_ties": 7,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6388888888888888
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 17,
+          "oppose": 8,
+          "method_ties": 22,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.5957446808510638
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 25,
+          "oppose": 11,
+          "method_ties": 29,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.6076923076923076
+        }
+      },
+      "V_Style": {
+        "rho": 0.23596330206765903,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 9,
+          "oppose": 6,
+          "method_ties": 3,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5833333333333334
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 20,
+          "oppose": 13,
+          "method_ties": 13,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5760869565217391
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 29,
+          "oppose": 19,
+          "method_ties": 16,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.578125
+        }
+      }
+    },
+    "author:Gemini 3 Pro Preview|gemini-3-pro-preview": {
+      "O_Enjoyment": {
+        "rho": 0.5241171578766745,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 7,
+          "oppose": 2,
+          "method_ties": 9,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6388888888888888
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 17,
+          "oppose": 4,
+          "method_ties": 26,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.6382978723404256
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 24,
+          "oppose": 6,
+          "method_ties": 35,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.6384615384615384
+        }
+      },
+      "V_Style": {
+        "rho": 0.2564010683884799,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 9,
+          "oppose": 6,
+          "method_ties": 3,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5833333333333334
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 20,
+          "oppose": 13,
+          "method_ties": 13,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5760869565217391
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 29,
+          "oppose": 19,
+          "method_ties": 16,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.578125
+        }
+      }
+    },
+    "author:Gemini 3.1 Pro (high)|gemini-3.1-pro-preview": {
+      "O_Enjoyment": {
+        "rho": 0.5241171578766745,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 7,
+          "oppose": 2,
+          "method_ties": 9,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6388888888888888
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 17,
+          "oppose": 4,
+          "method_ties": 26,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.6382978723404256
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 24,
+          "oppose": 6,
+          "method_ties": 35,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.6384615384615384
+        }
+      },
+      "V_Style": {
+        "rho": 0.15133286975101903,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 9,
+          "oppose": 6,
+          "method_ties": 3,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5833333333333334
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 17,
+          "oppose": 14,
+          "method_ties": 15,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.532608695652174
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 26,
+          "oppose": 20,
+          "method_ties": 18,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.546875
+        }
+      }
+    },
+    "author:Gemini 3.1 Pro (low)|gemini-3.1-pro-preview": {
+      "O_Enjoyment": {
+        "rho": 0.6643189875379572,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 9,
+          "oppose": 2,
+          "method_ties": 7,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6944444444444444
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 23,
+          "oppose": 3,
+          "method_ties": 21,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.7127659574468085
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 32,
+          "oppose": 5,
+          "method_ties": 28,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.7076923076923077
+        }
+      },
+      "V_Style": {
+        "rho": 0.36622741731993896,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 8,
+          "oppose": 3,
+          "method_ties": 7,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6388888888888888
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 17,
+          "oppose": 7,
+          "method_ties": 22,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.6086956521739131
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 25,
+          "oppose": 10,
+          "method_ties": 29,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.6171875
+        }
+      }
+    },
+    "author:Gemini 3.1 Pro (medium)|gemini-3.1-pro-preview": {
+      "O_Enjoyment": {
+        "rho": 0.2875403029791138,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 7,
+          "oppose": 4,
+          "method_ties": 7,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5833333333333334
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 18,
+          "oppose": 10,
+          "method_ties": 19,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.5851063829787234
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 25,
+          "oppose": 14,
+          "method_ties": 26,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.5846153846153846
+        }
+      },
+      "V_Style": {
+        "rho": 0.15133286975101903,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 9,
+          "oppose": 6,
+          "method_ties": 3,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5833333333333334
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 17,
+          "oppose": 14,
+          "method_ties": 15,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.532608695652174
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 26,
+          "oppose": 20,
+          "method_ties": 18,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.546875
+        }
+      }
+    },
+    "author:Llama 3.1 70B|meta-llama/Llama-3.1-70B-Instruct": {
+      "O_Enjoyment": {
+        "rho": 0.2928009619133792,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 9,
+          "oppose": 5,
+          "method_ties": 4,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6111111111111112
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 21,
+          "oppose": 13,
+          "method_ties": 13,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.5851063829787234
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 30,
+          "oppose": 18,
+          "method_ties": 17,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.5923076923076923
+        }
+      },
+      "V_Style": {
+        "rho": 0.37880238982021225,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 8,
+          "oppose": 1,
+          "method_ties": 9,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6944444444444444
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 13,
+          "oppose": 6,
+          "method_ties": 27,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5760869565217391
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 21,
+          "oppose": 7,
+          "method_ties": 36,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.609375
+        }
+      }
+    },
+    "author:Llama 3.1 8B|meta-llama/Llama-3.1-8B-Instruct": {
+      "O_Enjoyment": {
+        "rho": 0.26113167749133537,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 7,
+          "oppose": 4,
+          "method_ties": 7,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5833333333333334
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 16,
+          "oppose": 9,
+          "method_ties": 22,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.574468085106383
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 23,
+          "oppose": 13,
+          "method_ties": 29,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.5769230769230769
+        }
+      },
+      "V_Style": {
+        "rho": 0.38226530128090397,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 8,
+          "oppose": 1,
+          "method_ties": 9,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6944444444444444
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 14,
+          "oppose": 6,
+          "method_ties": 26,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5869565217391305
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 22,
+          "oppose": 7,
+          "method_ties": 35,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.6171875
+        }
+      }
+    },
+    "author:Phi-4 (standard)|microsoft/phi-4": {
+      "O_Enjoyment": {
+        "rho": 0.06882472016116853,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 7,
+          "oppose": 7,
+          "method_ties": 4,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 16,
+          "oppose": 14,
+          "method_ties": 17,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.5212765957446809
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 23,
+          "oppose": 21,
+          "method_ties": 21,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.5153846153846153
+        }
+      },
+      "V_Style": {
+        "rho": 0.11990802421981804,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 9,
+          "oppose": 6,
+          "method_ties": 3,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5833333333333334
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 15,
+          "oppose": 14,
+          "method_ties": 17,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5108695652173914
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 24,
+          "oppose": 20,
+          "method_ties": 20,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.53125
+        }
+      }
+    },
+    "author:Qwen 3 32B (thinking_off)|Qwen/Qwen3-32B": {
+      "O_Enjoyment": {
+        "rho": 0.4363246196821853,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 10,
+          "oppose": 4,
+          "method_ties": 4,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6666666666666666
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 24,
+          "oppose": 9,
+          "method_ties": 14,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.6595744680851063
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 34,
+          "oppose": 13,
+          "method_ties": 18,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.6615384615384615
+        }
+      },
+      "V_Style": {
+        "rho": 0.24458860969514112,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 7,
+          "oppose": 3,
+          "method_ties": 8,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6111111111111112
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 15,
+          "oppose": 9,
+          "method_ties": 22,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5652173913043478
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 22,
+          "oppose": 12,
+          "method_ties": 30,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.578125
+        }
+      }
+    },
+    "author:Qwen 3 32B (thinking_on)|Qwen/Qwen3-32B": {
+      "O_Enjoyment": {
+        "rho": 0.5834853024210577,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 9,
+          "oppose": 2,
+          "method_ties": 7,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6944444444444444
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 22,
+          "oppose": 5,
+          "method_ties": 20,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.6808510638297872
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 31,
+          "oppose": 7,
+          "method_ties": 27,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.6846153846153846
+        }
+      },
+      "V_Style": {
+        "rho": 0.4827420699538071,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 8,
+          "oppose": 1,
+          "method_ties": 9,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6944444444444444
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 15,
+          "oppose": 4,
+          "method_ties": 27,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.6195652173913043
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 23,
+          "oppose": 5,
+          "method_ties": 36,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.640625
+        }
+      }
+    },
+    "author:Qwen 3 8B (thinking_off)|Qwen/Qwen3-8B": {
+      "O_Enjoyment": {
+        "rho": 0.2064741604835056,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 8,
+          "oppose": 5,
+          "method_ties": 5,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5833333333333334
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 18,
+          "oppose": 12,
+          "method_ties": 17,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.5638297872340425
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 26,
+          "oppose": 17,
+          "method_ties": 22,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.5692307692307692
+        }
+      },
+      "V_Style": {
+        "rho": 0.19689786601852566,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 5,
+          "oppose": 1,
+          "method_ties": 12,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6111111111111112
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 8,
+          "oppose": 6,
+          "method_ties": 32,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5217391304347826
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 13,
+          "oppose": 7,
+          "method_ties": 44,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.546875
+        }
+      }
+    },
+    "author:Qwen 3 8B (thinking_on)|Qwen/Qwen3-8B": {
+      "O_Enjoyment": {
+        "rho": 0.27359422722270776,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 9,
+          "oppose": 6,
+          "method_ties": 3,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5833333333333334
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 19,
+          "oppose": 11,
+          "method_ties": 17,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.5851063829787234
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 28,
+          "oppose": 17,
+          "method_ties": 20,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.5846153846153846
+        }
+      },
+      "V_Style": {
+        "rho": 0.4329269677157226,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 8,
+          "oppose": 1,
+          "method_ties": 9,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6944444444444444
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 14,
+          "oppose": 6,
+          "method_ties": 26,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5869565217391305
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 22,
+          "oppose": 7,
+          "method_ties": 35,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.6171875
+        }
+      }
+    },
+    "author:o4-mini (reasoning)|o4-mini": {
+      "O_Enjoyment": {
+        "rho": 0.31706247666934423,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 8,
+          "oppose": 5,
+          "method_ties": 5,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5833333333333334
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 20,
+          "oppose": 11,
+          "method_ties": 16,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.5957446808510638
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 28,
+          "oppose": 16,
+          "method_ties": 21,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.5923076923076923
+        }
+      },
+      "V_Style": {
+        "rho": 0.24604903486459692,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 10,
+          "oppose": 6,
+          "method_ties": 2,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6111111111111112
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 21,
+          "oppose": 15,
+          "method_ties": 10,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.5652173913043478
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 31,
+          "oppose": 21,
+          "method_ties": 12,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.578125
+        }
+      }
+    },
+    "hbq": {
+      "O_Enjoyment": {
+        "rho": -0.007005264683383462,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 10,
+          "oppose": 8,
+          "method_ties": 0,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5555555555555556
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 24,
+          "oppose": 23,
+          "method_ties": 0,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.5106382978723404
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 34,
+          "oppose": 31,
+          "method_ties": 0,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.5230769230769231
+        }
+      },
+      "V_Style": {
+        "rho": -0.07368466411136292,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 10,
+          "oppose": 8,
+          "method_ties": 0,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5555555555555556
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 21,
+          "oppose": 25,
+          "method_ties": 0,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.45652173913043476
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 31,
+          "oppose": 33,
+          "method_ties": 0,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.484375
+        }
+      }
+    },
+    "ttcw14": {
+      "O_Enjoyment": {
+        "rho": 0.2234168980998002,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 10,
+          "oppose": 7,
+          "method_ties": 1,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.5833333333333334
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 25,
+          "oppose": 17,
+          "method_ties": 5,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.5851063829787234
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 35,
+          "oppose": 24,
+          "method_ties": 6,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.5846153846153846
+        }
+      },
+      "V_Style": {
+        "rho": 0.18828451237444033,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 11,
+          "oppose": 6,
+          "method_ties": 1,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.6388888888888888
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 22,
+          "oppose": 19,
+          "method_ties": 5,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.532608695652174
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 33,
+          "oppose": 25,
+          "method_ties": 6,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.5625
+        }
+      }
+    },
+    "whitespace_tokens": {
+      "O_Enjoyment": {
+        "rho": 0.8491228070175438,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 14,
+          "oppose": 4,
+          "method_ties": 0,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.7777777777777778
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 1,
+          "agree": 39,
+          "oppose": 7,
+          "method_ties": 1,
+          "strict_reference_pairs": 47,
+          "half_tie_credit": 0.8404255319148937
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 1,
+          "agree": 53,
+          "oppose": 11,
+          "method_ties": 1,
+          "strict_reference_pairs": 65,
+          "half_tie_credit": 0.823076923076923
+        }
+      },
+      "V_Style": {
+        "rho": 0.6467496807061075,
+        "within": {
+          "pairs": 18,
+          "reference_ties": 0,
+          "agree": 14,
+          "oppose": 4,
+          "method_ties": 0,
+          "strict_reference_pairs": 18,
+          "half_tie_credit": 0.7777777777777778
+        },
+        "across": {
+          "pairs": 48,
+          "reference_ties": 2,
+          "agree": 33,
+          "oppose": 12,
+          "method_ties": 1,
+          "strict_reference_pairs": 46,
+          "half_tie_credit": 0.7282608695652174
+        },
+        "all": {
+          "pairs": 66,
+          "reference_ties": 2,
+          "agree": 47,
+          "oppose": 16,
+          "method_ties": 1,
+          "strict_reference_pairs": 64,
+          "half_tie_credit": 0.7421875
+        }
+      }
+    }
+  },
+  "within_cwr_vs_words": {
+    "O_Enjoyment": {
+      "cwr_correct_words_correct": 7,
+      "cwr_correct_words_wrong": 3,
+      "cwr_wrong_words_correct": 7,
+      "cwr_wrong_words_wrong": 1
+    },
+    "V_Style": {
+      "cwr_correct_words_correct": 7,
+      "cwr_correct_words_wrong": 3,
+      "cwr_wrong_words_correct": 7,
+      "cwr_wrong_words_wrong": 1
+    }
+  },
+  "within_reference_axis_order": {
+    "same": 16,
+    "opposite": 2
+  }
+}
