@@ -1,0 +1,22 @@
+# StoryER WP200: small matched development comparison
+
+This is a selected, partially exposed development comparison, not independent confirmation. Eleven of twelve planned stories have completed CWR and direct judgments. The twelfth case stopped and remains held. We compare the same eleven stories against the ordering in the authors' released WP200 correlation file; no stories or individual reference values are published here.
+
+| Method | Pair credit, 47 strict reference pairs | Predicted ties | Spearman, 11 stories |
+| --- | ---: | ---: | ---: |
+| Full CWR score | 29/47 = 0.617 | 0 | 0.340 |
+| Direct quality rating | 35/47 = 0.745 | 10 | 0.604 |
+| Word count | 32/47 = 0.681 | 0 | 0.423 |
+| Fixed-verdict CWR without mechanics | 31/47 = 0.660 | 0 | 0.395 |
+
+Pair credit awards one point for agreement with the reference order and half a point for a prediction tie; reference ties are excluded. The common eleven stories produce 55 possible pairs, eight of which tie on the released reference. Pairs share stories and are not independent observations. The direct rating exceeds CWR by 6/47 = 0.128, and word count exceeds CWR by 3/47 = 0.064, on this same subset. This small, nonrandom sample does not establish a population ranking.
+
+The mechanics-omission projection changed two pair directions and improved credit by 2/47 = 0.043 over baseline, below the preselected 0.05 improvement threshold; it also fell below direct and word count. Its preselected screen therefore failed. A second frozen ladder projection gave the same ranking and pair credit as baseline in these cases. Both are fixed-verdict development projections, not new model judgments or a production rubric change.
+
+## Reference and limitations
+
+The [StoryER paper](https://aclanthology.org/2022.emnlp-main.114.pdf) describes human ratings on a 1–5 scale. The pinned authors' released correlation file instead contains finite values in [0,1]; the authors' [evaluation code](https://github.com/sairin1202/StoryER/blob/0f59b7f04d4b37b05bdd8ff68d6728d6d97c35a3/train.py#L795) uses those stored values directly for Spearman correlation. The transformation from the described human ratings to these stored values has not been established. We therefore report only ordering-based metrics, not absolute scores, scale calibration or inferred raw reader means.
+
+The original reader expected 1–5 values, decoded the source in memory and stopped on the mismatch. A separately versioned correction accepting the observed 0–1 source scale was made **after** that exposure. The original predictions and both scoring alternatives had already been frozen; no source value, prediction, missing case, pairwise rule or verdict was changed. The corrected and original analyzers gave identical rank, tie and missingness results on a synthetic monotone-transform witness; this demonstrates the analysis property, not the historical source transformation. The complete 200-row source was decoded in memory. The 12 selected examples include five exact and seven whitespace-normalized prompt links; the original reader presentation and full context are not established. There was prior source exposure, and the source links, reader identity and model backend have not been independently authenticated. The case-32 failure remains missing, with no resend or substitution. The original nine-case worker joined successfully and all eleven completed saved receipt/score paths were locally replayed; that is not proof of remote settlement or backend identity.
+
+Pinned source SHA-256: `e11fa4ad262c0f2feb27e8458bd65e701afde2b11d4322dddafac892ad5490fa`. Frozen predictions: `f4a9cfe0d6dbc754cbf91b3966be444bc995381bc985da6d6850756f318a8941`. Local replay: `4b6516f3ace1a2e2b9c408e4b9a7336a833c975d6523cc4d1612abccbc68789d`. Aggregate analysis: `8034f5abd7c6ea8ddba41dd5c7e3a92e6e91efdae36402aca0617dea792a3ae0`. Mechanics and ladder aggregate hashes are `6665832ef7287aca87546e77416fd9fe6f0d33b9abdd35f693170cef7642bfc5` and `dacb3c633d3926d6564583ed3709c9173748765d4127a4eaff0b27946cd8b5ae`. These hashes identify retained local research artifacts; they do not make private inputs public or establish independent replication.
