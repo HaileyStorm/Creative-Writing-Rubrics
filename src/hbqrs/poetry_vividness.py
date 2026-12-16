@@ -6,6 +6,7 @@ This module does not retry, authenticate responses, or modify CWR scores.
 from __future__ import annotations
 
 from collections.abc import Callable
+from decimal import Decimal, DecimalException
 import hashlib
 import json
 from typing import Any
@@ -15,7 +16,8 @@ from jsonschema.exceptions import ValidationError
 
 from hbqrs.paths import examples_dir
 
-POLICY = "experimental_direct_poetry_vividness_v1"
+LEGACY_POLICY = "experimental_direct_poetry_vividness_v1"
+POLICY = "experimental_direct_poetry_vividness_v2"
 
 
 class VividnessResponseError(ValueError):
@@ -46,26 +48,41 @@ def _invalid_constant(_: str) -> None:
     raise ValueError("non-finite JSON number")
 
 
-def evaluate(title: str, poem: str, evaluator: Callable[[bytes, bytes], bytes]) -> dict[str, Any]:
+def evaluate(
+    title: str, poem: str, evaluator: Callable[[bytes, bytes], bytes], *,
+    response_policy: str = POLICY,
+) -> dict[str, Any]:
     """Call ``evaluator`` once with prompt and schema bytes; validate its JSON bytes.
 
     Returned hashes identify the local bytes only. They do not establish what a
     remote model received, the model or account used, or response authenticity.
     Evaluator errors propagate; this function does not retry failed calls.
+    V2 admits numeric scores by their exact JSON value. V1 retains historical
+    floating-point parsing for explicitly requested replay.
     """
+    if response_policy not in {POLICY, LEGACY_POLICY}:
+        raise ValueError("Unknown poetry-vividness response policy")
     prompt, schema_bytes = prepare(title, poem)
     response = evaluator(prompt, schema_bytes)
     if not isinstance(response, bytes):
         raise VividnessResponseError("Evaluator must return UTF-8 JSON bytes")
     try:
         schema = json.loads(schema_bytes.decode("utf-8"))
-        value = json.loads(response.decode("utf-8"), object_pairs_hook=_unique_object, parse_constant=_invalid_constant)
+        options = {"object_pairs_hook": _unique_object, "parse_constant": _invalid_constant}
+        if response_policy == POLICY:
+            options["parse_float"] = Decimal
+        value = json.loads(response.decode("utf-8"), **options)
+        if response_policy == POLICY and isinstance(value, dict) and isinstance(value.get("vividness"), Decimal):
+            number = value["vividness"]
+            if not number.is_finite() or number not in tuple(Decimal(i) for i in range(1, 8)):
+                raise ValueError("vividness must be an exact integer from 1 to 7")
+            value["vividness"] = int(number)
         Draft202012Validator(schema).validate(value)
-    except (UnicodeError, ValueError, TypeError, RecursionError, ValidationError):
+    except (UnicodeError, ValueError, TypeError, RecursionError, DecimalException, ValidationError):
         raise VividnessResponseError("Evaluator response is not valid direct-vividness JSON") from None
     score = value["vividness"]
     return {
-        "policy": POLICY,
+        "policy": response_policy,
         "vividness": None if score is None else int(score),
         "prompt_sha256": hashlib.sha256(prompt).hexdigest(),
         "schema_sha256": hashlib.sha256(schema_bytes).hexdigest(),
