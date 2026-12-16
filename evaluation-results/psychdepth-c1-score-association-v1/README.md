@@ -12,6 +12,27 @@ The original texts and their alternative decodings were not rejudged for this re
 
 `result.json` and `rationale-keywords.json` contain only aggregates. `analyze.py` and `rationale_keywords.py` reproduce them from the existing private, hash-bound project inputs; those inputs and individual texts, judgments, notes, and human ratings are not included here. The mechanics-question and rationale breakdowns were selected after seeing the initial group means. No provider call or new human rating was made for this analysis.
 
+## What the control characters could represent
+
+The 51 saved story fields reproduce the corresponding retained source CSV
+bytes when their Latin-1 conversion is reversed. The 19 affected stories
+contain 52 characters in the C1 control range. If those source bytes are
+instead decoded using Windows-1252, all 52 map to typographic punctuation:
+21 right single quotation marks, two left and three right double quotation
+marks, 13 en dashes and 13 em dashes. These are character counts, not 52
+independent stories or judgment errors.
+
+This makes a decoding mismatch a concrete possible explanation for the
+mechanics findings; it does not establish the intended source encoding,
+the text displayed to human readers, or what a model would have decided on
+all corrected passages. The three-story paired probe remains the direct
+model evidence. Historical inputs and scores remain unchanged.
+
+[Aggregate](byte-categories-v1.json). With the separately retained private
+inputs, run `python -B byte_categories_v1.py --visual-root <visual-root>
+--output <new-output.json>` to verify the source fields and reproduce the
+counts; the script does not emit stories, judgments or ratings.
+
 ## Hypothetical two-verdict sensitivity
 
 As a post-result sensitivity, `two-verdict-sensitivity.py` changes the saved cleanliness and typography verdicts from NO to YES only for the 19 C1-containing stories, keeping every other saved verdict and penalty fixed. The calculation uses rounded saved report values and does not assert that either verdict should have been YES. It increases affected scores by 1.666667 to 1.923077 points, reverses five of 110 within-prompt pair directions, and changes equal-prompt agreement with the existing reader composites from 0.545667 to 0.551667. Among 52 pairs with one affected and one clean story, the hypothetical scores favor the affected story in 31 and the clean story in 21. No hypothetical score gap lies within 0.0002 points; the computation remains limited by the recorded rounded values.

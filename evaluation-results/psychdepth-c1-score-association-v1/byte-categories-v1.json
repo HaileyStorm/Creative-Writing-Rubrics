@@ -1,0 +1,24 @@
+{
+  "limitations": [
+    "CP1252 mappings are hypothetical; they do not prove source intent or what readers saw.",
+    "Counts describe selected already-exposed inputs, not changed verdicts or an encoding intervention."
+  ],
+  "occurrences_by_candidate_character": {
+    "EM DASH": 13,
+    "EN DASH": 13,
+    "LEFT DOUBLE QUOTATION MARK": 2,
+    "RIGHT DOUBLE QUOTATION MARK": 3,
+    "RIGHT SINGLE QUOTATION MARK": 21
+  },
+  "policy": "psychdepth_c1_cp1252_category_census_v1",
+  "source_fields_matching_frozen_latin1": 51,
+  "stories": 51,
+  "stories_by_candidate_character": {
+    "EM DASH": 8,
+    "EN DASH": 8,
+    "LEFT DOUBLE QUOTATION MARK": 2,
+    "RIGHT DOUBLE QUOTATION MARK": 3,
+    "RIGHT SINGLE QUOTATION MARK": 8
+  },
+  "stories_with_c1": 19
+}
