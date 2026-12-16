@@ -168,7 +168,7 @@ The live release-facing work is narrower than the historical experiment log:
 Install the development snapshot that matches the CLI options documented below:
 
 ```bash
-pip install "git+https://github.com/HaileyStorm/Creative-Writing-Rubrics.git@cf9f87bb9714b23d5f5ed662d2aa227c6db739a6"
+pip install "git+https://github.com/HaileyStorm/Creative-Writing-Rubrics.git@4135197ce68ca90075326181abf36f65aff0bbc6"
 ```
 
 This is a source snapshot after the CWR 1.3.0 release, not a new release; its
@@ -196,6 +196,10 @@ cwr list bundles
 cwr show prose.scene
 cwr render-judge --bundle prose.scene --artifact examples/sample_scene.md
 ```
+
+These example paths are relative to a source clone. The illustrative verdict
+file covers only part of `prose.scene`, so its score is provisional and the
+report lists the missing verdicts. It is not a complete literary evaluation.
 
 A bundle determines which modules and questions are compiled. A module's `kind`
 and its prose `activation` recommendation do not automatically add it to a
