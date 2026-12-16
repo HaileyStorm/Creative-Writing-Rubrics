@@ -1,0 +1,58 @@
+{
+  "analyzer_sha256": "2d66ba6303ed33261a4560fc20b46d8fd8ed6cd361deb5298f61c1d76a9ff679",
+  "controls_sha256": "8de211fdb008147d526c4a346af172f142b5a590ffe9bd4190f47e3fe6e86bb1",
+  "limitations": [
+    "Synthetic intended contrasts, not human quality labels or independent confirmation.",
+    "Timing, coherence and addressee may differ even though lexical counts tie.",
+    "The single-story economy score and paired functional-change choice ask different questions."
+  ],
+  "plan_sha256": [
+    "46b4de5f519be3dd46c2fe0ce0564310fb9de15a6f942ec045624305ddc7b196",
+    "c5dcf7ffca93adaa1975e9edcd385651c8c85799201e298ada5a3ff9e8f6c8c9"
+  ],
+  "policy": "refrain_order_counterfactual_development_v2",
+  "predictions_sha256": [
+    "44601e563bf1683d90e5164d0027b3c7d2670c415aaa8c12b429bdcb478074c1",
+    "4093fdff09db748dc29bad57680af79873dd1aea6e0c84bc3e549eeb3bb32f6d"
+  ],
+  "primary": {
+    "economy_endpoints_0_100": {
+      "ceiling": 2,
+      "neither": 2
+    },
+    "economy_pair_outcomes": {
+      "functional": 2
+    },
+    "functional_repetition_verdict_static_to_functional": {
+      "NO -> YES": 2
+    },
+    "matched_lexical_control_ties": 2,
+    "paired_order_choices": {
+      "functional": 4
+    },
+    "paired_two_order_outcomes": {
+      "functional": 2
+    },
+    "pairs": 2
+  },
+  "ticket_sensitivity": {
+    "economy_endpoints_0_100": {
+      "ceiling": 1,
+      "neither": 1
+    },
+    "economy_pair_outcomes": {
+      "functional": 1
+    },
+    "functional_repetition_verdict_static_to_functional": {
+      "NO -> YES": 1
+    },
+    "matched_lexical_control_ties": 1,
+    "paired_order_choices": {
+      "functional": 2
+    },
+    "paired_two_order_outcomes": {
+      "functional": 1
+    },
+    "pairs": 1
+  }
+}
