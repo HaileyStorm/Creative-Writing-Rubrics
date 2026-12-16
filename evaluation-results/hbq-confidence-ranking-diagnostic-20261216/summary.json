@@ -1,0 +1,74 @@
+{
+  "descriptive_sum": {
+    "canonical_wrong": 160,
+    "projection_corrected": 4,
+    "projection_reversed_former_correct": 3,
+    "projection_still_wrong": 156
+  },
+  "limitations": "Post-hoc selected pair groups; pairs share stories, contexts and readers. Panels are not established independent. The sum is descriptive, not a population estimate or a meta-analysis. No new judgments or individual records.",
+  "panels": {
+    "cohesentia": {
+      "canonical_correct": 649,
+      "canonical_ties": 93,
+      "canonical_wrong": 73,
+      "cases": 49,
+      "projection_corrected": 4,
+      "projection_on_canonical_ties": {
+        "correct": 85,
+        "tied": 0,
+        "wrong": 8
+      },
+      "projection_reversed_former_correct": 3,
+      "projection_still_wrong": 69,
+      "projection_tied_former_wrong": 0,
+      "strict_reference_pairs": 815
+    },
+    "nextchapter_crowd": {
+      "canonical_correct": 45,
+      "canonical_ties": 3,
+      "canonical_wrong": 13,
+      "cases": 47,
+      "projection_corrected": 0,
+      "projection_on_canonical_ties": {
+        "correct": 3,
+        "tied": 0,
+        "wrong": 0
+      },
+      "projection_reversed_former_correct": 0,
+      "projection_still_wrong": 13,
+      "projection_tied_former_wrong": 0,
+      "strict_reference_pairs": 61
+    },
+    "plotguided": {
+      "canonical_correct": 301,
+      "canonical_ties": 343,
+      "canonical_wrong": 74,
+      "cases": 40,
+      "projection_corrected": 0,
+      "projection_on_canonical_ties": {
+        "correct": 262,
+        "tied": 33,
+        "wrong": 48
+      },
+      "projection_reversed_former_correct": 0,
+      "projection_still_wrong": 74,
+      "projection_tied_former_wrong": 0,
+      "strict_reference_pairs": 718
+    }
+  },
+  "policy": "confidence_crosspanel_diagnostic_v1",
+  "sources": {
+    "cohesentia": {
+      "path": "evaluation-results/hbq-cohesentia-coherence-20261215/tie-diagnostic.json",
+      "sha256": "65a472b30e683d4476192652966f4c02450065a60ec2c3e5fb23ebc6e7e09494"
+    },
+    "nextchapter_crowd": {
+      "path": "evaluation-results/hbq-nextchapter-coherence-20261214/confidence-tie-diagnostic-v1.json",
+      "sha256": "f4329350bc3c8a2be1f803d6172d7951c45245494c3655b5bbff99904be5295d"
+    },
+    "plotguided": {
+      "path": "evaluation-results/hbq-plotguided-plausibility-20261215/pair-disagreement-v1.json",
+      "sha256": "9f054bdd6d5bf499cf0de7ecac015bc47ac0a14f754492b3f40df9c154b55458"
+    }
+  }
+}
