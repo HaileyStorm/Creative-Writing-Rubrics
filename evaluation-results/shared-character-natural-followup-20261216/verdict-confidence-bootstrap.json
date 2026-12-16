@@ -1,0 +1,27 @@
+{
+  "conditional_95_percentile_intervals": {
+    "canonical_minus_direct": [
+      -0.011312217194570135,
+      0.016778523489932886
+    ],
+    "confidence_minus_canonical": [
+      -0.13174946004319654,
+      0.048034934497816595
+    ],
+    "confidence_minus_direct": [
+      -0.13105726872246695,
+      0.050790067720090294
+    ]
+  },
+  "excluded_no_strict_pair": 0,
+  "limits": "Post-hoc bootstrap of selected stories conditional on these reader means; shared or repeated readers, source selection, and human-reference uncertainty are not resampled. Pairs are dependent. Not independent validation or a causal comparison.",
+  "point_difference": {
+    "canonical_minus_direct": "1/468",
+    "confidence_minus_canonical": "-19/468",
+    "confidence_minus_direct": "-1/26"
+  },
+  "resamples": 5000,
+  "seed": 20261216,
+  "story_count": 32,
+  "strict_pairs": 468
+}
