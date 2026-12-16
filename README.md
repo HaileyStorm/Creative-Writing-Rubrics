@@ -168,7 +168,7 @@ The live release-facing work is narrower than the historical experiment log:
 Install the development snapshot that matches the CLI options documented below:
 
 ```bash
-pip install "git+https://github.com/HaileyStorm/Creative-Writing-Rubrics.git@680d32e854cbfe8f30d812d5e4a49f14ba8863c0"
+pip install "git+https://github.com/HaileyStorm/Creative-Writing-Rubrics.git@b074c0430fcb4d68a002e2cb5bbc62f2bf085ef2"
 ```
 
 This is a source snapshot after the CWR 1.3.0 release, not a new release; its
@@ -176,7 +176,7 @@ package version still reads 1.3.0. If an earlier 1.3.0 is already installed,
 use `--force-reinstall` to replace it and check `cwr score --help`.
 This snapshot also includes the optional [experimental comprehensibility ranking feature](docs/benchmarking.md#experimental-comprehensibility-ranking); it does not change the canonical score.
 For a separate, experimental reader-oriented imagery judgment, the [direct poetry-vividness companion](examples/poetry-vividness-direct/README.md) provides a Python interface for a caller-supplied evaluator. It reports a 1–7 result or abstention separately from canonical CWR scores; the linked evidence is mixed and remains development-only.
-For a separate coherence judgment, the [experimental direct story-coherence companion](examples/direct-story-coherence/README.md) exposes the studied 0–100 prompt through a caller-supplied evaluator. It is newer than the pinned snapshot above: install from a checkout containing this companion to use it. It remains distinct from CWR scores and its evidence is source-specific.
+For a separate coherence judgment, the [experimental direct story-coherence companion](examples/direct-story-coherence/README.md) exposes the studied 0–100 prompt through a caller-supplied evaluator. It is included in the pinned snapshot above. It remains distinct from CWR scores and its evidence is source-specific.
 For an exploratory comparison of how a recurring phrase changes function across two passages, the [direct repetition-pair companion](examples/direct-repetition-pair/README.md) provides a caller-controlled, order-sensitive question. It is not a general quality judgment; its evidence is limited to synthetic examples.
 
 For historical reproduction, the original [CWR 1.3.0 release](https://github.com/HaileyStorm/Creative-Writing-Rubrics/commit/3d8ebcd7ff5682b9ed117c5c198fb810a9083f35)
