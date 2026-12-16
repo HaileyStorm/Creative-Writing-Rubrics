@@ -13,6 +13,12 @@ Pair credit awards one point for agreement with the reference order and half a p
 
 The mechanics-omission projection changed two pair directions and improved credit by 2/47 = 0.043 over baseline, below the preselected 0.05 improvement threshold; it also fell below direct and word count. Its preselected screen therefore failed. A second frozen ladder projection gave the same ranking and pair credit as baseline in these cases. Both are fixed-verdict development projections, not new model judgments or a production rubric change.
 
+## Story-level sensitivity
+
+A 10,000-draw paired bootstrap resampling the eleven matched stories gives a CWR-minus-direct pair-credit difference of −0.128 with conditional 95% percentile range [−0.371, +0.056], and CWR-minus-words −0.064 [−0.389, +0.242]. The analysis preserves the paired predictions within each sampled story, omits tied reference pairs and independently reproduces the observed 29/47, 35/47 and 32/47 counts. These ranges condition on the selected sample, the released reference values and fixed model judgments; they do not account for reader sampling, the missing case or uncertainty in source presentation, and are not population confidence guarantees.
+
+The [aggregate](bootstrap-v1.json) and [reproducer](bootstrap.py), including the [restricted source reader](extract_reference_v2.py), use seed 20261216. Run `python bootstrap.py --study-dir <private-study-dir> --source-dir <pinned-source-dir> --output <new-output.json>`. The private directory must contain the hash-pinned frozen predictions and prior aggregate analysis; the source directory must contain `story_correlation.pinned.pkl`. They are not published here. The reader checks the complete source hash and blocks pickle object-construction opcodes; the output contains aggregate differences only.
+
 ## Reference and limitations
 
 The [StoryER paper](https://aclanthology.org/2022.emnlp-main.114.pdf) describes human ratings on a 1–5 scale. The pinned authors' released correlation file instead contains finite values in [0,1]; the authors' [evaluation code](https://github.com/sairin1202/StoryER/blob/0f59b7f04d4b37b05bdd8ff68d6728d6d97c35a3/train.py#L795) uses those stored values directly for Spearman correlation. The transformation from the described human ratings to these stored values has not been established. We therefore report only ordering-based metrics, not absolute scores, scale calibration or inferred raw reader means.

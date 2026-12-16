@@ -1,0 +1,31 @@
+{
+  "bootstrap_draws": 10000,
+  "differences": {
+    "cwr_minus_direct": {
+      "conditional_percentile_95": [
+        -0.3714377289377289,
+        0.05555555555555555
+      ],
+      "observed": -0.1276595744680851
+    },
+    "cwr_minus_words": {
+      "conditional_percentile_95": [
+        -0.3888888888888889,
+        0.24242424242424243
+      ],
+      "observed": -0.06382978723404255
+    }
+  },
+  "limitations": "Story resampling conditions on these selected stories, stored source scores and fixed judgments; it is not a representative population or reader-uncertainty interval. Stories share reference readers and have provisional context links. The source-to-human-scale transformation is unknown. Case 32 is missing.",
+  "matched_stories": 11,
+  "observed_credit": {
+    "cwr": "29/47",
+    "direct": "35/47",
+    "words": "32/47"
+  },
+  "planned_stories": 12,
+  "policy": "storyer_story_bootstrap_sensitivity_v1",
+  "seed": 20261216,
+  "strict_reference_pairs": 47,
+  "zero_strict_pair_draws": 0
+}
