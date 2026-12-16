@@ -1,0 +1,216 @@
+{
+  "available": 28,
+  "features_sha256": "4c68971294cdac2696cd39e4161c7cf02e764fe1741978661966aafd264aecf8",
+  "generator_sha256": "917522aedc84c045ae01fef9dcf3bb36a0f016c3449187f89dcc64c570141442",
+  "generators": {
+    "Claude": {
+      "cases": 10,
+      "methods": {
+        "cwr": {
+          "agree": 15,
+          "half_tie_credit": 0.39473684210526316,
+          "oppose": 23,
+          "partial_spearman_given_length_rank": -0.34009216188701513,
+          "prediction_ties": 0,
+          "reference_ties": 7,
+          "spearman": -0.2119213177352503,
+          "strict_reference_pairs": 38
+        },
+        "length": {
+          "agree": 12,
+          "half_tie_credit": 0.3157894736842105,
+          "oppose": 26,
+          "prediction_ties": 0,
+          "reference_ties": 7,
+          "spearman": -0.36151283613660345,
+          "strict_reference_pairs": 38
+        },
+        "ttr": {
+          "agree": 31,
+          "half_tie_credit": 0.8157894736842105,
+          "oppose": 7,
+          "partial_spearman_given_length_rank": 0.8344017238026227,
+          "prediction_ties": 0,
+          "reference_ties": 7,
+          "spearman": 0.7666565318069349,
+          "strict_reference_pairs": 38
+        }
+      },
+      "ttr_minus_cwr_plot_bootstrap": {
+        "adjusted_difference_interval": [
+          0.3542267074036487,
+          1.764159040575442
+        ],
+        "adjusted_valid_draws": 1987,
+        "clusters": 10,
+        "draws": 2000,
+        "raw_difference_interval": [
+          0.20916490657730555,
+          1.5347471992801907
+        ],
+        "raw_valid_draws": 2000,
+        "resampling_unit": "plot",
+        "seed": 20261217
+      }
+    },
+    "GPT3.5": {
+      "cases": 10,
+      "methods": {
+        "cwr": {
+          "agree": 25,
+          "half_tie_credit": 0.6097560975609756,
+          "oppose": 16,
+          "partial_spearman_given_length_rank": 0.1759070148387465,
+          "prediction_ties": 0,
+          "reference_ties": 4,
+          "spearman": 0.22771925831176554,
+          "strict_reference_pairs": 41
+        },
+        "length": {
+          "agree": 11,
+          "half_tie_credit": 0.2682926829268293,
+          "oppose": 30,
+          "prediction_ties": 0,
+          "reference_ties": 4,
+          "spearman": -0.5292934112111307,
+          "strict_reference_pairs": 41
+        },
+        "ttr": {
+          "agree": 29,
+          "half_tie_credit": 0.7073170731707317,
+          "oppose": 12,
+          "partial_spearman_given_length_rank": 0.13167255301818945,
+          "prediction_ties": 0,
+          "reference_ties": 4,
+          "spearman": 0.473902240270431,
+          "strict_reference_pairs": 41
+        }
+      },
+      "ttr_minus_cwr_plot_bootstrap": {
+        "adjusted_difference_interval": [
+          -1.3589140394546266,
+          1.3190965742564618
+        ],
+        "adjusted_valid_draws": 1964,
+        "clusters": 10,
+        "draws": 2000,
+        "raw_difference_interval": [
+          -0.8439337309877514,
+          1.1772151898734178
+        ],
+        "raw_valid_draws": 2000,
+        "resampling_unit": "plot",
+        "seed": 20261218
+      }
+    },
+    "GPT4": {
+      "cases": 8,
+      "methods": {
+        "cwr": {
+          "agree": 19,
+          "half_tie_credit": 0.6785714285714286,
+          "oppose": 9,
+          "partial_spearman_given_length_rank": 0.6045635417583429,
+          "prediction_ties": 0,
+          "reference_ties": 0,
+          "spearman": 0.5714285714285714,
+          "strict_reference_pairs": 28
+        },
+        "length": {
+          "agree": 11,
+          "half_tie_credit": 0.39285714285714285,
+          "oppose": 17,
+          "prediction_ties": 0,
+          "reference_ties": 0,
+          "spearman": -0.2857142857142857,
+          "strict_reference_pairs": 28
+        },
+        "ttr": {
+          "agree": 16,
+          "half_tie_credit": 0.5714285714285714,
+          "oppose": 12,
+          "partial_spearman_given_length_rank": -0.02028602064833947,
+          "prediction_ties": 0,
+          "reference_ties": 0,
+          "spearman": 0.19047619047619047,
+          "strict_reference_pairs": 28
+        }
+      },
+      "ttr_minus_cwr_plot_bootstrap": {
+        "adjusted_difference_interval": [
+          -1.5202473931693428,
+          0.6688435001753317
+        ],
+        "adjusted_valid_draws": 1572,
+        "clusters": 8,
+        "draws": 2000,
+        "raw_difference_interval": [
+          -1.1054093567251462,
+          0.5185185185185185
+        ],
+        "raw_valid_draws": 2000,
+        "resampling_unit": "plot",
+        "seed": 20261219
+      }
+    }
+  },
+  "limitations": [
+    "previously exposed selected development panel",
+    "one story per generator and plot",
+    "within-generator comparisons span plots",
+    "rank adjustment is linear and noncausal",
+    "not independent confirmation"
+  ],
+  "planned": 36,
+  "policy": "posthoc_ttcw_generator_lexical_v1",
+  "pooled": {
+    "cases": 28,
+    "methods": {
+      "cwr": {
+        "agree": 275,
+        "half_tie_credit": 0.7513661202185792,
+        "oppose": 91,
+        "partial_spearman_given_length_rank": 0.539836396209479,
+        "prediction_ties": 0,
+        "reference_ties": 12,
+        "spearman": 0.7119170412541377,
+        "strict_reference_pairs": 366
+      },
+      "length": {
+        "agree": 100,
+        "half_tie_credit": 0.273224043715847,
+        "oppose": 266,
+        "prediction_ties": 0,
+        "reference_ties": 12,
+        "spearman": -0.594543969737662,
+        "strict_reference_pairs": 366
+      },
+      "ttr": {
+        "agree": 294,
+        "half_tie_credit": 0.8032786885245902,
+        "oppose": 72,
+        "partial_spearman_given_length_rank": 0.7090032491443253,
+        "prediction_ties": 0,
+        "reference_ties": 12,
+        "spearman": 0.7807503145032858,
+        "strict_reference_pairs": 366
+      }
+    },
+    "ttr_minus_cwr_plot_bootstrap": {
+      "adjusted_difference_interval": [
+        -0.09336055313509407,
+        0.4651517718266131
+      ],
+      "adjusted_valid_draws": 2000,
+      "clusters": 12,
+      "draws": 2000,
+      "raw_difference_interval": [
+        -0.13578083848591194,
+        0.20379080956276097
+      ],
+      "raw_valid_draws": 2000,
+      "resampling_unit": "plot",
+      "seed": 20261216
+    }
+  }
+}

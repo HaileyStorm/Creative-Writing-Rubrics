@@ -1,0 +1,99 @@
+{
+  "limitations": [
+    "posthoc reused development panels",
+    "paired comparisons share poems and readers",
+    "vividness and imagery are related but not identical",
+    "not independent confirmation"
+  ],
+  "panels": {
+    "chaudhuri": {
+      "cases": 25,
+      "methods": {
+        "cwr": {
+          "agree": 61,
+          "half_tie_credit": 0.45484949832775917,
+          "oppose": 88,
+          "tie": 150
+        },
+        "cwr_then_direct": {
+          "agree": 162,
+          "half_tie_credit": 0.5919732441471572,
+          "oppose": 107,
+          "tie": 30
+        },
+        "direct": {
+          "agree": 192,
+          "half_tie_credit": 0.7424749163879598,
+          "oppose": 47,
+          "tie": 60
+        },
+        "direct_then_cwr": {
+          "agree": 200,
+          "half_tie_credit": 0.7190635451505016,
+          "oppose": 69,
+          "tie": 30
+        },
+        "direct_then_words": {
+          "agree": 223,
+          "half_tie_credit": 0.7491638795986622,
+          "oppose": 74,
+          "tie": 2
+        },
+        "words": {
+          "agree": 210,
+          "half_tie_credit": 0.7107023411371237,
+          "oppose": 84,
+          "tie": 5
+        }
+      },
+      "prediction_sha256": "2ac0e25e51f05994005514d7ded8e1caf28eccfa448f5a5d439813f9a1a47e47",
+      "reference_sha256": "820644d012289f40cf6179aa2771c97a81e42aa37e5aafbe57f51afa9a68e208",
+      "reference_ties": 1
+    },
+    "porter_machery": {
+      "cases": 10,
+      "methods": {
+        "cwr": {
+          "agree": 8,
+          "half_tie_credit": 0.25555555555555554,
+          "oppose": 30,
+          "tie": 7
+        },
+        "cwr_then_direct": {
+          "agree": 13,
+          "half_tie_credit": 0.3,
+          "oppose": 31,
+          "tie": 1
+        },
+        "direct": {
+          "agree": 13,
+          "half_tie_credit": 0.36666666666666664,
+          "oppose": 25,
+          "tie": 7
+        },
+        "direct_then_cwr": {
+          "agree": 13,
+          "half_tie_credit": 0.3,
+          "oppose": 31,
+          "tie": 1
+        },
+        "direct_then_words": {
+          "agree": 17,
+          "half_tie_credit": 0.37777777777777777,
+          "oppose": 28,
+          "tie": 0
+        },
+        "words": {
+          "agree": 21,
+          "half_tie_credit": 0.4666666666666667,
+          "oppose": 24,
+          "tie": 0
+        }
+      },
+      "prediction_sha256": "3678955959891c4516904ad1dce44d44cf8f2f00ce81e4daf8e318d6b1b6f7ff",
+      "reference_sha256": "d54e707395eb4fa8f39406c7aa97a0d1f2ac9755f990ccdc34d942930c3f7eeb",
+      "reference_ties": 0
+    }
+  },
+  "policy": "posthoc_lexicographic_poetry_v1"
+}
