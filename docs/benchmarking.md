@@ -436,7 +436,8 @@ invalid or missing versions.
 
 For new imports, opt in with `cwr score --admission-policy strict_import_v7`,
 `scoring_v2.score_bundle(..., admission_policy="strict_import_v7")`, or
-`validate_response_bank(..., admission_policy="strict_import_v7")`. This adds
+`validate_response_bank(..., admission_policy="strict_import_v7")`. The optional
+`python -m hbqrs.ladder_uncertainty` CLI also accepts this admission policy. This adds
 one check to v6 import admission: a selected task-contract v2 binding requirement
 using `verification.method: absence` applies throughout its evaluated scope, so
 a `NOT_APPLICABLE` verdict is rejected even with a nonblank note. Use YES when

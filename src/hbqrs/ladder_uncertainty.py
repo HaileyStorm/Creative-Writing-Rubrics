@@ -134,7 +134,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--task-contract", type=Path)
     parser.add_argument("--artifact-id")
     parser.add_argument("--admission-policy", default="strict_import_v1",
-                        choices=("strict_import_v1", "strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6", "historical_permissive_v1"))
+                        choices=scoring_v2.IMPORT_ADMISSION_POLICIES)
     parser.add_argument("--input-policy", default="historical_v1",
                         choices=("historical_v1", *STRICT_INPUT_POLICIES),
                         help="structured-file parsing policy for verdicts and any task contract")
@@ -150,7 +150,7 @@ def main(argv: Sequence[str] | None = None) -> int:
 
         data, verdicts_sha256 = read_input(args.verdicts)
         verdicts = core._normalize_verdict_records(
-            data, reject_conflicting_compact_ids=args.admission_policy in {"strict_import_v2", "strict_import_v3", "strict_import_v4", "strict_import_v5", "strict_import_v6"}
+            data, reject_conflicting_compact_ids=args.admission_policy in scoring_v2.IMPORT_ADMISSION_POLICIES[2:]
         )
         contract = None
         inputs = {"verdicts_file_sha256": verdicts_sha256}
