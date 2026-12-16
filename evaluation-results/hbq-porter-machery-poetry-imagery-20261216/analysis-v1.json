@@ -1,0 +1,68 @@
+{
+  "direct_minus_cwr": 0.1111111111111111,
+  "direct_minus_words": -0.1,
+  "endpoints": {
+    "cwr": {
+      "available": 10,
+      "ceiling": 3,
+      "distinct": 5,
+      "floor": 0,
+      "near_ceiling": 3,
+      "near_floor": 0
+    },
+    "direct": {
+      "available": 10,
+      "ceiling": 0,
+      "distinct": 5,
+      "floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 0
+    }
+  },
+  "limitations": "Exposed development source; ten poems, shared readers and dependent pairs. Bootstrap conditions on observed reader means. Survey imagery and model vividness are related, distinct constructs; model and human presentation differ.",
+  "matched_poems": 10,
+  "methods_common_pairs": {
+    "cwr": {
+      "agree": 8,
+      "credit": 0.25555555555555554,
+      "oppose": 30,
+      "reference_ties": 0,
+      "strict_pairs": 45,
+      "tie": 7
+    },
+    "direct": {
+      "agree": 13,
+      "credit": 0.36666666666666664,
+      "oppose": 25,
+      "reference_ties": 0,
+      "strict_pairs": 45,
+      "tie": 7
+    },
+    "words": {
+      "agree": 21,
+      "credit": 0.4666666666666667,
+      "oppose": 24,
+      "reference_ties": 0,
+      "strict_pairs": 45,
+      "tie": 0
+    }
+  },
+  "planned_poems": 10,
+  "poem_bootstrap_95": {
+    "direct_minus_cwr": [
+      -0.10975609756097561,
+      0.3375
+    ],
+    "direct_minus_words": [
+      -0.3815789473684211,
+      0.1282051282051282
+    ]
+  },
+  "policy": "porter_machery_imagery_analysis_v1",
+  "prediction_sha256": "3678955959891c4516904ad1dce44d44cf8f2f00ce81e4daf8e318d6b1b6f7ff",
+  "reference_sha256": "d54e707395eb4fa8f39406c7aa97a0d1f2ac9755f990ccdc34d942930c3f7eeb",
+  "screen": "failed",
+  "valid_reader_count_distribution": {
+    "230": 10
+  }
+}
