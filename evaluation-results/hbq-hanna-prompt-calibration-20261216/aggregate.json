@@ -1,0 +1,121 @@
+{
+  "dimensions": [
+    "Relevance",
+    "Coherence",
+    "Empathy",
+    "Surprise",
+    "Engagement",
+    "Complexity"
+  ],
+  "input_sha256": "42cbd56e3f35b48957279fdfb075f25346373210909e23136740346b8f864f25",
+  "limits": [
+    "Post-hoc analysis of previously opened development references, not prospective confirmation.",
+    "Each calibration fold uses other prompt groups from the same dataset; readers and training folds overlap.",
+    "Bootstrap resamples fixed held-out group errors; it does not refit folds or account for model selection.",
+    "Direct baseline and child20 are six-dimension judges, not canonical CWR.",
+    "Learned offsets and constants are local retrospective summaries, not an approved deployed judge."
+  ],
+  "methods_mean_absolute_error": {
+    "baseline": 1.2719907407407407,
+    "child20": 0.896875,
+    "fixed_plus_one": 0.75,
+    "fixed_three": 0.8240740740740741,
+    "trained_constant": 0.6296296296296297,
+    "trained_offset": 0.6371527777777778
+  },
+  "metric": "equal-prompt, equal-story, equal-dimension mean absolute error",
+  "offset_clipped_dimension_values": 0,
+  "offset_vs_other": {
+    "baseline": {
+      "conditional_group_bootstrap_95": [
+        -0.8315972222222222,
+        -0.412037037037037
+      ],
+      "difference": -0.6348379629629629,
+      "losses": 3,
+      "ties": 0,
+      "wins": 21
+    },
+    "child20": {
+      "conditional_group_bootstrap_95": [
+        -0.37881944444444443,
+        -0.11631944444444443
+      ],
+      "difference": -0.25972222222222224,
+      "losses": 4,
+      "ties": 1,
+      "wins": 19
+    },
+    "fixed_plus_one": {
+      "conditional_group_bootstrap_95": [
+        -0.1741898148148148,
+        -0.05034722222222221
+      ],
+      "difference": -0.11284722222222222,
+      "losses": 6,
+      "ties": 0,
+      "wins": 18
+    },
+    "fixed_three": {
+      "conditional_group_bootstrap_95": [
+        -0.32002314814814814,
+        -0.05671296296296297
+      ],
+      "difference": -0.18692129629629628,
+      "losses": 5,
+      "ties": 0,
+      "wins": 19
+    },
+    "trained_constant": {
+      "conditional_group_bootstrap_95": [
+        -0.07349537037037031,
+        0.09375000000000004
+      ],
+      "difference": 0.007523148148148184,
+      "losses": 13,
+      "ties": 0,
+      "wins": 11
+    }
+  },
+  "policy": "hanna_prompt_held_out_offset_development_v1",
+  "prompt_groups": 24,
+  "reference_composite_ties": 0,
+  "reference_sha256": "442c564da1933b5e5b444046748db88dfce6725b23a87bba099e524167102410",
+  "same_prompt_ordering": {
+    "baseline": {
+      "agree": 11,
+      "oppose": 8,
+      "tie": 5
+    },
+    "child20": {
+      "agree": 11,
+      "oppose": 13,
+      "tie": 0
+    },
+    "fixed_plus_one": {
+      "agree": 11,
+      "oppose": 8,
+      "tie": 5
+    },
+    "fixed_three": {
+      "agree": 0,
+      "oppose": 0,
+      "tie": 24
+    },
+    "trained_constant": {
+      "agree": 0,
+      "oppose": 0,
+      "tie": 24
+    },
+    "trained_offset": {
+      "agree": 11,
+      "oppose": 8,
+      "tie": 5
+    }
+  },
+  "stories": 48,
+  "strict_reference_composite_pairs": 24,
+  "terminal_manifest_sha256": "7bef0609d22ec085f23c8216a8ac3a7fefd937335f1538161f57092e1e6f0ee2",
+  "test_stories_per_fold": 2,
+  "training_stories_per_fold": 46
+}
