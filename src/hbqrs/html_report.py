@@ -249,7 +249,6 @@ def _scorecard_markup(
         )
         for text, modifier in (
             (f"Control: {state}", " hbqrs-scorecard__chip--state"),
-            *(((f"Score status: {global_result['score_status']}", ""),) if isinstance(global_result, Mapping) and global_result.get("score_status") is not None else ()),
             (_completion_label(report), ""),
             (f"Coverage: {coverage}", ""),
             (f"Format: {evaluated_format}", ""),
@@ -324,7 +323,7 @@ def _table_rows(results: Sequence[Mapping[str, Any]]) -> str:
     return "".join(
         "<tr><th scope=\"row\">{}</th><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>".format(
             _text(result["label"]),
-            _text(result["control_state"] + (f"; score status: {result['score_status']}" if result.get("score_status") is not None else "")),
+            _text(result["control_state"]),
             _text(_percent(result["coverage"])),
             _text(_score_text(result["score"])),
             _text(_bounds_text(result["score"])),

@@ -154,7 +154,6 @@
         "scope_id": {"type": "string", "minLength": 1},
         "label": {"type": "string", "minLength": 1},
         "control_state": {"enum": ["VALID", "INVALID", "UNRESOLVED", "PROVISIONAL", "INELIGIBLE"]},
-        "score_status": {"enum": ["SCORED", "PROVISIONAL", "UNRESOLVED", "INELIGIBLE"]},
         "coverage": {"type": "number", "minimum": 0, "maximum": 1},
         "score": {
           "anyOf": [
