@@ -1,0 +1,108 @@
+{
+  "counts": {
+    "excluded_missing_projection": 1,
+    "frozen_projections_reproduced": 216,
+    "score_hashes_verified": 217
+  },
+  "limitations": [
+    "Each pair uses its own assessed intersection; pairwise orderings need not form a coherent panel-wide ranking.",
+    "These are retained model scores, not evidence that either ordering agrees with readers or experts."
+  ],
+  "panels": {
+    "cohesentia_followup": {
+      "all_pairs": {
+        "different_mask": 256,
+        "pairs": 496,
+        "same_mask": 240,
+        "strict_reversal": 5,
+        "strict_to_tie": 0,
+        "tie_to_strict": 0,
+        "unchanged": 491
+      },
+      "assessed_counts": {
+        "6": 16,
+        "7": 16
+      },
+      "included": 32,
+      "score_files": 32,
+      "unassessed_states_by_question": {
+        "intentional_difficulty:CANNOT_ASSESS": 2,
+        "intentional_difficulty:NOT_APPLICABLE": 14
+      }
+    },
+    "cohesentia_reserve": {
+      "all_pairs": {
+        "different_mask": 444,
+        "pairs": 1176,
+        "same_mask": 732,
+        "strict_reversal": 8,
+        "strict_to_tie": 9,
+        "tie_to_strict": 0,
+        "unchanged": 1159
+      },
+      "assessed_counts": {
+        "6": 37,
+        "7": 12
+      },
+      "included": 49,
+      "score_files": 49,
+      "unassessed_states_by_question": {
+        "intentional_difficulty:CANNOT_ASSESS": 8,
+        "intentional_difficulty:NOT_APPLICABLE": 29
+      }
+    },
+    "nextchapter": {
+      "all_pairs": {
+        "different_mask": 2267,
+        "pairs": 4465,
+        "same_mask": 2198,
+        "strict_reversal": 49,
+        "strict_to_tie": 3,
+        "tie_to_strict": 0,
+        "unchanged": 4413
+      },
+      "assessed_counts": {
+        "5": 1,
+        "6": 53,
+        "7": 41
+      },
+      "included": 95,
+      "same_population_and_context_pairs": {
+        "different_mask": 79,
+        "pairs": 141,
+        "same_mask": 62,
+        "strict_reversal": 0,
+        "strict_to_tie": 0,
+        "tie_to_strict": 0,
+        "unchanged": 141
+      },
+      "score_files": 96,
+      "unassessed_states_by_question": {
+        "intentional_difficulty:CANNOT_ASSESS": 35,
+        "intentional_difficulty:NOT_APPLICABLE": 19,
+        "transitions:NOT_APPLICABLE": 1
+      }
+    },
+    "plotguided": {
+      "all_pairs": {
+        "different_mask": 76,
+        "pairs": 780,
+        "same_mask": 704,
+        "strict_reversal": 2,
+        "strict_to_tie": 0,
+        "tie_to_strict": 0,
+        "unchanged": 778
+      },
+      "assessed_counts": {
+        "6": 38,
+        "7": 2
+      },
+      "included": 40,
+      "score_files": 40,
+      "unassessed_states_by_question": {
+        "intentional_difficulty:CANNOT_ASSESS": 6,
+        "intentional_difficulty:NOT_APPLICABLE": 32
+      }
+    }
+  }
+}
