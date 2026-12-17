@@ -19,3 +19,19 @@ python reproduce.py --inputs <input-directory> --manifest gpt4-comparator-manife
 ```
 
 The output path must not already exist. The event files bind the local numbering; the 15 comparator files bind the listed sets. No human-rating files are needed.
+
+## Comparison with saved human selections
+
+A separate [protocol](COMPARATOR-PROTOCOL-v1.md) was fixed before the human files were retrieved. On the same three paths it compares each saved GPT list with each usable human list, and each pair of usable human lists, using directed listed-pair Jaccard. One of 24 human files was excluded because it contained a self-link; five duplicate rows were collapsed in the remaining files. No person, selected pair, rationale or narrative text is published.
+
+| Path | Human files usable / available | GPT–human comparisons | Mean GPT–human Jaccard | Human–human comparisons | Mean human–human Jaccard | Mean human / GPT list size |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 4003 | 9 / 9 | 45 | 0.085 | 36 | 0.173 | 79.4 / 22.4 |
+| 4004 | 7 / 8 | 35 | 0.067 | 21 | 0.144 | 50.7 / 24.0 |
+| 4014 | 7 / 7 | 35 | 0.093 | 21 | 0.124 | 51.1 / 25.6 |
+
+All listed comparisons had defined Jaccards. The equal-path means are 0.082 for GPT–human and 0.147 for human–human; GPT–GPT is 0.210. The human and model lists differ in length and the instructions are not identical. The original human instructions leave link strength to judgment; the GPT prompt uses a numeric threshold. Files have compatible path-local numbering, but presentation, completed review, unique raters, the historical calls and their exact mapping are not independently authenticated. The three paths share story events, and file comparisons share lists: they are not independent trials, a human ceiling, or evidence of causal classification accuracy. Unlisted pairs are unselected, not verified negatives.
+
+As a separate sensitivity, mean correlations of undirected event degrees for GPT–human versus human–human are 0.140 / 0.207, 0.197 / 0.246 and 0.134 / 0.056 on the three paths. These are not a reproduction of the authors' centrality analysis: their exact data processing and mappings have not been established. Full descriptive ranges, unordered Jaccards, coverage and exclusion counts are in the [aggregate](saved-list-comparison-v1.json). No CWR output or new model call is involved.
+
+The [comparison code](compare_saved_lists.py) requires the separately retained event and GPT files, `gpt4-comparator-manifest.json`, the protocol, and the private human-file manifest and files. The [retrieval script](retrieve_human_reference.py) recreates that private human manifest from the pinned public source with `python retrieve_human_reference.py --output-dir <private-input-directory>`; keep its output and all individual files private and outside a publication checkout. Copy the protocol and GPT manifest into the input directory, then run `python compare_saved_lists.py --inputs <input-directory> --output <new-output.json>`. The output path must be new. The independent recount checked the directed Jaccard means and denominators; secondary degree correlations were reproduced by the published code but not independently recounted.

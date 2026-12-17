@@ -1,0 +1,23 @@
+# Saved causal-link comparator and rater-list comparison
+
+Fixed on 17 December 2026 before retrieving or reading the individual human rating workbooks. This is a descriptive comparison of already saved historical GPT-4 outputs with human selections, not a new CWR test or confirmation cohort.
+
+## Scope and files
+
+- Use the three Romance paths 4003, 4004 and 4014 in repository revision `ab8ca901c5f9d9b0c117889db5acc180a5c2ed9e`. The already retained 15 GPT files and three event workbooks are bound by `gpt4-comparator-manifest.json` SHA-256 `20eff9ac6cfcb725a14f93064240691da602fd657276d57a8152a70a892cde1c` and the input SHA-256 pins in `event_schema_audit.py`.
+- Select all human files in the pinned public `supplement/chatGPT/human_causal-rating/cyoa_rom` directory whose filenames bind to these exact paths. The prior filename-only inventory counted 9/8/7 files. Record each source Git blob and byte SHA-256 privately; keep raw human files, reasons, filenames with participant-like identifiers and individual edges local. If the pinned directory changes or totals differ, stop and report rather than select replacements.
+- Preserve each file as one saved annotation, not a verified unique person or completed independent response. Inspect only the columns needed for numeric cause/effect and input identity; do not output narrative text, reasons, participant identifiers or individual edges. Before interpreting results, establish the workbook structure and whether the numbers consistently map to path-local `event` IDs. If ambiguous between numbering systems, malformed, empty or outside the path, exclude that file with an aggregate reason; do not guess an alternate map. Report both attempted and usable counts. A future differently mapped analysis requires an explicit new version and must disclose that this file was examined.
+
+## Analysis
+
+If at least two usable human files and one usable GPT file remain for a path, compare all saved GPT lists with all usable human lists on that same path; expected maximum pair counts are 45/40/35. Compare each usable human list with every other usable human list, expected maxima 36/28/21, as a descriptive reference. Keep GPT repeatability's 10 saved-file pairs per path separate. Lists, participants and story paths are dependent; do not present these as independent samples or a human ceiling.
+
+The primary outcome is directed listed-pair Jaccard: intersection divided by union. Collapse exact duplicate rows within each file, report duplicate count, and preserve reversed-direction pairs as distinct. An unlisted edge is *not selected*, not a proven causal negative. For empty-vs-empty, Jaccard is undefined and excluded with its count; no false 1. Report within-path numbers of comparisons and mean, median and range of defined Jaccards, plus mean listed-pair counts and a pooled-over-paths equal-path mean only if all three paths are usable. State missing files and nonnumeric, out-of-range, self-edge, or unmapped rows; do not silently infer completion or negative labels.
+
+Secondary, clearly separate sensitivity: symmetrize each directed pair into an unordered pair and compute the same Jaccard summaries, reflecting the authors' centrality utility but not asserting exact reproduction of their analysis. A further Pearson correlation of undirected event degrees is permitted only on the identical path-local node set; an all-constant vector is undefined. Average correlations descriptively on their original scale and report defined counts. No p-values, path bootstrap or claims of population generalization from three related paths.
+
+The GPT prompt specified a strength >4 on a 1–10 scale; use the retained listed rows as saved and validate their rating range 5–10, with no recalibration or threshold search. Human instructions ask for strong cause–effect links without an equivalent numeric scale. Thus list overlap is a limited same-task comparison; the instructions, presentation, rater completion, old GPT call provenance and exact event mapping may differ. Do not claim formal precision/recall against ground truth, rubric quality, current model reliability or independent validation.
+
+## Reproducibility and stopping
+
+Use hash-bound exact source files and deterministic code. Save aggregate-only results and the reasoned inclusion/exclusion counts; compare a small independently calculated recount against the output. Do not expose or publish individual human responses. No provider call, retry, held-request change, or model judgment is authorized by this analysis step. Stop on source mismatch, uncertain identity, unexpected schema or insufficient usable files and report the exact gap; do not rewrite the protocol after seeing results to produce a favorable number.

@@ -1,0 +1,362 @@
+{
+  "equal_path_mean_directed_jaccard": {
+    "gpt_gpt": 0.2102738744569621,
+    "gpt_human": 0.0819903132565677,
+    "human_human": 0.14710784170485852
+  },
+  "gpt_manifest_sha256": "20eff9ac6cfcb725a14f93064240691da602fd657276d57a8152a70a892cde1c",
+  "human_manifest_sha256": "9138cbe959bbd057ebf89e4a1bb5aab6a19213dd711ebd0cfa92e4d58c8c7897",
+  "limits": [
+    "File comparisons and related paths are dependent; no human ceiling or population inference.",
+    "Unlisted means not selected, not necessarily a reviewed negative.",
+    "Prior model calls, unique raters, completion, numbering and exact original analysis are not authenticated.",
+    "No CWR score or new model judgment is included."
+  ],
+  "paths": {
+    "4003": {
+      "duplicates_collapsed": 1,
+      "gpt_files": 5,
+      "gpt_gpt": {
+        "degree_pearson": {
+          "attempted": 10,
+          "defined": 10,
+          "mean": 0.46997719704325924,
+          "median": 0.463419432925814,
+          "range": [
+            0.3668275885328589,
+            0.6443400053351838
+          ],
+          "undefined": 0
+        },
+        "directed_jaccard": {
+          "attempted": 10,
+          "defined": 10,
+          "mean": 0.2389926135148787,
+          "median": 0.23207364341085274,
+          "range": [
+            0.18421052631578946,
+            0.32142857142857145
+          ],
+          "undefined": 0
+        },
+        "undirected_jaccard": {
+          "attempted": 10,
+          "defined": 10,
+          "mean": 0.2389926135148787,
+          "median": 0.23207364341085274,
+          "range": [
+            0.18421052631578946,
+            0.32142857142857145
+          ],
+          "undefined": 0
+        }
+      },
+      "gpt_human": {
+        "degree_pearson": {
+          "attempted": 45,
+          "defined": 45,
+          "mean": 0.13988570459450483,
+          "median": 0.13815772321991654,
+          "range": [
+            -0.15614170589216791,
+            0.4227122974909176
+          ],
+          "undefined": 0
+        },
+        "directed_jaccard": {
+          "attempted": 45,
+          "defined": 45,
+          "mean": 0.08537051093423587,
+          "median": 0.07894736842105263,
+          "range": [
+            0.0,
+            0.17307692307692307
+          ],
+          "undefined": 0
+        },
+        "undirected_jaccard": {
+          "attempted": 45,
+          "defined": 45,
+          "mean": 0.08630724933689589,
+          "median": 0.07894736842105263,
+          "range": [
+            0.0,
+            0.17307692307692307
+          ],
+          "undefined": 0
+        }
+      },
+      "gpt_mean_list_size": 22.4,
+      "human_excluded_files": {},
+      "human_expected_files": 9,
+      "human_human": {
+        "degree_pearson": {
+          "attempted": 36,
+          "defined": 36,
+          "mean": 0.20738684868405194,
+          "median": 0.20614615523107066,
+          "range": [
+            -0.10163232164149223,
+            0.5190947571059978
+          ],
+          "undefined": 0
+        },
+        "directed_jaccard": {
+          "attempted": 36,
+          "defined": 36,
+          "mean": 0.1732475138915114,
+          "median": 0.1790249288656729,
+          "range": [
+            0.045454545454545456,
+            0.2878787878787879
+          ],
+          "undefined": 0
+        },
+        "undirected_jaccard": {
+          "attempted": 36,
+          "defined": 36,
+          "mean": 0.17792682578485516,
+          "median": 0.19017094017094016,
+          "range": [
+            0.045454545454545456,
+            0.3027027027027027
+          ],
+          "undefined": 0
+        }
+      },
+      "human_mean_list_size": 79.44444444444444,
+      "human_usable_files": 9
+    },
+    "4004": {
+      "duplicates_collapsed": 4,
+      "gpt_files": 5,
+      "gpt_gpt": {
+        "degree_pearson": {
+          "attempted": 10,
+          "defined": 10,
+          "mean": 0.42303828452807,
+          "median": 0.4213828701933926,
+          "range": [
+            0.3262669557361469,
+            0.6157547981681832
+          ],
+          "undefined": 0
+        },
+        "directed_jaccard": {
+          "attempted": 10,
+          "defined": 10,
+          "mean": 0.1554105727943329,
+          "median": 0.13701201201201202,
+          "range": [
+            0.08333333333333333,
+            0.26666666666666666
+          ],
+          "undefined": 0
+        },
+        "undirected_jaccard": {
+          "attempted": 10,
+          "defined": 10,
+          "mean": 0.1554105727943329,
+          "median": 0.13701201201201202,
+          "range": [
+            0.08333333333333333,
+            0.26666666666666666
+          ],
+          "undefined": 0
+        }
+      },
+      "gpt_human": {
+        "degree_pearson": {
+          "attempted": 35,
+          "defined": 35,
+          "mean": 0.1972703927211611,
+          "median": 0.18861187404863514,
+          "range": [
+            0.07068272132134464,
+            0.3467900017469379
+          ],
+          "undefined": 0
+        },
+        "directed_jaccard": {
+          "attempted": 35,
+          "defined": 35,
+          "mean": 0.0674172670704711,
+          "median": 0.06741573033707865,
+          "range": [
+            0.03260869565217391,
+            0.14583333333333334
+          ],
+          "undefined": 0
+        },
+        "undirected_jaccard": {
+          "attempted": 35,
+          "defined": 35,
+          "mean": 0.06949623715415632,
+          "median": 0.06756756756756757,
+          "range": [
+            0.03333333333333333,
+            0.14583333333333334
+          ],
+          "undefined": 0
+        }
+      },
+      "gpt_mean_list_size": 24,
+      "human_excluded_files": {
+        "invalid_or_unparsed": 1
+      },
+      "human_expected_files": 8,
+      "human_human": {
+        "degree_pearson": {
+          "attempted": 21,
+          "defined": 21,
+          "mean": 0.2461442169454968,
+          "median": 0.24552546304184986,
+          "range": [
+            0.10830809645707803,
+            0.5369661378634841
+          ],
+          "undefined": 0
+        },
+        "directed_jaccard": {
+          "attempted": 21,
+          "defined": 21,
+          "mean": 0.1439336112835357,
+          "median": 0.14432989690721648,
+          "range": [
+            0.06557377049180328,
+            0.2597402597402597
+          ],
+          "undefined": 0
+        },
+        "undirected_jaccard": {
+          "attempted": 21,
+          "defined": 21,
+          "mean": 0.15868080430641626,
+          "median": 0.15584415584415584,
+          "range": [
+            0.07954545454545454,
+            0.28
+          ],
+          "undefined": 0
+        }
+      },
+      "human_mean_list_size": 50.714285714285715,
+      "human_usable_files": 7
+    },
+    "4014": {
+      "duplicates_collapsed": 0,
+      "gpt_files": 5,
+      "gpt_gpt": {
+        "degree_pearson": {
+          "attempted": 10,
+          "defined": 10,
+          "mean": 0.4277859420719532,
+          "median": 0.4058860471443372,
+          "range": [
+            0.24023999804029675,
+            0.6195778724670068
+          ],
+          "undefined": 0
+        },
+        "directed_jaccard": {
+          "attempted": 10,
+          "defined": 10,
+          "mean": 0.23641843706167476,
+          "median": 0.22433943089430894,
+          "range": [
+            0.08888888888888889,
+            0.36363636363636365
+          ],
+          "undefined": 0
+        },
+        "undirected_jaccard": {
+          "attempted": 10,
+          "defined": 10,
+          "mean": 0.23641843706167476,
+          "median": 0.22433943089430894,
+          "range": [
+            0.08888888888888889,
+            0.36363636363636365
+          ],
+          "undefined": 0
+        }
+      },
+      "gpt_human": {
+        "degree_pearson": {
+          "attempted": 35,
+          "defined": 35,
+          "mean": 0.13433802902592368,
+          "median": 0.15543971901092976,
+          "range": [
+            -0.057250954995047995,
+            0.2974205435844569
+          ],
+          "undefined": 0
+        },
+        "directed_jaccard": {
+          "attempted": 35,
+          "defined": 35,
+          "mean": 0.09318316176499615,
+          "median": 0.09259259259259259,
+          "range": [
+            0.019230769230769232,
+            0.1590909090909091
+          ],
+          "undefined": 0
+        },
+        "undirected_jaccard": {
+          "attempted": 35,
+          "defined": 35,
+          "mean": 0.09557958080850401,
+          "median": 0.09523809523809523,
+          "range": [
+            0.019230769230769232,
+            0.1590909090909091
+          ],
+          "undefined": 0
+        }
+      },
+      "gpt_mean_list_size": 25.6,
+      "human_excluded_files": {},
+      "human_expected_files": 7,
+      "human_human": {
+        "degree_pearson": {
+          "attempted": 21,
+          "defined": 21,
+          "mean": 0.056284640999860594,
+          "median": 0.05726433512825631,
+          "range": [
+            -0.12389727671986468,
+            0.2430031307707328
+          ],
+          "undefined": 0
+        },
+        "directed_jaccard": {
+          "attempted": 21,
+          "defined": 21,
+          "mean": 0.12414239993952848,
+          "median": 0.09574468085106383,
+          "range": [
+            0.0379746835443038,
+            0.36885245901639346
+          ],
+          "undefined": 0
+        },
+        "undirected_jaccard": {
+          "attempted": 21,
+          "defined": 21,
+          "mean": 0.12844858146153557,
+          "median": 0.11594202898550725,
+          "range": [
+            0.0379746835443038,
+            0.36885245901639346
+          ],
+          "undefined": 0
+        }
+      },
+      "human_mean_list_size": 51.142857142857146,
+      "human_usable_files": 7
+    }
+  },
+  "protocol_sha256": "54d45b15641f9e09fd8c95053e942e6394dc459bb7f239b83ffa77b9ff43cb6e"
+}
