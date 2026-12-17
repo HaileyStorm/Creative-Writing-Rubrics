@@ -58,6 +58,8 @@ Nous is available only through the canonical Windows launcher, which provides th
 
 Evidence is typed: an `exact_quote` must be a nonblank contiguous substring of the artifact or an explicitly supplied `--context` file before checkpoint acceptance. The model-facing frozen task-contract and bundle-profile blocks are not literal quote sources; use `summary` for relevant support drawn only from those declarations. Questions and judge instructions are not evidence sources. New direct `cwr judge` runs and `cwr render-judge` can opt in to `--clarify-quote-sources`, which adds this guidance to a separately versioned prompt. The default and historical prompts stay unchanged. On resume, an opted-in run retains its recorded version; it cannot be silently upgraded or downgraded. For independent verification of an opted-in run, include its exact `prompt_rendering_version` in the frozen execution contract. Batch and long-form workflows retain their existing prompt selection and do not expose this option. Current fresh judge runs normally convert out-of-source quotes to summaries with an audit record; strict callers can reject them. The model-facing schema uses `kind` plus nullable wire fields for strict Structured Outputs, then stores a compact normalized form. Older normalized `quote` verdicts still score.
 
+Quote validation checks whether the text occurs somewhere in the artifact or supplied context. It does not verify that the free-text `reference` names the correct location, that a quote supports the verdict, or that a summary is accurate. Review the source and reasoning when those details matter; a validated quote is not proof of a correct judgment.
+
 New runs record `response_json_policy: unique_keys_finite_v2` in their configuration.
 They reject repeated JSON object keys, including equivalent escaped spellings,
 and non-finite numeric values, including overflow from numeric exponents, before
@@ -154,7 +156,7 @@ Use the lowest reasoning level that handles the evidence reliably: Sol Medium fo
 
 The default batch contains 12 independent leaves. Increase `--batch-size` to reduce repeated context on a capable model, or lower it when an endpoint has a small context/output limit. To smoke-test or investigate a subset, repeat `--question-id`:
 
-Each binary batch gets at most three provider attempts by default. `--batch-attempts N` changes that positive bound. Failed transport, JSON, schema, or evidence-grounding attempts are retained under `responses/rejected/`; they are auditable but never accepted into the checkpoint chain or score.
+Each binary batch gets at most three provider attempts by default. `--batch-attempts N` changes that positive bound. Failed transport, JSON, schema, or exact-quote validation attempts are retained under `responses/rejected/`; they are auditable but never accepted into the checkpoint chain or score.
 
 For a fresh, high-consequence run, opt into terminal attempt accounting:
 
