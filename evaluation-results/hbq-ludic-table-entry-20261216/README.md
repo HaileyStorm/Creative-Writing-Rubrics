@@ -54,3 +54,7 @@ or consequence is supported. Raw stories, individual scores and expert
 ratings remain private. No candidate is promoted from this study.
 
 A later [synthetic mechanism check](../hbq-grounded-choice-synthetic-20261216/README.md) compared a stricter grounded-choice rule on four assistant-written contrast pairs. It distinguished two pairs, tied two, and failed its exploratory screen; it did not test expert alignment or change the canonical rubric.
+
+A [post-hoc two-cohort comparison](../ludic-pooled-playability-20261217/)
+combines the matched CWR, direct, source-index and length results across 62
+previously analyzed backstories; it does not add new ratings.

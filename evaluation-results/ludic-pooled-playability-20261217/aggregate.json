@@ -1,0 +1,386 @@
+{
+  "analyzer_sha256": "e9f11787a28c14a17b9d85167506200f0957f6744a59089db3b16f7028897208",
+  "bootstrap": {
+    "direct_minus_cwr": {
+      "pooled": {
+        "interval": [
+          0.13713733430665995,
+          0.30773800538079404
+        ],
+        "valid_draws": 2000
+      },
+      "same_generator": {
+        "interval": [
+          0.0765468157947218,
+          0.2810631422493209
+        ],
+        "valid_draws": 2000
+      }
+    },
+    "draws": 2000,
+    "seed": 20261217,
+    "unit": "story resampled within study and generator; experts not resampled"
+  },
+  "cohort_sizes": {
+    "first": 33,
+    "second": 29
+  },
+  "distributions": {
+    "first": {
+      "cwr": {
+        "available": 33,
+        "distinct": 3,
+        "exact_ceiling": 6,
+        "exact_floor": 0,
+        "near_ceiling": 6,
+        "near_floor": 0
+      },
+      "direct": {
+        "available": 33,
+        "distinct": 4,
+        "exact_ceiling": 5,
+        "exact_floor": 0,
+        "near_ceiling": 5,
+        "near_floor": 0
+      },
+      "lpi": {
+        "available": 33,
+        "distinct": 18,
+        "exact_ceiling": 0,
+        "exact_floor": 0,
+        "near_ceiling": 0,
+        "near_floor": 0
+      },
+      "reference": {
+        "available": 33,
+        "distinct": 17,
+        "exact_ceiling": 0,
+        "exact_floor": 0,
+        "near_ceiling": 1,
+        "near_floor": 0
+      },
+      "words": {
+        "available": 33,
+        "distinct": 29,
+        "exact_ceiling": null,
+        "exact_floor": null,
+        "near_ceiling": null,
+        "near_floor": null
+      }
+    },
+    "pooled": {
+      "cwr": {
+        "available": 62,
+        "distinct": 4,
+        "exact_ceiling": 16,
+        "exact_floor": 0,
+        "near_ceiling": 16,
+        "near_floor": 0
+      },
+      "direct": {
+        "available": 62,
+        "distinct": 4,
+        "exact_ceiling": 9,
+        "exact_floor": 0,
+        "near_ceiling": 9,
+        "near_floor": 0
+      },
+      "lpi": {
+        "available": 62,
+        "distinct": 34,
+        "exact_ceiling": 0,
+        "exact_floor": 0,
+        "near_ceiling": 0,
+        "near_floor": 0
+      },
+      "reference": {
+        "available": 62,
+        "distinct": 23,
+        "exact_ceiling": 0,
+        "exact_floor": 0,
+        "near_ceiling": 4,
+        "near_floor": 0
+      },
+      "words": {
+        "available": 62,
+        "distinct": 56,
+        "exact_ceiling": null,
+        "exact_floor": null,
+        "near_ceiling": null,
+        "near_floor": null
+      }
+    },
+    "second": {
+      "cwr": {
+        "available": 29,
+        "distinct": 4,
+        "exact_ceiling": 10,
+        "exact_floor": 0,
+        "near_ceiling": 10,
+        "near_floor": 0
+      },
+      "direct": {
+        "available": 29,
+        "distinct": 4,
+        "exact_ceiling": 4,
+        "exact_floor": 0,
+        "near_ceiling": 4,
+        "near_floor": 0
+      },
+      "lpi": {
+        "available": 29,
+        "distinct": 19,
+        "exact_ceiling": 0,
+        "exact_floor": 0,
+        "near_ceiling": 0,
+        "near_floor": 0
+      },
+      "reference": {
+        "available": 29,
+        "distinct": 16,
+        "exact_ceiling": 0,
+        "exact_floor": 0,
+        "near_ceiling": 3,
+        "near_floor": 0
+      },
+      "words": {
+        "available": 29,
+        "distinct": 29,
+        "exact_ceiling": null,
+        "exact_floor": null,
+        "near_ceiling": null,
+        "near_floor": null
+      }
+    }
+  },
+  "limitations": [
+    "Post-hoc two cohorts from one source; repeated experts and prior exposure remain.",
+    "Cross-cohort pairs compare different judging runs; models and expert means are not independent.",
+    "Missing references and held candidate are not replaced; input and individual results remain private.",
+    "Author LPI is a supplied source score; direct and CWR target different constructs."
+  ],
+  "matched_cases": 62,
+  "partitions": {
+    "across_cohorts": {
+      "methods": {
+        "cwr": {
+          "agree": 269,
+          "credit": 0.47902869757174393,
+          "oppose": 307,
+          "tie": 330
+        },
+        "direct": {
+          "agree": 505,
+          "credit": 0.6964679911699779,
+          "oppose": 149,
+          "tie": 252
+        },
+        "lpi": {
+          "agree": 553,
+          "credit": 0.6385209713024282,
+          "oppose": 302,
+          "tie": 51
+        },
+        "words": {
+          "agree": 496,
+          "credit": 0.5485651214128036,
+          "oppose": 408,
+          "tie": 2
+        }
+      },
+      "reference_ties": 51,
+      "strict_pairs": 906
+    },
+    "different_generator": {
+      "methods": {
+        "cwr": {
+          "agree": 463,
+          "credit": 0.5027720027720027,
+          "oppose": 455,
+          "tie": 525
+        },
+        "direct": {
+          "agree": 895,
+          "credit": 0.735966735966736,
+          "oppose": 214,
+          "tie": 334
+        },
+        "lpi": {
+          "agree": 898,
+          "credit": 0.6552321552321553,
+          "oppose": 450,
+          "tie": 95
+        },
+        "words": {
+          "agree": 775,
+          "credit": 0.5395010395010394,
+          "oppose": 661,
+          "tie": 7
+        }
+      },
+      "reference_ties": 84,
+      "strict_pairs": 1443
+    },
+    "first": {
+      "methods": {
+        "cwr": {
+          "agree": 162,
+          "credit": 0.5180722891566265,
+          "oppose": 144,
+          "tie": 192
+        },
+        "direct": {
+          "agree": 293,
+          "credit": 0.7208835341365462,
+          "oppose": 73,
+          "tie": 132
+        },
+        "lpi": {
+          "agree": 266,
+          "credit": 0.5973895582329317,
+          "oppose": 169,
+          "tie": 63
+        },
+        "words": {
+          "agree": 225,
+          "credit": 0.4568273092369478,
+          "oppose": 268,
+          "tie": 5
+        }
+      },
+      "reference_ties": 30,
+      "strict_pairs": 498
+    },
+    "pooled": {
+      "methods": {
+        "cwr": {
+          "agree": 530,
+          "credit": 0.4831555306007861,
+          "oppose": 590,
+          "tie": 661
+        },
+        "direct": {
+          "agree": 1007,
+          "credit": 0.7066254912970241,
+          "oppose": 271,
+          "tie": 503
+        },
+        "lpi": {
+          "agree": 1068,
+          "credit": 0.6370016844469399,
+          "oppose": 580,
+          "tie": 133
+        },
+        "words": {
+          "agree": 950,
+          "credit": 0.5353733857383493,
+          "oppose": 824,
+          "tie": 7
+        }
+      },
+      "reference_ties": 110,
+      "strict_pairs": 1781
+    },
+    "same_generator": {
+      "methods": {
+        "cwr": {
+          "agree": 67,
+          "credit": 0.3994082840236686,
+          "oppose": 135,
+          "tie": 136
+        },
+        "direct": {
+          "agree": 112,
+          "credit": 0.5813609467455622,
+          "oppose": 57,
+          "tie": 169
+        },
+        "lpi": {
+          "agree": 170,
+          "credit": 0.5591715976331361,
+          "oppose": 130,
+          "tie": 38
+        },
+        "words": {
+          "agree": 175,
+          "credit": 0.5177514792899408,
+          "oppose": 163,
+          "tie": 0
+        }
+      },
+      "reference_ties": 26,
+      "strict_pairs": 338
+    },
+    "second": {
+      "methods": {
+        "cwr": {
+          "agree": 99,
+          "credit": 0.4469496021220159,
+          "oppose": 139,
+          "tie": 139
+        },
+        "direct": {
+          "agree": 209,
+          "credit": 0.7122015915119363,
+          "oppose": 49,
+          "tie": 119
+        },
+        "lpi": {
+          "agree": 249,
+          "credit": 0.6856763925729443,
+          "oppose": 109,
+          "tie": 19
+        },
+        "words": {
+          "agree": 229,
+          "credit": 0.6074270557029178,
+          "oppose": 148,
+          "tie": 0
+        }
+      },
+      "reference_ties": 29,
+      "strict_pairs": 377
+    },
+    "within_cohort": {
+      "methods": {
+        "cwr": {
+          "agree": 261,
+          "credit": 0.48742857142857143,
+          "oppose": 283,
+          "tie": 331
+        },
+        "direct": {
+          "agree": 502,
+          "credit": 0.7171428571428572,
+          "oppose": 122,
+          "tie": 251
+        },
+        "lpi": {
+          "agree": 515,
+          "credit": 0.6354285714285715,
+          "oppose": 278,
+          "tie": 82
+        },
+        "words": {
+          "agree": 454,
+          "credit": 0.5217142857142857,
+          "oppose": 416,
+          "tie": 5
+        }
+      },
+      "reference_ties": 59,
+      "strict_pairs": 875
+    }
+  },
+  "planned_cases": 72,
+  "policy": "ludic_two_cohort_matched_posthoc_v2",
+  "source_hashes": {
+    "first_aggregate": "d4b0c6b776498f0d12c97f03afc10b7947753469eb404a5f2b7a19991947848d",
+    "first_prediction": "365862f2e43124bb6c22cda39cc7e0a271f29017e69ca07f6d74fe84291f5c3f",
+    "first_reference": "b1cb0785617f1b42692f616f4c60f4a6932751b7f75557e13b5a5b487595cf82",
+    "second_aggregate": "3259df10baecc18ae1a8808275b75a11d4dd11d1cdd476905fdb5e39bb05480a",
+    "second_prediction": "f4c5026fb0bbafe1aaf42c2bf439290fca371772778acf41c887357b0b13b542",
+    "second_reference": "86add619397fcd45b490afa0e46305d3ba0335bfdb746f4e1cf0afc271c5c709",
+    "source": "8a6eb34c0b27d892257e9fb3003c770d342c44deeefa6b1f16faac92fe8829e0"
+  }
+}
