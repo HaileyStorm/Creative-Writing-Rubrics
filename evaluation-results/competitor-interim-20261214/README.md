@@ -144,6 +144,8 @@ confirmation or a release decision.
 | Sigma, reader grammar | 12 excerpts, six selected strict pairs | Mechanics 0.7500 | Direct 0.6667; word count 0.3333 | +0.0833; +0.4167 | [mechanics study](../hbq-sigma-mechanics-grammar-v1/README.md) |
 | Sigma, source-labeled reviewers, coherence | 25 passages; 250 matched reviewer-pair slots | 0.512 | Direct 0.626 | −0.114 | [hbq-sigma-human-passages-v1/README.md](../hbq-sigma-human-passages-v1/README.md) |
 
+On the selected full 30-story panel, a saved sensitivity lets both missing CWR scores take any value on the frozen numeric grid. CWR minus Oregon Spearman remains negative for both reader measures over all 3,307 coherent score orderings; this is conditional on hypothetical numeric completion and does not establish scorer attainability or change the original inconclusive disposition. [Details](../hbq-dryad-missing-score-bounds-20261217/README.md).
+
 The same-source CoheSentia follow-up row uses a separate 32-story train-split selection after the earlier test-split analysis. The candidate was chosen on exposed results; its exact primary gain falls just below the frozen threshold. The row and its independent recount are included in index v17.
 
 The counterfactual imagery row uses the same 12 strict reader-mean pairs as the preceding imagery comparison; it adds no independent readers or poems. Its lower tie rate did not improve agreement. Index v16 includes its linked aggregate and independent recount.

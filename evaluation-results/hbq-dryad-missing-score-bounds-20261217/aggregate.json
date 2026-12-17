@@ -1,0 +1,61 @@
+{
+  "axes": {
+    "enjoyed": {
+      "credit_sign": "strictly_negative",
+      "cwr_minus_oregon_pair_credit_range_exact": [
+        [
+          -121,
+          862
+        ],
+        [
+          -55,
+          862
+        ]
+      ],
+      "cwr_minus_oregon_rho_range": [
+        -0.4768521667798655,
+        -0.2696409288013727
+      ],
+      "cwr_rho_range": [
+        0.03939461774671669,
+        0.24660585572520954
+      ],
+      "oregon_rho": 0.5162467845265822,
+      "reference_ties": 4,
+      "rho_sign": "strictly_negative",
+      "strict_reference_pairs": 431
+    },
+    "well_written": {
+      "credit_sign": "strictly_negative",
+      "cwr_minus_oregon_pair_credit_range_exact": [
+        [
+          -203,
+          860
+        ],
+        [
+          -23,
+          172
+        ]
+      ],
+      "cwr_minus_oregon_rho_range": [
+        -0.7008560479190588,
+        -0.4154597242537359
+      ],
+      "cwr_rho_range": [
+        -0.11264472681330216,
+        0.1727515968520207
+      ],
+      "oregon_rho": 0.5882113211057566,
+      "reference_ties": 5,
+      "rho_sign": "strictly_negative",
+      "strict_reference_pairs": 430
+    }
+  },
+  "canonical_completion_attainability_proved": false,
+  "known_cwr_scores": 28,
+  "missing_cwr_scores": 2,
+  "original_frozen_dispositions_changed": false,
+  "planned_stories": 30,
+  "source_sha256": "2cde94ca0516b275d5cb95f7d31d837e6a70c5e50742f51cbb4f7e23e74429f0",
+  "weak_orders": 3307
+}
