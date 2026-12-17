@@ -1,0 +1,227 @@
+{
+  "bootstrap_draws": 10000,
+  "bootstrap_minimum_poems": 8,
+  "bootstrap_minimum_strict_pairs": 20,
+  "bootstrap_seed": 20261217,
+  "near_rule": "10 * longer_words <= 11 * shorter_words",
+  "panels": {
+    "chaudhuri": {
+      "bootstrap": {
+        "intervals_direct_minus": {
+          "cwr": [
+            0.024390243902439025,
+            0.4531340843023256
+          ],
+          "words": [
+            0.011627906976744186,
+            0.5
+          ]
+        },
+        "status": "conditional_on_observed_reference_means",
+        "valid_draws": 10000
+      },
+      "full_methods": {
+        "cwr": {
+          "agree": 61,
+          "credit": "136/299",
+          "oppose": 88,
+          "tie": 150
+        },
+        "direct": {
+          "agree": 192,
+          "credit": "222/299",
+          "oppose": 47,
+          "tie": 60
+        },
+        "source_dsi": {
+          "agree": 129,
+          "credit": "157/299",
+          "oppose": 114,
+          "tie": 56
+        },
+        "source_ld": {
+          "agree": 77,
+          "credit": "82/299",
+          "oppose": 212,
+          "tie": 10
+        },
+        "words": {
+          "agree": 210,
+          "credit": "425/598",
+          "oppose": 84,
+          "tie": 5
+        }
+      },
+      "full_reader_ties": 1,
+      "full_strict_pairs": 299,
+      "near_contributing_poems": 25,
+      "near_direct_minus": {
+        "cwr": "1/4",
+        "words": "1/4"
+      },
+      "near_exact_same_length": 5,
+      "near_methods": {
+        "cwr": {
+          "agree": 12,
+          "credit": "47/104",
+          "oppose": 17,
+          "tie": 23
+        },
+        "direct": {
+          "agree": 28,
+          "credit": "73/104",
+          "oppose": 7,
+          "tie": 17
+        },
+        "words": {
+          "agree": 21,
+          "credit": "47/104",
+          "oppose": 26,
+          "tie": 5
+        }
+      },
+      "near_reader_ties": 0,
+      "near_strict_pairs": 52,
+      "poems": 25
+    },
+    "on006648": {
+      "bootstrap": {
+        "intervals_direct_minus": {
+          "cwr": [
+            -0.06000862068965517,
+            0.28333955223880597
+          ],
+          "words": [
+            -0.018536324786324786,
+            0.38407190635451505
+          ]
+        },
+        "status": "conditional_on_observed_reference_means",
+        "valid_draws": 10000
+      },
+      "full_methods": {
+        "cwr": {
+          "agree": 25,
+          "credit": "125/234",
+          "oppose": 1,
+          "tie": 325
+        },
+        "direct": {
+          "agree": 162,
+          "credit": "214/351",
+          "oppose": 85,
+          "tie": 104
+        },
+        "sensory": {
+          "agree": 107,
+          "credit": "379/702",
+          "oppose": 79,
+          "tie": 165
+        },
+        "words": {
+          "agree": 166,
+          "credit": "379/702",
+          "oppose": 138,
+          "tie": 47
+        }
+      },
+      "full_reader_ties": 0,
+      "full_strict_pairs": 351,
+      "near_contributing_poems": 26,
+      "near_direct_minus": {
+        "cwr": "8/61",
+        "words": "13/61"
+      },
+      "near_exact_same_length": 47,
+      "near_methods": {
+        "cwr": {
+          "agree": 0,
+          "credit": "1/2",
+          "oppose": 0,
+          "tie": 61
+        },
+        "direct": {
+          "agree": 29,
+          "credit": "77/122",
+          "oppose": 13,
+          "tie": 19
+        },
+        "sensory": {
+          "agree": 20,
+          "credit": "67/122",
+          "oppose": 14,
+          "tie": 27
+        },
+        "words": {
+          "agree": 2,
+          "credit": "51/122",
+          "oppose": 12,
+          "tie": 47
+        }
+      },
+      "near_reader_ties": 0,
+      "near_strict_pairs": 61,
+      "poems": 27
+    },
+    "porter_machery": {
+      "bootstrap": {
+        "intervals_direct_minus": null,
+        "status": "insufficient_support",
+        "valid_draws": null
+      },
+      "full_methods": {
+        "cwr": {
+          "agree": 8,
+          "credit": "23/90",
+          "oppose": 30,
+          "tie": 7
+        },
+        "direct": {
+          "agree": 13,
+          "credit": "11/30",
+          "oppose": 25,
+          "tie": 7
+        },
+        "words": {
+          "agree": 21,
+          "credit": "7/15",
+          "oppose": 24,
+          "tie": 0
+        }
+      },
+      "full_reader_ties": 0,
+      "full_strict_pairs": 45,
+      "near_contributing_poems": 8,
+      "near_direct_minus": {
+        "cwr": "1/8",
+        "words": "3/16"
+      },
+      "near_exact_same_length": 0,
+      "near_methods": {
+        "cwr": {
+          "agree": 1,
+          "credit": "3/16",
+          "oppose": 6,
+          "tie": 1
+        },
+        "direct": {
+          "agree": 1,
+          "credit": "5/16",
+          "oppose": 4,
+          "tie": 3
+        },
+        "words": {
+          "agree": 1,
+          "credit": "1/8",
+          "oppose": 7,
+          "tie": 0
+        }
+      },
+      "near_reader_ties": 0,
+      "near_strict_pairs": 8,
+      "poems": 10
+    }
+  },
+  "retained_aggregate_sha256": "f7114eaa1cbda0cd8d85b8c280952ff294a5196ccb58ab3a5c290d98e44ff9f3",
+  "source_script_sha256": "7e8f3e0347e29a0018df93f09f3e5fbd386859562664ee3f2935c885cbae81b0"
+}
