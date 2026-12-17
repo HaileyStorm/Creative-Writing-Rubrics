@@ -1,0 +1,62 @@
+{
+  "analyzer_sha256": "922c4f7e1d5698333a290a358a5f3772b7261d59c52e8ef4447050649fa35df5",
+  "bootstrap": {
+    "confidence_minus_mae_percentile_95": {
+      "canonical": [
+        -0.07935307017543859,
+        -0.059482202729044836
+      ],
+      "direct": [
+        0.0664897884796433,
+        0.14810762275131115
+      ],
+      "midpoint": [
+        -0.0009198352242615487,
+        0.10070403788476805
+      ]
+    },
+    "replicates": 4000,
+    "scope": "Poems resampled; reader means fixed.",
+    "seed": 20261217
+  },
+  "cases": 27,
+  "limits": [
+    "Post-hoc same-source development; not independent confirmation.",
+    "Affine scale alignment is a descriptive assumption, not calibrated probability.",
+    "Reader uncertainty and source selection are not resampled."
+  ],
+  "mapping": "CWR / 100; confidence unchanged; direct and reader (score - 1) / 6; midpoint = 0.5.",
+  "methods": {
+    "canonical": {
+      "above": 27,
+      "below": 0,
+      "equal": 0,
+      "mae": 0.30616151209052045,
+      "signed_bias": 0.30616151209052045
+    },
+    "confidence": {
+      "above": 27,
+      "below": 0,
+      "equal": 0,
+      "mae": 0.23664641462463354,
+      "signed_bias": 0.23664641462463354
+    },
+    "direct": {
+      "above": 15,
+      "below": 12,
+      "equal": 0,
+      "mae": 0.12709838505930346,
+      "signed_bias": -0.021323858279849898
+    },
+    "midpoint": {
+      "above": 0,
+      "below": 27,
+      "equal": 0,
+      "mae": 0.18799052494651655,
+      "signed_bias": -0.18799052494651655
+    }
+  },
+  "policy": "poetry_confidence_absolute_scale_v1",
+  "prediction_sha256": "939f59370272f692ab37552877f92d1576d2d6e86cd432c7b62c2bb93d690d69",
+  "reference_sha256": "ff552f4492165b0245a2725c1d2c8b904761b93a68fbd44e6e7ac3ede626df45"
+}
