@@ -10,10 +10,12 @@ import argparse
 from fractions import Fraction
 import json
 import math
+import sys
 from pathlib import Path
 from typing import Any, Mapping
 
 from .core import HBQError
+from .scoring_v2 import IMPORT_ADMISSION_POLICIES
 from .strict_input import load_structured_input
 
 POLICY = 'experimental_comprehensibility_confidence_v1'
@@ -31,7 +33,12 @@ def _number(value: Any, label: str) -> Fraction:
 
 
 def project(report: Mapping[str, Any]) -> dict[str, Any]:
-    """Project the seven selected scored questions, not the whole rubric."""
+    """Project seven scored questions; caller must verify confidence provenance.
+
+    Permissive scoring substitutes zero for omitted confidence. A NO at zero
+    contributes one to this experimental feature, so missing input is not
+    distinguishable from an explicitly supplied zero in the score report.
+    """
     if report.get('status') != 'SCORED' or report.get('hard_gate_status') != 'VALID':
         raise ValueError('score report must be scored with valid hard gates')
     domains = report.get('domains')
@@ -87,6 +94,13 @@ def main() -> None:
         if not isinstance(report, Mapping):
             raise ValueError('score report must be an object')
         result = project(report)
+        admission = report.get('import_admission')
+        if not (isinstance(admission, Mapping)
+                and admission.get('policy') in IMPORT_ADMISSION_POLICIES[1:]
+                and admission.get('validation_scope') == 'structure_and_declared_evidence_only'):
+            print('warning: this report does not record strict verdict admission; missing confidence '
+                  'may have been defaulted to zero, and NO at zero contributes 1 to this projection. '
+                  'Check the original verdicts before interpreting it.', file=sys.stderr)
         result['input_sha256'] = source['sha256']
         print(json.dumps(result, indent=2, allow_nan=False))
     except (HBQError, ValueError, OSError) as exc:
