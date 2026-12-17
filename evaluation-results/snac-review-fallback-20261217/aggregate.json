@@ -1,0 +1,117 @@
+{
+  "all_segment_dispositions": {
+    "eligible_locatable_mark": {
+      "no_usable_highlight_would_fallback": 10,
+      "segments": 17,
+      "usable_highlight": 7
+    },
+    "no_relevant_released_mark": {
+      "no_usable_highlight_would_fallback": 3,
+      "segments": 5,
+      "usable_highlight": 2
+    },
+    "relevant_mark_unlocatable": {
+      "no_usable_highlight_would_fallback": 1,
+      "segments": 2,
+      "usable_highlight": 1
+    }
+  },
+  "all_segments_display_scope": {
+    "full_segment": {
+      "characters_available": 5165,
+      "characters_shown": 5165,
+      "pooled_character_fraction_shown": 1.0,
+      "segments": 24,
+      "segments_with_any_text_shown": 24,
+      "segments_with_whole_text_shown": 24
+    },
+    "highlight_else_full_segment": {
+      "characters_available": 5165,
+      "characters_shown": 3765,
+      "pooled_character_fraction_shown": 0.7289448209099709,
+      "segments": 24,
+      "segments_with_any_text_shown": 24,
+      "segments_with_whole_text_shown": 15
+    },
+    "highlight_only": {
+      "characters_available": 5165,
+      "characters_shown": 1305,
+      "pooled_character_fraction_shown": 0.2526621490803485,
+      "segments": 24,
+      "segments_with_any_text_shown": 10,
+      "segments_with_whole_text_shown": 1
+    }
+  },
+  "eligible_comparison": {
+    "full_segment": {
+      "characters_available": 3330,
+      "characters_shown": 3330,
+      "marked_characters_available": 1086,
+      "marked_characters_shown": 1086,
+      "mean_segment_fraction_shown": 1.0,
+      "mean_segment_marked_character_recall": 1.0,
+      "pooled_character_fraction_shown": 1.0,
+      "pooled_marked_character_recall": 1.0,
+      "segments": 17,
+      "segments_with_any_text_shown": 17,
+      "segments_with_whole_text_shown": 17
+    },
+    "highlight_else_full_segment": {
+      "characters_available": 3330,
+      "characters_shown": 2390,
+      "marked_characters_available": 1086,
+      "marked_characters_shown": 863,
+      "mean_segment_fraction_shown": 0.7886301964242245,
+      "mean_segment_marked_character_recall": 0.8556164800660067,
+      "pooled_character_fraction_shown": 0.7177177177177178,
+      "pooled_marked_character_recall": 0.7946593001841621,
+      "segments": 17,
+      "segments_with_any_text_shown": 17,
+      "segments_with_whole_text_shown": 11
+    },
+    "highlight_only": {
+      "characters_available": 3330,
+      "characters_shown": 796,
+      "marked_characters_available": 1086,
+      "marked_characters_shown": 316,
+      "mean_segment_fraction_shown": 0.20039490230657744,
+      "mean_segment_marked_character_recall": 0.26738118594835963,
+      "pooled_character_fraction_shown": 0.23903903903903903,
+      "pooled_marked_character_recall": 0.29097605893186,
+      "segments": 17,
+      "segments_with_any_text_shown": 7,
+      "segments_with_whole_text_shown": 1
+    }
+  },
+  "eligible_segments": 17,
+  "paired_on_eligible": {
+    "fallback_minus_highlight": {
+      "marked_recall": {
+        "higher": 10,
+        "lower": 0,
+        "same": 7
+      },
+      "review_span_size": {
+        "less": 0,
+        "more": 10,
+        "same": 7
+      }
+    },
+    "fallback_minus_whole": {
+      "marked_recall": {
+        "higher": 0,
+        "lower": 5,
+        "same": 12
+      },
+      "review_span_size": {
+        "less": 6,
+        "more": 0,
+        "same": 11
+      }
+    }
+  },
+  "planned_segments": 24,
+  "policy": "snac_review_scope_fallback_development_v1",
+  "source_aggregate_sha256": "cbf652feb26e467cafe7cd02c43c1a1d312e68f18c59a6c466a9949bd487cd34",
+  "source_analyzer_sha256": "fe810bad414a8a705a06f974c90a01284ca4a17cdd5c4a09196a8282583376f9"
+}
