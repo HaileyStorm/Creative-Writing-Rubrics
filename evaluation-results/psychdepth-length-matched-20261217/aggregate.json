@@ -1,0 +1,168 @@
+{
+  "10_percent": {
+    "equal_premise_credit": {
+      "cwr": 0.5194444444444445,
+      "gpt35": 0.6555555555555556,
+      "gpt4": 0.6901851851851852,
+      "pds": 0.6574074074074074,
+      "words": 0.45351851851851854
+    },
+    "minus_cwr": {
+      "gpt35": {
+        "leave_one_premise_out_range": [
+          0.028125,
+          0.178125
+        ],
+        "mean": 0.1361111111111111
+      },
+      "gpt4": {
+        "leave_one_premise_out_range": [
+          0.06708333333333333,
+          0.24208333333333334
+        ],
+        "mean": 0.17074074074074075
+      },
+      "pds": {
+        "leave_one_premise_out_range": [
+          0.030208333333333334,
+          0.190625
+        ],
+        "mean": 0.13796296296296295
+      },
+      "words": {
+        "leave_one_premise_out_range": [
+          -0.08666666666666667,
+          -0.0325
+        ],
+        "mean": -0.06592592592592593
+      }
+    },
+    "pairs": 33,
+    "partitions": {
+      "cwr": {
+        "agree": 93,
+        "human_ties": 5,
+        "model_ties": 0,
+        "oppose": 67,
+        "tie": 5
+      },
+      "gpt35": {
+        "agree": 96,
+        "human_ties": 5,
+        "model_ties": 20,
+        "oppose": 46,
+        "tie": 23
+      },
+      "gpt4": {
+        "agree": 103,
+        "human_ties": 5,
+        "model_ties": 5,
+        "oppose": 52,
+        "tie": 10
+      },
+      "pds": {
+        "agree": 79,
+        "human_ties": 5,
+        "model_ties": 45,
+        "oppose": 37,
+        "tie": 49
+      },
+      "words": {
+        "agree": 78,
+        "human_ties": 5,
+        "model_ties": 0,
+        "oppose": 82,
+        "tie": 5
+      }
+    },
+    "premises": 9,
+    "reader_pair_slots": 165,
+    "stories": 34
+  },
+  "20_percent": {
+    "equal_premise_credit": {
+      "cwr": 0.5811111111111111,
+      "gpt35": 0.6494444444444445,
+      "gpt4": 0.6655555555555556,
+      "pds": 0.5547222222222222,
+      "words": 0.5455555555555556
+    },
+    "minus_cwr": {
+      "gpt35": {
+        "leave_one_premise_out_range": [
+          0.03148148148148148,
+          0.10185185185185185
+        ],
+        "mean": 0.06833333333333333
+      },
+      "gpt4": {
+        "leave_one_premise_out_range": [
+          0.04938271604938271,
+          0.1382716049382716
+        ],
+        "mean": 0.08444444444444445
+      },
+      "pds": {
+        "leave_one_premise_out_range": [
+          -0.0654320987654321,
+          0.08179012345679013
+        ],
+        "mean": -0.02638888888888889
+      },
+      "words": {
+        "leave_one_premise_out_range": [
+          -0.05925925925925926,
+          -0.0024691358024691358
+        ],
+        "mean": -0.035555555555555556
+      }
+    },
+    "pairs": 51,
+    "partitions": {
+      "cwr": {
+        "agree": 135,
+        "human_ties": 11,
+        "model_ties": 0,
+        "oppose": 109,
+        "tie": 11
+      },
+      "gpt35": {
+        "agree": 142,
+        "human_ties": 11,
+        "model_ties": 20,
+        "oppose": 84,
+        "tie": 29
+      },
+      "gpt4": {
+        "agree": 151,
+        "human_ties": 11,
+        "model_ties": 5,
+        "oppose": 88,
+        "tie": 16
+      },
+      "pds": {
+        "agree": 112,
+        "human_ties": 11,
+        "model_ties": 75,
+        "oppose": 60,
+        "tie": 83
+      },
+      "words": {
+        "agree": 129,
+        "human_ties": 11,
+        "model_ties": 0,
+        "oppose": 115,
+        "tie": 11
+      }
+    },
+    "premises": 10,
+    "reader_pair_slots": 255,
+    "stories": 40
+  },
+  "limitations": [
+    "Previously exposed, selected stories and five recurring readers; pairs are dependent.",
+    "Length restriction is not causal adjustment or independent confirmation.",
+    "Author GPT outputs are historical and do not attest exact displayed text or provider; current adapted PDS and CWR used different prompts."
+  ],
+  "policy": "psychdepth_length_matched_posthoc_v1"
+}
