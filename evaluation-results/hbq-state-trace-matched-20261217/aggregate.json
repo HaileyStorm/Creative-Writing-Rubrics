@@ -1,0 +1,39 @@
+{
+  "arms": {
+    "direct": {
+      "clear_abstain": 0,
+      "clear_correct": 6,
+      "clear_wrong": 0,
+      "evidence_review": {
+        "supports": 8
+      },
+      "uncertain_asserted": 0,
+      "uncertain_indeterminate": 2
+    },
+    "trace": {
+      "clear_abstain": 0,
+      "clear_correct": 6,
+      "clear_wrong": 0,
+      "evidence_review": {
+        "insufficient": 1,
+        "supports": 7
+      },
+      "uncertain_asserted": 0,
+      "uncertain_indeterminate": 2
+    }
+  },
+  "cases": 8,
+  "clear_cases": 6,
+  "clear_regressions": 0,
+  "corrected_by_trace": 0,
+  "exploratory_threshold_met": false,
+  "limits": "Author-proposed synthetic keys and agent evidence review; not human alignment or proof of internal reasoning.",
+  "manifest_sha256": "a8574268c744c7bcb2eb37ca0a85221b9533898091a81c643207f06a8090bf9b",
+  "plan_sha256": "043eee631a552c9f8e9e852b0dd91400d36ad7b8cd9943cac7d94ed3f7967d22",
+  "policy": "state_trace_matched_v2",
+  "review_sha256": {
+    "a": "a0f411c54ee899f7da72905e3435ea731e3a0ac53c83a461a3d6774a0f73775f",
+    "b": "28ab23b1a8bfbfc42597ec99e6863d306e1d450b9d7340997de2275e3cfdec0e"
+  },
+  "uncertain_cases": 2
+}
