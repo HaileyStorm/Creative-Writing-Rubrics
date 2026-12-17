@@ -31,3 +31,22 @@ The [CLEAR corpus](https://github.com/scrosseye/CLEAR-Corpus) and its [paper](ht
 [aggregate.json](aggregate.json) contains all aggregate counts, score ranges, missingness, bootstrap and a descriptive uncertainty-separation sensitivity. [analyze.py](analyze.py) reproduces it from the separately retained prediction freeze, selective reference projection and selection file. It requires `--study-dir`, `--selection-file`, a new `--output`, `--freeze-sha256 cba09b624f579e64cbc2d47a2278bcebbaccab36246425a703955332a08aa286`, and `--reference-sha256 fb4c02224844efc9df1acfbff79555a5f60911512b826043d9b2333e3c974df6`. It checks source commitments, uses no provider and emits no individual scores or text. The public aggregate has SHA-256 `ce8ff41a68656736a661768c6c1331e4e89cd9e54971249581df66395a0ac796`; the actual local original-join and 60-receipt replay are retained separately. An independently written pair recount reproduced all five pair partitions; it did not independently verify the bootstrap.
 
 This negative prospective screen does not justify promoting the confidence projection or changing canonical CWR. It evaluates one narrow reading-ease construct on a small, source-selected panel; it does not prove the rubric cannot help other tasks or writers.
+
+## Target-aligned pairwise development pilot
+
+We then tested whether explicit student-reading context and a comparative response could improve discrimination. On the same 30 already-examined excerpts, a new direct judge compared 15 fixed disjoint pairs in both display orders, considering vocabulary, sentence complexity and CWR-inspired coherence and clarity. The pair rule used fixed case ordinals, but the prior study's results and selected reference values were already available. This is an outcome-exposed development pilot; the audience and response format changed together, so their effects cannot be separated. It is not the CWR score, a new teacher vote, or independent confirmation.
+
+All 30 judgments completed and their native receipts were replayed before decisions were frozen. Thirteen pairs had the same choice in both display orders; two changed choice with order. On those same 13 stable strict-reference pairs:
+
+| Method | Agree | Tie | Oppose | Pair credit |
+| --- | ---: | ---: | ---: | ---: |
+| New pairwise judge | 6 | 0 | 7 | 0.462 |
+| Saved CWR canonical | 0 | 11 | 2 | 0.423 |
+| Saved CWR confidence | 4 | 0 | 9 | 0.308 |
+| Saved direct 1–9 judgment | 1 | 7 | 5 | 0.346 |
+| Flesch Reading Ease | 8 | 0 | 5 | 0.615 |
+| Inverse word count | 5 | 0 | 8 | 0.385 |
+
+The prespecified exploratory screen required at least 12 stable pairs, pairwise credit at least 0.05 above the saved direct judgment, and no more than 0.05 below Flesch. The first two conditions held; the Flesch difference was -0.154, so the screen **failed**. In a sensitivity assigning the two order-discordant pairs half credit rather than treating them as observed ties, pairwise credit was 0.467 and Flesch 0.600 across all 15. A 2,000-draw paired-pair bootstrap for pairwise-minus-Flesch on the 13 stable pairs was [-0.538, +0.231], conditional on the selected passages and fixed fitted teacher estimates; teachers were not resampled. Stable-pair selection can itself bias the comparison. These small data do not establish that pairwise comparison generally fails or succeeds, and no candidate is promoted.
+
+[pairwise-aggregate.json](pairwise-aggregate.json) retains coverage, both display-order counts, matching baselines, sensitivity and bootstrap. [pairwise-analysis.py](pairwise-analysis.py) reproduces it from the separately retained private pairwise prediction freeze and earlier prediction/reference files using `--study-dir`, `--prior-dir`, `--output`, and `--freeze-sha256 7ac1cad7b46a54dae46c357113e1f70bdb252d8758fdb2c0537c92863c7be38a`. It emits no individual passages or judgments. An independent recount reproduced all six stable-pair partitions and the two order disagreements; it did not verify the bootstrap. The original session joined successfully, and the 30 native receipts were replayed; this does not prove one physical transmission per request.

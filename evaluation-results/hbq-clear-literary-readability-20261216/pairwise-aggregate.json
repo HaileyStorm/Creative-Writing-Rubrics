@@ -1,0 +1,151 @@
+{
+  "all_eligible_unresolved_half_credit": {
+    "canonical": {
+      "credit": 0.43333333333333335,
+      "pair_counts": {
+        "match": 0,
+        "opposite": 2,
+        "tie": 13
+      }
+    },
+    "confidence_projection": {
+      "credit": 0.26666666666666666,
+      "pair_counts": {
+        "match": 4,
+        "opposite": 11,
+        "tie": 0
+      }
+    },
+    "direct": {
+      "credit": 0.36666666666666664,
+      "pair_counts": {
+        "match": 1,
+        "opposite": 5,
+        "tie": 9
+      }
+    },
+    "flesch": {
+      "credit": 0.6,
+      "pair_counts": {
+        "match": 9,
+        "opposite": 6,
+        "tie": 0
+      }
+    },
+    "inverse_words": {
+      "credit": 0.4,
+      "pair_counts": {
+        "match": 6,
+        "opposite": 9,
+        "tie": 0
+      }
+    },
+    "pairwise": {
+      "credit": 0.4666666666666667,
+      "pair_counts": {
+        "match": 6,
+        "opposite": 7,
+        "tie": 2
+      }
+    }
+  },
+  "analyzer_sha256": "249931f7d528dd75bbddf122fd02341a3bf4fd0baef98512e3a18ada72fa9496",
+  "bootstrap": {
+    "candidate_minus_intervals": {
+      "canonical": [
+        -0.23076923076923078,
+        0.34615384615384615
+      ],
+      "direct": [
+        -0.15384615384615385,
+        0.4230769230769231
+      ],
+      "flesch": [
+        -0.5384615384615384,
+        0.23076923076923078
+      ]
+    },
+    "draws": 2000,
+    "interpretation": "Conditional pair resampling with fixed selected passages and teacher estimates; shared teachers are not resampled.",
+    "seed": 20261217
+  },
+  "dispositions": {
+    "order_disagreement": 2,
+    "stable_choice": 13
+  },
+  "eligible_pairs_including_unresolved": 15,
+  "freeze_sha256": "7ac1cad7b46a54dae46c357113e1f70bdb252d8758fdb2c0537c92863c7be38a",
+  "limits": [
+    "Outcome-exposed development cases; format and target audience changed together.",
+    "Teacher estimates are fitted, shared-rater measurements, not student comprehension tests.",
+    "Stable-only membership can be selective; unresolved-half-credit is sensitivity, not an observed tie.",
+    "Public inputs may be in model training; no candidate promotion or independent confirmation."
+  ],
+  "planned_pairs": 15,
+  "policy": "clear_pairwise_development_comparison_v1",
+  "primary_methods": {
+    "canonical": {
+      "credit": 0.4230769230769231,
+      "pair_counts": {
+        "match": 0,
+        "opposite": 2,
+        "tie": 11
+      }
+    },
+    "confidence_projection": {
+      "credit": 0.3076923076923077,
+      "pair_counts": {
+        "match": 4,
+        "opposite": 9,
+        "tie": 0
+      }
+    },
+    "direct": {
+      "credit": 0.34615384615384615,
+      "pair_counts": {
+        "match": 1,
+        "opposite": 5,
+        "tie": 7
+      }
+    },
+    "flesch": {
+      "credit": 0.6153846153846154,
+      "pair_counts": {
+        "match": 8,
+        "opposite": 5,
+        "tie": 0
+      }
+    },
+    "inverse_words": {
+      "credit": 0.38461538461538464,
+      "pair_counts": {
+        "match": 5,
+        "opposite": 8,
+        "tie": 0
+      }
+    },
+    "pairwise": {
+      "credit": 0.46153846153846156,
+      "pair_counts": {
+        "match": 6,
+        "opposite": 7,
+        "tie": 0
+      }
+    }
+  },
+  "prior_freeze_sha256": "cba09b624f579e64cbc2d47a2278bcebbaccab36246425a703955332a08aa286",
+  "reference_sha256": "fb4c02224844efc9df1acfbff79555a5f60911512b826043d9b2333e3c974df6",
+  "responses_by_display_order": {
+    "AB": {
+      "A": 8,
+      "B": 7
+    },
+    "BA": {
+      "A": 7,
+      "B": 8
+    }
+  },
+  "screen_defined": true,
+  "screen_met": false,
+  "stable_strict_pairs": 13
+}
