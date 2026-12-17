@@ -1,0 +1,45 @@
+{
+  "sensitivity_v3": {
+    "arms": {
+      "cwr": {
+        "clean_no_detected_harm": 4,
+        "clean_protected_meaning_loss": 0,
+        "clean_target_contradiction": 0,
+        "clean_unchanged": 4,
+        "critique_sources": {
+          "changed_instruction_v3": 5,
+          "held_response_projected_v3": 0,
+          "strict_v2_replayed": 3
+        },
+        "defective_changed": 4,
+        "defective_resolved_preserved": 4
+      },
+      "generic": {
+        "clean_no_detected_harm": 4,
+        "clean_protected_meaning_loss": 0,
+        "clean_target_contradiction": 0,
+        "clean_unchanged": 4,
+        "critique_sources": {
+          "changed_instruction_v3": 4,
+          "held_response_projected_v3": 2,
+          "strict_v2_replayed": 2
+        },
+        "defective_changed": 4,
+        "defective_resolved_preserved": 4
+      }
+    },
+    "assessed": 16,
+    "editor_missing": 0,
+    "identical_prompt_groups": 5,
+    "planned": 16,
+    "requests_in_identical_prompt_groups": 10,
+    "screen": "fail"
+  },
+  "source_aggregate_sha256": "26d98e0aa0a27ffc6e9e9e76ccec11ebcdf74018843351bd63558f56acc82575",
+  "source_protocol_sha256": "7f842ff49c6f10d0b92b483b0fd93c0177c2175a376a6f412b6b901a72770435",
+  "strict_primary": {
+    "admitted_critiques": 5,
+    "missing_critiques": 11,
+    "screen": "indeterminate"
+  }
+}
