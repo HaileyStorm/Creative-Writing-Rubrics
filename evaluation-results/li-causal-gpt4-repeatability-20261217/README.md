@@ -35,3 +35,15 @@ All listed comparisons had defined Jaccards. The equal-path means are 0.082 for 
 As a separate sensitivity, mean correlations of undirected event degrees for GPT–human versus human–human are 0.140 / 0.207, 0.197 / 0.246 and 0.134 / 0.056 on the three paths. These are not a reproduction of the authors' centrality analysis: their exact data processing and mappings have not been established. Full descriptive ranges, unordered Jaccards, coverage and exclusion counts are in the [aggregate](saved-list-comparison-v1.json). No CWR output or new model call is involved.
 
 The [comparison code](compare_saved_lists.py) requires the separately retained event and GPT files, `gpt4-comparator-manifest.json`, the protocol, and the private human-file manifest and files. The [retrieval script](retrieve_human_reference.py) recreates that private human manifest from the pinned public source with `python retrieve_human_reference.py --output-dir <private-input-directory>`; keep its output and all individual files private and outside a publication checkout. Copy the protocol and GPT manifest into the input directory, then run `python compare_saved_lists.py --inputs <input-directory> --output <new-output.json>`. The output path must be new. The independent recount checked the directed Jaccard means and denominators; secondary degree correlations were reproduced by the published code but not independently recounted.
+
+## List-length sensitivity
+
+The preceding raw Jaccards are affected by unequal list sizes: GPT had the shorter list in 112 of 115 GPT–human comparisons. As a **post-hoc** sensitivity on the same exposed references, for each pair of lists we calculated (1) the fraction of the shorter list also selected in the longer, and (2) the fraction of the longer list selected in the shorter. Human–human pairs use the same short/long roles, rather than averaging arbitrary first/second orientations.
+
+| Path | GPT–human: shorter overlap / longer coverage | Human–human: shorter overlap / longer coverage | Mean shorter-to-longer size ratio, GPT–human / human–human |
+| --- | --- | --- | --- |
+| 4003 | 0.353 / 0.108 | 0.429 / 0.232 | 0.361 / 0.577 |
+| 4004 | 0.199 / 0.095 | 0.298 / 0.218 | 0.493 / 0.741 |
+| 4014 | 0.265 / 0.132 | 0.301 / 0.173 | 0.566 / 0.681 |
+
+These describe overlap, not precision and recall against ground truth: unlisted does not prove a person rejected a link. The short/long size ratios remain different across groups, and the methods' instructions differ. The [aggregate](list-length-sensitivity.json) additionally gives Jaccard divided by its maximum possible for the two observed list sizes. That quantity is 1 when the shorter list is contained in the longer, even if many longer-list links are unmatched; it is not chance correction or a causal adjustment. All comparisons reuse the same dependent lists and related paths. The [reproducer](list_length_sensitivity.py) uses the same private inputs and fixed baseline as the preceding comparison; run it with `--inputs <input-directory> --output <new-output.json>`. An independent XML recount reproduced all reported short/long and normalized summaries.

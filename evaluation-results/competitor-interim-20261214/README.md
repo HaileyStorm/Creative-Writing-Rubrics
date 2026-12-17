@@ -254,7 +254,7 @@ A subsequent [controlled repair sensitivity](../hbq-repair-preservation-sensitiv
 
 ## Repeatability and available unmatched controls
 
-On the same Li et al. paths, [saved GPT–human causal-link lists](../li-causal-gpt4-repeatability-20261217/README.md#comparison-with-saved-human-selections) have mean directed Jaccard **0.085 / 0.067 / 0.093**, versus **0.173 / 0.144 / 0.124** for human–human file pairs. This is not a matched CWR comparison: human lists are longer, one human file was excluded, and the three paths and repeated list pairs are dependent.
+On the same Li et al. paths, [saved GPT–human causal-link lists](../li-causal-gpt4-repeatability-20261217/README.md#comparison-with-saved-human-selections) have mean directed Jaccard **0.085 / 0.067 / 0.093**, versus **0.173 / 0.144 / 0.124** for human–human file pairs. This is not a matched CWR comparison: human lists are longer, one human file was excluded, and the three paths and repeated list pairs are dependent. A [post-hoc list-length sensitivity](../li-causal-gpt4-repeatability-20261217/README.md#list-length-sensitivity) shows shorter-list overlap of 0.353 / 0.199 / 0.265 versus 0.429 / 0.298 / 0.301 for human–human pairs; group size ratios and instructions still differ.
 
 The authors of Li et al. released five historical GPT-4 causal-link lists for each of three related story paths. Median within-path pairwise Jaccard overlap is **0.232 / 0.137 / 0.224**; only **3 / 1 / 2** links appear in all five respective lists. This is [saved-list repeatability](../li-causal-gpt4-repeatability-20261217/README.md), not matched CWR or human agreement; the paths share material and the original calls and sampler settings were not independently authenticated.
 

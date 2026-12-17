@@ -1,0 +1,74 @@
+{
+  "baseline_sha256": "053a51c68d9ec7a55225d699a40e9407f1fa20f41a86e593900aef11cb356130",
+  "limits": [
+    "Post-hoc on exposed human reference; unequal instructions and list lengths remain.",
+    "Unlisted means unselected, not a verified negative; no ground-truth precision or recall.",
+    "Size-ceiling normalization is descriptive and does not correct random overlap or dependence.",
+    "Human-human comparison uses shorter and longer list roles; files and story paths are dependent."
+  ],
+  "paths": {
+    "4003": {
+      "gpt_human": {
+        "comparisons": 45,
+        "equal_list_sizes": 0,
+        "first_list_shorter": 45,
+        "first_selection_overlap_mean": 0.35335488041370394,
+        "longer_list_coverage_mean": 0.1078359456050716,
+        "mean_shorter_to_longer_size_ratio": 0.3608753177037017,
+        "second_selection_coverage_mean": 0.1078359456050716,
+        "shorter_list_overlap_mean": 0.35335488041370394,
+        "size_ceiling_normalized_jaccard_mean": 0.3005740887926862
+      },
+      "human_human": {
+        "comparisons": 36,
+        "equal_list_sizes": 0,
+        "longer_list_coverage_mean": 0.23216098695870052,
+        "mean_shorter_to_longer_size_ratio": 0.5770671650789456,
+        "shorter_list_overlap_mean": 0.42873105272001455,
+        "size_ceiling_normalized_jaccard_mean": 0.33624178057321924
+      }
+    },
+    "4004": {
+      "gpt_human": {
+        "comparisons": 35,
+        "equal_list_sizes": 0,
+        "first_list_shorter": 33,
+        "first_selection_overlap_mean": 0.1984467120181406,
+        "longer_list_coverage_mean": 0.09519136421780407,
+        "mean_shorter_to_longer_size_ratio": 0.4927201881485546,
+        "second_selection_coverage_mean": 0.09591319141021949,
+        "shorter_list_overlap_mean": 0.19916853921055602,
+        "size_ceiling_normalized_jaccard_mean": 0.14640177752128725
+      },
+      "human_human": {
+        "comparisons": 21,
+        "equal_list_sizes": 1,
+        "longer_list_coverage_mean": 0.21755493018559222,
+        "mean_shorter_to_longer_size_ratio": 0.7408581682100845,
+        "shorter_list_overlap_mean": 0.2975032152834981,
+        "size_ceiling_normalized_jaccard_mean": 0.1998044630537613
+      }
+    },
+    "4014": {
+      "gpt_human": {
+        "comparisons": 35,
+        "equal_list_sizes": 0,
+        "first_list_shorter": 34,
+        "first_selection_overlap_mean": 0.26459147488895773,
+        "longer_list_coverage_mean": 0.13205680892841243,
+        "mean_shorter_to_longer_size_ratio": 0.5659936551564753,
+        "second_selection_coverage_mean": 0.1329535582122585,
+        "shorter_list_overlap_mean": 0.26548822417280377,
+        "size_ceiling_normalized_jaccard_mean": 0.19929952665899325
+      },
+      "human_human": {
+        "comparisons": 21,
+        "equal_list_sizes": 1,
+        "longer_list_coverage_mean": 0.173255274263354,
+        "mean_shorter_to_longer_size_ratio": 0.6812441954498135,
+        "shorter_list_overlap_mean": 0.300555457214118,
+        "size_ceiling_normalized_jaccard_mean": 0.2264493445787968
+      }
+    }
+  }
+}
