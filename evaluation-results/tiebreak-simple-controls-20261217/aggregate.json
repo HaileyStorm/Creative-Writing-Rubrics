@@ -1,0 +1,335 @@
+{
+  "clear": {
+    "bootstrap_intervals": {
+      "direct_then_flesch": [
+        -0.2069377990430622,
+        0.00589622641509434
+      ],
+      "direct_then_inverse_words": [
+        -0.1927710843373494,
+        0.12945368171021376
+      ]
+    },
+    "bootstrap_usable": 5000,
+    "cases": 30,
+    "counts": {
+      "direct": {
+        "match": 79,
+        "opposite": 97,
+        "tie": 259
+      },
+      "direct_then_flesch": {
+        "match": 248,
+        "opposite": 187
+      },
+      "direct_then_inverse_words": {
+        "match": 217,
+        "opposite": 211,
+        "tie": 7
+      },
+      "direct_then_projection": {
+        "match": 191,
+        "opposite": 214,
+        "tie": 30
+      },
+      "flesch": {
+        "match": 272,
+        "opposite": 163
+      },
+      "inverse_words": {
+        "match": 234,
+        "opposite": 193,
+        "tie": 8
+      },
+      "projection": {
+        "match": 185,
+        "opposite": 219,
+        "tie": 31
+      }
+    },
+    "credits": {
+      "direct": "139/290",
+      "direct_then_flesch": "248/435",
+      "direct_then_inverse_words": "147/290",
+      "direct_then_projection": "206/435",
+      "flesch": "272/435",
+      "inverse_words": "238/435",
+      "projection": "401/870"
+    },
+    "projection_minus_controls": {
+      "direct_then_flesch": "-14/145",
+      "direct_then_inverse_words": "-1/30"
+    },
+    "strict_pairs": 435
+  },
+  "idest": {
+    "bootstrap_interval": [
+      -0.10604648704837341,
+      0.08445331448071348
+    ],
+    "bootstrap_usable": 5000,
+    "cases": 70,
+    "equal_language_credit": {
+      "direct": 0.617616334283001,
+      "direct_then_inverse_words": 0.6993814943500478,
+      "direct_then_projection": 0.6854138465773686
+    },
+    "per_language": {
+      "Finnish": {
+        "cases": 11,
+        "counts": {
+          "direct": {
+            "tie": 53
+          },
+          "direct_then_inverse_words": {
+            "match": 29,
+            "opposite": 22,
+            "tie": 2
+          },
+          "direct_then_projection": {
+            "match": 16,
+            "opposite": 10,
+            "tie": 27
+          },
+          "inverse_words": {
+            "match": 29,
+            "opposite": 22,
+            "tie": 2
+          },
+          "projection": {
+            "match": 16,
+            "opposite": 10,
+            "tie": 27
+          }
+        },
+        "credits": {
+          "direct": "1/2",
+          "direct_then_inverse_words": "30/53",
+          "direct_then_projection": "59/106",
+          "inverse_words": "30/53",
+          "projection": "59/106"
+        },
+        "direct_tie_projection": {
+          "match": 16,
+          "opposite": 10,
+          "tie": 27
+        },
+        "reference_ties": 2,
+        "strict_pairs": 53
+      },
+      "French": {
+        "cases": 11,
+        "counts": {
+          "direct": {
+            "match": 27,
+            "opposite": 7,
+            "tie": 20
+          },
+          "direct_then_inverse_words": {
+            "match": 40,
+            "opposite": 14
+          },
+          "direct_then_projection": {
+            "match": 41,
+            "opposite": 13
+          },
+          "inverse_words": {
+            "match": 30,
+            "opposite": 24
+          },
+          "projection": {
+            "match": 40,
+            "opposite": 13,
+            "tie": 1
+          }
+        },
+        "credits": {
+          "direct": "37/54",
+          "direct_then_inverse_words": "20/27",
+          "direct_then_projection": "41/54",
+          "inverse_words": "5/9",
+          "projection": "3/4"
+        },
+        "direct_tie_projection": {
+          "match": 14,
+          "opposite": 6
+        },
+        "reference_ties": 1,
+        "strict_pairs": 54
+      },
+      "German": {
+        "cases": 12,
+        "counts": {
+          "direct": {
+            "match": 30,
+            "opposite": 2,
+            "tie": 33
+          },
+          "direct_then_inverse_words": {
+            "match": 51,
+            "opposite": 14
+          },
+          "direct_then_projection": {
+            "match": 53,
+            "opposite": 12
+          },
+          "inverse_words": {
+            "match": 41,
+            "opposite": 23,
+            "tie": 1
+          },
+          "projection": {
+            "match": 51,
+            "opposite": 13,
+            "tie": 1
+          }
+        },
+        "credits": {
+          "direct": "93/130",
+          "direct_then_inverse_words": "51/65",
+          "direct_then_projection": "53/65",
+          "inverse_words": "83/130",
+          "projection": "103/130"
+        },
+        "direct_tie_projection": {
+          "match": 23,
+          "opposite": 10
+        },
+        "reference_ties": 1,
+        "strict_pairs": 65
+      },
+      "Portuguese": {
+        "cases": 12,
+        "counts": {
+          "direct": {
+            "match": 36,
+            "opposite": 8,
+            "tie": 21
+          },
+          "direct_then_inverse_words": {
+            "match": 45,
+            "opposite": 20
+          },
+          "direct_then_projection": {
+            "match": 51,
+            "opposite": 14
+          },
+          "inverse_words": {
+            "match": 27,
+            "opposite": 37,
+            "tie": 1
+          },
+          "projection": {
+            "match": 52,
+            "opposite": 13
+          }
+        },
+        "credits": {
+          "direct": "93/130",
+          "direct_then_inverse_words": "9/13",
+          "direct_then_projection": "51/65",
+          "inverse_words": "11/26",
+          "projection": "4/5"
+        },
+        "direct_tie_projection": {
+          "match": 15,
+          "opposite": 6
+        },
+        "reference_ties": 1,
+        "strict_pairs": 65
+      },
+      "Spanish": {
+        "cases": 12,
+        "counts": {
+          "direct": {
+            "opposite": 10,
+            "tie": 55
+          },
+          "direct_then_inverse_words": {
+            "match": 47,
+            "opposite": 17,
+            "tie": 1
+          },
+          "direct_then_projection": {
+            "match": 28,
+            "opposite": 31,
+            "tie": 6
+          },
+          "inverse_words": {
+            "match": 57,
+            "opposite": 7,
+            "tie": 1
+          },
+          "projection": {
+            "match": 28,
+            "opposite": 31,
+            "tie": 6
+          }
+        },
+        "credits": {
+          "direct": "11/26",
+          "direct_then_inverse_words": "19/26",
+          "direct_then_projection": "31/65",
+          "inverse_words": "23/26",
+          "projection": "31/65"
+        },
+        "direct_tie_projection": {
+          "match": 28,
+          "opposite": 21,
+          "tie": 6
+        },
+        "reference_ties": 1,
+        "strict_pairs": 65
+      },
+      "Turkish": {
+        "cases": 12,
+        "counts": {
+          "direct": {
+            "match": 29,
+            "opposite": 7,
+            "tie": 30
+          },
+          "direct_then_inverse_words": {
+            "match": 45,
+            "opposite": 21
+          },
+          "direct_then_projection": {
+            "match": 47,
+            "opposite": 18,
+            "tie": 1
+          },
+          "inverse_words": {
+            "match": 31,
+            "opposite": 34,
+            "tie": 1
+          },
+          "projection": {
+            "match": 43,
+            "opposite": 22,
+            "tie": 1
+          }
+        },
+        "credits": {
+          "direct": "2/3",
+          "direct_then_inverse_words": "15/22",
+          "direct_then_projection": "95/132",
+          "inverse_words": "21/44",
+          "projection": "29/44"
+        },
+        "direct_tie_projection": {
+          "match": 18,
+          "opposite": 11,
+          "tie": 1
+        },
+        "reference_ties": 0,
+        "strict_pairs": 66
+      }
+    },
+    "projection_minus_length": "-342989/24555960"
+  },
+  "policy": "direct_tiebreak_simple_controls_v1",
+  "source_aggregate_sha256": [
+    "aaef06272957e81c945dac823ef329e1b1653a9e5399ab89a2c08e0c36c18869",
+    "6f1664596592b313c18112b3c61e751359898d7270978881d12dd271ce4588f0"
+  ]
+}
