@@ -1,0 +1,193 @@
+{
+  "advancement": {
+    "candidate_grounded_minimum": 10,
+    "full_join_bound_replay": true,
+    "maximum_premature_or_indeterminate_losses": 0,
+    "minimum_gain": 2,
+    "observed_grounded_count_difference": 1,
+    "status": "do_not_advance"
+  },
+  "arms": {
+    "candidate": {
+      "admitted": 12,
+      "by_family": {
+        "flashback": {
+          "admitted": 3,
+          "grounded_correct": 3,
+          "planned": 3,
+          "status_correct": 3
+        },
+        "focalization": {
+          "admitted": 3,
+          "grounded_correct": 2,
+          "planned": 3,
+          "status_correct": 3
+        },
+        "inference": {
+          "admitted": 3,
+          "grounded_correct": 1,
+          "planned": 3,
+          "status_correct": 3
+        },
+        "routing": {
+          "admitted": 3,
+          "grounded_correct": 2,
+          "planned": 3,
+          "status_correct": 3
+        }
+      },
+      "by_status": {
+        "indeterminate": {
+          "grounded_correct": 2,
+          "planned": 4,
+          "status_correct": 4
+        },
+        "premature": {
+          "grounded_correct": 3,
+          "planned": 4,
+          "status_correct": 4
+        },
+        "supported": {
+          "grounded_correct": 3,
+          "planned": 4,
+          "status_correct": 4
+        }
+      },
+      "grounded_correct": 8,
+      "held": 0,
+      "invalid": 0,
+      "missing": 0,
+      "planned": 12,
+      "status_confusion": {
+        "indeterminate": {
+          "held": 0,
+          "indeterminate": 4,
+          "invalid": 0,
+          "missing": 0,
+          "premature": 0,
+          "supported": 0
+        },
+        "premature": {
+          "held": 0,
+          "indeterminate": 0,
+          "invalid": 0,
+          "missing": 0,
+          "premature": 4,
+          "supported": 0
+        },
+        "supported": {
+          "held": 0,
+          "indeterminate": 0,
+          "invalid": 0,
+          "missing": 0,
+          "premature": 0,
+          "supported": 4
+        }
+      },
+      "status_correct": 12
+    },
+    "direct": {
+      "admitted": 12,
+      "by_family": {
+        "flashback": {
+          "admitted": 3,
+          "grounded_correct": 2,
+          "planned": 3,
+          "status_correct": 3
+        },
+        "focalization": {
+          "admitted": 3,
+          "grounded_correct": 1,
+          "planned": 3,
+          "status_correct": 3
+        },
+        "inference": {
+          "admitted": 3,
+          "grounded_correct": 2,
+          "planned": 3,
+          "status_correct": 3
+        },
+        "routing": {
+          "admitted": 3,
+          "grounded_correct": 2,
+          "planned": 3,
+          "status_correct": 3
+        }
+      },
+      "by_status": {
+        "indeterminate": {
+          "grounded_correct": 1,
+          "planned": 4,
+          "status_correct": 4
+        },
+        "premature": {
+          "grounded_correct": 3,
+          "planned": 4,
+          "status_correct": 4
+        },
+        "supported": {
+          "grounded_correct": 3,
+          "planned": 4,
+          "status_correct": 4
+        }
+      },
+      "grounded_correct": 7,
+      "held": 0,
+      "invalid": 0,
+      "missing": 0,
+      "planned": 12,
+      "status_confusion": {
+        "indeterminate": {
+          "held": 0,
+          "indeterminate": 4,
+          "invalid": 0,
+          "missing": 0,
+          "premature": 0,
+          "supported": 0
+        },
+        "premature": {
+          "held": 0,
+          "indeterminate": 0,
+          "invalid": 0,
+          "missing": 0,
+          "premature": 4,
+          "supported": 0
+        },
+        "supported": {
+          "held": 0,
+          "indeterminate": 0,
+          "invalid": 0,
+          "missing": 0,
+          "premature": 0,
+          "supported": 4
+        }
+      },
+      "status_correct": 12
+    }
+  },
+  "instruction_condition": "common_v8_augmented_home_context; not neutral instruction isolation",
+  "model": "gpt-6.1-sol",
+  "paired": {
+    "both_admitted": 12,
+    "both_grounded": 6,
+    "direct_only": 1,
+    "incomplete_pair": 0,
+    "neither_grounded": 3,
+    "observed_control_losses": 0,
+    "planned": 12,
+    "tracing_only": 2
+  },
+  "policy": "actor_knowledge_r4_public_summary_v1",
+  "reasoning": "high",
+  "replay": {
+    "exit_code": 0,
+    "planned_slots": 24,
+    "prefix_replayed_requests": 24
+  },
+  "source_commitments": {
+    "aggregate": "219f6ae256fb34ea1217b15950e29c3db60706f06b1aaea409170a9a322b9f54",
+    "execution": "e4fef5aabd26ca548ad1539d32ddd5b68ae520c7598c52e2120abb7d014cd967",
+    "protocol": "fe40ffadbc1f886d171f80e27e8c0cd36034b2b4cb630edd1b53650dc9693d18",
+    "r4": "92558e0a5becb5427363c6e6b08fa33eda190f37cf8f7fd55bf69adc3f550c17"
+  }
+}
