@@ -47,6 +47,11 @@ from .batch import run_longform_batch
 from .strict_input import POLICY as STRICT_VERDICT_INPUT_POLICY, POLICIES as STRICT_INPUT_POLICIES, load_structured_input, load_verdict_input
 
 
+def _cmd_check_form(args: argparse.Namespace) -> int:
+    from .fixed_form import main as check_form_main
+    return check_form_main(["--form", args.form, "--convention", args.convention, args.stanzas])
+
+
 def _load_registry(args: argparse.Namespace) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     return load_modules(args.registry), load_bundles(args.bundles)
 
@@ -1124,6 +1129,11 @@ def build_parser() -> argparse.ArgumentParser:
         help="on completion, also write self-contained report.html and scorecard.html",
     )
     longform.set_defaults(func=_cmd_longform)
+    form_check = subparsers.add_parser("check-form", help="check selected literal fixed-form structure locally")
+    form_check.add_argument("--form", required=True, help="villanelle or sestina")
+    form_check.add_argument("--convention", required=True, help="exact convention identifier")
+    form_check.add_argument("stanzas", help="JSON array of stanza arrays, or - for stdin")
+    form_check.set_defaults(func=_cmd_check_form)
     return parser
 
 

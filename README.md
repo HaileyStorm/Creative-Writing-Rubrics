@@ -447,3 +447,7 @@ for larger company groups. Earlier Apache grants remain valid. See
 [LICENSE](LICENSE), [licensing scope](docs/LICENSING.md), and [NOTICE](NOTICE).
 Optional donations and their safety notes are documented in
 [docs/DONATIONS.md](docs/DONATIONS.md).
+
+### Local fixed-form checks
+
+`cwr check-form --form villanelle --convention traditional_exact_full_line_refrains_v1 stanzas.json` checks stanza sizes and literal refrain positions; use `--form sestina --convention traditional_literal_end_words_sestets_only_v1` for the six-sestet end-word order. Input is a JSON array of stanza arrays containing untrimmed verse-line strings, or `-` for standard input. Layout and sequence are reported separately, with unsupported conventions, ambiguous anchors and unsupported end words unassessed. Villanelle mismatches show literal lines; sestina mismatches show lowercase end words without terminal punctuation, with locations to find the source lines. Exit codes are 0 for matches, 1 for a mismatch, 2 for invalid input, and 3 for an unassessed result. These opt-in factual checks do not assess rhyme, meter, envoi-word placement, alternative conventions or literary quality, and do not change rubric scores or gate verdicts. [Controlled diagnostic](evaluation-results/fixed-form-structural-gates-20261217/README.md).
