@@ -60,3 +60,7 @@ previously retained, hash-pinned private inputs are available beneath
 `RESEARCH_ROOT`. It opens the already-retained source archive's story metadata
 member to identify generator and cell; it does not open its rating member.
 The script creates its output exclusively and does not overwrite evidence.
+
+A separate [individual-expert sensitivity](../ludic-expert-reliability-20261217/)
+compares the same saved predictions with individual expert orderings and an
+other-expert benchmark, with dependence and peer-support limitations.

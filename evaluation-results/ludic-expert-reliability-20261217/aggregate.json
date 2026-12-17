@@ -1,0 +1,166 @@
+{
+  "analyzer_sha256": "343f2a0f8792ba623d9309191912a2815360669516361aac9c80bc1c1113c02b",
+  "bootstrap": {
+    "draws": 4000,
+    "seed": 20261217,
+    "unit": "held-out expert; stories and peer estimates fixed"
+  },
+  "limitations": [
+    "Post-hoc selected same-source development; pseudonymous keys do not prove independent experts.",
+    "Individual judgments and peer means share stories and overlap in expert membership.",
+    "Peer averages use additional expert ratings; they are not a universal human ceiling.",
+    "The model and experts did not necessarily see identical contexts or instructions."
+  ],
+  "policy": "ludic_expert_individual_comparison_v1",
+  "results": {
+    "all_other_experts": {
+      "bootstrap_direct_minus": {
+        "cwr": [
+          0.07892347835549095,
+          0.28025999564302506
+        ],
+        "lpi": [
+          0.01639416324892212,
+          0.1875109812426256
+        ],
+        "peer": [
+          -0.05814652343235264,
+          0.04635591008358574
+        ],
+        "words": [
+          -0.0757324363649823,
+          0.20042799429965508
+        ]
+      },
+      "co_rated_pair_slots": 1425,
+      "contributing_experts": 24,
+      "distinct_story_pairs": 545,
+      "individual_expert_ties": 321,
+      "methods": {
+        "cwr": {
+          "agree": 322,
+          "equal_expert_credit": 0.4435842280467466,
+          "oppose": 397,
+          "pooled_credit": 0.46603260869565216,
+          "tie": 385
+        },
+        "direct": {
+          "agree": 603,
+          "equal_expert_credit": 0.6252358487976641,
+          "oppose": 208,
+          "pooled_credit": 0.6788949275362319,
+          "tie": 293
+        },
+        "lpi": {
+          "agree": 613,
+          "equal_expert_credit": 0.5248724257542177,
+          "oppose": 419,
+          "pooled_credit": 0.5878623188405797,
+          "tie": 72
+        },
+        "peer": {
+          "agree": 708,
+          "equal_expert_credit": 0.6317674347268716,
+          "oppose": 346,
+          "pooled_credit": 0.6639492753623188,
+          "tie": 50
+        },
+        "words": {
+          "agree": 563,
+          "equal_expert_credit": 0.5572451422112888,
+          "oppose": 534,
+          "pooled_credit": 0.5131340579710145,
+          "tie": 7
+        }
+      },
+      "minimum_peer_count_histogram": {
+        "2": 818,
+        "3": 173,
+        "14": 113
+      },
+      "peer_unavailable": 0,
+      "strict_common_slots": 1104
+    },
+    "same_pair_other_experts": {
+      "bootstrap_direct_minus": {
+        "cwr": [
+          0.08477461295553249,
+          0.2896744712198447
+        ],
+        "lpi": [
+          0.012524260936297217,
+          0.18402859122197196
+        ],
+        "peer": [
+          -0.04672400592476105,
+          0.0872799857697298
+        ],
+        "words": [
+          -0.06418587361062916,
+          0.21616732473288044
+        ]
+      },
+      "co_rated_pair_slots": 1425,
+      "contributing_experts": 24,
+      "distinct_story_pairs": 412,
+      "individual_expert_ties": 321,
+      "methods": {
+        "cwr": {
+          "agree": 276,
+          "equal_expert_credit": 0.4413743641642297,
+          "oppose": 357,
+          "pooled_credit": 0.45829042224510813,
+          "tie": 338
+        },
+        "direct": {
+          "agree": 536,
+          "equal_expert_credit": 0.6300408572891908,
+          "oppose": 178,
+          "pooled_credit": 0.684346035015448,
+          "tie": 257
+        },
+        "lpi": {
+          "agree": 530,
+          "equal_expert_credit": 0.5311751406714826,
+          "oppose": 377,
+          "pooled_credit": 0.5787847579814624,
+          "tie": 64
+        },
+        "peer": {
+          "agree": 568,
+          "equal_expert_credit": 0.6119309182543502,
+          "oppose": 261,
+          "pooled_credit": 0.6580844490216272,
+          "tie": 142
+        },
+        "words": {
+          "agree": 485,
+          "equal_expert_credit": 0.5472412159826433,
+          "oppose": 482,
+          "pooled_credit": 0.5015447991761071,
+          "tie": 4
+        }
+      },
+      "minimum_peer_count_histogram": {
+        "1": 279,
+        "2": 450,
+        "3": 129,
+        "11": 32,
+        "12": 23,
+        "13": 45,
+        "14": 13
+      },
+      "peer_unavailable": 133,
+      "strict_common_slots": 971
+    }
+  },
+  "selected_cases": 62,
+  "source_hashes": {
+    "first_prediction": "365862f2e43124bb6c22cda39cc7e0a271f29017e69ca07f6d74fe84291f5c3f",
+    "first_reference": "b1cb0785617f1b42692f616f4c60f4a6932751b7f75557e13b5a5b487595cf82",
+    "second_prediction": "f4c5026fb0bbafe1aaf42c2bf439290fca371772778acf41c887357b0b13b542",
+    "second_reference": "86add619397fcd45b490afa0e46305d3ba0335bfdb746f4e1cf0afc271c5c709",
+    "source": "8a6eb34c0b27d892257e9fb3003c770d342c44deeefa6b1f16faac92fe8829e0"
+  },
+  "source_ratings_member_sha256": "65b099abc8efad1bbf18894028b0ca09ad777cf5d1f0d4d61b03531627f0c15c"
+}
