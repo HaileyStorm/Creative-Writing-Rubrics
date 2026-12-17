@@ -1,0 +1,97 @@
+{
+  "files": [
+    {
+      "bytes": 11687,
+      "git_blob": "ce3cf38c7800e6fd24552fcf5061c80990327455",
+      "name": "gpt-4_ptv5_stv4003_trial1.xlsx",
+      "sha256": "fa09675c2ed0bf4bd1dd928a362b0c77eed052d33e8d791447790d774a7c31ba"
+    },
+    {
+      "bytes": 11832,
+      "git_blob": "4dc96b2633dece901d603d1c1ba9b1ce25838907",
+      "name": "gpt-4_ptv5_stv4003_trial2.xlsx",
+      "sha256": "fbc0fb211a4a4aec927b5494ce003bd706bf3bb4ac32def7a8494aafa41d4699"
+    },
+    {
+      "bytes": 10637,
+      "git_blob": "841fdf55804e0c7a4d629c27673f635a0eebbd8f",
+      "name": "gpt-4_ptv5_stv4003_trial3.xlsx",
+      "sha256": "890a1a2d0392a94fdbd3b8d063546ddfd1015f903b71e83cd8a5e93bfe3dd54a"
+    },
+    {
+      "bytes": 11340,
+      "git_blob": "22892f7d0c536dc1fd09466eeb5fd945c4d2727d",
+      "name": "gpt-4_ptv5_stv4003_trial4.xlsx",
+      "sha256": "da018fdbb9cda806bb9fcbad4cdfc519222ae11f6f9f21a304165d9e0cfaf20e"
+    },
+    {
+      "bytes": 12007,
+      "git_blob": "b997a75489c323a6b94cc08ece2703a74d4ef3bb",
+      "name": "gpt-4_ptv5_stv4003_trial5.xlsx",
+      "sha256": "a401ff96894e47d248795be5370611a9f5169e15d8def94eb2b32bba408973d2"
+    },
+    {
+      "bytes": 10949,
+      "git_blob": "c5e5a2f1ae691a32b7bbf20b6e542f814f096534",
+      "name": "gpt-4_ptv5_stv4004_trial1.xlsx",
+      "sha256": "3754d546311f551afe760235e7f298806f29c49af32048793f0ab19a0a4155b5"
+    },
+    {
+      "bytes": 10809,
+      "git_blob": "9a1e93dbd0850d0351291034a80fc62a474215e9",
+      "name": "gpt-4_ptv5_stv4004_trial2.xlsx",
+      "sha256": "aa6d819e4ab2dedd9fd483d2a1da66e7ca04062394b3b925388a1f8cde99848e"
+    },
+    {
+      "bytes": 14625,
+      "git_blob": "a81061fde7cf3faebdc119f1014d8a48330d8bcc",
+      "name": "gpt-4_ptv5_stv4004_trial3.xlsx",
+      "sha256": "bf1f57ead63e9c616c4474dba2984a014dbde57204d6d5fd466efc47b9dbcdb4"
+    },
+    {
+      "bytes": 11235,
+      "git_blob": "3b00c1a054d69f6771f6635edf9dcdaba2377367",
+      "name": "gpt-4_ptv5_stv4004_trial4.xlsx",
+      "sha256": "34dd06ebfc150a4cbafdf867d9bdd5902f4b159c953a39e8ddcda9baf16a5ebd"
+    },
+    {
+      "bytes": 12033,
+      "git_blob": "79b680b4d0e884621496bf6070d80d8a5a3bcb97",
+      "name": "gpt-4_ptv5_stv4004_trial5.xlsx",
+      "sha256": "94c82f9d070ba87f815c1c37e893a0d4d7b8a3f339805b341d8196a50cc246f3"
+    },
+    {
+      "bytes": 12667,
+      "git_blob": "66ed242a48a801b412e4ca39afcca8c9500c8848",
+      "name": "gpt-4_ptv5_stv4014_trial1.xlsx",
+      "sha256": "c99ad2ed0335fb563586e67c192e282216b45d1bf79f47c008a64e6227e60f96"
+    },
+    {
+      "bytes": 11664,
+      "git_blob": "77b75bc3caaf9d8e49ce1e3eba6e1894a5fc9d96",
+      "name": "gpt-4_ptv5_stv4014_trial2.xlsx",
+      "sha256": "5557555e55a96c683a8ccb8e6544df3bf219c96ba9da62198eb9dd3fc4d7dcd6"
+    },
+    {
+      "bytes": 11018,
+      "git_blob": "5dbf10673a110c135cb021dc7b3e4a9ee9404d99",
+      "name": "gpt-4_ptv5_stv4014_trial3.xlsx",
+      "sha256": "eee429b83db148503f5237bf950d7f520e7e8efe289e072d9de24b1a351e1530"
+    },
+    {
+      "bytes": 11211,
+      "git_blob": "846aae5228ded4358df512f6c83b62796fed52b3",
+      "name": "gpt-4_ptv5_stv4014_trial4.xlsx",
+      "sha256": "c3456d4d1bbb4b0c49a6c0cc35045cc04fcf11be91af3840035a413c340f07f8"
+    },
+    {
+      "bytes": 11535,
+      "git_blob": "d453cb3d9b6c77d9690219b25a275422ae6e10f5",
+      "name": "gpt-4_ptv5_stv4014_trial5.xlsx",
+      "sha256": "6045c77a76ab4de6ca6c1e26197b7671e08726573a8da2e8dc77a348186ff58e"
+    }
+  ],
+  "revision": "ab8ca901c5f9d9b0c117889db5acc180a5c2ed9e",
+  "scope": "Historical model predictions only; no human ratings or new provider calls.",
+  "source": "repos/xianNeuro/agency-personalizes-episodic-memory/contents/supplement/chatGPT/gpt4_causal-rating/cyoa_rom"
+}

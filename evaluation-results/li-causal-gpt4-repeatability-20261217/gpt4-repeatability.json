@@ -1,0 +1,61 @@
+{
+  "limits": [
+    "Saved files, not independently authenticated calls; within-path only.",
+    "Jaccard treats unlisted pairs as unselected, not proven negatives.",
+    "No human ratings or model-to-human agreement were used."
+  ],
+  "paths": {
+    "4003": {
+      "listed_counts": [
+        28,
+        24,
+        13,
+        17,
+        30
+      ],
+      "pairs_in_all_five": 3,
+      "pairs_in_only_one": 35,
+      "pairwise_jaccard_min_median_max": [
+        0.18421052631578946,
+        0.23207364341085274,
+        0.32142857142857145
+      ],
+      "union_pairs": 62
+    },
+    "4004": {
+      "listed_counts": [
+        21,
+        18,
+        40,
+        20,
+        21
+      ],
+      "pairs_in_all_five": 1,
+      "pairs_in_only_one": 44,
+      "pairwise_jaccard_min_median_max": [
+        0.08333333333333333,
+        0.13701201201201202,
+        0.26666666666666666
+      ],
+      "union_pairs": 75
+    },
+    "4014": {
+      "listed_counts": [
+        37,
+        19,
+        27,
+        23,
+        22
+      ],
+      "pairs_in_all_five": 2,
+      "pairs_in_only_one": 39,
+      "pairwise_jaccard_min_median_max": [
+        0.08888888888888889,
+        0.22433943089430894,
+        0.36363636363636365
+      ],
+      "union_pairs": 70
+    }
+  },
+  "source_manifest_sha256": "20eff9ac6cfcb725a14f93064240691da602fd657276d57a8152a70a892cde1c"
+}
