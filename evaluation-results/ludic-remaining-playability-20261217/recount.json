@@ -1,0 +1,91 @@
+{
+  "limits": "Independent pair partition recount only; does not independently authenticate ratings, model receipts or bootstrap intervals.",
+  "matched_cases": 43,
+  "partitions": {
+    "different_generator": {
+      "methods": {
+        "cwr": {
+          "agree": 323,
+          "oppose": 190,
+          "tie": 178
+        },
+        "direct": {
+          "agree": 412,
+          "oppose": 140,
+          "tie": 139
+        },
+        "lpi": {
+          "agree": 382,
+          "oppose": 280,
+          "tie": 29
+        },
+        "words": {
+          "agree": 264,
+          "oppose": 425,
+          "tie": 2
+        }
+      },
+      "reference_ties": 32,
+      "strict_pairs": 691
+    },
+    "pooled": {
+      "methods": {
+        "cwr": {
+          "agree": 391,
+          "oppose": 230,
+          "tie": 238
+        },
+        "direct": {
+          "agree": 454,
+          "oppose": 175,
+          "tie": 230
+        },
+        "lpi": {
+          "agree": 448,
+          "oppose": 365,
+          "tie": 46
+        },
+        "words": {
+          "agree": 348,
+          "oppose": 508,
+          "tie": 3
+        }
+      },
+      "reference_ties": 44,
+      "strict_pairs": 859
+    },
+    "same_generator": {
+      "methods": {
+        "cwr": {
+          "agree": 68,
+          "oppose": 40,
+          "tie": 60
+        },
+        "direct": {
+          "agree": 42,
+          "oppose": 35,
+          "tie": 91
+        },
+        "lpi": {
+          "agree": 66,
+          "oppose": 85,
+          "tie": 17
+        },
+        "words": {
+          "agree": 84,
+          "oppose": 83,
+          "tie": 1
+        }
+      },
+      "reference_ties": 12,
+      "strict_pairs": 168
+    }
+  },
+  "policy": "ludic_remaining_independent_pair_recount_v1",
+  "source_sha256": {
+    "aggregate-v1.json": "87074f44ab3ecf27f6899c7e42e38765051a35a612d7f9f51efccfd0ea484e77",
+    "lpi-freeze-v1.json": "4641421e4e9956c0e0491808b8eb0bc33b0212b395e129325736c599cc11c838",
+    "predictions-freeze-v1.json": "4f304c9f1bb8dc409a355639d178de5bf53c62482efb03274a7fe8e01fe2f434",
+    "reference-projection-v1.json": "71f6fa69fde4a66cefe0a28608afd1901285226518b9f590de1139ac0e60d330"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "analyzer_sha256": "345f6f9c9fb75aeb964cf7fdcbf00f361f1666209c4c757773a52efc854e28f8",
+  "bootstrap": {
+    "direct_minus_cwr_95": [
+      -0.008453398850493152,
+      0.1423509739248605
+    ],
+    "draws": 2000,
+    "seed": 20261217,
+    "unit": "story within observed generator; experts not resampled",
+    "valid_draws": 2000
+  },
+  "endpoints": {
+    "cwr": {
+      "available": 43,
+      "ceiling": 10,
+      "distinct": 5,
+      "floor": 0,
+      "near_ceiling": 10,
+      "near_floor": 0
+    },
+    "direct": {
+      "available": 43,
+      "ceiling": 3,
+      "distinct": 5,
+      "floor": 0,
+      "near_ceiling": 3,
+      "near_floor": 0
+    },
+    "lpi": {
+      "available": 43,
+      "ceiling": 0,
+      "distinct": 26,
+      "floor": 0,
+      "near_ceiling": 1,
+      "near_floor": 0
+    }
+  },
+  "freeze_sha256": "4f304c9f1bb8dc409a355639d178de5bf53c62482efb03274a7fe8e01fe2f434",
+  "limitations": "Same-source held-out-item result; unknown broader exposure, shared experts and differing constructs prevent independent-source or general-quality claims.",
+  "lpi_sha256": "4641421e4e9956c0e0491808b8eb0bc33b0212b395e129325736c599cc11c838",
+  "matched": 43,
+  "partitions": {
+    "different_generator": {
+      "methods": {
+        "cwr": {
+          "agree": 323,
+          "credit": 0.5962373371924746,
+          "oppose": 190,
+          "tie": 178
+        },
+        "direct": {
+          "agree": 412,
+          "credit": 0.6968162083936325,
+          "oppose": 140,
+          "tie": 139
+        },
+        "lpi": {
+          "agree": 382,
+          "credit": 0.5738060781476122,
+          "oppose": 280,
+          "tie": 29
+        },
+        "words": {
+          "agree": 264,
+          "credit": 0.3835021707670043,
+          "oppose": 425,
+          "tie": 2
+        }
+      },
+      "reference_ties": 32,
+      "strict_pairs": 691
+    },
+    "pooled": {
+      "methods": {
+        "cwr": {
+          "agree": 391,
+          "credit": 0.5937136204889406,
+          "oppose": 230,
+          "tie": 238
+        },
+        "direct": {
+          "agree": 454,
+          "credit": 0.6623981373690337,
+          "oppose": 175,
+          "tie": 230
+        },
+        "lpi": {
+          "agree": 448,
+          "credit": 0.5483119906868452,
+          "oppose": 365,
+          "tie": 46
+        },
+        "words": {
+          "agree": 348,
+          "credit": 0.40686845168800934,
+          "oppose": 508,
+          "tie": 3
+        }
+      },
+      "reference_ties": 44,
+      "strict_pairs": 859
+    },
+    "same_generator": {
+      "methods": {
+        "cwr": {
+          "agree": 68,
+          "credit": 0.5833333333333334,
+          "oppose": 40,
+          "tie": 60
+        },
+        "direct": {
+          "agree": 42,
+          "credit": 0.5208333333333334,
+          "oppose": 35,
+          "tie": 91
+        },
+        "lpi": {
+          "agree": 66,
+          "credit": 0.44345238095238093,
+          "oppose": 85,
+          "tie": 17
+        },
+        "words": {
+          "agree": 84,
+          "credit": 0.5029761904761905,
+          "oppose": 83,
+          "tie": 1
+        }
+      },
+      "reference_ties": 12,
+      "strict_pairs": 168
+    }
+  },
+  "plan_sha256": "7eca0ee660ca3ec35d6752d0840b0fa26673b6eff45add1f60dd71218f238876",
+  "planned": 48,
+  "policy": "ludic_remaining_playability_analysis_v1",
+  "reference_sha256": "71f6fa69fde4a66cefe0a28608afd1901285226518b9f590de1139ac0e60d330",
+  "reference_states": {
+    "eligible": 43,
+    "insufficient_raters": 5
+  },
+  "screen": {
+    "checks": {
+      "direct_beats_cwr_by_05": true,
+      "direct_beats_words": true,
+      "direct_no_more_than_03_below_lpi": true,
+      "same_generator_direct_not_below_cwr": false
+    },
+    "status": "fail"
+  }
+}

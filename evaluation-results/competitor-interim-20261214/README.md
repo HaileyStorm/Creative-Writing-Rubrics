@@ -4,6 +4,7 @@ These are **matched comparisons within each row**, not a combined leaderboard. H
 
 | Panel and human reference | Matched availability and metric | CWR | Comparator or control | Δ | Source |
 | --- | --- | ---: | ---: | ---: | --- |
+| LudicMetrics remaining items, expert playability | 43/48 stories; 859 strict pairs | 0.594 | Direct 0.662; source LPI 0.548; words 0.407 | −0.069 vs direct | [remaining-item result](../ludic-remaining-playability-20261217/README.md); same-generator direct 0.521 vs CWR 0.583; frozen screen failed, shared source and experts |
 | TTCW, expert binary-criterion means | 28/36 stories; Spearman | 0.712 | TTCW14 rubric 0.423 | +0.289 | [hbq-sol-ttcw-initial-development-20261026/README.md](../hbq-sol-ttcw-initial-development-20261026/README.md) |
 | TTCW, expert means | 29/36 stories; Spearman | 0.686 | Holistic 0.181; Oregon 0.137; compact constant (undefined) | +0.505; +0.550; undefined | same |
 | TTCW, expert-mean order | 36/36 pair comparisons, two orders; direct judge credit | — | Direct 0.847 | unavailable | same |
