@@ -994,3 +994,25 @@ For research on comprehensibility, `python -m hbqrs.experimental_comprehensibili
 The result also identifies each question as `ASSESSED`, `NOT_APPLICABLE`, or `CANNOT_ASSESS`. The same number of assessed questions can refer to different questions, so use this information when interpreting comparisons. Matching assessment patterns alone do not establish comparable context or calibrated scores. This is an additive output field; the projection calculation and policy are unchanged.
 
 This is not a replacement for the canonical score, a calibrated probability, a reader judgment, or a full-work evaluation. It is sensitive to the judge's stated confidence and can even reverse the apparent YES/NO direction when confidence is below 0.5. We observed better within-language reader-order agreement on two IDEST comprehensibility screens, including a reserved within-source sample, but results varied by language and neither sample establishes independent-source validation. On other tasks confidence weighting did not reliably improve results. See the [IDEST holdout](../evaluation-results/hbq-idest-comprehensibility-holdout-20261214/README.md) and [matched comparison](../evaluation-results/competitor-interim-20261214/README.md). Do not apply thresholds or compare projections across different question sets, weights, judges or tasks as though they were calibrated scores.
+
+## Experimental direct tabletop-backstory playability
+
+`hbqrs.direct_playability` exposes the exact direct prompt and 1–7-or-null
+response format used in the two [Ludic backstory comparisons](../evaluation-results/ludic-pooled-playability-20261217/).
+Call `prepare(backstory)` to obtain prompt and schema bytes, or
+`evaluate(backstory, evaluator)` to invoke a caller-supplied evaluator once and
+validate its returned UTF-8 JSON. The evaluator receives `(prompt, schema)` as
+bytes and must return response bytes. Invalid responses raise
+`PlayabilityResponseError`; this helper does not retry or contact a provider by
+itself. The caller owns transport, authorization and provenance. Returned hashes
+identify local bytes, not provider identity or proof of what a model received.
+
+This is an **optional research comparator**, not a canonical CWR score or an
+overall writing-quality rating. On 62 previously assessed backstories from one
+tabletop dataset, the studied direct prompt had higher expert-ordering credit
+than the nine-question character-sheet rubric, including within generator.
+The judgments and expert means are dependent, the targets differ, and neither
+independent-source confirmation nor general superiority is established. The
+standalone score provides no diagnostic evidence; retain rubric findings and
+review them in the context of the actual game and character. Model, account,
+settings and context differences can change results.
