@@ -1,5 +1,7 @@
 # Opt-in complete hierarchical provenance reconstruction
 
+For the current long-form producer, use the separately versioned [v3 verifier](hierarchical_provenance_v3.md). V2 retains its original producer pin.
+
 `hbqrs.hierarchical_provenance_v2.validate_hierarchical_score_provenance_v2`
 checks a supplied composite against explicit original inputs. It does not
 replace the old provenance validator, renderer defaults, producer arithmetic,
