@@ -24,13 +24,20 @@ class VividnessResponseError(ValueError):
     """A supplied response does not match the direct-vividness schema."""
 
 
-def prepare(title: str, poem: str) -> tuple[bytes, bytes]:
+def prepare(title: str | None, poem: str, *, context: str | None = None) -> tuple[bytes, bytes]:
     """Return the studied UTF-8 prompt and JSON schema as immutable bytes."""
-    if not isinstance(title, str) or not isinstance(poem, str) or not title.strip() or not poem.strip():
-        raise ValueError("title and poem must be nonempty strings")
+    if title is not None and (not isinstance(title, str) or not title.strip()):
+        raise ValueError("title must be a nonempty string or None")
+    if not isinstance(poem, str) or not poem.strip():
+        raise ValueError("poem must be a nonempty string")
+    if context is not None and (not isinstance(context, str) or not context.strip()):
+        raise ValueError("context must be a nonempty string or None")
     root = examples_dir() / "poetry-vividness-direct"
     instruction = (root / "instruction.txt").read_bytes().decode("utf-8")
-    payload = json.dumps({"title": title, "poem": poem.rstrip()}, ensure_ascii=False, separators=(",", ":"))
+    fields = {"title": title, "poem": poem.rstrip()}
+    if context is not None:
+        fields["context"] = context.rstrip()
+    payload = json.dumps(fields, ensure_ascii=False, separators=(",", ":"))
     prompt = (instruction + payload + "\n").encode("utf-8")
     return prompt, (root / "schema.json").read_bytes()
 
@@ -49,7 +56,7 @@ def _invalid_constant(_: str) -> None:
 
 
 def evaluate(
-    title: str, poem: str, evaluator: Callable[[bytes, bytes], bytes], *,
+    title: str | None, poem: str, evaluator: Callable[[bytes, bytes], bytes], *, context: str | None = None,
     response_policy: str = POLICY,
 ) -> dict[str, Any]:
     """Call ``evaluator`` once with prompt and schema bytes; validate its JSON bytes.
@@ -62,7 +69,7 @@ def evaluate(
     """
     if response_policy not in {POLICY, LEGACY_POLICY}:
         raise ValueError("Unknown poetry-vividness response policy")
-    prompt, schema_bytes = prepare(title, poem)
+    prompt, schema_bytes = prepare(title, poem, context=context)
     response = evaluator(prompt, schema_bytes)
     if not isinstance(response, bytes):
         raise VividnessResponseError("Evaluator must return UTF-8 JSON bytes")
