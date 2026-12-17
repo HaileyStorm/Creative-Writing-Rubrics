@@ -1,0 +1,384 @@
+{
+  "analysis": {
+    "candidate_axis_distributions": {
+      "choice": {
+        "available": 35,
+        "ceiling": 34,
+        "floor": 0,
+        "formal_scale": [
+          0,
+          2
+        ],
+        "missing": 1
+      },
+      "hook": {
+        "available": 35,
+        "ceiling": 35,
+        "floor": 0,
+        "formal_scale": [
+          0,
+          2
+        ],
+        "missing": 1
+      }
+    },
+    "candidate_minus": {
+      "cross_generator": {
+        "author_lpi": -0.18518518518518517,
+        "cwr": 0.037037037037037035,
+        "direct": -0.2441077441077441,
+        "words": -0.12289562289562289
+      },
+      "pooled": {
+        "author_lpi": -0.1883289124668435,
+        "cwr": 0.050397877984084884,
+        "direct": -0.21485411140583555,
+        "words": -0.11007957559681697
+      },
+      "same_cell": {
+        "author_lpi": -0.15,
+        "cwr": 0.0875,
+        "direct": -0.1375,
+        "words": 0.0125
+      },
+      "same_generator": {
+        "author_lpi": -0.2,
+        "cwr": 0.1,
+        "direct": -0.10625,
+        "words": -0.0625
+      }
+    },
+    "common_available_cases": 29,
+    "common_distributions": {
+      "author_lpi": {
+        "available": 29,
+        "ceiling": 0,
+        "floor": 0,
+        "formal_scale": [
+          0,
+          1
+        ],
+        "missing": 0
+      },
+      "candidate": {
+        "available": 29,
+        "ceiling": 28,
+        "floor": 0,
+        "formal_scale": [
+          0,
+          4
+        ],
+        "missing": 0
+      },
+      "cwr": {
+        "available": 29,
+        "ceiling": 10,
+        "floor": 0,
+        "formal_scale": [
+          0,
+          100
+        ],
+        "missing": 0
+      },
+      "direct": {
+        "available": 29,
+        "ceiling": 4,
+        "floor": 0,
+        "formal_scale": [
+          1,
+          7
+        ],
+        "missing": 0
+      },
+      "words": {
+        "available": 29,
+        "ceiling": null,
+        "floor": null,
+        "formal_scale": null,
+        "missing": 0
+      }
+    },
+    "development_screen": {
+      "checks": {
+        "pooled_beats_direct_by_at_least_05": false,
+        "pooled_beats_words": false,
+        "pooled_no_more_than_03_below_lpi": false,
+        "same_generator_at_least_direct": false
+      },
+      "status": "fail"
+    },
+    "expert_mean_eligible_rater_observations": 95,
+    "generator_counts": {
+      "common": {
+        "claude-opus-4-7": 5,
+        "llama3.1:8b": 4,
+        "qwen3:14b": 11,
+        "qwen3:4b": 5,
+        "qwen3:8b": 4
+      },
+      "planned": {
+        "claude-opus-4-7": 6,
+        "llama3.1:8b": 4,
+        "qwen3:14b": 13,
+        "qwen3:4b": 8,
+        "qwen3:8b": 5
+      }
+    },
+    "instance_distributions": {
+      "author_lpi": {
+        "available": 36,
+        "ceiling": 0,
+        "floor": 0,
+        "formal_scale": [
+          0,
+          1
+        ],
+        "missing": 0
+      },
+      "candidate": {
+        "available": 35,
+        "ceiling": 34,
+        "floor": 0,
+        "formal_scale": [
+          0,
+          4
+        ],
+        "missing": 1
+      },
+      "cwr": {
+        "available": 35,
+        "ceiling": 12,
+        "floor": 0,
+        "formal_scale": [
+          0,
+          100
+        ],
+        "missing": 1
+      },
+      "direct": {
+        "available": 36,
+        "ceiling": 5,
+        "floor": 0,
+        "formal_scale": [
+          1,
+          7
+        ],
+        "missing": 0
+      },
+      "words": {
+        "available": 36,
+        "ceiling": null,
+        "floor": null,
+        "formal_scale": null,
+        "missing": 0
+      }
+    },
+    "pair_ordering": {
+      "cross_generator": {
+        "eligible_pairs": 319,
+        "expert_mean_ties": 22,
+        "methods": {
+          "author_lpi": {
+            "agree": 197,
+            "credit": 0.6885521885521886,
+            "oppose": 85,
+            "tie": 15
+          },
+          "candidate": {
+            "agree": 8,
+            "credit": 0.5033670033670034,
+            "oppose": 6,
+            "tie": 283
+          },
+          "cwr": {
+            "agree": 85,
+            "credit": 0.4663299663299663,
+            "oppose": 105,
+            "tie": 107
+          },
+          "direct": {
+            "agree": 189,
+            "credit": 0.7474747474747475,
+            "oppose": 42,
+            "tie": 66
+          },
+          "words": {
+            "agree": 186,
+            "credit": 0.6262626262626263,
+            "oppose": 111,
+            "tie": 0
+          }
+        },
+        "strict_pairs": 297
+      },
+      "pooled": {
+        "eligible_pairs": 406,
+        "expert_mean_ties": 29,
+        "methods": {
+          "author_lpi": {
+            "agree": 249,
+            "credit": 0.6856763925729443,
+            "oppose": 109,
+            "tie": 19
+          },
+          "candidate": {
+            "agree": 10,
+            "credit": 0.4973474801061008,
+            "oppose": 12,
+            "tie": 355
+          },
+          "cwr": {
+            "agree": 99,
+            "credit": 0.4469496021220159,
+            "oppose": 139,
+            "tie": 139
+          },
+          "direct": {
+            "agree": 209,
+            "credit": 0.7122015915119363,
+            "oppose": 49,
+            "tie": 119
+          },
+          "words": {
+            "agree": 229,
+            "credit": 0.6074270557029178,
+            "oppose": 148,
+            "tie": 0
+          }
+        },
+        "strict_pairs": 377
+      },
+      "same_cell": {
+        "eligible_pairs": 42,
+        "expert_mean_ties": 2,
+        "methods": {
+          "author_lpi": {
+            "agree": 24,
+            "credit": 0.6375,
+            "oppose": 13,
+            "tie": 3
+          },
+          "candidate": {
+            "agree": 1,
+            "credit": 0.4875,
+            "oppose": 2,
+            "tie": 37
+          },
+          "cwr": {
+            "agree": 8,
+            "credit": 0.4,
+            "oppose": 16,
+            "tie": 16
+          },
+          "direct": {
+            "agree": 12,
+            "credit": 0.625,
+            "oppose": 2,
+            "tie": 26
+          },
+          "words": {
+            "agree": 19,
+            "credit": 0.475,
+            "oppose": 21,
+            "tie": 0
+          }
+        },
+        "strict_pairs": 40
+      },
+      "same_generator": {
+        "eligible_pairs": 87,
+        "expert_mean_ties": 7,
+        "methods": {
+          "author_lpi": {
+            "agree": 52,
+            "credit": 0.675,
+            "oppose": 24,
+            "tie": 4
+          },
+          "candidate": {
+            "agree": 2,
+            "credit": 0.475,
+            "oppose": 6,
+            "tie": 72
+          },
+          "cwr": {
+            "agree": 14,
+            "credit": 0.375,
+            "oppose": 34,
+            "tie": 32
+          },
+          "direct": {
+            "agree": 20,
+            "credit": 0.58125,
+            "oppose": 7,
+            "tie": 53
+          },
+          "words": {
+            "agree": 43,
+            "credit": 0.5375,
+            "oppose": 37,
+            "tie": 0
+          }
+        },
+        "strict_pairs": 80
+      }
+    },
+    "paired_story_bootstrap": {
+      "candidate_minus_percentile_95": {
+        "author_lpi": [
+          -0.2932570869990225,
+          -0.07122762297633874
+        ],
+        "cwr": [
+          -0.06512296823931173,
+          0.1584022038567493
+        ],
+        "direct": [
+          -0.3200619080888061,
+          -0.10693530701754386
+        ],
+        "words": [
+          -0.24251973506567767,
+          0.019791354341568722
+        ]
+      },
+      "conditioning": "Observed stories, generator composition and selected expert means; experts not resampled.",
+      "draws": 5000,
+      "seed": 20261216,
+      "unit": "Shared story resample stratified by generator; repeated copies of an identical story do not form pairs.",
+      "valid_draws": 5000
+    },
+    "pairs_unavailable_on_common_support": 224,
+    "planned_cases": 36,
+    "planned_possible_pairs": 630,
+    "reference_coverage": {
+      "eligible": 29,
+      "insufficient_raters": 5,
+      "not_opened": 2
+    }
+  },
+  "distinct_eligible_expert_rater_keys": 24,
+  "limitations": [
+    "Same-source development study; continuation followed a failed candidate quotation.",
+    "Case 14 candidate remains held and missing; no retry.",
+    "Expert means, repeated stories and shared raters do not establish population validity.",
+    "Author LPI is retained rather than recomputed."
+  ],
+  "model_arm_dispositions": {
+    "candidate": {
+      "admitted": 35,
+      "allocated_without_complete_admission": 1
+    },
+    "cwr": {
+      "PROVISIONAL": 1,
+      "SCORED": 35
+    },
+    "direct": {
+      "admitted": 36
+    }
+  },
+  "plan_sha256": "391d44d322318881763b3039946a20b4dbf2a32ff6ac5b9f0fcc512dd78eb2b1",
+  "policy": "ludic_table_entry_public_aggregate_v1",
+  "replayed_native_receipts": 107,
+  "source_aggregate_sha256": "3259df10baecc18ae1a8808275b75a11d4dd11d1cdd476905fdb5e39bb05480a"
+}
