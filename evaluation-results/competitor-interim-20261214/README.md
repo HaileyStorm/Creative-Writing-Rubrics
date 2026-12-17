@@ -2,6 +2,36 @@
 
 These are **matched comparisons within each row**, not a combined leaderboard. Higher is better for correlation and pair credit; lower is better for error. Δ is CWR minus the named comparator unless the row specifies another contrast. The panels, human populations, constructs and units differ. All are development results or exposure-qualified; none establishes independent confirmation or a release. Individual scores, reference ratings and stories are not reproduced here. Each linked source report describes its sample, methods and evidence limitations.
 
+## At a glance
+
+These examples orient the full table below; they are not a leaderboard or a
+complete list of competitors. Each row uses its own matched cases, human
+reference and metric. Pair-credit rules vary: most award half for a model tie and exclude human
+ties; the PsychDepth row awards half when either side ties. Higher is better.
+
+| Human reference and matched sample | Metric | CWR | Competitors and simple controls |
+| --- | --- | ---: | --- |
+| [TTCW](../hbq-ttcw-saved-coherence-v1/README.md), experts; 28/36 stories | Spearman | .712 | TTCW14 .423; type/token ratio .781 |
+| [PsychDepth](../hbq-psychdepth-author-pds-20261214/README.md), five readers; 51/61 stories, 110/158 within-premise pairs | Equal-premise pair credit | .546 | Adapted PDS .603; historical GPT-4 PDS .631; word count .594 |
+| [Chaudhuri poetry](../hbq-chaudhuri-poetry-vividness-20261215/README.md), readers; 25/25 poems, 299/300 strict pairs | Pair credit | .455 | Direct vividness .742; word count .711 |
+| [on006648 poetry](../hbq-poetry-sensory-reader-20261216/README.md), readers; 27/27 poems, 351 strict pairs | Pair credit | .534 | Direct vividness .610; sensory specificity .540; word count .540 |
+| [Ludic playability](../ludic-three-cohort-playability-20261217/README.md), experts; 105/120 stories, 5,170 strict pairs | Pair credit | .527 | Direct .676; source LPI .590; word count .483 |
+| [CLEAR literary excerpts](../hbq-clear-literary-readability-20261216/README.md), teacher-estimated reading ease; 30/30, 435 strict pairs | Pair credit | .476 | Direct .479; Flesch .625; confidence projection .461 |
+| [CoheSentia coherence](../hbq-cohesentia-coherence-20261215/README.md), trained raters; 49/49 stories, 815/1,176 strict pairs | Pair credit | .853 | Direct .914; confidence projection .902; word count .579 |
+| [Plot-guided plausibility](../hbq-plotguided-plausibility-20261215/README.md), crowd; 40/40 stories, 718/780 strict pairs | Pair credit | .658 | Confidence projection .807; direct .789; source RoBERTa .744; word count .453 |
+| [OpenMEVA ROC](../openmeva-roc-matched-development-v1/REPORT.md), readers; 38/50 planned within-opening pairs | Equal-opening pair credit | .856 | Direct .708; word count .491 |
+
+The rows include results favoring CWR, direct judgments, and simple controls.
+For example, the Ludic pooled direct advantage reverses in its final cohort's
+same-generator subset; the Plot-guided confidence projection is a targeted
+score derived from the same judgments, not a separately validated new rubric.
+The populations, wording and models differ; historical PDS used different
+models and three persona responses. See the detailed rows and their source
+links below for uncertainty, missingness, ties and matched scale distributions,
+including [floor and ceiling counts](#ties-floorceiling-and-missingness).
+These are development or exposure-qualified findings, not independent
+confirmation or a release decision.
+
 | Panel and human reference | Matched availability and metric | CWR | Comparator or control | Δ | Source |
 | --- | --- | ---: | ---: | ---: | --- |
 | LudicMetrics remaining items, expert playability | 43/48 stories; 859 strict pairs | 0.594 | Direct 0.662; source LPI 0.548; words 0.407 | −0.069 vs direct | [remaining-item result](../ludic-remaining-playability-20261217/README.md); same-generator direct 0.521 vs CWR 0.583; frozen screen failed, shared source and experts |
