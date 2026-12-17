@@ -438,6 +438,14 @@ Low-level historical compilation preserves legacy behavior for other version
 values; schema-validated entrypoints, including `strict_import_v3`, reject
 invalid or missing versions.
 
+The default score CLI retains `historical_permissive_v1` for replay. It does
+not validate the structure of imported verdict evidence: for example, a
+nonempty string can be carried into a report in place of an evidence array.
+The CLI warns on non-array evidence in this mode but keeps historical scoring
+and report output unchanged. The warning is not a complete input validation.
+Use strict admission for new imports; it checks declared evidence structure,
+not whether the evidence is actually grounded in the source.
+
 For new imports, opt in with `cwr score --admission-policy strict_import_v7`,
 `scoring_v2.score_bundle(..., admission_policy="strict_import_v7")`, or
 `validate_response_bank(..., admission_policy="strict_import_v7")`. The optional

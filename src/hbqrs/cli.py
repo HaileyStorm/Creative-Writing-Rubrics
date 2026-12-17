@@ -311,6 +311,15 @@ def _cmd_score(args: argparse.Namespace) -> int:
         verdicts = load_verdicts(
             args.verdicts, reject_conflicting_compact_ids=args.admission_policy in IMPORT_ADMISSION_POLICIES[2:]
         )
+    if args.admission_policy == "historical_permissive_v1" and any(
+        "evidence" in record and not isinstance(record["evidence"], list)
+        for record in verdicts
+    ):
+        print(
+            "Warning: historical scoring received non-array evidence; it does not validate "
+            "evidence structure. For new imports use --admission-policy strict_import_v7.",
+            file=sys.stderr,
+        )
     contract_loader = (lambda path: read_auxiliary(path, "task_contract")) if (
         args.auxiliary_input_policy in STRICT_INPUT_POLICIES
     ) else load_data
