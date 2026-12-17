@@ -49,7 +49,7 @@ from .strict_input import POLICY as STRICT_VERDICT_INPUT_POLICY, POLICIES as STR
 
 def _cmd_check_form(args: argparse.Namespace) -> int:
     from .fixed_form import main as check_form_main
-    return check_form_main(["--form", args.form, "--convention", args.convention, args.stanzas])
+    return check_form_main(["--form", args.form, "--convention", args.convention] + (["--text"] if args.text else []) + [args.stanzas])
 
 
 def _load_registry(args: argparse.Namespace) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
@@ -1132,6 +1132,7 @@ def build_parser() -> argparse.ArgumentParser:
     form_check = subparsers.add_parser("check-form", help="check selected literal fixed-form structure locally")
     form_check.add_argument("--form", required=True, help="villanelle or sestina")
     form_check.add_argument("--convention", required=True, help="exact convention identifier")
+    form_check.add_argument("--text", action="store_true", help="read plain text with stanzas separated by empty lines")
     form_check.add_argument("stanzas", help="JSON array of stanza arrays, or - for stdin")
     form_check.set_defaults(func=_cmd_check_form)
     return parser

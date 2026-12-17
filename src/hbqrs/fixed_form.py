@@ -102,15 +102,34 @@ def check_form(stanzas: Any, *, form: str, convention: str) -> dict[str, Any]:
     return {**result, "sequence": {"status": "mismatch" if mismatches else "match", "mismatches": mismatches}}
 
 
+def _parse_text(text: str) -> list[list[str]]:
+    lines = text.replace("\r\n", "\n").removesuffix("\n").split("\n")
+    stanzas: list[list[str]] = [[]]
+    for number, line in enumerate(lines, 1):
+        if not line:
+            if not stanzas[-1] or number == len(lines):
+                raise ValueError(f"empty stanza at text line {number}")
+            stanzas.append([])
+        else:
+            if line.splitlines() != [line]:
+                raise ValueError(f"unsupported line separator at text line {number}; use LF or CRLF")
+            if not line.strip():
+                raise ValueError(f"whitespace-only text line {number}; use an empty line to separate stanzas")
+            stanzas[-1].append(line)
+    return stanzas
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--form", required=True, help="villanelle or sestina")
     parser.add_argument("--convention", required=True, help="exact convention identifier")
-    parser.add_argument("stanzas", help="UTF-8 JSON array of stanza arrays, or - for stdin")
+    parser.add_argument("--text", action="store_true", help="read plain text with stanzas separated by an empty line")
+    parser.add_argument("stanzas", help="UTF-8 input file (JSON by default), or - for stdin")
     args = parser.parse_args(argv)
     try:
         raw = sys.stdin.buffer.read() if args.stanzas == "-" else Path(args.stanzas).read_bytes()
-        stanzas = json.loads(raw.decode("utf-8-sig"))
+        decoded = raw.decode("utf-8-sig")
+        stanzas = _parse_text(decoded) if args.text else json.loads(decoded)
         result = check_form(stanzas, form=args.form, convention=args.convention)
     except json.JSONDecodeError as error:
         parser.exit(2, f"Invalid JSON at line {error.lineno}, column {error.colno}\n")
