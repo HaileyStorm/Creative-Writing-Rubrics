@@ -1,0 +1,114 @@
+{
+  "bootstrap": {
+    "conditioning": "Poems resampled with their multiplicities; observed reader means fixed.",
+    "draws": 10000,
+    "intervals_direct_minus": {
+      "cwr": [
+        0.024390243902439025,
+        0.4531340843023256
+      ],
+      "source_dsi": [
+        -0.07146103896103896,
+        0.4416757246376812
+      ],
+      "source_ld": [
+        0.21872996794871793,
+        0.6470588235294118
+      ],
+      "words": [
+        0.011627906976744186,
+        0.5
+      ]
+    },
+    "seed": 20261217,
+    "valid_draws": 10000
+  },
+  "full_methods": {
+    "cwr": {
+      "agree": 61,
+      "credit": "136/299",
+      "oppose": 88,
+      "tie": 150
+    },
+    "direct": {
+      "agree": 192,
+      "credit": "222/299",
+      "oppose": 47,
+      "tie": 60
+    },
+    "source_dsi": {
+      "agree": 129,
+      "credit": "157/299",
+      "oppose": 114,
+      "tie": 56
+    },
+    "source_ld": {
+      "agree": 77,
+      "credit": "82/299",
+      "oppose": 212,
+      "tie": 10
+    },
+    "words": {
+      "agree": 210,
+      "credit": "425/598",
+      "oppose": 84,
+      "tie": 5
+    }
+  },
+  "full_reader_ties": 1,
+  "full_strict_pairs": 299,
+  "missing_common_cases": 0,
+  "near_contributing_poems": 25,
+  "near_direct_minus": {
+    "cwr": "1/4",
+    "source_dsi": "5/26",
+    "source_ld": "23/52",
+    "words": "1/4"
+  },
+  "near_exact_same_length": 5,
+  "near_methods": {
+    "cwr": {
+      "agree": 12,
+      "credit": "47/104",
+      "oppose": 17,
+      "tie": 23
+    },
+    "direct": {
+      "agree": 28,
+      "credit": "73/104",
+      "oppose": 7,
+      "tie": 17
+    },
+    "source_dsi": {
+      "agree": 22,
+      "credit": "53/104",
+      "oppose": 21,
+      "tie": 9
+    },
+    "source_ld": {
+      "agree": 13,
+      "credit": "27/104",
+      "oppose": 38,
+      "tie": 1
+    },
+    "words": {
+      "agree": 21,
+      "credit": "47/104",
+      "oppose": 26,
+      "tie": 5
+    }
+  },
+  "near_reader_ties": 0,
+  "near_rule": "10 * longer_words <= 11 * shorter_words",
+  "near_strict_pairs": 52,
+  "poems": 25,
+  "policy": "chaudhuri_near_length_lexical_public_v1",
+  "post_hoc_reversed_ld": {
+    "agree": 38,
+    "credit": "77/104",
+    "oppose": 13,
+    "tie": 1,
+    "validated_comparator": false
+  },
+  "source_aggregate_sha256": "988a7b504a011b68e605b221e90733e7533085d5db992dab600f311301626a18"
+}
