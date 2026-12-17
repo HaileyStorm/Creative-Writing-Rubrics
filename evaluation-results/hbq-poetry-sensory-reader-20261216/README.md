@@ -81,6 +81,23 @@ These counts describe this judge, prompt, and selected development cohort. They 
 
 Using the same six saved verdicts, an exploratory projection weights YES by the judge's reported confidence and NO by one minus confidence; unassessed criteria are excluded. On the 27 poems and 351 strict reader-mean pairs above, confidence/canonical/direct/word-count ordering credits were **0.692 / 0.534 / 0.610 / 0.540**. The projection agreed on 242 pairs, tied two, and reversed 107; it produced 25 distinct values. A 4,000-draw paired poem bootstrap gives confidence-minus-canonical **[+0.022, +0.279]**, minus direct **[−0.046, +0.204]**, and minus word count **[−0.050, +0.353]**. It holds the reader means fixed and does not resample readers.
 
+On the same 27 poems, a later post-hoc source-type sensitivity separates the
+351 pairs into 169 within-type and 182 between-type comparisons. Ordering
+credit for confidence/canonical/direct/word count is **0.686 / 0.538 / 0.609 /
+0.544** within type and **0.698 / 0.530 / 0.610 / 0.536** between types.
+The confidence signal therefore does not depend solely on between-type pairs
+in this sample. The more restrictive 13 same-type-and-block pairs give **0.769 /
+0.538 / 0.615 / 0.538**, respectively; this subset is too small to establish
+a reliable advantage. These overlapping pairs share poems and readers; no
+subgroup uncertainty interval was estimated, and source grouping does not prove
+equivalent contexts or remove confounding. This is the same exposed cohort and
+does not change the failed preregistered specificity screen. The fixed
+[sensitivity protocol](confidence-type-protocol.md), [aggregate](confidence-type-sensitivity.json)
+and [reproducer](confidence_type_sensitivity.py) require separately retained
+private inputs. Reproduction reuses the original hash-pinned analyzer and plan;
+the output contains aggregate counts only. No new model or reader judgment was
+used.
+
 An earlier [26-poem study](../hbq-poetry-imagery-matched-20261215/README.md) from the same source gives confidence/canonical/direct credits **0.603 / 0.483 / 0.481** across 324 strict pairs when all poems are compared. Within type these are 0.574 / 0.497 / 0.484 across 156 pairs; across types they are 0.631 / 0.470 / 0.479 across 168. On the earlier study's original 12 strict same-type-and-block pairs they are **0.500 / 0.542 / 0.375**. Its all-pair conditional poem-bootstrap intervals include zero for confidence minus canonical and direct. These overlapping pair views are not separate experiments. In the distinct [French-poetry diagnostic](../hbq-french-poetry-imagination-20261215/README.md), confidence scored **0.469**, below canonical 0.482 and direct 0.676 on 162 strict pairs; source, language, context and judge conditions differ.
 
 All English comparisons are post-hoc on an already studied source and reader population. They do not demonstrate a general improvement or support changing canonical scoring. Judge-reported confidence is not a calibrated probability. The 28-poem prospective follow-up has a separately specified secondary analysis but has not been graded. No additional model or reader judgments were made for these analyses. [27-poem aggregate](confidence-sensitivity.json) and [reproducer](confidence_sensitivity.py); [earlier 26-poem aggregate](earlier-confidence.json) and [reproducer](earlier_confidence_all_pairs.py). Reproduction requires the separately retained private source files.

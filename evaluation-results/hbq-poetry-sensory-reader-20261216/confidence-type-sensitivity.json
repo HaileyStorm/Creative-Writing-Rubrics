@@ -1,0 +1,135 @@
+{
+  "cases": 27,
+  "limits": [
+    "Post-hoc selected, exposed cohort; same poems/readers recur.",
+    "Source group labels do not establish causality or identical contexts.",
+    "Reported confidence is not a calibrated probability."
+  ],
+  "partitions": {
+    "all": {
+      "canonical": {
+        "agree": 25,
+        "credit": 0.5341880341880342,
+        "oppose": 1,
+        "pairs": 351,
+        "tie": 325
+      },
+      "confidence": {
+        "agree": 242,
+        "credit": 0.6923076923076923,
+        "oppose": 107,
+        "pairs": 351,
+        "tie": 2
+      },
+      "direct": {
+        "agree": 162,
+        "credit": 0.6096866096866097,
+        "oppose": 85,
+        "pairs": 351,
+        "tie": 104
+      },
+      "words": {
+        "agree": 166,
+        "credit": 0.5398860398860399,
+        "oppose": 138,
+        "pairs": 351,
+        "tie": 47
+      }
+    },
+    "different_type": {
+      "canonical": {
+        "agree": 12,
+        "credit": 0.5302197802197802,
+        "oppose": 1,
+        "pairs": 182,
+        "tie": 169
+      },
+      "confidence": {
+        "agree": 126,
+        "credit": 0.6978021978021978,
+        "oppose": 54,
+        "pairs": 182,
+        "tie": 2
+      },
+      "direct": {
+        "agree": 85,
+        "credit": 0.6098901098901099,
+        "oppose": 45,
+        "pairs": 182,
+        "tie": 52
+      },
+      "words": {
+        "agree": 85,
+        "credit": 0.5357142857142857,
+        "oppose": 72,
+        "pairs": 182,
+        "tie": 25
+      }
+    },
+    "same_type": {
+      "canonical": {
+        "agree": 13,
+        "credit": 0.5384615384615384,
+        "oppose": 0,
+        "pairs": 169,
+        "tie": 156
+      },
+      "confidence": {
+        "agree": 116,
+        "credit": 0.6863905325443787,
+        "oppose": 53,
+        "pairs": 169,
+        "tie": 0
+      },
+      "direct": {
+        "agree": 77,
+        "credit": 0.6094674556213018,
+        "oppose": 40,
+        "pairs": 169,
+        "tie": 52
+      },
+      "words": {
+        "agree": 81,
+        "credit": 0.5443786982248521,
+        "oppose": 66,
+        "pairs": 169,
+        "tie": 22
+      }
+    },
+    "same_type_and_block": {
+      "canonical": {
+        "agree": 1,
+        "credit": 0.5384615384615384,
+        "oppose": 0,
+        "pairs": 13,
+        "tie": 12
+      },
+      "confidence": {
+        "agree": 10,
+        "credit": 0.7692307692307693,
+        "oppose": 3,
+        "pairs": 13,
+        "tie": 0
+      },
+      "direct": {
+        "agree": 5,
+        "credit": 0.6153846153846154,
+        "oppose": 2,
+        "pairs": 13,
+        "tie": 6
+      },
+      "words": {
+        "agree": 6,
+        "credit": 0.5384615384615384,
+        "oppose": 5,
+        "pairs": 13,
+        "tie": 2
+      }
+    }
+  },
+  "plan_sha256": "1853f3634f7e4296622dcc8f4829b61310389c5880c290fd4f5ee88ff8350270",
+  "policy": "poetry_confidence_source_type_sensitivity_v1",
+  "predictions_sha256": "939f59370272f692ab37552877f92d1576d2d6e86cd432c7b62c2bb93d690d69",
+  "protocol_sha256": "238776a0b65774df669e93d0444bd94904a30dff67feb9c87f4bda674371f472",
+  "source_analyzer_sha256": "c294067f316cdd85679823a05f3edfcee4bacdf6f11e4298790080cd663928da"
+}
