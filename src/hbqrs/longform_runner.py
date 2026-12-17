@@ -29,6 +29,8 @@ from .core import (
 )
 from .longform import (
     _legacy_pre_scope_compatible,
+    _report_score_result,
+    _report_with_score_details,
     _validate_source_excerpts,
     build_route_sample,
     build_workflow_report,
@@ -1110,8 +1112,10 @@ def _run_binary_scope(
     score = load_data(output_dir / "score.json")
     if not isinstance(score, dict):
         raise HBQError(f"Long-form {label} score report is invalid")
+    result = normalize_score_result(score, scope_id=scope_id, label=label)
     return {
-        "result": normalize_score_result(score, scope_id=scope_id, label=label),
+        "result": result,
+        "report_result": _report_score_result(result, score),
         "criteria": _criterion_summaries(output_dir, scope_id=scope_id),
     }
 
@@ -2154,6 +2158,12 @@ def run_longform_judge(
     report_path = destination / "report.json"
     markdown_path = destination / "report.md"
     svg_path = destination / "local-scores.svg"
+    # A completed historical run may already own the pre-display artifact.
+    # Keep it exactly as saved; new and interrupted runs can emit the richer view.
+    if not (resume and report_path.is_file() and report_path.read_bytes() == _json_bytes(report)):
+        report = _report_with_score_details(
+            report, global_evaluation["report_result"], [evaluation["report_result"] for evaluation in local_evaluations]
+        )
     _write_or_verify(report_path, _json_bytes(report))
     _write_or_verify_report_markdown(markdown_path, report, resume=resume)
     _write_or_verify(svg_path, render_local_scores_svg(report).encode("utf-8"))

@@ -14,11 +14,16 @@ import stat
 from typing import Any, Mapping, Sequence
 
 from .core import HBQError
-from .longform import _legacy_pre_scope_compatible, _schema, _validate_schema, validate_hierarchical_score_provenance
+from .longform import (
+    _legacy_pre_scope_compatible,
+    _reported_score_label,
+    _validate_workflow_score_details,
+    validate_hierarchical_score_provenance,
+)
 
 
 def _validate_report(report: Mapping[str, Any]) -> None:
-    _validate_schema(report, _schema("hbq_long_form_workflow_report.schema.json"), "Long-form workflow report")
+    _validate_workflow_score_details(report)
     hierarchy = report["hierarchical_score"]
     if isinstance(hierarchy, Mapping):
         validate_hierarchical_score_provenance(hierarchy, local_results=report["local_results"])
@@ -38,6 +43,10 @@ def _bounds_text(score: Mapping[str, Any] | None) -> str:
     if not isinstance(score, Mapping):
         return "Not available"
     return f"{float(score['lower']):.1f}\u2013{float(score['upper']):.1f}"
+
+
+def _result_bounds_text(result: Mapping[str, Any] | None) -> str:
+    return _bounds_text(result.get("score") or result.get("unobserved_bounds")) if isinstance(result, Mapping) else "Not available"
 
 
 def _result_score(result: Mapping[str, Any] | None) -> Mapping[str, Any] | None:
@@ -220,7 +229,7 @@ def _scorecard_markup(
             _text(domain["title"]),
             _text(_score_text(domain["score"])),
             _text(_domain_coverage(domain["coverage"])),
-            _text(_bounds_text(domain["score"])),
+            _text(_result_bounds_text(domain)),
         )
         for domain in domains
     ) or "<li>No whole-work domain scores were observed.</li>"
@@ -236,6 +245,7 @@ def _scorecard_markup(
         )
     state = global_result["control_state"] if isinstance(global_result, Mapping) else "Not available"
     coverage = _percent(global_result["coverage"]) if isinstance(global_result, Mapping) else "Not available"
+    status = global_result.get("score_status") if isinstance(global_result, Mapping) else None
     bundle_id = str(report["route"]["global_bundle_id"])
     evaluated_format = bundle_id.split(".", 1)[0].replace("_", " ").title()
     local_coverage = (
@@ -249,6 +259,7 @@ def _scorecard_markup(
         )
         for text, modifier in (
             (f"Control: {state}", " hbqrs-scorecard__chip--state"),
+            *(((f"Score status: {status}", ""),) if status is not None else ()),
             (_completion_label(report), ""),
             (f"Coverage: {coverage}", ""),
             (f"Format: {evaluated_format}", ""),
@@ -294,7 +305,7 @@ def _scorecard_markup(
 """.format(
         hierarchy=_hierarchy_card(hierarchy, unit_labels=unit_labels),
         global_score=_text(_score_text(_result_score(global_result))),
-        global_bounds=_text(_bounds_text(_result_score(global_result))),
+        global_bounds=_text(_result_bounds_text(global_result)),
         chips=chips,
         score_label=_text(score_label),
         scope_note=scope_note,
@@ -322,11 +333,11 @@ def render_html_scorecard(
 def _table_rows(results: Sequence[Mapping[str, Any]]) -> str:
     return "".join(
         "<tr><th scope=\"row\">{}</th><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>".format(
-            _text(result["label"]),
+            _text(_reported_score_label(result)),
             _text(result["control_state"]),
             _text(_percent(result["coverage"])),
             _text(_score_text(result["score"])),
-            _text(_bounds_text(result["score"])),
+            _text(_result_bounds_text(result)),
         )
         for result in results
     )
@@ -340,7 +351,7 @@ def _domain_rows(result: Mapping[str, Any] | None) -> str:
             _text(domain["title"]),
             _text(_domain_coverage(domain["coverage"])),
             _text(_score_text(domain["score"])),
-            _text(_bounds_text(domain["score"])),
+            _text(_result_bounds_text(domain)),
         )
         for domain in result["domains"]
     ) or "<tr><td colspan=\"4\">No whole-work domain scores were observed.</td></tr>"

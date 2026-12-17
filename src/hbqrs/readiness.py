@@ -8,7 +8,7 @@ from pathlib import Path
 from typing import Any, Mapping
 
 from .core import HBQError
-from .longform import _schema, _validate_schema, normalize_score_result
+from .longform import _report_score_result, _schema, _validate_schema, _validate_workflow_score_details, normalize_score_result
 from .strict_input import POLICY as STRICT_INPUT_POLICY, POLICIES as STRICT_INPUT_POLICIES, load_structured_input
 
 
@@ -59,7 +59,7 @@ def workflow_scorer_readiness(output_dir: str | Path, *, input_policy: str = "hi
         raise HBQError("Unsupported saved readiness input policy")
     directory = Path(output_dir)
     report_sha256, report = _read_json(directory / "report.json", input_policy=input_policy)
-    _validate_schema(report, _schema("hbq_long_form_workflow_report.schema.json"), "Long-form workflow report")
+    _validate_workflow_score_details(report)
     route = report["route"]
     results = report["local_results"]
     local_by_id = {result["scope_id"]: result for result in results}
@@ -98,8 +98,18 @@ def workflow_scorer_readiness(output_dir: str | Path, *, input_policy: str = "hi
             # carrying already-normalized aliases alongside those fields.
             raw_score = {key: value for key, value in score.items() if key not in {"control_state", "score"}}
             normalized = normalize_score_result(raw_score, scope_id=scope_id, label=result["label"])
+            normalized = _report_score_result(normalized, raw_score)
+            # Historical domains lacked display bounds. Match their exact shape
+            # without ignoring any recorded bounds, domain membership or order.
+            recorded_domains = result["domains"]
+            if len(recorded_domains) == len(normalized["domains"]):
+                normalized["domains"] = [
+                    domain if "unobserved_bounds" in saved else
+                    {key: value for key, value in domain.items() if key != "unobserved_bounds"}
+                    for domain, saved in zip(normalized["domains"], recorded_domains, strict=True)
+                ]
             # Historical v1 reports could omit optional fields that newer
-            # normalizers include; compare every field actually recorded.
+            # renderers include; compare every field actually recorded.
             if any(key not in normalized or normalized[key] != value for key, value in result.items()):
                 raise HBQError(f"Saved score differs from workflow report: {source}")
             item["source_score_sha256"] = score_sha256

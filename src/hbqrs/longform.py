@@ -945,6 +945,78 @@ def normalize_score_result(
     }
 
 
+def _bounds_without_observation(score: Any) -> dict[str, float] | None:
+    if not isinstance(score, Mapping) or "observed" not in score or score["observed"] is not None:
+        return None
+    lower, upper = score.get("lower"), score.get("upper")
+    if any(isinstance(value, bool) or not isinstance(value, (int, float)) for value in (lower, upper)):
+        return None
+    if not 0 <= lower <= upper <= 100:
+        return None
+    return {"lower": round(float(lower), 4), "upper": round(float(upper), 4)}
+
+
+def _report_score_result(result: Mapping[str, Any], raw_score: Mapping[str, Any]) -> dict[str, Any]:
+    """Add display information without changing normalization or synthesis inputs."""
+    report_result = dict(result)
+    if "control_state" in raw_score and "score" in raw_score:
+        # Already-normalized callback output has no raw scorer fields to recover.
+        return report_result
+    status = raw_score.get("status")
+    if isinstance(status, str) and status in {"SCORED", "PROVISIONAL", "UNRESOLVED", "INELIGIBLE"}:
+        report_result["score_status"] = status
+    bounds = _bounds_without_observation(raw_score.get("final_score"))
+    if bounds is not None:
+        report_result["unobserved_bounds"] = bounds
+    report_domains = []
+    for domain, raw_domain in zip(result["domains"], raw_score.get("domains", []), strict=True):
+        bounds = _bounds_without_observation(raw_domain.get("score")) if domain["coverage"] is not None else None
+        report_domains.append(dict(domain, unobserved_bounds=bounds) if bounds is not None else domain)
+    report_result["domains"] = report_domains
+    return report_result
+
+
+def _report_with_score_details(
+    report: Mapping[str, Any],
+    global_result: Mapping[str, Any],
+    local_results: Sequence[Mapping[str, Any]],
+) -> dict[str, Any]:
+    by_id = {result["scope_id"]: result for result in local_results}
+    enriched = dict(
+        report,
+        global_result=global_result,
+        local_results=[by_id[result["scope_id"]] for result in report["local_results"]],
+    )
+    _validate_workflow_score_details(enriched)
+    return enriched
+
+
+def _validate_workflow_score_details(report: Mapping[str, Any]) -> None:
+    _validate_schema(report, _schema("hbq_long_form_workflow_report.schema.json"), "Long-form workflow report")
+    for result in (report["global_result"], *report["local_results"]):
+        if result is None:
+            continue
+        for item in (result, *result["domains"]):
+            if "unobserved_bounds" not in item:
+                continue
+            bounds = item["unobserved_bounds"]
+            if not 0 <= bounds["lower"] <= bounds["upper"] <= 100:
+                raise HBQError("Unobserved score bounds must be finite and ordered within 0..100")
+
+
+def _without_report_score_details(result: Mapping[str, Any]) -> dict[str, Any]:
+    """Keep display fields out of a callback that receives normalized results."""
+    base = dict(result)
+    base.pop("score_status", None)
+    base.pop("unobserved_bounds", None)
+    if any("unobserved_bounds" in domain for domain in base.get("domains", ())):
+        base["domains"] = [
+            {key: value for key, value in domain.items() if key != "unobserved_bounds"}
+            for domain in base["domains"]
+        ]
+    return base
+
+
 def _finite_weight(value: Any, label: str) -> float:
     if isinstance(value, bool) or not isinstance(value, (int, float)):
         raise HBQError(f"{label} must be a finite nonnegative number")
@@ -1420,9 +1492,7 @@ def build_workflow_report(
         "findings": [deepcopy(dict(finding)) for finding in findings],
         "warnings": list(warnings),
     }
-    _validate_schema(
-        report, _schema("hbq_long_form_workflow_report.schema.json"), "Long-form workflow report"
-    )
+    _validate_workflow_score_details(report)
     return report
 
 
@@ -1465,8 +1535,14 @@ def _observed_score_text(result: Mapping[str, Any]) -> str:
     return f"{score['observed']:.1f}"
 
 
+def _reported_score_label(result: Mapping[str, Any]) -> str:
+    label = str(result["label"])
+    status = result.get("score_status")
+    return f"{label} (score status: {status})" if status is not None else label
+
+
 def _uncertainty_bounds_text(result: Mapping[str, Any]) -> str:
-    score = result.get("score")
+    score = result.get("score") or result.get("unobserved_bounds")
     if not isinstance(score, Mapping):
         return "Not available"
     return f"{score['lower']:.1f}\u2013{score['upper']:.1f}"
@@ -1487,9 +1563,7 @@ def render_workflow_markdown(
 ) -> str:
     """Render base results plus any explicitly requested deterministic hierarchy."""
 
-    _validate_schema(
-        report, _schema("hbq_long_form_workflow_report.schema.json"), "Long-form workflow report"
-    )
+    _validate_workflow_score_details(report)
     hierarchy = report["hierarchical_score"]
     if isinstance(hierarchy, Mapping):
         validate_hierarchical_score_provenance(hierarchy, local_results=report["local_results"])
@@ -1558,7 +1632,7 @@ def render_workflow_markdown(
                 "",
                 "| Scope | Control state | Coverage | Observed score | Uncertainty bounds |",
                 "|---|---:|---:|---:|---:|",
-                f"| {_md(global_result['label'])} | {global_result['control_state']} | "
+                f"| {_md(_reported_score_label(global_result))} | {global_result['control_state']} | "
                 f"{global_result['coverage']:.1%} | {_observed_score_text(global_result)} | "
                 f"{_uncertainty_bounds_text(global_result)} |",
             ]
@@ -1580,7 +1654,7 @@ def render_workflow_markdown(
                 lines.append(
                     f"| {_md(domain['title'])} | {domain_coverage} | "
                     f"{_observed_score_text({'score': domain['score']})} | "
-                    f"{_uncertainty_bounds_text({'score': domain['score']})} |"
+                    f"{_uncertainty_bounds_text(domain)} |"
                 )
         diagnostics = global_result.get("confidence_diagnostics")
         if isinstance(diagnostics, Mapping):
@@ -1630,7 +1704,7 @@ def render_workflow_markdown(
         )
         for result in report["local_results"]:
             lines.append(
-                f"| {_md(result['label'])} | {result['control_state']} | "
+                f"| {_md(_reported_score_label(result))} | {result['control_state']} | "
                 f"{result['coverage']:.1%} | {_observed_score_text(result)} | "
                 f"{_uncertainty_bounds_text(result)} |"
             )
@@ -2027,9 +2101,11 @@ def run_longform_workflow(
     if not isinstance(global_raw, Mapping):
         raise HBQError("Evaluator must return a JSON object for the whole-work pass")
     global_result = normalize_score_result(global_raw, scope_id="work", label="Whole work")
+    global_report_result = _report_score_result(global_result, global_raw)
 
     unit_by_id = {unit["unit_id"]: unit for unit in segmentation["units"]}
     local_results: list[dict[str, Any]] = []
+    local_report_results: list[dict[str, Any]] = []
     for unit_id in route["sampling_plan"]["unit_ids"]:
         unit = unit_by_id[unit_id]
         label = unit["heading"] or f"Unit {unit['ordinal']}"
@@ -2051,7 +2127,9 @@ def run_longform_workflow(
         )
         if not isinstance(local_raw, Mapping):
             raise HBQError(f"Evaluator must return a JSON object for {unit_id}")
-        local_results.append(normalize_score_result(local_raw, scope_id=unit_id, label=label))
+        local_result = normalize_score_result(local_raw, scope_id=unit_id, label=label)
+        local_results.append(local_result)
+        local_report_results.append(_report_score_result(local_result, local_raw))
 
     findings: Sequence[Mapping[str, Any]] = ()
     warnings: list[str] = list(work_map["limitations"])
@@ -2062,8 +2140,8 @@ def run_longform_workflow(
                 "artifact_id": artifact_id,
                 "route": deepcopy(route),
                 "long_form_map": deepcopy(work_map),
-                "global_result": deepcopy(global_result),
-                "local_results": deepcopy(local_results),
+                "global_result": deepcopy(_without_report_score_details(global_result)),
+                "local_results": [deepcopy(_without_report_score_details(result)) for result in local_results],
             }
         )
         if not isinstance(synthesis, Mapping) or set(synthesis) != {"findings", "warnings"}:
@@ -2088,6 +2166,7 @@ def run_longform_workflow(
         findings=findings,
         warnings=warnings,
     )
+    report = _report_with_score_details(report, global_report_result, local_report_results)
     return {
         "segmentation": segmentation,
         "route_selection": route,
