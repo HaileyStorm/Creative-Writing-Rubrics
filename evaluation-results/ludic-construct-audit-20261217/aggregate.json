@@ -1,0 +1,281 @@
+{
+  "limitations": "Exploratory, selected shared-expert source; higher burden means more preparation, not higher quality.",
+  "plan_sha256": "0f9722219c8d4ccfcfd6cf50de0ae53a028044b75aeec0d3b4d7520fb308e9df",
+  "population": 105,
+  "previous_analyzer_sha256": "ee6ca566cd89700c01eb7b9bcde948ba7575ac7287882e9fc6497cc7cf245eb2",
+  "questions": {
+    "burden": {
+      "eligible": 105,
+      "partitions": {
+        "all": {
+          "methods": {
+            "cwr": {
+              "agree": 1675,
+              "credit": 0.48989996152366294,
+              "oppose": 1780,
+              "tie": 1743
+            },
+            "direct": {
+              "agree": 973,
+              "credit": 0.32906887264332435,
+              "oppose": 2750,
+              "tie": 1475
+            },
+            "lpi": {
+              "agree": 1850,
+              "credit": 0.3893805309734513,
+              "oppose": 3000,
+              "tie": 348
+            },
+            "words": {
+              "agree": 2792,
+              "credit": 0.5388611004232398,
+              "oppose": 2388,
+              "tie": 18
+            }
+          },
+          "reference_ties": 262,
+          "strict_pairs": 5198
+        },
+        "same_generator": {
+          "methods": {
+            "cwr": {
+              "agree": 353,
+              "credit": 0.5466732869910625,
+              "oppose": 259,
+              "tie": 395
+            },
+            "direct": {
+              "agree": 228,
+              "credit": 0.48758689175769615,
+              "oppose": 253,
+              "tie": 526
+            },
+            "lpi": {
+              "agree": 441,
+              "credit": 0.4945382323733863,
+              "oppose": 452,
+              "tie": 114
+            },
+            "words": {
+              "agree": 492,
+              "credit": 0.4900695134061569,
+              "oppose": 512,
+              "tie": 3
+            }
+          },
+          "reference_ties": 58,
+          "strict_pairs": 1007
+        }
+      },
+      "states": {
+        "eligible": 105
+      }
+    },
+    "conflict": {
+      "eligible": 105,
+      "partitions": {
+        "all": {
+          "methods": {
+            "cwr": {
+              "agree": 1753,
+              "credit": 0.5081585081585082,
+              "oppose": 1669,
+              "tie": 1726
+            },
+            "direct": {
+              "agree": 2468,
+              "credit": 0.6213092463092463,
+              "oppose": 1219,
+              "tie": 1461
+            },
+            "lpi": {
+              "agree": 2816,
+              "credit": 0.5797397047397047,
+              "oppose": 1995,
+              "tie": 337
+            },
+            "words": {
+              "agree": 2485,
+              "credit": 0.48455710955710957,
+              "oppose": 2644,
+              "tie": 19
+            }
+          },
+          "reference_ties": 312,
+          "strict_pairs": 5148
+        },
+        "same_generator": {
+          "methods": {
+            "cwr": {
+              "agree": 256,
+              "credit": 0.45161290322580644,
+              "oppose": 352,
+              "tie": 384
+            },
+            "direct": {
+              "agree": 218,
+              "credit": 0.4788306451612903,
+              "oppose": 260,
+              "tie": 514
+            },
+            "lpi": {
+              "agree": 426,
+              "credit": 0.48689516129032256,
+              "oppose": 452,
+              "tie": 114
+            },
+            "words": {
+              "agree": 495,
+              "credit": 0.5005040322580645,
+              "oppose": 494,
+              "tie": 3
+            }
+          },
+          "reference_ties": 73,
+          "strict_pairs": 992
+        }
+      },
+      "states": {
+        "eligible": 105
+      }
+    },
+    "openness": {
+      "eligible": 105,
+      "partitions": {
+        "all": {
+          "methods": {
+            "cwr": {
+              "agree": 1732,
+              "credit": 0.5059686888454011,
+              "oppose": 1671,
+              "tie": 1707
+            },
+            "direct": {
+              "agree": 2469,
+              "credit": 0.625146771037182,
+              "oppose": 1190,
+              "tie": 1451
+            },
+            "lpi": {
+              "agree": 2756,
+              "credit": 0.572504892367906,
+              "oppose": 2015,
+              "tie": 339
+            },
+            "words": {
+              "agree": 2430,
+              "credit": 0.4773972602739726,
+              "oppose": 2661,
+              "tie": 19
+            }
+          },
+          "reference_ties": 350,
+          "strict_pairs": 5110
+        },
+        "same_generator": {
+          "methods": {
+            "cwr": {
+              "agree": 274,
+              "credit": 0.47141424272818455,
+              "oppose": 331,
+              "tie": 392
+            },
+            "direct": {
+              "agree": 260,
+              "credit": 0.5220661985957874,
+              "oppose": 216,
+              "tie": 521
+            },
+            "lpi": {
+              "agree": 436,
+              "credit": 0.49247743229689067,
+              "oppose": 451,
+              "tie": 110
+            },
+            "words": {
+              "agree": 529,
+              "credit": 0.5320962888665998,
+              "oppose": 465,
+              "tie": 3
+            }
+          },
+          "reference_ties": 68,
+          "strict_pairs": 997
+        }
+      },
+      "states": {
+        "eligible": 105
+      }
+    },
+    "overall": {
+      "eligible": 105,
+      "partitions": {
+        "all": {
+          "methods": {
+            "cwr": {
+              "agree": 1855,
+              "credit": 0.5266924564796905,
+              "oppose": 1579,
+              "tie": 1736
+            },
+            "direct": {
+              "agree": 2779,
+              "credit": 0.6758220502901354,
+              "oppose": 961,
+              "tie": 1430
+            },
+            "lpi": {
+              "agree": 2880,
+              "credit": 0.5901353965183752,
+              "oppose": 1948,
+              "tie": 342
+            },
+            "words": {
+              "agree": 2485,
+              "credit": 0.482495164410058,
+              "oppose": 2666,
+              "tie": 19
+            }
+          },
+          "reference_ties": 290,
+          "strict_pairs": 5170
+        },
+        "same_generator": {
+          "methods": {
+            "cwr": {
+              "agree": 267,
+              "credit": 0.4642857142857143,
+              "oppose": 338,
+              "tie": 389
+            },
+            "direct": {
+              "agree": 299,
+              "credit": 0.5548289738430584,
+              "oppose": 190,
+              "tie": 505
+            },
+            "lpi": {
+              "agree": 436,
+              "credit": 0.4949698189134809,
+              "oppose": 446,
+              "tie": 112
+            },
+            "words": {
+              "agree": 506,
+              "credit": 0.5105633802816901,
+              "oppose": 485,
+              "tie": 3
+            }
+          },
+          "reference_ties": 71,
+          "strict_pairs": 994
+        }
+      },
+      "states": {
+        "eligible": 105
+      }
+    }
+  },
+  "rating_member_sha256": "65b099abc8efad1bbf18894028b0ca09ad777cf5d1f0d4d61b03531627f0c15c"
+}
