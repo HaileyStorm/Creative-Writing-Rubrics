@@ -1,0 +1,48 @@
+{
+  "analyzer_sha256": "68f85334c648aaf8fb484e9902723f85049bac868e2b9afe8c2023a0c1a5bd2f",
+  "completed_cases": 7,
+  "known": {
+    "abstained": 0,
+    "correct": 6,
+    "incorrect": 0,
+    "missing": 0
+  },
+  "known_cases": 6,
+  "limitations": "Small synthetic focal-state diagnostic with agent-reviewed conditions, known shortcut risks and no human-quality reference.",
+  "pairs": {
+    "candidate": {
+      "changing_higher": 3,
+      "missing": 0,
+      "stable_higher": 0,
+      "tie": 0
+    },
+    "canonical": {
+      "changing_higher": 0,
+      "missing": 0,
+      "stable_higher": 0,
+      "tie": 3
+    },
+    "confidence": {
+      "changing_higher": 1,
+      "missing": 0,
+      "stable_higher": 1,
+      "tie": 1
+    },
+    "word_count": {
+      "changing_higher": 0,
+      "missing": 0,
+      "stable_higher": 3,
+      "tie": 0
+    }
+  },
+  "planned_cases": 8,
+  "policy": "state_change_robustness_analysis_v1",
+  "prediction_sha256": "bc96efebf1152c0efb9daffc10e0e1b4f87794e9a2a4ab2cfdfdbe02eb8fa574",
+  "stimuli_sha256": "9730cf1c1a7bff2eb570e9bd55f0d01a47725126931f7fd452a88b06234405a6",
+  "uncertain": {
+    "abstained": 1,
+    "asserted": 0,
+    "missing": 1
+  },
+  "uncertain_cases": 2
+}
