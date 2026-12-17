@@ -274,7 +274,11 @@ verdict's run ID to match the manifest's nonempty run ID; matching IDs do not
 authenticate the verdicts as outputs of that run. The check does not verify
 the judge's free-text reference, establish what the judge saw, or show that
 the quote supports the verdict. The text view quotes supplied text and visibly
-escapes line breaks and formatting controls. Verdicts and scores are unchanged.
+escapes line breaks and formatting controls. When a NO or CANNOT_ASSESS finding
+has no verified or uniquely located exact quote, it asks you to review the
+relevant source text. A missing highlight tells you neither that there is a
+problem nor that the text is sound. Review the broader context even when a
+highlight is available. Verdicts and scores are unchanged.
 
 ## Long-form work
 

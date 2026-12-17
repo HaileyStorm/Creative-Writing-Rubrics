@@ -234,6 +234,10 @@ def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> 
     ]
     if located:
         lines.insert(3, result["evidence_location_interpretation"])
+        lines.insert(4, (
+            "A missing highlight tells you neither that there is a problem nor that the text is sound. "
+            "Review the broader context even when a highlight is available."
+        ))
     sections = [("NO — review these judgments", "NO"),
                 ("CANNOT_ASSESS — needs context or review", "CANNOT_ASSESS"),
                 ("MISSING — no recorded judgment", "MISSING")]
@@ -248,6 +252,7 @@ def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> 
             lines.extend((f"- {display(row['question'])} [{display(str(row['role']))}; {display(row['question_id'])}]",))
             if row["note"]:
                 lines.append("  Judge note: " + display(row["note"]).replace("\n", "\n    "))
+            has_usable_highlight = False
             for evidence in row["evidence"]:
                 if not isinstance(evidence, Mapping):
                     raise ValueError("Invalid evidence entry")
@@ -268,8 +273,11 @@ def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> 
                         "not_checkable": "No typed exact quote to locate",
                     }[status]
                     if status in ("verified_claim", "located_unique_unclaimed"):
+                        has_usable_highlight = True
                         label += f" ({location['source_id']}, bytes [{location['start_byte']}, {location['end_byte']}))"
                     lines.append("  Location: " + label)
+            if located and state in ("NO", "CANNOT_ASSESS") and not has_usable_highlight:
+                lines.append("  No usable highlight. Review the relevant source text.")
     if counts["YES"] and not include_yes:
         lines.extend(("", "YES observations are omitted here; add --include-yes or use --json to inspect them."))
     return "\n".join(lines) + "\n"
