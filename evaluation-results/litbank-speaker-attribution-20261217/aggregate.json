@@ -1,0 +1,113 @@
+{
+  "advancement_screen": "fail",
+  "bootstrap_draws": 4000,
+  "bootstrap_seed": 20261217,
+  "cue_minus_direct_work_bootstrap_95": [
+    0.0,
+    0.08108108108108109
+  ],
+  "exact_gold_selected": 36,
+  "exact_gold_uncapped": 167,
+  "gold_not_selected": 131,
+  "paired_transitions": [
+    {
+      "count": 2,
+      "cue": "abstain",
+      "direct": "abstain"
+    },
+    {
+      "count": 31,
+      "cue": "correct",
+      "direct": "correct"
+    },
+    {
+      "count": 1,
+      "cue": "correct",
+      "direct": "unmapped"
+    },
+    {
+      "count": 2,
+      "cue": "unmapped",
+      "direct": "unmapped"
+    }
+  ],
+  "planned_works": 8,
+  "policy": "litbank_speaker_attribution_aggregate_v1",
+  "pooled_counts": {
+    "baseline": {
+      "abstain": 24,
+      "correct": 6,
+      "wrong": 6
+    },
+    "cue": {
+      "abstain": 2,
+      "correct": 32,
+      "unmapped": 2
+    },
+    "direct": {
+      "abstain": 2,
+      "correct": 31,
+      "unmapped": 3
+    }
+  },
+  "pooled_metrics": {
+    "baseline": {
+      "correct_fraction": 0.16666666666666666,
+      "denominator": 36,
+      "mapped_accuracy": 0.5,
+      "mapped_coverage": 0.3333333333333333,
+      "wrong_fraction": 0.16666666666666666
+    },
+    "cue": {
+      "correct_fraction": 0.8888888888888888,
+      "denominator": 36,
+      "mapped_accuracy": 1.0,
+      "mapped_coverage": 0.8888888888888888,
+      "wrong_fraction": 0.0
+    },
+    "direct": {
+      "correct_fraction": 0.8611111111111112,
+      "denominator": 36,
+      "mapped_accuracy": 1.0,
+      "mapped_coverage": 0.8611111111111112,
+      "wrong_fraction": 0.0
+    }
+  },
+  "private_result_sha256": "699e25914d34b0bca2a57036e42114a55f7042162047cd43f17c0ad1378f6b03",
+  "released_gold_quotes": 167,
+  "selected_partial_overlaps": 0,
+  "selected_unmatched": 12,
+  "source_candidates_selected": 48,
+  "source_candidates_uncapped": 184,
+  "unmatched_prediction_counts": {
+    "baseline": {
+      "abstain": 12
+    },
+    "cue": {
+      "abstain": 11,
+      "assign": 1
+    },
+    "direct": {
+      "abstain": 11,
+      "assign": 1
+    }
+  },
+  "usable_works": 8,
+  "valid_both_counts": {
+    "baseline": {
+      "abstain": 24,
+      "correct": 6,
+      "wrong": 6
+    },
+    "cue": {
+      "abstain": 2,
+      "correct": 32,
+      "unmapped": 2
+    },
+    "direct": {
+      "abstain": 2,
+      "correct": 31,
+      "unmapped": 3
+    }
+  }
+}
