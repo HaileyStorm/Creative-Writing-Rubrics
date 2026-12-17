@@ -1,0 +1,40 @@
+{
+  "analyzer_sha256": "62ff71f0f482b4f8261d9daebbd7f1e62c2501074da4d750cc57a4f5b69eae5c",
+  "cases": 27,
+  "distinct_cwr_scores": 2,
+  "distinct_leaf_state_vectors": 3,
+  "exact_score_ceiling": 26,
+  "leaf_dispositions": {
+    "form.poetry.general_poetry.compression": {
+      "YES": 27
+    },
+    "form.poetry.general_poetry.diction": {
+      "NO": 1,
+      "YES": 26
+    },
+    "form.poetry.general_poetry.figurative": {
+      "NOT_APPLICABLE": 7,
+      "YES": 20
+    },
+    "form.poetry.general_poetry.image_concrete": {
+      "YES": 27
+    },
+    "form.poetry.general_poetry.image_relation": {
+      "YES": 27
+    },
+    "form.poetry.general_poetry.no_cliche": {
+      "YES": 27
+    }
+  },
+  "limits": [
+    "Saved six-leaf subscore, not the complete poetry rubric.",
+    "Small, selected same-source development cohort; no new human values or provider calls.",
+    "State patterns describe this judge and prompt, not the cause or general prevalence of saturation."
+  ],
+  "policy": "poetry_imagery_leaf_saturation_v1",
+  "source_prediction_sha256": "939f59370272f692ab37552877f92d1576d2d6e86cd432c7b62c2bb93d690d69",
+  "type_counts": {
+    "H": 13,
+    "S": 14
+  }
+}
