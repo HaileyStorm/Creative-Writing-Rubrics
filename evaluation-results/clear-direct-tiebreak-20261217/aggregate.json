@@ -1,0 +1,62 @@
+{
+  "bootstrap_interval": [
+    -0.08293838862559241,
+    0.07738095238095238
+  ],
+  "bootstrap_seed": 20261217,
+  "bootstrap_usable": 5000,
+  "cases": 30,
+  "counts": {
+    "direct": {
+      "match": 79,
+      "opposite": 97,
+      "tie": 259
+    },
+    "direct_then_projection": {
+      "match": 191,
+      "opposite": 214,
+      "tie": 30
+    },
+    "flesch": {
+      "match": 272,
+      "opposite": 163
+    },
+    "inverse_words": {
+      "match": 234,
+      "opposite": 193,
+      "tie": 8
+    },
+    "projection": {
+      "match": 185,
+      "opposite": 219,
+      "tie": 31
+    }
+  },
+  "credits": {
+    "direct": "139/290",
+    "direct_then_projection": "206/435",
+    "flesch": "272/435",
+    "inverse_words": "238/435",
+    "projection": "401/870"
+  },
+  "credits_float": {
+    "direct": 0.4793103448275862,
+    "direct_then_projection": 0.4735632183908046,
+    "flesch": 0.6252873563218391,
+    "inverse_words": 0.5471264367816092,
+    "projection": 0.46091954022988507
+  },
+  "direct_tie_projection": {
+    "match": 112,
+    "opposite": 117,
+    "tie": 30
+  },
+  "hybrid_minus_direct": "-1/174",
+  "limits": "Post-hoc teacher-fitted ease estimates, not direct student comprehension. Passage bootstrap fixes references and predictions; pairs share excerpts, authors and possibly raters.",
+  "policy": "clear_direct_tiebreak_posthoc_v1",
+  "reference_ties": 0,
+  "source_aggregate_sha256": "e0403c95aa70fab7a804088d95724f8b1b09c536492644db28f6bdc73905e67c",
+  "source_predictions_sha256": "cba09b624f579e64cbc2d47a2278bcebbaccab36246425a703955332a08aa286",
+  "source_reference_sha256": "fb4c02224844efc9df1acfbff79555a5f60911512b826043d9b2333e3c974df6",
+  "strict_pairs": 435
+}
