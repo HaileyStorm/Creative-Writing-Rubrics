@@ -247,6 +247,12 @@ lengths and hashes. The view reports a unique occurrence as unclaimed, reports
 repeated or absent quotes without choosing a location, and does not locate
 summaries or legacy untyped quotes.
 
+When considering a revision, verify each relevant finding in context and keep
+the original draft. Make changes in a separate copy, then compare it with the
+original in your editor or with `git diff --no-index -- original.txt revised.txt`.
+A finding is a prompt for judgment, not proof that an edit is needed; keeping
+the original can be the better choice.
+
 To check a caller's claimed location, also pass `--evidence-claims claims.json`:
 
 ```json
