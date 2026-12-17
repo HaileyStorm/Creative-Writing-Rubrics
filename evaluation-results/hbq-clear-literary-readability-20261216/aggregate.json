@@ -1,0 +1,175 @@
+{
+  "analyzer_sha256": "07eb29a6fd3dd7b0ed8a83fe52a34f6fd1bd8e35b1338d84ac9a0f619342c8ea",
+  "author_concentration": {
+    "distinct_known_authors": 30,
+    "largest_known_author_count": 1,
+    "missing_author": 0
+  },
+  "bootstrap": {
+    "candidate_minus_intervals": {
+      "canonical": [
+        -0.12591687041564792,
+        0.09210526315789473
+      ],
+      "direct": [
+        -0.11428571428571428,
+        0.07590361445783132
+      ],
+      "flesch": [
+        -0.32304038004750596,
+        -0.010714285714285714
+      ]
+    },
+    "interpretation": "Conditional passage resampling with fixed model predictions and fitted teacher estimates; not rater uncertainty.",
+    "method_intervals": {
+      "canonical": [
+        0.41466346153846156,
+        0.5107142857142857
+      ],
+      "confidence_projection": [
+        0.33847980997624705,
+        0.5821256038647343
+      ],
+      "direct": [
+        0.3854415274463007,
+        0.5732860520094563
+      ],
+      "flesch": [
+        0.5155131264916468,
+        0.7338129496402878
+      ],
+      "inverse_words": [
+        0.38652482269503546,
+        0.7083333333333334
+      ]
+    },
+    "planned_draws": 2000,
+    "seed": 20261216,
+    "usable_draws": 2000
+  },
+  "candidate_minus": {
+    "canonical": -0.014942528735632184,
+    "direct": -0.01839080459770115,
+    "flesch": -0.16436781609195403,
+    "inverse_words": -0.08620689655172414
+  },
+  "common": 30,
+  "completed": 30,
+  "descriptive_separation": {
+    "caveat": "Difference exceeds quadrature of reported marginal SEs; correlations and pairwise uncertainty are not known.",
+    "eligible_pairs": 240,
+    "method_pair_counts": {
+      "canonical": {
+        "match": 6,
+        "opposite": 22,
+        "tie": 212
+      },
+      "confidence_projection": {
+        "match": 91,
+        "opposite": 128,
+        "tie": 21
+      },
+      "direct": {
+        "match": 41,
+        "opposite": 52,
+        "tie": 147
+      },
+      "flesch": {
+        "match": 164,
+        "opposite": 76,
+        "tie": 0
+      },
+      "inverse_words": {
+        "match": 137,
+        "opposite": 95,
+        "tie": 8
+      }
+    },
+    "reference_ties": 0
+  },
+  "freeze_sha256": "cba09b624f579e64cbc2d47a2278bcebbaccab36246425a703955332a08aa286",
+  "limitations": [
+    "Teacher-fitted reading-ease estimates are not direct student comprehension or overall writing quality.",
+    "Public source may have been seen during model training; teachers and source authors can be shared.",
+    "The generic direct prompt and source teacher instruction target different populations.",
+    "The candidate and canonical scores share judgments; small sample and missingness limit inference."
+  ],
+  "methods": {
+    "canonical": {
+      "pair_counts": {
+        "match": 18,
+        "opposite": 39,
+        "tie": 378
+      },
+      "pair_credit": 0.47586206896551725,
+      "spearman": -0.15995489795616583
+    },
+    "confidence_projection": {
+      "pair_counts": {
+        "match": 185,
+        "opposite": 219,
+        "tie": 31
+      },
+      "pair_credit": 0.46091954022988507,
+      "spearman": -0.11794340522842567
+    },
+    "direct": {
+      "pair_counts": {
+        "match": 79,
+        "opposite": 97,
+        "tie": 259
+      },
+      "pair_credit": 0.4793103448275862,
+      "spearman": -0.07837850089384375
+    },
+    "flesch": {
+      "pair_counts": {
+        "match": 272,
+        "opposite": 163,
+        "tie": 0
+      },
+      "pair_credit": 0.6252873563218391,
+      "spearman": 0.38776418242491656
+    },
+    "inverse_words": {
+      "pair_counts": {
+        "match": 234,
+        "opposite": 193,
+        "tie": 8
+      },
+      "pair_credit": 0.5471264367816092,
+      "spearman": 0.12804816584299325
+    }
+  },
+  "missingness": {},
+  "planned": 30,
+  "policy": "clear_readability_comparison_v1",
+  "practical_screen_defined": true,
+  "practical_screen_met": false,
+  "reference_sha256": "fb4c02224844efc9df1acfbff79555a5f60911512b826043d9b2333e3c974df6",
+  "reference_ties": 0,
+  "score_occupancy": {
+    "canonical": {
+      "count": 30,
+      "maximum": 100.0,
+      "minimum": 76.4706,
+      "near_ceiling": 28,
+      "near_floor": 0
+    },
+    "confidence_projection": {
+      "count": 30,
+      "maximum": 0.99,
+      "minimum": 0.7341176470588235,
+      "near_ceiling": 28,
+      "near_floor": 0
+    },
+    "direct": {
+      "count": 30,
+      "maximum": 9.0,
+      "minimum": 8.0,
+      "near_ceiling": 22,
+      "near_floor": 0
+    }
+  },
+  "strict_reference_pairs": 435
+}
