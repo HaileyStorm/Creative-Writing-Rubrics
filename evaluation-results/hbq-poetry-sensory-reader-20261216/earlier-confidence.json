@@ -1,0 +1,77 @@
+{
+  "analyzer_sha256": "66191420442ae035fd0dbd1c008550f1c6e9e19d5ad7cdb31f5caa7badab99d1",
+  "bootstrap": {
+    "projection_minus_percentile_95": {
+      "canonical": [
+        -0.03685897435897436,
+        0.26666666666666666
+      ],
+      "direct": [
+        -0.07096774193548387,
+        0.2942122186495177
+      ]
+    },
+    "replicates": 4000,
+    "scope": "Poems resampled; reader means fixed.",
+    "seed": 20261217,
+    "valid": 4000
+  },
+  "cases": 26,
+  "distinct_confidence_values": 25,
+  "limits": [
+    "Post-hoc all-pairs analysis on an already exposed, selected cohort.",
+    "Poems and readers recur; bootstrap does not resample readers.",
+    "Self-reported confidence is not calibrated or a validated replacement score."
+  ],
+  "methods": {
+    "canonical": {
+      "agree": 7,
+      "credit": 0.48302469135802467,
+      "oppose": 18,
+      "tie": 299
+    },
+    "direct": {
+      "agree": 115,
+      "credit": 0.48148148148148145,
+      "oppose": 127,
+      "tie": 82
+    },
+    "projection": {
+      "agree": 195,
+      "credit": 0.6033950617283951,
+      "oppose": 128,
+      "tie": 1
+    }
+  },
+  "planned_pairs": 325,
+  "policy": "earlier_poetry_confidence_all_pairs_v2",
+  "reader_ties": 1,
+  "source_sha256": "a7f35e86683c0fcf31da28f873ef20f40ab8f6ffd5f15f885c9f50be4bc8a31f",
+  "strict_pairs": 324,
+  "subsets": {
+    "different_type": {
+      "credit": {
+        "canonical": 0.47023809523809523,
+        "direct": 0.4791666666666667,
+        "projection": 0.6309523809523809
+      },
+      "strict_pairs": 168
+    },
+    "same_type": {
+      "credit": {
+        "canonical": 0.4967948717948718,
+        "direct": 0.483974358974359,
+        "projection": 0.5737179487179487
+      },
+      "strict_pairs": 156
+    },
+    "same_type_and_block": {
+      "credit": {
+        "canonical": 0.5416666666666666,
+        "direct": 0.375,
+        "projection": 0.5
+      },
+      "strict_pairs": 12
+    }
+  }
+}
