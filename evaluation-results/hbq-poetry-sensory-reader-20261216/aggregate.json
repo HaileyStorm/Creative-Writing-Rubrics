@@ -1,0 +1,343 @@
+{
+  "distinct_readers_with_usable_ratings": {
+    "all_behavioral": 51,
+    "main_eeg": 47
+  },
+  "limits": [
+    "Held-out items from an existing source and reader pool; not independent confirmation.",
+    "Reader imagery, textual specificity and broad craft criteria are related but distinct.",
+    "Common coverage may omit held or unassessed arms; pairs share poems and readers.",
+    "Reader reference coverage is conditional on model-complete cases; not_opened is not a missing rating.",
+    "Per-poem reader-count minima and maxima include all planned poems, including deliberately unopened cases."
+  ],
+  "main_eeg_tsv_verified_in_projection": false,
+  "model_arm_dispositions": {
+    "cwr": {
+      "SCORED": 27
+    },
+    "direct": {
+      "admitted": 27
+    },
+    "sensory": {
+      "admitted": 27
+    }
+  },
+  "panels": {
+    "all_behavioral": {
+      "common_available_poems": 27,
+      "common_pairs": {
+        "eligible_pairs_including_reader_ties": 351,
+        "methods": {
+          "cwr": {
+            "agree": 25,
+            "credit": 0.5341880341880342,
+            "reverse": 1,
+            "ties": 325
+          },
+          "direct": {
+            "agree": 162,
+            "credit": 0.6096866096866097,
+            "reverse": 85,
+            "ties": 104
+          },
+          "sensory": {
+            "agree": 107,
+            "credit": 0.5398860398860399,
+            "reverse": 79,
+            "ties": 165
+          },
+          "words": {
+            "agree": 166,
+            "credit": 0.5398860398860399,
+            "reverse": 138,
+            "ties": 47
+          }
+        },
+        "reader_ties": 0,
+        "sensory_minus": {
+          "cwr": 0.005698005698005698,
+          "direct": -0.0698005698005698,
+          "words": 0.0
+        },
+        "strict_reader_pairs": 351
+      },
+      "common_support_distributions": {
+        "cwr": {
+          "available": 27,
+          "ceiling": 26,
+          "fixed_scale": [
+            0,
+            100
+          ],
+          "floor": 0,
+          "near_ceiling": 26,
+          "near_floor": 0,
+          "unavailable": 0
+        },
+        "direct": {
+          "available": 27,
+          "ceiling": 0,
+          "fixed_scale": [
+            1,
+            7
+          ],
+          "floor": 0,
+          "near_ceiling": 0,
+          "near_floor": 0,
+          "unavailable": 0
+        },
+        "sensory": {
+          "available": 27,
+          "ceiling": 10,
+          "fixed_scale": [
+            0,
+            2
+          ],
+          "floor": 1,
+          "near_ceiling": 10,
+          "near_floor": 1,
+          "unavailable": 0
+        },
+        "words": {
+          "available": 27,
+          "ceiling": null,
+          "fixed_scale": null,
+          "floor": null,
+          "near_ceiling": null,
+          "near_floor": null,
+          "unavailable": 0
+        }
+      },
+      "conditional_poem_bootstrap": {
+        "conditioning": "Observed available poems and their reader means fixed; readers are not resampled.",
+        "replicates": 4000,
+        "seed": 20261216,
+        "sensory_minus_percentile_95": {
+          "cwr": [
+            -0.11608009061833689,
+            0.1305832853536472
+          ],
+          "direct": [
+            -0.15689228513422063,
+            0.019346681769722814
+          ],
+          "words": [
+            -0.18035190615835778,
+            0.19118192529237213
+          ]
+        },
+        "unit": "poem, jointly across methods; repeated copies of the same poem do not form a pair",
+        "valid": 4000
+      },
+      "development_screen": "fail",
+      "pairs_unavailable_on_common_support": 0,
+      "planned_pairs": 351,
+      "planned_poems": 27,
+      "reader_means_available": 27,
+      "reader_observation_dispositions": {
+        "no_joined_row": 44,
+        "valid": 1333
+      },
+      "same_type_and_block": {
+        "eligible_pairs_including_reader_ties": 13,
+        "methods": {
+          "cwr": {
+            "agree": 1,
+            "credit": 0.5384615384615384,
+            "reverse": 0,
+            "ties": 12
+          },
+          "direct": {
+            "agree": 5,
+            "credit": 0.6153846153846154,
+            "reverse": 2,
+            "ties": 6
+          },
+          "sensory": {
+            "agree": 3,
+            "credit": 0.5384615384615384,
+            "reverse": 2,
+            "ties": 8
+          },
+          "words": {
+            "agree": 6,
+            "credit": 0.5384615384615384,
+            "reverse": 5,
+            "ties": 2
+          }
+        },
+        "reader_ties": 0,
+        "sensory_minus": {
+          "cwr": 0.0,
+          "direct": -0.07692307692307693,
+          "words": 0.0
+        },
+        "strict_reader_pairs": 13
+      },
+      "valid_per_poem_max": 51,
+      "valid_per_poem_min": 47,
+      "valid_reader_poem_observations": 1333
+    },
+    "main_eeg": {
+      "common_available_poems": 27,
+      "common_pairs": {
+        "eligible_pairs_including_reader_ties": 351,
+        "methods": {
+          "cwr": {
+            "agree": 26,
+            "credit": 0.5371428571428571,
+            "reverse": 0,
+            "ties": 324
+          },
+          "direct": {
+            "agree": 161,
+            "credit": 0.6085714285714285,
+            "reverse": 85,
+            "ties": 104
+          },
+          "sensory": {
+            "agree": 108,
+            "credit": 0.5442857142857143,
+            "reverse": 77,
+            "ties": 165
+          },
+          "words": {
+            "agree": 159,
+            "credit": 0.52,
+            "reverse": 145,
+            "ties": 46
+          }
+        },
+        "reader_ties": 1,
+        "sensory_minus": {
+          "cwr": 0.007142857142857143,
+          "direct": -0.06428571428571428,
+          "words": 0.024285714285714285
+        },
+        "strict_reader_pairs": 350
+      },
+      "common_support_distributions": {
+        "cwr": {
+          "available": 27,
+          "ceiling": 26,
+          "fixed_scale": [
+            0,
+            100
+          ],
+          "floor": 0,
+          "near_ceiling": 26,
+          "near_floor": 0,
+          "unavailable": 0
+        },
+        "direct": {
+          "available": 27,
+          "ceiling": 0,
+          "fixed_scale": [
+            1,
+            7
+          ],
+          "floor": 0,
+          "near_ceiling": 0,
+          "near_floor": 0,
+          "unavailable": 0
+        },
+        "sensory": {
+          "available": 27,
+          "ceiling": 10,
+          "fixed_scale": [
+            0,
+            2
+          ],
+          "floor": 1,
+          "near_ceiling": 10,
+          "near_floor": 1,
+          "unavailable": 0
+        },
+        "words": {
+          "available": 27,
+          "ceiling": null,
+          "fixed_scale": null,
+          "floor": null,
+          "near_ceiling": null,
+          "near_floor": null,
+          "unavailable": 0
+        }
+      },
+      "conditional_poem_bootstrap": {
+        "conditioning": "Observed available poems and their reader means fixed; readers are not resampled.",
+        "replicates": 4000,
+        "seed": 20261216,
+        "sensory_minus_percentile_95": {
+          "cwr": [
+            -0.11608009061833689,
+            0.13773731947868967
+          ],
+          "direct": [
+            -0.15294949229691876,
+            0.023811300639658847
+          ],
+          "words": [
+            -0.15626386834319528,
+            0.20415715590047934
+          ]
+        },
+        "unit": "poem, jointly across methods; repeated copies of the same poem do not form a pair",
+        "valid": 4000
+      },
+      "pairs_unavailable_on_common_support": 0,
+      "planned_pairs": 351,
+      "planned_poems": 27,
+      "reader_means_available": 27,
+      "reader_observation_dispositions": {
+        "no_joined_row": 40,
+        "valid": 1229
+      },
+      "same_type_and_block": {
+        "eligible_pairs_including_reader_ties": 13,
+        "methods": {
+          "cwr": {
+            "agree": 1,
+            "credit": 0.5384615384615384,
+            "reverse": 0,
+            "ties": 12
+          },
+          "direct": {
+            "agree": 5,
+            "credit": 0.6153846153846154,
+            "reverse": 2,
+            "ties": 6
+          },
+          "sensory": {
+            "agree": 3,
+            "credit": 0.5384615384615384,
+            "reverse": 2,
+            "ties": 8
+          },
+          "words": {
+            "agree": 6,
+            "credit": 0.5384615384615384,
+            "reverse": 5,
+            "ties": 2
+          }
+        },
+        "reader_ties": 0,
+        "sensory_minus": {
+          "cwr": 0.0,
+          "direct": -0.07692307692307693,
+          "words": 0.0
+        },
+        "strict_reader_pairs": 13
+      },
+      "valid_per_poem_max": 47,
+      "valid_per_poem_min": 43,
+      "valid_reader_poem_observations": 1229
+    }
+  },
+  "plan_sha256": "1853f3634f7e4296622dcc8f4829b61310389c5880c290fd4f5ee88ff8350270",
+  "policy": "poetry_sensory_reader_public_v1",
+  "primary_panel": "all_behavioral",
+  "reader_values_opened_only_for_model_complete_cases": 27,
+  "replayed_native_receipts": 81,
+  "run_state": "completed",
+  "source_aggregate_sha256": "d9f2c5c88407972c6e6fcc8503f62a2557e8be0338e3fe2925d9a75a3861b1ff"
+}
