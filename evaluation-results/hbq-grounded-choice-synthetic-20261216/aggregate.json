@@ -1,0 +1,40 @@
+{
+  "arms": {
+    "original": {
+      "choice_0_1_2_null": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "intended": 0,
+      "opposite": 0,
+      "tie": 4,
+      "unavailable": 0
+    },
+    "revised": {
+      "choice_0_1_2_null": [
+        0,
+        2,
+        6,
+        0
+      ],
+      "intended": 2,
+      "opposite": 0,
+      "tie": 2,
+      "unavailable": 0
+    }
+  },
+  "completed": 16,
+  "exploratory_screen_met": false,
+  "limitations": [
+    "assistant-authored contrasts are not human judgments",
+    "phrasing and meaning differ within pairs",
+    "four pairs cannot establish generalization or expert alignment"
+  ],
+  "pairs": 4,
+  "planned": 16,
+  "policy": "grounded_choice_synthetic_aggregate_v1",
+  "predictions_sha256": "0f50f35f79ff39202341de8fcb415288cfddc90a2e3c7044721259712a732517",
+  "revised_implicit_healer_intended": false
+}

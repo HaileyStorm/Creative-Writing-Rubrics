@@ -52,3 +52,5 @@ neither retried the failed case nor changed the prompts or screen. An exact
 quotation is a grounding check, not independent proof that a proposed choice
 or consequence is supported. Raw stories, individual scores and expert
 ratings remain private. No candidate is promoted from this study.
+
+A later [synthetic mechanism check](../hbq-grounded-choice-synthetic-20261216/README.md) compared a stricter grounded-choice rule on four assistant-written contrast pairs. It distinguished two pairs, tied two, and failed its exploratory screen; it did not test expert alignment or change the canonical rubric.
