@@ -1,0 +1,68 @@
+{
+  "bootstrap": {
+    "invalid": 0,
+    "percentile_95": {
+      "confidence_minus_cwr": [
+        0.013914075086107015,
+        0.14153328341197352
+      ],
+      "confidence_minus_direct": [
+        -0.02473453010018122,
+        0.1019914530714771
+      ]
+    },
+    "replicates": 4000,
+    "scope": "Joint poem and reader resampling, conditional on fixed eligibility and predictions.",
+    "seed": 20261217
+  },
+  "equal_reader_credit": {
+    "confidence": 0.600443698611307,
+    "cwr": 0.5231355625087064,
+    "direct": 0.5610409439821854
+  },
+  "limitations": [
+    "Retrospective same-source development, not independent confirmation.",
+    "Model confidence is self-reported, not a calibrated probability.",
+    "Shared poems and readers, original selection, presentation and construct differences limit inference."
+  ],
+  "missing_slots": 1014,
+  "peer_unavailable": 0,
+  "poems": 27,
+  "policy": "poetry_confidence_individual_readers_v1",
+  "pooled": {
+    "confidence": {
+      "agree": 7011,
+      "credit": 0.5983516016653921,
+      "n": 11769,
+      "oppose": 4696,
+      "ties": 62
+    },
+    "cwr": {
+      "agree": 741,
+      "credit": 0.5225592658679582,
+      "n": 11769,
+      "oppose": 210,
+      "ties": 10818
+    },
+    "direct": {
+      "agree": 4912,
+      "credit": 0.562749596397315,
+      "n": 11769,
+      "oppose": 3435,
+      "ties": 3422
+    }
+  },
+  "predictions_sha256": "939f59370272f692ab37552877f92d1576d2d6e86cd432c7b62c2bb93d690d69",
+  "protocol_sha256": "d82625079b1da035a4859bf0f2714ffe71612fb9192bfcba204c0e55ac194d96",
+  "reader_mean_confidence_partition": {
+    "agree": 242,
+    "oppose": 107,
+    "tie": 2
+  },
+  "reader_means_sha256": "ff552f4492165b0245a2725c1d2c8b904761b93a68fbd44e6e7ac3ede626df45",
+  "reader_ties": 5118,
+  "readers": 51,
+  "source_analyzer_sha256": "7f4b384d32cdc98c8cf82ed9defd018675fed1ec1f62a43fc1b15f695dc13b5a",
+  "source_individual_aggregate_sha256": "771d006e48d0cdc3d8f4f11038f197ef0007434b58ba6de76bf9f7563a908f18",
+  "strict_common_slots": 11769
+}
