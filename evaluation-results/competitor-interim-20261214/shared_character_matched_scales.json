@@ -1,0 +1,70 @@
+{
+  "cwr_0_100": {
+    "distinct": 12,
+    "exact_ceiling": 0,
+    "exact_floor": 0,
+    "n": 12,
+    "near_ceiling": 0,
+    "near_floor": 0,
+    "tied_pairs": 0
+  },
+  "direct_1_5": {
+    "clarity": {
+      "distinct": 4,
+      "exact_ceiling": 3,
+      "exact_floor": 0,
+      "n": 12,
+      "near_ceiling": 3,
+      "near_floor": 0,
+      "tied_pairs": 19
+    },
+    "consistency": {
+      "distinct": 4,
+      "exact_ceiling": 4,
+      "exact_floor": 1,
+      "n": 12,
+      "near_ceiling": 4,
+      "near_floor": 1,
+      "tied_pairs": 15
+    },
+    "fluency": {
+      "distinct": 2,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "n": 12,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "tied_pairs": 30
+    },
+    "interestingness": {
+      "distinct": 3,
+      "exact_ceiling": 0,
+      "exact_floor": 1,
+      "n": 12,
+      "near_ceiling": 0,
+      "near_floor": 1,
+      "tied_pairs": 25
+    },
+    "meaning": {
+      "distinct": 3,
+      "exact_ceiling": 0,
+      "exact_floor": 0,
+      "n": 12,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "tied_pairs": 25
+    },
+    "storyness": {
+      "distinct": 4,
+      "exact_ceiling": 5,
+      "exact_floor": 0,
+      "n": 12,
+      "near_ceiling": 5,
+      "near_floor": 0,
+      "tied_pairs": 16
+    }
+  },
+  "limits": "Same 12 selected development stories; prediction pairs are dependent; no reference ratings read.",
+  "policy": "shared_character_matched_scale_counts_v1",
+  "prediction_freeze_sha256": "aa8b9ee3d327658a1cad22c50e0be29245b1f9dd221fe0e05cecda092435b7af"
+}
