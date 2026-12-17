@@ -1,0 +1,643 @@
+{
+  "analyzer_sha256": "ee6ca566cd89700c01eb7b9bcde948ba7575ac7287882e9fc6497cc7cf245eb2",
+  "bootstrap": {
+    "direct_minus_cwr": {
+      "pooled": {
+        "interval": [
+          0.09079122217328103,
+          0.20878695072347325
+        ],
+        "valid_draws": 2000
+      },
+      "same_generator": {
+        "interval": [
+          0.012964723075096812,
+          0.1644144982247232
+        ],
+        "valid_draws": 2000
+      }
+    },
+    "draws": 2000,
+    "seed": 20261217,
+    "unit": "story resampled within study and generator; experts not resampled"
+  },
+  "cohort_sizes": {
+    "first": 33,
+    "second": 29,
+    "third": 43
+  },
+  "distributions": {
+    "first": {
+      "cwr": {
+        "available": 33,
+        "distinct": 3,
+        "exact_ceiling": 6,
+        "exact_floor": 0,
+        "near_ceiling": 6,
+        "near_floor": 0
+      },
+      "direct": {
+        "available": 33,
+        "distinct": 4,
+        "exact_ceiling": 5,
+        "exact_floor": 0,
+        "near_ceiling": 5,
+        "near_floor": 0
+      },
+      "lpi": {
+        "available": 33,
+        "distinct": 18,
+        "exact_ceiling": 0,
+        "exact_floor": 0,
+        "near_ceiling": 0,
+        "near_floor": 0
+      },
+      "reference": {
+        "available": 33,
+        "distinct": 17,
+        "exact_ceiling": 0,
+        "exact_floor": 0,
+        "near_ceiling": 1,
+        "near_floor": 0
+      },
+      "words": {
+        "available": 33,
+        "distinct": 29,
+        "exact_ceiling": null,
+        "exact_floor": null,
+        "near_ceiling": null,
+        "near_floor": null
+      }
+    },
+    "pooled": {
+      "cwr": {
+        "available": 105,
+        "distinct": 5,
+        "exact_ceiling": 26,
+        "exact_floor": 0,
+        "near_ceiling": 26,
+        "near_floor": 0
+      },
+      "direct": {
+        "available": 105,
+        "distinct": 5,
+        "exact_ceiling": 12,
+        "exact_floor": 0,
+        "near_ceiling": 12,
+        "near_floor": 0
+      },
+      "lpi": {
+        "available": 105,
+        "distinct": 48,
+        "exact_ceiling": 0,
+        "exact_floor": 0,
+        "near_ceiling": 1,
+        "near_floor": 0
+      },
+      "reference": {
+        "available": 105,
+        "distinct": 30,
+        "exact_ceiling": 1,
+        "exact_floor": 0,
+        "near_ceiling": 6,
+        "near_floor": 0
+      },
+      "words": {
+        "available": 105,
+        "distinct": 89,
+        "exact_ceiling": null,
+        "exact_floor": null,
+        "near_ceiling": null,
+        "near_floor": null
+      }
+    },
+    "second": {
+      "cwr": {
+        "available": 29,
+        "distinct": 4,
+        "exact_ceiling": 10,
+        "exact_floor": 0,
+        "near_ceiling": 10,
+        "near_floor": 0
+      },
+      "direct": {
+        "available": 29,
+        "distinct": 4,
+        "exact_ceiling": 4,
+        "exact_floor": 0,
+        "near_ceiling": 4,
+        "near_floor": 0
+      },
+      "lpi": {
+        "available": 29,
+        "distinct": 19,
+        "exact_ceiling": 0,
+        "exact_floor": 0,
+        "near_ceiling": 0,
+        "near_floor": 0
+      },
+      "reference": {
+        "available": 29,
+        "distinct": 16,
+        "exact_ceiling": 0,
+        "exact_floor": 0,
+        "near_ceiling": 3,
+        "near_floor": 0
+      },
+      "words": {
+        "available": 29,
+        "distinct": 29,
+        "exact_ceiling": null,
+        "exact_floor": null,
+        "near_ceiling": null,
+        "near_floor": null
+      }
+    },
+    "third": {
+      "cwr": {
+        "available": 43,
+        "distinct": 5,
+        "exact_ceiling": 10,
+        "exact_floor": 0,
+        "near_ceiling": 10,
+        "near_floor": 0
+      },
+      "direct": {
+        "available": 43,
+        "distinct": 5,
+        "exact_ceiling": 3,
+        "exact_floor": 0,
+        "near_ceiling": 3,
+        "near_floor": 0
+      },
+      "lpi": {
+        "available": 43,
+        "distinct": 26,
+        "exact_ceiling": 0,
+        "exact_floor": 0,
+        "near_ceiling": 1,
+        "near_floor": 0
+      },
+      "reference": {
+        "available": 43,
+        "distinct": 22,
+        "exact_ceiling": 1,
+        "exact_floor": 0,
+        "near_ceiling": 2,
+        "near_floor": 0
+      },
+      "words": {
+        "available": 43,
+        "distinct": 41,
+        "exact_ceiling": null,
+        "exact_floor": null,
+        "near_ceiling": null,
+        "near_floor": null
+      }
+    }
+  },
+  "limitations": [
+    "Post-hoc three cohorts from one source; repeated experts and prior exposure remain.",
+    "Cross-cohort pairs compare different judging runs; models and expert means are not independent.",
+    "Missing references and held candidate are not replaced; input and individual results remain private.",
+    "Author LPI is a supplied source score; direct and CWR target different constructs."
+  ],
+  "matched_cases": 105,
+  "partitions": {
+    "across_cohorts": {
+      "methods": {
+        "cwr": {
+          "agree": 1203,
+          "credit": 0.5199359720605355,
+          "oppose": 1066,
+          "tie": 1167
+        },
+        "direct": {
+          "agree": 1823,
+          "credit": 0.6686554132712457,
+          "oppose": 664,
+          "tie": 949
+        },
+        "lpi": {
+          "agree": 1917,
+          "credit": 0.5890570430733411,
+          "oppose": 1305,
+          "tie": 214
+        },
+        "words": {
+          "agree": 1683,
+          "credit": 0.49141443538998836,
+          "oppose": 1742,
+          "tie": 11
+        }
+      },
+      "reference_ties": 187,
+      "strict_pairs": 3436
+    },
+    "different_generator": {
+      "methods": {
+        "cwr": {
+          "agree": 1588,
+          "credit": 0.5415469348659003,
+          "oppose": 1241,
+          "tie": 1347
+        },
+        "direct": {
+          "agree": 2480,
+          "credit": 0.7046216475095786,
+          "oppose": 771,
+          "tie": 925
+        },
+        "lpi": {
+          "agree": 2444,
+          "credit": 0.6127873563218391,
+          "oppose": 1502,
+          "tie": 230
+        },
+        "words": {
+          "agree": 1979,
+          "credit": 0.4758141762452107,
+          "oppose": 2181,
+          "tie": 16
+        }
+      },
+      "reference_ties": 219,
+      "strict_pairs": 4176
+    },
+    "first": {
+      "methods": {
+        "cwr": {
+          "agree": 162,
+          "credit": 0.5180722891566265,
+          "oppose": 144,
+          "tie": 192
+        },
+        "direct": {
+          "agree": 293,
+          "credit": 0.7208835341365462,
+          "oppose": 73,
+          "tie": 132
+        },
+        "lpi": {
+          "agree": 266,
+          "credit": 0.5973895582329317,
+          "oppose": 169,
+          "tie": 63
+        },
+        "words": {
+          "agree": 225,
+          "credit": 0.4568273092369478,
+          "oppose": 268,
+          "tie": 5
+        }
+      },
+      "reference_ties": 30,
+      "strict_pairs": 498
+    },
+    "first_different_generator": {
+      "methods": {
+        "cwr": {
+          "agree": 146,
+          "credit": 0.5677749360613811,
+          "oppose": 93,
+          "tie": 152
+        },
+        "direct": {
+          "agree": 258,
+          "credit": 0.7659846547314578,
+          "oppose": 50,
+          "tie": 83
+        },
+        "lpi": {
+          "agree": 226,
+          "credit": 0.6355498721227621,
+          "oppose": 120,
+          "tie": 45
+        },
+        "words": {
+          "agree": 172,
+          "credit": 0.4462915601023018,
+          "oppose": 214,
+          "tie": 5
+        }
+      },
+      "reference_ties": 20,
+      "strict_pairs": 391
+    },
+    "first_same_generator": {
+      "methods": {
+        "cwr": {
+          "agree": 16,
+          "credit": 0.3364485981308411,
+          "oppose": 51,
+          "tie": 40
+        },
+        "direct": {
+          "agree": 35,
+          "credit": 0.5560747663551402,
+          "oppose": 23,
+          "tie": 49
+        },
+        "lpi": {
+          "agree": 40,
+          "credit": 0.45794392523364486,
+          "oppose": 49,
+          "tie": 18
+        },
+        "words": {
+          "agree": 53,
+          "credit": 0.4953271028037383,
+          "oppose": 54,
+          "tie": 0
+        }
+      },
+      "reference_ties": 10,
+      "strict_pairs": 107
+    },
+    "pooled": {
+      "methods": {
+        "cwr": {
+          "agree": 1855,
+          "credit": 0.5266924564796905,
+          "oppose": 1579,
+          "tie": 1736
+        },
+        "direct": {
+          "agree": 2779,
+          "credit": 0.6758220502901354,
+          "oppose": 961,
+          "tie": 1430
+        },
+        "lpi": {
+          "agree": 2880,
+          "credit": 0.5901353965183752,
+          "oppose": 1948,
+          "tie": 342
+        },
+        "words": {
+          "agree": 2485,
+          "credit": 0.482495164410058,
+          "oppose": 2666,
+          "tie": 19
+        }
+      },
+      "reference_ties": 290,
+      "strict_pairs": 5170
+    },
+    "same_generator": {
+      "methods": {
+        "cwr": {
+          "agree": 267,
+          "credit": 0.4642857142857143,
+          "oppose": 338,
+          "tie": 389
+        },
+        "direct": {
+          "agree": 299,
+          "credit": 0.5548289738430584,
+          "oppose": 190,
+          "tie": 505
+        },
+        "lpi": {
+          "agree": 436,
+          "credit": 0.4949698189134809,
+          "oppose": 446,
+          "tie": 112
+        },
+        "words": {
+          "agree": 506,
+          "credit": 0.5105633802816901,
+          "oppose": 485,
+          "tie": 3
+        }
+      },
+      "reference_ties": 71,
+      "strict_pairs": 994
+    },
+    "second": {
+      "methods": {
+        "cwr": {
+          "agree": 99,
+          "credit": 0.4469496021220159,
+          "oppose": 139,
+          "tie": 139
+        },
+        "direct": {
+          "agree": 209,
+          "credit": 0.7122015915119363,
+          "oppose": 49,
+          "tie": 119
+        },
+        "lpi": {
+          "agree": 249,
+          "credit": 0.6856763925729443,
+          "oppose": 109,
+          "tie": 19
+        },
+        "words": {
+          "agree": 229,
+          "credit": 0.6074270557029178,
+          "oppose": 148,
+          "tie": 0
+        }
+      },
+      "reference_ties": 29,
+      "strict_pairs": 377
+    },
+    "second_different_generator": {
+      "methods": {
+        "cwr": {
+          "agree": 85,
+          "credit": 0.4663299663299663,
+          "oppose": 105,
+          "tie": 107
+        },
+        "direct": {
+          "agree": 189,
+          "credit": 0.7474747474747475,
+          "oppose": 42,
+          "tie": 66
+        },
+        "lpi": {
+          "agree": 197,
+          "credit": 0.6885521885521886,
+          "oppose": 85,
+          "tie": 15
+        },
+        "words": {
+          "agree": 186,
+          "credit": 0.6262626262626263,
+          "oppose": 111,
+          "tie": 0
+        }
+      },
+      "reference_ties": 22,
+      "strict_pairs": 297
+    },
+    "second_same_generator": {
+      "methods": {
+        "cwr": {
+          "agree": 14,
+          "credit": 0.375,
+          "oppose": 34,
+          "tie": 32
+        },
+        "direct": {
+          "agree": 20,
+          "credit": 0.58125,
+          "oppose": 7,
+          "tie": 53
+        },
+        "lpi": {
+          "agree": 52,
+          "credit": 0.675,
+          "oppose": 24,
+          "tie": 4
+        },
+        "words": {
+          "agree": 43,
+          "credit": 0.5375,
+          "oppose": 37,
+          "tie": 0
+        }
+      },
+      "reference_ties": 7,
+      "strict_pairs": 80
+    },
+    "third": {
+      "methods": {
+        "cwr": {
+          "agree": 391,
+          "credit": 0.5937136204889406,
+          "oppose": 230,
+          "tie": 238
+        },
+        "direct": {
+          "agree": 454,
+          "credit": 0.6623981373690337,
+          "oppose": 175,
+          "tie": 230
+        },
+        "lpi": {
+          "agree": 448,
+          "credit": 0.5483119906868452,
+          "oppose": 365,
+          "tie": 46
+        },
+        "words": {
+          "agree": 348,
+          "credit": 0.40686845168800934,
+          "oppose": 508,
+          "tie": 3
+        }
+      },
+      "reference_ties": 44,
+      "strict_pairs": 859
+    },
+    "third_different_generator": {
+      "methods": {
+        "cwr": {
+          "agree": 323,
+          "credit": 0.5962373371924746,
+          "oppose": 190,
+          "tie": 178
+        },
+        "direct": {
+          "agree": 412,
+          "credit": 0.6968162083936325,
+          "oppose": 140,
+          "tie": 139
+        },
+        "lpi": {
+          "agree": 382,
+          "credit": 0.5738060781476122,
+          "oppose": 280,
+          "tie": 29
+        },
+        "words": {
+          "agree": 264,
+          "credit": 0.3835021707670043,
+          "oppose": 425,
+          "tie": 2
+        }
+      },
+      "reference_ties": 32,
+      "strict_pairs": 691
+    },
+    "third_same_generator": {
+      "methods": {
+        "cwr": {
+          "agree": 68,
+          "credit": 0.5833333333333334,
+          "oppose": 40,
+          "tie": 60
+        },
+        "direct": {
+          "agree": 42,
+          "credit": 0.5208333333333334,
+          "oppose": 35,
+          "tie": 91
+        },
+        "lpi": {
+          "agree": 66,
+          "credit": 0.44345238095238093,
+          "oppose": 85,
+          "tie": 17
+        },
+        "words": {
+          "agree": 84,
+          "credit": 0.5029761904761905,
+          "oppose": 83,
+          "tie": 1
+        }
+      },
+      "reference_ties": 12,
+      "strict_pairs": 168
+    },
+    "within_cohort": {
+      "methods": {
+        "cwr": {
+          "agree": 652,
+          "credit": 0.540080738177624,
+          "oppose": 513,
+          "tie": 569
+        },
+        "direct": {
+          "agree": 956,
+          "credit": 0.6900230680507498,
+          "oppose": 297,
+          "tie": 481
+        },
+        "lpi": {
+          "agree": 963,
+          "credit": 0.5922722029988466,
+          "oppose": 643,
+          "tie": 128
+        },
+        "words": {
+          "agree": 802,
+          "credit": 0.46482122260668973,
+          "oppose": 924,
+          "tie": 8
+        }
+      },
+      "reference_ties": 103,
+      "strict_pairs": 1734
+    }
+  },
+  "planned_cases": 120,
+  "policy": "ludic_three_cohort_matched_posthoc_v1",
+  "source_hashes": {
+    "first_aggregate": "d4b0c6b776498f0d12c97f03afc10b7947753469eb404a5f2b7a19991947848d",
+    "first_prediction": "365862f2e43124bb6c22cda39cc7e0a271f29017e69ca07f6d74fe84291f5c3f",
+    "first_reference": "b1cb0785617f1b42692f616f4c60f4a6932751b7f75557e13b5a5b487595cf82",
+    "second_aggregate": "3259df10baecc18ae1a8808275b75a11d4dd11d1cdd476905fdb5e39bb05480a",
+    "second_prediction": "f4c5026fb0bbafe1aaf42c2bf439290fca371772778acf41c887357b0b13b542",
+    "second_reference": "86add619397fcd45b490afa0e46305d3ba0335bfdb746f4e1cf0afc271c5c709",
+    "source": "8a6eb34c0b27d892257e9fb3003c770d342c44deeefa6b1f16faac92fe8829e0",
+    "third_aggregate": "87074f44ab3ecf27f6899c7e42e38765051a35a612d7f9f51efccfd0ea484e77",
+    "third_lpi": "4641421e4e9956c0e0491808b8eb0bc33b0212b395e129325736c599cc11c838",
+    "third_prediction": "4f304c9f1bb8dc409a355639d178de5bf53c62482efb03274a7fe8e01fe2f434",
+    "third_reference": "71f6fa69fde4a66cefe0a28608afd1901285226518b9f590de1139ac0e60d330"
+  }
+}
