@@ -33,6 +33,18 @@ includes zero; neither interval captures all selection, model or source
 uncertainty. Model-reported confidence is not an established calibrated
 probability. The projection was selected after seeing reader-mean results.
 
+A further matched sensitivity compares the confidence projection with the
+average of other readers who rated both poems. On the same 11,769 strict
+reader–pair slots, the other-reader reference agrees/ties/opposes
+7,555/169/4,045, with pooled credit 0.6491 and equal-reader credit 0.6443.
+Confidence minus other readers is −0.0439 equal-reader credit; a post-hoc
+4,000-draw joint reader-and-poem reweighting gives a conditional 95% range of
+[−0.1043, +0.0057]. The other-reader prediction combines 43–50 readers,
+not one, and is not a human ceiling. Its original means and eligibility remain
+fixed in resampling, so the range does not include uncertainty in reconstructing
+the peer reference or establish population performance. See the separate
+[protocol and aggregate](../hbq-poetry-confidence-peer-20261217/PROTOCOL.md).
+
 The retained historical inputs reproduce the earlier canonical and direct
 reader-level aggregates and the confidence projection's 242/2/107
 agree/tie/oppose reader-mean partition. No model call or new reader rating was
