@@ -1,0 +1,30 @@
+{
+  "bootstrap_percentile_95": [
+    -0.02173288849809788,
+    0.10185045152504141
+  ],
+  "draws_requested": 4000,
+  "draws_with_omitted_sampled_reader_weight": 1,
+  "estimand": "equal-reader direct vividness minus CWR imagery ordering credit",
+  "limitations": [
+    "Post-hoc reweighting of previously observed readers and poems, with fixed model outputs.",
+    "Not an independent confirmation, model-repeatability interval, or correction for nonrandom missingness.",
+    "Unmodeled poem/author/block dependence and source/population selection limit interval interpretation.",
+    "Leave-one-reader-out peer comparator is not recalculated by this analysis.",
+    "Individual ratings, participant identities and source text are not included."
+  ],
+  "maximum_omitted_reader_weight": 1,
+  "numpy_version": "2.4.2",
+  "plan_sha256": "1853f3634f7e4296622dcc8f4829b61310389c5880c290fd4f5ee88ff8350270",
+  "poems": 27,
+  "point_difference": 0.037905381473478834,
+  "policy": "imagery_crossed_reader_poem_bootstrap_v1",
+  "predictions_sha256": "939f59370272f692ab37552877f92d1576d2d6e86cd432c7b62c2bb93d690d69",
+  "previous_aggregate_sha256": "771d006e48d0cdc3d8f4f11038f197ef0007434b58ba6de76bf9f7563a908f18",
+  "reader_means_sha256": "ff552f4492165b0245a2725c1d2c8b904761b93a68fbd44e6e7ac3ede626df45",
+  "readers": 51,
+  "seed": 20261217,
+  "strict_common_reader_pair_slots": 11769,
+  "undefined_draws": 0,
+  "valid_draws": 4000
+}
