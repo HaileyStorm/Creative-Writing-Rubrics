@@ -1,0 +1,35 @@
+{
+  "analyzer_sha256": "cc42dea05c88c18a4b03e3bcb7a91bd7f18e96f91862054a4eb3914c0739baf5",
+  "completed_cases": 6,
+  "limitations": "Project-authored factual diagnostic, three pairs, explicit focus and independently agent-reviewed directions; not literary quality, human alignment, general performance or proof of reasoning.",
+  "methods": {
+    "candidate": {
+      "correct": 3,
+      "missing": 0,
+      "reverse": 0,
+      "tie": 0
+    },
+    "canonical": {
+      "correct": 0,
+      "missing": 0,
+      "reverse": 0,
+      "tie": 3
+    },
+    "confidence": {
+      "correct": 1,
+      "missing": 0,
+      "reverse": 2,
+      "tie": 0
+    },
+    "word_count": {
+      "correct": 1,
+      "missing": 0,
+      "reverse": 2,
+      "tie": 0
+    }
+  },
+  "planned_pairs": 3,
+  "policy": "state_change_diagnostic_analysis_v1",
+  "prediction_sha256": "630ca17d4dbfbbc6c45cd41d6c395da1752db5f9748998258b1c5488b3f88b08",
+  "stimuli_sha256": "90a74734288041ceedb1389dd9c0a283f14edd30d5936fe37a4591503657f578"
+}
