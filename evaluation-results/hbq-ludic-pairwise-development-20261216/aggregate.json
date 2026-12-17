@@ -1,0 +1,118 @@
+{
+  "complete": true,
+  "exclusions": {
+    "model": 0,
+    "reference": 4,
+    "reference_tie": 1
+  },
+  "exploratory_screen_met": false,
+  "limitations": [
+    "same-source development with previously opened expert references",
+    "small disjoint pairs, repeated experts and possible training exposure",
+    "pair bootstrap conditions on fixed stories and expert means; experts are not resampled",
+    "expert ratings are not elicited pairwise votes"
+  ],
+  "native_receipts_replayed": 34,
+  "pair_credit": {
+    "author_lpi": 0.8333333333333334,
+    "candidate": 0.5416666666666666,
+    "cwr": 0.625,
+    "direct": 0.7916666666666666,
+    "pairwise": 0.8333333333333334,
+    "words": 0.5833333333333334
+  },
+  "pairwise_minus_comparator_pair_bootstrap_95": {
+    "author_lpi": [
+      -0.2916666666666667,
+      0.3333333333333333
+    ],
+    "candidate": [
+      0.08333333333333333,
+      0.4583333333333333
+    ],
+    "cwr": [
+      0.0,
+      0.4166666666666667
+    ],
+    "direct": [
+      -0.08333333333333333,
+      0.16666666666666666
+    ],
+    "words": [
+      -0.125,
+      0.625
+    ]
+  },
+  "partitions": {
+    "author_lpi": {
+      "agree": 10,
+      "oppose": 2,
+      "tie": 0
+    },
+    "candidate": {
+      "agree": 1,
+      "oppose": 0,
+      "tie": 11
+    },
+    "cwr": {
+      "agree": 6,
+      "oppose": 3,
+      "tie": 3
+    },
+    "direct": {
+      "agree": 8,
+      "oppose": 1,
+      "tie": 3
+    },
+    "pairwise": {
+      "agree": 9,
+      "oppose": 1,
+      "tie": 2
+    },
+    "words": {
+      "agree": 7,
+      "oppose": 5,
+      "tie": 0
+    }
+  },
+  "plan_sha256": "62aeace970c5034b235e9f9ec8ad42d3282be233b3c784822646382580155925",
+  "planned_pairs": 17,
+  "policy": "ludic_pairwise_development_aggregate_v1",
+  "prediction_sha256": "60f72c78a6086ac71ae22274ba7aea207d9e7ef3a36e41be12acb2399d6066fc",
+  "prior_predictions_sha256": "f4c5026fb0bbafe1aaf42c2bf439290fca371772778acf41c887357b0b13b542",
+  "prior_reference_sha256": "86add619397fcd45b490afa0e46305d3ba0335bfdb746f4e1cf0afc271c5c709",
+  "same_generator_partitions": {
+    "author_lpi": {
+      "agree": 2,
+      "oppose": 0,
+      "tie": 0
+    },
+    "candidate": {
+      "agree": 0,
+      "oppose": 0,
+      "tie": 2
+    },
+    "cwr": {
+      "agree": 0,
+      "oppose": 2,
+      "tie": 0
+    },
+    "direct": {
+      "agree": 0,
+      "oppose": 0,
+      "tie": 2
+    },
+    "pairwise": {
+      "agree": 0,
+      "oppose": 1,
+      "tie": 1
+    },
+    "words": {
+      "agree": 2,
+      "oppose": 0,
+      "tie": 0
+    }
+  },
+  "strict_common_pairs": 12,
+  "strict_order_reversals_on_common": 2
+}
