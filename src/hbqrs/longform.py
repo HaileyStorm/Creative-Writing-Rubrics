@@ -937,6 +937,7 @@ def normalize_score_result(
         "scope_id": scope_id,
         "label": label,
         "control_state": state,
+        **({"score_status": score_report["status"]} if score_report.get("status") in {"SCORED", "PROVISIONAL", "UNRESOLVED", "INELIGIBLE"} else {}),
         "coverage": round(float(coverage), 4),
         "score": _interval(score_report.get("final_score")),
         "domains": domains,
@@ -1458,6 +1459,11 @@ def _markdown_text(value: Any) -> str:
     )
 
 
+def _score_status_suffix(result: Mapping[str, Any]) -> str:
+    status = result.get("score_status")
+    return f" (score status: {_md(str(status))})" if status is not None else ""
+
+
 def _observed_score_text(result: Mapping[str, Any]) -> str:
     score = result.get("score")
     if not isinstance(score, Mapping):
@@ -1558,7 +1564,7 @@ def render_workflow_markdown(
                 "",
                 "| Scope | Control state | Coverage | Observed score | Uncertainty bounds |",
                 "|---|---:|---:|---:|---:|",
-                f"| {_md(global_result['label'])} | {global_result['control_state']} | "
+                f"| {_md(global_result['label'])}{_score_status_suffix(global_result)} | {global_result['control_state']} | "
                 f"{global_result['coverage']:.1%} | {_observed_score_text(global_result)} | "
                 f"{_uncertainty_bounds_text(global_result)} |",
             ]
@@ -1630,7 +1636,7 @@ def render_workflow_markdown(
         )
         for result in report["local_results"]:
             lines.append(
-                f"| {_md(result['label'])} | {result['control_state']} | "
+                f"| {_md(result['label'])}{_score_status_suffix(result)} | {result['control_state']} | "
                 f"{result['coverage']:.1%} | {_observed_score_text(result)} | "
                 f"{_uncertainty_bounds_text(result)} |"
             )
