@@ -43,6 +43,12 @@ explanation for saturation, independent confirmation, or grounds to change
 the canonical rubric. Source poems, individual predictions and reader
 ratings remain private.
 
+## Direct vividness versus length
+
+In a post-hoc comparison on the same 351 strict reader-mean pairs, direct vividness exceeded word count by 0.0698 ordering-credit points. The two methods assigned opposite strict orders on 89 pairs: direct agreed with the reader mean on 56, and word count on 33. They shared the same strict order on 124 pairs, both tied 13, direct alone tied 91, and word count alone tied 34. These subsets are selected by the methods and reuse poems and readers.
+
+A 4,000-draw paired poem bootstrap gives a conditional 95% interval for direct minus word count of -0.0965 to +0.2500, holding the observed reader means fixed. This small, exposed development panel does not establish a predictive advantage over length; readers were not resampled and the methods target different constructs. [Aggregate](direct-length.json) and [reproducer](direct_length.py) use the hash-bound private study directory without contacting a provider.
+
 `aggregate.json` contains only aggregate counts and commitments.
 `python project.py <private-analysis-json>` reproduces it from the
 hash-pinned private analysis; this projection does not replay native receipts

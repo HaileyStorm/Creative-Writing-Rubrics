@@ -1,0 +1,33 @@
+{
+  "direct_minus_words_credit": 0.0698005698005698,
+  "limits": "Post-hoc same-source development comparison; dependent pairs and shared readers. Word count is a baseline, not a literary-quality measure.",
+  "matched_poems": 27,
+  "paired_poem_bootstrap": {
+    "conditioning": "Observed poems and reader means; readers not resampled; repeated copies of the same poem do not form pairs.",
+    "draws": 4000,
+    "interval_95": [
+      -0.09649586579742407,
+      0.25
+    ],
+    "seed": 20261216,
+    "valid_draws": 4000
+  },
+  "policy": "poetry_sensory_direct_length_posthoc_v1",
+  "prediction_direction_partition": {
+    "both_tie": 13,
+    "direct_tie_only": 91,
+    "opposite_direct_agree": 56,
+    "opposite_order": 89,
+    "opposite_words_agree": 33,
+    "same_order": 124,
+    "same_order_agree": 83,
+    "same_order_reverse": 41,
+    "words_tie_only": 34
+  },
+  "source_sha256": {
+    "aggregate-v1.json": "d9f2c5c88407972c6e6fcc8503f62a2557e8be0338e3fe2925d9a75a3861b1ff",
+    "predictions-v1.private.json": "939f59370272f692ab37552877f92d1576d2d6e86cd432c7b62c2bb93d690d69",
+    "reader-means-v1.private.json": "ff552f4492165b0245a2725c1d2c8b904761b93a68fbd44e6e7ac3ede626df45"
+  },
+  "strict_reader_pairs": 351
+}
