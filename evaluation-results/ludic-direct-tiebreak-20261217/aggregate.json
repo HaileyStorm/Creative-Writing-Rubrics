@@ -1,0 +1,1111 @@
+{
+  "bootstrap": {
+    "direct_then_cwr_minus_comparator": {
+      "pooled": {
+        "direct": {
+          "interval95": [
+            -0.030345666111502967,
+            0.0033130978809516594
+          ],
+          "valid_draws": 2000
+        },
+        "direct_then_lpi": {
+          "interval95": [
+            -0.04668388471291677,
+            0.008728721737349544
+          ],
+          "valid_draws": 2000
+        },
+        "direct_then_words": {
+          "interval95": [
+            -0.06295688785737014,
+            -0.0061518316853710646
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "same_generator": {
+        "direct": {
+          "interval95": [
+            -0.07732497387669801,
+            -0.0037389184397163145
+          ],
+          "valid_draws": 2000
+        },
+        "direct_then_lpi": {
+          "interval95": [
+            -0.09566550630604359,
+            0.028072935753550157
+          ],
+          "valid_draws": 2000
+        },
+        "direct_then_words": {
+          "interval95": [
+            -0.1144751682059966,
+            0.003607901031626554
+          ],
+          "valid_draws": 2000
+        }
+      }
+    },
+    "draws": 2000,
+    "seed": 20261217,
+    "unit": "case within cohort and generator; fixed expert means"
+  },
+  "cohort_sizes": {
+    "first": 33,
+    "second": 29,
+    "third": 43
+  },
+  "matched_cases": 105,
+  "partitions": {
+    "across_cohorts": {
+      "direct_first_minus_direct": {
+        "cwr": {
+          "fraction": "-101/6872",
+          "value": -0.01469732246798603
+        },
+        "lpi": {
+          "fraction": "3/1718",
+          "value": 0.0017462165308498253
+        },
+        "words": {
+          "fraction": "79/3436",
+          "value": 0.0229918509895227
+        }
+      },
+      "direct_tied_subset": {
+        "pairs": 949,
+        "secondaries": {
+          "cwr": {
+            "agree": 240,
+            "credit": 0.44678609062170704,
+            "credit_fraction": "424/949",
+            "oppose": 341,
+            "tie": 368
+          },
+          "lpi": {
+            "agree": 445,
+            "credit": 0.5063224446786091,
+            "credit_fraction": "961/1898",
+            "oppose": 433,
+            "tie": 71
+          },
+          "words": {
+            "agree": 551,
+            "credit": 0.583245521601686,
+            "credit_fraction": "1107/1898",
+            "oppose": 393,
+            "tie": 5
+          }
+        }
+      },
+      "methods": {
+        "direct": {
+          "agree": 1823,
+          "credit": 0.6686554132712457,
+          "credit_fraction": "4595/6872",
+          "oppose": 664,
+          "tie": 949
+        },
+        "direct_then_cwr": {
+          "agree": 2063,
+          "credit": 0.6539580908032596,
+          "credit_fraction": "2247/3436",
+          "oppose": 1005,
+          "tie": 368
+        },
+        "direct_then_lpi": {
+          "agree": 2268,
+          "credit": 0.6704016298020955,
+          "credit_fraction": "4607/6872",
+          "oppose": 1097,
+          "tie": 71
+        },
+        "direct_then_words": {
+          "agree": 2374,
+          "credit": 0.6916472642607684,
+          "credit_fraction": "4753/6872",
+          "oppose": 1057,
+          "tie": 5
+        }
+      },
+      "reference_ties": 187,
+      "strict_pairs": 3436
+    },
+    "different_generator": {
+      "direct_first_minus_direct": {
+        "cwr": {
+          "fraction": "-7/928",
+          "value": -0.007543103448275862
+        },
+        "lpi": {
+          "fraction": "31/4176",
+          "value": 0.007423371647509579
+        },
+        "words": {
+          "fraction": "47/2088",
+          "value": 0.022509578544061302
+        }
+      },
+      "direct_tied_subset": {
+        "pairs": 925,
+        "secondaries": {
+          "cwr": {
+            "agree": 254,
+            "credit": 0.46594594594594596,
+            "credit_fraction": "431/925",
+            "oppose": 317,
+            "tie": 354
+          },
+          "lpi": {
+            "agree": 464,
+            "credit": 0.5335135135135135,
+            "credit_fraction": "987/1850",
+            "oppose": 402,
+            "tie": 59
+          },
+          "words": {
+            "agree": 553,
+            "credit": 0.6016216216216216,
+            "credit_fraction": "1113/1850",
+            "oppose": 365,
+            "tie": 7
+          }
+        }
+      },
+      "methods": {
+        "direct": {
+          "agree": 2480,
+          "credit": 0.7046216475095786,
+          "credit_fraction": "5885/8352",
+          "oppose": 771,
+          "tie": 925
+        },
+        "direct_then_cwr": {
+          "agree": 2734,
+          "credit": 0.6970785440613027,
+          "credit_fraction": "2911/4176",
+          "oppose": 1088,
+          "tie": 354
+        },
+        "direct_then_lpi": {
+          "agree": 2944,
+          "credit": 0.7120450191570882,
+          "credit_fraction": "5947/8352",
+          "oppose": 1173,
+          "tie": 59
+        },
+        "direct_then_words": {
+          "agree": 3033,
+          "credit": 0.7271312260536399,
+          "credit_fraction": "6073/8352",
+          "oppose": 1136,
+          "tie": 7
+        }
+      },
+      "reference_ties": 219,
+      "strict_pairs": 4176
+    },
+    "first": {
+      "direct_first_minus_direct": {
+        "cwr": {
+          "fraction": "-19/996",
+          "value": -0.019076305220883535
+        },
+        "lpi": {
+          "fraction": "1/166",
+          "value": 0.006024096385542169
+        },
+        "words": {
+          "fraction": "-7/996",
+          "value": -0.007028112449799197
+        }
+      },
+      "direct_tied_subset": {
+        "pairs": 132,
+        "secondaries": {
+          "cwr": {
+            "agree": 33,
+            "credit": 0.42803030303030304,
+            "credit_fraction": "113/264",
+            "oppose": 52,
+            "tie": 47
+          },
+          "lpi": {
+            "agree": 60,
+            "credit": 0.5227272727272727,
+            "credit_fraction": "23/44",
+            "oppose": 54,
+            "tie": 18
+          },
+          "words": {
+            "agree": 61,
+            "credit": 0.4734848484848485,
+            "credit_fraction": "125/264",
+            "oppose": 68,
+            "tie": 3
+          }
+        }
+      },
+      "methods": {
+        "direct": {
+          "agree": 293,
+          "credit": 0.7208835341365462,
+          "credit_fraction": "359/498",
+          "oppose": 73,
+          "tie": 132
+        },
+        "direct_then_cwr": {
+          "agree": 326,
+          "credit": 0.7018072289156626,
+          "credit_fraction": "233/332",
+          "oppose": 125,
+          "tie": 47
+        },
+        "direct_then_lpi": {
+          "agree": 353,
+          "credit": 0.7269076305220884,
+          "credit_fraction": "181/249",
+          "oppose": 127,
+          "tie": 18
+        },
+        "direct_then_words": {
+          "agree": 354,
+          "credit": 0.713855421686747,
+          "credit_fraction": "237/332",
+          "oppose": 141,
+          "tie": 3
+        }
+      },
+      "reference_ties": 30,
+      "strict_pairs": 498
+    },
+    "first_different_generator": {
+      "direct_first_minus_direct": {
+        "cwr": {
+          "fraction": "0",
+          "value": 0.0
+        },
+        "lpi": {
+          "fraction": "5/391",
+          "value": 0.01278772378516624
+        },
+        "words": {
+          "fraction": "-3/391",
+          "value": -0.0076726342710997444
+        }
+      },
+      "direct_tied_subset": {
+        "pairs": 83,
+        "secondaries": {
+          "cwr": {
+            "agree": 27,
+            "credit": 0.5,
+            "credit_fraction": "1/2",
+            "oppose": 27,
+            "tie": 29
+          },
+          "lpi": {
+            "agree": 41,
+            "credit": 0.5602409638554217,
+            "credit_fraction": "93/166",
+            "oppose": 31,
+            "tie": 11
+          },
+          "words": {
+            "agree": 37,
+            "credit": 0.463855421686747,
+            "credit_fraction": "77/166",
+            "oppose": 43,
+            "tie": 3
+          }
+        }
+      },
+      "methods": {
+        "direct": {
+          "agree": 258,
+          "credit": 0.7659846547314578,
+          "credit_fraction": "599/782",
+          "oppose": 50,
+          "tie": 83
+        },
+        "direct_then_cwr": {
+          "agree": 285,
+          "credit": 0.7659846547314578,
+          "credit_fraction": "599/782",
+          "oppose": 77,
+          "tie": 29
+        },
+        "direct_then_lpi": {
+          "agree": 299,
+          "credit": 0.7787723785166241,
+          "credit_fraction": "609/782",
+          "oppose": 81,
+          "tie": 11
+        },
+        "direct_then_words": {
+          "agree": 295,
+          "credit": 0.7583120204603581,
+          "credit_fraction": "593/782",
+          "oppose": 93,
+          "tie": 3
+        }
+      },
+      "reference_ties": 20,
+      "strict_pairs": 391
+    },
+    "first_same_generator": {
+      "direct_first_minus_direct": {
+        "cwr": {
+          "fraction": "-19/214",
+          "value": -0.08878504672897196
+        },
+        "lpi": {
+          "fraction": "-2/107",
+          "value": -0.018691588785046728
+        },
+        "words": {
+          "fraction": "-1/214",
+          "value": -0.004672897196261682
+        }
+      },
+      "direct_tied_subset": {
+        "pairs": 49,
+        "secondaries": {
+          "cwr": {
+            "agree": 6,
+            "credit": 0.30612244897959184,
+            "credit_fraction": "15/49",
+            "oppose": 25,
+            "tie": 18
+          },
+          "lpi": {
+            "agree": 19,
+            "credit": 0.45918367346938777,
+            "credit_fraction": "45/98",
+            "oppose": 23,
+            "tie": 7
+          },
+          "words": {
+            "agree": 24,
+            "credit": 0.4897959183673469,
+            "credit_fraction": "24/49",
+            "oppose": 25,
+            "tie": 0
+          }
+        }
+      },
+      "methods": {
+        "direct": {
+          "agree": 35,
+          "credit": 0.5560747663551402,
+          "credit_fraction": "119/214",
+          "oppose": 23,
+          "tie": 49
+        },
+        "direct_then_cwr": {
+          "agree": 41,
+          "credit": 0.4672897196261682,
+          "credit_fraction": "50/107",
+          "oppose": 48,
+          "tie": 18
+        },
+        "direct_then_lpi": {
+          "agree": 54,
+          "credit": 0.5373831775700935,
+          "credit_fraction": "115/214",
+          "oppose": 46,
+          "tie": 7
+        },
+        "direct_then_words": {
+          "agree": 59,
+          "credit": 0.5514018691588785,
+          "credit_fraction": "59/107",
+          "oppose": 48,
+          "tie": 0
+        }
+      },
+      "reference_ties": 10,
+      "strict_pairs": 107
+    },
+    "pooled": {
+      "direct_first_minus_direct": {
+        "cwr": {
+          "fraction": "-3/220",
+          "value": -0.013636363636363636
+        },
+        "lpi": {
+          "fraction": "27/5170",
+          "value": 0.005222437137330754
+        },
+        "words": {
+          "fraction": "217/10340",
+          "value": 0.020986460348162476
+        }
+      },
+      "direct_tied_subset": {
+        "pairs": 1430,
+        "secondaries": {
+          "cwr": {
+            "agree": 371,
+            "credit": 0.4506993006993007,
+            "credit_fraction": "1289/2860",
+            "oppose": 512,
+            "tie": 547
+          },
+          "lpi": {
+            "agree": 687,
+            "credit": 0.5188811188811189,
+            "credit_fraction": "371/715",
+            "oppose": 633,
+            "tie": 110
+          },
+          "words": {
+            "agree": 819,
+            "credit": 0.5758741258741259,
+            "credit_fraction": "1647/2860",
+            "oppose": 602,
+            "tie": 9
+          }
+        }
+      },
+      "methods": {
+        "direct": {
+          "agree": 2779,
+          "credit": 0.6758220502901354,
+          "credit_fraction": "1747/2585",
+          "oppose": 961,
+          "tie": 1430
+        },
+        "direct_then_cwr": {
+          "agree": 3150,
+          "credit": 0.6621856866537718,
+          "credit_fraction": "6847/10340",
+          "oppose": 1473,
+          "tie": 547
+        },
+        "direct_then_lpi": {
+          "agree": 3466,
+          "credit": 0.6810444874274661,
+          "credit_fraction": "3521/5170",
+          "oppose": 1594,
+          "tie": 110
+        },
+        "direct_then_words": {
+          "agree": 3598,
+          "credit": 0.6968085106382979,
+          "credit_fraction": "131/188",
+          "oppose": 1563,
+          "tie": 9
+        }
+      },
+      "reference_ties": 290,
+      "strict_pairs": 5170
+    },
+    "same_generator": {
+      "direct_first_minus_direct": {
+        "cwr": {
+          "fraction": "-39/994",
+          "value": -0.039235412474849095
+        },
+        "lpi": {
+          "fraction": "-2/497",
+          "value": -0.004024144869215292
+        },
+        "words": {
+          "fraction": "29/1988",
+          "value": 0.014587525150905433
+        }
+      },
+      "direct_tied_subset": {
+        "pairs": 505,
+        "secondaries": {
+          "cwr": {
+            "agree": 117,
+            "credit": 0.42277227722772276,
+            "credit_fraction": "427/1010",
+            "oppose": 195,
+            "tie": 193
+          },
+          "lpi": {
+            "agree": 223,
+            "credit": 0.49207920792079207,
+            "credit_fraction": "497/1010",
+            "oppose": 231,
+            "tie": 51
+          },
+          "words": {
+            "agree": 266,
+            "credit": 0.5287128712871287,
+            "credit_fraction": "267/505",
+            "oppose": 237,
+            "tie": 2
+          }
+        }
+      },
+      "methods": {
+        "direct": {
+          "agree": 299,
+          "credit": 0.5548289738430584,
+          "credit_fraction": "1103/1988",
+          "oppose": 190,
+          "tie": 505
+        },
+        "direct_then_cwr": {
+          "agree": 416,
+          "credit": 0.5155935613682092,
+          "credit_fraction": "1025/1988",
+          "oppose": 385,
+          "tie": 193
+        },
+        "direct_then_lpi": {
+          "agree": 522,
+          "credit": 0.5508048289738431,
+          "credit_fraction": "1095/1988",
+          "oppose": 421,
+          "tie": 51
+        },
+        "direct_then_words": {
+          "agree": 565,
+          "credit": 0.5694164989939637,
+          "credit_fraction": "283/497",
+          "oppose": 427,
+          "tie": 2
+        }
+      },
+      "reference_ties": 71,
+      "strict_pairs": 994
+    },
+    "second": {
+      "direct_first_minus_direct": {
+        "cwr": {
+          "fraction": "-1/26",
+          "value": -0.038461538461538464
+        },
+        "lpi": {
+          "fraction": "45/754",
+          "value": 0.05968169761273209
+        },
+        "words": {
+          "fraction": "57/754",
+          "value": 0.07559681697612732
+        }
+      },
+      "direct_tied_subset": {
+        "pairs": 119,
+        "secondaries": {
+          "cwr": {
+            "agree": 26,
+            "credit": 0.37815126050420167,
+            "credit_fraction": "45/119",
+            "oppose": 55,
+            "tie": 38
+          },
+          "lpi": {
+            "agree": 79,
+            "credit": 0.6890756302521008,
+            "credit_fraction": "82/119",
+            "oppose": 34,
+            "tie": 6
+          },
+          "words": {
+            "agree": 88,
+            "credit": 0.7394957983193278,
+            "credit_fraction": "88/119",
+            "oppose": 31,
+            "tie": 0
+          }
+        }
+      },
+      "methods": {
+        "direct": {
+          "agree": 209,
+          "credit": 0.7122015915119363,
+          "credit_fraction": "537/754",
+          "oppose": 49,
+          "tie": 119
+        },
+        "direct_then_cwr": {
+          "agree": 235,
+          "credit": 0.6737400530503979,
+          "credit_fraction": "254/377",
+          "oppose": 104,
+          "tie": 38
+        },
+        "direct_then_lpi": {
+          "agree": 288,
+          "credit": 0.7718832891246684,
+          "credit_fraction": "291/377",
+          "oppose": 83,
+          "tie": 6
+        },
+        "direct_then_words": {
+          "agree": 297,
+          "credit": 0.7877984084880637,
+          "credit_fraction": "297/377",
+          "oppose": 80,
+          "tie": 0
+        }
+      },
+      "reference_ties": 29,
+      "strict_pairs": 377
+    },
+    "second_different_generator": {
+      "direct_first_minus_direct": {
+        "cwr": {
+          "fraction": "-1/66",
+          "value": -0.015151515151515152
+        },
+        "lpi": {
+          "fraction": "13/297",
+          "value": 0.04377104377104377
+        },
+        "words": {
+          "fraction": "26/297",
+          "value": 0.08754208754208755
+        }
+      },
+      "direct_tied_subset": {
+        "pairs": 66,
+        "secondaries": {
+          "cwr": {
+            "agree": 17,
+            "credit": 0.4318181818181818,
+            "credit_fraction": "19/44",
+            "oppose": 26,
+            "tie": 23
+          },
+          "lpi": {
+            "agree": 44,
+            "credit": 0.696969696969697,
+            "credit_fraction": "23/33",
+            "oppose": 18,
+            "tie": 4
+          },
+          "words": {
+            "agree": 59,
+            "credit": 0.8939393939393939,
+            "credit_fraction": "59/66",
+            "oppose": 7,
+            "tie": 0
+          }
+        }
+      },
+      "methods": {
+        "direct": {
+          "agree": 189,
+          "credit": 0.7474747474747475,
+          "credit_fraction": "74/99",
+          "oppose": 42,
+          "tie": 66
+        },
+        "direct_then_cwr": {
+          "agree": 206,
+          "credit": 0.7323232323232324,
+          "credit_fraction": "145/198",
+          "oppose": 68,
+          "tie": 23
+        },
+        "direct_then_lpi": {
+          "agree": 233,
+          "credit": 0.7912457912457912,
+          "credit_fraction": "235/297",
+          "oppose": 60,
+          "tie": 4
+        },
+        "direct_then_words": {
+          "agree": 248,
+          "credit": 0.835016835016835,
+          "credit_fraction": "248/297",
+          "oppose": 49,
+          "tie": 0
+        }
+      },
+      "reference_ties": 22,
+      "strict_pairs": 297
+    },
+    "second_same_generator": {
+      "direct_first_minus_direct": {
+        "cwr": {
+          "fraction": "-1/8",
+          "value": -0.125
+        },
+        "lpi": {
+          "fraction": "19/160",
+          "value": 0.11875
+        },
+        "words": {
+          "fraction": "1/32",
+          "value": 0.03125
+        }
+      },
+      "direct_tied_subset": {
+        "pairs": 53,
+        "secondaries": {
+          "cwr": {
+            "agree": 9,
+            "credit": 0.3113207547169811,
+            "credit_fraction": "33/106",
+            "oppose": 29,
+            "tie": 15
+          },
+          "lpi": {
+            "agree": 35,
+            "credit": 0.6792452830188679,
+            "credit_fraction": "36/53",
+            "oppose": 16,
+            "tie": 2
+          },
+          "words": {
+            "agree": 29,
+            "credit": 0.5471698113207547,
+            "credit_fraction": "29/53",
+            "oppose": 24,
+            "tie": 0
+          }
+        }
+      },
+      "methods": {
+        "direct": {
+          "agree": 20,
+          "credit": 0.58125,
+          "credit_fraction": "93/160",
+          "oppose": 7,
+          "tie": 53
+        },
+        "direct_then_cwr": {
+          "agree": 29,
+          "credit": 0.45625,
+          "credit_fraction": "73/160",
+          "oppose": 36,
+          "tie": 15
+        },
+        "direct_then_lpi": {
+          "agree": 55,
+          "credit": 0.7,
+          "credit_fraction": "7/10",
+          "oppose": 23,
+          "tie": 2
+        },
+        "direct_then_words": {
+          "agree": 49,
+          "credit": 0.6125,
+          "credit_fraction": "49/80",
+          "oppose": 31,
+          "tie": 0
+        }
+      },
+      "reference_ties": 7,
+      "strict_pairs": 80
+    },
+    "third": {
+      "direct_first_minus_direct": {
+        "cwr": {
+          "fraction": "4/859",
+          "value": 0.004656577415599534
+        },
+        "lpi": {
+          "fraction": "-9/1718",
+          "value": -0.005238649592549476
+        },
+        "words": {
+          "fraction": "9/1718",
+          "value": 0.005238649592549476
+        }
+      },
+      "direct_tied_subset": {
+        "pairs": 230,
+        "secondaries": {
+          "cwr": {
+            "agree": 72,
+            "credit": 0.5173913043478261,
+            "credit_fraction": "119/230",
+            "oppose": 64,
+            "tie": 94
+          },
+          "lpi": {
+            "agree": 103,
+            "credit": 0.48043478260869565,
+            "credit_fraction": "221/460",
+            "oppose": 112,
+            "tie": 15
+          },
+          "words": {
+            "agree": 119,
+            "credit": 0.5195652173913043,
+            "credit_fraction": "239/460",
+            "oppose": 110,
+            "tie": 1
+          }
+        }
+      },
+      "methods": {
+        "direct": {
+          "agree": 454,
+          "credit": 0.6623981373690337,
+          "credit_fraction": "569/859",
+          "oppose": 175,
+          "tie": 230
+        },
+        "direct_then_cwr": {
+          "agree": 526,
+          "credit": 0.6670547147846333,
+          "credit_fraction": "573/859",
+          "oppose": 239,
+          "tie": 94
+        },
+        "direct_then_lpi": {
+          "agree": 557,
+          "credit": 0.6571594877764843,
+          "credit_fraction": "1129/1718",
+          "oppose": 287,
+          "tie": 15
+        },
+        "direct_then_words": {
+          "agree": 573,
+          "credit": 0.6676367869615832,
+          "credit_fraction": "1147/1718",
+          "oppose": 285,
+          "tie": 1
+        }
+      },
+      "reference_ties": 44,
+      "strict_pairs": 859
+    },
+    "third_different_generator": {
+      "direct_first_minus_direct": {
+        "cwr": {
+          "fraction": "-1/1382",
+          "value": -0.000723589001447178
+        },
+        "lpi": {
+          "fraction": "-3/691",
+          "value": -0.004341534008683068
+        },
+        "words": {
+          "fraction": "-3/691",
+          "value": -0.004341534008683068
+        }
+      },
+      "direct_tied_subset": {
+        "pairs": 139,
+        "secondaries": {
+          "cwr": {
+            "agree": 40,
+            "credit": 0.49640287769784175,
+            "credit_fraction": "69/139",
+            "oppose": 41,
+            "tie": 58
+          },
+          "lpi": {
+            "agree": 63,
+            "credit": 0.4784172661870504,
+            "credit_fraction": "133/278",
+            "oppose": 69,
+            "tie": 7
+          },
+          "words": {
+            "agree": 66,
+            "credit": 0.4784172661870504,
+            "credit_fraction": "133/278",
+            "oppose": 72,
+            "tie": 1
+          }
+        }
+      },
+      "methods": {
+        "direct": {
+          "agree": 412,
+          "credit": 0.6968162083936325,
+          "credit_fraction": "963/1382",
+          "oppose": 140,
+          "tie": 139
+        },
+        "direct_then_cwr": {
+          "agree": 452,
+          "credit": 0.6960926193921853,
+          "credit_fraction": "481/691",
+          "oppose": 181,
+          "tie": 58
+        },
+        "direct_then_lpi": {
+          "agree": 475,
+          "credit": 0.6924746743849494,
+          "credit_fraction": "957/1382",
+          "oppose": 209,
+          "tie": 7
+        },
+        "direct_then_words": {
+          "agree": 478,
+          "credit": 0.6924746743849494,
+          "credit_fraction": "957/1382",
+          "oppose": 212,
+          "tie": 1
+        }
+      },
+      "reference_ties": 32,
+      "strict_pairs": 691
+    },
+    "third_same_generator": {
+      "direct_first_minus_direct": {
+        "cwr": {
+          "fraction": "3/112",
+          "value": 0.026785714285714284
+        },
+        "lpi": {
+          "fraction": "-1/112",
+          "value": -0.008928571428571428
+        },
+        "words": {
+          "fraction": "5/112",
+          "value": 0.044642857142857144
+        }
+      },
+      "direct_tied_subset": {
+        "pairs": 91,
+        "secondaries": {
+          "cwr": {
+            "agree": 32,
+            "credit": 0.5494505494505495,
+            "credit_fraction": "50/91",
+            "oppose": 23,
+            "tie": 36
+          },
+          "lpi": {
+            "agree": 40,
+            "credit": 0.4835164835164835,
+            "credit_fraction": "44/91",
+            "oppose": 43,
+            "tie": 8
+          },
+          "words": {
+            "agree": 53,
+            "credit": 0.5824175824175825,
+            "credit_fraction": "53/91",
+            "oppose": 38,
+            "tie": 0
+          }
+        }
+      },
+      "methods": {
+        "direct": {
+          "agree": 42,
+          "credit": 0.5208333333333334,
+          "credit_fraction": "25/48",
+          "oppose": 35,
+          "tie": 91
+        },
+        "direct_then_cwr": {
+          "agree": 74,
+          "credit": 0.5476190476190477,
+          "credit_fraction": "23/42",
+          "oppose": 58,
+          "tie": 36
+        },
+        "direct_then_lpi": {
+          "agree": 82,
+          "credit": 0.5119047619047619,
+          "credit_fraction": "43/84",
+          "oppose": 78,
+          "tie": 8
+        },
+        "direct_then_words": {
+          "agree": 95,
+          "credit": 0.5654761904761905,
+          "credit_fraction": "95/168",
+          "oppose": 73,
+          "tie": 0
+        }
+      },
+      "reference_ties": 12,
+      "strict_pairs": 168
+    },
+    "within_cohort": {
+      "direct_first_minus_direct": {
+        "cwr": {
+          "fraction": "-10/867",
+          "value": -0.011534025374855825
+        },
+        "lpi": {
+          "fraction": "7/578",
+          "value": 0.012110726643598616
+        },
+        "words": {
+          "fraction": "59/3468",
+          "value": 0.017012687427912343
+        }
+      },
+      "direct_tied_subset": {
+        "pairs": 481,
+        "secondaries": {
+          "cwr": {
+            "agree": 131,
+            "credit": 0.4584199584199584,
+            "credit_fraction": "441/962",
+            "oppose": 171,
+            "tie": 179
+          },
+          "lpi": {
+            "agree": 242,
+            "credit": 0.5436590436590436,
+            "credit_fraction": "523/962",
+            "oppose": 200,
+            "tie": 39
+          },
+          "words": {
+            "agree": 268,
+            "credit": 0.5613305613305614,
+            "credit_fraction": "270/481",
+            "oppose": 209,
+            "tie": 4
+          }
+        }
+      },
+      "methods": {
+        "direct": {
+          "agree": 956,
+          "credit": 0.6900230680507498,
+          "credit_fraction": "2393/3468",
+          "oppose": 297,
+          "tie": 481
+        },
+        "direct_then_cwr": {
+          "agree": 1087,
+          "credit": 0.6784890426758939,
+          "credit_fraction": "2353/3468",
+          "oppose": 468,
+          "tie": 179
+        },
+        "direct_then_lpi": {
+          "agree": 1198,
+          "credit": 0.7021337946943483,
+          "credit_fraction": "2435/3468",
+          "oppose": 497,
+          "tie": 39
+        },
+        "direct_then_words": {
+          "agree": 1224,
+          "credit": 0.707035755478662,
+          "credit_fraction": "613/867",
+          "oppose": 506,
+          "tie": 4
+        }
+      },
+      "reference_ties": 103,
+      "strict_pairs": 1734
+    }
+  },
+  "planned_cases": 120,
+  "policy": "ludic_direct_first_tie_break_public_aggregate_v1",
+  "retained_aggregate_sha256": "fe43b340a36878eed411dd17e7f9cdf1ec140217b9cc0afeb10adf6d29823abf",
+  "retrospective_plan_sha256": "5a2994eb0c09543938433a2c55b6a9aa8f13208ce2652eaee32286122a00267c",
+  "same_generator_screen": {
+    "checks": {
+      "at_least_direct_then_lpi": false,
+      "at_least_direct_then_words": false,
+      "gain_vs_direct_at_least_0.02": false
+    },
+    "passed": false
+  }
+}

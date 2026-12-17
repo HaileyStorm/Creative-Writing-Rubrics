@@ -1,0 +1,120 @@
+{
+  "original_local_screen": "failed_unchanged",
+  "original_reader_mean": {
+    "direct": "1167/1348",
+    "direct_then_length": "1141/1348",
+    "direct_then_local": "1173/1348",
+    "strict_pairs": 674,
+    "tied_pairs": 106
+  },
+  "possible_story_pairs": 780,
+  "private_aggregate_sha256": "5c66dc4fca6dabff61e90e5ab0c1a1aba45adb04fd0c44ef275bf8c2ba86dae3",
+  "private_report_sha256": "c2ea388671b2af7f7e0fb7bb60f460489b8d8f9cc388cc3a2c74e525d46e3e68",
+  "ratings": 200,
+  "readers": 19,
+  "stories": 40,
+  "strata": {
+    "common_peers": {
+      "direct_tie_partition": {
+        "direct_then_full": {
+          "agree": 186,
+          "oppose": 100,
+          "tie": 5
+        },
+        "direct_then_local": {
+          "agree": 167,
+          "oppose": 92,
+          "tie": 32
+        }
+      },
+      "distinct_strict_pairs": 643,
+      "excluded_peer_slots": 10,
+      "mean_common_peer_count_on_strict_slots": "4969/1881",
+      "methods": {
+        "direct": {
+          "agree": 1517,
+          "equal_reader_credit": "335742683179937/374115245010000",
+          "oppose": 73,
+          "pooled_slot_credit": "175/198",
+          "tie": 291
+        },
+        "direct_then_full": {
+          "agree": 1703,
+          "equal_reader_credit": "57687309559813/62352540835000",
+          "oppose": 173,
+          "pooled_slot_credit": "379/418",
+          "tie": 5
+        },
+        "direct_then_local": {
+          "agree": 1684,
+          "equal_reader_credit": "114683436139783/124705081670000",
+          "oppose": 165,
+          "pooled_slot_credit": "1700/1881",
+          "tie": 32
+        },
+        "leave_worker_out_peer": {
+          "agree": 1591,
+          "equal_reader_credit": "14289527952567/15588135208750",
+          "oppose": 180,
+          "pooled_slot_credit": "1646/1881",
+          "tie": 110
+        }
+      },
+      "readers_with_pairs": 12,
+      "readers_with_strict_pairs": 10,
+      "strict_slots": 1881,
+      "tied_slots": 754
+    },
+    "other_four": {
+      "direct_tie_partition": {
+        "direct_then_full": {
+          "agree": 187,
+          "oppose": 101,
+          "tie": 5
+        },
+        "direct_then_local": {
+          "agree": 168,
+          "oppose": 93,
+          "tie": 32
+        }
+      },
+      "distinct_strict_pairs": 651,
+      "excluded_peer_slots": 0,
+      "mean_common_peer_count_on_strict_slots": "4969/1889",
+      "methods": {
+        "direct": {
+          "agree": 1523,
+          "equal_reader_credit": "8527609754403793/9502527223254000",
+          "oppose": 73,
+          "pooled_slot_credit": "3339/3778",
+          "tie": 293
+        },
+        "direct_then_full": {
+          "agree": 1710,
+          "equal_reader_credit": "732600149240841/791877268604500",
+          "oppose": 174,
+          "pooled_slot_credit": "3425/3778",
+          "tie": 5
+        },
+        "direct_then_local": {
+          "agree": 1691,
+          "equal_reader_credit": "2912739797006749/3167509074418000",
+          "oppose": 166,
+          "pooled_slot_credit": "1707/1889",
+          "tie": 32
+        },
+        "leave_worker_out_peer": {
+          "agree": 1680,
+          "equal_reader_credit": "6384351141453/6826528177625",
+          "oppose": 162,
+          "pooled_slot_credit": "3407/3778",
+          "tie": 47
+        }
+      },
+      "readers_with_pairs": 12,
+      "readers_with_strict_pairs": 10,
+      "strict_slots": 1889,
+      "tied_slots": 756
+    }
+  }
+}
