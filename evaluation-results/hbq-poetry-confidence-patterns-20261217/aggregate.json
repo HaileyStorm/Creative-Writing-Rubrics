@@ -1,0 +1,144 @@
+{
+  "analyzer_sha256": "eb1c9c813fb6fd7a80981f0698c327e55f4d9e690efdab377ed92bdd4bec517d",
+  "cases": 27,
+  "limits": [
+    "Post-hoc analysis of already-exposed selected development data, not independent confirmation.",
+    "The four comparison leaves include figurative language and may also measure imagery.",
+    "Same verdicts do not establish equal evidence or control what the model considered.",
+    "Confidence is self-reported; reader means are fixed and pairs share poems and readers."
+  ],
+  "pattern_counts": [
+    19,
+    7,
+    1
+  ],
+  "policy": "poetry_confidence_same_verdict_pattern_v1",
+  "prediction_sha256": "939f59370272f692ab37552877f92d1576d2d6e86cd432c7b62c2bb93d690d69",
+  "reference_sha256": "ff552f4492165b0245a2725c1d2c8b904761b93a68fbd44e6e7ac3ede626df45",
+  "same_pattern": {
+    "methods": {
+      "canonical": {
+        "agree": 0,
+        "credit": 0.5,
+        "oppose": 0,
+        "tie": 192
+      },
+      "direct": {
+        "agree": 83,
+        "credit": 0.5859375,
+        "oppose": 50,
+        "tie": 59
+      },
+      "full_confidence": {
+        "agree": 116,
+        "credit": 0.609375,
+        "oppose": 74,
+        "tie": 2
+      },
+      "imagery_confidence": {
+        "agree": 129,
+        "credit": 0.703125,
+        "oppose": 51,
+        "tie": 12
+      },
+      "other_confidence": {
+        "agree": 105,
+        "credit": 0.546875,
+        "oppose": 87,
+        "tie": 0
+      },
+      "words": {
+        "agree": 100,
+        "credit": 0.5911458333333334,
+        "oppose": 65,
+        "tie": 27
+      }
+    },
+    "poem_bootstrap": {
+      "imagery_minus_percentile_95": {
+        "direct": [
+          -0.012953367875647668,
+          0.2515527950310559
+        ],
+        "other_confidence": [
+          -0.03773584905660377,
+          0.34105960264900664
+        ],
+        "words": [
+          -0.06132075471698113,
+          0.28095238095238095
+        ]
+      },
+      "replicates": 4000,
+      "scope": "Poems resampled jointly; reader means and same-pattern eligibility fixed.",
+      "seed": 20261217,
+      "valid": 4000
+    },
+    "possible_pairs": 192,
+    "reader_ties": 0,
+    "strict_pairs": 192
+  },
+  "same_pattern_same_type": {
+    "methods": {
+      "canonical": {
+        "agree": 0,
+        "credit": 0.5,
+        "oppose": 0,
+        "tie": 90
+      },
+      "direct": {
+        "agree": 42,
+        "credit": 0.6166666666666667,
+        "oppose": 21,
+        "tie": 27
+      },
+      "full_confidence": {
+        "agree": 51,
+        "credit": 0.5666666666666667,
+        "oppose": 39,
+        "tie": 0
+      },
+      "imagery_confidence": {
+        "agree": 59,
+        "credit": 0.6944444444444444,
+        "oppose": 24,
+        "tie": 7
+      },
+      "other_confidence": {
+        "agree": 48,
+        "credit": 0.5333333333333333,
+        "oppose": 42,
+        "tie": 0
+      },
+      "words": {
+        "agree": 49,
+        "credit": 0.6055555555555555,
+        "oppose": 30,
+        "tie": 11
+      }
+    },
+    "poem_bootstrap": {
+      "imagery_minus_percentile_95": {
+        "direct": [
+          -0.06923076923076923,
+          0.2413793103448276
+        ],
+        "other_confidence": [
+          -0.07051282051282051,
+          0.3765432098765432
+        ],
+        "words": [
+          -0.12307692307692308,
+          0.2857142857142857
+        ]
+      },
+      "replicates": 4000,
+      "scope": "Poems resampled jointly; reader means and same-pattern eligibility fixed.",
+      "seed": 20261218,
+      "valid": 4000
+    },
+    "possible_pairs": 90,
+    "reader_ties": 0,
+    "strict_pairs": 90
+  }
+}
