@@ -5,11 +5,13 @@ This does not evaluate the writing, change a score, or generate advice.
 from __future__ import annotations
 
 import argparse
+import codecs
 import hashlib
 import json
 import sys
+import unicodedata
 from pathlib import Path
-from typing import Any, Mapping
+from typing import Any, Mapping, Sequence
 
 from .core import HBQError, compiled_questions
 from .strict_input import JSONL_LF_POLICY, load_structured_input, load_verdict_input
@@ -20,7 +22,98 @@ def _canonical_hash(value: Any) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
-def make_findings(compiled: Mapping[str, Any], manifest: Mapping[str, Any], verdicts: Any) -> dict[str, Any]:
+def _bound_sources(
+    config: Mapping[str, Any], supplied: Mapping[str, bytes],
+) -> dict[str, tuple[bytes, str, int]]:
+    contexts = config.get("contexts")
+    if not isinstance(contexts, list):
+        raise ValueError("Run context input records are missing")
+    expected = {"artifact": config.get("artifact")}
+    expected.update({f"context:{i}": record for i, record in enumerate(contexts, 1)})
+    if supplied.keys() != expected.keys():
+        raise ValueError("Supply this run's artifact and all contexts in recorded order")
+    sources = {}
+    for source_id, record in expected.items():
+        raw = supplied[source_id]
+        if (not isinstance(raw, bytes) or not isinstance(record, Mapping)
+                or type(record.get("bytes")) is not int or len(raw) != record["bytes"]
+                or hashlib.sha256(raw).hexdigest() != record.get("sha256")):
+            raise ValueError(f"Source bytes do not match the run: {source_id}")
+        raw.decode("utf-8-sig")
+        bom = len(codecs.BOM_UTF8) if raw.startswith(codecs.BOM_UTF8) else 0
+        sources[source_id] = (raw, record["sha256"], bom)
+    return sources
+
+
+def _index_claims(claims: Sequence[Mapping[str, Any]]) -> dict[tuple[str, int], Mapping[str, Any]]:
+    fields = {"question_id", "evidence_index", "source_id", "source_sha256", "start_byte", "end_byte"}
+    indexed = {}
+    for claim in claims:
+        if (not isinstance(claim, Mapping) or set(claim) != fields
+                or any(not isinstance(claim[key], str) or not claim[key] for key in
+                       ("question_id", "source_id", "source_sha256"))
+                or any(type(claim[key]) is not int for key in ("evidence_index", "start_byte", "end_byte"))
+                or claim["evidence_index"] < 0):
+            raise ValueError("Invalid evidence location claim")
+        key = (claim["question_id"], claim["evidence_index"])
+        if key in indexed:
+            raise ValueError("Duplicate evidence location claim")
+        indexed[key] = claim
+    return indexed
+
+
+def _span(
+    status: str, source_id: str, source: tuple[bytes, str, int], start: int, end: int,
+) -> dict[str, Any]:
+    raw, digest, bom = source
+    char_start = len(raw[bom:start].decode("utf-8"))
+    return {
+        "status": status, "source_id": source_id, "source_sha256": digest,
+        "start_byte": start, "end_byte": end, "start_character": char_start,
+        "end_character": char_start + len(raw[start:end].decode("utf-8")),
+    }
+
+
+def _locate(
+    evidence: Mapping[str, Any], sources: Mapping[str, tuple[bytes, str, int]],
+    claim: Mapping[str, Any] | None,
+) -> dict[str, Any]:
+    quote = evidence.get("exact_quote")
+    if not isinstance(quote, str) or not quote.strip() or {"summary", "quote"}.intersection(evidence):
+        if claim is not None:
+            raise ValueError("Evidence location claims require typed exact quotes")
+        return {"status": "not_checkable"}
+    encoded = quote.encode("utf-8")
+    if claim is not None:
+        source_id = claim["source_id"]
+        if source_id not in sources:
+            return {"status": "claim_mismatch", "reason": "unknown_source"}
+        source = sources[source_id]
+        raw, digest, bom = source
+        if claim["source_sha256"] != digest:
+            return {"status": "claim_mismatch", "reason": "source_digest_differs"}
+        start, end = claim["start_byte"], claim["end_byte"]
+        if not bom <= start < end <= len(raw) or end - start != len(encoded) or raw[start:end] != encoded:
+            return {"status": "claim_mismatch", "reason": "quote_span_differs"}
+        return _span("verified_claim", source_id, source, start, end)
+
+    match = None
+    for source_id, source in sources.items():
+        raw, _, bom = source
+        start = raw.find(encoded, bom)
+        if start < 0:
+            continue
+        if match is not None or raw.find(encoded, start + 1) >= 0:
+            return {"status": "ambiguous"}
+        match = (source_id, source, start, start + len(encoded))
+    return _span("located_unique_unclaimed", *match) if match is not None else {"status": "not_found"}
+
+
+def make_findings(
+    compiled: Mapping[str, Any], manifest: Mapping[str, Any], verdicts: Any, *,
+    source_bytes: Mapping[str, bytes] | None = None,
+    evidence_claims: Sequence[Mapping[str, Any]] = (),
+) -> dict[str, Any]:
     """Join existing verdicts to their exact run-bound questions; retain missingness."""
     config = manifest.get("configuration")
     if not isinstance(config, Mapping) or _canonical_hash(config) != manifest.get("config_sha256"):
@@ -38,6 +131,13 @@ def make_findings(compiled: Mapping[str, Any], manifest: Mapping[str, Any], verd
         raise ValueError("Compiled question identities are ambiguous or incomplete")
     if not isinstance(verdicts, list):
         raise ValueError("Expected a verdict array or JSONL file")
+    if evidence_claims and source_bytes is None:
+        raise ValueError("Evidence location claims require explicit run source bytes")
+    sources = _bound_sources(config, source_bytes) if source_bytes is not None else None
+    run_id = manifest.get("run_id")
+    if sources is not None and (not isinstance(run_id, str) or not run_id.strip()):
+        raise ValueError("Evidence locations require a nonempty manifest run ID")
+    claims = _index_claims(evidence_claims)
     index: dict[str, Mapping[str, Any]] = {}
     for item in verdicts:
         if not isinstance(item, Mapping):
@@ -47,6 +147,8 @@ def make_findings(compiled: Mapping[str, Any], manifest: Mapping[str, Any], verd
             raise ValueError("Duplicate or unexpected verdict identity")
         if item.get("artifact_id") != config.get("artifact_id") or item.get("bundle_id") != config.get("bundle_id"):
             raise ValueError("Verdict artifact or bundle differs from this run")
+        if sources is not None and item.get("run_id") != run_id:
+            raise ValueError("Verdict run ID differs from the manifest")
         if item.get("verdict") not in ("YES", "NO", "NOT_APPLICABLE", "CANNOT_ASSESS"):
             raise ValueError("Unsupported verdict")
         if not isinstance(item.get("evidence"), list) or not isinstance(item.get("note", ""), str):
@@ -62,6 +164,15 @@ def make_findings(compiled: Mapping[str, Any], manifest: Mapping[str, Any], verd
         verdict = index.get(qid)
         state = verdict["verdict"] if verdict is not None else "MISSING"
         counts[state] += 1
+        evidence = verdict["evidence"] if verdict is not None else []
+        if sources is not None:
+            located = []
+            for i, item in enumerate(evidence):
+                if not isinstance(item, Mapping):
+                    raise ValueError("Invalid evidence entry")
+                claim = claims.pop((qid, i), None)
+                located.append({**item, "evidence_location": _locate(item, sources, claim)})
+            evidence = located
         findings.append({
             "question_id": qid,
             "role": row.get("role"),
@@ -69,15 +180,25 @@ def make_findings(compiled: Mapping[str, Any], manifest: Mapping[str, Any], verd
             "question": question["text"],
             "verdict": state,
             "note": verdict.get("note", "") if verdict is not None else "",
-            "evidence": verdict["evidence"] if verdict is not None else [],
+            "evidence": evidence,
         })
-    return {
+    if claims:
+        raise ValueError("Evidence location claim does not identify a recorded evidence item")
+    result = {
         "artifact_id": config.get("artifact_id"),
         "bundle_id": config.get("bundle_id"),
         "counts": counts,
         "findings": findings,
         "interpretation": "These are the judge's recorded observations, not verified facts or instructions to change the work. Missing and unassessed questions are not failures. Evidence and notes may contain private text.",
     }
+    if sources is not None:
+        result["evidence_location_policy"] = "exact_source_spans_v1"
+        result["evidence_location_interpretation"] = (
+            "Locations check exact source bytes only. Matching run IDs does not authenticate supplied verdicts. "
+            "The judge's free-text reference and the quote's support for the verdict remain unverified. "
+            "Explicit locations are caller claims."
+        )
+    return result
 
 
 def _display(value: str) -> str:
@@ -85,16 +206,34 @@ def _display(value: str) -> str:
     return "".join(f"\\u{ord(ch):04x}" if (ord(ch) < 32 and ch not in "\n\t") or 127 <= ord(ch) <= 159 else ch for ch in value)
 
 
+def _display_located(value: str) -> str:
+    # Keep caller/model text distinct from tool-generated status lines.
+    parts = ['"']
+    for ch in value:
+        if ch in '\\"':
+            parts.append("\\" + ch)
+        elif unicodedata.category(ch) in ("Cc", "Cf", "Cs", "Zl", "Zp"):
+            parts.append(f"\\u{ord(ch):04x}" if ord(ch) <= 0xFFFF else f"\\U{ord(ch):08x}")
+        else:
+            parts.append(ch)
+    parts.append('"')
+    return "".join(parts)
+
+
 def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> str:
     """Show review items first, keeping model observations and uncertainty explicit."""
     counts = result["counts"]
+    located = result.get("evidence_location_policy") == "exact_source_spans_v1"
+    display = _display_located if located else _display
     lines = [
-        f"Review notes for {_display(str(result['artifact_id']))} ({_display(str(result['bundle_id']))})",
+        f"Review notes for {display(str(result['artifact_id']))} ({display(str(result['bundle_id']))})",
         "These are the judge's recorded observations, not verified facts or instructions.",
         "Private source text may appear below. Missing and unassessed items are not failures.",
         "",
         "Recorded: " + ", ".join(f"{key} {counts[key]}" for key in counts),
     ]
+    if located:
+        lines.insert(3, result["evidence_location_interpretation"])
     sections = [("NO — review these judgments", "NO"),
                 ("CANNOT_ASSESS — needs context or review", "CANNOT_ASSESS"),
                 ("MISSING — no recorded judgment", "MISSING")]
@@ -106,9 +245,9 @@ def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> 
             continue
         lines.extend(("", title))
         for row in rows:
-            lines.extend((f"- {_display(row['question'])} [{_display(str(row['role']))}; {_display(row['question_id'])}]",))
+            lines.extend((f"- {display(row['question'])} [{display(str(row['role']))}; {display(row['question_id'])}]",))
             if row["note"]:
-                lines.append("  Judge note: " + _display(row["note"]).replace("\n", "\n    "))
+                lines.append("  Judge note: " + display(row["note"]).replace("\n", "\n    "))
             for evidence in row["evidence"]:
                 if not isinstance(evidence, Mapping):
                     raise ValueError("Invalid evidence entry")
@@ -116,7 +255,21 @@ def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> 
                 detail = next((evidence[k] for k in ("exact_quote", "summary", "quote") if k in evidence), "")
                 if not isinstance(reference, str) or not isinstance(detail, str):
                     raise ValueError("Invalid evidence text")
-                lines.append("  Evidence" + (f" ({_display(reference)})" if reference else "") + (f": {_display(detail)}" if detail else ""))
+                lines.append("  Evidence" + (f" ({display(reference)})" if reference else "") + (f": {display(detail)}" if detail else ""))
+                if located:
+                    location = evidence["evidence_location"]
+                    status = location["status"]
+                    label = {
+                        "verified_claim": "Caller claim verified",
+                        "located_unique_unclaimed": "Unique exact occurrence; judge reference unverified",
+                        "claim_mismatch": "Caller claim does not match",
+                        "ambiguous": "Multiple exact occurrences; location unresolved",
+                        "not_found": "Exact quote not found",
+                        "not_checkable": "No typed exact quote to locate",
+                    }[status]
+                    if status in ("verified_claim", "located_unique_unclaimed"):
+                        label += f" ({location['source_id']}, bytes [{location['start_byte']}, {location['end_byte']}))"
+                    lines.append("  Location: " + label)
     if counts["YES"] and not include_yes:
         lines.extend(("", "YES observations are omitted here; add --include-yes or use --json to inspect them."))
     return "\n".join(lines) + "\n"
@@ -129,6 +282,9 @@ def main() -> None:
     parser.add_argument("--verdicts", type=Path, required=True)
     parser.add_argument("--include-yes", action="store_true", help="include YES observations in the text view")
     parser.add_argument("--json", action="store_true", help="output all selected observations as JSON")
+    parser.add_argument("--artifact", type=Path, help="locate evidence against this run-bound artifact")
+    parser.add_argument("--context", type=Path, action="append", default=[], help="run-bound context in recorded order; repeat as needed")
+    parser.add_argument("--evidence-claims", type=Path, help="verify explicit caller source and byte-span claims from JSON")
     args = parser.parse_args()
     try:
         compiled, _ = load_structured_input(args.compiled)
@@ -136,7 +292,20 @@ def main() -> None:
         verdicts, _ = load_verdict_input(args.verdicts, policy=JSONL_LF_POLICY)
         if not isinstance(compiled, Mapping) or not isinstance(manifest, Mapping):
             raise ValueError("Compiled bundle and run manifest must be objects")
-        result = make_findings(compiled, manifest, verdicts)
+        if args.artifact is None and (args.context or args.evidence_claims is not None):
+            raise ValueError("--context and --evidence-claims require --artifact")
+        source_bytes = None
+        if args.artifact is not None:
+            source_bytes = {"artifact": args.artifact.read_bytes()}
+            source_bytes.update({f"context:{i}": path.read_bytes() for i, path in enumerate(args.context, 1)})
+        claims = []
+        if args.evidence_claims is not None:
+            record, _ = load_structured_input(args.evidence_claims)
+            if (not isinstance(record, Mapping) or set(record) != {"policy", "claims"}
+                    or record["policy"] != "exact_source_spans_v1" or not isinstance(record["claims"], list)):
+                raise ValueError("Invalid evidence-claims document")
+            claims = record["claims"]
+        result = make_findings(compiled, manifest, verdicts, source_bytes=source_bytes, evidence_claims=claims)
         output = (json.dumps(result, ensure_ascii=True, indent=2, allow_nan=False) + "\n"
                   if args.json else format_findings(result, include_yes=args.include_yes))
         sys.stdout.buffer.write(output.encode("utf-8"))

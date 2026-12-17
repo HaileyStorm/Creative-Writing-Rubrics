@@ -241,6 +241,41 @@ it does not change the score, establish human alignment or generate advice.
 Its output can contain private source excerpts and should be handled like the
 run directory.
 
+To add exact quote locations, pass `--artifact FILE` and repeat `--context FILE`
+for every context in the recorded order. Files must match the run's byte
+lengths and hashes. The view reports a unique occurrence as unclaimed, reports
+repeated or absent quotes without choosing a location, and does not locate
+summaries or legacy untyped quotes.
+
+To check a caller's claimed location, also pass `--evidence-claims claims.json`:
+
+```json
+{
+  "policy": "exact_source_spans_v1",
+  "claims": [{
+    "question_id": "your.question.id",
+    "evidence_index": 0,
+    "source_id": "artifact",
+    "source_sha256": "the run input's SHA-256",
+    "start_byte": 12,
+    "end_byte": 30
+  }]
+}
+```
+
+Use the question ID and zero-based evidence index, and `artifact` or
+`context:1`, `context:2`, etc. A bad claim stays a mismatch even when the same
+quote occurs elsewhere. JSON output includes verified or uniquely located
+half-open byte and character ranges. Byte offsets include any initial UTF-8
+BOM; character offsets count decoded Unicode code points after the BOM, with
+line endings and other characters left unchanged. This verifies the quote's
+bytes at a caller-specified location. Location mode requires each supplied
+verdict's run ID to match the manifest's nonempty run ID; matching IDs do not
+authenticate the verdicts as outputs of that run. The check does not verify
+the judge's free-text reference, establish what the judge saw, or show that
+the quote supports the verdict. The text view quotes supplied text and visibly
+escapes line breaks and formatting controls. Verdicts and scores are unchanged.
+
 ## Long-form work
 
 `cwr longform` automates the protocol while keeping every phase inspectable and resumable:
