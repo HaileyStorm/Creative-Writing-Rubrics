@@ -54,3 +54,17 @@ A 4,000-draw paired poem bootstrap gives a conditional 95% interval for direct m
 hash-pinned private analysis; this projection does not replay native receipts
 or reconstruct the private source joins. The original local analysis performed
 those checks.
+
+## Agreement with individual readers
+
+As a post-hoc sensitivity, the original 27-poem predictions were compared with each of the 51 behavioral readers separately. Among 17,901 possible reader–poem-pair slots, 1,014 lacked at least one reader rating and 5,118 were reader ties, leaving 11,769 strict slots. For a given reader and pair, the peer comparator averages only other readers who rated both poems; each such comparison has 43–50 peers. This comparator has substantially more human observations than any one model output.
+
+| Method | Agree | Model tie | Oppose | Pooled credit | Equal-reader credit |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| CWR image | 741 | 10,818 | 210 | 0.5226 | 0.5231 |
+| Direct vividness | 4,912 | 3,422 | 3,435 | 0.5627 | 0.5610 |
+| Sensory specificity | 3,290 | 5,532 | 2,947 | 0.5146 | 0.5180 |
+| Word count | 5,145 | 1,556 | 5,068 | 0.5033 | 0.5026 |
+| Other-reader mean | 7,555 | 169 | 4,045 | 0.6491 | 0.6443 |
+
+A descriptive 4,000-draw reader bootstrap for equal-reader direct-minus-CWR gives [0.0098, 0.0665]; direct-minus-other-reader mean is [−0.1173, −0.0477]. It resamples readers, not the 27 poems; the repeated readers, shared poems and overlapping peer groups make these ranges conditional on this panel, not general-population uncertainty. The peer mean is a descriptive multi-reader reference, not a human performance ceiling. The same prior exposure, possible differences in presentation, and imagery-versus-specificity construct caveats apply. No new model calls were made. [Aggregate](individual-reader-aggregate-v1.json) and [reproducer](individual_reader_comparison.py) retain no individual reader scores or poem text; reproduction requires the private original inputs.

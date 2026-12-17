@@ -1,0 +1,85 @@
+{
+  "direct_minus_other_equal_reader_bootstrap_95": {
+    "cwr": [
+      0.009833467698229613,
+      0.0664642263760686
+    ],
+    "other_readers": [
+      -0.1172568450043614,
+      -0.04770252139387605
+    ],
+    "sensory": [
+      0.02415418875351792,
+      0.0615576230036004
+    ],
+    "words": [
+      0.022759543840135357,
+      0.09630101843116577
+    ]
+  },
+  "equal_reader_credit": {
+    "cwr": 0.5231355625087064,
+    "direct": 0.5610409439821853,
+    "other_readers": 0.6443172932036249,
+    "sensory": 0.5179581185353122,
+    "words": 0.5026170384938696
+  },
+  "limitations": [
+    "Post-hoc development on the same 27 poems and 51 participants",
+    "Reader bootstrap resamples readers but not poems; readers and poems are shared",
+    "The peer reference averages other readers who rated both poems; it uses many more ratings than one model output",
+    "Model and reader presentation may differ; imagery and textual specificity are related, not identical",
+    "No source text, individual rating, or participant identifier is included"
+  ],
+  "matched_peer_count_max": 50,
+  "matched_peer_count_min": 43,
+  "missing_reader_pair_slots": 1014,
+  "plan_sha256": "1853f3634f7e4296622dcc8f4829b61310389c5880c290fd4f5ee88ff8350270",
+  "planned_poems": 27,
+  "planned_readers": 51,
+  "policy": "poetry_sensory_individual_readers_v1",
+  "pooled": {
+    "cwr": {
+      "agree": 741,
+      "credit": 0.5225592658679582,
+      "n": 11769,
+      "oppose": 210,
+      "ties": 10818
+    },
+    "direct": {
+      "agree": 4912,
+      "credit": 0.562749596397315,
+      "n": 11769,
+      "oppose": 3435,
+      "ties": 3422
+    },
+    "other_readers": {
+      "agree": 7555,
+      "credit": 0.649120570991588,
+      "n": 11769,
+      "oppose": 4045,
+      "ties": 169
+    },
+    "sensory": {
+      "agree": 3290,
+      "credit": 0.5145721811538788,
+      "n": 11769,
+      "oppose": 2947,
+      "ties": 5532
+    },
+    "words": {
+      "agree": 5145,
+      "credit": 0.5032713059733197,
+      "n": 11769,
+      "oppose": 5068,
+      "ties": 1556
+    }
+  },
+  "possible_reader_pairs": 17901,
+  "predictions_sha256": "939f59370272f692ab37552877f92d1576d2d6e86cd432c7b62c2bb93d690d69",
+  "projector_sha256": "80a903c46ebd3235f74ad129700a953eb461571ece65d44936ff96624c9a5b8c",
+  "reader_means_sha256": "ff552f4492165b0245a2725c1d2c8b904761b93a68fbd44e6e7ac3ede626df45",
+  "reader_ties": 5118,
+  "readers_with_strict_pairs": 51,
+  "strict_slots_excluded_for_missing_peers": 0
+}
