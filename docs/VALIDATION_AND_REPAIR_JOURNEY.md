@@ -541,10 +541,13 @@ and native endpoint-contact cardinality remains unproven.
 
 ## Fresh96 confirmation: smaller edits transfer again
 
-After Desc18, we froze baseline versus retained child20 on 32 previously
-untouched Fresh96 items across 16 prompt groups. The candidate and all 64
-payloads were fixed before opening the panel; Sol received those same bytes
-after Grok, without another tuning step.
+After Desc18, we froze baseline versus retained child20 on 32 Fresh96 items
+across 16 prompt groups from the designated held-out split. Sol received the
+same 64 frozen payloads after Grok, without another tuning step. The local
+schedule contains reference targets, although the outbound payload excludes
+them; actual prior operator or selection exposure is not independently
+established. The items were subsequently evaluated and are not a fresh
+confirmation set for another candidate. See the [current exposure status](RESULTS.md#fresh96-confirmation-the-retained-smaller-edit-holds-on-sol).
 
 The [Grok confirmation](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/b4ba4c5d2963040ffc6f26010de089e21331a0b4/evaluation-results/hbq-human-alignment-optimizer-v10-fresh96-confirmation-grok-result-v1)
 reduced equal-group MAE from 1.045139 to 0.745660 (28.6545%), improving 15

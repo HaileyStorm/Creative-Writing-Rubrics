@@ -268,19 +268,25 @@ DSPy/Optuna remain development-only and have no runtime selection authority.
 ### Fresh96 confirmation: the retained smaller edit holds on Sol
 
 The [frozen Fresh96 panel](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/b4ba4c5d2963040ffc6f26010de089e21331a0b4/evaluation-results/hbq-human-alignment-optimizer-v10-fresh96-confirmation-candidates-v1)
-compared the baseline with retained child20 on 32 then-held-out items in 16 prompt
-groups. Both endpoints received the same 64 frozen payloads; no prompt was
-retuned after the Grok result.
+compared the baseline with retained child20 on 32 items in 16 prompt groups from
+the designated held-out split. Both endpoints received the same 64 frozen
+payloads; no prompt was retuned after the Grok result. The local frozen schedule
+contains reference targets. The constructor excludes targets from outbound
+payloads, but the available evidence does not establish whether the targets
+were exposed to an operator or selection process before evaluation.
 
-**Status correction, November 10, 2026:** The earlier [Fresh96 split
+**Exposure status, updated December 15, 2026:** The earlier [Fresh96 split
 description](../evaluation-results/hbq-human-alignment-hanna96-fresh-split-v1/README.md)
 describes both private partitions as unopened at the time of that package. The
 32-item future-confirmation partition was subsequently used in the V10 studies
-linked below and is not untouched confirmation for another candidate. The separate
-50-item reserve's exposure status is unresolved. The split's `--verify` command
-reads the private freeze and reconstructs targets for both private partitions; it
-is not a score-blind readiness check. Source inspection alone does not establish
-whether any reserve targets reached a person, model, log, or selection process.
+linked below and is not untouched confirmation for another candidate. Selected
+reference means from 24 of the 25 reserve groups were later used in a development
+analysis. A subsequent third-party-prediction comparison decoded rows containing
+human-score fields for a story in the remaining group; those fields were not
+independently reconciled to the original annotations. The reserve is therefore
+not an unopened confirmation cohort. See the split description for the exact
+exposure history. The split's `--verify` command reads the private freeze and
+reconstructs targets; it is not a score-blind readiness check.
 
 | Endpoint | Baseline MAE | Child20 MAE | Relative reduction | Group wins / ties / losses |
 | --- | ---: | ---: | ---: | ---: |
