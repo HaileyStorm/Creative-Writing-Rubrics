@@ -256,11 +256,15 @@ validation. Endpoint results were not pooled.
 | Fresh88 confirmation — Grok | 8 / 38 | `1.256944` | `0.937500` | `25.414%` MAE reduction. |
 | Fresh88 confirmation — Sol | 8 / 38 | `1.426736` | `1.243924` | `12.813%` MAE reduction. |
 
-The confirmation partition comprises 19 untouched Fresh88 items, eight prompt
+The designated confirmation partition comprises 19 Fresh88 items, eight prompt
 groups, and 38 endpoint-neutral logical cells; each endpoint ran its own frozen
-38-cell schedule. It is held out within Fresh88 only:
-these measurements do not establish endpoint interchangeability, runtime or
-prompt promotion, or general literary validity. The Grok baseline has two
+38-cell schedule. The freeze source checks the committed candidate-selection
+evidence before reconstructing the confirmation references into its local
+schedule. The source ordering does not independently establish whether an
+operator or selection process had previously accessed those references. The
+partition was subsequently evaluated and is not unused confirmation for another
+candidate. These measurements do not establish endpoint interchangeability,
+runtime or prompt promotion, or general literary validity. The Grok baseline has two
 cells with incomplete dimension coverage; both descendant cells are complete.
 Native endpoint/contact cardinality remains unproven for both endpoints.
 DSPy/Optuna remain development-only and have no runtime selection authority.

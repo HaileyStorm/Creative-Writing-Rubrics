@@ -241,7 +241,7 @@ result](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/b4ba4c5d296
 and reduced Sol MAE from 1.2476 to 1.0675 (14.44%) in the [separate Sol
 validation](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/b4ba4c5d2963040ffc6f26010de089e21331a0b4/evaluation-results/hbq-human-alignment-optimizer-v5-f20-broader-development-sol-result-v1/README.md).
 That did not license a pooled number or a runtime switch. It earned an
-untouched eight-group Fresh88 confirmation split.
+designated eight-group Fresh88 confirmation split.
 
 The confirmation held in the same direction: Grok moved from 1.2569 to 0.9375
 (25.414%) in its [confirmation replay](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/b4ba4c5d2963040ffc6f26010de089e21331a0b4/evaluation-results/hbq-human-alignment-optimizer-v5-f20-confirmation-grok-replay-v2-native-json-normalization/README.md),
@@ -434,8 +434,8 @@ when a smaller claim has genuinely earned it.
 
 ## HANNA: a promising cross-model checkpoint, then a smaller next step
 
-The first meaningful Fresh88 confirmation checkpoint held on the untouched
-split: Grok reduced MAE by **25.41%** and Sol independently reduced it by
+The first Fresh88 confirmation checkpoint held on the designated
+held-out split: Grok reduced MAE by **25.41%** and Sol independently reduced it by
 **12.81%**. That was the evidence worth pursuing—not a reason to declare the
 alignment problem solved. The subsequent work stayed on the development split
 and kept endpoints separate so that a fast Grok iteration could become a Sol
@@ -449,9 +449,10 @@ reached **0.8254** (**3.26% lower**) and the dimension-isolation child reached
 was rejected. Both surviving children passed all six frozen robustness
 settings; a replayed 24-trial Optuna grid and four zero-LM DSPy evidence
 examples froze them before Sol. This is useful movement, not a confirmation
-result: Sol has not yet vetoed or retained either child, confirmation remains
-unopened, no endpoint scores are pooled, and the 52 lifecycle receipts do not
-prove native endpoint-contact cardinality.
+result: at that checkpoint Sol had not yet vetoed or retained either child,
+and neither child had been evaluated on the confirmation split. No endpoint
+scores are pooled, and the 52 lifecycle receipts do not prove native
+endpoint-contact cardinality.
 
 The [matched desc16 Sol veto](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/b4ba4c5d2963040ffc6f26010de089e21331a0b4/evaluation-results/hbq-human-alignment-optimizer-v7-desc16-referent-evidence-sol-veto-result-v1/README.md)
 closed that small development branch cleanly. Neither Grok qualifier beat the
@@ -461,10 +462,13 @@ The former also carried one false Empathy-coverage flag, so it could not supply
 clean positive Sol evidence even apart from its higher error. Both were vetoed;
 child20 remains the retained development profile and Sol introduced no favored
 replacement. This is a useful negative check on a promising Grok direction,
-not a reversal of the earlier Fresh88 confirmation checkpoint: that untouched
-split still recorded the separate **25.41% Grok** and **12.81% Sol** reductions.
-The endpoint metrics are not pooled, confirmation stays unopened, and there is
-still no promotion, runtime, or generalization claim. All 26 local Sol
+not a reversal of the earlier Fresh88 confirmation checkpoint: that split
+recorded the separate **25.41% Grok** and **12.81% Sol** reductions. The freeze
+source checks candidate-selection evidence before reconstructing reference
+targets into the local schedule, but prior operator or selection exposure is
+not independently established. The earlier partition was already evaluated;
+the later children were not evaluated against it. The endpoint metrics are not
+pooled, and there is still no promotion, runtime, or generalization claim. All 26 local Sol
 lifecycle receipts replayed, while native endpoint-contact cardinality remains
 unproven.
 
