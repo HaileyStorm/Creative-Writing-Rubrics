@@ -1,0 +1,142 @@
+{
+  "all_pairs": 66,
+  "cases": 12,
+  "human_ties": 21,
+  "input_sha256": {
+    "first": "4ebd9c4b3eed0b2a8e71425caf0e00614314c68d1ea70a39edf62048e8ae47e6",
+    "plan": "18cc8f39b2c8bb61dfbd70aea66e36e8f9258fa21ccdddefe7c8f13c84f49f63",
+    "reference": "81b55120a400ad64035c8c8507bf92780b6366a4c36d693243aa2d9343239652",
+    "repeat": "590d27927a27ac3da7b30d2c27d6f3ce05904acba78aa5d32dc00cbd37997372"
+  },
+  "limitations": "Post-hoc selected sample; shared stories and raters; same-model passes. Fractional threshold ties are expected values, not observed deterministic outcomes.",
+  "methods": {
+    "canonical": {
+      "both_passes_agree": {
+        "correct": 30,
+        "shown": 34,
+        "withheld": 11,
+        "wrong": 4
+      },
+      "cross_tab": {
+        "both_tie": {
+          "first_correct": 0,
+          "first_tie": 9,
+          "first_wrong": 0
+        },
+        "first_tie": {
+          "first_correct": 0,
+          "first_tie": 0,
+          "first_wrong": 0
+        },
+        "reversed": {
+          "first_correct": 0,
+          "first_tie": 0,
+          "first_wrong": 0
+        },
+        "same": {
+          "first_correct": 30,
+          "first_tie": 0,
+          "first_wrong": 4
+        },
+        "second_tie": {
+          "first_correct": 0,
+          "first_tie": 0,
+          "first_wrong": 2
+        }
+      },
+      "direct_single_gap_control": {
+        "boundary_fraction": "1/6",
+        "expected_correct_fraction": "179/6",
+        "expected_wrong_fraction": "25/6",
+        "shown": 34,
+        "threshold_gap": "12"
+      }
+    },
+    "direct": {
+      "both_passes_agree": {
+        "correct": 38,
+        "shown": 44,
+        "withheld": 1,
+        "wrong": 6
+      },
+      "cross_tab": {
+        "both_tie": {
+          "first_correct": 0,
+          "first_tie": 0,
+          "first_wrong": 0
+        },
+        "first_tie": {
+          "first_correct": 0,
+          "first_tie": 0,
+          "first_wrong": 0
+        },
+        "reversed": {
+          "first_correct": 1,
+          "first_tie": 0,
+          "first_wrong": 0
+        },
+        "same": {
+          "first_correct": 38,
+          "first_tie": 0,
+          "first_wrong": 6
+        },
+        "second_tie": {
+          "first_correct": 0,
+          "first_tie": 0,
+          "first_wrong": 0
+        }
+      },
+      "direct_single_gap_control": {
+        "boundary_fraction": "1/2",
+        "expected_correct_fraction": "77/2",
+        "expected_wrong_fraction": "11/2",
+        "shown": 44,
+        "threshold_gap": "2"
+      }
+    },
+    "projection": {
+      "both_passes_agree": {
+        "correct": 39,
+        "shown": 44,
+        "withheld": 1,
+        "wrong": 5
+      },
+      "cross_tab": {
+        "both_tie": {
+          "first_correct": 0,
+          "first_tie": 0,
+          "first_wrong": 0
+        },
+        "first_tie": {
+          "first_correct": 0,
+          "first_tie": 0,
+          "first_wrong": 0
+        },
+        "reversed": {
+          "first_correct": 0,
+          "first_tie": 0,
+          "first_wrong": 1
+        },
+        "same": {
+          "first_correct": 39,
+          "first_tie": 0,
+          "first_wrong": 5
+        },
+        "second_tie": {
+          "first_correct": 0,
+          "first_tie": 0,
+          "first_wrong": 0
+        }
+      },
+      "direct_single_gap_control": {
+        "boundary_fraction": "1/2",
+        "expected_correct_fraction": "77/2",
+        "expected_wrong_fraction": "11/2",
+        "shown": 44,
+        "threshold_gap": "2"
+      }
+    }
+  },
+  "policy": "cohesentia_selective_ordering_v1",
+  "strict_pairs": 45
+}
