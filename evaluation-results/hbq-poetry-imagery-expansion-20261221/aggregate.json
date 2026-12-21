@@ -1,0 +1,96 @@
+{
+  "analyzer_sha256": "6a0d23e7c3a1e40f1c526c098a2a18e3c6cd8e86863fc9a9cba4ceee534af306",
+  "common_poems": 28,
+  "common_strict_reader_pairs": 377,
+  "development_screen": "pass",
+  "direct_minus": {
+    "cwr": 0.05305039787798409,
+    "words": 0.023872679045092837
+  },
+  "execution_instruction_sha256": "1f7bd2e2a34438f53f37ee0d4d8707a5b16cd9393465ab7fdf17fbc2b6d58e40",
+  "freezer_sha256": "6f5626b2b556b1afa6632c124c6ae6b6409d6065b18ad24fa36357f35585d8bb",
+  "frozen_plan_instruction_sha256": "6678ade33c4f70af98973dd01c5f0e88b2cba8b21cc2c4aa17cba520fd330d36",
+  "joint_bootstrap": {
+    "direct_minus_percentile_95": {
+      "cwr": [
+        -0.06420765027322405,
+        0.1721763085399449
+      ],
+      "words": [
+        -0.17123287671232876,
+        0.20901639344262296
+      ]
+    },
+    "replicates": 2000,
+    "seed": 20261217,
+    "undefined": 0,
+    "unit": "poems and reader identities jointly",
+    "valid": 2000
+  },
+  "limitations": [
+    "Same-source development; previous results and source aesthetic data were exposed.",
+    "Common support may omit held cases; individual poems and readers are not independent.",
+    "Unstratified crossed bootstrap is conditional on observed poems/readers; it is not calibrated to the fixed type/block design and does not certify a new population.",
+    "CWR image subscore is not full-system quality; no individual source, score or reader data is published."
+  ],
+  "methods": {
+    "cwr": {
+      "agree": 18,
+      "credit": 0.5119363395225465,
+      "reverse": 9,
+      "ties": 350
+    },
+    "direct": {
+      "agree": 161,
+      "credit": 0.5649867374005305,
+      "reverse": 112,
+      "ties": 104
+    },
+    "words": {
+      "agree": 182,
+      "credit": 0.5411140583554377,
+      "reverse": 151,
+      "ties": 44
+    }
+  },
+  "model_arm_dispositions": {
+    "cwr": {
+      "SCORED": 28
+    },
+    "direct": {
+      "admitted": 28
+    }
+  },
+  "plan_sha256": "b6fb7e9028a7afb6c43a521be8150146c8d15a8aed7cc792c0503838452ab520",
+  "planned_pairs": 378,
+  "planned_poems": 28,
+  "policy": "on006648_imagery_expansion_aggregate_v1",
+  "predictions_sha256": "82380c962d2b3892b949ee8f77f242569016bdce2b34789b23b17b118acf7817",
+  "reader_dispositions": {
+    "no_joined_row": 44,
+    "valid": 1384
+  },
+  "reader_ties": 1,
+  "references_sha256": "6314498344bce861a89f67cc3c97ef3f018fbe7d901431cb31775ee150b0d1ba",
+  "scale": {
+    "cwr": {
+      "available": 28,
+      "ceiling": 27,
+      "floor": 0,
+      "near_ceiling": 27,
+      "near_floor": 0
+    },
+    "direct": {
+      "available": 28,
+      "ceiling": 0,
+      "floor": 0,
+      "near_ceiling": 0,
+      "near_floor": 0
+    }
+  },
+  "valid_reader_ratings": 1384,
+  "valid_readers_per_model_complete_poem": {
+    "max": 51,
+    "min": 47
+  }
+}

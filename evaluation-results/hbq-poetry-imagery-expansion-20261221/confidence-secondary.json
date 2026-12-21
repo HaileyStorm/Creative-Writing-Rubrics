@@ -1,0 +1,73 @@
+{
+  "analyzer_sha256": "86526dc662451a228a4d3d7276983339c02a24abc868b43c6251a0e9346f428d",
+  "common_poems": 28,
+  "confidence_minus": {
+    "canonical": 0.07957559681697612,
+    "direct": 0.026525198938992044,
+    "words": 0.050397877984084884
+  },
+  "execution_instruction_sha256": "1f7bd2e2a34438f53f37ee0d4d8707a5b16cd9393465ab7fdf17fbc2b6d58e40",
+  "freezer_sha256": "6f5626b2b556b1afa6632c124c6ae6b6409d6065b18ad24fa36357f35585d8bb",
+  "frozen_plan_instruction_sha256": "6678ade33c4f70af98973dd01c5f0e88b2cba8b21cc2c4aa17cba520fd330d36",
+  "limits": [
+    "Same-source development after earlier study exposure; not independent confirmation.",
+    "Self-reported confidence is not calibrated or a validated replacement.",
+    "This six-leaf projection is not a full-rubric score."
+  ],
+  "methods": {
+    "canonical": {
+      "agree": 18,
+      "credit": 0.5119363395225465,
+      "oppose": 9,
+      "tie": 350
+    },
+    "confidence": {
+      "agree": 223,
+      "credit": 0.5915119363395226,
+      "oppose": 154,
+      "tie": 0
+    },
+    "direct": {
+      "agree": 161,
+      "credit": 0.5649867374005305,
+      "oppose": 112,
+      "tie": 104
+    },
+    "words": {
+      "agree": 182,
+      "credit": 0.5411140583554377,
+      "oppose": 151,
+      "tie": 44
+    }
+  },
+  "plan_sha256": "b6fb7e9028a7afb6c43a521be8150146c8d15a8aed7cc792c0503838452ab520",
+  "planned_poems": 28,
+  "poem_bootstrap": {
+    "confidence_minus_percentile_95": {
+      "canonical": [
+        -0.03611111111111111,
+        0.1978021978021978
+      ],
+      "direct": [
+        -0.11911357340720222,
+        0.16434540389972144
+      ],
+      "words": [
+        -0.1340782122905028,
+        0.2328767123287671
+      ]
+    },
+    "limits": "Conditional on observed reader means; readers are not resampled.",
+    "replicates": 4000,
+    "seed": 20261217,
+    "undefined": 0,
+    "valid": 4000
+  },
+  "policy": "on006648_confidence_secondary_v1",
+  "predictions_sha256": "82380c962d2b3892b949ee8f77f242569016bdce2b34789b23b17b118acf7817",
+  "protocol_sha256": "b6d60ecff09d19e05ce0d1b88dbb71470265bf545e64c0ea0b7f75540115f620",
+  "reader_ties": 1,
+  "references_sha256": "6314498344bce861a89f67cc3c97ef3f018fbe7d901431cb31775ee150b0d1ba",
+  "secondary_screen": "pass",
+  "strict_pairs": 377
+}
