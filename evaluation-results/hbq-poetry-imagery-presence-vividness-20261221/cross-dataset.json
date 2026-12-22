@@ -1,0 +1,433 @@
+{
+  "analyzer_sha256": "e86e1a4f624f160ed55ee31f29710d973ce812aa37b20951b169ce1241c74fcb",
+  "comparisons": {
+    "confidence_vs_canonical": {
+      "differences": {
+        "chaudhuri_25": 0.086957,
+        "french_19": -0.012346,
+        "on006648_earlier_26_all_pairs": 0.12037,
+        "on006648_expansion_28": 0.079576,
+        "on006648_sensory_27": 0.15812
+      },
+      "equal": [],
+      "higher": [
+        "on006648_sensory_27",
+        "on006648_expansion_28",
+        "on006648_earlier_26_all_pairs",
+        "chaudhuri_25"
+      ],
+      "lower": [
+        "french_19"
+      ]
+    },
+    "confidence_vs_direct": {
+      "differences": {
+        "chaudhuri_25": -0.200669,
+        "french_19": -0.20679,
+        "on006648_earlier_26_all_pairs": 0.121914,
+        "on006648_expansion_28": 0.026525,
+        "on006648_sensory_27": 0.082621
+      },
+      "equal": [],
+      "higher": [
+        "on006648_sensory_27",
+        "on006648_expansion_28",
+        "on006648_earlier_26_all_pairs"
+      ],
+      "lower": [
+        "chaudhuri_25",
+        "french_19"
+      ]
+    },
+    "confidence_vs_words": {
+      "differences": {
+        "chaudhuri_25": -0.168896,
+        "french_19": -0.135802,
+        "on006648_expansion_28": 0.050398,
+        "on006648_sensory_27": 0.152422
+      },
+      "equal": [],
+      "higher": [
+        "on006648_sensory_27",
+        "on006648_expansion_28"
+      ],
+      "lower": [
+        "chaudhuri_25",
+        "french_19"
+      ]
+    },
+    "direct_vs_canonical": {
+      "differences": {
+        "chaudhuri_25": 0.287625,
+        "french_19": 0.194444,
+        "on006648_earlier_26_all_pairs": -0.001543,
+        "on006648_expansion_28": 0.05305,
+        "on006648_sensory_27": 0.075499,
+        "porter_machery_10": 0.111111
+      },
+      "equal": [],
+      "higher": [
+        "on006648_sensory_27",
+        "on006648_expansion_28",
+        "chaudhuri_25",
+        "porter_machery_10",
+        "french_19"
+      ],
+      "lower": [
+        "on006648_earlier_26_all_pairs"
+      ]
+    },
+    "direct_vs_words": {
+      "differences": {
+        "chaudhuri_25": 0.031773,
+        "french_19": 0.070988,
+        "on006648_expansion_28": 0.023873,
+        "on006648_sensory_27": 0.069801,
+        "porter_machery_10": -0.1
+      },
+      "equal": [],
+      "higher": [
+        "on006648_sensory_27",
+        "on006648_expansion_28",
+        "chaudhuri_25",
+        "french_19"
+      ],
+      "lower": [
+        "porter_machery_10"
+      ]
+    }
+  },
+  "limits": [
+    "Panels differ in source, construct, language, scale, prior exposure and analysis timing; the French imagination panel is not an English imagery replication.",
+    "Credits are descriptive ordering statistics on dependent pairs with shared readers and poems; no pooled significance test or overall winner is claimed.",
+    "The earlier 26-poem all-pairs view was post hoc; its original 12-pair matched subset is reported separately.",
+    "Means and intervals for panel-level uncertainty remain in each original report; this synthesis verifies published arithmetic only."
+  ],
+  "panel_order": [
+    "on006648_sensory_27",
+    "on006648_expansion_28",
+    "on006648_earlier_26_all_pairs",
+    "chaudhuri_25",
+    "porter_machery_10",
+    "french_19"
+  ],
+  "panels": {
+    "chaudhuri_25": {
+      "cases": 25,
+      "criterion_states": {
+        "compression": {
+          "YES": 25
+        },
+        "diction": {
+          "NO": 1,
+          "YES": 24
+        },
+        "figurative": {
+          "NO": 1,
+          "NOT_APPLICABLE": 1,
+          "YES": 23
+        },
+        "image_concrete": {
+          "NOT_APPLICABLE": 2,
+          "YES": 23
+        },
+        "image_relation": {
+          "NOT_APPLICABLE": 1,
+          "YES": 24
+        },
+        "no_cliche": {
+          "NO": 7,
+          "YES": 18
+        }
+      },
+      "language": "English",
+      "methods": {
+        "canonical": {
+          "agree": 61,
+          "oppose": 88,
+          "ordering_credit": 0.45484949832775917,
+          "tie": 150
+        },
+        "confidence": {
+          "agree": 162,
+          "oppose": 137,
+          "ordering_credit": 0.5418060200668896,
+          "tie": 0
+        },
+        "direct": {
+          "agree": 192,
+          "oppose": 47,
+          "ordering_credit": 0.7424749163879598,
+          "tie": 60
+        },
+        "words": {
+          "agree": 210,
+          "oppose": 84,
+          "ordering_credit": 0.7107023411371237,
+          "tie": 5
+        }
+      },
+      "reader_focus": "vividness",
+      "reader_ties": 1,
+      "strict_pairs": 299
+    },
+    "french_19": {
+      "cases": 19,
+      "criterion_states": {
+        "compression": {
+          "NO": 17,
+          "YES": 2
+        },
+        "diction": {
+          "NO": 19
+        },
+        "figurative": {
+          "NO": 7,
+          "NOT_APPLICABLE": 4,
+          "YES": 8
+        },
+        "image_concrete": {
+          "NO": 3,
+          "NOT_APPLICABLE": 1,
+          "YES": 15
+        },
+        "image_relation": {
+          "NO": 5,
+          "NOT_APPLICABLE": 1,
+          "YES": 13
+        },
+        "no_cliche": {
+          "NO": 19
+        }
+      },
+      "language": "French",
+      "methods": {
+        "canonical": {
+          "agree": 63,
+          "oppose": 69,
+          "ordering_credit": 0.48148148148148145,
+          "tie": 30
+        },
+        "confidence": {
+          "agree": 76,
+          "oppose": 86,
+          "ordering_credit": 0.4691358024691358,
+          "tie": 0
+        },
+        "direct": {
+          "agree": 85,
+          "oppose": 28,
+          "ordering_credit": 0.6759259259259259,
+          "tie": 49
+        },
+        "words": {
+          "agree": 95,
+          "oppose": 61,
+          "ordering_credit": 0.6049382716049383,
+          "tie": 6
+        }
+      },
+      "reader_focus": "imagination",
+      "reader_ties": 9,
+      "strict_pairs": 162
+    },
+    "on006648_earlier_26_all_pairs": {
+      "cases": 26,
+      "language": "English",
+      "methods": {
+        "canonical": {
+          "agree": 7,
+          "oppose": 18,
+          "ordering_credit": 0.48302469135802467,
+          "tie": 299
+        },
+        "confidence": {
+          "agree": 195,
+          "oppose": 128,
+          "ordering_credit": 0.6033950617283951,
+          "tie": 1
+        },
+        "direct": {
+          "agree": 115,
+          "oppose": 127,
+          "ordering_credit": 0.48148148148148145,
+          "tie": 82
+        }
+      },
+      "original_matched_subset_12": {
+        "canonical": {
+          "agree": 1,
+          "oppose": 0,
+          "ordering_credit": 0.5416666666666666,
+          "tie": 11
+        },
+        "confidence": {
+          "agree": 6,
+          "oppose": 6,
+          "ordering_credit": 0.5,
+          "tie": 0
+        },
+        "direct": {
+          "agree": 3,
+          "oppose": 6,
+          "ordering_credit": 0.375,
+          "tie": 3
+        }
+      },
+      "reader_focus": "imagery",
+      "reader_ties": 1,
+      "strict_pairs": 324
+    },
+    "on006648_expansion_28": {
+      "cases": 28,
+      "criterion_states": {
+        "compression": {
+          "YES": 28
+        },
+        "diction": {
+          "YES": 28
+        },
+        "figurative": {
+          "NOT_APPLICABLE": 11,
+          "YES": 17
+        },
+        "image_concrete": {
+          "NO": 1,
+          "YES": 27
+        },
+        "image_relation": {
+          "YES": 28
+        },
+        "no_cliche": {
+          "YES": 28
+        }
+      },
+      "language": "English",
+      "methods": {
+        "canonical": {
+          "agree": 18,
+          "oppose": 9,
+          "ordering_credit": 0.5119363395225465,
+          "tie": 350
+        },
+        "confidence": {
+          "agree": 223,
+          "oppose": 154,
+          "ordering_credit": 0.5915119363395226,
+          "tie": 0
+        },
+        "direct": {
+          "agree": 161,
+          "oppose": 112,
+          "ordering_credit": 0.5649867374005305,
+          "tie": 104
+        },
+        "words": {
+          "agree": 182,
+          "oppose": 151,
+          "ordering_credit": 0.5411140583554377,
+          "tie": 44
+        }
+      },
+      "reader_focus": "imagery",
+      "reader_ties": 1,
+      "strict_pairs": 377
+    },
+    "on006648_sensory_27": {
+      "cases": 27,
+      "criterion_states": {
+        "compression": {
+          "YES": 27
+        },
+        "diction": {
+          "NO": 1,
+          "YES": 26
+        },
+        "figurative": {
+          "NOT_APPLICABLE": 7,
+          "YES": 20
+        },
+        "image_concrete": {
+          "YES": 27
+        },
+        "image_relation": {
+          "YES": 27
+        },
+        "no_cliche": {
+          "YES": 27
+        }
+      },
+      "language": "English",
+      "methods": {
+        "canonical": {
+          "agree": 25,
+          "oppose": 1,
+          "ordering_credit": 0.5341880341880342,
+          "tie": 325
+        },
+        "confidence": {
+          "agree": 242,
+          "oppose": 107,
+          "ordering_credit": 0.6923076923076923,
+          "tie": 2
+        },
+        "direct": {
+          "agree": 162,
+          "oppose": 85,
+          "ordering_credit": 0.6096866096866097,
+          "tie": 104
+        },
+        "words": {
+          "agree": 166,
+          "oppose": 138,
+          "ordering_credit": 0.5398860398860399,
+          "tie": 47
+        }
+      },
+      "reader_focus": "imagery",
+      "reader_ties": 0,
+      "strict_pairs": 351
+    },
+    "porter_machery_10": {
+      "cases": 10,
+      "language": "English",
+      "methods": {
+        "canonical": {
+          "agree": 8,
+          "oppose": 30,
+          "ordering_credit": 0.25555555555555554,
+          "tie": 7
+        },
+        "direct": {
+          "agree": 13,
+          "oppose": 25,
+          "ordering_credit": 0.36666666666666664,
+          "tie": 7
+        },
+        "words": {
+          "agree": 21,
+          "oppose": 24,
+          "ordering_credit": 0.4666666666666667,
+          "tie": 0
+        }
+      },
+      "reader_focus": "imagery",
+      "reader_ties": 0,
+      "strict_pairs": 45
+    }
+  },
+  "schema": "cwr_poetry_imagery_cross_dataset_v1",
+  "scope": "Cross-dataset descriptive synthesis of published aggregate ordering credits from six reader-reference panels; no private records, native calls or new judgments.",
+  "sources": {
+    "hbq-chaudhuri-poetry-vividness-20261215/analysis-v1.json": "537627421e6aa26486fed04521e1154b35037612bcabd89f807bf2ea0a4ef6ed",
+    "hbq-chaudhuri-poetry-vividness-20261215/criterion-diagnostic-v1.json": "e58d7767ffc012e31faad93f268427b3730f6605ba1e081879756d996245ba11",
+    "hbq-french-poetry-imagination-20261215/aggregate.json": "4f02950cc61943d4244def255d53b48e968cef4ffe3b53e2fb14921e2879e6c1",
+    "hbq-french-poetry-imagination-20261215/criterion-diagnostic-v1.json": "d650f1411e98cae6549f71811d63359619e05d89b713eaf12e79be8b700bbbdd",
+    "hbq-poetry-imagery-expansion-20261221/confidence-secondary.json": "789182f5f8bba1b44095a026791957416a0b4b35744b00fb0e4c8650f5abde44",
+    "hbq-poetry-imagery-matched-20261215/confidence-posthoc-v1.json": "e8cbffe2456facf494d4020ffad2e88992ce6c56636818d0e7c03054f794fcfd",
+    "hbq-poetry-imagery-presence-vividness-20261221/aggregate.json": "c1b50b212ab8b6eb041ddf562fd5e278ee4f4a6e331ab819e8ba8b9cd154d03a",
+    "hbq-poetry-sensory-reader-20261216/confidence-sensitivity.json": "e58e555e09ab4db9c8c249d5d636f0ee7cf265086d60b976538d9b69448a63bf",
+    "hbq-poetry-sensory-reader-20261216/earlier-confidence.json": "8eaf287e78bda498ecf99b3c56aa38bb1ccfbde77d11d5fe438bccca7ded8651",
+    "hbq-porter-machery-poetry-imagery-20261216/analysis-v1.json": "aea46e3934162f760ade7a397d0d0c37e9329dc72f166ff3bbcfa4a68aabbfa0"
+  }
+}

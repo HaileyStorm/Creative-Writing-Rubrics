@@ -102,6 +102,43 @@ fell from 0.7031 versus 0.5859 direct on the 27-poem panel to 0.6083 versus
 and failed its predeclared screen. None of those remedies produced a robust
 graded imagery signal beyond the existing direct vividness prompt.
 
+## Cross-dataset checks
+
+A companion [cross-dataset aggregate](cross-dataset.json) (SHA-256
+`69a40a62218db8485d94bf5b2e28c6dab7dd065b84739217e73b4233229760b0`)
+re-verifies published ordering credits and arithmetic from six reader panels.
+Dashes mark a method not reported for that panel.
+
+| Panel | Cases / strict pairs | Binary CWR | Confidence | Direct vividness | Word count |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| on006648 imagery 27, English | 27 / 351 | 0.534 | 0.692 | 0.610 | 0.540 |
+| on006648 imagery 28 expansion, English | 28 / 377 | 0.512 | 0.592 | 0.565 | 0.541 |
+| on006648 imagery earlier 26, all pairs, English | 26 / 324 | 0.483 | 0.603 | 0.481 | - |
+| Chaudhuri vividness 25, English | 25 / 299 | 0.455 | 0.542 | 0.742 | 0.711 |
+| Porter-Machery imagery 10, English | 10 / 45 | 0.256 | - | 0.367 | 0.467 |
+| French poetry imagination 19, French | 19 / 162 | 0.481 | 0.469 | 0.676 | 0.605 |
+
+On the original 12 strictly matched same-type-and-block pairs of the earlier
+26-poem study, the published credits were 0.542 canonical, 0.500 confidence
+and 0.375 direct, illustrating how strongly subset selection changes the
+direct result.
+
+Across the six panels no candidate is uniformly superior. Direct vividness is
+higher than binary CWR on 5/6 panels (+0.075, +0.053, +0.288, +0.111 and
++0.194), but is 0.002 below it on the earlier 26-poem all-pairs panel and
+trails word count on Porter-Machery (-0.100). Confidence is higher than
+canonical on 4/5 panels where both were reported, but is below direct on
+Chaudhuri (-0.201) and French (-0.207) and below word count there too. The
+binary CWR score is itself below 0.5 on 4/6 panels. Criterion states are mostly
+YES on on006648 and Chaudhuri (four of six leaves are constantly YES on both
+on006648 panels and one of six on Chaudhuri) and mostly NO on French (diction
+and no_cliche are NO on all 19 cases), so coarse binary levels persist in both
+directions. Because panels differ in construct, language, exposure and analysis
+timing, and the French panel includes nine reader-mean ties, these counts are
+descriptive rather than a pooled test. They show that every candidate ordering
+credit moves across panels, so a new graded criterion must be tested on fresh
+reader-ordered poems rather than inferred from resolution alone.
+
 ## Interpretation and next test
 
 The six-leaf projection is a bank of presence and clearance gates, not a
@@ -131,4 +168,13 @@ retained private prediction and reader-mean files:
 
 ```text
 python evaluation-results/hbq-poetry-imagery-presence-vividness-20261221/analyze.py --sensory-dir <private-sensory-reader-directory> --expansion-dir <private-expansion-directory> --output <new-aggregate.json>
+```
+
+[Cross-dataset aggregate](cross-dataset.json) (SHA-256
+`69a40a62218db8485d94bf5b2e28c6dab7dd065b84739217e73b4233229760b0`)
+contains the six-panel credits and criterion-state counts and is generated
+from public reports only:
+
+```text
+python evaluation-results/hbq-poetry-imagery-presence-vividness-20261221/cross_dataset.py --evaluation-root evaluation-results --output <new-cross-dataset.json>
 ```
