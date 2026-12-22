@@ -1,0 +1,575 @@
+{
+  "analyzer_sha256": "8dbff1461d8f3cd8f4820bbf49c684772257050e691c5059d9cec2eb2e38c035",
+  "limits": [
+    "Confidence projection is uncalibrated and self-reported; mapped MAE assumes an affine scale alignment and is descriptive.",
+    "Panels reuse a source, poem types and likely the same reader pool; panel-level counts share readers and are not independent experiments.",
+    "The tie-break equivalence is observed on these two selected development panels and does not establish a general scoring rule.",
+    "No individual poems, predictions, leaf evidence or reader ratings are published."
+  ],
+  "panels": {
+    "expansion_28": {
+      "calibration": {
+        "mapping": "CWR / 100; confidence unchanged; direct and reader (score - 1) / 6; midpoint = 0.5.",
+        "methods": {
+          "canonical": {
+            "above": 28,
+            "below": 0,
+            "equal": 0,
+            "mae": 0.33208439404130446,
+            "signed_bias": 0.33208439404130446
+          },
+          "confidence_projection": {
+            "above": 28,
+            "below": 0,
+            "equal": 0,
+            "mae": 0.2654784259961917,
+            "signed_bias": 0.2654784259961917
+          },
+          "direct_vividness": {
+            "above": 17,
+            "below": 11,
+            "equal": 0,
+            "mae": 0.14762397613554035,
+            "signed_bias": -0.0005048916729812492
+          },
+          "midpoint": {
+            "above": 1,
+            "below": 27,
+            "equal": 0,
+            "mae": 0.17288584405393362,
+            "signed_bias": -0.16121917738726696
+          }
+        },
+        "poem_bootstrap": {
+          "confidence_minus_mae_percentile_95": {
+            "canonical": [
+              -0.07480498120300752,
+              -0.0586125469924812
+            ],
+            "direct_vividness": [
+              0.21499569235588972,
+              0.32041431704260653
+            ],
+            "midpoint": [
+              0.4071828007518797,
+              0.44024906015037596
+            ]
+          },
+          "replicates": 4000,
+          "scope": "Resamples poems and holds observed reader means fixed; readers are not resampled.",
+          "seed": 20261217,
+          "undefined": 0,
+          "valid": 4000
+        }
+      },
+      "canonical_separated_pairs": 27,
+      "canonical_tied_pairs": 350,
+      "cases": 28,
+      "cross_verdict_pairs": 197,
+      "ordering_credit": {
+        "canonical": {
+          "agree": 18,
+          "oppose": 9,
+          "ordering_credit": 0.5119363395225465,
+          "tie": 350
+        },
+        "canonical_with_confidence_tiebreak": {
+          "agree": 223,
+          "oppose": 154,
+          "ordering_credit": 0.5915119363395226,
+          "tie": 0
+        },
+        "confidence_projection": {
+          "agree": 223,
+          "oppose": 154,
+          "ordering_credit": 0.5915119363395226,
+          "tie": 0
+        },
+        "direct_vividness": {
+          "agree": 161,
+          "oppose": 112,
+          "ordering_credit": 0.5649867374005305,
+          "tie": 104
+        },
+        "same_verdict_confidence_tiebreak": {
+          "agree": 124,
+          "oppose": 83,
+          "ordering_credit": 0.5543766578249337,
+          "tie": 170
+        },
+        "word_count": {
+          "agree": 182,
+          "oppose": 151,
+          "ordering_credit": 0.5411140583554377,
+          "tie": 44
+        }
+      },
+      "predictions_sha256": "82380c962d2b3892b949ee8f77f242569016bdce2b34789b23b17b118acf7817",
+      "reader_ties": 1,
+      "references_sha256": "6314498344bce861a89f67cc3c97ef3f018fbe7d901431cb31775ee150b0d1ba",
+      "same_verdict_pairs": 180,
+      "scoring_step": {
+        "canonical_with_confidence_tiebreak_equals_confidence_projection": true,
+        "confidence_direction_on_canonical_separated_pairs": {
+          "agree": 27,
+          "oppose": 0,
+          "tie": 0
+        },
+        "confidence_minus_canonical_ordering_credit": 0.07957559681697612,
+        "ordering_credit_delta_from_canonical_separated_pairs": 0.0,
+        "ordering_credit_delta_from_canonical_tied_pairs": 0.07957559681697612
+      },
+      "strict_pairs": 377,
+      "subsets": {
+        "canonical_separated": {
+          "methods": {
+            "canonical": {
+              "agree": 18,
+              "oppose": 9,
+              "ordering_credit": 0.6666666666666666,
+              "tie": 0
+            },
+            "canonical_with_confidence_tiebreak": {
+              "agree": 18,
+              "oppose": 9,
+              "ordering_credit": 0.6666666666666666,
+              "tie": 0
+            },
+            "confidence_projection": {
+              "agree": 18,
+              "oppose": 9,
+              "ordering_credit": 0.6666666666666666,
+              "tie": 0
+            },
+            "direct_vividness": {
+              "agree": 18,
+              "oppose": 9,
+              "ordering_credit": 0.6666666666666666,
+              "tie": 0
+            },
+            "same_verdict_confidence_tiebreak": {
+              "agree": 18,
+              "oppose": 9,
+              "ordering_credit": 0.6666666666666666,
+              "tie": 0
+            },
+            "word_count": {
+              "agree": 13,
+              "oppose": 8,
+              "ordering_credit": 0.5925925925925926,
+              "tie": 6
+            }
+          },
+          "pairs": 27
+        },
+        "canonical_tied": {
+          "methods": {
+            "canonical": {
+              "agree": 0,
+              "oppose": 0,
+              "ordering_credit": 0.5,
+              "tie": 350
+            },
+            "canonical_with_confidence_tiebreak": {
+              "agree": 205,
+              "oppose": 145,
+              "ordering_credit": 0.5857142857142857,
+              "tie": 0
+            },
+            "confidence_projection": {
+              "agree": 205,
+              "oppose": 145,
+              "ordering_credit": 0.5857142857142857,
+              "tie": 0
+            },
+            "direct_vividness": {
+              "agree": 143,
+              "oppose": 103,
+              "ordering_credit": 0.5571428571428572,
+              "tie": 104
+            },
+            "same_verdict_confidence_tiebreak": {
+              "agree": 106,
+              "oppose": 74,
+              "ordering_credit": 0.5457142857142857,
+              "tie": 170
+            },
+            "word_count": {
+              "agree": 169,
+              "oppose": 143,
+              "ordering_credit": 0.5371428571428571,
+              "tie": 38
+            }
+          },
+          "pairs": 350
+        },
+        "cross_verdict": {
+          "methods": {
+            "canonical": {
+              "agree": 18,
+              "oppose": 9,
+              "ordering_credit": 0.5228426395939086,
+              "tie": 170
+            },
+            "canonical_with_confidence_tiebreak": {
+              "agree": 117,
+              "oppose": 80,
+              "ordering_credit": 0.5939086294416244,
+              "tie": 0
+            },
+            "confidence_projection": {
+              "agree": 117,
+              "oppose": 80,
+              "ordering_credit": 0.5939086294416244,
+              "tie": 0
+            },
+            "direct_vividness": {
+              "agree": 82,
+              "oppose": 61,
+              "ordering_credit": 0.5532994923857868,
+              "tie": 54
+            },
+            "same_verdict_confidence_tiebreak": {
+              "agree": 18,
+              "oppose": 9,
+              "ordering_credit": 0.5228426395939086,
+              "tie": 170
+            },
+            "word_count": {
+              "agree": 93,
+              "oppose": 81,
+              "ordering_credit": 0.5304568527918782,
+              "tie": 23
+            }
+          },
+          "pairs": 197
+        },
+        "same_verdict": {
+          "methods": {
+            "canonical": {
+              "agree": 0,
+              "oppose": 0,
+              "ordering_credit": 0.5,
+              "tie": 180
+            },
+            "canonical_with_confidence_tiebreak": {
+              "agree": 106,
+              "oppose": 74,
+              "ordering_credit": 0.5888888888888889,
+              "tie": 0
+            },
+            "confidence_projection": {
+              "agree": 106,
+              "oppose": 74,
+              "ordering_credit": 0.5888888888888889,
+              "tie": 0
+            },
+            "direct_vividness": {
+              "agree": 79,
+              "oppose": 51,
+              "ordering_credit": 0.5777777777777777,
+              "tie": 50
+            },
+            "same_verdict_confidence_tiebreak": {
+              "agree": 106,
+              "oppose": 74,
+              "ordering_credit": 0.5888888888888889,
+              "tie": 0
+            },
+            "word_count": {
+              "agree": 89,
+              "oppose": 70,
+              "ordering_credit": 0.5527777777777778,
+              "tie": 21
+            }
+          },
+          "pairs": 180
+        }
+      },
+      "total_pairs": 378
+    },
+    "sensory_27": {
+      "calibration": {
+        "mapping": "CWR / 100; confidence unchanged; direct and reader (score - 1) / 6; midpoint = 0.5.",
+        "methods": {
+          "canonical": {
+            "above": 27,
+            "below": 0,
+            "equal": 0,
+            "mae": 0.30616151209052045,
+            "signed_bias": 0.30616151209052045
+          },
+          "confidence_projection": {
+            "above": 27,
+            "below": 0,
+            "equal": 0,
+            "mae": 0.23664641462463354,
+            "signed_bias": 0.23664641462463354
+          },
+          "direct_vividness": {
+            "above": 15,
+            "below": 12,
+            "equal": 0,
+            "mae": 0.12709838505930346,
+            "signed_bias": -0.021323858279849898
+          },
+          "midpoint": {
+            "above": 0,
+            "below": 27,
+            "equal": 0,
+            "mae": 0.18799052494651655,
+            "signed_bias": -0.18799052494651655
+          }
+        },
+        "poem_bootstrap": {
+          "confidence_minus_mae_percentile_95": {
+            "canonical": [
+              -0.07935307017543859,
+              -0.059482202729044836
+            ],
+            "direct_vividness": [
+              0.19634056205328135,
+              0.3265830084470435
+            ],
+            "midpoint": [
+              0.41023879142300196,
+              0.43712231968810916
+            ]
+          },
+          "replicates": 4000,
+          "scope": "Resamples poems and holds observed reader means fixed; readers are not resampled.",
+          "seed": 20261217,
+          "undefined": 0,
+          "valid": 4000
+        }
+      },
+      "canonical_separated_pairs": 26,
+      "canonical_tied_pairs": 325,
+      "cases": 27,
+      "cross_verdict_pairs": 159,
+      "ordering_credit": {
+        "canonical": {
+          "agree": 25,
+          "oppose": 1,
+          "ordering_credit": 0.5341880341880342,
+          "tie": 325
+        },
+        "canonical_with_confidence_tiebreak": {
+          "agree": 242,
+          "oppose": 107,
+          "ordering_credit": 0.6923076923076923,
+          "tie": 2
+        },
+        "confidence_projection": {
+          "agree": 242,
+          "oppose": 107,
+          "ordering_credit": 0.6923076923076923,
+          "tie": 2
+        },
+        "direct_vividness": {
+          "agree": 162,
+          "oppose": 85,
+          "ordering_credit": 0.6096866096866097,
+          "tie": 104
+        },
+        "same_verdict_confidence_tiebreak": {
+          "agree": 141,
+          "oppose": 75,
+          "ordering_credit": 0.594017094017094,
+          "tie": 135
+        },
+        "word_count": {
+          "agree": 166,
+          "oppose": 138,
+          "ordering_credit": 0.5398860398860399,
+          "tie": 47
+        }
+      },
+      "predictions_sha256": "939f59370272f692ab37552877f92d1576d2d6e86cd432c7b62c2bb93d690d69",
+      "reader_ties": 0,
+      "references_sha256": "ff552f4492165b0245a2725c1d2c8b904761b93a68fbd44e6e7ac3ede626df45",
+      "same_verdict_pairs": 192,
+      "scoring_step": {
+        "canonical_with_confidence_tiebreak_equals_confidence_projection": true,
+        "confidence_direction_on_canonical_separated_pairs": {
+          "agree": 26,
+          "oppose": 0,
+          "tie": 0
+        },
+        "confidence_minus_canonical_ordering_credit": 0.1581196581196581,
+        "ordering_credit_delta_from_canonical_separated_pairs": 0.0,
+        "ordering_credit_delta_from_canonical_tied_pairs": 0.1581196581196581
+      },
+      "strict_pairs": 351,
+      "subsets": {
+        "canonical_separated": {
+          "methods": {
+            "canonical": {
+              "agree": 25,
+              "oppose": 1,
+              "ordering_credit": 0.9615384615384616,
+              "tie": 0
+            },
+            "canonical_with_confidence_tiebreak": {
+              "agree": 25,
+              "oppose": 1,
+              "ordering_credit": 0.9615384615384616,
+              "tie": 0
+            },
+            "confidence_projection": {
+              "agree": 25,
+              "oppose": 1,
+              "ordering_credit": 0.9615384615384616,
+              "tie": 0
+            },
+            "direct_vividness": {
+              "agree": 20,
+              "oppose": 4,
+              "ordering_credit": 0.8076923076923077,
+              "tie": 2
+            },
+            "same_verdict_confidence_tiebreak": {
+              "agree": 25,
+              "oppose": 1,
+              "ordering_credit": 0.9615384615384616,
+              "tie": 0
+            },
+            "word_count": {
+              "agree": 1,
+              "oppose": 25,
+              "ordering_credit": 0.038461538461538464,
+              "tie": 0
+            }
+          },
+          "pairs": 26
+        },
+        "canonical_tied": {
+          "methods": {
+            "canonical": {
+              "agree": 0,
+              "oppose": 0,
+              "ordering_credit": 0.5,
+              "tie": 325
+            },
+            "canonical_with_confidence_tiebreak": {
+              "agree": 217,
+              "oppose": 106,
+              "ordering_credit": 0.6707692307692308,
+              "tie": 2
+            },
+            "confidence_projection": {
+              "agree": 217,
+              "oppose": 106,
+              "ordering_credit": 0.6707692307692308,
+              "tie": 2
+            },
+            "direct_vividness": {
+              "agree": 142,
+              "oppose": 81,
+              "ordering_credit": 0.5938461538461538,
+              "tie": 102
+            },
+            "same_verdict_confidence_tiebreak": {
+              "agree": 116,
+              "oppose": 74,
+              "ordering_credit": 0.5646153846153846,
+              "tie": 135
+            },
+            "word_count": {
+              "agree": 165,
+              "oppose": 113,
+              "ordering_credit": 0.58,
+              "tie": 47
+            }
+          },
+          "pairs": 325
+        },
+        "cross_verdict": {
+          "methods": {
+            "canonical": {
+              "agree": 25,
+              "oppose": 1,
+              "ordering_credit": 0.5754716981132075,
+              "tie": 133
+            },
+            "canonical_with_confidence_tiebreak": {
+              "agree": 126,
+              "oppose": 33,
+              "ordering_credit": 0.7924528301886793,
+              "tie": 0
+            },
+            "confidence_projection": {
+              "agree": 126,
+              "oppose": 33,
+              "ordering_credit": 0.7924528301886793,
+              "tie": 0
+            },
+            "direct_vividness": {
+              "agree": 79,
+              "oppose": 35,
+              "ordering_credit": 0.6383647798742138,
+              "tie": 45
+            },
+            "same_verdict_confidence_tiebreak": {
+              "agree": 25,
+              "oppose": 1,
+              "ordering_credit": 0.5754716981132075,
+              "tie": 133
+            },
+            "word_count": {
+              "agree": 66,
+              "oppose": 73,
+              "ordering_credit": 0.4779874213836478,
+              "tie": 20
+            }
+          },
+          "pairs": 159
+        },
+        "same_verdict": {
+          "methods": {
+            "canonical": {
+              "agree": 0,
+              "oppose": 0,
+              "ordering_credit": 0.5,
+              "tie": 192
+            },
+            "canonical_with_confidence_tiebreak": {
+              "agree": 116,
+              "oppose": 74,
+              "ordering_credit": 0.609375,
+              "tie": 2
+            },
+            "confidence_projection": {
+              "agree": 116,
+              "oppose": 74,
+              "ordering_credit": 0.609375,
+              "tie": 2
+            },
+            "direct_vividness": {
+              "agree": 83,
+              "oppose": 50,
+              "ordering_credit": 0.5859375,
+              "tie": 59
+            },
+            "same_verdict_confidence_tiebreak": {
+              "agree": 116,
+              "oppose": 74,
+              "ordering_credit": 0.609375,
+              "tie": 2
+            },
+            "word_count": {
+              "agree": 100,
+              "oppose": 65,
+              "ordering_credit": 0.5911458333333334,
+              "tie": 27
+            }
+          },
+          "pairs": 192
+        }
+      },
+      "total_pairs": 351
+    }
+  },
+  "schema": "cwr_poetry_confidence_scoring_step_v1",
+  "scope": "Aggregate-only post-hoc decomposition of two exposed same-source on006648 panels; no new judgments or ratings."
+}
