@@ -1,0 +1,314 @@
+{
+  "analyzer_sha256": "2478fc54783ab1d9c86352dc6de94f1bdfd73a3b77eaec1d100c9a3c934ce155",
+  "combined_descriptive": {
+    "canonical_score_counts": {
+      "100": 53,
+      "81.25": 1,
+      "84.2105": 1
+    },
+    "cases": 55,
+    "distinct_verdict_patterns": 4,
+    "exact_score_ceiling_cases": 53,
+    "leaf_dispositions": {
+      "form.poetry.general_poetry.compression": {
+        "YES": 55
+      },
+      "form.poetry.general_poetry.diction": {
+        "NO": 1,
+        "YES": 54
+      },
+      "form.poetry.general_poetry.figurative": {
+        "NOT_APPLICABLE": 18,
+        "YES": 37
+      },
+      "form.poetry.general_poetry.image_concrete": {
+        "NO": 1,
+        "YES": 54
+      },
+      "form.poetry.general_poetry.image_relation": {
+        "YES": 55
+      },
+      "form.poetry.general_poetry.no_cliche": {
+        "YES": 55
+      }
+    },
+    "panel_story_hash_overlap": 0,
+    "pattern_case_counts": [
+      1,
+      1,
+      17,
+      36
+    ]
+  },
+  "limits": [
+    "Uses saved predictions and reader means only; no new model judgments, human ratings, native receipt replay or private source reconstruction.",
+    "Small selected same-source panels with shared readers and differing run conditions; intervals and general-population claims are not computed here.",
+    "The six-leaf projection is not the complete CWR poetry rubric, and reader imagery means are not a global literary-quality reference.",
+    "The post-hoc verdict-pattern ordering is an optimistic in-sample fit, not a method or evidence of generalization.",
+    "Individual poems, model responses, leaf evidence and individual ratings remain private."
+  ],
+  "panels": {
+    "expansion_28": {
+      "canonical_score_counts": {
+        "100": 27,
+        "81.25": 1
+      },
+      "cases": 28,
+      "conditional_on_canonical": {
+        "strict_pairs": 27,
+        "strict_subset": {
+          "direct": {
+            "agree": 18,
+            "oppose": 9,
+            "ordering_credit": 0.6666666666666666,
+            "tie": 0
+          },
+          "words": {
+            "agree": 13,
+            "oppose": 8,
+            "ordering_credit": 0.5925925925925926,
+            "tie": 6
+          },
+          "yes_leaf_count": {
+            "agree": 18,
+            "oppose": 9,
+            "ordering_credit": 0.6666666666666666,
+            "tie": 0
+          }
+        },
+        "tied_pairs": 350,
+        "tied_subset": {
+          "direct": {
+            "agree": 143,
+            "oppose": 103,
+            "ordering_credit": 0.5571428571428572,
+            "tie": 104
+          },
+          "words": {
+            "agree": 169,
+            "oppose": 143,
+            "ordering_credit": 0.5371428571428571,
+            "tie": 38
+          },
+          "yes_leaf_count": {
+            "agree": 65,
+            "oppose": 105,
+            "ordering_credit": 0.44285714285714284,
+            "tie": 180
+          }
+        }
+      },
+      "direct_score_counts": {
+        "2": 1,
+        "3": 1,
+        "4": 6,
+        "5": 10,
+        "6": 10
+      },
+      "distinct_reader_means": 27,
+      "distinct_verdict_patterns": 3,
+      "exact_score_ceiling_cases": 27,
+      "exact_score_floor_cases": 0,
+      "leaf_dispositions": {
+        "form.poetry.general_poetry.compression": {
+          "YES": 28
+        },
+        "form.poetry.general_poetry.diction": {
+          "YES": 28
+        },
+        "form.poetry.general_poetry.figurative": {
+          "NOT_APPLICABLE": 11,
+          "YES": 17
+        },
+        "form.poetry.general_poetry.image_concrete": {
+          "NO": 1,
+          "YES": 27
+        },
+        "form.poetry.general_poetry.image_relation": {
+          "YES": 28
+        },
+        "form.poetry.general_poetry.no_cliche": {
+          "YES": 28
+        }
+      },
+      "methods": {
+        "canonical": {
+          "agree": 18,
+          "oppose": 9,
+          "ordering_credit": 0.5119363395225465,
+          "tie": 350
+        },
+        "direct": {
+          "agree": 161,
+          "oppose": 112,
+          "ordering_credit": 0.5649867374005305,
+          "tie": 104
+        },
+        "words": {
+          "agree": 182,
+          "oppose": 151,
+          "ordering_credit": 0.5411140583554377,
+          "tie": 44
+        },
+        "yes_leaf_count": {
+          "agree": 83,
+          "oppose": 114,
+          "ordering_credit": 0.4588859416445623,
+          "tie": 180
+        }
+      },
+      "pattern_case_counts": [
+        1,
+        10,
+        17
+      ],
+      "predictions_sha256": "82380c962d2b3892b949ee8f77f242569016bdce2b34789b23b17b118acf7817",
+      "reader_tie_pairs": 1,
+      "references_sha256": "6314498344bce861a89f67cc3c97ef3f018fbe7d901431cb31775ee150b0d1ba",
+      "strict_reader_pairs": 377,
+      "total_pairs": 378,
+      "verdict_pattern_bound": {
+        "post_hoc_best_pattern_order": {
+          "agree": 123,
+          "note": "Post-hoc optimistic best weak order of saved verdict patterns; not a deployable method.",
+          "oppose": 74,
+          "ordering_credit": 0.5649867374005305,
+          "tie": 180
+        },
+        "within_pattern_strict_pairs": 180
+      }
+    },
+    "sensory_27": {
+      "canonical_score_counts": {
+        "100": 26,
+        "84.2105": 1
+      },
+      "cases": 27,
+      "conditional_on_canonical": {
+        "strict_pairs": 26,
+        "strict_subset": {
+          "direct": {
+            "agree": 20,
+            "oppose": 4,
+            "ordering_credit": 0.8076923076923077,
+            "tie": 2
+          },
+          "words": {
+            "agree": 1,
+            "oppose": 25,
+            "ordering_credit": 0.038461538461538464,
+            "tie": 0
+          },
+          "yes_leaf_count": {
+            "agree": 18,
+            "oppose": 1,
+            "ordering_credit": 0.8269230769230769,
+            "tie": 7
+          }
+        },
+        "tied_pairs": 325,
+        "tied_subset": {
+          "direct": {
+            "agree": 142,
+            "oppose": 81,
+            "ordering_credit": 0.5938461538461538,
+            "tie": 102
+          },
+          "words": {
+            "agree": 165,
+            "oppose": 113,
+            "ordering_credit": 0.58,
+            "tie": 47
+          },
+          "yes_leaf_count": {
+            "agree": 19,
+            "oppose": 114,
+            "ordering_credit": 0.35384615384615387,
+            "tie": 192
+          }
+        }
+      },
+      "direct_score_counts": {
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 11,
+        "6": 10
+      },
+      "distinct_reader_means": 27,
+      "distinct_verdict_patterns": 3,
+      "exact_score_ceiling_cases": 26,
+      "exact_score_floor_cases": 0,
+      "leaf_dispositions": {
+        "form.poetry.general_poetry.compression": {
+          "YES": 27
+        },
+        "form.poetry.general_poetry.diction": {
+          "NO": 1,
+          "YES": 26
+        },
+        "form.poetry.general_poetry.figurative": {
+          "NOT_APPLICABLE": 7,
+          "YES": 20
+        },
+        "form.poetry.general_poetry.image_concrete": {
+          "YES": 27
+        },
+        "form.poetry.general_poetry.image_relation": {
+          "YES": 27
+        },
+        "form.poetry.general_poetry.no_cliche": {
+          "YES": 27
+        }
+      },
+      "methods": {
+        "canonical": {
+          "agree": 25,
+          "oppose": 1,
+          "ordering_credit": 0.5341880341880342,
+          "tie": 325
+        },
+        "direct": {
+          "agree": 162,
+          "oppose": 85,
+          "ordering_credit": 0.6096866096866097,
+          "tie": 104
+        },
+        "words": {
+          "agree": 166,
+          "oppose": 138,
+          "ordering_credit": 0.5398860398860399,
+          "tie": 47
+        },
+        "yes_leaf_count": {
+          "agree": 37,
+          "oppose": 115,
+          "ordering_credit": 0.3888888888888889,
+          "tie": 199
+        }
+      },
+      "pattern_case_counts": [
+        1,
+        7,
+        19
+      ],
+      "predictions_sha256": "939f59370272f692ab37552877f92d1576d2d6e86cd432c7b62c2bb93d690d69",
+      "reader_tie_pairs": 0,
+      "references_sha256": "ff552f4492165b0245a2725c1d2c8b904761b93a68fbd44e6e7ac3ede626df45",
+      "strict_reader_pairs": 351,
+      "total_pairs": 351,
+      "verdict_pattern_bound": {
+        "post_hoc_best_pattern_order": {
+          "agree": 139,
+          "note": "Post-hoc optimistic best weak order of saved verdict patterns; not a deployable method.",
+          "oppose": 20,
+          "ordering_credit": 0.6695156695156695,
+          "tie": 192
+        },
+        "within_pattern_strict_pairs": 192
+      }
+    }
+  },
+  "schema": "cwr_poetry_imagery_presence_vs_vividness_v1",
+  "scope": "Aggregate-only post-hoc diagnosis of two exposed same-source on006648 development panels; panel-level statistics are reported separately."
+}
