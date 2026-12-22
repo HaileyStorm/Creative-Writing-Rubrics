@@ -46,6 +46,13 @@ all 4,000 draws were valid, and every interval includes zero. Self-reported
 confidence is not calibrated and this six-leaf projection is not a full-rubric
 score.
 
+A later [post-hoc same-verdict sensitivity](../hbq-poetry-confidence-patterns-expansion-20261221/README.md)
+found three saved verdict patterns of 17, 10 and 1 poems. Within the 180 strict
+same-pattern pairs, the two-imagery-leaf confidence projection scored `0.6083`
+versus `0.5778` for direct vividness and `0.5528` for word count, with a
+bootstrap interval including zero. That advantage is smaller than the earlier
+27-poem same-pattern result and does not support promotion or a scoring change.
+
 ## Condition and limits
 
 The global instruction wrapper changed after the study was frozen: the
