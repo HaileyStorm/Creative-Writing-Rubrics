@@ -38,7 +38,7 @@ vividness had no exact floor or ceiling observations.
 Using only the saved leaf verdicts and self-reported confidences, the
 confidence projection scored `0.5915` (223 agree, 0 model ties, 154 oppose).
 It exceeded the canonical image score by `+0.0796`, direct vividness by
-`+0.0265`, and word count by `+0.0505`, meeting the pre-specified secondary
+`+0.0265`, and word count by `+0.0504`, meeting the pre-specified secondary
 screen. A 4,000-draw poem bootstrap holding reader means fixed (seed 20261217)
 gave 95% percentile intervals of `[-0.0361, +0.1978]` against canonical,
 `[-0.1191, +0.1643]` against direct, and `[-0.1341, +0.2329]` against words;
