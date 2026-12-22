@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Any, Mapping
 
 from .core import HBQError
-from .scoring_v2 import IMPORT_ADMISSION_POLICIES
+from .scoring_v2 import STRICT_IMPORT_POLICIES
 from .strict_input import load_structured_input
 
 POLICY = 'experimental_comprehensibility_confidence_v1'
@@ -139,7 +139,7 @@ def compare(left: Mapping[str, Any], right: Mapping[str, Any]) -> dict[str, Any]
 def _warn_unverified_confidence(report: Mapping[str, Any], side: str = '') -> None:
     admission = report.get('import_admission')
     if not (isinstance(admission, Mapping)
-            and admission.get('policy') in IMPORT_ADMISSION_POLICIES[1:]):
+            and admission.get('policy') in STRICT_IMPORT_POLICIES):
         # Every strict_import policy validates the verdict schema, including
         # confidence; validation_scope wording varies across policy versions.
         subject = f'the {side} report' if side else 'this report'

@@ -35,7 +35,7 @@ def grouped_completion_envelope(modules, bundle, verdicts, artifact, contract, *
     core_sha256 = hashlib.sha256(Path(core.__file__).read_bytes()).hexdigest()
     if core_sha256 not in SUPPORTED_CORE_SHA256:
         raise ValueError('unsupported core implementation')
-    require(admission_policy in ('strict_import_v2', 'strict_import_v3', 'strict_import_v4', 'strict_import_v5', 'strict_import_v6', 'strict_import_v7'), 'unsupported admission policy')
+    require(admission_policy in scoring_v2.STRICT_IMPORT_V2_OR_LATER, 'unsupported admission policy')
     before = _digest((modules, bundle, verdicts, artifact, contract))
     admission = scoring_v2.validate_import_admission(modules, bundle, verdicts, artifact_id=artifact,
                                                       task_contract=contract, admission_policy=admission_policy)
@@ -141,6 +141,6 @@ def grouped_completion_envelope(modules, bundle, verdicts, artifact, contract, *
         result['coverage_threshold'] = coverage_boundary.binding()
         result['original_coverage_decision'] = baseline['coverage_decision']
         result['historical_status_meaning'] = 'original bank under decimal coverage; float status is in original_coverage_decision'
-    if admission_policy in ('strict_import_v3', 'strict_import_v4', 'strict_import_v5', 'strict_import_v6', 'strict_import_v7'):
+    if admission_policy in scoring_v2.STRICT_IMPORT_V3_OR_LATER:
         result['admission'] = admission
     return result

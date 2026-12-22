@@ -22,6 +22,9 @@ IMPORT_ADMISSION_POLICIES = (
     "historical_permissive_v1", "strict_import_v1", "strict_import_v2", "strict_import_v3",
     "strict_import_v4", "strict_import_v5", "strict_import_v6", STRICT_ABSENCE_ADMISSION,
 )
+STRICT_IMPORT_POLICIES = IMPORT_ADMISSION_POLICIES[1:]
+STRICT_IMPORT_V2_OR_LATER = IMPORT_ADMISSION_POLICIES[2:]
+STRICT_IMPORT_V3_OR_LATER = IMPORT_ADMISSION_POLICIES[3:]
 
 
 def admitted_artifact_id(
