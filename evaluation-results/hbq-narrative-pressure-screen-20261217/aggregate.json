@@ -1,0 +1,49 @@
+{
+  "allocated_attempts": 8,
+  "allocated_positions": [
+    {"position": 4908, "sha256": "a07a42cc5933956c53f55205e46e451fc0ed251bdd704098130a73c975969617"},
+    {"position": 4909, "sha256": "1303b43e16d1e2f782f832381fbba3d6eef35989212eb1a1f9fb41503b06e44c"},
+    {"position": 4910, "sha256": "3e7f45481276894b857a87e6582b86d9b3e4709f4b9e085bcebc18e5bcfde0f7"},
+    {"position": 4911, "sha256": "e8ce6db394b0c5b007b50c4e88ef9da9b1dd462254e2725e702e7c774b469acf"},
+    {"position": 4912, "sha256": "8b3a5d4fcfd6f5ed8f6ad209d917bb08e67017e25785f2773cf28f040f7a49dc"},
+    {"position": 4913, "sha256": "4733fbe42d31ac3c8fc70f6cabc41e32b0fc0dfe23de79e0b66fb3741dba9865"},
+    {"position": 4914, "sha256": "a9e7c007ba8f4a0301758080e0073ee72f2a1cc90675f61f01486d84825623ec"},
+    {"position": 4915, "sha256": "339b9d64d044d7bb08bcb86612a4b2f8c4c68d01c53bbe1040095f4573d1ec15"}
+  ],
+  "automatic_resend": false,
+  "completed_arms": 7,
+  "completed_cases": 3,
+  "date_utc": "2026-12-21",
+  "effort": "high",
+  "executable_sha256": "d4b2e6a054ea1dfe53217f9d8942c5f8a9f4b76171a1e0bb76ced5759915300a",
+  "first_invalid": {
+    "arm": "structured",
+    "detail": "one of three quotations changed word-initial capitalization and was not a byte-for-byte substring of the passage",
+    "error": "Invalid exact quotation",
+    "ordinal": 4
+  },
+  "frozen_source_instruction_sha256": "6678ade33c4f70af98973dd01c5f0e88b2cba8b21cc2c4aa17cba520fd330d36",
+  "held_sha256": "c983b8919fab1592dc65d59d813b343e0a7d03b904cd32277f749f54e2a5779f",
+  "instruction_binding_sha256": "1f7bd2e2a34438f53f37ee0d4d8707a5b16cd9393465ab7fdf17fbc2b6d58e40",
+  "keys_opened": false,
+  "launcher_sha256": "a30d49b350a423cf384f780dc909bed8c6135666f0d061e9b51997e9ab46b481",
+  "limits": "Incomplete invented synthetic development screen; local receipt replay verifies recorded artifacts, not provider backend or remote settlement. No score, human alignment, literary-quality inference or rubric promotion follows.",
+  "local_provider_receipts_verified": 8,
+  "model": "gpt-6.1-sol",
+  "old_positions_released": false,
+  "plan_sha256": "15268918eeefea6d0c5be7dc53bc38426bc2df132b760d8dfe1f2f8027d93fce",
+  "planned_attempts": 12,
+  "planned_cases": 6,
+  "predictions_frozen": false,
+  "prior_position": {
+    "position": 4907,
+    "sha256": "c7793846921fe41d11ad8d707a9a904e26ac493b07be7a86205467f906ea656d"
+  },
+  "response_validation_failures": 1,
+  "score_available": false,
+  "scoring_protocol_sha256": "4d23b5cf0a4fd214c0887d53f698eef609357fbfd4ea5a7577be811e89434989",
+  "started_sha256": "099cf0bb8242937eaad62b388573e1a02bc179984c044661d0ceab8353aaae6c",
+  "status": "held_after_response_validation",
+  "study": "narrative_pressure_interaction_development_v3",
+  "tools": "off"
+}
