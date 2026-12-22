@@ -109,8 +109,10 @@ vividness or effectiveness rating. It does not ask how specific, sensorily
 vivid or effective the imagery is, and the saved verdicts contain almost no
 graded information. Direct vividness is a separate optional prompt rather than
 part of that six-leaf rubric, and its lead over the simple word-count baseline
-is modest and uncertain. No canonical scoring change or promotion follows from
-this diagnosis.
+is modest and uncertain. Across other reader-imagery panels its ordering credit
+is also mixed (it trails word count on [Porter-Machery](../hbq-porter-machery-poetry-imagery-20261216/README.md)), so it is a comparator
+rather than a promotion candidate either. No canonical scoring change follows
+from this diagnosis.
 
 A prospective, frozen test on remaining eligible on006648 poems, after
 reconciling full exposure history, should compare the existing six-leaf score, a
