@@ -139,8 +139,9 @@ def compare(left: Mapping[str, Any], right: Mapping[str, Any]) -> dict[str, Any]
 def _warn_unverified_confidence(report: Mapping[str, Any], side: str = '') -> None:
     admission = report.get('import_admission')
     if not (isinstance(admission, Mapping)
-            and admission.get('policy') in IMPORT_ADMISSION_POLICIES[1:]
-            and admission.get('validation_scope') == 'structure_and_declared_evidence_only'):
+            and admission.get('policy') in IMPORT_ADMISSION_POLICIES[1:]):
+        # Every strict_import policy validates the verdict schema, including
+        # confidence; validation_scope wording varies across policy versions.
         subject = f'the {side} report' if side else 'this report'
         print(f'warning: {subject} does not record strict verdict admission; missing confidence '
               'may have been defaulted to zero, and NO at zero contributes 1 to this projection. '
