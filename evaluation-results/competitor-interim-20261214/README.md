@@ -43,6 +43,12 @@ matching weight adjustments changed no decision.
 
 ### Human alignment, repeatability and saturation
 
+On [12 crossed synthetic poems](../hbq-imagery-context-cross-v1/README.md),
+ending dependence distinguished all six intended endings from swaps
+twice, preserving 45/66 strict orders with 21 persistent ties. Clarity
+stayed at ceiling on 24/24 ratings and tied all 66 pairs. Neither axis
+drifted. These two ratings share a response; there are no human targets.
+
 In the [four-family poetry revision experiment](../hbq-revision-criterion-probe-v1/README.md),
 the existing image-interaction question, its graded replacement and
 the brief-guided replacement each scored 24/24 at the ceiling. All

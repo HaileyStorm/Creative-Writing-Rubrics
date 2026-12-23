@@ -1,5 +1,38 @@
 # Can an ending change what an image does without changing what it depicts?
 
+**The use rating responded to every swap. Clarity was always at ceiling.**
+All six openings passed the frozen screen on both readings, but a constant
+clarity score would also satisfy its invariance requirement. Advance only
+to a more demanding synthetic contrast that varies sensory detail and
+image use independently. This is not evidence for promotion.
+
+| Opening | Use, intended / swapped (both readings) | Clarity, intended / swapped (both readings) |
+|---|---:|---:|
+| Key | 3 / 1 | 3 / 3 |
+| Thread | 2 / 1 | 3 / 3 |
+| Moth | 3 / 1 | 3 / 3 |
+| Plum | 3 / 1 | 3 / 3 |
+| Candle | 3 / 1 | 3 / 3 |
+| Glove | 3 / 2 | 3 / 3 |
+
+Mean intended minus swapped use was +1.67 on the 0–3 scale (+1.50 to
++1.75 omitting one block); clarity differences were zero throughout.
+Neither axis hit the floor. Use reached the ceiling on 5/12 poems per
+pass, clarity on 12/12. Both axes had zero drift on all 12 repeats.
+Use retained 45 strict rankings and 21 ties, clarity 66 ties and no
+strict rankings. Neither had reversals or changes in tie status.
+Concrete connections like a lock and key can reward literal association;
+this does not show that the judge recognizes subtler literary effects.
+
+All 24 current-account Sol high sessions completed without retries.
+Local replay checked prompt and response bindings, session uniqueness
+and allocation continuity. This does not authenticate the backend.
+Run `python -B analyze.py result.json` here to recount [scores](result.json)
+against the design. A separate recount matched all contrasts and rank
+partitions. The public projection omits private native records and reasons.
+
+## Frozen design
+
 [Design and exact prompts](design.py) · plan SHA-256
 `3d07a50f156f1864d1e0939ee84f136ca62ebcd38e4b6984a79a3639d421dc4c` (run `python -B design.py`).
 Frozen before collection. This is a synthetic development probe, not a
