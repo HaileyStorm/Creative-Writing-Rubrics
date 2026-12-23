@@ -1,5 +1,49 @@
 # Did each edit improve the issue its critic raised?
 
+**Neither feedback method showed a reliable advantage.** On the eight
+clean drafts, both edits consistently improved 13 of 31 proposed issues,
+neither did on 13, and only one edit did on five. The edit responding
+to its own critic was that sole improver twice for CWR and twice for
+generic feedback. The generic edit alone also improved one CWR target.
+
+| Drafts | CWR issues: own / other / both / neither | Generic issues: own / other / both / neither | Specificity CWR / generic | Difference [omit one draft] |
+|---|---:|---:|---:|---:|
+| Stories | 2 / 0 / 4 / 2 | 1 / 0 / 5 / 2 | .250 / .125 | +.125 [0, .167] |
+| Poems | 0 / 1 / 2 / 4 | 1 / 0 / 2 / 5 | −.250 / .125 | −.375 [−.500, 0] |
+| **Clean** | **2 / 1 / 6 / 6** | **2 / 0 / 7 / 7** | **0 / .125** | **−.125 [−.214, .071]** |
+| Excerpts, exception | 4 / 0 / 3 / 1 | 3 / 0 / 3 / 2 | .500 / .375 | +.125 [0, .167] |
+| All | 6 / 1 / 9 / 7 | 5 / 0 / 10 / 9 | .167 / .208 | −.042 [−.091, .091] |
+
+Own and other mean **only** that edit was rated better in both orders.
+Neither includes order-sensitive gains. Specificity is the mean across
+drafts of (own only − other only) / proposed issues. It is not a pooled
+issue fraction: one poem has a single CWR issue. Omission ranges are
+sensitivity checks, not confidence intervals.
+
+| Drafts | Original opportunity / already works / changed | Own label changed / other label changed | Repeatedly worse, own / other |
+|---|---:|---:|---:|
+| Stories (16 issues) | 10 / 4 / 2 | 1 / 2 | 0 / 1 |
+| Poems (15) | 4 / 8 / 3 | 3 / 2 | 4 / 0 |
+| Clean (31) | 14 / 12 / 5 | 4 / 4 | 4 / 1 |
+| Excerpts, exception (16) | 12 / 2 / 2 | 1 / 1 | 0 / 0 |
+| All (47) | 26 / 14 / 7 | 5 / 5 | 4 / 1 |
+
+All four repeated worsenings on an edit's own targets were generic
+poetry cases. CWR poem edits improved two of their seven proposed issues
+in both orders, but the generic edits also improved those two. In the
+[blind overall comparison](../hbq-revision-triples-v1/README.md) no CWR
+poem edit improved over its original on any reading. A favorable local
+assessment need not imply a better poem. Ten quoted passages appeared in
+both critiques; these 47 questions are not independent literary problems.
+
+Local replay verified 24 distinct sessions, all 94 issue presentations
+and the saved response bindings. No unclear ratings or missing issues.
+An independent reconstruction of question ownership and paired outcomes
+matched all five groups. Run `python -B analyze.py result.json` in this
+source directory to recount [the projected ratings](result.json).
+This is sensitivity to a swap across separate sessions, not an isolated
+position effect or a human assessment.
+
 ## Frozen question-specific diagnostic
 
 Unlike the [blind overall comparison](../hbq-revision-triples-v1/README.md),

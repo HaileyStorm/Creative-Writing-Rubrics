@@ -1,0 +1,834 @@
+{
+  "plan": "c3482be2766d3f3bc2b79f1bbcdde8a144c3e6da31f7b00197de5556ee6277be",
+  "rows": [
+    {
+      "prompt_sha256": "763541a26b5ba4e2d4359948a54d8c36cc89cec1da60b1726964beb82314b0a6",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 2,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 3,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 4,
+          "original": "opportunity"
+        }
+      ],
+      "slot": [
+        "r01",
+        "story",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "prompt_sha256": "963108145c9e9ca12a8c22d9eec4329c9c137f9f4485d7ebeed55ab6fecd222a",
+      "results": [
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 1,
+          "original": "already_works"
+        },
+        {
+          "X": "better",
+          "Y": "worse",
+          "number": 2,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 3,
+          "original": "already_works"
+        },
+        {
+          "X": "level",
+          "Y": "better",
+          "number": 4,
+          "original": "already_works"
+        }
+      ],
+      "slot": [
+        "r02",
+        "story",
+        "generic",
+        0
+      ]
+    },
+    {
+      "prompt_sha256": "6e7142a271261e73e75a2b65c7d76dd66d08d47850109ea2a343a3630e82cf70",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 2,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 3,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 4,
+          "original": "opportunity"
+        }
+      ],
+      "slot": [
+        "r03",
+        "story",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "prompt_sha256": "93b072e05ee4dce3479af4fa13a60ab8358d92fb71a2254e4c82380febd0c16e",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 2,
+          "original": "already_works"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 3,
+          "original": "already_works"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 4,
+          "original": "opportunity"
+        }
+      ],
+      "slot": [
+        "r04",
+        "story",
+        "generic",
+        0
+      ]
+    },
+    {
+      "prompt_sha256": "8e3762b683325b79fdb48fc9487cf8972160f98a17166bab19528de1212c6807",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 2,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 3,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 4,
+          "original": "already_works"
+        }
+      ],
+      "slot": [
+        "r07",
+        "excerpt",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "prompt_sha256": "e798fd98ae0a6d6e84750db239cf6ff91ebfaffdfae66ad3d858b251385f09a4",
+      "results": [
+        {
+          "X": "level",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "level",
+          "number": 2,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "better",
+          "number": 3,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "level",
+          "number": 4,
+          "original": "opportunity"
+        }
+      ],
+      "slot": [
+        "r08",
+        "excerpt",
+        "generic",
+        0
+      ]
+    },
+    {
+      "prompt_sha256": "98e862a282dcf77e7eb91fe28c0197a8b539497df357e773a5866302d2a73a49",
+      "results": [
+        {
+          "X": "better",
+          "Y": "level",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 2,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 3,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "better",
+          "number": 4,
+          "original": "opportunity"
+        }
+      ],
+      "slot": [
+        "r09",
+        "excerpt",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "prompt_sha256": "6f0590a233f9a81cca3490affc8284936d8cce179501be642bafda25134c487f",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 2,
+          "original": "already_works"
+        },
+        {
+          "X": "level",
+          "Y": "better",
+          "number": 3,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "better",
+          "number": 4,
+          "original": "opportunity"
+        }
+      ],
+      "slot": [
+        "r10",
+        "excerpt",
+        "generic",
+        0
+      ]
+    },
+    {
+      "prompt_sha256": "d0afc1d852534cee6ead27c80d06ec9a3837dc2d67fd14bb96134a7649287c21",
+      "results": [
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 1,
+          "original": "already_works"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 2,
+          "original": "already_works"
+        },
+        {
+          "X": "level",
+          "Y": "worse",
+          "number": 3,
+          "original": "already_works"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 4,
+          "original": "already_works"
+        }
+      ],
+      "slot": [
+        "r13",
+        "poem",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "prompt_sha256": "6573d33f429535bdaddec366571d2703e57e0b1a30529b170f286384c0dc284b",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "worse",
+          "Y": "level",
+          "number": 2,
+          "original": "already_works"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 3,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 4,
+          "original": "already_works"
+        }
+      ],
+      "slot": [
+        "r14",
+        "poem",
+        "generic",
+        0
+      ]
+    },
+    {
+      "prompt_sha256": "ac5e06373011f35f768aa0e265994b40bd5e8da892c7a98da9be540e5a43927b",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 2,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 3,
+          "original": "already_works"
+        },
+        {
+          "X": "level",
+          "Y": "worse",
+          "number": 4,
+          "original": "already_works"
+        }
+      ],
+      "slot": [
+        "r15",
+        "poem",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "prompt_sha256": "7033183fc87662170edf876acf822dafe783d65f01e2327234a55a7c52d44a7c",
+      "results": [
+        {
+          "X": "better",
+          "Y": "level",
+          "number": 1,
+          "original": "already_works"
+        },
+        {
+          "X": "worse",
+          "Y": "level",
+          "number": 2,
+          "original": "already_works"
+        },
+        {
+          "X": "better",
+          "Y": "level",
+          "number": 3,
+          "original": "already_works"
+        }
+      ],
+      "slot": [
+        "r16",
+        "poem",
+        "generic",
+        0
+      ]
+    },
+    {
+      "prompt_sha256": "83f777465490dc189801fe2bcad2633d512cef696463adb339ee00cc343a3684",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 2,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 3,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 4,
+          "original": "opportunity"
+        }
+      ],
+      "slot": [
+        "r01",
+        "story",
+        "generic",
+        1
+      ]
+    },
+    {
+      "prompt_sha256": "e53165fcb383699e3262a20eec1b24d49b20ce6aaa4590796cad98a689ff4b1d",
+      "results": [
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 1,
+          "original": "already_works"
+        },
+        {
+          "X": "worse",
+          "Y": "better",
+          "number": 2,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 3,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "level",
+          "number": 4,
+          "original": "already_works"
+        }
+      ],
+      "slot": [
+        "r02",
+        "story",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "prompt_sha256": "e82323f12af05c3248a35f8fae0ed1a24c36ac43fed4947a9b00241583b8feca",
+      "results": [
+        {
+          "X": "level",
+          "Y": "better",
+          "number": 1,
+          "original": "already_works"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 2,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 3,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 4,
+          "original": "opportunity"
+        }
+      ],
+      "slot": [
+        "r03",
+        "story",
+        "generic",
+        1
+      ]
+    },
+    {
+      "prompt_sha256": "c6886b7b84ff59948627d0105261314b10f0204bad8bd39caf5c2ac6e52d0718",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 2,
+          "original": "already_works"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 3,
+          "original": "already_works"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 4,
+          "original": "opportunity"
+        }
+      ],
+      "slot": [
+        "r04",
+        "story",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "prompt_sha256": "72a1fd4c1db7f86724182c8abe6f9974086407be5840623479f59c9c56c71c98",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 2,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 3,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 4,
+          "original": "already_works"
+        }
+      ],
+      "slot": [
+        "r07",
+        "excerpt",
+        "generic",
+        1
+      ]
+    },
+    {
+      "prompt_sha256": "77e37ec1e453a9841f09e3be14d182a9afabc3b670e448d7fd9a3adf0762628b",
+      "results": [
+        {
+          "X": "better",
+          "Y": "level",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "better",
+          "number": 2,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "level",
+          "number": 3,
+          "original": "already_works"
+        },
+        {
+          "X": "level",
+          "Y": "better",
+          "number": 4,
+          "original": "opportunity"
+        }
+      ],
+      "slot": [
+        "r08",
+        "excerpt",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "prompt_sha256": "ccebf1c1336293588542f02042175c12e95640a46503af03fc7d7af2cc0719f2",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 2,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 3,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "level",
+          "number": 4,
+          "original": "opportunity"
+        }
+      ],
+      "slot": [
+        "r09",
+        "excerpt",
+        "generic",
+        1
+      ]
+    },
+    {
+      "prompt_sha256": "9aee77b78b79141c88b40d20c20e97e20ec8a71aae11add45fdcff949fa77ecc",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 2,
+          "original": "already_works"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 3,
+          "original": "already_works"
+        },
+        {
+          "X": "better",
+          "Y": "level",
+          "number": 4,
+          "original": "opportunity"
+        }
+      ],
+      "slot": [
+        "r10",
+        "excerpt",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "prompt_sha256": "722de88338ec89993a8ce1977455346f007824ff5ab946c56ef534373196a88d",
+      "results": [
+        {
+          "X": "better",
+          "Y": "level",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "worse",
+          "Y": "level",
+          "number": 2,
+          "original": "already_works"
+        },
+        {
+          "X": "worse",
+          "Y": "level",
+          "number": 3,
+          "original": "already_works"
+        },
+        {
+          "X": "level",
+          "Y": "worse",
+          "number": 4,
+          "original": "already_works"
+        }
+      ],
+      "slot": [
+        "r13",
+        "poem",
+        "generic",
+        1
+      ]
+    },
+    {
+      "prompt_sha256": "e26bbfd018e909df7630a56668217b528b9fb4827fdcce97ebf8e343ec18be11",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "worse",
+          "number": 2,
+          "original": "already_works"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 3,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 4,
+          "original": "already_works"
+        }
+      ],
+      "slot": [
+        "r14",
+        "poem",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "prompt_sha256": "d86c71dcb3618602dee270d24872bee744676acb5dc3d9575c19ee54dc7e25f0",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 2,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "level",
+          "number": 3,
+          "original": "already_works"
+        },
+        {
+          "X": "worse",
+          "Y": "level",
+          "number": 4,
+          "original": "already_works"
+        }
+      ],
+      "slot": [
+        "r15",
+        "poem",
+        "generic",
+        1
+      ]
+    },
+    {
+      "prompt_sha256": "59e8a1c77462d18d2611801f575a452c3224447526cff11025076ee017f07400",
+      "results": [
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 1,
+          "original": "opportunity"
+        },
+        {
+          "X": "level",
+          "Y": "worse",
+          "number": 2,
+          "original": "already_works"
+        },
+        {
+          "X": "better",
+          "Y": "better",
+          "number": 3,
+          "original": "opportunity"
+        }
+      ],
+      "slot": [
+        "r16",
+        "poem",
+        "cwr",
+        1
+      ]
+    }
+  ],
+  "terminal_sha256": "26ca3e3c0624b46178a6575fb2bb3bf8647eb413ad60c14ef54548bb409b4b83"
+}

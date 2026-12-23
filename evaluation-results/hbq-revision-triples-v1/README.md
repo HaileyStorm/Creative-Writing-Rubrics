@@ -1,5 +1,9 @@
 # Revision utility: comparing both edits with their original
 
+[Separate issue-level follow-up](../hbq-revision-targets-v1/README.md):
+both edits improved 13 of 31 proposed issues in both orders on the clean
+drafts. That judge saw the suggestions; this comparison withheld them.
+
 **No consistent advantage for CWR feedback.** Among the eight clean
 drafts, three favored CWR on all four readings, three favored generic
 feedback and two changed winners. Only two CWR and three generic edits

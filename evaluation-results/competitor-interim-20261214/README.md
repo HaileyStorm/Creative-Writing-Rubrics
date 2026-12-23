@@ -49,6 +49,10 @@ CWR feedback won all four judgments on three drafts, generic feedback
 on three, with two mixed. Against the original, two CWR edits and three
 generic edits consistently improved without a voice loss or new defect.
 All 64 clean edit assessments said voice was kept. No human labels.
+In a [separate check with visible suggestions](../hbq-revision-targets-v1/README.md),
+each feedback arm was the sole consistent improver twice on its own
+targets. On 13 of 31 targets neither edit consistently improved the
+original. On 12 targets both readings found the original already worked.
 
 The [harder 24-poem imagery test](../hbq-imagery-detail-cross-v1/README.md)
 passed four of six objects, below the five required. Clarity separated
