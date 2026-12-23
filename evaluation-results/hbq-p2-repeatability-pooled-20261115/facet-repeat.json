@@ -1,0 +1,83 @@
+{
+  "changed_states": {
+    "core.emotional_and_intellectual_effect": 0,
+    "craft.narrative.characterization": 1,
+    "craft.narrative.theme_and_subtext": 0
+  },
+  "cycles": [
+    1,
+    2
+  ],
+  "inputs": {
+    "incremental-repeatability-018.json": "75155efd2385f3e5b7750d71c82ed014dd155fd7e86d7225c85464a2ff1d12aa",
+    "snapshot008-score-components-20261114.json": "434b8963d8b7d55b1d16445c23d63065e4eae5e37bd40dd6816b0fe2f6b06bc7",
+    "story3-complete-repeat-score-20261114.json": "4ac439e2647b6ff323b42868eaf139736a5bd7155526ebc3f6ac7230c84c716c"
+  },
+  "methods": {
+    "balanced": {
+      "ceiling": 0,
+      "floor": 0,
+      "maximum_absolute_points": 8.333333333333334,
+      "mean_absolute_points": 2.7777777777777777,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "ranks": {
+        "stable": 3
+      },
+      "same_strict_as_full": [
+        3,
+        3
+      ],
+      "unchanged": 2
+    },
+    "full": {
+      "ceiling": 0,
+      "floor": 0,
+      "maximum_absolute_points": 1.0795,
+      "mean_absolute_points": 0.9604333333333334,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "ranks": {
+        "stable": 3
+      },
+      "same_strict_as_full": [
+        3,
+        3
+      ],
+      "unchanged": 0
+    },
+    "ttcw14": {
+      "ceiling": 0,
+      "floor": 0,
+      "maximum_absolute_points": 7.142857142857143,
+      "mean_absolute_points": 2.380952380952381,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "ranks": {
+        "stable": 3
+      },
+      "same_strict_as_full": [
+        3,
+        3
+      ],
+      "unchanged": 2
+    },
+    "weakest": {
+      "ceiling": 0,
+      "floor": 2,
+      "maximum_absolute_points": 0.0,
+      "mean_absolute_points": 0.0,
+      "near_ceiling": 0,
+      "near_floor": 2,
+      "ranks": {
+        "stable": 3
+      },
+      "same_strict_as_full": [
+        2,
+        2
+      ],
+      "unchanged": 3
+    }
+  },
+  "stories": 3
+}

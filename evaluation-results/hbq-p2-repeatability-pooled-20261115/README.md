@@ -30,6 +30,38 @@ model and settings, but backend model attestation and physical-contact
 cardinality were not independently established. No held request was retried or
 released for this analysis, and no human target was read for it.
 
+## Do the focused depth scores repeat?
+
+The [balanced depth score](../psychdepth-strategy-20261223/README.md#does-focusing-on-psychological-depth-help)
+preserved the same strict order as full HBQ on all three story pairs in
+both complete cycles. Yet its largest score change was 8.33 points versus
+1.08 for full HBQ. The focused score gives a single changed answer more
+influence. Of 36 focused leaf comparisons, only one characterization
+verdict changed; the subtext and emotional-effect verdicts all repeated.
+
+| Method | Strict order retained / 3 | Same direction as full HBQ per cycle / 3 | Unchanged scores / 3 | Mean / maximum absolute change | Floor / ceiling out of 6 |
+|---|---:|---:|---:|---:|---:|
+| Full HBQ | 3 | 3 | 0 | 0.96 / 1.08 | 0 / 0 |
+| Balanced | 3 | 3 | 2 | 2.78 / 8.33 | 0 / 0 |
+| Weakest area | 3 | 2 | 3 | 0 / 0 | 2 / 0 |
+| TTCW14 adaptation | 3 | 3 | 2 | 2.38 / 7.14 | 0 / 0 |
+
+Changes use percentage points of each score range. None of the methods
+tied or reversed a pair across cycles. Weakest area repeatedly disagreed
+with full HBQ on one pair and put the same story at zero twice. Counts
+within the outer 10% equal exact endpoint counts. Method agreement is not
+human agreement. With only three selected stories, these dependent ranks
+cannot support a population interval or justify changing the score.
+
+[Aggregate](facet-repeat.json) · [Reproducer](facet_repeat.py). Run
+`python -B facet_repeat.py SNAPSHOT_DIRECTORY` with the retained score
+reports and snapshot in their original private layout. The analysis
+matches source paths and prompt/schema commitments across cycles 1 and 2,
+checks the 138 HBQ response commitments against the six full scores and
+uses the six accepted TTCW14 responses from those cycles. The focused
+rules reuse HBQ judgments, not additional independent calls. Cycle 0
+is excluded for every method. No held response is opened or imputed.
+
 ## Reproduction and scope
 
 `aggregate.json` contains pooled counts and opaque source commitments only.

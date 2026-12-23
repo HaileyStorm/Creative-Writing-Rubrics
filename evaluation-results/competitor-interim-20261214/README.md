@@ -345,6 +345,13 @@ none for full HBQ. Both paired intervals include losses. The weakest rule
 put 11/30 stories at floor. This tests transfer to different reader outcomes,
 not independent confirmation of psychological depth.
 
+On a [separate three-story repeat](../hbq-p2-repeatability-pooled-20261115/README.md#do-the-focused-depth-scores-repeat),
+balanced, full CWR and adapted TTCW14 preserved all three strict orders
+and agreed on direction in both complete cycles. Mean absolute changes
+were 2.78, 0.96 and 2.38 percentage points respectively. A single changed
+answer moved one balanced score by 8.33 points. This small repeat does
+not establish score stability on PsychDepth or Dryad.
+
 A separate **post-hoc** replay tests the same uncalibrated confidence idea over the full saved CWR rubric on 51 previously analyzed PsychDepth stories. Using the existing five readers, ten premises and 110 within-premise pairs, equal-premise reader agreement was **0.5363 for the projection, 0.5457 for canonical CWR, 0.6030 for adapted PDS, and 0.5943 for word count**. The projection reversed three pair orderings and resolved no ties; its difference from canonical was −0.0093. Omitting one premise at a time gives −0.0148 to −0.0030; this descriptive range is not a confidence interval.
 
 The replay held assessed criteria, compiled weights, coverage, hard gates and observed penalties fixed. It independently reproduced all 51 saved score surfaces. The PDS adaptation more closely matches the human instrument; the selected development panel shares stories, readers and premises and has known encoding and construct limitations. This result argues against this particular full-rubric projection on these data; it does not establish confidence calibration, independent confirmation or that all confidence-based methods fail. [Aggregate summary](psychdepth_confidence_summary.json) and [summary reproducer](psychdepth_confidence_summary.py) project the separately retained private aggregate; they do not themselves replay the original scoring inputs.
