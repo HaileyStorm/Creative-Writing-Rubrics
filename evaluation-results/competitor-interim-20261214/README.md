@@ -607,6 +607,36 @@ On 32 slots each repeated its answer and the two stayed in direct YES/NO
 conflict. Language emphasis accounted for five of those slots. The eight
 missing repeat answers are excluded, not counted as agreement.
 
+**Which draft differences survived a second reading?** In the
+[QPC24 V5 comparison](../hbq-qpc24-two-pass-product-confirmation-v5-public-result-v1/README.md),
+only **4 of 28** first-pass differences between the author-original and
+the GPT-5.6 Pro rewrite persisted with the same answers on both readings.
+The other 24 were among 32 questions where at least one draft's answer
+changed. The same stability requirement retained 48 of 63 differences
+between the author-original and a public control story, and 43 of 57
+between the rewrite and that control. The control differs in form;
+separating it does not establish sensitivity to revisions.
+
+| Two complete passes per text, 221 questions each | Same state | Repeated YES or repeated NO | Repeated NO alone | YES ↔ NO | Assessed ↔ unassessed |
+|---|---:|---:|---:|---:|---:|
+| Author-original | 207 | 189–196 | 42–48 | 0–7 | 2–14 |
+| GPT-5.6 Pro rewrite | 200 | 183–194 | 41–49 | 0–11 | 7–21 |
+| Public control story | 214 | 195 | 3 | 3 | 4 |
+
+For example, 19 of the control's 214 agreements were repeated
+`CANNOT_ASSESS` or `NOT_APPLICABLE`. Neither counts as assessed here.
+NO describes a verdict, not necessarily a defect; question polarity varies.
+Ranges are possible counts given each text's two state distributions
+and total agreement. The endpoints need not occur together. They are
+not sampling intervals. Run [qpc24_repeat.py](qpc24_repeat.py) with
+Python 3.10+ to enumerate feasible counts from the public aggregate.
+The incomplete control pass remains excluded.
+
+These are repeated four-state judgments under a historical novel bundle,
+not repeated scalar scores. The [full-book V9 scores](../hbq-gray-blood-full-book-qpc24-rebaseline-v9-public-result-v1/README.md)
+come from a separate protocol. Neither supplies matched human preferences
+or repeat grades from a competing judge for these texts.
+
 **Long-form context changes what can be assessed.** On [two novellas
 with six dependency cases](../hbq-longform-representation-supplement-v1/README.md#does-a-rating-mean-the-original-dependency-was-assessable),
 the holistic judge rated all six matched anchored maps and four of six
