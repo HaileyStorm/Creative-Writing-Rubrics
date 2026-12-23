@@ -40,6 +40,52 @@ With the same private roots as below, run
 The [reproducer](rank_stability.py) checks the earlier reader and profile
 before using their pinned scalar and human-reference projections.
 
+## Does averaging two grades help?
+
+Each comparison uses two means of two separate grades of the same stories,
+with no shared grade between the means. The original six stories give 225
+order comparisons per method; the later five give 150. “Correct” and “wrong”
+require a strict order in both means. The final two counts split persistent
+ties from a tie in just one mean.
+
+| Cohort / method | Reader credit, single → mean | Drift, single → mean | Correct twice | Wrong twice | Reversed | Both tied / one tied |
+|---|---:|---:|---:|---:|---:|---:|
+| Original · CWR | .793 → .800 | 2.65 → 1.98 | 166 | 31 | 28 | 0 / 0 |
+| Compact | .667 → .667 | 1.67 → 1.67 | 75 | 0 | 0 | 150 / 0 |
+| Holistic | .667 → .667 | 1.67 → 1.11 | 75 | 0 | 0 | 150 / 0 |
+| Cambridge | .927 → .947 | 2.92 → 2.17 | 198 | 0 | 16 | 1 / 10 |
+| NAPLAN | .873 → .870 | 3.05 → 2.36 | 184 | 18 | 20 | 0 / 3 |
+| Oregon | .953 → .953 | 2.89 → 2.44 | 210 | 0 | 0 | 3 / 12 |
+| Later · CWR | .230 → .190 | 2.38 → 1.86 | 9 | 90 | 6 | 21 / 24 |
+| Compact and holistic, each | .500 → .500 | 0 → 0 | 0 | 0 | 0 | 150 / 0 |
+| Cambridge | .640 → .635 | 3.00 → 2.37 | 84 | 47 | 10 | 0 / 9 |
+| NAPLAN | .640 → .625 | 3.06 → 2.27 | 81 | 47 | 13 | 0 / 9 |
+| Oregon | .420 → .390 | 3.73 → 3.07 | 22 | 48 | 43 | 5 / 32 |
+
+For later CWR the 8-point gain in strict stability was entirely an increase
+in repeatedly wrong orders. Its exact floor share declined from 15/25 to
+26/50; its near-floor share stayed at 80%. Dropping one prompt cluster at
+a time gave a change in reader credit of −.067 to −.033, versus −.030 to
++.060 in the original cohort. No competitor improved reader credit on the
+later cohort. This does not support paying for a second grade as a general
+alignment remedy. There are too few independent prompts to establish a
+population effect.
+
+For every method, take all ten two-position means of the five saved scores
+using exact arithmetic and the same positions across stories. Compare
+each mean against the reference (half credit for a tie). For drift and
+order stability, take all 15 unordered ways to choose two disjoint pairs of
+positions. One grade is left out each time. Drift is the mean absolute
+difference as a percentage of the native range. An independent enumeration
+of all 120 ordered allocations per story pair reproduced the results. These
+allocations reuse the same saved grades; they are not additional trials.
+
+[Aggregate including endpoints and omission ranges](two-pass.json) ·
+[Reproducer](two_pass.py). Run `python -B two_pass.py SOURCE_ROOT FROZEN_CONTRACT NEW_OUTPUT.json`
+with the same private inputs as above. The [earlier subset study](../hbq-multisample-repeat-aggregation-v1/README.md)
+describes agreement with humans for different subset sizes; this analysis
+compares the stability of two estimates built from disjoint subsets.
+
 ## Historical direction analysis
 
 This retrospective secondary diagnostic uses the completed, already-opened

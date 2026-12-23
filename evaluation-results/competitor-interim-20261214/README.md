@@ -83,6 +83,15 @@ advantage ranged from −.333 to +.650. Keep it as a comparator; neither
 these small panels nor pooled drift establish a general winner.
 [Recount, sensitivity and limitations](../hbq-multisample-human-direction-v1/README.md#stability-of-the-original-grades).
 
+**Candidate decision: do not default to two-pass averaging.** On the later
+five stories, averaging two CWR grades reduced drift from 2.38 to 1.86
+points and increased strict stability from 58% to 66%. Yet the fraction of
+orders correct twice stayed at 6%. The entire increase came from consistently
+wrong orders (52% to 60%). Reader credit fell from .230 to .190. The
+original six stories showed a small increase (.793 to .800). A second
+grading per score is not justified as an alignment fix by these data.
+[Disjoint repeat pairs for all six methods](../hbq-multisample-human-direction-v1/README.md#does-averaging-two-grades-help).
+
 For other rows below, **matched repeatability is unavailable unless explicitly
 reported**. In particular, the four imagery panels and the 51-story PsychDepth
 domain vote do not provide a second same-condition grade for each method.
