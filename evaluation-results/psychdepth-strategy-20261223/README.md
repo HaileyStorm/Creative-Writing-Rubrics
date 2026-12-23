@@ -159,3 +159,68 @@ python -B analyze.py --visual-root <retained-private-root> --output <new-aggrega
 ```
 
 Intervals are unadjusted 95% percentiles of 10,000 crossed draws of premises and reader identities with replacement (seed 20261223), sharing the same draws across comparisons and holding story sets and predictions fixed. The leave-one-premise ranges are descriptive. The panel is exposed and selected, readers recur, and story pairs overlap. Strategy, generator, length, historical presentation, encoding and prompt differences are not experimentally controlled. This analysis collected no new judgments, tests no independent cohort and changes no scoring rule.
+
+## Can the focused scores predict the reader scale?
+
+**Pooling the twelve answers reduced absolute error on nine of ten
+held-out premises versus the training mean.** On the 1–5 scale its
+mean absolute error (MAE) was .467 versus .535 for calibrated full
+CWR, .500 for calibrated word count and .468 for adapted PDS. The
+difference from PDS is too small and unstable to choose a winner.
+
+| Predictor | MAE ↓ | Squared error ↓ | Premises beating / tying / losing to mean | Reader pair credit | Model ties / 110 |
+|---|---:|---:|---:|---:|---:|
+| Training mean | .5223 | .3741 | 0 / 10 / 0 | .5000 | 110 |
+| Training median | .5267 | .3869 | 5 / 1 / 4 | .5000 | 110 |
+| Full CWR | .5347 | .3961 | 4 / 1 / 5 | .5240 | 6 |
+| Effect domain | .5020 | .3526 | 6 / 0 / 4 | .6240 | 16 |
+| Balanced facets | .4718 | .3392 | 9 / 0 / 1 | .5837 | 8 |
+| Pooled answers | .4669 | .3333 | 9 / 0 / 1 | .6083 | 12 |
+| Adapted PDS | .4681 | .3360 | 8 / 0 / 2 | .6030 | 31 |
+| Word count | .4996 | .3401 | 7 / 0 / 3 | .5943 | 0 |
+
+All methods used the same 51/61 stories, ten premises and five recurring
+readers. The target is the mean of five quality ratings per reader,
+then averaged over readers. For each held-out premise we fitted a
+separate nonnegative-slope line per predictor on the other nine,
+minimizing squared error with equal weight per premise. Predictions
+were clipped to 1–5. Constants use the same training weights and the
+lower weighted median at a split. Errors average stories within
+premise, then premises equally.
+
+Pair credit compares the mapped scores with each reader's ordering,
+averaging pairs and readers within premise, then premises. Either tie
+earns half. Full CWR's slope collapsed to zero in one fold, reducing
+its credit from .5457 to .5240. No other nonconstant method had a flat
+fold. The effect domain ranked best by this measure but had larger
+absolute errors than the focused projections. None of the mapped
+predictions reached a scale endpoint.
+
+| Pooled MAE minus comparator | Omit one premise and refit | Omit one reader and refit |
+|---|---:|---:|
+| Full CWR | −.095 to −.053 | −.084 to −.045 |
+| Training mean | −.089 to −.043 | −.068 to −.035 |
+| Training median | −.081 to −.041 | −.086 to −.036 |
+| Word count | −.078 to −.009 | −.042 to −.020 |
+| Adapted PDS | −.043 to +.049 | −.022 to +.010 |
+
+These are sensitivity ranges, not confidence intervals. Each deletion
+rebuilds the targets and all remaining folds. The exercise tests the
+mapping, not the selection of the twelve questions on exposed data.
+
+Fifty of 51 reader means were in [2,4); all 51 pooled predictions
+fell there. For the 28 predictions below 3, mean prediction was 2.734
+and mean target 2.755. For the 23 others these were 3.136 and 3.130
+(using the original premise weights in each bin). Close bin averages
+can coexist with large individual errors: even restricted to the 50
+middle targets, pooled MAE was .450 versus .451 for PDS. Extreme
+scores are not validated. Neither repeated grading on these items nor
+independent confirmation follows. Do not apply the mapping as a default.
+
+Run `python -B calibration.py VISUAL_ROOT` with the retained study
+inputs. The [reproducer](calibration.py) uses the same 571 assessed
+answers and reproduces the [earlier full-score check](../hbq-psychdepth-full-cwr-calibration-v1/README.md).
+The [aggregate](calibration.json) gives mapped score bins, mean-target
+pair points (distinct from individual-reader credit), and all deletion
+ranges. A separate weighted polynomial fit matched all eight MAEs and
+every paired deletion range.
