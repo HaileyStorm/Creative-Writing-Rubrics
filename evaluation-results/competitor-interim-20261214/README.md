@@ -497,6 +497,13 @@ abstentions. The two numeric holistic repeats each moved one point out
 of seven. The representation comparisons and repeats have different
 denominators; neither tests reader alignment or whole-novel quality.
 
+In [one novella's early whole-work packets](../hbq-longform-representation-supplement-v1/README.md#did-the-same-findings-recur-on-the-full-novella),
+all 56 matched verdicts repeated, but 11 were abstentions or inapplicable,
+44 were YES and just one was NO. Only six had uniquely located source
+quotations on both readings. Original strict admission retained 24/219
+questions and no NO judgments. This incomplete bank cannot supply a score
+or rank comparison.
+
 The [completed HANNA six-method study](../hbq-multisample-repeatability-v1-completed-result-v1/README.md) has 11 stories, 10 prompt clusters and five repeats per method (330 cells). Within-story normalized mean absolute pairwise difference is **0.0253** for CWR, **0.0295** Cambridge, **0.0306** NAPLAN, **0.0091** each for compact and holistic, and **0.0327** Oregon; lower means less variation on each method’s own scale. All five paired 10-cluster bootstrap intervals for the difference from CWR include zero. Compact and holistic have only two distinct item means overall; stability is not accuracy. CWR’s six original-version and five later-version stories are different, so a version effect cannot be isolated. The frozen quality-band summary reports no ceiling count; matched near-floor distributions are unavailable in this aggregate. Requested model identity is not independently provider-attested.
 
 On the same Li et al. paths, [saved GPT–human causal-link lists](../li-causal-gpt4-repeatability-20261217/README.md#comparison-with-saved-human-selections) have mean directed Jaccard **0.085 / 0.067 / 0.093**, versus **0.173 / 0.144 / 0.124** for human–human file pairs. This is not a matched CWR comparison: human lists are longer, one human file was excluded, and the three paths and repeated list pairs are dependent. A [post-hoc list-length sensitivity](../li-causal-gpt4-repeatability-20261217/README.md#list-length-sensitivity) shows shorter-list overlap of 0.353 / 0.199 / 0.265 versus 0.429 / 0.298 / 0.301 for human–human pairs; group size ratios and instructions still differ.

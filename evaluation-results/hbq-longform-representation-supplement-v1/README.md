@@ -84,6 +84,44 @@ available representation. It overlaps the rating counts. An independent
 byte-offset check matched all 97 certified quotes across the 20 scored
 holistic responses, including those without an HBQ counterpart.
 
+## Did the same findings recur on the full novella?
+
+Every matched verdict repeated in the early Sol packets for one novella,
+but the overlap covers only **56 of 219** historical questions. Just one
+of the 56 was a NO. It had a uniquely located quotation from the novella
+only on the first reading. Repeating the decision did not reproduce that
+kind of support for revision.
+
+| Cycle 0 vs 1, same work | Packets / 28 | Matched / 219 | YES twice | NO twice | Cannot assess twice | Inapplicable twice | Confidence changed |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Original strict | 3 | 24 | 19 | 0 | 3 | 2 | 11 |
+| Including CRLF projections | 7 | 56 | 44 | 1 | 9 | 2 | 24 |
+
+The second row includes the first. Confidence moved by a mean absolute
+.0077 on the 0–1 scale (maximum .08) in the larger set. The 163 missing
+comparisons comprise 147 untouched repeats in this snapshot, eight with
+a rejected first packet and accepted repeat, and eight with a rejected
+first packet and unresolved repeat. Missing judgments are not abstentions.
+
+Only six of 56 had a uniquely located source quote on both readings, all
+YES. One shared an exact span, another overlapped, and four cited disjoint
+text. Three had a quote only on the first reading, six only on the second,
+and 41 on neither. Under strict admission just one pair had such quotes,
+with an identical span. Any shared source byte counts as overlap. A summary
+or reference can still be useful without a literal quote; different passages
+can support the same decision. These counts do not establish correctness.
+
+The [recount](prefix-repeat.json) uses whole-work packets, distinct from
+the dependency cases above and the [cycle 2 tail](../hbq-sol-longform-saved-state-contrast-20261029/README.md).
+Run `python -B prefix_repeat.py GROUNDING_CAPACITY_PREFIX`. The script checks
+matching request conditions including prompt, schema, compiled questions
+and source commitments, separate attempt identities and unchanged projected
+verdicts. A separate question-ID join and direct byte search of the novella
+reproduced state totals, confidence change counts and quote coverage under
+both rules. These are historical records, not native revalidation. One
+incomplete bank provides no score, ranking, human comparison or estimate
+of reliability across novels. Do not combine cycles to fill gaps.
+
 ## How much depends on quote matching?
 
 The original rule required exact evidence. The later exploratory policy

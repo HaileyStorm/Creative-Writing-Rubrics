@@ -1,0 +1,60 @@
+{
+  "planned": 219,
+  "profile_sha256": "a781feea1f5ccf80c8dfad63fe78ca0b5187c81b632eaa924588110d130130e5",
+  "projected": {
+    "citations": {
+      "CANNOT_ASSESS_first_only": 1,
+      "CANNOT_ASSESS_neither_located": 8,
+      "NOT_APPLICABLE_neither_located": 2,
+      "NO_first_only": 1,
+      "YES_disjoint": 4,
+      "YES_first_only": 1,
+      "YES_neither_located": 31,
+      "YES_overlap_only": 1,
+      "YES_repeat_only": 6,
+      "YES_same_span": 1
+    },
+    "confidence": {
+      "down": 17,
+      "max_absolute_change": 0.08,
+      "mean_absolute_change": 0.007679,
+      "same": 32,
+      "up": 7
+    },
+    "matched": 56,
+    "packets": 7,
+    "transitions": {
+      "CANNOT_ASSESS->CANNOT_ASSESS": 9,
+      "NO->NO": 1,
+      "NOT_APPLICABLE->NOT_APPLICABLE": 2,
+      "YES->YES": 44
+    }
+  },
+  "projected_missing": {
+    "accepted->untouched": 147,
+    "semantic_rejected->accepted": 8,
+    "semantic_rejected->started_unresolved": 8
+  },
+  "strict": {
+    "citations": {
+      "CANNOT_ASSESS_neither_located": 3,
+      "NOT_APPLICABLE_neither_located": 2,
+      "YES_neither_located": 18,
+      "YES_same_span": 1
+    },
+    "confidence": {
+      "down": 9,
+      "max_absolute_change": 0.03,
+      "mean_absolute_change": 0.007083,
+      "same": 13,
+      "up": 2
+    },
+    "matched": 24,
+    "packets": 3,
+    "transitions": {
+      "CANNOT_ASSESS->CANNOT_ASSESS": 3,
+      "NOT_APPLICABLE->NOT_APPLICABLE": 2,
+      "YES->YES": 19
+    }
+  }
+}
