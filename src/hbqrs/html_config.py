@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from html import escape
 import json
+import re
 from typing import Any, Mapping, Sequence
 
 
@@ -155,6 +156,9 @@ def _script() -> str:
     if (value.route.bundle_mode === 'frozen' && !value.route.frozen_module_ids.length) return 'A frozen bundle needs at least one selected module.';
     if (value.local_evaluation.coverage_mode === 'sampled' && !finitePositiveInteger(value.local_evaluation.local_sample_limit)) return 'An explicit sampled run needs a positive local sample limit.';
     if (!value.execution.model) return 'Choose a model before exporting a command.';
+    const selected = value.hierarchical_score?.profile;
+    if (selected && !Number.isFinite(selected.global_weight + selected.local_weight)) return 'The combined global and local weight must be finite.';
+    if (selected && selected.local_reducer !== 'weighted_mean' && selected.local_weight === 0) return 'Weakest unit and tail trim require a positive local weight.';
     if (value.hierarchical_score && (!/^[a-z0-9_.-]+$/.test(value.hierarchical_score.profile.profile_id) || !weights.every((weight) => Number.isFinite(weight) && weight >= 0) || !(value.hierarchical_score.profile.global_weight + value.hierarchical_score.profile.local_weight > 0))) return 'Use a lowercase profile ID and finite non-negative profile weights with a positive global/local total.';
     return '';
   };
@@ -201,6 +205,5 @@ def render_workflow_configurator(
 <section aria-labelledby="hbqrs-export-title"><h2 id="hbqrs-export-title">Review and export</h2><p id="hbqrs-status" aria-live="polite" class="muted"></p><label for="hbqrs-config-output">Workflow configuration preview<textarea id="hbqrs-config-output" readonly></textarea></label><div class="actions"><button id="hbqrs-download" type="button">Download configuration JSON</button><button id="hbqrs-download-profile" type="button">Download profile.json</button></div><label for="hbqrs-command-output">Copyable command preview<textarea id="hbqrs-command-output" readonly></textarea></label><div class="actions"><button id="hbqrs-select-command" type="button">Select command for copying</button></div><p class="muted">The command preview is not executed. When a custom composite is enabled, configuration download also writes the exact <code>profile.json</code> named by the command. If a profile uses an unfinished ordinal, bind it during workflow setup and write the resulting strict profile before running the shown profile flag.</p></section>
 </main><script id="hbqrs-catalog-data" type="application/json">__CATALOG__</script><script>__SCRIPT__</script></body></html>"""
     replacements = {"__TITLE__": _text(title), "__CSS__": _css(), "__CATALOG__": _safe_json(clean_catalog), "__SCRIPT__": _script()}
-    for marker, value in replacements.items():
-        document = document.replace(marker, value)
-    return document
+    # Substitute template tokens once, never tokens inside user-supplied values.
+    return re.sub(r"__[A-Z_]+__", lambda match: replacements[match[0]], document)

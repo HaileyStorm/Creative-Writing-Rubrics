@@ -1,4 +1,5 @@
 from copy import deepcopy
+import json
 import os
 
 import pytest
@@ -271,7 +272,7 @@ def test_confidence_diagnostic_calibration_reason_remains_html_escaped():
 
 def test_renderer_escapes_embedded_json_and_visible_text():
     report = _report()
-    report["orientation"]["premise"] = "</script><img src=x onerror=alert(1)>"
+    report["orientation"]["premise"] = "</script><img src=x onerror=alert(1)> __SCRIPT__ __EMBEDS__"
     report["findings"][0]["finding"] = "<b>unsafe</b>"
     output = render_html_report(report, title="<unsafe title>")
     assert "<unsafe title>" not in output
@@ -279,6 +280,9 @@ def test_renderer_escapes_embedded_json_and_visible_text():
     assert "</script><img src=x" not in output
     assert "\\u003c/script\\u003e\\u003cimg" in output
     assert "&lt;b&gt;unsafe&lt;/b&gt;" in output
+    payload = output.split('id="hbqrs-report-data" type="application/json">', 1)[1].split("</script>", 1)[0]
+    assert json.loads(payload) == report
+    assert "__SCRIPT__ __EMBEDS__</p>" in output
 
 
 def test_scorecard_is_static_scoped_and_shows_active_modifiers():

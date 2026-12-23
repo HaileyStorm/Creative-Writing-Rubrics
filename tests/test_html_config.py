@@ -1,4 +1,5 @@
 from copy import deepcopy
+import json
 
 import pytest
 
@@ -132,7 +133,7 @@ def test_configurator_keeps_prerun_inputs_local_and_exposes_plan_only_command_pr
 def test_configurator_escapes_catalog_and_embedded_json():
     catalog = _catalog()
     catalog["bundles"][0]["title"] = "</script><img src=x onerror=alert(1)>"
-    catalog["modules"][0]["title"] = "<b>unsafe</b>"
+    catalog["modules"][0]["title"] = "<b>unsafe</b> __SCRIPT__"
     output = render_workflow_configurator(catalog, title="<unsafe title>")
     assert "<unsafe title>" not in output
     assert "&lt;unsafe title&gt;" in output
@@ -140,6 +141,8 @@ def test_configurator_escapes_catalog_and_embedded_json():
     assert "\\u003c/script\\u003e\\u003cimg" in output
     assert "document.createElement('option')" in output
     assert "textContent = label" in output
+    payload = output.split('id="hbqrs-catalog-data" type="application/json">', 1)[1].split("</script>", 1)[0]
+    assert catalog["modules"][0]["title"] in {m["title"] for m in json.loads(payload)["modules"]}
 
 
 def test_configurator_does_not_mutate_catalog_and_rejects_bad_shapes():

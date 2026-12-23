@@ -10,6 +10,7 @@ from __future__ import annotations
 from html import escape
 import json
 from pathlib import Path
+import re
 import stat
 from typing import Any, Mapping, Sequence
 
@@ -389,10 +390,20 @@ body{margin:0;background:#eef2f7;color:#172033;font:16px/1.5 system-ui,-apple-sy
 """
 
 
-def _editor_script() -> str:
+def _editor_script(*, legacy: bool = False) -> str:
     """Return static JS. Dynamic report strings are only assigned with textContent."""
 
-    return r"""
+    profile_checks = "" if legacy else """
+    write('hbqrs-preview-components', '');
+    write('hbqrs-preview-weights', '');
+    if (!Number.isFinite(value.global_weight + value.local_weight) ||
+        (value.local_reducer !== 'weighted_mean' && value.local_weight === 0)) {
+      write('hbqrs-preview-value', 'Not available');
+      write('hbqrs-preview-status', 'Use a finite combined weight and a positive local weight for weakest unit or tail trim.');
+      $('hbqrs-preview-status').className = 'hbqrs-error';
+      return null;
+    }"""
+    return (r"""
 (() => {
   'use strict';
   const report = JSON.parse(document.getElementById('hbqrs-report-data').textContent);
@@ -428,7 +439,7 @@ def _editor_script() -> str:
     return value;
   };
   const update = () => {
-    const value = profile();
+    const value = profile();""" + profile_checks + r"""
     const values = [value.global_weight, value.local_weight, number('hbqrs-unfinished-modifier'), number('hbqrs-prologue-epilogue-modifier')];
     if (!/^[a-z0-9_.-]+$/.test(value.profile_id) || !values.every(validWeight) || !(value.global_weight + value.local_weight > 0)) {
       write('hbqrs-preview-status', 'Use a lowercase profile ID and finite, non-negative weights with a positive global/local total.');
@@ -522,11 +533,12 @@ def _editor_script() -> str:
   updateEmbed();
   addUnfinishedChoices(); update();
 })();
-""".strip()
+""").strip()
 
 
 def render_html_report(
-    report: Mapping[str, Any], *, title: str = "HBQ-RS long-form evaluation", _legacy_pre_scope_note: bool = False
+    report: Mapping[str, Any], *, title: str = "HBQ-RS long-form evaluation",
+    _legacy_pre_scope_note: bool = False, _legacy_editor: bool = False,
 ) -> str:
     """Render a self-contained, offline interactive HTML report.
 
@@ -572,11 +584,14 @@ __SCORECARD__</div>
         "__WARNINGS__": _warning_markup(report["warnings"]),
         "__DATA__": _safe_json(report),
         "__EMBEDS__": _safe_json(embeds),
-        "__SCRIPT__": _editor_script(),
+        "__SCRIPT__": _editor_script(legacy=_legacy_editor or _legacy_pre_scope_note),
     }
-    for marker, replacement in replacements.items():
-        document = document.replace(marker, replacement)
-    return document
+    if _legacy_editor or _legacy_pre_scope_note:
+        # Only for exact verification of existing exports, never new writes.
+        for marker, replacement in replacements.items():
+            document = document.replace(marker, replacement)
+        return document
+    return re.sub(r"__[A-Z_]+__", lambda match: replacements[match[0]], document)
 
 
 def write_workflow_html_exports(report: Mapping[str, Any], output_dir: Path) -> None:
@@ -602,6 +617,8 @@ def write_workflow_html_exports(report: Mapping[str, Any], output_dir: Path) -> 
         if not stat.S_ISREG(info.st_mode) or getattr(info, "st_file_attributes", 0) & 1024:
             raise HBQError(f"Persisted workflow artifact is not a regular file: {path}")
         candidates = [content]
+        if name == "report.html":
+            candidates.append(render_html_report(report, _legacy_editor=True))
         if name in legacy:
             candidates.append(legacy[name])
         allowed = {
