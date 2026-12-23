@@ -167,7 +167,13 @@ The live release-facing work is narrower than the historical experiment log:
 
 ## Install and try it
 
-From the root of the 1.4.0 source distribution or checkout:
+Install the [1.4.0 source release](https://github.com/HaileyStorm/Creative-Writing-Rubrics/commit/1a92d3ae33e0d44bcd983d448db2661f91a2bfee) with Git:
+
+```bash
+python -m pip install "git+https://github.com/HaileyStorm/Creative-Writing-Rubrics.git@1a92d3ae33e0d44bcd983d448db2661f91a2bfee"
+```
+
+Or, from the root of the 1.4.0 source distribution or checkout:
 
 ```bash
 python -m pip install .
@@ -433,9 +439,11 @@ for a change to local execution, and build and inspect the distribution when
 packaging inputs change or a release is prepared. See [local acceptance](docs/LOCAL_VALIDATION.md)
 for the current commands and the limits of each check.
 
-Retained package acceptance covers an isolated wheel's packaged-book resolution,
-CLI version and registry validation using existing third-party dependencies;
-it does not establish a fresh installation or clean-machine compatibility.
+We installed the 1.4.0 wheel offline in a new virtual environment that reused
+existing third-party dependencies. Outside the checkout, the CLI resolved its
+bundled registry and validated 279 modules, 88 bundles and 2,147 questions.
+The repeat view reproduced all 84 recorded transitions across 12 reading pairs.
+This check did not test dependency installation on a clean machine.
 Historical studies retain their own contracts, manifests, aggregate outputs and
 acceptance evidence. Provider execution and human-alignment results require their
 separate named evidence. Private manuscripts and raw model responses are not
