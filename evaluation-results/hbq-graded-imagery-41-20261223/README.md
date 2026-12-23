@@ -63,6 +63,48 @@ verified credits, rank partitions, drift means and both stable counts.
 See [aggregate estimates](repeat.json) and [length analysis](length_split.py)
 (the same four arguments as the [repeat analysis](REPEAT.md)).
 
+## How well do repeated judgments match individual readers?
+
+Direct vividness had the highest credit of the model judgments on both
+passes. **Other readers did better:** direct minus peers was −.079
+[−.128, −.019] then −.073 [−.121, −.012]. This comparison favors a
+panel of 43–50 people over one model judgment, not necessarily an
+individual human over a model. Direct's advantage over word count was
+uncertain: +.014 [−.062, .097] and +.021 [−.055, .103].
+
+| Method | Equal-reader credit, first → second | Net stable [95% range] | Right twice / wrong twice | Reversed | Tied once / twice |
+|---|---:|---:|---:|---:|---:|
+| Direct vividness | .5741 → .5807 | .153 [.041, .259] | 11,124 / 7,098 | 0 | 1,936 / 5,856 |
+| Graded imagery | .5676 → .5689 | .118 [.033, .209] | 7,518 / 4,431 | 264 | 6,348 / 7,453 |
+| CWR six questions | .5141 → .5190 | .038 [−.006, .116] | 1,902 / 954 | 0 | 1,154 / 22,004 |
+| Confidence | .5595 → .5493 | .108 [−.017, .231] | 12,924 / 10,110 | 2,706 | 274 / 0 |
+| Word count | .5600 | — | — | — | — |
+| Other readers | .6535 | — | — | — | — |
+
+Graded minus CWR credit was +.053 [.008, .103] then +.050 [−.009, .109].
+The net stable difference was +.080 [−.024, .183] versus CWR and
+−.035 [−.118, .045] versus direct. The first-pass improvement over CWR
+does not establish more reliable discrimination. CWR avoided reversals
+largely by tying; confidence produced both the most repeated successes
+and the most repeated errors. Keep direct as a comparator. None of these
+ratings measures whether a vivid image serves the poem.
+
+This post-hoc analysis uses the same 40 rated poems. Of 39,780 possible
+reader–pair slots (51 readers × 780 pairs), 2,298 lacked a rating and
+11,468 were reader ties. Counts pool the remaining 26,014 slots, so one
+model reversal can count for many readers. For rates, compute credit
+(half for a model tie) and net stable (right twice minus wrong twice,
+divided by all strict pairs) separately per reader, then average equally.
+Peer direction uses the mean rating difference among others who rated
+both poems. Word count and peers are controls without repeat grades.
+
+Ranges are paired percentiles across 4,000 joint reader and poem
+resamples, recomputing peers without any copies of the focal reader.
+All draws had support. These are overlapping comparisons on exposed
+data, not 26,014 independent judgments or a new confirmation. Run
+[individual_repeat.py](individual_repeat.py) with the four arguments
+in [REPEAT.md](REPEAT.md) for the [aggregate](individual_repeat.json).
+
 ## Do the two imagery questions find different evidence?
 
 **Keep the distinction for diagnosis.** On the 24 poems with usable

@@ -8,6 +8,13 @@ had lower mapped error. On the first reading graded
 scores tied 304/779 pairs versus CWR's 665. No grade separated vivid
 but inert imagery from active imagery at the two binary cutoffs.
 
+Against [51 individual readers](../hbq-graded-imagery-41-20261223/README.md#how-well-do-repeated-judgments-match-individual-readers)
+on those same poems, direct vividness earned .574 → .581 versus graded
+.568 → .569, CWR .514 → .519, confidence .559 → .549, words .560 and
+other readers .6535. CWR tied twice on 22,004/26,014 strict reader–pair
+slots. Graded's advantage over CWR in repeated correct minus repeated
+wrong orders was uncertain (+.080 [−.024, .183], equal reader weights).
+
 In [eight synthetic image swaps](../hbq-imagery-swap-v1/README.md),
 the old criterion gave 3/4 throughout. A separate contribution score
 favored the intended context for only one of four fixed lines and

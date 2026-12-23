@@ -104,7 +104,7 @@ def measure(first, second, votes):
                 methods=results, graded_minus=gaps, draws=DRAWS, seed=SEED)
 
 
-def main(original, repeat, reference, repeat_pin):
+def matched_inputs(original, repeat, reference, repeat_pin):
     a,b,r = load(original, FIRST),load(repeat, repeat_pin),load(reference, READERS)
     if (repeat_pin == FIRST or r["predictions_sha256"] != FIRST or r["plan_sha256"] != PLAN
             or any(p["plan_sha256"] != PLAN or p["original_state"] != "completed"
@@ -128,7 +128,13 @@ def main(original, repeat, reference, repeat_pin):
         if s.keys()!=t.keys() or len(s)!=6:
             raise ValueError("Leaf membership differs")
         transitions.update(s[k]+"->"+t[k] for k in s)
-    out = measure(*[[values(x) for x in p["rows"]] for p in (a,b)],np.array(votes))
+    first, second = [[values(x) for x in p["rows"]] for p in (a,b)]
+    return first, second, np.array(votes), transitions
+
+
+def main(original, repeat, reference, repeat_pin):
+    first, second, votes, transitions = matched_inputs(original, repeat, reference, repeat_pin)
+    out = measure(first, second, votes)
     if out["strict"]!=779 or out["unlabelled"]!=1:
         raise ValueError("Unexpected reference coverage")
     out.update(first_sha256=FIRST, repeat_sha256=repeat_pin, readers_sha256=READERS,
