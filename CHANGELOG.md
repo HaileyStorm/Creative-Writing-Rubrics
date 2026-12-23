@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.7 — 2026-12-23
+
+- Add `reconcile_repeated_orders` to distinguish consistent edit choices, display-position reversals, ties and incomplete pairs across two readings in each order. HBQ-RS 1.2.1 scoring is unchanged.
+- Report 48 blinded comparisons of the twelve development drafts and their edits. On the eight clean drafts CWR and generic feedback each won consistently three times, with two mixed outcomes.
+- Expand the source archive's repeat comparison to 57 rows. Graded imagery retained fewer strict orders than direct vividness. On the later HANNA cohort, two focused depth scores gained credit only by tying more pairs.
+
 ## 1.4.6 — 2026-12-23
 
 - Add `--require-matching-weight-audit` to saved-score comparisons. It can detect adjustments that round to identical displayed question weights. The optional check requires usable audits on both sides. Historical rankings and HBQ-RS 1.2.1 scoring defaults are unchanged.

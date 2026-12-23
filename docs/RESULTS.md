@@ -8,6 +8,13 @@ product test succeeded; `Negative` means a proposed claim or treatment failed;
 
 ## Recent reader and revision development evidence
 
+In [48 blind comparisons of existing revisions](../evaluation-results/hbq-revision-triples-v1/README.md),
+the eight clean drafts split 3–3 between CWR and strong generic feedback
+with two mixed outcomes. Only two CWR edits and three generic edits
+consistently improved over the original without voice loss or a new
+defect. Four excerpts with an execution exception are reported separately.
+These are model judgments, not human preferences.
+
 On [24 synthetic poems](../evaluation-results/hbq-imagery-detail-cross-v1/README.md),
 varying both sensory detail and the ending exposed a limit of the
 two-rating probe. Clarity separated every plain and detailed version
