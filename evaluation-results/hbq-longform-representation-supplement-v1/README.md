@@ -5,6 +5,11 @@ anchored maps and summaries. In the observed HBQ pairs, raw-context YES/NO answe
 became CANNOT_ASSESS with either restricted representation. This measures access
 and abstention sensitivity; it does not establish which answer was correct.
 
+**Most full-text comparisons depend on how quote line endings are handled.**
+The original strict rule left just one full-text HBQ case-cycle and no
+full-text holistic ratings. The table below uses the later CRLF policy.
+See [the admission sensitivity](#how-much-depends-on-quote-matching) for both.
+
 This supplement copies six existing Sol comparison summaries into
 [`aggregate.json`](aggregate.json). It performs no new scoring or scientific
 replay. It supplements the separate
@@ -40,3 +45,45 @@ The retained source is identified by SHA-256
 and 279,465 bytes. The public aggregate contains its commitment and saved summary
 fields; private source paths, case/profile identifiers, text and raw judgments are
 excluded.
+
+## How much depends on quote matching?
+
+The original rule required exact evidence. The later exploratory policy
+also accepted a quote when a source CRLF had become a newline or one ASCII
+space and the original span could be recovered without conflicting matches.
+Recounting the two policies on the same saved requests showed that this
+change affected the full-text arm disproportionately.
+
+| Representation | HBQ requests, strict → projected | Holistic requests, strict → projected |
+|---|---:|---:|
+| Full text | 1 → 7 | 0 → 8 |
+| Anchored map | 9 → 9 | 7 → 7 |
+| Summary | 7 → 7 | 9 → 9 |
+
+Each cell has 18 planned requests. The six additional HBQ and eight
+additional holistic requests were originally rejected. A separate full-text
+HBQ failure remains unadmitted. No request was resent. All 47 accepted
+diagnostic responses under the later rule retained their original criterion
+states or holistic rating, including abstention. The change is in what
+can be compared, not how the judge scored the material.
+
+| Comparison | HBQ leaf pairs, strict → projected, of 54 | Holistic rating pairs, strict → projected, of 18 |
+|---|---:|---:|
+| Full text → anchored map | 3 → 21 | 0 → 7 |
+| Full text → summary | 3 → 18 | 0 → 4 |
+| Anchored map → summary | 21 → 21 | 4 → 4 |
+
+Both strict full-text comparisons reuse the same three YES judgments.
+Each became CANNOT_ASSESS in the shorter representation. The apparent loss
+of assessability has the same direction under strict matching, but only
+one case-cycle supports it. Every observed full-text NO in these comparisons
+and every full-text holistic contrast depends on projection. Seven map and
+summary holistic responses were paired, but only four pairs had two ratings.
+Missing ratings are not ties or zeros.
+
+[Recount](admission.json) · [Analyzer](admission.py). With the original
+private capacity-prefix directory, run
+`python -B admission.py GROUNDING_CAPACITY_PREFIX NEW_OUTPUT.json`.
+The script checks the profile, inventory, ledger and report hashes, compares
+original and projected decisions, and reproduces all six saved comparisons.
+It does not revalidate native sessions or replace either admission policy.

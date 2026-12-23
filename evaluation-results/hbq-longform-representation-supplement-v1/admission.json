@@ -1,0 +1,135 @@
+{
+  "comparisons": {
+    "hbq": {
+      "projected": {
+        "accepted_requests": {
+          "anchored_map": 9,
+          "raw_full": 7,
+          "summary_only": 7
+        },
+        "anchored_map->summary_only": {
+          "observed": 21,
+          "paired_requests": 7,
+          "planned": 54,
+          "transitions": {
+            "CANNOT_ASSESS->CANNOT_ASSESS": 21
+          }
+        },
+        "raw_full->anchored_map": {
+          "observed": 21,
+          "paired_requests": 7,
+          "planned": 54,
+          "transitions": {
+            "NO->CANNOT_ASSESS": 4,
+            "YES->CANNOT_ASSESS": 17
+          }
+        },
+        "raw_full->summary_only": {
+          "observed": 18,
+          "paired_requests": 6,
+          "planned": 54,
+          "transitions": {
+            "NO->CANNOT_ASSESS": 3,
+            "YES->CANNOT_ASSESS": 15
+          }
+        }
+      },
+      "strict": {
+        "accepted_requests": {
+          "anchored_map": 9,
+          "raw_full": 1,
+          "summary_only": 7
+        },
+        "anchored_map->summary_only": {
+          "observed": 21,
+          "paired_requests": 7,
+          "planned": 54,
+          "transitions": {
+            "CANNOT_ASSESS->CANNOT_ASSESS": 21
+          }
+        },
+        "raw_full->anchored_map": {
+          "observed": 3,
+          "paired_requests": 1,
+          "planned": 54,
+          "transitions": {
+            "YES->CANNOT_ASSESS": 3
+          }
+        },
+        "raw_full->summary_only": {
+          "observed": 3,
+          "paired_requests": 1,
+          "planned": 54,
+          "transitions": {
+            "YES->CANNOT_ASSESS": 3
+          }
+        }
+      }
+    },
+    "holistic": {
+      "projected": {
+        "accepted_requests": {
+          "anchored_map": 7,
+          "raw_full": 8,
+          "summary_only": 9
+        },
+        "anchored_map->summary_only": {
+          "absolute_sum": 3,
+          "equal": 1,
+          "observed": 4,
+          "paired_requests": 7,
+          "planned": 18,
+          "signed_sum": -1
+        },
+        "raw_full->anchored_map": {
+          "absolute_sum": 2,
+          "equal": 5,
+          "observed": 7,
+          "paired_requests": 7,
+          "planned": 18,
+          "signed_sum": -2
+        },
+        "raw_full->summary_only": {
+          "absolute_sum": 3,
+          "equal": 1,
+          "observed": 4,
+          "paired_requests": 8,
+          "planned": 18,
+          "signed_sum": -1
+        }
+      },
+      "strict": {
+        "accepted_requests": {
+          "anchored_map": 7,
+          "raw_full": 0,
+          "summary_only": 9
+        },
+        "anchored_map->summary_only": {
+          "absolute_sum": 3,
+          "equal": 1,
+          "observed": 4,
+          "paired_requests": 7,
+          "planned": 18,
+          "signed_sum": -1
+        },
+        "raw_full->anchored_map": {
+          "absolute_sum": 0,
+          "equal": 0,
+          "observed": 0,
+          "paired_requests": 0,
+          "planned": 18,
+          "signed_sum": 0
+        },
+        "raw_full->summary_only": {
+          "absolute_sum": 0,
+          "equal": 0,
+          "observed": 0,
+          "paired_requests": 0,
+          "planned": 18,
+          "signed_sum": 0
+        }
+      }
+    }
+  },
+  "profile_sha256": "a781feea1f5ccf80c8dfad63fe78ca0b5187c81b632eaa924588110d130130e5"
+}
