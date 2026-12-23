@@ -2,6 +2,44 @@
 
 On the 47 pairs of stories written using the same strategy, CWR ranked stories near chance against readers' psychological-depth ratings. Adapted PDS and even word count did better. The gap was smaller when the two stories used different strategies. This is an exploratory split of existing judgments, and the uncertainty in the difference is substantial.
 
+## Would a vote across scoring domains do better?
+
+**The apparent gain came entirely from ties.** Across 110 pairs the nine
+domains gave a net vote for the same story as CWR 88 times, reversed it 11
+times and tied 11 times. On the original equal-premise scale, changing strict
+orders to ties added .0277 credit. Reversing orders **lost** .0013. A vote
+can avoid a wrong decision without identifying the better story.
+
+| Within-premise pairs | Pairs | Vote ties | CWR | Domain vote | Adapted PDS | Words | Vote − CWR [95% interval] |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| All | 110 | 11 | .5457 | .5720 | .6030 | .5943 | +.0263 [−.0293, +.0797] |
+| Same strategy | 47 | 5 | .5057 | .5348 | .6207 | .6370 | +.0291 [−.0350, +.0942] |
+| Different strategies | 63 | 6 | .5782 | .6015 | .5943 | .5798 | +.0233 [−.0439, +.0945] |
+| Vote stays strict after dropping any one domain | 81 | 0 | .6002 | .5882 | .5957 | .6097 | −.0120 [−.0612, +.0343] |
+
+We compared each domain's observed points divided by nominal points, counting
+one vote for the higher value and none for equality. The sign of the sum
+determines the pair order. This ignores magnitudes, unequal nominal weights
+and overall penalties. It reuses the recorded applicability decisions.
+In 97 pairs at least one domain favored each story. In only 13 did one
+story match or beat the other in every domain. The last row checks stability
+of the vote on a selected subset; it does not recompute a reduced CWR score.
+
+The vote also cannot be represented exactly by a single score on these
+stories. None of 92 strictly ordered triples had a cycle, but eight of
+the remaining 37 triples contained incompatible ties. For example, if A
+ties B, they must have the same relation to C on a scalar scale. An
+independent check of all orderings of every triple and an exact fractional
+recount of both gain components confirmed the result.
+
+This is an exploratory diagnostic on the exposed panel, not a new scoring
+rule. The intervals use the same crossed reader and premise draws described
+below. Gain components preserve every original premise denominator, including
+zero contributions. They are not differences of means computed only on
+reversals. [Aggregate](domain-votes.json) · [Reproducer](domain_votes.py).
+Run `python -B domain_votes.py VISUAL_ROOT NEW_OUTPUT.json` from this directory
+with the retained inputs used below.
+
 ## Matched reader agreement
 
 All comparisons use stories based on the same premise. The source labels are `plan_write` and `writer_profile`. Both strategies appear across five generators. All 51 selected stories are model-generated. Reader targets average authenticity, empathy, engagement, emotion provoked and narrative complexity for each of five recurring readers, excluding human likeness. For each reader and story pair, matching directions receive 1, opposite directions 0 and a tie on either side ½. These are derived orderings, not direct preference votes. Each premise receives equal weight after averaging over its available pairs and readers. Each split contains all ten premises.
