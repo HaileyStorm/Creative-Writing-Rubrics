@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.0 — 2026-12-23
+
+- Compare existing matched readings with `python -m hbqrs.editorial_findings --repeat RUN VERDICTS`. The view distinguishes recurring NO judgments from changes and missing observations. It shows later criticisms even when the first run passed the question. It does not rescore the work.
+- Preserve literal template markers in offline report and setup pages. Reject zero local weight for weakest-unit and tail-trim profiles, and reject nonfinite combined weights. Resume still recognizes the exact historical renders.
+- Include the experimental direct poetry-vividness, story-coherence and repetition-pair helpers. These require a caller-supplied evaluator; none replaces a rubric score.
+- Report matched reader and expert comparisons, including negative results. On 47 same-strategy PsychDepth pairs, overall CWR scored .506 against .621 for adapted PDS and .637 for length. A lexical imagery baseline passed two additional reader frames on the same ten poems but did not generalize consistently across sources.
+- Document the six previously exposed MFA targets that invalidate the original confirmation split. The cross-form revision comparison also found that the only pair separated by a targeted criterion favored the other revision for overall quality and voice.
+- Include citation and release notes in the wheel and source archive. Link packaged documentation to public evidence at a fixed revision. The private worklog remains excluded.
+- HBQ-RS remains at 1.2.1. This application release does not promote a research candidate or establish general human alignment, revision benefit or full-program completion.
+
 ## 1.3.0 — 2026-11-02
 
 - Added opt-in `strict_import_v1` admission for new normalized imports while preserving historical permissive replay and original verdicts.

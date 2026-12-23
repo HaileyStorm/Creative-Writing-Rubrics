@@ -213,7 +213,7 @@ facts unknown or unspecified. Fictional genre alone does not establish permissio
 or a source-fidelity obligation. An empty `binding_requirements` list does not
 remove constraints expressed in the brief. Visible brief compliance and fidelity
 to an unavailable source are different evidence questions; see the
-[saved-context diagnostic](../evaluation-results/hbq-lamp-applicability-development-20261020/README.md#authorization-and-conditional-applicability-follow-up).
+[saved-context diagnostic](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/4adf6ecf07658c1e31b1c99be805d2b410243d4f/evaluation-results/hbq-lamp-applicability-development-20261020/README.md#authorization-and-conditional-applicability-follow-up).
 
 Before publishing an evaluation of private material, review the entire report and its context for information that could identify or reveal the source. Quotes, notes, evidence summaries, references, task-contract fields, local paths, and run metadata can all contain private details; removing quotes alone is not sufficient. Redact or omit sensitive fields and consider what the remaining verdicts and breakdowns reveal together. Keep the original report private, and publish only the material appropriate for the intended audience.
 

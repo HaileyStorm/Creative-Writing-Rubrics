@@ -5,12 +5,13 @@ type: software
 authors:
   - family-names: Collet
     given-names: Hailey
-version: 1.3.0
-date-released: "2026-11-02"
+version: 1.4.0
+date-released: "2026-12-23"
 abstract: >
-  Creative-Writing-Rubrics 1.3.0 application release, distributing the unchanged
+  Creative-Writing-Rubrics 1.4.0 application release, distributing the unchanged
   Apache-2.0 HBQ-RS 1.2.1 rubric standard, with deterministic score aggregation
-  and opt-in admission and decision-readiness tools. The application distribution
+  and opt-in admission, decision-readiness and repeated-reading comparisons.
+  The application distribution
   has mixed licensing; the linked LICENSE defines component scope and preserves
   earlier grants.
 keywords:

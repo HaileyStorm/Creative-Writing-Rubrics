@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "creative-writing-rubrics"
-version = "1.3.0"
+version = "1.4.0"
 description = "HBQ-RS creative-writing rubrics: compile bundles, score binary verdicts, and render judge prompts."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -63,6 +63,7 @@ include = [
   "licenses",
   "NOTICE",
   "README.md",
+  "CHANGELOG.md",
   "CITATION.cff",
   "manifest.json",
 ]
@@ -92,6 +93,8 @@ only-include = [
 "manifest.json" = "hbqrs/book/manifest.json"
 "LICENSE" = "hbqrs/book/LICENSE"
 "NOTICE" = "hbqrs/book/NOTICE"
+"CHANGELOG.md" = "hbqrs/book/CHANGELOG.md"
+"CITATION.cff" = "hbqrs/book/CITATION.cff"
 
 [tool.pytest.ini_options]
 # No routine unit/integration discovery. Retained studies are historical sources,

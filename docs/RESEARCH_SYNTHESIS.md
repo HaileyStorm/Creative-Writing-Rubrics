@@ -98,11 +98,11 @@ prose, individual ratings, or raw model responses are included here.
 | Source | Source items | Human judgments available / used | Qualification and boundary |
 | --- | ---: | --- | --- |
 | LAMP fiction, B1/B2/B3/B5/B4/B6 | 108 distinct triplets, 324 distinct passages (108 AI-generated, 108 AI-edited, 108 human-edited) | 94 admitted triplets: 282 assessor full rankings and 282 derived majority pair targets (846 derived individual pair ballots). Batches: B1 21/22, B2 14/14, B3+B5 25/29, B4 11/17, B6 23/26. | Domain-expert/professional-writer preferences, **not** proof that every rater is a publishing editor. The 14 unexamined triplets are residual members of the same source/rater pools, not a new independent editor panel. Batch 4's 11/17 paired screen was underpowered and exploratory. |
-| TTCW | 36 AI stories in 12 plot groups, plus 12 URL-only professional-story references | 1,512 admitted binary expert judgments (36 × 14 tests × 3 assessors); the author file has 2,016 rows including 504 for the unscored references. | Creative-writing expert test judgments, not relative publishing-editor preferences. The paper says ten assessors; the released file has eleven numeric assessor codes, with person mapping unresolved. See the [aggregate](../evaluation-results/hbq-human-alignment-ttcw-expert-v1/). |
+| TTCW | 36 AI stories in 12 plot groups, plus 12 URL-only professional-story references | 1,512 admitted binary expert judgments (36 × 14 tests × 3 assessors); the author file has 2,016 rows including 504 for the unscored references. | Creative-writing expert test judgments, not relative publishing-editor preferences. The paper says ten assessors; the released file has eleven numeric assessor codes, with person mapping unresolved. See the [aggregate](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/4adf6ecf07658c1e31b1c99be805d2b410243d4f/evaluation-results/hbq-human-alignment-ttcw-expert-v1). |
 | Pron vs Prompt | 180 synopses (60 titles, Pron/Spanish GPT-4/English GPT-4) | 720 author-released expert evaluation rows with multiple rubric fields; our frozen Spanish-GPT-4 analysis admitted 180 rows (60 titles × 3 assessors). | Literary critics/university scholars, not a fresh cohort for this project; Spanish synopsis task. The other rows are not additional independent confirmation for the selected analysis. |
 | Trained-RA scored stories | 64 frozen stories (32 development, 32 confirmation) | Development opened 32 stories × 2 trained psychology RAs × 4 facets = 256 scalar ratings; confirmation targets are not admitted here. | Trained research assistants, not literary professionals; the 23-story stopped-prefix analysis reuses the development labels. |
-| Dryad | 293 stories | 3,519 blinded evaluation records from 600 general evaluators, with 9–14 evaluations per story and twelve raw scales. | Reader/evaluator population, not editors; the selected 100-story CWR measurement is a subset, not new source stories. See the [source audit](../evaluation-results/hbq-human-alignment-dryad-source-audit-v1/). |
-| WritingPreferenceBench (WPB) | 1,200 English preference pairs across 51 categories | The 1,200 human pair labels exist; CWR selected 153, measured 105 TRAIN + 24 DEV = 129, and kept 24 confirmation pairs closed. | Eleven calibrated annotators are called experts by the authors, but professional-writing credentials are unproven. Do not count it as a verified publisher-editor cohort. See the [pilot](../evaluation-results/hbq-human-alignment-wpb-pilot-v1/). |
+| Dryad | 293 stories | 3,519 blinded evaluation records from 600 general evaluators, with 9–14 evaluations per story and twelve raw scales. | Reader/evaluator population, not editors; the selected 100-story CWR measurement is a subset, not new source stories. See the [source audit](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/4adf6ecf07658c1e31b1c99be805d2b410243d4f/evaluation-results/hbq-human-alignment-dryad-source-audit-v1). |
+| WritingPreferenceBench (WPB) | 1,200 English preference pairs across 51 categories | The 1,200 human pair labels exist; CWR selected 153, measured 105 TRAIN + 24 DEV = 129, and kept 24 confirmation pairs closed. | Eleven calibrated annotators are called experts by the authors, but professional-writing credentials are unproven. Do not count it as a verified publisher-editor cohort. See the [pilot](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/4adf6ecf07658c1e31b1c99be805d2b410243d4f/evaluation-results/hbq-human-alignment-wpb-pilot-v1). |
 | HANNA | Published source has 1,056 stories × 3 raters × 6 dimensions = 19,008 ratings; CWR Fresh88 used 88 source items. | Crowdworker ratings; other v3 development/confirmation IDs are externally held and may overlap Fresh88. | Useful broad reader signal, not expert data or 1,056 new CWR-generated stories. |
 
 The LAMP source-freeze identities are
@@ -120,7 +120,7 @@ add no new prose. Because the public v6 record omits source IDs and revision
 content hashes, sixteen is a receipt count, **not** sixteen proven byte-unique
 prose artifacts or a complete count of all external/private runs. Feedback,
 native judge requests, and synthetic fixtures are not generated stories. See
-the [held-out v6 result](../evaluation-results/cwr-guided-revision-gain-v6-heldout-result-v1/)
+the [held-out v6 result](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/4adf6ecf07658c1e31b1c99be805d2b410243d4f/evaluation-results/cwr-guided-revision-gain-v6-heldout-result-v1)
 and the revision-gain V9 entry in [the validation journal](VALIDATION_AND_REPAIR_JOURNEY.md).
 
 LAMP contributes 324 distinct **upstream** passage artifacts, not CWR-generated
@@ -215,7 +215,7 @@ five-repeat Sol probe was 1695/1780 = 0.9522, with 0/5 HBQ score ceilings
 versus NAPLAN 5/5, Oregon 5/5, Cambridge 3/5. No current-version-only
 multi-item intra-judge estimate or same-expert-cohort competitor floor/
 ceiling series is established. See the
-[repeatability package](../evaluation-results/hbq-multisample-repeatability-v1-completed-result-v1/).
+[repeatability package](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/4adf6ecf07658c1e31b1c99be805d2b410243d4f/evaluation-results/hbq-multisample-repeatability-v1-completed-result-v1).
 On the separate WPB compact-family development subset, Grok won 10/24
 selected DEV pairs and unchanged-fit Sol won 11/24; confirmation stayed
 closed. The [WPB authors' full 1,200-pair English leaderboard](https://github.com/WritingPreferenceBench/Writing-Preference-Bench)

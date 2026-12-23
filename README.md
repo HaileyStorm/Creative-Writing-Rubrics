@@ -1,15 +1,16 @@
 # Creative-Writing-Rubrics
 
-**CWR 1.3.0 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
+**CWR 1.4.0 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
 brief into small, inspectable questions about creative work, then aggregating
 the answers deterministically. It supports draft review, critique, model and
 dataset evaluation, benchmarking, and synthetic-data workflows without hiding
 the rubric, coverage, or uncertainty behind one opaque score. It does not turn
 a literary judgment into an unquestionable truth.
 
-This application and evidence release adds opt-in import admission,
-decision-readiness tools and bounded alignment diagnostics. Study packages
-retain their own frozen runtime pins.
+This [application release](CHANGELOG.md) lets you compare saved readings of the
+same draft and see which criticisms recur. It also fixes offline HTML exports
+and adds reader comparisons. The scoring defaults are unchanged. Study
+packages retain their own frozen runtime pins.
 
 The current HBQ-RS catalog contains **279 modules**, **2,147 atomic leaves**,
 and **88 bundle presets**. Each leaf receives `YES`, `NO`, `NOT_APPLICABLE`, or `CANNOT_ASSESS`;
@@ -166,18 +167,18 @@ The live release-facing work is narrower than the historical experiment log:
 
 ## Install and try it
 
-Install the development snapshot that matches the CLI options documented below:
+From the root of the 1.4.0 source distribution or checkout:
 
 ```bash
-pip install "git+https://github.com/HaileyStorm/Creative-Writing-Rubrics.git@ecf6fdef5f790102040efc9c0205c640ca67416e"
+python -m pip install .
+cwr --version
+cwr validate
 ```
 
-This is a source snapshot after the CWR 1.3.0 release, not a new release; its
-package version still reads 1.3.0. If an earlier 1.3.0 is already installed,
-use `--force-reinstall` to replace it and check `cwr score --help`.
-This snapshot also includes the optional [experimental comprehensibility ranking feature](docs/benchmarking.md#experimental-comprehensibility-ranking); it does not change the canonical score. Use it for experimental relative ranking, not as a calibrated score or a decision threshold.
+For two saved runs of the same draft, see the [editorial comparison instructions](docs/judging.md).
+The optional [experimental comprehensibility ranking feature](docs/benchmarking.md#experimental-comprehensibility-ranking) does not change the canonical score. Use it for experimental relative ranking, not as a calibrated score or a decision threshold.
 For a separate, experimental reader-oriented imagery judgment, the [direct poetry-vividness companion](examples/poetry-vividness-direct/README.md) provides a Python interface for a caller-supplied evaluator. It reports a 1–7 result or abstention separately from canonical CWR scores; the linked evidence is mixed and remains development-only.
-For a separate coherence judgment, the [experimental direct story-coherence companion](examples/direct-story-coherence/README.md) exposes the studied 0–100 prompt through a caller-supplied evaluator. It is included in the pinned snapshot above. It remains distinct from CWR scores and its evidence is source-specific.
+For a separate coherence judgment, the [experimental direct story-coherence companion](examples/direct-story-coherence/README.md) exposes the studied 0–100 prompt through a caller-supplied evaluator. It remains distinct from CWR scores and its evidence is source-specific.
 For an exploratory comparison of how a recurring phrase changes function across two passages, the [direct repetition-pair companion](examples/direct-repetition-pair/README.md) provides a caller-controlled, order-sensitive question. It is not a general quality judgment; its evidence is limited to synthetic examples.
 
 For historical reproduction, the original [CWR 1.3.0 release](https://github.com/HaileyStorm/Creative-Writing-Rubrics/commit/3d8ebcd7ff5682b9ed117c5c198fb810a9083f35)

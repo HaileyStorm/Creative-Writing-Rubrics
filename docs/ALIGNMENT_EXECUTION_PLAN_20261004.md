@@ -1,6 +1,6 @@
 # CWR/HBQ-RS execution plan: alignment, comparators, and repeatability
 
-Date: 2026-10-04, America/Denver. Baseline checkout: CWR `main` at `f4f5e332a1e0a199da5903304ea97d5986097579`. This is the execution plan for a new GPT-6.1 Sol / High successor in the existing Palimpsest project. Current state and the next action belong in [CWR_CURRENT_WORKLOG.md](CWR_CURRENT_WORKLOG.md); the detailed evidence dossier remains [EXPERT_PLANNING_BRIEF_20261001.md](EXPERT_PLANNING_BRIEF_20261001.md).
+Date: 2026-10-04, America/Denver. Baseline checkout: CWR `main` at `f4f5e332a1e0a199da5903304ea97d5986097579`. This is the execution plan for a new GPT-6.1 Sol / High successor in the existing Palimpsest project. Current state and the next action belong in the private CWR_CURRENT_WORKLOG.md (excluded from distributions); the detailed evidence dossier remains [EXPERT_PLANNING_BRIEF_20261001.md](EXPERT_PLANNING_BRIEF_20261001.md).
 
 ## 1. Objective and accepted owner amendments
 
