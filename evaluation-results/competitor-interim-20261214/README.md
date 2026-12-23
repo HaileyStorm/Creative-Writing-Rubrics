@@ -607,6 +607,54 @@ On 32 slots each repeated its answer and the two stayed in direct YES/NO
 conflict. Language emphasis accounted for five of those slots. The eight
 missing repeat answers are excluded, not counted as agreement.
 
+**Does a stable score distinguish different texts?** In the historical
+[P1b synthetic study](../hbq-retained-crossform-descriptive-v1/README.md),
+the compact rubric gave all six poems the same score. Its three readings
+of the repeated poem were identical. CWR distinguished 14 of the 15
+poem pairs, but all three readings of the repeated poem differed.
+These texts have no accepted quality ordering or human reference.
+
+| Sol form and method | Initial ties / pairs | Initial exact / near ceiling | Repeat exact / near ceiling | Identical readings / 3 comparisons | Mean absolute drift, % of range |
+|---|---:|---:|---:|---:|---:|
+| Story · CWR | 15/45 | 0 / 8 | 0 / 3 | 3 | 0 |
+| Story · holistic | 22/45 | 0 / 0 | 0 / 0 | 3 | 0 |
+| Story · compact | 29/45 | 0 / 0 | 0 / 0 | 3 | 0 |
+| Story · Oregon | 11/45 | 5 / 7 | 2 / 3 | 1 | 2.22 |
+| Story · TTCW14 | 10/45 | 0 / 0 | 0 / 0 | 1 | 4.76 |
+| Bounded segment · CWR | 1/15 | 0 / 3 | 0 / 3 | 1 | 0.36 |
+| Bounded segment · holistic | 6/15 | 0 / 0 | 0 / 0 | 3 | 0 |
+| Bounded segment · compact | 10/15 | 0 / 0 | 0 / 0 | 3 | 0 |
+| Poem · CWR | 1/15 | 0 / 2 | 0 / 1 | 0 | 3.63 |
+| Poem · holistic | 7/15 | 0 / 0 | 0 / 0 | 3 | 0 |
+| Poem · compact | 15/15 | 0 / 0 | 0 / 0 | 3 | 0 |
+| Poem · POEMetric quality | 10/15 | 1 / 1 | 1 / 1 | 1 | 16.67 |
+
+Initial columns use the same 10/12 stories, 6/6 segments and 6/6 poems
+within each form. Repeat columns use **one text per form**, three scores
+each, and the three dependent cycle pairs. A second story lacked its
+initial CWR score. All methods scored it in cycles 1 and 2: TTCW14 kept
+the same strict order between the two stories, CWR went from tied to
+strict, Oregon from strict to tied, and holistic and compact tied twice.
+No strict order reversed. There is no within-form rank check for a single
+segment or poem, or useful population interval for these sample sizes.
+
+Near means within 5% of the scale range inclusive, differing from the
+original method-specific increments. No matched score was at or near the
+floor. Ranges: CWR 0–100, holistic 1–7, compact and POEMetric 1–5,
+Oregon 6–36, TTCW14 0–1. Grok supplied no repeat scalars.
+
+The separately selected direct comparisons had matching Sol winners in
+both presentation orders on all 16 initial pairs. Three of four repeat
+pairs had consistent selections in all three cycles, with the same winner
+each time. One story pair lacked one orientation in cycle 1. No Grok
+pair had three complete decisions. These pairs cannot substitute for
+the scalar repeat texts.
+
+[Aggregate](p1b-repeat.json) · Run [p1b_repeat.py](p1b_repeat.py) with
+the pinned private terminal analysis JSON as its sole argument. An
+independent count from score frequencies and three-reading ranges
+reproduced all 12 initial tie counts, near-ceiling counts and mean drifts.
+
 **Which draft differences survived a second reading?** In the
 [QPC24 V5 comparison](../hbq-qpc24-two-pass-product-confirmation-v5-public-result-v1/README.md),
 only **4 of 28** first-pass differences between the author-original and

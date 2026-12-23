@@ -1,0 +1,665 @@
+{
+  "grok_repeat_scalars": 0,
+  "pairwise": [
+    {
+      "comparisons": [
+        {
+          "cycles": [
+            0,
+            1
+          ],
+          "paired_observed_units": 0,
+          "raw_agreement": null
+        },
+        {
+          "cycles": [
+            0,
+            2
+          ],
+          "paired_observed_units": 0,
+          "raw_agreement": null
+        },
+        {
+          "cycles": [
+            1,
+            2
+          ],
+          "paired_observed_units": 0,
+          "raw_agreement": null
+        }
+      ],
+      "complete": 0,
+      "endpoint": "grok",
+      "form": "short_narrative",
+      "orders_by_cycle": [
+        {
+          "missing_orientation": 7,
+          "orientation_conflict": 1
+        },
+        {
+          "missing_orientation": 2
+        },
+        {
+          "missing_orientation": 2
+        }
+      ],
+      "planned": 2
+    },
+    {
+      "comparisons": [
+        {
+          "cycles": [
+            0,
+            1
+          ],
+          "paired_observed_units": 0,
+          "raw_agreement": null
+        },
+        {
+          "cycles": [
+            0,
+            2
+          ],
+          "paired_observed_units": 0,
+          "raw_agreement": null
+        },
+        {
+          "cycles": [
+            1,
+            2
+          ],
+          "paired_observed_units": 0,
+          "raw_agreement": null
+        }
+      ],
+      "complete": 0,
+      "endpoint": "grok",
+      "form": "novel_work_segment",
+      "orders_by_cycle": [
+        {
+          "consistent_selection": 1,
+          "missing_orientation": 3
+        },
+        {
+          "missing_orientation": 1
+        },
+        {
+          "missing_orientation": 1
+        }
+      ],
+      "planned": 1
+    },
+    {
+      "comparisons": [
+        {
+          "cycles": [
+            0,
+            1
+          ],
+          "paired_observed_units": 0,
+          "raw_agreement": null
+        },
+        {
+          "cycles": [
+            0,
+            2
+          ],
+          "paired_observed_units": 0,
+          "raw_agreement": null
+        },
+        {
+          "cycles": [
+            1,
+            2
+          ],
+          "paired_observed_units": 0,
+          "raw_agreement": null
+        }
+      ],
+      "complete": 0,
+      "endpoint": "grok",
+      "form": "poem",
+      "orders_by_cycle": [
+        {
+          "missing_orientation": 4
+        },
+        {
+          "missing_orientation": 1
+        },
+        {
+          "missing_orientation": 1
+        }
+      ],
+      "planned": 1
+    },
+    {
+      "comparisons": [
+        {
+          "cycles": [
+            0,
+            1
+          ],
+          "paired_observed_units": 1,
+          "raw_agreement": 1.0
+        },
+        {
+          "cycles": [
+            0,
+            2
+          ],
+          "paired_observed_units": 2,
+          "raw_agreement": 1.0
+        },
+        {
+          "cycles": [
+            1,
+            2
+          ],
+          "paired_observed_units": 1,
+          "raw_agreement": 1.0
+        }
+      ],
+      "complete": 1,
+      "endpoint": "sol",
+      "form": "short_narrative",
+      "orders_by_cycle": [
+        {
+          "consistent_selection": 8
+        },
+        {
+          "consistent_selection": 1,
+          "missing_orientation": 1
+        },
+        {
+          "consistent_selection": 2
+        }
+      ],
+      "planned": 2
+    },
+    {
+      "comparisons": [
+        {
+          "cycles": [
+            0,
+            1
+          ],
+          "paired_observed_units": 1,
+          "raw_agreement": 1.0
+        },
+        {
+          "cycles": [
+            0,
+            2
+          ],
+          "paired_observed_units": 1,
+          "raw_agreement": 1.0
+        },
+        {
+          "cycles": [
+            1,
+            2
+          ],
+          "paired_observed_units": 1,
+          "raw_agreement": 1.0
+        }
+      ],
+      "complete": 1,
+      "endpoint": "sol",
+      "form": "novel_work_segment",
+      "orders_by_cycle": [
+        {
+          "consistent_selection": 4
+        },
+        {
+          "consistent_selection": 1
+        },
+        {
+          "consistent_selection": 1
+        }
+      ],
+      "planned": 1
+    },
+    {
+      "comparisons": [
+        {
+          "cycles": [
+            0,
+            1
+          ],
+          "paired_observed_units": 1,
+          "raw_agreement": 1.0
+        },
+        {
+          "cycles": [
+            0,
+            2
+          ],
+          "paired_observed_units": 1,
+          "raw_agreement": 1.0
+        },
+        {
+          "cycles": [
+            1,
+            2
+          ],
+          "paired_observed_units": 1,
+          "raw_agreement": 1.0
+        }
+      ],
+      "complete": 1,
+      "endpoint": "sol",
+      "form": "poem",
+      "orders_by_cycle": [
+        {
+          "consistent_selection": 4
+        },
+        {
+          "consistent_selection": 1
+        },
+        {
+          "consistent_selection": 1
+        }
+      ],
+      "planned": 1
+    }
+  ],
+  "sol": {
+    "novel_work_segment": {
+      "all_item_cycles": [
+        0,
+        1,
+        2
+      ],
+      "common": 6,
+      "common_triples": 1,
+      "initial": 6,
+      "methods": {
+        "compact": {
+          "available_triples": 1,
+          "comparisons": 3,
+          "identical": 3,
+          "initial": {
+            "ceiling": 0,
+            "distinct": 2,
+            "floor": 0,
+            "high": 0,
+            "low": 0,
+            "scores": 6
+          },
+          "initial_ties": 10,
+          "matched": {
+            "ceiling": 0,
+            "distinct": 1,
+            "floor": 0,
+            "high": 0,
+            "low": 0,
+            "scores": 3
+          },
+          "max_drift_pct": 0.0,
+          "mean_drift_pct": 0.0,
+          "ranks": [],
+          "scale": [
+            1,
+            5
+          ]
+        },
+        "hbq": {
+          "available_triples": 1,
+          "comparisons": 3,
+          "identical": 1,
+          "initial": {
+            "ceiling": 0,
+            "distinct": 5,
+            "floor": 0,
+            "high": 3,
+            "low": 0,
+            "scores": 6
+          },
+          "initial_ties": 1,
+          "matched": {
+            "ceiling": 0,
+            "distinct": 2,
+            "floor": 0,
+            "high": 3,
+            "low": 0,
+            "scores": 3
+          },
+          "max_drift_pct": 0.5352000000000032,
+          "mean_drift_pct": 0.3568000000000021,
+          "ranks": [],
+          "scale": [
+            0,
+            100
+          ]
+        },
+        "holistic": {
+          "available_triples": 1,
+          "comparisons": 3,
+          "identical": 3,
+          "initial": {
+            "ceiling": 0,
+            "distinct": 3,
+            "floor": 0,
+            "high": 0,
+            "low": 0,
+            "scores": 6
+          },
+          "initial_ties": 6,
+          "matched": {
+            "ceiling": 0,
+            "distinct": 1,
+            "floor": 0,
+            "high": 0,
+            "low": 0,
+            "scores": 3
+          },
+          "max_drift_pct": 0.0,
+          "mean_drift_pct": 0.0,
+          "ranks": [],
+          "scale": [
+            1,
+            7
+          ]
+        }
+      },
+      "planned_repeats": 1
+    },
+    "poem": {
+      "all_item_cycles": [
+        0,
+        1,
+        2
+      ],
+      "common": 6,
+      "common_triples": 1,
+      "initial": 6,
+      "methods": {
+        "compact": {
+          "available_triples": 1,
+          "comparisons": 3,
+          "identical": 3,
+          "initial": {
+            "ceiling": 0,
+            "distinct": 1,
+            "floor": 0,
+            "high": 0,
+            "low": 0,
+            "scores": 6
+          },
+          "initial_ties": 15,
+          "matched": {
+            "ceiling": 0,
+            "distinct": 1,
+            "floor": 0,
+            "high": 0,
+            "low": 0,
+            "scores": 3
+          },
+          "max_drift_pct": 0.0,
+          "mean_drift_pct": 0.0,
+          "ranks": [],
+          "scale": [
+            1,
+            5
+          ]
+        },
+        "hbq": {
+          "available_triples": 1,
+          "comparisons": 3,
+          "identical": 0,
+          "initial": {
+            "ceiling": 0,
+            "distinct": 5,
+            "floor": 0,
+            "high": 2,
+            "low": 0,
+            "scores": 6
+          },
+          "initial_ties": 1,
+          "matched": {
+            "ceiling": 0,
+            "distinct": 3,
+            "floor": 0,
+            "high": 1,
+            "low": 0,
+            "scores": 3
+          },
+          "max_drift_pct": 5.439999999999998,
+          "mean_drift_pct": 3.626666666666665,
+          "ranks": [],
+          "scale": [
+            0,
+            100
+          ]
+        },
+        "holistic": {
+          "available_triples": 1,
+          "comparisons": 3,
+          "identical": 3,
+          "initial": {
+            "ceiling": 0,
+            "distinct": 2,
+            "floor": 0,
+            "high": 0,
+            "low": 0,
+            "scores": 6
+          },
+          "initial_ties": 7,
+          "matched": {
+            "ceiling": 0,
+            "distinct": 1,
+            "floor": 0,
+            "high": 0,
+            "low": 0,
+            "scores": 3
+          },
+          "max_drift_pct": 0.0,
+          "mean_drift_pct": 0.0,
+          "ranks": [],
+          "scale": [
+            1,
+            7
+          ]
+        },
+        "poemetric": {
+          "available_triples": 1,
+          "comparisons": 3,
+          "identical": 1,
+          "initial": {
+            "ceiling": 1,
+            "distinct": 2,
+            "floor": 0,
+            "high": 1,
+            "low": 0,
+            "scores": 6
+          },
+          "initial_ties": 10,
+          "matched": {
+            "ceiling": 1,
+            "distinct": 2,
+            "floor": 0,
+            "high": 1,
+            "low": 0,
+            "scores": 3
+          },
+          "max_drift_pct": 25.0,
+          "mean_drift_pct": 16.666666666666668,
+          "ranks": [],
+          "scale": [
+            1,
+            5
+          ]
+        }
+      },
+      "planned_repeats": 1
+    },
+    "short_narrative": {
+      "all_item_cycles": [
+        1,
+        2
+      ],
+      "common": 10,
+      "common_triples": 1,
+      "initial": 12,
+      "methods": {
+        "compact": {
+          "available_triples": 2,
+          "comparisons": 3,
+          "identical": 3,
+          "initial": {
+            "ceiling": 0,
+            "distinct": 2,
+            "floor": 0,
+            "high": 0,
+            "low": 0,
+            "scores": 10
+          },
+          "initial_ties": 29,
+          "matched": {
+            "ceiling": 0,
+            "distinct": 1,
+            "floor": 0,
+            "high": 0,
+            "low": 0,
+            "scores": 3
+          },
+          "max_drift_pct": 0.0,
+          "mean_drift_pct": 0.0,
+          "ranks": [
+            "persistent_tie"
+          ],
+          "scale": [
+            1,
+            5
+          ]
+        },
+        "hbq": {
+          "available_triples": 1,
+          "comparisons": 3,
+          "identical": 3,
+          "initial": {
+            "ceiling": 0,
+            "distinct": 5,
+            "floor": 0,
+            "high": 8,
+            "low": 0,
+            "scores": 10
+          },
+          "initial_ties": 15,
+          "matched": {
+            "ceiling": 0,
+            "distinct": 1,
+            "floor": 0,
+            "high": 3,
+            "low": 0,
+            "scores": 3
+          },
+          "max_drift_pct": 0.0,
+          "mean_drift_pct": 0.0,
+          "ranks": [
+            "changed_tie"
+          ],
+          "scale": [
+            0,
+            100
+          ]
+        },
+        "holistic": {
+          "available_triples": 2,
+          "comparisons": 3,
+          "identical": 3,
+          "initial": {
+            "ceiling": 0,
+            "distinct": 3,
+            "floor": 0,
+            "high": 0,
+            "low": 0,
+            "scores": 10
+          },
+          "initial_ties": 22,
+          "matched": {
+            "ceiling": 0,
+            "distinct": 1,
+            "floor": 0,
+            "high": 0,
+            "low": 0,
+            "scores": 3
+          },
+          "max_drift_pct": 0.0,
+          "mean_drift_pct": 0.0,
+          "ranks": [
+            "persistent_tie"
+          ],
+          "scale": [
+            1,
+            7
+          ]
+        },
+        "oregon": {
+          "available_triples": 2,
+          "comparisons": 3,
+          "identical": 1,
+          "initial": {
+            "ceiling": 5,
+            "distinct": 5,
+            "floor": 0,
+            "high": 7,
+            "low": 0,
+            "scores": 10
+          },
+          "initial_ties": 11,
+          "matched": {
+            "ceiling": 2,
+            "distinct": 2,
+            "floor": 0,
+            "high": 3,
+            "low": 0,
+            "scores": 3
+          },
+          "max_drift_pct": 3.3333333333333335,
+          "mean_drift_pct": 2.2222222222222223,
+          "ranks": [
+            "changed_tie"
+          ],
+          "scale": [
+            6,
+            36
+          ]
+        },
+        "ttcw14": {
+          "available_triples": 2,
+          "comparisons": 3,
+          "identical": 1,
+          "initial": {
+            "ceiling": 0,
+            "distinct": 4,
+            "floor": 0,
+            "high": 0,
+            "low": 0,
+            "scores": 10
+          },
+          "initial_ties": 10,
+          "matched": {
+            "ceiling": 0,
+            "distinct": 2,
+            "floor": 0,
+            "high": 0,
+            "low": 0,
+            "scores": 3
+          },
+          "max_drift_pct": 7.142857142857151,
+          "mean_drift_pct": 4.761904761904767,
+          "ranks": [
+            "stable_strict"
+          ],
+          "scale": [
+            0,
+            1
+          ]
+        }
+      },
+      "planned_repeats": 2
+    }
+  },
+  "source_sha256": "9f3c5dec6177694c8053a680fdeb716d34008a9dc289c124323480f874f0e0df"
+}
