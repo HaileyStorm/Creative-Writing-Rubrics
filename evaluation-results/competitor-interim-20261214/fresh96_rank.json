@@ -1,0 +1,164 @@
+{
+  "between_judges_baseline": {
+    "both_tied": 7,
+    "one_tied": 56,
+    "reversed": 5,
+    "same_strict": 28
+  },
+  "between_judges_child20": {
+    "both_tied": 2,
+    "one_tied": 48,
+    "reversed": 12,
+    "same_strict": 34
+  },
+  "grok": {
+    "baseline": {
+      "ceiling": 0,
+      "correct": 20,
+      "credit": 0.5609756097560976,
+      "floor": 0,
+      "mae": 1.0451388888888888,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "tied": 52,
+      "uncovered": 0,
+      "wrong": 10
+    },
+    "child20": {
+      "ceiling": 0,
+      "correct": 27,
+      "credit": 0.5792682926829268,
+      "floor": 0,
+      "mae": 0.7456597222222222,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "tied": 41,
+      "uncovered": 0,
+      "wrong": 14
+    },
+    "child20_minus_baseline": {
+      "credit": {
+        "delta": 0.018292682926829267,
+        "interval": [
+          -0.06666666666666667,
+          0.08928571428571429
+        ]
+      },
+      "mae": {
+        "delta": -0.2994791666666667,
+        "interval": [
+          -0.4166666666666667,
+          -0.20312500000000003
+        ]
+      }
+    },
+    "child20_minus_constant3": {
+      "credit": {
+        "delta": 0.07926829268292683,
+        "interval": [
+          -0.00641025641025641,
+          0.16470588235294117
+        ]
+      },
+      "mae": {
+        "delta": -0.004340277777777787,
+        "interval": [
+          -0.13194444444444445,
+          0.11631944444444442
+        ]
+      }
+    },
+    "constant3": {
+      "ceiling": 0,
+      "correct": 0,
+      "credit": 0.5,
+      "floor": 0,
+      "mae": 0.75,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "tied": 82,
+      "uncovered": null,
+      "wrong": 0
+    }
+  },
+  "sol": {
+    "baseline": {
+      "ceiling": 0,
+      "correct": 45,
+      "credit": 0.5914634146341463,
+      "floor": 0,
+      "mae": 1.3500868055555555,
+      "near_ceiling": 0,
+      "near_floor": 56,
+      "tied": 7,
+      "uncovered": 1,
+      "wrong": 30
+    },
+    "child20": {
+      "ceiling": 0,
+      "correct": 48,
+      "credit": 0.6158536585365854,
+      "floor": 3,
+      "mae": 1.1078125,
+      "near_ceiling": 1,
+      "near_floor": 25,
+      "tied": 5,
+      "uncovered": 0,
+      "wrong": 29
+    },
+    "child20_minus_baseline": {
+      "credit": {
+        "delta": 0.024390243902439025,
+        "interval": [
+          -0.05952380952380952,
+          0.10365853658536585
+        ]
+      },
+      "mae": {
+        "delta": -0.24227430555555554,
+        "interval": [
+          -0.3610243055555555,
+          -0.14097222222222217
+        ]
+      }
+    },
+    "child20_minus_constant3": {
+      "credit": {
+        "delta": 0.11585365853658537,
+        "interval": [
+          -0.023529411764705882,
+          0.25287356321839083
+        ]
+      },
+      "mae": {
+        "delta": 0.3578125,
+        "interval": [
+          0.19904513888888892,
+          0.5035590277777777
+        ]
+      }
+    },
+    "constant3": {
+      "ceiling": 0,
+      "correct": 0,
+      "credit": 0.5,
+      "floor": 0,
+      "mae": 0.75,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "tied": 82,
+      "uncovered": null,
+      "wrong": 0
+    }
+  },
+  "sol_admissions": {
+    "normal_execution_receipt": 63,
+    "reconciled_terminal_final_message": 1
+  },
+  "source_sha256": {
+    "grok": "0049b04bdd29560a468be78c8b3c4d9bf979914cf1c77aded839100465b4eeb5",
+    "schedule": "f988ce4aaf496d80dd61be8cf2aaa5a4b5e04a689fdbf4011a53f43726b52997",
+    "sol": "8f881c2f655cc454764d42a816865c2439f0dfd543742bf4fb083a835a8223b0"
+  },
+  "strict": 82
+}

@@ -330,8 +330,8 @@ confirmation or a release decision.
 | DOC standalone outline planning, reader interest | 23/24 pairs completed; 11 eligible; five common strict pairs | Bundle 0.80 | Two-order direct 0.60; length 0.60 | +0.20 each; screen insufficient | [continuation result](../hbq-doc-outline-holdout-20261215/README.md#continuation-result) |
 | WPB, existing reader preferences | 7/7 selected pairs; matched-direction fraction | 3/7 | Direct pair judge 4/7; length 6/7 | −1/7; −3/7 | [hbq-wpb-seven-pair-development-v1/README.md](../hbq-wpb-seven-pair-development-v1/README.md) |
 | LAMP, source-assessor majority | 1/5 groups; 3/15 planned pairs; mean majority credit | 2/3 | Compact 1/6 | +1/2 | [LAMP partial aggregate](lamp_partial_summary.json) |
-| HANNA Fresh96, six reader dimensions, historical Grok | 32 items, 16 prompt groups; equal-group/dimension MAE | Direct baseline 1.04514; child20 0.74566 | Post-hoc constant 3: 0.75000 | Child20 − constant −0.00434; interval/endpoints not reported in source summary; 192/192 coverage per arm | [historical confirmation](../../docs/RESULTS.md#fresh96-confirmation-the-retained-smaller-edit-holds-on-sol); direct prompts, not canonical CWR |
-| HANNA Fresh96, six reader dimensions, historical Sol | Same 32 items and 16 prompt groups; equal-group/dimension MAE | Direct baseline 1.35009; child20 1.10781 | Post-hoc constant 3: 0.75000 | Child20 − constant +0.35781; interval/endpoints not reported in source summary; baseline 191/192 coverage, child20 192/192; flagged baseline score retained | same; direct prompts, not canonical CWR |
+| HANNA Fresh96, six reader dimensions, historical Grok | 32 items, 16 prompt groups; equal-group/dimension MAE | Direct baseline 1.04514; child20 0.74566 | Post-hoc constant 3: 0.75000 | Child20 − constant −0.00434; [intervals, endpoints and ranks](#did-child20-rank-stories-better); 192/192 coverage per arm | [historical confirmation](../../docs/RESULTS.md#fresh96-confirmation-the-retained-smaller-edit-holds-on-sol); direct prompts, not canonical CWR |
+| HANNA Fresh96, six reader dimensions, historical Sol | Same 32 items and 16 prompt groups; equal-group/dimension MAE | Direct baseline 1.35009; child20 1.10781 | Post-hoc constant 3: 0.75000 | Child20 − constant +0.35781; [intervals, endpoints and ranks](#did-child20-rank-stories-better); baseline 191/192 coverage, child20 192/192; flagged baseline score retained | same; direct prompts, not canonical CWR |
 | HANNA balanced development, six reader dimensions | 15/48 stories, 14/24 prompt groups; equal-group/dimension MAE | Direct baseline 1.0694; baseline +1 0.6766; child20 0.7401 | External Qwen 0.6071; reported GPT single 0.4742 and batch 0.6488; constant 3 0.9286 | GPT single − child20 −0.2659; source model/training uncertain and Qwen training includes matched prompts | [matched comparison](../hbq-hanna-external-gpt-20261216/README.md); not canonical CWR |
 | HANNA balanced development, six reader dimensions | 48/48 stories; leave-one-prompt-group-out MAE | Direct baseline 1.2720; child20 0.8969; fitted baseline offsets 0.6372 | Fitted dimension constants 0.6296; fixed 3 0.8241 | Offset − fitted constant +0.0075; constant ties all same-prompt pairs | [post-hoc calibration](../hbq-hanna-prompt-calibration-20261216/README.md); direct judges, not canonical CWR |
 | HANNA balanced development, reader coherence | 48/48 stories, 18/24 strict same-prompt pairs | Direct baseline 0.417; child20 0.417 | Adjacent similarity 0.389; one-apart similarity 0.500; words 0.611 | Child20 − adjacent +0.028; 31/48 feature inputs truncated; six reader ties excluded | [matched controls](../hbq-hanna-sentence-controls-20261216/README.md); direct judges, not canonical CWR |
@@ -367,6 +367,47 @@ The counterfactual imagery row uses the same 12 strict reader-mean pairs as the 
 SNaC compares localization against released marks, not story-level quality or established truth. Five of 24 targets had no relevant source mark and two had an unlocatable or ambiguous relevant mark; the same 17 eligible targets are used for all three F1 scores. Whole-segment quotation is a deliberately trivial baseline. Index v16 includes the linked aggregate and independent recount.
 
 For the TTCW matched pair row, both direct presentation orders were available for each of 22 pairs; two order reversals are treated as ties by the historical averaging rule. CWR and direct have equal aggregate credit but differ on individual pairs. The reference order comes from expert criterion means, not direct human preference votes; 28 of 36 works were available, and shared plots and assessors make pairs dependent. [Aggregate reproducer](ttcw_matched_direct.py) uses the separately retained private aggregate, rather than re-reading individual references.
+
+### Did child20 rank stories better?
+
+On the previously exposed Fresh96 HANNA panel, child20 reduced mean
+absolute error on both historical judges. Its ranking gains were much
+smaller and uncertain. These are direct prompts, not canonical CWR.
+Each of 16 prompts had two stories. Comparing them on six reader
+dimensions gave 96 orders, of which 14 had equal reader means.
+
+| Judge and prompt | MAE | Correct / tied / wrong on 82 strict orders | Credit | Exact low / high | Near low / high |
+|---|---:|---:|---:|---:|---:|
+| Grok baseline | 1.0451 | 20 / 52 / 10 | .561 | 0 / 0 | 0 / 0 |
+| Grok child20 | .7457 | 27 / 41 / 14 | .579 | 0 / 0 | 0 / 0 |
+| Sol baseline | 1.3501 | 45 / 7 / 30 | .591 | 0 / 0 | 56 / 0 |
+| Sol child20 | 1.1078 | 48 / 5 / 29 | .616 | 3 / 0 | 25 / 1 |
+| Constant 3 | .7500 | 0 / 82 / 0 | .500 | 0 / 0 | 0 / 0 |
+
+Child20 minus baseline credit was +.018 [−.067, +.089] on Grok and
++.024 [−.060, +.104] on Sol. MAE changes were −.299 [−.417, −.203]
+and −.242 [−.361, −.141]. Against constant 3, child20 MAE changed
+by −.004 [−.132, +.116] and +.358 [+.199, +.504], respectively.
+These descriptive ranges use 4,000 paired resamples of 16 prompts,
+keeping both stories and all dimensions together (sorted draws 100
+and 3,900). Tied predictions earn half credit. Endpoints count 192
+numeric scores per arm against 0 and 5, near within .5 inclusive.
+Sol baseline retains one uncovered Empathy score; all other flags
+were true.
+
+Across all 96 orders, the two judges agreed strictly on 28 baseline
+orders and 34 child20 orders. Opposite strict orders also increased,
+from 5 to 12. Both tied on 7 and 2 respectively; only one tied on
+56 and 48. This measures inter-judge agreement. Same-judge repeat
+grades are unavailable. Lower error alone does not justify promotion.
+
+[Aggregate](fresh96_rank.json) · [Reproducer](fresh96_rank.py) ·
+[Original results and exposure limits](../../docs/RESULTS.md#fresh96-confirmation-the-retained-smaller-edit-holds-on-sol).
+Run `python -B fresh96_rank.py SCHEDULE SOL_COLLECTOR GROK_RECONCILED_COLLECTOR`
+with the three retained files. The script verifies hashes, matches frozen
+payloads and reproduces all four historical MAEs. A separate join on
+payload hashes reproduced the four rank partitions and reversal counts.
+This analysis adds no votes and does not establish native contact counts.
 
 ### How much does TTCW coverage change the comparison?
 

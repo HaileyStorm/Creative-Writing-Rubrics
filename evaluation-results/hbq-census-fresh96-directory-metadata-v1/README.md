@@ -4,7 +4,7 @@ This provider-free census binds the historical fresh96 Sol output namespace to
 its exact frozen schedule: 64 unique cells, two candidates, 32 items and sixteen
 prompt groups. Every scheduled cell's directory name exists exactly once; no
 extra directory is accepted. Both candidates cover the same item membership.
-The missing collector remains unresolved. Directory membership adds zero
+This directory-only pass did not locate the collector. Directory membership adds zero
 accepted measurements, provider votes or observed leaves and does not establish
 request acceptance, output validity, retry cardinality or confirmation eligibility.
 
@@ -58,3 +58,11 @@ Output must be fresh and outside the repository and retained input roots. It
 contains report, private ledger, recipe and implementation, with a completion
 receipt written last. Retained historical failures and ambiguity remain intact.
 The full research matrix, live collections and prospective gates remain incomplete.
+
+**Later collector check.** The separate [Fresh96 ranking analysis](../competitor-interim-20261214/README.md#did-child20-rank-stories-better)
+located the Sol collector as a sibling of the output directory with
+`.collector.json` appended. Its bytes match the published result pin.
+All 64 saved responses match the collector projections: 63 ordinary
+receipt entries and one reconciled terminal message. This resolves the
+file location for that analysis. It does not revise this immutable
+directory census, replay the native lifecycle or add votes.
