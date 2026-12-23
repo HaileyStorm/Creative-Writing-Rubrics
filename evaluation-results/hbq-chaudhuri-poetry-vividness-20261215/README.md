@@ -72,3 +72,57 @@ This clarifies how a general style criterion contributes much of this panel's av
 On the same **299 strict reader-mean pairs** from these 25 poems, the original six-question score earns 0.4548 half-tie credit and the post-hoc score excluding no-cliché earns 0.4666; direct vividness earns 0.7425. The projection minus original difference is +0.0117. The projection ties 253 pairs, versus 150 for the original and 60 for direct, so its small apparent gain accompanies a substantial loss of discrimination. One reader-mean tie is excluded from all three methods.
 
 A 2,000-draw poem bootstrap gives a conditional 95% percentile interval of [−0.1159, +0.1359] for projection minus original. It resamples the selected poems while treating their observed reader means as fixed; common readers and reference uncertainty are not separately resampled. The data and criterion choice were already exposed, and the scores reuse the same saved judgments rather than a new judge. No-cliché and reader vividness are different constructs. This sensitivity does not establish a reliable improvement, a wrong criterion judgment, or a reason to change the production rubric. The [aggregate](cliche-alignment-v1.json) and [reproducer](cliche_alignment.py) use the retained hash-bound private scores and reader means; they emit no poem text or individual ratings. Run `python cliche_alignment.py --study-root <retained-study-root> --output <new-output.json>`.
+
+## Does the imagery advantage on conflicting rankings transfer?
+
+**No.** In the [earlier 11-poem study](../hbq-poetry-vividness-pilot-20261214/README.md#do-the-scores-separate-imagery-from-aesthetic-appeal),
+confidence beat direct vividness when reader imagery and appeal rankings
+opposed each other, but trailed when they agreed. On Chaudhuri it
+trailed in **both** groups. The [frozen test](SPECIFICITY.md) required
+both directions, not merely a smaller loss in one group.
+
+| Reader means | Pairs | Canonical | Confidence | Direct vividness | Words | Confidence − direct [95% range] |
+|---|---:|---:|---:|---:|---:|---:|
+| Opposite | 84 | .577 | .679 | .762 | .815 | −.083 [−.347, +.132] |
+| Same order | 213 | .404 | .484 | .735 | .671 | −.251 [−.448, −.041] |
+| All strict on both | 297 | .453 | .539 | .742 | .712 | −.204 [−.365, −.039] |
+
+Credit against **vividness** is 1 for agreement, ½ for a tie, 0 for
+reversal. Against **appeal** on the same 297 pairs, credits were .409,
+.438, .594 and .534 respectively. Model ties were 149, 0, 59 and 5.
+Confidence made more distinctions but still lost to direct. Word count
+led only on the outcome-selected opposing subset. Neither subset can
+be selected before observing readers. No comparable appeal-specific
+prediction or independent repeat grade was available.
+
+The difference between the two confidence-minus-direct gaps was
++.168 [−.179, +.435]. One poem participated in 12 opposing pairs.
+The 95% ranges are paired percentiles over 5,000 joint poem and reader
+draws. Membership was recomputed on every draw; none was undefined.
+Pairs and ratings share poems and readers. These ranges describe
+sensitivity on this sample, not independent trials.
+
+### Within the same reader
+
+Of 28,800 possible reader–pair slots, 28,704 had both ratings for both
+poems and 16,622 were strict on both dimensions. The same reader
+ordered the poems oppositely in 4,395 slots. Giving the 94 contributing
+readers equal weight, vividness credit was .560 canonical, .624
+confidence, .687 direct and .677 words. Pooling slots instead gave
+.542, .605, .682 and .687. Neither weighting reproduces the earlier
+confidence lead. These are differences between two questions, not
+repeatability estimates.
+
+All 25 poems qualified. After excluding the four duplicated-key rows
+and retaining two absent keys as missing, 2,396 ratings per dimension
+were valid. Three of 300 pairs tied on at least one mean, versus one
+when only vividness was used. Run `python -B specificity.py PRIVATE_STUDY_ROOT`
+with NumPy to reproduce the [aggregate](specificity.json) from the
+pinned workbook, predictions, criterion scores and original vividness
+projection. Partitions list matches, ties and reversals. A separate
+fraction-based recount matched the two strata and equal-reader credits.
+
+The test was [published before this appeal analysis](https://github.com/HaileyStorm/Creative-Writing-Rubrics/commit/0777341a8da9bef9f896ab631dcf84495aa90569).
+Vividness results were already known. This is secondary evidence on
+a different source, not untouched confirmation. Aesthetic appeal is
+a whole-poem judgment, not the effect of one image.

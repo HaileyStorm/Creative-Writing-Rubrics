@@ -59,6 +59,9 @@ Source instrument: [Chaudhuri and Bhattacharya, Methods and Figure 1](https://pm
 
 ## Do the scores separate imagery from aesthetic appeal?
 
+**Follow-up:** The [frozen second-source check](../hbq-chaudhuri-poetry-vividness-20261215/README.md#does-the-imagery-advantage-on-conflicting-rankings-transfer)
+did not reproduce the confidence advantage on opposing pairs.
+
 The 11 poems also have [aesthetic appeal ratings](../hbq-poetry-reader-alignment-v1/README.md).
 Reader means ranked **17 of 55 pairs in opposite directions** on
 imagery and appeal. On those 17 pairs, the two direct prompts both

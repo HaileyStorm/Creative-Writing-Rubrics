@@ -124,6 +124,12 @@ vividness .509 to .673 (difference −.164 [−.440, +.174]); it tied
 0/55 versus 16/55. No matched repeat grades. Appeal is not a measure
 of an individual image's contribution.
 
+That advantage on opposing pairs [did not transfer to Chaudhuri](../hbq-chaudhuri-poetry-vividness-20261215/README.md#does-the-imagery-advantage-on-conflicting-rankings-transfer).
+On 84 opposing pairs confidence scored .679 versus direct .762 and
+words .815; on 213 agreeing pairs it scored .484 versus .735 and
+.671. Across 297 strict pairs the confidence deficit to direct was
+−.204 [−.365, −.039]. No matched repeat grades.
+
 On the two on006648 panels' strong-majority pairs, over half the
 canonical ties had identical verdicts; the
 rest differed only in whether figurative language applied. Using two
