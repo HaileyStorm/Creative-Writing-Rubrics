@@ -1,0 +1,757 @@
+{
+  "full": {
+    "local": [
+      -2.6403666666666665,
+      -2.224066666666667,
+      -1.9764666666666666
+    ],
+    "mixed": [
+      4.41092,
+      4.85669,
+      5.01847
+    ]
+  },
+  "inputs": {
+    "original": "06f7629bd64343b7a3206db261843e6a8ab051a476af9a21597fd821cb9193ac",
+    "rewrite": "a65b3465a6133bbf7adf78975ddf62307559f03d786d77303167ef0bd367d8d7"
+  },
+  "sizes": {
+    "1": {
+      "local": {
+        "by_shared_chapters": {
+          "0": {
+            "mean_absolute_error": 4.51096,
+            "observed_range": [
+              -11.0149,
+              8.6125
+            ],
+            "reversed": 9,
+            "reversed_even_at_bounds": 9,
+            "samples": 30,
+            "spanning_zero": 0,
+            "tied": 0
+          }
+        },
+        "independent": {
+          "mean_absolute_error": 4.09502962962963,
+          "observed_range": [
+            -11.0149,
+            8.6125
+          ],
+          "reversed": 11,
+          "reversed_even_at_bounds": 10,
+          "samples": 36,
+          "spanning_zero": 1,
+          "tied": 0
+        },
+        "matched": {
+          "mean_absolute_error": 2.0153777777777777,
+          "observed_range": [
+            -4.0804,
+            1.1194
+          ],
+          "reversed": 2,
+          "reversed_even_at_bounds": 1,
+          "samples": 6,
+          "spanning_zero": 1,
+          "tied": 0
+        },
+        "prefix": [
+          -0.6315,
+          1.1194,
+          1.6619
+        ]
+      },
+      "mixed": {
+        "by_shared_chapters": {
+          "0": {
+            "mean_absolute_error": 1.353288,
+            "observed_range": [
+              2.21944,
+              8.10766
+            ],
+            "reversed": 0,
+            "reversed_even_at_bounds": 0,
+            "samples": 30,
+            "spanning_zero": 0,
+            "tied": 0
+          }
+        },
+        "independent": {
+          "mean_absolute_error": 1.2285088888888889,
+          "observed_range": [
+            2.21944,
+            8.10766
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 36,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "matched": {
+          "mean_absolute_error": 0.6046133333333333,
+          "observed_range": [
+            4.29979,
+            5.85973
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 6,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "prefix": [
+          5.01358,
+          5.85973,
+          6.10998
+        ]
+      }
+    },
+    "2": {
+      "local": {
+        "by_shared_chapters": {
+          "0": {
+            "mean_absolute_error": 3.497378888888889,
+            "observed_range": [
+              -8.3133,
+              5.6297
+            ],
+            "reversed": 30,
+            "reversed_even_at_bounds": 30,
+            "samples": 90,
+            "spanning_zero": 1,
+            "tied": 0
+          },
+          "1": {
+            "mean_absolute_error": 2.4122480555555557,
+            "observed_range": [
+              -7.54765,
+              4.54555
+            ],
+            "reversed": 24,
+            "reversed_even_at_bounds": 24,
+            "samples": 120,
+            "spanning_zero": 0,
+            "tied": 0
+          }
+        },
+        "independent": {
+          "mean_absolute_error": 2.766098962962963,
+          "observed_range": [
+            -8.3133,
+            5.6297
+          ],
+          "reversed": 55,
+          "reversed_even_at_bounds": 54,
+          "samples": 225,
+          "spanning_zero": 2,
+          "tied": 0
+        },
+        "matched": {
+          "mean_absolute_error": 1.2092266666666667,
+          "observed_range": [
+            -3.9886,
+            0.799
+          ],
+          "reversed": 1,
+          "reversed_even_at_bounds": 0,
+          "samples": 15,
+          "spanning_zero": 1,
+          "tied": 0
+        },
+        "prefix": [
+          -0.26105,
+          0.799,
+          1.07025
+        ],
+        "spaced": [
+          -2.27115,
+          -1.3887,
+          -0.94835
+        ],
+        "spaced_ids": [
+          1,
+          6
+        ]
+      },
+      "mixed": {
+        "by_shared_chapters": {
+          "0": {
+            "mean_absolute_error": 1.0492136666666667,
+            "observed_range": [
+              3.02992,
+              7.21282
+            ],
+            "reversed": 0,
+            "reversed_even_at_bounds": 0,
+            "samples": 90,
+            "spanning_zero": 0,
+            "tied": 0
+          },
+          "1": {
+            "mean_absolute_error": 0.7236744166666667,
+            "observed_range": [
+              3.259615,
+              6.887575
+            ],
+            "reversed": 0,
+            "reversed_even_at_bounds": 0,
+            "samples": 120,
+            "spanning_zero": 0,
+            "tied": 0
+          }
+        },
+        "independent": {
+          "mean_absolute_error": 0.8298296888888889,
+          "observed_range": [
+            3.02992,
+            7.21282
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 225,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "matched": {
+          "mean_absolute_error": 0.362768,
+          "observed_range": [
+            4.32733,
+            5.76361
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 15,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "prefix": [
+          5.124715,
+          5.76361,
+          5.932485
+        ],
+        "spaced": [
+          4.521685,
+          5.1073,
+          5.326905
+        ],
+        "spaced_ids": [
+          1,
+          6
+        ]
+      }
+    },
+    "3": {
+      "local": {
+        "by_shared_chapters": {
+          "0": {
+            "mean_absolute_error": 2.8868733333333334,
+            "observed_range": [
+              -6.9642333333333335,
+              2.5161
+            ],
+            "reversed": 5,
+            "reversed_even_at_bounds": 4,
+            "samples": 20,
+            "spanning_zero": 2,
+            "tied": 0
+          },
+          "1": {
+            "mean_absolute_error": 2.279737037037037,
+            "observed_range": [
+              -6.902333333333333,
+              2.4542
+            ],
+            "reversed": 39,
+            "reversed_even_at_bounds": 32,
+            "samples": 180,
+            "spanning_zero": 19,
+            "tied": 0
+          },
+          "2": {
+            "mean_absolute_error": 1.554317037037037,
+            "observed_range": [
+              -6.3307,
+              1.8825666666666667
+            ],
+            "reversed": 25,
+            "reversed_even_at_bounds": 21,
+            "samples": 180,
+            "spanning_zero": 13,
+            "tied": 0
+          }
+        },
+        "independent": {
+          "mean_absolute_error": 1.9037213333333334,
+          "observed_range": [
+            -6.9642333333333335,
+            2.5161
+          ],
+          "reversed": 69,
+          "reversed_even_at_bounds": 57,
+          "samples": 400,
+          "spanning_zero": 34,
+          "tied": 0
+        },
+        "matched": {
+          "mean_absolute_error": 0.6810666666666667,
+          "observed_range": [
+            -3.833,
+            -0.6151333333333333
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 20,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "prefix": [
+          -1.5341666666666667,
+          -0.8274666666666667,
+          -0.6466333333333333
+        ],
+        "spaced": [
+          -2.874233333333333,
+          -2.2859333333333334,
+          -1.9923666666666666
+        ],
+        "spaced_ids": [
+          1,
+          3,
+          6
+        ]
+      },
+      "mixed": {
+        "by_shared_chapters": {
+          "0": {
+            "mean_absolute_error": 0.866062,
+            "observed_range": [
+              3.43464,
+              6.27874
+            ],
+            "reversed": 0,
+            "reversed_even_at_bounds": 0,
+            "samples": 20,
+            "spanning_zero": 0,
+            "tied": 0
+          },
+          "1": {
+            "mean_absolute_error": 0.6839211111111111,
+            "observed_range": [
+              3.45321,
+              6.26017
+            ],
+            "reversed": 0,
+            "reversed_even_at_bounds": 0,
+            "samples": 180,
+            "spanning_zero": 0,
+            "tied": 0
+          },
+          "2": {
+            "mean_absolute_error": 0.4662951111111111,
+            "observed_range": [
+              3.6247,
+              6.08868
+            ],
+            "reversed": 0,
+            "reversed_even_at_bounds": 0,
+            "samples": 180,
+            "spanning_zero": 0,
+            "tied": 0
+          }
+        },
+        "independent": {
+          "mean_absolute_error": 0.5711164,
+          "observed_range": [
+            3.43464,
+            6.27874
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 400,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "matched": {
+          "mean_absolute_error": 0.20432,
+          "observed_range": [
+            4.37401,
+            5.33937
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 20,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "prefix": [
+          4.74278,
+          5.27567,
+          5.41742
+        ],
+        "spaced": [
+          4.34076,
+          4.83813,
+          5.0137
+        ],
+        "spaced_ids": [
+          1,
+          3,
+          6
+        ]
+      }
+    },
+    "4": {
+      "local": {
+        "by_shared_chapters": {
+          "2": {
+            "mean_absolute_error": 1.7486894444444445,
+            "observed_range": [
+              -6.15095,
+              0.82055
+            ],
+            "reversed": 18,
+            "reversed_even_at_bounds": 15,
+            "samples": 90,
+            "spanning_zero": 3,
+            "tied": 0
+          },
+          "3": {
+            "mean_absolute_error": 1.2061240277777778,
+            "observed_range": [
+              -5.608875,
+              0.437725
+            ],
+            "reversed": 12,
+            "reversed_even_at_bounds": 11,
+            "samples": 120,
+            "spanning_zero": 1,
+            "tied": 0
+          }
+        },
+        "independent": {
+          "mean_absolute_error": 1.3830494814814815,
+          "observed_range": [
+            -6.15095,
+            0.82055
+          ],
+          "reversed": 30,
+          "reversed_even_at_bounds": 26,
+          "samples": 225,
+          "spanning_zero": 4,
+          "tied": 0
+        },
+        "matched": {
+          "mean_absolute_error": 0.6046133333333333,
+          "observed_range": [
+            -3.7356,
+            -1.3418
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 15,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "prefix": [
+          -2.115625,
+          -1.50105,
+          -1.361925
+        ],
+        "spaced": [
+          -3.120675,
+          -2.5949,
+          -2.371225
+        ],
+        "spaced_ids": [
+          1,
+          3,
+          4,
+          6
+        ]
+      },
+      "mixed": {
+        "by_shared_chapters": {
+          "2": {
+            "mean_absolute_error": 0.5246068333333334,
+            "observed_range": [
+              3.678625,
+              5.770075
+            ],
+            "reversed": 0,
+            "reversed_even_at_bounds": 0,
+            "samples": 90,
+            "spanning_zero": 0,
+            "tied": 0
+          },
+          "3": {
+            "mean_absolute_error": 0.3618372083333333,
+            "observed_range": [
+              3.8412475,
+              5.6552275
+            ],
+            "reversed": 0,
+            "reversed_even_at_bounds": 0,
+            "samples": 120,
+            "spanning_zero": 0,
+            "tied": 0
+          }
+        },
+        "independent": {
+          "mean_absolute_error": 0.41491484444444443,
+          "observed_range": [
+            3.678625,
+            5.770075
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 225,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "matched": {
+          "mean_absolute_error": 0.181384,
+          "observed_range": [
+            4.40323,
+            5.12137
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 15,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "prefix": [
+          4.5683425,
+          5.073595,
+          5.2028325
+        ],
+        "spaced": [
+          4.2668275,
+          4.74544,
+          4.9000425
+        ],
+        "spaced_ids": [
+          1,
+          3,
+          4,
+          6
+        ]
+      }
+    },
+    "5": {
+      "local": {
+        "by_shared_chapters": {
+          "4": {
+            "mean_absolute_error": 0.902192,
+            "observed_range": [
+              -4.39138,
+              -0.4659
+            ],
+            "reversed": 0,
+            "reversed_even_at_bounds": 0,
+            "samples": 30,
+            "spanning_zero": 0,
+            "tied": 0
+          }
+        },
+        "independent": {
+          "mean_absolute_error": 0.8190059259259259,
+          "observed_range": [
+            -4.39138,
+            -0.4659
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 36,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "matched": {
+          "mean_absolute_error": 0.4030755555555556,
+          "observed_range": [
+            -2.89276,
+            -1.8528
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 6,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "prefix": [
+          -2.38628,
+          -1.88952,
+          -1.66004
+        ],
+        "spaced": [
+          -2.39644,
+          -1.96452,
+          -1.6702
+        ],
+        "spaced_ids": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      },
+      "mixed": {
+        "by_shared_chapters": {
+          "4": {
+            "mean_absolute_error": 0.2706576,
+            "observed_range": [
+              4.206496,
+              5.38414
+            ],
+            "reversed": 0,
+            "reversed_even_at_bounds": 0,
+            "samples": 30,
+            "spanning_zero": 0,
+            "tied": 0
+          }
+        },
+        "independent": {
+          "mean_absolute_error": 0.24570177777777777,
+          "observed_range": [
+            4.206496,
+            5.38414
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 36,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "matched": {
+          "mean_absolute_error": 0.12092266666666666,
+          "observed_range": [
+            4.656082,
+            4.96807
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 6,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "prefix": [
+          4.487146,
+          4.957054,
+          5.113398
+        ],
+        "spaced": [
+          4.484098,
+          4.934554,
+          5.11035
+        ],
+        "spaced_ids": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      }
+    },
+    "6": {
+      "local": {
+        "by_shared_chapters": {},
+        "independent": {
+          "mean_absolute_error": 0.0,
+          "observed_range": [
+            -2.224066666666667,
+            -2.224066666666667
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 1,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "matched": {
+          "mean_absolute_error": 0.0,
+          "observed_range": [
+            -2.224066666666667,
+            -2.224066666666667
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 1,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "prefix": [
+          -2.6403666666666665,
+          -2.224066666666667,
+          -1.9764666666666666
+        ],
+        "spaced": [
+          -2.6403666666666665,
+          -2.224066666666667,
+          -1.9764666666666666
+        ],
+        "spaced_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "mixed": {
+        "by_shared_chapters": {},
+        "independent": {
+          "mean_absolute_error": 0.0,
+          "observed_range": [
+            4.85669,
+            4.85669
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 1,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "matched": {
+          "mean_absolute_error": 0.0,
+          "observed_range": [
+            4.85669,
+            4.85669
+          ],
+          "reversed": 0,
+          "reversed_even_at_bounds": 0,
+          "samples": 1,
+          "spanning_zero": 0,
+          "tied": 0
+        },
+        "prefix": [
+          4.41092,
+          4.85669,
+          5.01847
+        ],
+        "spaced": [
+          4.41092,
+          4.85669,
+          5.01847
+        ],
+        "spaced_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    }
+  },
+  "whole": [
+    7.4329,
+    7.8913,
+    8.0163
+  ]
+}

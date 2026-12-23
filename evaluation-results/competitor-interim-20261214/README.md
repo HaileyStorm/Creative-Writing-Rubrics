@@ -837,6 +837,13 @@ not repeated scalar scores. The [full-book V9 scores](../hbq-gray-blood-full-boo
 come from a separate protocol. Neither supplies matched human preferences
 or repeat grades from a competing judge for these texts.
 
+**Chapter selection can reverse a draft comparison.** In [one six-chapter
+pair](../hbq-chapter-sampling-v1/README.md), the local difference reversed
+in 69/400 independently chosen three-chapter combinations versus 0/20
+matched selections. The 70/30 blend always favored the rewrite despite the
+opposite full chapter result. This measures sampling sensitivity with fixed
+judgments; independent repeat grading and reader preference are unavailable here.
+
 **Long-form context changes what can be assessed.** On [two novellas
 with six dependency cases](../hbq-longform-representation-supplement-v1/README.md#does-a-rating-mean-the-original-dependency-was-assessable),
 the holistic judge rated all six matched anchored maps and four of six

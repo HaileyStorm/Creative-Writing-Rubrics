@@ -1034,6 +1034,13 @@ with no local results shows local coverage as unavailable. These consistency
 checks cannot verify the segmentation against a manuscript that was not
 supplied, or guarantee that every criterion received an assessment.
 
+When comparing drafts, select corresponding chapters in advance and check
+that the passages still correspond after edits. Report which units were
+omitted and show the whole-work score and local mean separately. In a
+[six-chapter comparison](../evaluation-results/hbq-chapter-sampling-v1/README.md),
+the blend favored the rewrite even though its mean chapter score fell.
+Bounds on the sampled scores do not cover the effect of omitting chapters.
+
 The local SVG shows a provisional or otherwise restricted status below
 the affected bar. When no observed score is available it says
 `Not observed` and shows any recorded bounds without drawing a zero bar.
