@@ -4,9 +4,17 @@
 with reader means, graded imagery earned .6444 versus CWR .5205,
 direct vividness .6438 and words .6393. Its gain over CWR was +.1239
 [.026, .201]; it did not clearly beat either simple comparator. Direct
-had lower mapped error. No same-method repeats were collected. Graded
+had lower mapped error. On the first reading graded
 scores tied 304/779 pairs versus CWR's 665. No grade separated vivid
 but inert imagery from active imagery at the two binary cutoffs.
+
+**[Same-judge repeat](../hbq-graded-imagery-41-20261223/README.md#second-reading).**
+Direct kept 566/820 strict orders versus graded 359, CWR 79 and
+confidence 720. Of 779 reader comparisons, direct was right/wrong twice
+on 386/152 versus graded 276/76. Graded minus direct net stable credit
+was −.044 [−.221, .120]. Graded also trailed on repeat credit (.640 vs
+.661). Do not prioritize it over direct. CWR hit the ceiling on 39/41
+repeats versus graded 8 and direct 0. Only graded hit the floor (once).
 
 These are **matched comparisons within each row**, not a combined leaderboard. Kyoto’s historical model rows match story identities, but their supplied text and context are not reliably identical to CWR’s; that exception is marked below. Higher is better for correlation and pair credit; lower is better for error. Δ is CWR minus the named comparator unless the row specifies another contrast. The panels, human populations, constructs and units differ. All are development results or exposure-qualified; none establishes independent confirmation or a release. Individual scores, reference ratings and stories are not reproduced here. Each linked source report describes its sample, methods and evidence limitations.
 
@@ -66,7 +74,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 47 rows from six public aggregates with Python 3.10+ in this directory:
+all 51 rows from seven public aggregates with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
@@ -82,14 +90,15 @@ the same study, cohort and design. The rows share grades and items.
   derived mean as applicable. Drift is mean absolute change as percentage
   points of the scale range over `drift_pairs` within-item comparisons.
 - The four rank counts partition `rank_trials`. A three-cycle reversal
-  takes precedence over an intermittent tie. The poetry rows use only
+  takes precedence over an intermittent tie. The synthetic poetry rows use only
   within-form pairs and include changes of recorded settings. HANNA uses
   every pair of grades or every disjoint pair of two-grade means.
-- Reader credit uses `reader_trials` comparisons per CoheSentia or LAMP pass or
+- Reader credit uses `reader_trials` comparisons per imagery, CoheSentia or LAMP pass or
   across all HANNA grades or means. Only strict reader pairs contribute.
   Divide correct and wrong repeat counts by `strict_reader_rank_trials`,
   not by the count of stable rankings. Blank reader fields mean unavailable.
-- Range columns give 95% bootstrap intervals for CoheSentia or descriptive
+- Range columns give 95% bootstrap intervals for CoheSentia and reader
+  imagery (drift and stability only for imagery), or descriptive
   omission ranges by prompt for single-grade HANNA and by group for LAMP.
   Blank ranges are not
   zero uncertainty. Two-grade means are recombinations of existing grades,

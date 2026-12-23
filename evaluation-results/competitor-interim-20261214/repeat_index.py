@@ -14,6 +14,7 @@ PINS = {
     "hbq-poetry-native-descriptive-20261101/matched-ranks.json": "e7236cda0d7dd18f8cb414cf4093da76d9ac71295a94fed7d1b614b4634f97b4",
     "hbq-p2-repeatability-pooled-20261115/facet-repeat.json": "e3f0835d840e09d699dce4c1b4d38555fcdd3fee2d87ebe15f258c7e26d82606",
     "hbq-evidence-census-pass-c-v1/profile-comparison.json": "a04f5cabf0975b1a42031183e287ddca33a893e90681fc31f167a027d775a46f",
+    "hbq-graded-imagery-41-20261223/repeat.json": "94349771b2ac1a993b5c8d91eb06025a77fbee4f8af0ca6019f3649d0657e003",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
@@ -45,7 +46,7 @@ def row(source,study,cohort,method,design,planned,n,count,floor,ceiling,trials,
 
 
 def rows():
-    cohe,single,double,poetry,p2,lamp = PINS
+    cohe,single,double,poetry,p2,lamp,imagery = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -123,6 +124,23 @@ def rows():
                       reader_trials=h,credit_first_or_mean=x["credit"]["main"],
                       credit_repeat=x["credit"]["repeat"],strict_reader_rank_trials=h,
                       correct_both=correct,wrong_both=wrong)
+
+
+    d = load(imagery)
+    n,h = d["poems"],d["strict"]
+    for k,x in d["methods"].items():
+        if k=="words":  # Fixed baseline, not repeated grading.
+            continue
+        o,e,s = x["ranks"],x["estimates"],x["endpoints"]
+        yield row(imagery,"Poetry","reader imagery",k,"two readings",n,n,2*n,
+                  sum(v["floor"] for v in s),sum(v["ceiling"] for v in s),
+                  d["pairs"],o["stable_strict"],o["reversed"],o["tied_twice"],
+                  o["became_tied"]+o["tie_broken"],e["drift_pct"]["point"],
+                  drift_pairs=n,bounds=("poem and reader bootstrap 95%",e["drift_pct"]["ci95"],
+                                        e["stable_fraction"]["ci95"],("","")),
+                  reader_trials=h,credit_first_or_mean=e["first"]["point"],
+                  credit_repeat=e["second"]["point"],strict_reader_rank_trials=h,
+                  correct_both=x["correct_twice"],wrong_both=x["wrong_twice"])
 
 
 if __name__=="__main__":

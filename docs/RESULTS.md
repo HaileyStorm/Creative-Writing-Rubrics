@@ -8,6 +8,12 @@ product test succeeded; `Negative` means a proposed claim or treatment failed;
 
 ## Recent reader and revision development evidence
 
+After 1.4.6 the [repeat index](../evaluation-results/competitor-interim-20261214/README.md)
+grew to 51 rows. On [41 poems](../evaluation-results/hbq-graded-imagery-41-20261223/README.md#second-reading),
+graded imagery improved first-pass reader agreement over six CWR questions
+but retained fewer strict rankings than direct vividness (359 vs 566 of
+820). Its repeat credit was .640 versus .661 for direct. No promotion.
+
 **Imagery calibration correction (affects 1.4.0–1.4.3 source archives):**
 the original scoring-step bootstrap
 compared absolute scores instead of absolute errors. Use

@@ -21,6 +21,48 @@ within 10% of the range, inclusive; counts use the same 40 poems.
 Mean absolute error linearly maps both predictions and the reader means
 to 0–1. This assumes equal spacing, a sensitivity check for ordinal grades.
 
+## Second reading
+
+**Do not prioritize graded imagery over direct vividness.** Graded
+imagery kept fewer strict rankings (43.8% vs 69.0%, paired difference
+−25.2 percentage points [−38.9, −12.8]) and drifted more. Direct made
+more persistent errors as well as more persistent correct distinctions.
+The [prespecified](REPEAT.md) balance of the two, graded minus direct,
+was −.0436 [−.221, +.120]. Second-pass credit also fell short by .0212
+[−.112, +.071]. Neither alignment contrast establishes a clear winner.
+
+| Method | Reader credit first → repeat | Both right / wrong | Net stable [95% range] | Same order / reversed / tied twice / became tied / tie broken | Mean drift (% of range) | Exact / near ceiling first → repeat |
+|---|---:|---:|---:|---:|---:|---:|
+| Graded | .6444 → .6399 | 276 / 76 | .257 [.066, .400] | 359 / 10 / 231 / 137 / 83 | 6.10 | 11 / 11 → 8 / 8 |
+| Direct | .6438 → .6611 | 386 / 152 | .300 [.089, .466] | 566 / 0 / 193 / 30 / 31 | 1.63 | 0 / 0 → 0 / 0 |
+| CWR | .5205 → .5340 | 65 / 12 | .068 [−.013, .179] | 79 / 0 / 703 / 38 / 0 | .99 | 38 / 38 → 39 / 39 |
+| CWR confidence | .6207 → .6001 | 429 / 260 | .217 [−.020, .434] | 720 / 91 / 0 / 6 / 3 | 1.35 | 0 / 36 → 0 / 35 |
+
+Net stable = (right twice − wrong twice) / 779 strict reader pairs.
+The five order counts partition **all 820 pairs**. Drift and ceilings
+cover 41 poems; only graded had an exact or near floor (one on repeat).
+Word count remains .6393 by construction. No grade 2 appeared in either
+reading. Of 246 CWR answers, two NOs became YES and two YES answers
+became inapplicable. Two poems changed answers without changing totals.
+Confidence retained the most orders, yet 260 were wrong twice.
+
+**Does length explain the result?** On 86 equal-length pairs, graded
+kept 26 right and 14 wrong versus direct's 32 and 26. Where readers
+preferred the shorter poem (238 pairs), graded kept 60 right and 37
+wrong versus direct's 119 and 63. Where they preferred the longer poem
+(455 pairs), the counts were 190 and 25 versus 235 and 63. This
+[exploratory split](length.json) conditions on reader preference and
+reuses poems. It cannot establish a causal length bias or isolate
+literary effectiveness.
+
+All 123 fresh sessions were distinct from the first 123. Local replay
+verified both sets and matched prompts. The same model, sequence,
+poems and readers limit this to within-judge repeatability. Ranges use
+4,000 paired poem and reader resamples. A separate recount from ratings
+verified credits, rank partitions, drift means and both stable counts.
+See [aggregate estimates](repeat.json) and [length analysis](length_split.py)
+(the same four arguments as the [repeat analysis](REPEAT.md)).
+
 ## Which distinctions mattered?
 
 On 665 pairs tied by CWR, the graded question recovered 286 correct
@@ -61,8 +103,8 @@ One tools-off GPT-6.1 Sol high reading per poem per method yielded
 123 locally verified receipts, with 41 numeric scores per method.
 The weighted six-question bank came first, then graded imagery and
 direct vividness, each in a separate session. The confidence projection
-reuses the bank. Same-method repeats, order effects and inter-judge
-reliability are unavailable. Local receipt checks do not authenticate
+reuses the bank. The later repeat kept order fixed; order effects and
+inter-judge reliability are unavailable. Local receipt checks do not authenticate
 the backend. Predictions were frozen before projecting the selected
 existing behavioral ratings (ds006648 1.0.0).
 

@@ -1,0 +1,116 @@
+{
+  "equal": {
+    "confidence": {
+      "correct_twice": 39,
+      "first_correct": 48,
+      "first_tied": 1,
+      "pairs": 86,
+      "second_correct": 45,
+      "second_tied": 1,
+      "wrong_twice": 32
+    },
+    "cwr": {
+      "correct_twice": 5,
+      "first_correct": 5,
+      "first_tied": 74,
+      "pairs": 86,
+      "second_correct": 5,
+      "second_tied": 77,
+      "wrong_twice": 4
+    },
+    "direct": {
+      "correct_twice": 32,
+      "first_correct": 33,
+      "first_tied": 24,
+      "pairs": 86,
+      "second_correct": 36,
+      "second_tied": 23,
+      "wrong_twice": 26
+    },
+    "graded": {
+      "correct_twice": 26,
+      "first_correct": 34,
+      "first_tied": 32,
+      "pairs": 86,
+      "second_correct": 31,
+      "second_tied": 37,
+      "wrong_twice": 14
+    }
+  },
+  "longer_preferred": {
+    "confidence": {
+      "correct_twice": 275,
+      "first_correct": 308,
+      "first_tied": 2,
+      "pairs": 455,
+      "second_correct": 297,
+      "second_tied": 4,
+      "wrong_twice": 124
+    },
+    "cwr": {
+      "correct_twice": 26,
+      "first_correct": 34,
+      "first_tied": 416,
+      "pairs": 455,
+      "second_correct": 26,
+      "second_tied": 426,
+      "wrong_twice": 3
+    },
+    "direct": {
+      "correct_twice": 235,
+      "first_correct": 243,
+      "first_tied": 140,
+      "pairs": 455,
+      "second_correct": 247,
+      "second_tied": 142,
+      "wrong_twice": 63
+    },
+    "graded": {
+      "correct_twice": 190,
+      "first_correct": 217,
+      "first_tied": 181,
+      "pairs": 455,
+      "second_correct": 233,
+      "second_tied": 188,
+      "wrong_twice": 25
+    }
+  },
+  "shorter_preferred": {
+    "confidence": {
+      "correct_twice": 115,
+      "first_correct": 126,
+      "first_tied": 0,
+      "pairs": 238,
+      "second_correct": 123,
+      "second_tied": 0,
+      "wrong_twice": 104
+    },
+    "cwr": {
+      "correct_twice": 34,
+      "first_correct": 34,
+      "first_tied": 175,
+      "pairs": 238,
+      "second_correct": 34,
+      "second_tied": 199,
+      "wrong_twice": 5
+    },
+    "direct": {
+      "correct_twice": 119,
+      "first_correct": 119,
+      "first_tied": 49,
+      "pairs": 238,
+      "second_correct": 127,
+      "second_tied": 45,
+      "wrong_twice": 63
+    },
+    "graded": {
+      "correct_twice": 60,
+      "first_correct": 99,
+      "first_tied": 91,
+      "pairs": 238,
+      "second_correct": 63,
+      "second_tied": 118,
+      "wrong_twice": 37
+    }
+  }
+}
