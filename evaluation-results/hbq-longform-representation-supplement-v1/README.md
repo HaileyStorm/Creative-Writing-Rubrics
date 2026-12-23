@@ -163,3 +163,70 @@ private capacity-prefix directory, run
 The script checks the profile, inventory, ledger and report hashes, compares
 original and projected decisions, and reproduces all six saved comparisons.
 It does not revalidate native sessions or replace either admission policy.
+
+## Were the passages behind the full-text decisions still available?
+
+**Sometimes all cited passages survived, but the question went
+unanswered.** On the seven matched full-text and anchored-map HBQ
+case-cycles admitted under the exploratory CRLF policy, the excerpts
+contained 23 of 38 full-text citations. All 21 criterion decisions
+became CANNOT_ASSESS, including eight for which every cited passage
+remained in the excerpts.
+
+| Original citations inside map excerpts | Full-text YES | Full-text NO | Map abstentions citing overlapping text |
+|---|---:|---:|---:|
+| All | 7 | 1 | 2 definite |
+| Some | 5 | 3 | 2 definite, 3 possible |
+| None | 2 | 0 | 0 |
+| No original quote | 3 | 0 | — |
+
+A map judgment can quote a passage and still lack enough context to
+assess a dependency across the novella. Conversely, an original quote
+does not list everything the judge used. Neither abstention nor
+citation overlap establishes whether the full-text judgment was sound.
+**Do not treat a map that contains every cited passage as equivalent
+to full-text evaluation.**
+
+The holistic comparison had seven matched ratings. Excerpts retained
+24 of 35 original citations. All seven map ratings cited overlapping
+source text. The one rating with every original passage available
+stayed unchanged. Of six with partial access, four stayed unchanged
+and two moved. The 35 map citations included 27 located only inside
+excerpts and eight with locations both inside and outside them.
+
+For summaries, no full-text quotation occurred verbatim: 0/33 for
+six matched HBQ packets and 0/20 for the four holistic pairs with
+two numeric ratings. Of eight matched holistic responses, four lacked
+a numeric comparison. Three of the four comparable ratings changed.
+A summary can paraphrase an event without preserving its wording.
+
+Under **strict** admission only one full-text HBQ packet matched each
+shorter form. Its one original quote survived in the map, with no
+overlapping citation on abstention, and was absent from the summary.
+The other two YES answers had no original quote. There were no strict
+full-text holistic comparisons. The larger counts are sensitive to
+admission and do not replace this result.
+
+### How access was measured
+
+Match work, dependency case, cycle and arm; each contrast planned
+18 case-cycles. Count citations as occurrences, not distinct evidence.
+For maps, require the entire original character span inside one
+source-addressed excerpt, verified against the narrative. Agent
+annotations do not count. For summaries search the complete supplied
+representation for the exact source string. Neither check normalizes
+whitespace after recovering the original quote.
+
+For the same question or holistic rating, require at least half the
+shorter quotation's characters to overlap in original source positions.
+A definite match requires one map quote whose every certified location
+meets that rule against retained citations. A possible match has only
+some qualifying locations. Using any positive overlap gave the same
+counts. A separate recount located excerpt strings directly in the
+narratives and matched the retained and overlapping citation totals.
+
+Run `python -B access.py GROUNDING_CAPACITY_PREFIX` with the retained
+sibling `judging-frozen-001` directory. [Reproducer](access.py) ·
+[Aggregate](access.json). Two novellas, six dependent cases, incomplete
+repeats, no human targets or new judgments. No inference about omitted
+attempts, other works or general literary quality.

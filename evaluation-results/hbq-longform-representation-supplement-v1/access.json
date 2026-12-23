@@ -1,0 +1,70 @@
+{
+  "comparisons": {
+    "projected_hbq_anchored_map": {
+      "NO_all": 1,
+      "NO_some": 3,
+      "YES_all": 7,
+      "YES_none": 2,
+      "YES_some": 5,
+      "YES_uncited": 3,
+      "all_certain_overlap": 2,
+      "all_no_overlap": 6,
+      "matched": 7,
+      "raw_quotes": 38,
+      "retained_quotes": 23,
+      "some_certain_overlap": 2,
+      "some_no_overlap": 3,
+      "some_possible_overlap": 3
+    },
+    "projected_hbq_summary_only": {
+      "NO_none": 3,
+      "YES_none": 13,
+      "YES_uncited": 2,
+      "matched": 6,
+      "raw_quotes": 33,
+      "retained_quotes": 0
+    },
+    "projected_holistic_anchored_map": {
+      "all_certain_overlap": 1,
+      "all_unchanged": 1,
+      "excerpt_only": 27,
+      "matched": 7,
+      "multiple_types": 8,
+      "rating_all": 1,
+      "rating_some": 6,
+      "raw_quotes": 35,
+      "retained_quotes": 24,
+      "some_certain_overlap": 6,
+      "some_changed": 2,
+      "some_unchanged": 4
+    },
+    "projected_holistic_summary_only": {
+      "matched": 8,
+      "none_changed": 3,
+      "none_unchanged": 1,
+      "rating_none": 4,
+      "raw_quotes": 20,
+      "retained_quotes": 0,
+      "without_two_ratings": 4
+    },
+    "strict_hbq_anchored_map": {
+      "YES_all": 1,
+      "YES_uncited": 2,
+      "all_no_overlap": 1,
+      "matched": 1,
+      "raw_quotes": 1,
+      "retained_quotes": 1
+    },
+    "strict_hbq_summary_only": {
+      "YES_none": 1,
+      "YES_uncited": 2,
+      "matched": 1,
+      "raw_quotes": 1,
+      "retained_quotes": 0
+    },
+    "strict_holistic_anchored_map": {},
+    "strict_holistic_summary_only": {}
+  },
+  "handoff": "a2fc9099f4e23b9138189fc5d5c97057db01e3c44e8dd58f218caa4f21c7b8e9",
+  "profile": "a781feea1f5ccf80c8dfad63fe78ca0b5187c81b632eaa924588110d130130e5"
+}

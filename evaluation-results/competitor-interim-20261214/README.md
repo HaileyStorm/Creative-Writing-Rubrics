@@ -830,6 +830,13 @@ abstentions. The two numeric holistic repeats each moved one point out
 of seven. The representation comparisons and repeats have different
 denominators; neither tests reader alignment or whole-novel quality.
 
+In [seven matched map comparisons](../hbq-longform-representation-supplement-v1/README.md#were-the-passages-behind-the-full-text-decisions-still-available),
+the excerpts preserved every full-text citation for eight rubric
+answers. All eight became abstentions. The holistic judge cited
+overlapping passages on all seven matched ratings but changed two.
+Strict admission retained just one rubric comparison and no holistic
+comparison. Passage access alone cannot establish whole-work coverage.
+
 In [one novella's early whole-work packets](../hbq-longform-representation-supplement-v1/README.md#did-the-same-findings-recur-on-the-full-novella),
 all 56 matched verdicts repeated, but 11 were abstentions or inapplicable,
 44 were YES and just one was NO. Only six had uniquely located source
