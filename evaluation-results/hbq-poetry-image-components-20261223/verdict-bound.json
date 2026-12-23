@@ -1,0 +1,659 @@
+{
+  "draws": 4000,
+  "loader": "f1f2ce7268bfcc9b0131c810b6c1e2417d458b93f9c0826df837d0d1b31d5074",
+  "panels": {
+    "chaudhuri-poetry-source-20261215": {
+      "inputs": {
+        "canonical_value": {
+          "comparisons": {
+            "canonical": {
+              "credit": 0.4548494983277592,
+              "gap_interval": [
+                -0.3517338513841671,
+                0.0
+              ],
+              "minus_bound": -0.10033444816053516,
+              "within_equal_input_correct": 0,
+              "within_equal_input_tied": 150,
+              "within_equal_input_wrong": 0
+            },
+            "confidence": {
+              "credit": 0.5418060200668896,
+              "gap_interval": [
+                -0.27875976210501024,
+                0.12677099180448542
+              ],
+              "minus_bound": -0.013377926421404784,
+              "within_equal_input_correct": 101,
+              "within_equal_input_tied": 0,
+              "within_equal_input_wrong": 49
+            },
+            "direct": {
+              "credit": 0.7424749163879598,
+              "gap_interval": [
+                -0.02300033621644432,
+                0.296875
+              ],
+              "minus_bound": 0.18729096989966543,
+              "within_equal_input_correct": 101,
+              "within_equal_input_tied": 30,
+              "within_equal_input_wrong": 19
+            },
+            "words": {
+              "credit": 0.7107023411371237,
+              "gap_interval": [
+                -0.043875257538864974,
+                0.2603466235632184
+              ],
+              "minus_bound": 0.15551839464882933,
+              "within_equal_input_correct": 109,
+              "within_equal_input_tied": 1,
+              "within_equal_input_wrong": 40
+            }
+          },
+          "cross_group_minimum_errors": 58,
+          "distinct": 4,
+          "forced_ties": 150,
+          "upper_credit": 0.5551839464882944
+        },
+        "imagery_verdicts": {
+          "comparisons": {
+            "canonical": {
+              "credit": 0.4548494983277592,
+              "gap_interval": [
+                -0.2857205513784462,
+                0.04878475183353227
+              ],
+              "minus_bound": -0.11371237458193983,
+              "within_equal_input_correct": 59,
+              "within_equal_input_tied": 119,
+              "within_equal_input_wrong": 74
+            },
+            "confidence": {
+              "credit": 0.5418060200668896,
+              "gap_interval": [
+                -0.195993031358885,
+                0.13509594298245614
+              ],
+              "minus_bound": -0.026755852842809458,
+              "within_equal_input_correct": 134,
+              "within_equal_input_tied": 0,
+              "within_equal_input_wrong": 118
+            },
+            "direct": {
+              "credit": 0.7424749163879598,
+              "gap_interval": [
+                0.051413897451319496,
+                0.28421052631578947
+              ],
+              "minus_bound": 0.17391304347826075,
+              "within_equal_input_correct": 149,
+              "within_equal_input_tied": 57,
+              "within_equal_input_wrong": 46
+            },
+            "words": {
+              "credit": 0.7107023411371237,
+              "gap_interval": [
+                0.013705881300114622,
+                0.2684276081663234
+              ],
+              "minus_bound": 0.14214046822742465,
+              "within_equal_input_correct": 170,
+              "within_equal_input_tied": 4,
+              "within_equal_input_wrong": 78
+            }
+          },
+          "cross_group_minimum_errors": 3,
+          "distinct": 3,
+          "forced_ties": 252,
+          "upper_credit": 0.5685618729096991
+        },
+        "six_verdicts": {
+          "comparisons": {
+            "canonical": {
+              "credit": 0.4548494983277592,
+              "gap_interval": [
+                -0.4119742593491986,
+                -0.03671008869179595
+              ],
+              "minus_bound": -0.148829431438127,
+              "within_equal_input_correct": 0,
+              "within_equal_input_tied": 119,
+              "within_equal_input_wrong": 0
+            },
+            "confidence": {
+              "credit": 0.5418060200668896,
+              "gap_interval": [
+                -0.3310104529616725,
+                0.06597470238095249
+              ],
+              "minus_bound": -0.061872909698996614,
+              "within_equal_input_correct": 75,
+              "within_equal_input_tied": 0,
+              "within_equal_input_wrong": 44
+            },
+            "direct": {
+              "credit": 0.7424749163879598,
+              "gap_interval": [
+                -0.06644798500468606,
+                0.232394366197183
+              ],
+              "minus_bound": 0.1387959866220736,
+              "within_equal_input_correct": 72,
+              "within_equal_input_tied": 29,
+              "within_equal_input_wrong": 18
+            },
+            "words": {
+              "credit": 0.7107023411371237,
+              "gap_interval": [
+                -0.09829292385057474,
+                0.20952298938558894
+              ],
+              "minus_bound": 0.1070234113712375,
+              "within_equal_input_correct": 83,
+              "within_equal_input_tied": 1,
+              "within_equal_input_wrong": 35
+            }
+          },
+          "cross_group_minimum_errors": 59,
+          "distinct": 6,
+          "forced_ties": 119,
+          "upper_credit": 0.6036789297658862
+        }
+      },
+      "poems": 25,
+      "strict_pairs": 299,
+      "undefined": 0
+    },
+    "on006648-imagery-expansion-20261217": {
+      "inputs": {
+        "canonical_value": {
+          "comparisons": {
+            "canonical": {
+              "credit": 0.5119363395225465,
+              "gap_interval": [
+                -0.002717391304347727,
+                1.1102230246251565e-16
+              ],
+              "minus_bound": 0.0,
+              "within_equal_input_correct": 0,
+              "within_equal_input_tied": 350,
+              "within_equal_input_wrong": 0
+            },
+            "confidence": {
+              "credit": 0.5915119363395226,
+              "gap_interval": [
+                -0.03633477999907653,
+                0.18836614142333616
+              ],
+              "minus_bound": 0.07957559681697612,
+              "within_equal_input_correct": 205,
+              "within_equal_input_tied": 0,
+              "within_equal_input_wrong": 145
+            },
+            "direct": {
+              "credit": 0.5649867374005305,
+              "gap_interval": [
+                -0.05219780219780212,
+                0.1598360655737705
+              ],
+              "minus_bound": 0.053050397877984046,
+              "within_equal_input_correct": 143,
+              "within_equal_input_tied": 104,
+              "within_equal_input_wrong": 103
+            },
+            "words": {
+              "credit": 0.5411140583554377,
+              "gap_interval": [
+                -0.1222611668634396,
+                0.17917380136986308
+              ],
+              "minus_bound": 0.02917771883289122,
+              "within_equal_input_correct": 169,
+              "within_equal_input_tied": 38,
+              "within_equal_input_wrong": 143
+            }
+          },
+          "cross_group_minimum_errors": 9,
+          "distinct": 2,
+          "forced_ties": 350,
+          "upper_credit": 0.5119363395225465
+        },
+        "imagery_verdicts": {
+          "comparisons": {
+            "canonical": {
+              "credit": 0.5119363395225465,
+              "gap_interval": [
+                -0.002717391304347727,
+                1.1102230246251565e-16
+              ],
+              "minus_bound": 0.0,
+              "within_equal_input_correct": 0,
+              "within_equal_input_tied": 350,
+              "within_equal_input_wrong": 0
+            },
+            "confidence": {
+              "credit": 0.5915119363395226,
+              "gap_interval": [
+                -0.03633477999907653,
+                0.18836614142333616
+              ],
+              "minus_bound": 0.07957559681697612,
+              "within_equal_input_correct": 205,
+              "within_equal_input_tied": 0,
+              "within_equal_input_wrong": 145
+            },
+            "direct": {
+              "credit": 0.5649867374005305,
+              "gap_interval": [
+                -0.05219780219780212,
+                0.1598360655737705
+              ],
+              "minus_bound": 0.053050397877984046,
+              "within_equal_input_correct": 143,
+              "within_equal_input_tied": 104,
+              "within_equal_input_wrong": 103
+            },
+            "words": {
+              "credit": 0.5411140583554377,
+              "gap_interval": [
+                -0.1222611668634396,
+                0.17917380136986308
+              ],
+              "minus_bound": 0.02917771883289122,
+              "within_equal_input_correct": 169,
+              "within_equal_input_tied": 38,
+              "within_equal_input_wrong": 143
+            }
+          },
+          "cross_group_minimum_errors": 9,
+          "distinct": 2,
+          "forced_ties": 350,
+          "upper_credit": 0.5119363395225465
+        },
+        "six_verdicts": {
+          "comparisons": {
+            "canonical": {
+              "credit": 0.5119363395225465,
+              "gap_interval": [
+                -0.15652257274329795,
+                -0.0027775854108955437
+              ],
+              "minus_bound": -0.053050397877984046,
+              "within_equal_input_correct": 0,
+              "within_equal_input_tied": 180,
+              "within_equal_input_wrong": 0
+            },
+            "confidence": {
+              "credit": 0.5915119363395226,
+              "gap_interval": [
+                -0.11913160184061711,
+                0.14365113902974352
+              ],
+              "minus_bound": 0.02652519893899208,
+              "within_equal_input_correct": 106,
+              "within_equal_input_tied": 0,
+              "within_equal_input_wrong": 74
+            },
+            "direct": {
+              "credit": 0.5649867374005305,
+              "gap_interval": [
+                -0.14835539120280267,
+                0.117082047875335
+              ],
+              "minus_bound": 0.0,
+              "within_equal_input_correct": 79,
+              "within_equal_input_tied": 50,
+              "within_equal_input_wrong": 51
+            },
+            "words": {
+              "credit": 0.5411140583554377,
+              "gap_interval": [
+                -0.19553226526309317,
+                0.12293716415651255
+              ],
+              "minus_bound": -0.023872679045092826,
+              "within_equal_input_correct": 89,
+              "within_equal_input_tied": 21,
+              "within_equal_input_wrong": 70
+            }
+          },
+          "cross_group_minimum_errors": 74,
+          "distinct": 3,
+          "forced_ties": 180,
+          "upper_credit": 0.5649867374005305
+        }
+      },
+      "poems": 28,
+      "strict_pairs": 377,
+      "undefined": 0
+    },
+    "poetry-sensory-reader-20261216": {
+      "inputs": {
+        "canonical_value": {
+          "comparisons": {
+            "canonical": {
+              "credit": 0.5341880341880342,
+              "gap_interval": [
+                -1.1102230246251565e-16,
+                1.1102230246251565e-16
+              ],
+              "minus_bound": 0.0,
+              "within_equal_input_correct": 0,
+              "within_equal_input_tied": 325,
+              "within_equal_input_wrong": 0
+            },
+            "confidence": {
+              "credit": 0.6923076923076923,
+              "gap_interval": [
+                0.026623303167420842,
+                0.2768022732089869
+              ],
+              "minus_bound": 0.1581196581196581,
+              "within_equal_input_correct": 217,
+              "within_equal_input_tied": 2,
+              "within_equal_input_wrong": 106
+            },
+            "direct": {
+              "credit": 0.6096866096866097,
+              "gap_interval": [
+                -0.04042219614824406,
+                0.18693498261834987
+              ],
+              "minus_bound": 0.07549857549857553,
+              "within_equal_input_correct": 142,
+              "within_equal_input_tied": 102,
+              "within_equal_input_wrong": 81
+            },
+            "words": {
+              "credit": 0.5398860398860399,
+              "gap_interval": [
+                -0.20029673590504443,
+                0.18343570608495988
+              ],
+              "minus_bound": 0.005698005698005715,
+              "within_equal_input_correct": 165,
+              "within_equal_input_tied": 47,
+              "within_equal_input_wrong": 113
+            }
+          },
+          "cross_group_minimum_errors": 1,
+          "distinct": 2,
+          "forced_ties": 325,
+          "upper_credit": 0.5341880341880342
+        },
+        "imagery_verdicts": {
+          "comparisons": {
+            "canonical": {
+              "credit": 0.5341880341880342,
+              "gap_interval": [
+                0.0,
+                0.10682492581602376
+              ],
+              "minus_bound": 0.03418803418803418,
+              "within_equal_input_correct": 25,
+              "within_equal_input_tied": 325,
+              "within_equal_input_wrong": 1
+            },
+            "confidence": {
+              "credit": 0.6923076923076923,
+              "gap_interval": [
+                0.05882352941176472,
+                0.31157750043637633
+              ],
+              "minus_bound": 0.1923076923076923,
+              "within_equal_input_correct": 242,
+              "within_equal_input_tied": 2,
+              "within_equal_input_wrong": 107
+            },
+            "direct": {
+              "credit": 0.6096866096866097,
+              "gap_interval": [
+                -0.010449329926941864,
+                0.2159772251917267
+              ],
+              "minus_bound": 0.1096866096866097,
+              "within_equal_input_correct": 162,
+              "within_equal_input_tied": 104,
+              "within_equal_input_wrong": 85
+            },
+            "words": {
+              "credit": 0.5398860398860399,
+              "gap_interval": [
+                -0.11309873949579831,
+                0.18491674142184347
+              ],
+              "minus_bound": 0.03988603988603989,
+              "within_equal_input_correct": 166,
+              "within_equal_input_tied": 47,
+              "within_equal_input_wrong": 138
+            }
+          },
+          "cross_group_minimum_errors": 0,
+          "distinct": 1,
+          "forced_ties": 351,
+          "upper_credit": 0.5
+        },
+        "six_verdicts": {
+          "comparisons": {
+            "canonical": {
+              "credit": 0.5341880341880342,
+              "gap_interval": [
+                -0.21893491124260356,
+                -0.052075628698224866
+              ],
+              "minus_bound": -0.13532763532763536,
+              "within_equal_input_correct": 0,
+              "within_equal_input_tied": 192,
+              "within_equal_input_wrong": 0
+            },
+            "confidence": {
+              "credit": 0.6923076923076923,
+              "gap_interval": [
+                -0.13501483679525217,
+                0.17458021329702766
+              ],
+              "minus_bound": 0.022792022792022748,
+              "within_equal_input_correct": 116,
+              "within_equal_input_tied": 2,
+              "within_equal_input_wrong": 74
+            },
+            "direct": {
+              "credit": 0.6096866096866097,
+              "gap_interval": [
+                -0.2179245634000088,
+                0.09198904079663585
+              ],
+              "minus_bound": -0.05982905982905984,
+              "within_equal_input_correct": 83,
+              "within_equal_input_tied": 59,
+              "within_equal_input_wrong": 50
+            },
+            "words": {
+              "credit": 0.5398860398860399,
+              "gap_interval": [
+                -0.33431106734456606,
+                0.06065088757396453
+              ],
+              "minus_bound": -0.12962962962962965,
+              "within_equal_input_correct": 100,
+              "within_equal_input_tied": 27,
+              "within_equal_input_wrong": 65
+            }
+          },
+          "cross_group_minimum_errors": 20,
+          "distinct": 3,
+          "forced_ties": 192,
+          "upper_credit": 0.6695156695156695
+        }
+      },
+      "poems": 27,
+      "strict_pairs": 351,
+      "undefined": 0
+    },
+    "porter-machery-poetry-source-20261216": {
+      "inputs": {
+        "canonical_value": {
+          "comparisons": {
+            "canonical": {
+              "credit": 0.25555555555555554,
+              "gap_interval": [
+                -0.825,
+                -0.4
+              ],
+              "minus_bound": -0.6222222222222222,
+              "within_equal_input_correct": 0,
+              "within_equal_input_tied": 7,
+              "within_equal_input_wrong": 0
+            },
+            "confidence": {
+              "credit": 0.3111111111111111,
+              "gap_interval": [
+                -0.8048780487804877,
+                -0.2857142857142857
+              ],
+              "minus_bound": -0.5666666666666667,
+              "within_equal_input_correct": 6,
+              "within_equal_input_tied": 0,
+              "within_equal_input_wrong": 1
+            },
+            "direct": {
+              "credit": 0.3666666666666667,
+              "gap_interval": [
+                -0.7875,
+                -0.22496710526315775
+              ],
+              "minus_bound": -0.5111111111111111,
+              "within_equal_input_correct": 5,
+              "within_equal_input_tied": 1,
+              "within_equal_input_wrong": 1
+            },
+            "words": {
+              "credit": 0.4666666666666667,
+              "gap_interval": [
+                -0.7625,
+                -0.0921052631578948
+              ],
+              "minus_bound": -0.4111111111111111,
+              "within_equal_input_correct": 3,
+              "within_equal_input_tied": 0,
+              "within_equal_input_wrong": 4
+            }
+          },
+          "cross_group_minimum_errors": 2,
+          "distinct": 5,
+          "forced_ties": 7,
+          "upper_credit": 0.8777777777777778
+        },
+        "imagery_verdicts": {
+          "comparisons": {
+            "canonical": {
+              "credit": 0.25555555555555554,
+              "gap_interval": [
+                -0.611111111111111,
+                -0.14473684210526316
+              ],
+              "minus_bound": -0.3222222222222222,
+              "within_equal_input_correct": 3,
+              "within_equal_input_tied": 6,
+              "within_equal_input_wrong": 19
+            },
+            "confidence": {
+              "credit": 0.3111111111111111,
+              "gap_interval": [
+                -0.575,
+                -0.04054054054054057
+              ],
+              "minus_bound": -0.2666666666666666,
+              "within_equal_input_correct": 8,
+              "within_equal_input_tied": 0,
+              "within_equal_input_wrong": 20
+            },
+            "direct": {
+              "credit": 0.3666666666666667,
+              "gap_interval": [
+                -0.5125,
+                0.04878048780487798
+              ],
+              "minus_bound": -0.21111111111111103,
+              "within_equal_input_correct": 7,
+              "within_equal_input_tied": 5,
+              "within_equal_input_wrong": 16
+            },
+            "words": {
+              "credit": 0.4666666666666667,
+              "gap_interval": [
+                -0.5128205128205128,
+                0.25
+              ],
+              "minus_bound": -0.11111111111111105,
+              "within_equal_input_correct": 14,
+              "within_equal_input_tied": 0,
+              "within_equal_input_wrong": 14
+            }
+          },
+          "cross_group_minimum_errors": 5,
+          "distinct": 3,
+          "forced_ties": 28,
+          "upper_credit": 0.5777777777777777
+        },
+        "six_verdicts": {
+          "comparisons": {
+            "canonical": {
+              "credit": 0.25555555555555554,
+              "gap_interval": [
+                -0.8374999999999999,
+                -0.425
+              ],
+              "minus_bound": -0.6333333333333333,
+              "within_equal_input_correct": 0,
+              "within_equal_input_tied": 6,
+              "within_equal_input_wrong": 0
+            },
+            "confidence": {
+              "credit": 0.3111111111111111,
+              "gap_interval": [
+                -0.8205128205128205,
+                -0.30952380952380953
+              ],
+              "minus_bound": -0.5777777777777777,
+              "within_equal_input_correct": 5,
+              "within_equal_input_tied": 0,
+              "within_equal_input_wrong": 1
+            },
+            "direct": {
+              "credit": 0.3666666666666667,
+              "gap_interval": [
+                -0.7926829268292683,
+                -0.25
+              ],
+              "minus_bound": -0.5222222222222221,
+              "within_equal_input_correct": 4,
+              "within_equal_input_tied": 1,
+              "within_equal_input_wrong": 1
+            },
+            "words": {
+              "credit": 0.4666666666666667,
+              "gap_interval": [
+                -0.7738392857142857,
+                -0.09999999999999998
+              ],
+              "minus_bound": -0.42222222222222217,
+              "within_equal_input_correct": 2,
+              "within_equal_input_tied": 0,
+              "within_equal_input_wrong": 4
+            }
+          },
+          "cross_group_minimum_errors": 2,
+          "distinct": 6,
+          "forced_ties": 6,
+          "upper_credit": 0.8888888888888888
+        }
+      },
+      "poems": 10,
+      "strict_pairs": 45,
+      "undefined": 0
+    }
+  },
+  "seed": 20261223
+}

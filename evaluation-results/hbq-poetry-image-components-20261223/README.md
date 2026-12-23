@@ -26,6 +26,51 @@ Two Chaudhuri poems lack an applicable concrete judgment, one also lacks an appl
 
 Chaudhuri gives the clearest example of information lost in aggregation. Dropping diction, figurative language, compression and cliché from the confidence projection improved the point estimate by .1171. Yet the two-question result still trailed direct vividness and word count, and its advantage over all six did not generalize consistently. Even on the 27 expansion poems with both questions answered YES, concrete alone scored .6143 versus .6057 for both, .5400 for interaction and .5000 for the canonical score.
 
+## Can reweighting the same verdicts catch up?
+
+On Chaudhuri, **no function of the six saved verdicts alone could match
+word count or direct vividness** on these 25 poems. Even choosing the
+better direction in hindsight for every pair of verdict patterns would
+score at most .6037. On both on006648 panels the confidence projection
+also beat that panel's six-verdict limit. These are sample-specific limits,
+not evidence of an advantage on new poems.
+
+| Panel (all poems) | Strict pairs | Current | Upper bounds: current value / two image verdicts / six verdicts | Six verdicts: forced ties / conflicting orders | Six confidence | Direct | Words |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Chaudhuri | 299 | .4548 | .5552 / .5686 / .6037 | 119 / 59 | .5418 | .7425 | .7107 |
+| Porter–Machery | 45 | .2556 | .8778 / .5778 / .8889 | 6 / 2 | .3111 | .3667 | .4667 |
+| on006648 sensory | 351 | .5342 | .5342 / .5000 / .6695 | 192 / 20 | .6923 | .6097 | .5399 |
+| on006648 expansion | 377 | .5119 | .5119 / .5119 / .5650 | 180 / 74 | .5915 | .5650 | .5411 |
+
+Unlike the component comparison above, this includes the two Chaudhuri
+poems without an assessed interaction score. A pattern preserves the
+identity and exact verdict of every included question, including
+non-applicability. Equal inputs force ties. Between two distinct inputs,
+any one ordering must miss at least the less frequent reader direction.
+Subtract half the forced ties and all such minority counts from the
+strict pair total, then divide by that total. This allows arbitrary
+remapping, even nonmonotone reversals; the current-value column is not
+a calibration proposal. Exhaustive ordering of up to six groups matched
+all twelve observed bounds. No reader-derived mapping is deployed.
+
+On the expansion, 170 of 350 canonical ties could be split by retaining
+all six verdicts. The other 180 require information beyond those verdicts.
+Confidence resolved those 180 with 106 correct and 74 wrong. In contrast,
+on Porter–Machery only seven pairs tied under the current rule: the low
+credit mostly reflects wrong directions. More score levels alone cannot
+fix that failure. Test graded vividness and image effectiveness separately
+from aggregation; keep the canonical rule pending independent evidence.
+
+The [aggregate](verdict-bound.json) includes 4,000 paired poem bootstrap
+draws summarized as percentile ranges, recomputing the optimistic bound
+in every draw. Direct minus the six-verdict bound on Chaudhuri was +.1388
+[−.0664, .2324]; confidence minus that bound was +.0228 [−.1350, .1746]
+on sensory and +.0265 [−.1191, .1437] on expansion. These descriptive
+ranges condition on saved judgments and reader means; repeated grading
+is unavailable here. Reproduce with
+`python -B verdict_bound.py LIVE STUDIES > verdict-bound.json` using the
+private roots below.
+
 ## Evidence reuse when both judgments were YES
 
 | Panel | Both YES | Both have exact quotes | At least one identical quote | Identical nonempty quote sets |

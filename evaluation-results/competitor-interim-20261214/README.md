@@ -4,6 +4,8 @@ These are **matched comparisons within each row**, not a combined leaderboard. K
 
 The [individual-reader extension](../hbq-poetry-confidence-reader-expansion-20261223/README.md) found a small, uncertain confidence advantage over direct vividness on 28 poems: +.0111 [−.0608, +.0835]. The [four-panel imagery comparison](../hbq-poetry-image-components-20261223/README.md) found a larger gain from separating imagery from other language criteria on 23 Chaudhuri poems, but the two imagery criteria together still trailed word count and direct vividness there.
 
+[Limits of imagery reweighting](../hbq-poetry-image-components-20261223/README.md#can-reweighting-the-same-verdicts-catch-up): on all 25 Chaudhuri poems, even a hindsight ordering of six-question verdict patterns tops out at .6037, below words (.7107) and direct vividness (.7425). On the 28-poem expansion, 180 of 350 canonical ties have identical verdicts; reweighting cannot split them. Confidence adds information but also introduces errors. These are exposed samples without repeat grades; no scoring change follows.
+
 On [47 same-strategy PsychDepth pairs](../psychdepth-strategy-20261223/README.md), CWR scored .506 against five readers, versus .621 for adapted PDS and .637 for word count. These are retrospective comparisons on previously opened data; no scoring change follows.
 
 ## At a glance
