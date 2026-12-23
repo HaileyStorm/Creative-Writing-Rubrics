@@ -278,6 +278,52 @@ def _reading_condition(config: Mapping[str, Any]) -> str:
     return _canonical_hash(normalized)
 
 
+_HIGHLIGHTS = {"verified_claim", "located_unique_unclaimed", "located_crlf_unclaimed"}
+_PASSAGE_LABELS = {
+    "same_set": "All located passages match.",
+    "same_span": "At least one passage matches, but the sets differ.",
+    "overlap": "At least half overlap for one pair, with different boundaries.",
+    "small_overlap": "Passages overlap by less than half.",
+    "disjoint": "Located passages are separate.",
+    "unavailable": "One or both readings lack a located passage.",
+}
+
+
+def _compare_no_passages(row: Mapping[str, Any]) -> list[dict[str, Any]]:
+    """Compare later NOs to the first NO on this question, using artifact bytes only."""
+    readings = list(row.get("repeat_no_evidence", []))
+    if row["verdict"] == "NO":
+        readings.insert(0, {"reading": 1, "evidence": row["evidence"]})
+    if len(readings) < 2:
+        return []
+
+    def spans(reading):
+        locations = (item["evidence_location"] for item in reading["evidence"])
+        return {(loc["start_byte"], loc["end_byte"]) for loc in locations
+                if loc["status"] in _HIGHLIGHTS and loc["source_id"] == "artifact"}
+
+    def relation(first, other):
+        if not first or not other:
+            return "unavailable"
+        if first == other:
+            return "same_set"
+        if first & other:
+            return "same_span"
+        best = "disjoint"
+        for a, b in first:
+            for c, d in other:
+                shared = min(b, d) - max(a, c)
+                if shared > 0:
+                    if 2 * shared >= max(b, d) - min(a, c):
+                        return "overlap"
+                    best = "small_overlap"
+        return best
+
+    first = spans(readings[0])
+    return [{"first_no": readings[0]["reading"], "later_no": reading["reading"],
+             "relation": relation(first, spans(reading))} for reading in readings[1:]]
+
+
 def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mapping[str, Any], Any]],
                      *, repeat_evidence: bool = False, **options: Any) -> dict[str, Any]:
     """Compare matching runs and optionally show evidence for subsequent NOs."""
@@ -314,6 +360,10 @@ def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mappi
                 row.setdefault("repeat_no_evidence", []).append({
                     "reading": len(runs), "evidence": other["evidence"],
                 })
+    if repeat_evidence and "evidence_location_policy" in primary:
+        for row in primary["findings"]:
+            if comparisons := _compare_no_passages(row):
+                row["no_passage_comparisons"] = comparisons
     primary["repeat_comparison"] = {
         "policy": "matched_raw_states_v1",
         "runs": [{"run_id": k, "config_sha256": v} for k, v in runs.items()],
@@ -350,7 +400,7 @@ def _append_evidence(lines, entries, state, located, display, prefix=""):
             }[status]
             if status == "located_crlf_unclaimed":
                 label += " (CRLF as " + location["crlf_as"] + ")"
-            if status in ("verified_claim", "located_unique_unclaimed", "located_crlf_unclaimed"):
+            if status in _HIGHLIGHTS:
                 has_usable_highlight = True
                 label += f" ({location['source_id']}, bytes [{location['start_byte']}, {location['end_byte']}))"
             lines.append(f"  {prefix}Location: " + label)
@@ -418,6 +468,9 @@ def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> 
                 states = row["reading_states"]
                 label = f"NO in {states.count('NO')}/{len(states)} readings" if "NO" in states else "Readings"
                 lines.append(f"  {label}: " + " / ".join(states))
+                for pair in row.get("no_passage_comparisons", []):
+                    lines.append(f"  Artifact quotes for NO readings {pair['first_no']} and {pair['later_no']}: "
+                                 + _PASSAGE_LABELS[pair["relation"]])
                 if row["verdict"] == "YES":
                     omitted_yes -= 1
             if row["note"]:

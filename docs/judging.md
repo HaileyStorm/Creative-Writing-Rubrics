@@ -275,6 +275,27 @@ With `--artifact`, later quotes are located against the same source bytes,
 but `--evidence-claims` verifies only the primary reading. To verify explicit
 claims for another run, make it primary and supply its own claims.
 
+With both `--repeat-evidence` and `--artifact`, each later NO on the same
+question is compared with its **first NO**, even if reading 1 said YES.
+For example, `YES / NO / NO` compares the passages in readings 2 and 3.
+Only located quotes in the writing count. A quotation in the brief, a
+summary or an unresolved location cannot establish that the same passage
+was cited. The JSON field `no_passage_comparisons` records `first_no`,
+`later_no` and `relation`:
+
+| Relation | What to review |
+|---|---|
+| `same_set` | Both readings point to the same nonempty set of located spans. |
+| `same_span` | At least one exact span recurs. Check the additional passages too. |
+| `overlap` | No exact match. The best pair shares at least half the bytes in its union. |
+| `small_overlap` | Even the best overlapping pair shares less than half. |
+| `disjoint` | The located passages are separate. Read both before editing. |
+| `unavailable` | At least one reading has no located artifact quote. |
+
+These labels compare source locations, not the reasoning behind a judgment.
+Unlocated evidence remains visible. On [13 recurring CoheSentia NOs](../evaluation-results/hbq-cohesentia-repeatability-20261215/README.md),
+nine shared an exact span but only six repeated the complete set.
+
 Each run must have a distinct ID. Its verdicts must match its run and judge IDs.
 The recorded configurations must match, including the question order, judge,
 batch settings and compiled bundle. Only file paths for the artifact, contexts

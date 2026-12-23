@@ -28,6 +28,29 @@ def test_primary_span_cannot_resolve_another_readings_ambiguous_quote():
     assert "Reading 2 (NO) Location: Multiple exact occurrences" in text
 
 
+def test_repeated_criticism_compares_artifact_spans_from_first_no_only():
+    source, context = "霧rainfall".encode(), b"cloud"
+    bundle = {"bundle_id": "b", "bundle_version": "1",
+              "domain_questions": [{"question": {"id": "q", "text": "Is the image clear?"}}]}
+    config = {"bundle_id": "b", "bundle_version": "1", "compiled_bundle_sha256": _canonical_hash(bundle),
+              "question_ids": ["q"], "judge_id": "j", "artifact_id": "a",
+              "artifact": {"name": "poem", "bytes": len(source), "sha256": sha256(source).hexdigest()},
+              "contexts": [{"name": "brief", "bytes": len(context), "sha256": sha256(context).hexdigest()}]}
+    runs = []
+    for i, quote in enumerate(("fall", "rain", "rainfall", "fall", "cloud", "rain", "infall"), 1):
+        manifest = {"run_id": str(i), "configuration": config, "config_sha256": _canonical_hash(config)}
+        verdict = {"run_id": str(i), "question_id": "q", "judge_id": "j", "artifact_id": "a",
+                   "bundle_id": "b", "verdict": "YES" if i == 1 else "NO", "evidence": [{"exact_quote": quote}]}
+        runs.append((manifest, [verdict]))
+    result = compare_readings(bundle, runs, repeat_evidence=True,
+                              source_bytes={"artifact": source, "context:1": context})
+    assert result["findings"][0]["no_passage_comparisons"] == [
+        {"first_no": 2, "later_no": i, "relation": relation}
+        for i, relation in enumerate(("overlap", "disjoint", "unavailable", "same_set", "small_overlap"), 3)
+    ]
+    assert "NO readings 2 and 4: Located passages are separate." in format_findings(result)
+
+
 def test_repeat_gaps_are_visible_without_turning_them_into_disagreements():
     states = {"absence": ["YES", "MISSING"], "context": ["YES", "CANNOT_ASSESS"],
               "scope": ["NOT_APPLICABLE", "YES"], "partial": ["NO", "MISSING"],
