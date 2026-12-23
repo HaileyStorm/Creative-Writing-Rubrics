@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased — imagery evidence correction
+## 1.4.4 — 2026-12-23
+
+- Compare the actual passages behind repeated NO judgments when both `--repeat-evidence` and `--artifact` are supplied. Context-only quotations cannot establish matching passages in the writing.
+- Check fixed local plans before routing. Selecting every eligible unit now reports complete coverage. Historical resumes retain their original prompt. The v4 composite verifier pins this build's producer; HBQ-RS 1.2.1 scoring remains unchanged.
+- Expand the source archive's repeat comparison to 47 rows with six matched LAMP comparisons. Neither the LAMP profiles nor the imagery tie-breaks establish a consistent advantage.
 
 - The scoring-step analysis in 1.4.0–1.4.3 source archives used absolute scores instead of reader-relative errors in its bootstrap. Four intervals comparing confidence with direct vividness and the midpoint are superseded. Use `evaluation-results/hbq-poetry-confidence-scoring-step-20261221/aggregate-v2.json`. Point errors, ordering, individual-reader results and application scoring are unchanged.
 

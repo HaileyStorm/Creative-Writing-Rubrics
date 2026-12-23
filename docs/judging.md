@@ -293,7 +293,7 @@ was cited. The JSON field `no_passage_comparisons` records `first_no`,
 | `unavailable` | At least one reading has no located artifact quote. |
 
 These labels compare source locations, not the reasoning behind a judgment.
-Unlocated evidence remains visible. On [13 recurring CoheSentia NOs](../evaluation-results/hbq-cohesentia-repeatability-20261215/README.md),
+Unlocated evidence remains visible. On [13 recurring CoheSentia NOs](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/3972df50c4b232f16c2417ad2890bf01f20b282d/evaluation-results/hbq-cohesentia-repeatability-20261215/README.md#do-recurring-criticisms-point-to-the-same-passage),
 nine shared an exact span but only six repeated the complete set.
 
 Each run must have a distinct ID. Its verdicts must match its run and judge IDs.

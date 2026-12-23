@@ -17,11 +17,14 @@ intervals [.0665, .1481] and [.0548, .1739] on the 27- and 28-poem panels.
 Against the midpoint, the first interval includes zero. Point estimates
 and ordering results are unchanged.
 
-The 1.4.3 source archive includes the comparison table, a 41-row
+The 1.4.4 source archive includes that correction. It also includes a 47-row
 `repeat-index.csv` and its standard-library generator `repeat_index.py`
-under `evaluation-results/competitor-interim-20261214/`. Three
+under `evaluation-results/competitor-interim-20261214/`. Four
 results explain why repeatability and discrimination are reported together:
 
+- On ten LAMP pairs, the R391 profile preserved nine Grok rankings,
+  four of them wrong twice against the professional majority. It kept
+  fewer correct Sol rankings than the historical baseline (four vs five).
 - On 25 Chaudhuri poems, even the best retrospective ordering of six
   verdict patterns reached only .604 reader agreement versus .743 for
   direct vividness. On a separate five-poem synthetic repeat, confidence
