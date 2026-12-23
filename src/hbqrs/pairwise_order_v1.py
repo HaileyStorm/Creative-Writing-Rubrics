@@ -33,3 +33,42 @@ def reconcile_pairwise_orders(forward: str | None, reverse: str | None) -> dict:
     else:
         status = "ORDER_DISCORDANT"
     return {"policy": POLICY, "forward": forward, "reverse": reverse, "status": status}
+
+
+def _transition(first: str | None, second: str | None) -> str:
+    if first in (None, "CANNOT_ASSESS") or second in (None, "CANNOT_ASSESS"):
+        return "missing"
+    if first == second:
+        return "tied_twice" if first == "TIE" else "same_strict"
+    return "tie_change" if "TIE" in (first, second) else "reversal"
+
+
+def reconcile_repeated_orders(
+    forward: str | None, reverse: str | None, *,
+    forward_repeat: str | None, reverse_repeat: str | None,
+) -> dict:
+    """Compare two complete schedules, retaining missing and abstaining slots.
+
+    Supply displayed choices, not decoded winners. A single unresolved slot
+    prevents a preference. This summarizes decisions, not judge independence.
+    """
+    passes = [reconcile_pairwise_orders(forward, reverse),
+              reconcile_pairwise_orders(forward_repeat, reverse_repeat)]
+    repeats = {"forward": _transition(forward, forward_repeat),
+               "reverse": _transition(reverse, reverse_repeat)}
+    swaps = []
+    for row in passes:
+        left, right = row["forward"], row["reverse"]
+        decoded = {"A": "B", "B": "A"}.get(right, right)
+        change = _transition(left, decoded)
+        if change == "reversal":
+            change = "both_first" if left == "A" else "both_second"
+        swaps.append(change)
+    if "missing" in swaps:
+        status = "INCOMPLETE"
+    elif passes[0]["status"] == passes[1]["status"] != "ORDER_DISCORDANT":
+        status = passes[0]["status"]
+    else:
+        status = "MIXED"
+    return {"policy": "pairwise_repeated_orders_v1", "status": status,
+            "passes": passes, "fixed_order": repeats, "swapped_order": swaps}

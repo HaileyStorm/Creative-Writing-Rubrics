@@ -950,6 +950,26 @@ other complete disagreements give `ORDER_DISCORDANT`. An unavailable order
 uses `None` and yields `MISSING_ONE` or `MISSING_BOTH`. Raw order choices are
 retained, so an abstention paired with a missing result is not lost.
 
+For two readings of each order, use displayed positions throughout:
+
+```python
+from hbqrs.pairwise_order_v1 import reconcile_repeated_orders
+
+result = reconcile_repeated_orders("A", "A", forward_repeat="A", reverse_repeat="A")
+# fixed_order: both presentations repeat their previous choice.
+# swapped_order: ["both_first", "both_first"]; status: MIXED.
+```
+
+Only four choices of the same underlying text give `ORIGINAL_A` or
+`ORIGINAL_B`; four ties give `TIE`. A missing or unassessable slot yields
+`INCOMPLETE`, otherwise inconsistent choices give `MIXED`. The two
+`passes` retain the single-reading reports. `fixed_order` compares the
+two forward and two reverse judgments separately; `swapped_order`
+compares the two positions within each reading. A strict reversal on
+swap is labeled `both_first` or `both_second`. Repeated ties are
+`tied_twice`, not stable strict preferences. A missing comparison also
+covers an abstention, which remains visible in the original pass.
+
 This opt-in policy does not validate native provenance or establish accuracy.
 It does not change historical analyses that used other reconciliation rules;
 select it explicitly in new studies and keep their results separate.
