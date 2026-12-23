@@ -368,6 +368,35 @@ SNaC compares localization against released marks, not story-level quality or es
 
 For the TTCW matched pair row, both direct presentation orders were available for each of 22 pairs; two order reversals are treated as ties by the historical averaging rule. CWR and direct have equal aggregate credit but differ on individual pairs. The reference order comes from expert criterion means, not direct human preference votes; 28 of 36 works were available, and shared plots and assessors make pairs dependent. [Aggregate reproducer](ttcw_matched_direct.py) uses the separately retained private aggregate, rather than re-reading individual references.
 
+### How much does TTCW coverage change the comparison?
+
+Direct judging earned .909 on the 22 shared pairs but only .750 on
+the other 14. CWR has a score for just **one** of those 14 pairs.
+It got that pair right. To match direct judging across all 36, CWR
+would need another 9.5 points from 13 missing pairs. The shared result
+does not establish parity on the full panel.
+
+| Method | Shared points / pairs | Other observed points / pairs | Missing pairs | Possible credit over all 36 |
+|---|---:|---:|---:|---:|
+| CWR | 20/22 | 1/1 | 13 | .583–.944 |
+| Direct, both orders | 20/22 | 10.5/14 | 0 | .847 |
+| TTCW14 | 15.5/22 | 6.5/12 | 2 | .611–.667 |
+| Holistic | 12/22 | 8/14 | 0 | .556 |
+| Oregon | 12.5/22 | 7.5/14 | 0 | .556 |
+| Compact | 11/22 | 7/14 | 0 | .500 |
+
+Even assigning zero credit to every missing CWR pair leaves 21 points,
+one above holistic and Oregon. That arithmetic does not resolve CWR
+versus TTCW14 or direct, or establish a population advantage. Compact
+tied all 36 pairs. Direct reversed on 2/22 shared and 1/14 other pairs;
+same-order repeats were unavailable (0/24 planned in this collection).
+
+Run `python -B ttcw_coverage.py` here to subtract the [shared counts](ttcw_matched_direct.json)
+from the [initial totals](../hbq-sol-ttcw-initial-development-20261026/aggregates.json).
+Other observed pairs differ by method. The bounds allow zero to one
+point per missing pair, ignoring joint ranking constraints. They are
+conservative coverage limits, not confidence intervals or imputed scores.
+
 ## Additional matched dimensions and source-model comparisons
 
 The same Shared-Character twelve selected stories provide six separate reader dimensions. CWR is the same full overall score in each row; the direct arm uses the corresponding dimension. Pair credit gives tied predictions half credit and excludes tied reader means. Pairs share stories, and the overall score is not the same construct as every dimension. The [source study](../shared-character-matched-development-v1/REPORT.md) explains the selection, exposure, source, and model-context limits.
