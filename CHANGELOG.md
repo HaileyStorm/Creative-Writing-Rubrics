@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.2 — 2026-12-23
+
+- Show missing and unassessed repeat judgments even when the first reading passed the question. Separate unanimous criticism from YES/NO conflicts, incomplete comparisons and applicability changes. Each displayed question appears once. Single-reading reports, JSON states and scoring are unchanged.
+- Report repeat stability alongside discrimination and reader agreement. Include evidence on imagery resolution, order-sensitive revision judgments and focused psychological-depth scores. These are development results; no candidate is promoted. HBQ-RS remains at 1.2.1.
+
 ## 1.4.1 — 2026-12-23
 
 - Reject missing, duplicated or misordered local results presented as a complete chapter assessment. A whole-work view without local results no longer claims local coverage in Markdown.

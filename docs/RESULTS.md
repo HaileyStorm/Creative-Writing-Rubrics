@@ -8,6 +8,22 @@ product test succeeded; `Negative` means a proposed claim or treatment failed;
 
 ## Recent reader and revision development evidence
 
+The 1.4.2 source archive includes the comparison table and reproduction
+notes under `evaluation-results/competitor-interim-20261214/`. Three
+results explain why repeatability and discrimination are reported together:
+
+- On 25 Chaudhuri poems, even the best retrospective ordering of six
+  verdict patterns reached only .604 reader agreement versus .743 for
+  direct vividness. On a separate five-poem synthetic repeat, confidence
+  broke persistent ties but reversed four of ten pair rankings.
+- On 110 PsychDepth pairs, pooling 12 focused questions reached .608
+  agreement versus .546 for full CWR. The paired difference interval
+  included zero. On three separate stories, both rules preserved all
+  ranks, but one changed verdict moved the pooled score by 9.09 points.
+- On the clean revision story and poem, all 12 fixed-order choices
+  repeated. Swapping positions changed six winners. Every switch favored
+  the first slot. These are model judgments, not human revision outcomes.
+
 The [imagery highlights](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/7df8079a6cad7e26b6b4540752278a7a84f23443/evaluation-results/hbq-poetry-image-components-20261223/README.md) selected by two rubric questions did not improve a sensory-word baseline on any of four reader panels (88 of 90 poems usable). All four paired intervals included zero. On [PsychDepth](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/7df8079a6cad7e26b6b4540752278a7a84f23443/evaluation-results/psychdepth-strategy-20261223/README.md), a vote across nine domains improved agreement by .026 only because it declared ties. The 11 actual order reversals slightly reduced agreement.
 
 In [five stories with recurring criticisms](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/7df8079a6cad7e26b6b4540752278a7a84f23443/evaluation-results/hbq-cohesentia-repeatability-20261215/README.md), all 13 repeated NOs pointed to overlapping text, but only six repeated the same full set of located passages. [Disputed flags](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/7df8079a6cad7e26b6b4540752278a7a84f23443/evaluation-results/hbq-review-flag-repeatability-20261223/README.md) can recur too. Inspect the cited passages before revising.

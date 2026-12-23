@@ -1,6 +1,6 @@
 # Creative-Writing-Rubrics
 
-**CWR 1.4.1 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
+**CWR 1.4.2 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
 brief into small, inspectable questions about creative work, then aggregating
 the answers deterministically. It supports draft review, critique, model and
 dataset evaluation, benchmarking, and synthetic-data workflows without hiding
@@ -8,7 +8,9 @@ the rubric, coverage, or uncertainty behind one opaque score. It does not turn
 a literary judgment into an unquestionable truth.
 
 This [application release](CHANGELOG.md) lets you compare saved readings of the
-same draft and inspect the passages behind later criticisms. It also checks
+same draft and inspect the passages behind later criticisms. The
+[repeat report](docs/judging.md) separates consistent criticism from
+conflicting judgments and gaps in assessment. It also checks
 chapter coverage and rejects contradictory score intervals before reporting
 readiness. The scoring defaults are unchanged. Study
 packages retain their own frozen runtime pins.
@@ -168,7 +170,7 @@ The live release-facing work is narrower than the historical experiment log:
 
 ## Install and try it
 
-From the root of the 1.4.1 source distribution or checkout:
+From the root of the 1.4.2 source distribution or checkout:
 
 ```bash
 python -m pip install .
