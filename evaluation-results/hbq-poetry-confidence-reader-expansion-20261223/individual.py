@@ -90,7 +90,7 @@ def main():
     if args.live.resolve()!=VIS.resolve():
         raise ValueError("Expected the retained reader acquisition root")
     source=Path("evaluation-results/hbq-poetry-confidence-scoring-step-20261221/analyze.py")
-    read(source,"8dbff1461d8f3cd8f4820bbf49c684772257050e691c5059d9cec2eb2e38c035")
+    read(source,"1abc743dc06ef0988cc9d23fdf96a96766bed6fd08f7baf5e0f39a040f41795f")
     old=runpy.run_path(str(source))
     rng=np.random.default_rng(SEED)
     rw=np.vstack([np.ones(51),rng.multinomial(51,np.full(51,1/51),DRAWS)]).astype(np.int32)

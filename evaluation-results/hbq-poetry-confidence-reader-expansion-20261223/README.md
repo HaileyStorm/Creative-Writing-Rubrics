@@ -39,6 +39,14 @@ These comparisons condition on retained predictions. They do not capture model r
 
 ## Reproduction
 
+The [calibration correction](../hbq-poetry-confidence-scoring-step-20261221/README.md)
+changed the source file used to load the two panels. This analysis calls
+its panel loader, not its calibration calculation. Repeating the analysis
+with the corrected source reproduced every estimate, count and interval
+in `individual-v2.json`. Only `script_sha256` and `source_sha256` differ.
+The complete rerun output has SHA-256
+`13021583e71e74528b5651d7391d360bfea0752d308b9805e0d044cb298ea4f9`.
+
 From the repository root on the original host, with Python and NumPy, point STUDIES to the retained private studies directory, LIVE to the original live acquisition root, ADAPTERS to the private graded-imagery adapter directory and SCRIPT to [individual.py](individual.py). Choose an unused output path. The script verifies historical inputs and both private adapter hashes, reconstructs reader means, and writes only aggregate results.
 
 ```powershell

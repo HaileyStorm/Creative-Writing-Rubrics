@@ -8,7 +8,8 @@ product test succeeded; `Negative` means a proposed claim or treatment failed;
 
 ## Recent reader and revision development evidence
 
-**Imagery calibration correction:** the original scoring-step bootstrap
+**Imagery calibration correction (affects 1.4.0–1.4.3 source archives):**
+the original scoring-step bootstrap
 compared absolute scores instead of absolute errors. Use
 `hbq-poetry-confidence-scoring-step-20261221/aggregate-v2.json` under
 `evaluation-results/`. Confidence minus direct MAE has corrected 95%
@@ -67,7 +68,7 @@ The [individual-reader extension](https://github.com/HaileyStorm/Creative-Writin
 
 On [47 same-strategy PsychDepth pairs](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/4adf6ecf07658c1e31b1c99be805d2b410243d4f/evaluation-results/psychdepth-strategy-20261223/README.md), CWR scored .506 against five readers, versus .621 for adapted PDS and .637 for word count. These are retrospective comparisons on previously opened data; no scoring change follows.
 
-The [poetry confidence scoring-step decomposition](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/4adf6ecf07658c1e31b1c99be805d2b410243d4f/evaluation-results/hbq-poetry-confidence-scoring-step-20261221/README.md) separated ranking from calibration on the same two exposed panels. The six-leaf confidence projection raised ordering credit from 0.534 to 0.692 on 27 poems and from 0.512 to 0.592 on 28 poems, entirely by resolving canonical ties; it preserved the canonical direction on all 26 and 27 canonical-separated pairs, including canonical's strict-order errors. On mapped absolute error the projection improved on canonical (MAE 0.237 and 0.265 versus 0.306 and 0.332) but remained far worse than direct vividness (0.127 and 0.148) or a constant midpoint (0.188 and 0.173). The panels reuse one source and likely one reader pool, so this post-hoc diagnostic does not promote confidence scoring or change defaults.
+The poetry confidence scoring-step analysis separated ranking from calibration on the same two exposed panels. The six-leaf confidence projection raised ordering credit from .534 to .692 on 27 poems and from .512 to .592 on 28 poems by resolving canonical ties. It preserved all 26 and 27 strict canonical decisions, including errors. Its mapped mean absolute error (.237 and .265) was below canonical (.306 and .332) but above direct vividness (.127 and .148) and the midpoint (.188 and .173). See the corrected intervals above. These panels share a source and reader pool; no scoring change follows.
 
 The [effect-domain diagnostic](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/4adf6ecf07658c1e31b1c99be805d2b410243d4f/evaluation-results/hbq-shared-character-effect-20261215/README.md) gives a warning against a universal reweighting: on 63 strict reader-interestingness pairs, effect-only credit was 0.611 versus 0.730 for full CWR, whereas an earlier [PsychDepth analysis](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/4adf6ecf07658c1e31b1c99be805d2b410243d4f/evaluation-results/hbq-psychdepth-domain-dimensions-20261215/README.md) favored the effect domain descriptively on five reader dimensions. Both are post-hoc, overlapping and exposure-qualified analyses. The domain values reuse full-rubric judgments and exclude overall penalties; they do not establish the performance of a separately prompted effect-only judge.
 

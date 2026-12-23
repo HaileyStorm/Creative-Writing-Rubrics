@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — imagery evidence correction
+
+- The scoring-step analysis in 1.4.0–1.4.3 source archives used absolute scores instead of reader-relative errors in its bootstrap. Four intervals comparing confidence with direct vividness and the midpoint are superseded. Use `evaluation-results/hbq-poetry-confidence-scoring-step-20261221/aggregate-v2.json`. Point errors, ordering, individual-reader results and application scoring are unchanged.
+
 ## 1.4.3 — 2026-12-23
 
 - Reject a chapter identified as the whole-work result and refuse to relabel explicitly mismatched evaluator output.
