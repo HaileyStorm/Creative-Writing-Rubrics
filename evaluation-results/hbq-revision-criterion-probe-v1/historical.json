@@ -1,0 +1,41 @@
+{
+  "groups": {
+    "excerpt_cycle_0": {
+      "tools_off_YES": 6,
+      "unproven_YES": 6
+    },
+    "excerpt_cycle_1": {
+      "tools_off_YES": 3
+    },
+    "excerpt_cycle_2": {
+      "tools_off_YES": 3
+    },
+    "poem_cycle_0": {
+      "tools_off_YES": 3,
+      "unproven_YES": 9
+    },
+    "poem_cycle_1": {
+      "tools_off_YES": 3
+    },
+    "poem_cycle_2": {
+      "tools_off_YES": 3
+    },
+    "story_cycle_0": {
+      "tools_off_YES": 6,
+      "unproven_YES": 6
+    },
+    "story_cycle_1": {
+      "tools_off_YES": 3
+    },
+    "story_cycle_2": {
+      "tools_off_YES": 3
+    }
+  },
+  "manifest": "2bfa2df083cf3d39ccadac4a236665f10de62d73b3b72c541dee064b057f4ec7",
+  "proposals": "bf7090c192c42fb1e2650e9a88b7e5c9551982b976e1157a2bc838ab20879fba",
+  "reports": {
+    "p5-original-historical-admission-027": "509cb781315518c9336e130568b5d159550ac23dd1274bac9ad8189df4e423c5",
+    "p5-sol-terminal-admission-021": "e437aeffa95c6dbebe71642530b9ed1ce9dc4a9bfe97f4eadfc4441b85837328",
+    "p5-sol002-historical-admission-023": "4f2c8a8d9c5d1e1fe1fdae0091ef06f149c806bcfcd4a21898d22dfe69686315"
+  }
+}

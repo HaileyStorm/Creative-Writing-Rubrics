@@ -91,6 +91,10 @@ the latter. Retain the original judgments and use a separate question about
 the specific change, with both presentation orders, to test refinement.
 Exact quote absence is a wording check, not a successful repair.
 
+The [offline criterion probe](../hbq-revision-criterion-probe-v1/README.md)
+checks three existing questions on the 36 development drafts and proposes
+one replacement per form. Its graded comparison has not run.
+
 [Aggregate](target-changes.json) · run
 `python -B target_changes.py private-admitted-records.json`. The analyzer
 checks the same ordered 432-request selection, 342 HBQ packets, 18

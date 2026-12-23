@@ -1,0 +1,35 @@
+{
+  "story": {
+    "replace": "craft.narrative.plot_and_causality.consequence",
+    "question": "How clearly does a choice change what someone can do next?",
+    "counterexample": "A refusal, silence or private decision can change an option without a speech, a visible catastrophe or final closure.",
+    "brief_spans": {
+      "r01": "whether to record a missed connection honestly",
+      "r02": "disagree about a pencilled message found in a locker",
+      "r03": "bargains with a custodian for temporary use of a hall",
+      "r04": "their agreed heating schedule is costing one household more than the others"
+    }
+  },
+  "excerpt": {
+    "replace": "craft.narrative.scene_construction.changed_state",
+    "question": "How well can a reader trace a shift in the scene to what a participant learned, inferred or misunderstood?",
+    "counterexample": "Competing accounts can remain unresolved. Track the local effect of uncertainty without choosing a true account or requiring the larger story to end.",
+    "brief_spans": {
+      "r07": "whether a shipping instruction refers to a route or a person",
+      "r08": "several speakers whose memories differ",
+      "r09": "how to distribute a reservoir's unusual night-time warmth",
+      "r10": "a discrepancy between an old drawing and the visible coast"
+    }
+  },
+  "poem": {
+    "replace": "form.poetry.general_poetry.image_relation",
+    "question": "How much does a connection between images change the force of a particular detail?",
+    "counterexample": "A quiet echo, recurrence or juxtaposition may be decisive. A vivid inventory alone is insufficient; do not require narrative movement or an explanation.",
+    "brief_spans": {
+      "r13": "the radiator, slippers and a small coin in a waiting room",
+      "r14": "the dust their outlines leave and an address written on a scrap",
+      "r15": "a blue gutter and the sound after a vehicle has gone",
+      "r16": "reflections dividing as a swimming pool drains"
+    }
+  }
+}
