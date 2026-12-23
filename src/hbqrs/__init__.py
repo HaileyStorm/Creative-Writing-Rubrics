@@ -6,7 +6,7 @@ from importlib import import_module
 from typing import Any
 
 
-__version__ = "1.4.7"
+__version__ = "1.4.8"
 
 _EXPORTS = {
     "HBQError": (".core", "HBQError"),

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.8 — 2026-12-23
+
+- Label provisional chapters and show bounds for unobserved scores in local SVG charts. Resume recognizes an unchanged older chart without rewriting it.
+- Add opt-in `--segmentation-version 10` for numbered volume headings followed by a new first chapter. Version 6 remains the default. HBQ-RS 1.2.1 scoring is unchanged.
+- Expand the source distribution's repeat comparison from 57 to 65 rows. A new imagery prompt improved one literal inference on synthetic poems. The earlier confidence advantage on conflicting reader rankings did not transfer to a second source.
+
 ## 1.4.7 — 2026-12-23
 
 - Add `reconcile_repeated_orders` to distinguish consistent edit choices, display-position reversals, ties and incomplete pairs across two readings in each order. HBQ-RS 1.2.1 scoring is unchanged.

@@ -8,6 +8,12 @@ product test succeeded; `Negative` means a proposed claim or treatment failed;
 
 ## Recent reader and revision development evidence
 
+The 1.4.8 source distribution includes the [second-source imagery test](../evaluation-results/hbq-chaudhuri-poetry-vividness-20261215/README.md#does-the-imagery-advantage-on-conflicting-rankings-transfer).
+On 84 poem pairs where reader imagery and appeal rankings opposed each
+other, confidence scored .679 versus .762 for direct vividness. It
+also trailed on the 213 agreeing pairs. Neither the confidence rule
+nor the experimental imagery prompts replace the canonical score.
+
 In [48 blind comparisons of existing revisions](../evaluation-results/hbq-revision-triples-v1/README.md),
 the eight clean drafts split 3–3 between CWR and strong generic feedback
 with two mixed outcomes. Only two CWR edits and three generic edits
