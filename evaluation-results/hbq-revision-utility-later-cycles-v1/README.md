@@ -57,6 +57,49 @@ inputs with `python repeat_orders.py private.json private-admitted-records.json`
 This recount adds no votes. Fixed-order repeats are separate saved judgments,
 not deterministic replay, independent roots or agreement between judges.
 
+## Could the rubric detect improvement on the feedback targets?
+
+**No targeted criterion had room to improve.** The CWR feedback named
+four criteria per root. The blind judge marked all four YES on each
+original in both later cycles. They stayed YES after both kinds of
+feedback. This accounts for 48 judgments on the two clean roots and 24
+on the exception excerpt. The 72 judgments are repeated observations
+of 12 root–criterion combinations, not 72 independent examples.
+
+| Root | CWR targets already YES in both original readings | CWR quotes absent after CWR / generic edit (of two) | Criteria unchanged across all three versions and both readings | Voice scores, original / generic / CWR (cycles 1, 2) |
+|---|---:|---:|---:|---|
+| Story | 4/4 | 1 / 1 | 178/178 | 4,4 / 4,4 / 4,4 |
+| Poem | 4/4 | 2 / 1 | 88/89 | 4,4 / 4,4 / 4,3 |
+| Excerpt, exception | 4/4 | 1 / 1 | 168/170 | 4,4 / 4,4 / 4,4 |
+
+Neither of the two quoted strings survived verbatim in the CWR-guided
+poem. One survived in the generic revision.
+Neither changed a targeted verdict. The only varying question concerned
+line breaks: the original received YES then NO, and both revisions received
+NO twice. The apparent loss therefore depends on which reading is used.
+The preservation judge flagged one **uncertain** voice issue on the
+CWR-guided poem in cycle 2 only. No other introduced defect was flagged
+in 18 preservation judgments. The maximum voice score was four. Silence
+or a maximum score does not establish that the voice was preserved.
+The excerpt changes involved applicability or assessability, never a
+strict YES/NO reversal.
+
+For revision decisions, distinguish **repair** of a criterion that failed
+on the original from **refinement** of one that already passed. The former
+has zero eligible feedback targets here. A repeated YES cannot establish
+the latter. Retain the original judgments and use a separate question about
+the specific change, with both presentation orders, to test refinement.
+Exact quote absence is a wording check, not a successful repair.
+
+[Aggregate](target-changes.json) · run
+`python -B target_changes.py private-admitted-records.json`. The analyzer
+checks the same ordered 432-request selection, 342 HBQ packets, 18
+preservation records, source and feedback hashes, and question coverage
+against the [published development files](../cwr-ai-revision-utility-p5-v1/README.md).
+A separate recount on a retained byte-identical copy matched target states,
+invariance, quote absences, voice scores and defect counts. This is a
+post-judgment join, not new blind grading or human feedback.
+
 ## Evidence and limits
 
 This analysis reused the independently checked cached projection. It made zero native-admission, compiler/scorer, provider or human-target calls and added no votes. Original request identities, missing cells and historical qualifications are preserved. Native evidence supports the recorded local tools-off checks; backend identity, exact physical-contact cardinality and equal hidden compute are not independently established.

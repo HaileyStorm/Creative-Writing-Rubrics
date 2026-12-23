@@ -12,6 +12,12 @@ On [47 same-strategy PsychDepth pairs](../psychdepth-strategy-20261223/README.md
 
 ### Human alignment, repeatability and saturation
 
+In the [revision study's feedback-target check](../hbq-revision-utility-later-cycles-v1/README.md#could-the-rubric-detect-improvement-on-the-feedback-targets),
+all eight targeted criteria on the clean story and poem were already YES
+on both original readings. All stayed YES under both revisions despite
+wording changes. These judgments cannot tell whether the edits improved
+already-passing passages. The exception excerpt showed the same ceiling.
+
 On [imagery pairs selected by a two-to-one reader majority](../hbq-poetry-confidence-reader-expansion-20261223/README.md#does-cwr-distinguish-poems-when-readers-agree),
 other readers agreed about 91% of the time on both opened panels. The
 canonical six-question score tied 89% and 95% of those scored pairs.

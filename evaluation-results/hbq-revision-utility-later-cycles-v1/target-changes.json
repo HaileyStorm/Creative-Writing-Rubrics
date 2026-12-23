@@ -1,0 +1,144 @@
+{
+  "admitted_sha256": "baac74c2b52433061b5df46bd834b5dd0b48b6734a08df0e4a2bf63d82829078",
+  "forms": {
+    "excerpt": {
+      "arms": {
+        "cwr": {
+          "changes_from_original": {
+            "CANNOT_ASSESS->NOT_APPLICABLE": 1
+          },
+          "cwr_quotes_absent": 1,
+          "defects": {},
+          "target_states": {
+            "YES": 8
+          },
+          "voice_scores": {
+            "4": 2
+          }
+        },
+        "generic": {
+          "changes_from_original": {
+            "CANNOT_ASSESS->NOT_APPLICABLE": 1,
+            "NOT_APPLICABLE->CANNOT_ASSESS": 1,
+            "YES->NOT_APPLICABLE": 2
+          },
+          "cwr_quotes_absent": 1,
+          "defects": {},
+          "target_states": {
+            "YES": 8
+          },
+          "voice_scores": {
+            "4": 2
+          }
+        },
+        "original": {
+          "defects": {},
+          "target_states": {
+            "YES": 8
+          },
+          "voice_scores": {
+            "4": 2
+          }
+        }
+      },
+      "criteria": 170,
+      "cwr_quotes": 2,
+      "cwr_targets": 4,
+      "generic_exception": true,
+      "invariant_across_versions_and_cycles": 168
+    },
+    "poem": {
+      "arms": {
+        "cwr": {
+          "changes_from_original": {
+            "YES->NO": 1
+          },
+          "cwr_quotes_absent": 2,
+          "defects": {
+            "voice:uncertain": 1
+          },
+          "target_states": {
+            "YES": 8
+          },
+          "voice_scores": {
+            "3": 1,
+            "4": 1
+          }
+        },
+        "generic": {
+          "changes_from_original": {
+            "YES->NO": 1
+          },
+          "cwr_quotes_absent": 1,
+          "defects": {},
+          "target_states": {
+            "YES": 8
+          },
+          "voice_scores": {
+            "4": 2
+          }
+        },
+        "original": {
+          "defects": {},
+          "target_states": {
+            "YES": 8
+          },
+          "voice_scores": {
+            "4": 2
+          }
+        }
+      },
+      "criteria": 89,
+      "cwr_quotes": 2,
+      "cwr_targets": 4,
+      "generic_exception": false,
+      "invariant_across_versions_and_cycles": 88
+    },
+    "story": {
+      "arms": {
+        "cwr": {
+          "changes_from_original": {},
+          "cwr_quotes_absent": 1,
+          "defects": {},
+          "target_states": {
+            "YES": 8
+          },
+          "voice_scores": {
+            "4": 2
+          }
+        },
+        "generic": {
+          "changes_from_original": {},
+          "cwr_quotes_absent": 1,
+          "defects": {},
+          "target_states": {
+            "YES": 8
+          },
+          "voice_scores": {
+            "4": 2
+          }
+        },
+        "original": {
+          "defects": {},
+          "target_states": {
+            "YES": 8
+          },
+          "voice_scores": {
+            "4": 2
+          }
+        }
+      },
+      "criteria": 178,
+      "cwr_quotes": 2,
+      "cwr_targets": 4,
+      "generic_exception": false,
+      "invariant_across_versions_and_cycles": 178
+    }
+  },
+  "public": {
+    "feedback": "6bfa5d37bb749760fcf55fc7bc8815d251ff3c76ce99e549ce5c55f693c3e412",
+    "originals": "ce93d077f0543466f2bf602b3b2801496590a70fbc1fd2c8a61b621d157bf2a2",
+    "revisions": "3785df7cd277d4a36b91af24f956e9bde9bc2c229c89d4dffc68f9142c48b162"
+  },
+  "selection_sha256": "485003577f923f57df0f4c11ec95e9020a84bdf8a59c10b5ebf6036c9f33d67f"
+}
