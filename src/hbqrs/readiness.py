@@ -65,8 +65,6 @@ def workflow_scorer_readiness(output_dir: str | Path, *, input_policy: str = "hi
     local_by_id = {result["scope_id"]: result for result in results}
     if len(local_by_id) != len(results) or set(local_by_id) != set(route["local_unit_ids"]):
         raise HBQError("Report local results do not match selected unit IDs")
-    if report["global_result"] is not None and report["global_result"]["scope_id"] != "work":
-        raise HBQError("Report global result does not identify the whole work")
     artifact_id = report["artifact"]["artifact_id"]
     scopes = [("work", "global", report["global_result"], artifact_id, route["global_bundle_id"])]
     scopes.extend(

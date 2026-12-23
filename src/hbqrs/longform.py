@@ -896,6 +896,8 @@ def normalize_score_result(
 
     if "control_state" in score_report and "score" in score_report:
         _reject_boolean_normalized_result(score_report)
+        if "scope_id" in score_report and score_report["scope_id"] != scope_id:
+            raise HBQError("Evaluator result scope does not match the requested scope")
         result = deepcopy(dict(score_report))
         result["scope_id"] = scope_id
         result["label"] = label
@@ -992,6 +994,8 @@ def _report_with_score_details(
 
 def _validate_workflow_score_details(report: Mapping[str, Any]) -> None:
     _validate_schema(report, _schema("hbq_long_form_workflow_report.schema.json"), "Long-form workflow report")
+    if report["global_result"] is not None and report["global_result"]["scope_id"] != "work":
+        raise HBQError("Report global result does not identify the whole work")
     route = report["route"]
     selected = route["local_unit_ids"]
     # A different digest for the same source position is not another unit.

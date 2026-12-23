@@ -516,6 +516,18 @@ def test_report_checks_composite_interval_before_display_rounding():
         render_html_scorecard(report)
 
 
+def test_chapter_cannot_be_relabelled_as_whole_work():
+    from hbqrs.longform import normalize_score_result
+
+    report = _report(with_hierarchy=False)
+    chapter = report["local_results"][0]
+    with pytest.raises(HBQError, match="requested scope"):
+        normalize_score_result(chapter, scope_id="work", label="Whole work")
+    report["global_result"] = chapter
+    with pytest.raises(HBQError, match="whole work"):
+        render_html_scorecard(report)
+
+
 def test_zero_local_coverage_is_not_described_as_complete():
     report = _report(with_hierarchy=False)
     report["local_results"].clear()
