@@ -23,7 +23,13 @@ rule; the clock and pear tree did not. Some swapped endings also made
 sense. No reader or revision advantage follows.
 
 After 1.4.6 the [repeat index](../evaluation-results/competitor-interim-20261214/README.md)
-grew to 57 rows. On [five later HANNA stories](../evaluation-results/hbq-multisample-human-direction-v1/README.md#does-the-psychdepth-score-transfer),
+grew to 65 rows. On [four new synthetic image lines](../evaluation-results/hbq-imagery-bridge-v1/README.md),
+asking how a particular detail supported an inference kept the intended
+order on both readings for three lines versus two with a removal prompt.
+Vividness was always at ceiling. The gain was on a literal question,
+not the metaphor block. No reader alignment follows.
+
+On [five later HANNA stories](../evaluation-results/hbq-multisample-human-direction-v1/README.md#does-the-psychdepth-score-transfer),
 both focused depth rules scored zero on 20 of 25 readings and kept 40
 strict orders, all opposed to the human aggregate. On [41 poems](../evaluation-results/hbq-graded-imagery-41-20261223/README.md#second-reading),
 graded imagery improved first-pass reader agreement over six CWR questions

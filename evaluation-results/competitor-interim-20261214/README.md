@@ -15,6 +15,12 @@ called none of the crossed images minor. Vividness was at ceiling
 8/8. Both arms completed; no reader ratings or repeat grades. The
 split failed its diagnostic and is not a replacement score.
 
+Requiring [a specific link from image to inference](../hbq-imagery-bridge-v1/README.md)
+preserved the intended contribution ranking on 3/4 fresh lines versus
+2/4 for removal alone. The rest tied twice. Both prompts hit the vividness
+ceiling on 16/16 readings. The one extra distinction was about literal
+evidence; no human reference or general advantage follows.
+
 **[Same-judge repeat](../hbq-graded-imagery-41-20261223/README.md#second-reading).**
 Direct kept 566/820 strict orders versus graded 359, CWR 79 and
 confidence 720. Of 779 reader comparisons, direct was right/wrong twice
@@ -120,7 +126,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 57 rows from eight public aggregates with Python 3.10+ in this directory:
+all 65 rows from eleven public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
@@ -139,6 +145,13 @@ the same study, cohort and design. The rows share grades and items.
   takes precedence over an intermittent tie. The synthetic poetry rows use only
   within-form pairs and include changes of recorded settings. HANNA uses
   every pair of grades or every disjoint pair of two-grade means.
+- Synthetic imagery holds the image fixed and compares its two contexts.
+  Counts are per poem for drift and endpoints, per image for rank changes.
+  Stable strict includes either direction. In the [ending swaps](../hbq-imagery-context-cross-v1/README.md)
+  use preserved all six intended distinctions. When [detail varied](../hbq-imagery-detail-cross-v1/README.md),
+  use preserved nine of twelve, tied once on both readings and changed
+  tie status twice. Clarity tied across contexts throughout. The detail
+  study's main report also gives all-pairs counts, a different denominator.
 - Reader credit uses `reader_trials` comparisons per imagery, CoheSentia or LAMP pass or
   across all HANNA grades or means. Only strict reader pairs contribute.
   Divide correct and wrong repeat counts by `strict_reader_rank_trials`,

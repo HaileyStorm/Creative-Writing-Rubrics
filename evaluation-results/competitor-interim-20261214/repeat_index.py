@@ -16,6 +16,9 @@ PINS = {
     "hbq-evidence-census-pass-c-v1/profile-comparison.json": "a04f5cabf0975b1a42031183e287ddca33a893e90681fc31f167a027d775a46f",
     "hbq-graded-imagery-41-20261223/repeat.json": "94349771b2ac1a993b5c8d91eb06025a77fbee4f8af0ca6019f3649d0657e003",
     "hbq-multisample-human-direction-v1/depth-transfer.json": "c78716d44d2c97f1799d5b8e1a4679e7c929473fa8af172838b7222ccbb9afa8",
+    "hbq-imagery-context-cross-v1/result.json": "135aeab181078d6c1c74cdf318f3180a7287029fce8d9c716b561705ddc53c5e",
+    "hbq-imagery-detail-cross-v1/result.json": "f09ca7cb2577853336b5733a270186095e9139e3126745566481fed07dc59cd6",
+    "hbq-imagery-bridge-v1/results.json": "0bacbf7a21042538da5e2a7391eb16eecdea0c0fdfa0d9edf591a1439083762e",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
@@ -46,8 +49,49 @@ def row(source,study,cohort,method,design,planned,n,count,floor,ceiling,trials,
     return dict(result,source=source,drift_pairs=drift_pairs,**human)
 
 
+def image_swaps(source, cohort, arm, axes, n):
+    # Each comparison keeps one image fixed and changes its surrounding text.
+    cells = {}
+    for r in load(source)["rows"]:
+        if arm:
+            t,b,c,i,method = r["slot"]
+            if method != arm or b < 2:  # earlier examples lack a second reading
+                continue
+            group = (b,i)
+            scores = r["result"]
+        else:
+            b,i,c,*detail,t = r["slot"]
+            group = (b,i,*detail)
+            scores = r
+        key = (group, i == c, t)
+        if key in cells:
+            raise ValueError("Duplicate image swap")
+        cells[key] = (r["prompt_sha256"], scores)
+    groups = sorted({g for g,_,_ in cells})
+    if len(groups)*2 != n or len(cells) != n*2:
+        raise ValueError("Image swap panel differs")
+    for axis in axes:
+        orders, changes, values = [], [], []
+        for g in groups:
+            sides = []
+            for linked in (True, False):
+                a,b = [cells[g,linked,t] for t in (0,1)]
+                if a[0] != b[0]:
+                    raise ValueError("Repeat prompt differs")
+                x,y = a[1][axis], b[1][axis]
+                sides.append((x,y))
+                values.extend((x,y))
+                changes.append(abs(x-y))
+            orders.append(tuple(x-y for x,y in zip(*sides)))
+        yield row(source,"Synthetic imagery",cohort,(arm+" " if arm else "")+axis,
+                  "two readings; fixed image",n,n,len(values),values.count(0),values.count(3),
+                  len(orders),sum(a*b>0 for a,b in orders),sum(a*b<0 for a,b in orders),
+                  orders.count((0,0)),sum((a==0)!=(b==0) for a,b in orders),
+                  100*sum(changes)/(3*n),drift_pairs=n)
+
+
 def rows():
-    cohe,single,double,poetry,p2,lamp,imagery,depth = PINS
+    cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -146,6 +190,11 @@ def rows():
                   reader_trials=h,credit_first_or_mean=e["first"]["point"],
                   credit_repeat=e["second"]["point"],strict_reader_rank_trials=h,
                   correct_both=x["correct_twice"],wrong_both=x["wrong_twice"])
+
+    yield from image_swaps(context, "ending swaps", "", ("clarity","use"), 12)
+    yield from image_swaps(detail, "ending swaps by detail", "", ("clarity","use"), 24)
+    for arm in ("remove","bridge"):
+        yield from image_swaps(bridge, "fresh line swaps", arm, ("vivid","role"), 8)
 
 
 if __name__=="__main__":

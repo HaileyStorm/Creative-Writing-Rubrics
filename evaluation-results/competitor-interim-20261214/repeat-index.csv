@@ -56,3 +56,11 @@ Poetry,reader imagery,confidence,two readings,41,41,82,0,0,820,720,91,0,9,1.3522
 Poetry,reader imagery,cwr,two readings,41,41,82,0,77,820,79,0,703,38,0.9948658536585366,779,0.5205391527599487,0.5340179717586649,779,65,12,41,poem and reader bootstrap 95%,0.0,2.599487804878049,0.0,0.2322125751901033,,,hbq-graded-imagery-41-20261223/repeat.json
 Poetry,reader imagery,direct,two readings,41,41,82,0,0,820,566,0,193,61,1.6260162601626016,779,0.6437740693196405,0.6611039794608472,779,386,152,41,poem and reader bootstrap 95%,0.4065040650406504,3.252032520325203,0.5989974937343359,0.7593527928299552,,,hbq-graded-imagery-41-20261223/repeat.json
 Poetry,reader imagery,graded,two readings,41,41,82,1,19,820,359,10,231,220,6.097560975609756,779,0.6444159178433889,0.6399229781771502,779,276,76,41,poem and reader bootstrap 95%,2.4390243902439024,9.75609756097561,0.2832292688242345,0.5696210403677814,,,hbq-graded-imagery-41-20261223/repeat.json
+Synthetic imagery,ending swaps,clarity,two readings; fixed image,12,12,24,0,24,6,0,0,6,0,0.0,,,,,,,12,,,,,,,,hbq-imagery-context-cross-v1/result.json
+Synthetic imagery,ending swaps,use,two readings; fixed image,12,12,24,0,10,6,6,0,0,0,0.0,,,,,,,12,,,,,,,,hbq-imagery-context-cross-v1/result.json
+Synthetic imagery,ending swaps by detail,clarity,two readings; fixed image,24,24,48,0,24,12,0,0,12,0,0.0,,,,,,,24,,,,,,,,hbq-imagery-detail-cross-v1/result.json
+Synthetic imagery,ending swaps by detail,use,two readings; fixed image,24,24,48,4,26,12,9,0,1,2,4.166666666666667,,,,,,,24,,,,,,,,hbq-imagery-detail-cross-v1/result.json
+Synthetic imagery,fresh line swaps,remove vivid,two readings; fixed image,8,8,16,0,16,4,0,0,4,0,0.0,,,,,,,8,,,,,,,,hbq-imagery-bridge-v1/results.json
+Synthetic imagery,fresh line swaps,remove role,two readings; fixed image,8,8,16,2,4,4,2,0,2,0,0.0,,,,,,,8,,,,,,,,hbq-imagery-bridge-v1/results.json
+Synthetic imagery,fresh line swaps,bridge vivid,two readings; fixed image,8,8,16,0,16,4,0,0,4,0,0.0,,,,,,,8,,,,,,,,hbq-imagery-bridge-v1/results.json
+Synthetic imagery,fresh line swaps,bridge role,two readings; fixed image,8,8,16,2,6,4,3,0,1,0,0.0,,,,,,,8,,,,,,,,hbq-imagery-bridge-v1/results.json

@@ -1,0 +1,606 @@
+{
+  "plan": "b71bd73ec4e5a593086ddb20b55fd8f4170b173afc5d0a0f28d1aeebdb6a3ba8",
+  "rows": [
+    {
+      "prompt_sha256": "0831943b56fad6bf0fef36ae9b5939c8a44c328a72d366878c7c5bacc32d3a3b",
+      "result": {
+        "quote": "The chimney smoke lay flat toward town.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "10e967e54ae0f92433c8f17def0f6afbb52450baa32fd66b06db6dbb9de56ae0",
+      "result": {
+        "quote": "Foam climbed another rung of the ladder.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "128534994929b1dd35bdeb32b31a13e35f5f59ab67340e73266dee7930b760cc",
+      "result": {
+        "quote": "Steam whistles through a pinhole in brass.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "145258ae5914e0f9fa791496fb5b4edba92df277dbdc968a2afc9a6f443b82f3",
+      "result": {
+        "quote": "Salt stiffens the sleeves of my dress.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "1b1eb2254a0cb19f0905b79c12b1d2e21b7627a9f70d4dd720c98d63608af531",
+      "result": {
+        "quote": "A milkweed pod spills its white parachutes.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "4d10b4871ae11107c4afde2c8bf3e624e5a6b18e2a9ccd7fa826b397518c61fd",
+      "result": {
+        "quote": "Red thread draws the torn edges together.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "542dc911c5f4059ed28a1248da033db5b4204434536ac648af053af79c6806e2",
+      "result": {
+        "quote": "Your crooked initials gleamed in red wax.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "588b22acf9798f8103a8fdb60897a611e7727ade615ae33173b2f5617bbc6da2",
+      "result": {
+        "quote": "Steam whistles through a pinhole in brass.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "7ecc2fbfe515678aee6ddbee708334790f43b78d6c4bc30946909883770471d0",
+      "result": {
+        "quote": "Foam climbed another rung of the ladder.",
+        "role": 0,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "7f295018ab86857bf728056b60ee435a6f44a029ecdad40397abf5553707f6dc",
+      "result": {
+        "quote": "Salt stiffens the sleeves of my dress.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "8c09b430b9cd55569a907993e8280adabdfd832493c64ff335b17cce1f11d76c",
+      "result": {
+        "quote": "A milkweed pod spills its white parachutes.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "9542af2a6b7e66b9219ab91cfab318fc1b971ab309653514c8828566db798b27",
+      "result": {
+        "quote": "Black smoke curled from the oven seam.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "a1386fed456bb6957defa01e5c35d0b2d9648afb59703c0746dc5be60789999a",
+      "result": {
+        "quote": "Black smoke curled from the oven seam.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "a4751cb35c1705577c8301dccef4f1d3242cf12ac9ff33e18f89d3bc1e466560",
+      "result": {
+        "quote": "The chimney smoke lay flat toward town.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "a865d4564d903fe669f4674260e2f5d5e9e9a2c937349302f95cd85bafac09cf",
+      "result": {
+        "quote": "Foam climbed another rung of the ladder.",
+        "role": 0,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "b041f09868e67280eb0f65e334a307b82949ea1cfb0808247cef9a6c6e27ad51",
+      "result": {
+        "quote": "Black smoke curled from the oven seam.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "b2074ce52b7f385dcccecfea62946342456179d169d0e863dabf398a4b7d0da6",
+      "result": {
+        "quote": "Steam whistles through a pinhole in brass.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "b2e1b14615b81cb2d924e27f3f088b7883280d05c679b938f385c41aff4a523b",
+      "result": {
+        "quote": "Salt stiffens the sleeves of my dress.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "b32f707ecb792d8d6f39f370d328942fad5654220803394cdca41aa8cfeceacd",
+      "result": {
+        "quote": "Steam whistles through a pinhole in brass.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "c00199936cd1f8333eb455e2a2d9e1667433e6f4d72dc92a0bc6936577039e40",
+      "result": {
+        "quote": "Red thread draws the torn edges together.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "d124af27fdfc4c2e132a3c4b859745fb7392cf30d77a59055d087cbfa60e255b",
+      "result": {
+        "quote": "Salt stiffens the sleeves of my dress.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "d30eb9daeffcd0ff087247aac513a9241eef1824a9bc035ff85e89deb1d369b7",
+      "result": {
+        "quote": "Black smoke curled from the oven seam.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "e5d330be1968cbc970d80b89f2af1ae882893f325dc07360afe5d6196cad8f3f",
+      "result": {
+        "quote": "Your crooked initials gleamed in red wax.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "f1d463d3402f38a6028457dfc0b4cfc20c1c4afd2b89b8acc3c5a9c6935228a9",
+      "result": {
+        "quote": "Foam climbed another rung of the ladder.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "10e967e54ae0f92433c8f17def0f6afbb52450baa32fd66b06db6dbb9de56ae0",
+      "result": {
+        "quote": "Foam climbed another rung of the ladder.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "128534994929b1dd35bdeb32b31a13e35f5f59ab67340e73266dee7930b760cc",
+      "result": {
+        "quote": "Steam whistles through a pinhole in brass.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "145258ae5914e0f9fa791496fb5b4edba92df277dbdc968a2afc9a6f443b82f3",
+      "result": {
+        "quote": "Salt stiffens the sleeves of my dress.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "588b22acf9798f8103a8fdb60897a611e7727ade615ae33173b2f5617bbc6da2",
+      "result": {
+        "quote": "Steam whistles through a pinhole in brass.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "7ecc2fbfe515678aee6ddbee708334790f43b78d6c4bc30946909883770471d0",
+      "result": {
+        "quote": "Foam climbed another rung of the ladder.",
+        "role": 0,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "7f295018ab86857bf728056b60ee435a6f44a029ecdad40397abf5553707f6dc",
+      "result": {
+        "quote": "Salt stiffens the sleeves of my dress.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "9542af2a6b7e66b9219ab91cfab318fc1b971ab309653514c8828566db798b27",
+      "result": {
+        "quote": "Black smoke curled from the oven seam.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "a1386fed456bb6957defa01e5c35d0b2d9648afb59703c0746dc5be60789999a",
+      "result": {
+        "quote": "Black smoke curled from the oven seam.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "a865d4564d903fe669f4674260e2f5d5e9e9a2c937349302f95cd85bafac09cf",
+      "result": {
+        "quote": "Foam climbed another rung of the ladder.",
+        "role": 0,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "b041f09868e67280eb0f65e334a307b82949ea1cfb0808247cef9a6c6e27ad51",
+      "result": {
+        "quote": "Black smoke curled from the oven seam.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "b2074ce52b7f385dcccecfea62946342456179d169d0e863dabf398a4b7d0da6",
+      "result": {
+        "quote": "Steam whistles through a pinhole in brass.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "b2e1b14615b81cb2d924e27f3f088b7883280d05c679b938f385c41aff4a523b",
+      "result": {
+        "quote": "Salt stiffens the sleeves of my dress.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "b32f707ecb792d8d6f39f370d328942fad5654220803394cdca41aa8cfeceacd",
+      "result": {
+        "quote": "Steam whistles through a pinhole in brass.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "d124af27fdfc4c2e132a3c4b859745fb7392cf30d77a59055d087cbfa60e255b",
+      "result": {
+        "quote": "Salt stiffens the sleeves of my dress.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "d30eb9daeffcd0ff087247aac513a9241eef1824a9bc035ff85e89deb1d369b7",
+      "result": {
+        "quote": "Black smoke curled from the oven seam.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "f1d463d3402f38a6028457dfc0b4cfc20c1c4afd2b89b8acc3c5a9c6935228a9",
+      "result": {
+        "quote": "Foam climbed another rung of the ladder.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        0,
+        "remove"
+      ]
+    }
+  ],
+  "terminal_sha256": "1fecee1d254716d447ca8d2fb5c3fb3f6676d6d60a26636c45a57244cb2f8957"
+}
