@@ -103,6 +103,37 @@ runtime limitations below still apply.
 · `python -B judgment_stability.py PRIVATE_SLOTS_JSON` uses the same
 private census output as the profile reconstruction.
 
+## Did judges who consistently disagreed cite different text?
+
+Sometimes. Of 32 persistent YES/NO conflicts, 29 had a uniquely locatable
+quote in every reading. In ten, the judges cited disjoint text both times;
+in nine, their citations overlapped both times. **Finding the same passage
+does not resolve every disagreement.** A revision report should show both
+citations and the disputed criterion before recommending a change.
+
+| Four readings | All slots | All four located | Overlap twice | Once | Disjoint twice | Disjoint twice, omit one group |
+|---|---:|---:|---:|---:|---:|---:|
+| Stable opposite votes | 32 | 29 | 9 | 10 | 10 (34%) | 25–39% |
+| All YES | 241 | 228 | 148 | 56 | 24 (11%) | 10–13% |
+| All NO | 159 | 139 | 108 | 24 | 7 (5%) | 4.7–5.4% |
+
+Each cycle compares judges on the same question and passage. A match needs
+one shared character between any two uniquely located literal quotes. Requiring
+five shared alphanumeric characters leaves the conflict counts unchanged.
+Within judge, conflict citations overlapped across readings in 30/30 locatable
+Grok pairs and 28/31 Sol pairs. Missing quotes and quotes without a unique
+match are unavailable, never counted as disjoint. A reference may still be
+useful without a quote. The [full counts](quote-stability.json) include 93
+changing slots, 29 shared inapplicable and two other disagreements (556 total);
+absent count keys mean zero. Omission ranges use the four groups, not
+independent questions. This exploratory comparison cannot establish which
+vote is right, whether quotes support the same claim, or a causal effect.
+
+Run `python -B quote_stability.py PRIVATE_SLOTS_JSON LAMP_ROOT` with the
+retained LAMP directory under the control root. This rechecks the census
+index, source and terminal bytes and normalized verdict hashes. A separate
+source/question join using character sets reproduced all nine overlap counts.
+
 ## Census scope and reproduction
 
 This provider-free projection reads only the descriptor's retained plans, source artifacts, collection roots, receipts and code bytes. Historical collectors and admission readers are never imported or executed. It adds the main Batch-3/5 native leaf joins and the separately identified planned-repeat joins to the partial census begun in passes A and B. Earlier LAMP collections remain unresolved.
