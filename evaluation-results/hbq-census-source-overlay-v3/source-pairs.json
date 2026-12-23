@@ -1,0 +1,66 @@
+[
+  {
+    "study": "hbq-human-alignment-optimizer-v10-fresh96-confirmation-sol-exec-v1",
+    "contract_sha256": "19043930695cd96eef93820354f535a34e33f6711d70fb0e3408cf8960f05f6f",
+    "key": "grok_executor_commit",
+    "commit": "1c10bae7e377bc47ac2b06babdab1c3db39ab5ea",
+    "path": "evaluation-results/hbq-human-alignment-optimizer-v10-fresh96-confirmation-grok-exec-v1/executor.py",
+    "sha256": "f361d334a8ac6e1eb6900ff348ac98a933dbb5393862e693eaf77fe1d66cdfc3"
+  },
+  {
+    "study": "hbq-human-alignment-optimizer-v10-fresh96-confirmation-sol-exec-v1",
+    "contract_sha256": "19043930695cd96eef93820354f535a34e33f6711d70fb0e3408cf8960f05f6f",
+    "key": "grok_reconciler_commit",
+    "commit": "c7d9191a8df3ac1350698747b6f03f28b765d2fa",
+    "path": "evaluation-results/hbq-human-alignment-optimizer-v10-fresh96-confirmation-grok-reconcile-v1/reconcile.py",
+    "sha256": "6c132ade2b95bad54a580736e9e8b66fef4cb8b9733f91c0398dd35e4488293d"
+  },
+  {
+    "study": "hbq-human-alignment-optimizer-v10-fresh96-confirmation-sol-exec-v1",
+    "contract_sha256": "19043930695cd96eef93820354f535a34e33f6711d70fb0e3408cf8960f05f6f",
+    "key": "grok_result_commit",
+    "commit": "fa24f3b96444739bba3cf5db030dd12c5f4d88d5",
+    "path": "evaluation-results/hbq-human-alignment-optimizer-v10-fresh96-confirmation-grok-result-v1/result.json",
+    "sha256": "e94055aeb3993785a3bee1ba09f4a00ba8e6eeb0b48d065d5c983a7097b07c18"
+  },
+  {
+    "study": "hbq-human-alignment-optimizer-v10-fresh96-confirmation-sol-exec-v1",
+    "contract_sha256": "19043930695cd96eef93820354f535a34e33f6711d70fb0e3408cf8960f05f6f",
+    "key": "v9_sol_lifecycle_commit",
+    "commit": "926f8f158d2551c2edb6ba40888d875a1aaf18a8",
+    "path": "evaluation-results/hbq-human-alignment-optimizer-v9-desc18-broad-replication-sol-veto-exec-v1/executor.py",
+    "sha256": "578a488b8b85b67705e7db1d560134a1c24714ab201efba336ca3611979e72b7"
+  },
+  {
+    "study": "hbq-human-alignment-optimizer-v6-desc13-lower-step-sol-nonwinner-extension-result-v1",
+    "contract_sha256": "cd2058b010326d602b7eae17a04b7129828c46fbeb59bed2d1b89d70ab1e4bb7",
+    "key": "sol_extension_executor_commit",
+    "commit": "5f4fbe1f3fe9e52a2c2082495a2d2e9ff973d9d4",
+    "path": "evaluation-results/hbq-human-alignment-optimizer-v6-desc13-lower-step-sol-nonwinner-extension-exec-v1/executor.py",
+    "sha256": "da7b95115265d6c7a7eda1d1893357d871c08e353b53caccbbae516ac40df8e4"
+  },
+  {
+    "study": "hbq-human-alignment-optimizer-v6-desc13-lower-step-sol-result-v1",
+    "contract_sha256": "76fa20fe1a9c8c820aeadbcf8cf9391307ae5769f6ea7c71a29b50374edf19c8",
+    "key": "grok_analyzer_commit",
+    "commit": "7bf7923f36edee85c82000104b46a6f7f0f5f96d",
+    "path": "evaluation-results/hbq-human-alignment-optimizer-v6-desc13-lower-step-grok-result-v2-v3-exec/verify.py",
+    "sha256": "a080cfe32f44e9cca4536445fddaca9c0c79cad724d6a6365dadbeeecdc39b86"
+  },
+  {
+    "study": "hbq-human-alignment-optimizer-v6-desc13-lower-step-sol-result-v1",
+    "contract_sha256": "76fa20fe1a9c8c820aeadbcf8cf9391307ae5769f6ea7c71a29b50374edf19c8",
+    "key": "sol_executor_commit",
+    "commit": "f1a06c7a83aaf85e90030735360da33fd9fc2219",
+    "path": "evaluation-results/hbq-human-alignment-optimizer-v6-desc13-lower-step-sol-validation-exec-v1/executor.py",
+    "sha256": "383ca581bf57af3a907541bb0cbc6f57e4bc2cdbecbcda0de37641a72c29af3d"
+  },
+  {
+    "study": "hbq-human-alignment-optimizer-v6-desc15-referent-sol-veto-result-v1",
+    "contract_sha256": "12350958004eb9e0d3c48b92d5a728255bf5744bbefb6a9e9eff1b4e0cb01ff2",
+    "key": "executor_commit",
+    "commit": "cf9c58665eb33bb3b83264d1e9272c7e030cb18b",
+    "path": "evaluation-results/hbq-human-alignment-optimizer-v6-desc15-referent-sol-veto-exec-v1/executor.py",
+    "sha256": "f900e2bda4922b44ba5f9a027a889cae56e1b808670c3ef05d441ac664192c92"
+  }
+]

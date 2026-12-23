@@ -47,6 +47,41 @@ public Git objects are read in full for hashing, including opaque result/manifes
 objects, without interpreting their payloads. Supplied metadata itself must be
 authorized for local access.
 
+## Supplement: historical source bytes
+
+The original V3 overlay above is unchanged. A separate check now
+identifies the V6 Descendant 15 Sol veto executor: the bytes of
+`hbq-human-alignment-optimizer-v6-desc15-referent-sol-veto-exec-v1/executor.py`
+under `evaluation-results/` at commit `cf9c58665eb33bb3b83264d1e9272c7e030cb18b`
+match the result contract's executor SHA-256. The path was recovered
+from the commit, not supplied by that contract.
+
+From this directory, run with a local repository containing the history:
+
+```text
+python -B check_source_pairs.py /path/to/CWR
+```
+
+[Source pairs](source-pairs.json) records the eight paired commit and
+SHA-256 fields found directly under `pins` in four public study contracts.
+Each path came from matching the declared digest to a changed Python
+file or result JSON in that commit. Four Fresh96 references use short
+commit IDs in the contract; the manifest fixes their full resolutions.
+The checker verifies contract bytes and pins before reading each named
+Git object. It does not rely on the current executor files.
+
+| Declaring study | Matched objects in retained full history |
+|---|---:|
+| V6 Descendant 15 Sol veto result | 1/1 |
+| V6 Descendant 13 Sol result and nonwinner extension result | 3/3 |
+| V10 Fresh96 Sol execution contract | 4/4 |
+
+The shallow checkout returned eight unverified rows and exit code 1.
+Unavailable Git reads remain unverified; differing digests fail the check.
+These are source links, not eight independent studies or eight resolved
+declarations. They do not prove which code ran, validate private inputs,
+recover native attempts or change the 54 historical dispositions.
+
 ## Invented acceptance
 
 ```
