@@ -8,6 +8,13 @@ had lower mapped error. On the first reading graded
 scores tied 304/779 pairs versus CWR's 665. No grade separated vivid
 but inert imagery from active imagery at the two binary cutoffs.
 
+In [eight synthetic image swaps](../hbq-imagery-swap-v1/README.md),
+the old criterion gave 3/4 throughout. A separate contribution score
+favored the intended context for only one of four fixed lines and
+called none of the crossed images minor. Vividness was at ceiling
+8/8. Both arms completed; no reader ratings or repeat grades. The
+split failed its diagnostic and is not a replacement score.
+
 **[Same-judge repeat](../hbq-graded-imagery-41-20261223/README.md#second-reading).**
 Direct kept 566/820 strict orders versus graded 359, CWR 79 and
 confidence 720. Of 779 reader comparisons, direct was right/wrong twice

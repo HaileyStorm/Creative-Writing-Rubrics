@@ -1,0 +1,222 @@
+{
+  "plan": "216459ad1457dbe14b10b1cccb6cdaec9814b518bf17cb18ac76272aa991e132",
+  "rows": [
+    {
+      "prompt_sha256": "07982db152d337f58e479eb24e3a2944238f9ea1755bae461fda245d3375087b",
+      "result": {
+        "level": 3,
+        "quote": "Red thread draws the torn edges together."
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        "old"
+      ]
+    },
+    {
+      "prompt_sha256": "20a412aeaad54ea5c40c3f1efd54b9b4711c85794b33f0de3bb27abb912196b6",
+      "result": {
+        "quote": "The chimney smoke lay flat toward town.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        "split"
+      ]
+    },
+    {
+      "prompt_sha256": "28bfcb13f8c677d3a1e24c20ab06a4bfb04ee609977640cecc077235eeba3d7a",
+      "result": {
+        "quote": "A milkweed pod spills its white parachutes.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        "split"
+      ]
+    },
+    {
+      "prompt_sha256": "328acb91a7fee4b41680c9d4352beef0fbcf4da4809828cab7864d809e8d7703",
+      "result": {
+        "quote": "A milkweed pod spills its white parachutes.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        "split"
+      ]
+    },
+    {
+      "prompt_sha256": "3c6f5794f244b49ebb497ed214b6e959caa9fb796d8ced7954b976a796b31bad",
+      "result": {
+        "level": 3,
+        "quote": "The chimney smoke lay flat toward town."
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        "old"
+      ]
+    },
+    {
+      "prompt_sha256": "54515293f702842ffe4423101c08e222c55f5277cf1ebc94b0430f8a687c6deb",
+      "result": {
+        "level": 3,
+        "quote": "Red thread draws the torn edges together."
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        "old"
+      ]
+    },
+    {
+      "prompt_sha256": "6f8901f350119d900eeb58e36743656be5e45f374ce94994633acbd1b4470841",
+      "result": {
+        "level": 3,
+        "quote": "The chimney smoke lay flat toward town."
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        "old"
+      ]
+    },
+    {
+      "prompt_sha256": "7a9ab72c5d1f3921d8ca1eb7f05d7951457dcac0dc1d4468da3cba97929c3b6b",
+      "result": {
+        "quote": "Your crooked initials gleamed in red wax.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        "split"
+      ]
+    },
+    {
+      "prompt_sha256": "97ddde7052a2c0c24f8b48332b641019713d0622e64771b5b77d941e7004b5c6",
+      "result": {
+        "level": 3,
+        "quote": "A milkweed pod spills its white parachutes."
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        "old"
+      ]
+    },
+    {
+      "prompt_sha256": "9a6720e98d6841fbf03b7ed512d93d7ec426ebd2d8a0d16db3d7e2ecfe1f9e44",
+      "result": {
+        "quote": "Your crooked initials gleamed in red wax.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        "split"
+      ]
+    },
+    {
+      "prompt_sha256": "a897d6a0258b4e18211d2d823f5282390d24472b7435f23fcc2929aab205fba1",
+      "result": {
+        "quote": "Red thread draws the torn edges together.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        "split"
+      ]
+    },
+    {
+      "prompt_sha256": "c4c3ef9360025acb84851574eb739eaf807970cf03e407c16d330f79a31ceebe",
+      "result": {
+        "level": 3,
+        "quote": "Your crooked initials gleamed in red wax."
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        "old"
+      ]
+    },
+    {
+      "prompt_sha256": "c54d939a9d4ee2bbc6ae3350dd9672ad836dccfeae993ba6a654d200bf3f6880",
+      "result": {
+        "quote": "Red thread draws the torn edges together.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        "split"
+      ]
+    },
+    {
+      "prompt_sha256": "e1d61369e3d15018453c7d81ac9a9d45f83d7d02c3cf51a8071729cfe1a9e33e",
+      "result": {
+        "level": 3,
+        "quote": "A milkweed pod spills its white parachutes."
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        "old"
+      ]
+    },
+    {
+      "prompt_sha256": "ebdfff905430f5245d9d12ec18ecfa3d51e39f2516d778000b6bc3d761030233",
+      "result": {
+        "level": 3,
+        "quote": "Your crooked initials gleamed in red wax."
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        "old"
+      ]
+    },
+    {
+      "prompt_sha256": "f5131f5699bcc30531d0ca0c4d20a8846559cec3dbcd5ac761dfb328f62d2d03",
+      "result": {
+        "quote": "The chimney smoke lay flat toward town.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        "split"
+      ]
+    }
+  ],
+  "terminal_sha256": "62b28f0c13f8692bd20ee786fc5f4919f92d533d5faa751a864d652631e35440"
+}
