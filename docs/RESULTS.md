@@ -8,6 +8,14 @@ product test succeeded; `Negative` means a proposed claim or treatment failed;
 
 ## Recent reader and revision development evidence
 
+**Imagery calibration correction:** the original scoring-step bootstrap
+compared absolute scores instead of absolute errors. Use
+`hbq-poetry-confidence-scoring-step-20261221/aggregate-v2.json` under
+`evaluation-results/`. Confidence minus direct MAE has corrected 95%
+intervals [.0665, .1481] and [.0548, .1739] on the 27- and 28-poem panels.
+Against the midpoint, the first interval includes zero. Point estimates
+and ordering results are unchanged.
+
 The 1.4.3 source archive includes the comparison table, a 41-row
 `repeat-index.csv` and its standard-library generator `repeat_index.py`
 under `evaluation-results/competitor-interim-20261214/`. Three

@@ -9,7 +9,7 @@ from pathlib import Path
 from random import Random
 
 
-POLICY = "cwr_poetry_confidence_scoring_step_v1"
+POLICY = "cwr_poetry_confidence_scoring_step_v2"
 IDENTITY = ("case_id", "ordinal", "item_id", "type", "block", "story_sha256")
 PANELS = (
     {
@@ -230,11 +230,11 @@ def calibration_summary(rows):
         }
         if not 0 <= truth <= 1 or any(not 0 <= value <= 1 for value in values.values()):
             raise ValueError("Mapped score out of range")
-        mapped.append((truth, values))
+        mapped.append({key: value - truth for key, value in values.items()})
     methods = ("canonical", "confidence_projection", "direct_vividness", "midpoint")
     summary = {}
     for method in methods:
-        errors = [values[method] - truth for truth, values in mapped]
+        errors = [residuals[method] for residuals in mapped]
         summary[method] = {
             "mae": float(sum(map(abs, errors), Fraction()) / len(errors)),
             "signed_bias": float(sum(errors, Fraction()) / len(errors)),
@@ -249,7 +249,7 @@ def calibration_summary(rows):
         for key in draws:
             draws[key].append(
                 sum(
-                    (abs(values["confidence_projection"]) - abs(values[key]) for _, values in sample),
+                    (abs(errors["confidence_projection"]) - abs(errors[key]) for errors in sample),
                     Fraction(),
                 )
                 / len(sample)

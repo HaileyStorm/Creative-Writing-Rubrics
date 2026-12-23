@@ -1,5 +1,13 @@
 # Poetry imagery confidence projection: tie resolution versus calibration
 
+**Correction, 23 December 2026.** Use [aggregate v2](aggregate-v2.json).
+The [original aggregate](aggregate.json) bootstrapped absolute mapped
+scores rather than absolute errors relative to reader means. Its direct
+and midpoint intervals are superseded. The point estimates, ranking
+results and canonical comparison intervals are unchanged. A separate
+calculation resampling on the 1–7 scale reproduced all 12 corrected
+endpoints before rounding.
+
 This post-hoc analysis asks whether the six-leaf confidence projection improves
 reader-mean ordering credit over the canonical score by resolving canonical
 ties, correcting canonical strict-order errors, or changing absolute
@@ -80,11 +88,11 @@ A paired 4,000-draw poem bootstrap holding observed reader means and the case
 set fixed gives conditional 95% intervals for the confidence-minus-canonical
 MAE difference of `[-0.0794, -0.0595]` on the 27-poem panel and
 `[-0.0748, -0.0586]` on the 28-poem panel. The corresponding confidence-minus-
-direct intervals are `[+0.1963, +0.3266]` and `[+0.2150, +0.3204]`, and
-confidence-minus-midpoint intervals are `[+0.4102, +0.4371]` and
-`[+0.4072, +0.4402]`. Confidence is descriptively closer to the mapped reader
-means than canonical is, but remains substantially farther than direct
-vividness or even a constant midpoint.
+direct intervals are `[+0.0665, +0.1481]` and `[+0.0548, +0.1739]`, and
+confidence-minus-midpoint intervals are `[−0.0009, +0.1007]` and
+`[+0.0371, +0.1535]`. Confidence is closer to the mapped reader means
+than canonical but farther than direct vividness. The midpoint has lower
+point error on both panels; the first interval includes zero.
 
 ## Interpretation and decision
 
@@ -102,8 +110,8 @@ not establish a general scoring rule. No scoring change, default change or
 promotion follows; prospective frozen evaluation on an independent suitable
 cohort would be required first.
 
-[Aggregate](aggregate.json) (SHA-256
-`57814e808d3c5fb76f52e35339ca62a89d4b54fe9534f0c305866d74927b93be`) contains
+[Corrected aggregate](aggregate-v2.json) (SHA-256
+`624c55c16454ac7ae684369fcee134c9aea4df35e984e8084447bd8a4c9ec24b`) contains
 aggregate counts, hashes, interval estimates and limitations only. Reproduction
 requires the retained private prediction freeze, reader means and native-score
 outputs, which are not published:
