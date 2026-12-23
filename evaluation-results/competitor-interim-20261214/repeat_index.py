@@ -1,0 +1,116 @@
+"""Stream matched repeatability rows from five public aggregates. No private inputs."""
+import csv
+from hashlib import sha256
+import json
+from math import comb, isclose
+from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+PINS = {
+    "hbq-cohesentia-repeatability-20261215/joint-repeat.json": "58dbfb59162b04736d8fe2be5796c8535e5e0e65dbbeccda56b80e1a4f2175e4",
+    "hbq-multisample-human-direction-v1/rank-stability.json": "85a909e82e8c2feec68305adca294d8133fc7844e890876b12e4bd0419f49f1e",
+    "hbq-multisample-human-direction-v1/two-pass.json": "306a9608c8f387ed1f4bad013bb8b8939c8885d004e82b1d9bb5e23a564bbbaf",
+    "hbq-poetry-native-descriptive-20261101/matched-ranks.json": "e7236cda0d7dd18f8cb414cf4093da76d9ac71295a94fed7d1b614b4634f97b4",
+    "hbq-p2-repeatability-pooled-20261115/facet-repeat.json": "e3f0835d840e09d699dce4c1b4d38555fcdd3fee2d87ebe15f258c7e26d82606",
+}
+FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
+rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
+reader_trials credit_first_or_mean credit_repeat strict_reader_rank_trials correct_both wrong_both
+drift_pairs range_type drift_low drift_high stable_rate_low stable_rate_high
+correct_both_rate_low correct_both_rate_high source""".split()
+
+
+def load(name):
+    raw = (ROOT/name).read_bytes().replace(b"\r\n",b"\n")
+    if sha256(raw).hexdigest()!=PINS[name]:
+        raise ValueError("Aggregate differs: "+name)
+    return json.loads(raw)
+
+
+def row(source,study,cohort,method,design,planned,n,count,floor,ceiling,trials,
+        stable,reversed_count,tied,partial,drift,*,drift_pairs,bounds=None,**human):
+    if stable+reversed_count+tied+partial!=trials or floor+ceiling>count or n>planned:
+        raise ValueError("Invalid partition: "+method)
+    if human and human["correct_both"]+human["wrong_both"]>stable:
+        raise ValueError("Stable human subset exceeds all stable ranks")
+    result = dict(zip(FIELDS, (study,cohort,method,design,planned,n,count,floor,ceiling,
+                              trials,stable,reversed_count,tied,partial,drift)))
+    if bounds:
+        result.update(range_type=bounds[0],drift_low=bounds[1][0],drift_high=bounds[1][1],
+                      stable_rate_low=bounds[2][0],stable_rate_high=bounds[2][1],
+                      correct_both_rate_low=bounds[3][0],correct_both_rate_high=bounds[3][1])
+    return dict(result,source=source,drift_pairs=drift_pairs,**human)
+
+
+def rows():
+    cohe,single,double,poetry,p2 = PINS
+    d = load(cohe)
+    n,h = d["stories"],d["strict_reader_pairs"]
+    for k,x in d["methods"].items():
+        o = x["pair_orders"]
+        passes = list(x["passes"].values())
+        yield row(cohe,"CoheSentia","selected",k,"two readings",n,n,2*n,
+                  sum(v["exact_floor"] for v in passes),sum(v["exact_ceiling"] for v in passes),
+                  comb(n,2),o["same_direction"],o.get("reversed",0),o.get("both_tied",0),
+                  o.get("direction_to_tie",0)+o.get("tie_to_direction",0),x["absolute_drift"]["mean"],
+                  drift_pairs=n,bounds=("stratified story bootstrap 95%",x["absolute_drift"]["ci95"],
+                                        x["same_strict_order"]["ci95"],x["correct_both"]["ci95"]),
+                  reader_trials=h,credit_first_or_mean=x["first_credit"]["mean"],
+                  credit_repeat=x["second_credit"]["mean"],strict_reader_rank_trials=h,
+                  correct_both=round(h*x["correct_both"]["mean"]),wrong_both=round(h*x["wrong_both"]["mean"]))
+    cohorts = load(single)["cohorts"]
+    means = load(double)["cohorts"]
+    for name,c in cohorts.items():
+        n = c["stories"]
+        for src,arms,averaged in ((single,c["arms"],False),(double,means[name],True)):
+            trials = comb(n,2)*(15 if averaged else 10)
+            for k,x in arms.items():
+                if averaged:
+                    o = x["outcomes"]
+                    correct,wrong = o["correct_both"],o["wrong_both"]
+                    stable,rev,partial = correct+wrong,o["reversal"],o["one_tied"]
+                    count,lo,hi = x["mean_scores"],x["floor"],x["ceiling"]
+                    votes = x["directions"]
+                    bounds = None
+                else:
+                    o = x["orders"]
+                    stable,rev = o["same_strict"],o["reversed"]
+                    partial = o["strict_to_tied"]+o["tied_to_strict"]
+                    correct,wrong = x["correct_both"],stable-x["correct_both"]
+                    count,lo,hi = x["scores"],x["exact_floor"],x["exact_ceiling"]
+                    votes = x["reader_directions"]
+                    bounds = ("omit one prompt",x["omit_prompt_range"]["drift"],
+                              x["omit_prompt_range"]["strict_stability"],x["omit_prompt_range"]["correct_both"])
+                credit = (votes["agree"]+.5*(sum(votes.values())-votes["agree"]-votes["reverse"]))/sum(votes.values())
+                if not isclose(credit,x["metrics"]["reader_credit"]) or not isclose(stable/trials,x["metrics"]["strict_stability"]):
+                    raise ValueError("HANNA rate mismatch")
+                yield row(src,"HANNA",name,k,"disjoint two-grade means" if averaged else "five grades",
+                          n,n,count,lo,hi,trials,stable,rev,o["both_tied"],partial,x["metrics"]["drift"],
+                          bounds=bounds,drift_pairs=x["drift_pairs"],reader_trials=sum(votes.values()),credit_first_or_mean=credit,
+                          strict_reader_rank_trials=trials,correct_both=correct,wrong_both=wrong)
+    d = load(poetry)
+    for name in ("overall","free_verse_imagery"):
+        panel = d[name]
+        c = panel["matched"]
+        n = c["poems"]
+        for k,x in c["methods"].items():
+            low,high = x["scale"]
+            yield row(poetry,"Synthetic poetry",name,k,"three cycles; settings vary",panel["planned"],
+                      n,3*n,x["floor"],x["ceiling"],c["pairs"],x["stable_strict"],x["reversed"],
+                      x["always_tied"],x["intermittent_tie"],100*x["mean_absolute_change"]/(high-low),
+                      drift_pairs=c["cycle_contrasts"])
+    d = load(p2)
+    n = d["stories"]
+    for k,x in d["methods"].items():
+        o = x["ranks"]
+        yield row(p2,"P2","short stories",k,"cycles 1 and 2",n,n,2*n,x["floor"],x["ceiling"],
+                  comb(n,2),o.get("stable",0),o.get("reversed",0),o.get("both_tied",0),
+                  o.get("one_tie",0),x["mean_absolute_points"],drift_pairs=n)
+
+
+if __name__=="__main__":
+    records = list(rows())
+    writer = csv.DictWriter(sys.stdout,fieldnames=FIELDS,lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(records)

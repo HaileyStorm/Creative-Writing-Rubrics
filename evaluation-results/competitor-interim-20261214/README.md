@@ -12,6 +12,35 @@ On [47 same-strategy PsychDepth pairs](../psychdepth-strategy-20261223/README.md
 
 ### Human alignment, repeatability and saturation
 
+[Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
+all 41 rows from five public aggregates with Python 3.10+ in this directory:
+
+```text
+python -B repeat_index.py > repeat-index.csv
+```
+
+This companion to the historical benchmark index uses only the standard
+library. It checks SHA-256 after normalizing CRLF to LF. Each row points
+to its aggregate relative to `evaluation-results/`. Compare methods within
+the same study, cohort and design. The rows share grades and items.
+
+- Coverage is for the selected repeat panel. Floor and ceiling count exact
+  endpoints among `score_count` scores, including both readings or every
+  derived mean as applicable. Drift is mean absolute change as percentage
+  points of the scale range over `drift_pairs` within-item comparisons.
+- The four rank counts partition `rank_trials`. A three-cycle reversal
+  takes precedence over an intermittent tie. The poetry rows use only
+  within-form pairs and include changes of recorded settings. HANNA uses
+  every pair of grades or every disjoint pair of two-grade means.
+- Reader credit uses `reader_trials` comparisons per CoheSentia pass or
+  across all HANNA grades or means. Only strict reader pairs contribute.
+  Divide correct and wrong repeat counts by `strict_reader_rank_trials`,
+  not by the count of stable rankings. Blank reader fields mean unavailable.
+- Range columns give 95% bootstrap intervals for CoheSentia or descriptive
+  prompt-omission ranges for single-grade HANNA. Blank ranges are not
+  zero uncertainty. Two-grade means are recombinations of existing grades,
+  not additional model calls. See each source report for provenance and limits.
+
 **Zero reversals can conceal lost distinctions.** On the same 12 selected
 CoheSentia stories, canonical CWR never reversed a pair, but tied 15 pairs
 twice and lost seven more strict orders. Direct coherence preserved 63 strict
