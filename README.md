@@ -1,6 +1,6 @@
 # Creative-Writing-Rubrics
 
-**CWR 1.4.4 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
+**CWR 1.4.5 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
 brief into small, inspectable questions about creative work, then aggregating
 the answers deterministically. It supports draft review, critique, model and
 dataset evaluation, benchmarking, and synthetic-data workflows without hiding
@@ -15,7 +15,8 @@ and `--artifact`, it shows whether repeated criticisms cite the same
 passages. CWR checks fixed chapter selections before judging and
 [reconstructs custom composite scores](docs/hierarchical_provenance_v4.md)
 before displaying them. A chapter score cannot stand in for a whole-work
-assessment. The scoring defaults are unchanged. Study
+assessment. Reports also reject a `SCORED` label when an observation is
+missing or the control gate failed. The scoring defaults are unchanged. Study
 packages retain their own frozen runtime pins.
 
 The current HBQ-RS catalog contains **279 modules**, **2,147 atomic leaves**,
@@ -173,7 +174,7 @@ The live release-facing work is narrower than the historical experiment log:
 
 ## Install and try it
 
-From the root of the 1.4.4 source distribution or checkout:
+From the root of the 1.4.5 source distribution or checkout:
 
 ```bash
 python -m pip install .

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.5 — 2026-12-23
+
+- Reject conflicting control and score labels in long-form reports and saved readiness. A score marked `SCORED` must have an observation. Historical reports without a status label remain readable.
+- Update the v4 hierarchy verifier's producer hash for the reporting change. Scoring and the HBQ-RS 1.2.1 rubric are unchanged.
+- Add the Fresh96 ranking and receipt checks, TTCW coverage bounds and HANNA shared-reader comparison to the source archive. The Fresh96 error reductions did not establish a ranking advantage.
+
 ## 1.4.4 — 2026-12-23
 
 - Compare the actual passages behind repeated NO judgments when both `--repeat-evidence` and `--artifact` are supplied. Context-only quotations cannot establish matching passages in the writing.

@@ -15,7 +15,7 @@ from .core import HBQError
 from .paths import schema_dir
 
 POLICY = "strict_hierarchical_provenance_reconstruction_v4"
-ENGINE_SHA256 = "104f635f33c60eca0fa805f1c82e7374d1e49ae32f82b1496caee53526841daa"
+ENGINE_SHA256 = "83d3731e71f58cd510c052dd2cc1a60e4c5d5ce15bdc4ba4e65701b3277f7af6"
 HELPERS_SHA256 = "5513710c490451f66694e103605d02ed5cfad442a8d29038bd9f28809e4ad0c0"
 PROFILE_SCHEMA_SHA256 = "755dd8829177e4a8433f4d5747ad8c0acd0b20482a497d766e94f03027dfeeb2"
 __all__ = ["POLICY", "validate_hierarchical_score_provenance_v4"]

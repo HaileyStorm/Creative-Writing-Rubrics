@@ -29,11 +29,14 @@ It raises `HBQError` on mismatch. A successful receipt establishes
 consistency with those supplied inputs, not their origin or literary validity.
 
 Policy `strict_hierarchical_provenance_reconstruction_v4` checks exactly
-one `longform.py` SHA-256 per application build. In CWR 1.4.4 it is
-`104f635f33c60eca0fa805f1c82e7374d1e49ae32f82b1496caee53526841daa`.
+one `longform.py` SHA-256 per application build. In CWR 1.4.5 it is
+`83d3731e71f58cd510c052dd2cc1a60e4c5d5ce15bdc4ba4e65701b3277f7af6`.
+For 1.4.4 use its original verifier and producer
+(`104f635f33c60eca0fa805f1c82e7374d1e49ae32f82b1496caee53526841daa`).
 For a historical 1.4.3 receipt use that build's verifier and producer
 (`763177bf13fe37b238a2fe732e7c2b2667d4da0745496514d27d2aceb2421de6`).
-The file changed for local plan validation; composite arithmetic did not.
+The file changed for local plan validation in 1.4.4 and scorer-status
+validation in 1.4.5. Composite arithmetic did not change.
 It retains the [v3](hierarchical_provenance_v3.md) schema and helper pins.
 The [v2](hierarchical_provenance_v2.md) and v3 verifiers require their own
 historical producer bytes. A source mismatch is not a reason to substitute

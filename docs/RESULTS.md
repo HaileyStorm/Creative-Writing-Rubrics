@@ -17,7 +17,7 @@ intervals [.0665, .1481] and [.0548, .1739] on the 27- and 28-poem panels.
 Against the midpoint, the first interval includes zero. Point estimates
 and ordering results are unchanged.
 
-The 1.4.4 source archive includes that correction. It also includes a 47-row
+The 1.4.5 source archive includes that correction. It also includes a 47-row
 `repeat-index.csv` and its standard-library generator `repeat_index.py`
 under `evaluation-results/competitor-interim-20261214/`. Four
 results explain why repeatability and discrimination are reported together:
