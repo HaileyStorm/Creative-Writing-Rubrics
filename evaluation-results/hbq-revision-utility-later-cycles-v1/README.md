@@ -28,6 +28,35 @@ For the story, both revision arms receive mean direct choice 1.0 against the ori
 
 The aggregate includes all nine form-by-comparison summaries, native-scale floor/ceiling counts, affine near-extreme counts, distinct-score counts and equality across the two cycles. Forms and the exception stratum stay separate. Pair choices are model judgments, not a quality oracle.
 
+## Repeat decisions versus display order (23 December follow-up)
+
+The same version won **every fixed-order repeat**, yet swapping the two
+versions changed the winner in half the clean comparisons. In all six
+switches the judge chose the first slot twice. This includes CWR versus
+generic in both cycles of both clean roots, and CWR versus original in
+both poem cycles. A mean of 0.5 here conceals opposing decisive votes.
+
+| Root | Same version across cycles at fixed order | Same version across orders within cycle | Both orders pick first | Scalar arm scores unchanged | Persistent scalar ties | Stable strict scalar ranks |
+|---|---:|---:|---:|---:|---:|---:|
+| Story | 6/6 | 4/6 | 2/6 | 12/12 | 12/12 | 0/12 |
+| Poem | 6/6 | 2/6 | 4/6 | 10/12 | 8/12 | 0/12 |
+| Excerpt (exception) | 6/6 | 6/6 | 0/6 | 12/12 | 12/12 | 0/12 |
+
+The direct columns compare three pairs × two orders or two cycles, using
+36 distinct saved Sol threads and matching source hashes. Scalar counts
+cover four instruments × three arms or three contrasts. Only two scores
+moved: poem HBQ by 4 points and poem preservation by 1 (absolute).
+Four poem contrasts moved between strict and tied; none reversed strictly.
+Preservation hit its maximum 6/6, 5/6 and 6/6 times respectively. No other
+scale hit either endpoint. Thus even interior scores can be repeatable
+without distinguishing revisions. Require agreement across orders before
+counting a direct win; report persistent ties separately from stable ranks.
+
+Reproduce [the counts](repeat-orders.json) from the two hash-pinned private
+inputs with `python repeat_orders.py private.json private-admitted-records.json`.
+This recount adds no votes. Fixed-order repeats are separate saved judgments,
+not deterministic replay, independent roots or agreement between judges.
+
 ## Evidence and limits
 
 This analysis reused the independently checked cached projection. It made zero native-admission, compiler/scorer, provider or human-target calls and added no votes. Original request identities, missing cells and historical qualifications are preserved. Native evidence supports the recorded local tools-off checks; backend identity, exact physical-contact cardinality and equal hidden compute are not independently established.

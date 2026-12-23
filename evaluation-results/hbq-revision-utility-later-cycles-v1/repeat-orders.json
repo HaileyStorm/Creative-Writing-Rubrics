@@ -1,0 +1,188 @@
+{
+  "excerpt": {
+    "direct": {
+      "cwr_generic": {
+        "both_first": 0,
+        "fixed_order_same_arm": 2,
+        "swapped_same_arm": 2
+      },
+      "cwr_original": {
+        "both_first": 0,
+        "fixed_order_same_arm": 2,
+        "swapped_same_arm": 2
+      },
+      "generic_original": {
+        "both_first": 0,
+        "fixed_order_same_arm": 2,
+        "swapped_same_arm": 2
+      }
+    },
+    "exception": true,
+    "scalar": {
+      "compact": {
+        "absolute_drift_sum": 0.0,
+        "ceiling": 0,
+        "floor": 0,
+        "persistent_tie": 3,
+        "reversal": 0,
+        "stable_strict": 0,
+        "tie_transition": 0,
+        "unchanged": 3
+      },
+      "hbq": {
+        "absolute_drift_sum": 0.0,
+        "ceiling": 0,
+        "floor": 0,
+        "persistent_tie": 3,
+        "reversal": 0,
+        "stable_strict": 0,
+        "tie_transition": 0,
+        "unchanged": 3
+      },
+      "holistic": {
+        "absolute_drift_sum": 0.0,
+        "ceiling": 0,
+        "floor": 0,
+        "persistent_tie": 3,
+        "reversal": 0,
+        "stable_strict": 0,
+        "tie_transition": 0,
+        "unchanged": 3
+      },
+      "preservation": {
+        "absolute_drift_sum": 0.0,
+        "ceiling": 6,
+        "floor": 0,
+        "persistent_tie": 3,
+        "reversal": 0,
+        "stable_strict": 0,
+        "tie_transition": 0,
+        "unchanged": 3
+      }
+    }
+  },
+  "poem": {
+    "direct": {
+      "cwr_generic": {
+        "both_first": 2,
+        "fixed_order_same_arm": 2,
+        "swapped_same_arm": 0
+      },
+      "cwr_original": {
+        "both_first": 2,
+        "fixed_order_same_arm": 2,
+        "swapped_same_arm": 0
+      },
+      "generic_original": {
+        "both_first": 0,
+        "fixed_order_same_arm": 2,
+        "swapped_same_arm": 2
+      }
+    },
+    "exception": false,
+    "scalar": {
+      "compact": {
+        "absolute_drift_sum": 0.0,
+        "ceiling": 0,
+        "floor": 0,
+        "persistent_tie": 3,
+        "reversal": 0,
+        "stable_strict": 0,
+        "tie_transition": 0,
+        "unchanged": 3
+      },
+      "hbq": {
+        "absolute_drift_sum": 4.0,
+        "ceiling": 0,
+        "floor": 0,
+        "persistent_tie": 1,
+        "reversal": 0,
+        "stable_strict": 0,
+        "tie_transition": 2,
+        "unchanged": 2
+      },
+      "holistic": {
+        "absolute_drift_sum": 0.0,
+        "ceiling": 0,
+        "floor": 0,
+        "persistent_tie": 3,
+        "reversal": 0,
+        "stable_strict": 0,
+        "tie_transition": 0,
+        "unchanged": 3
+      },
+      "preservation": {
+        "absolute_drift_sum": 1.0,
+        "ceiling": 5,
+        "floor": 0,
+        "persistent_tie": 1,
+        "reversal": 0,
+        "stable_strict": 0,
+        "tie_transition": 2,
+        "unchanged": 2
+      }
+    }
+  },
+  "story": {
+    "direct": {
+      "cwr_generic": {
+        "both_first": 2,
+        "fixed_order_same_arm": 2,
+        "swapped_same_arm": 0
+      },
+      "cwr_original": {
+        "both_first": 0,
+        "fixed_order_same_arm": 2,
+        "swapped_same_arm": 2
+      },
+      "generic_original": {
+        "both_first": 0,
+        "fixed_order_same_arm": 2,
+        "swapped_same_arm": 2
+      }
+    },
+    "exception": false,
+    "scalar": {
+      "compact": {
+        "absolute_drift_sum": 0.0,
+        "ceiling": 0,
+        "floor": 0,
+        "persistent_tie": 3,
+        "reversal": 0,
+        "stable_strict": 0,
+        "tie_transition": 0,
+        "unchanged": 3
+      },
+      "hbq": {
+        "absolute_drift_sum": 0.0,
+        "ceiling": 0,
+        "floor": 0,
+        "persistent_tie": 3,
+        "reversal": 0,
+        "stable_strict": 0,
+        "tie_transition": 0,
+        "unchanged": 3
+      },
+      "holistic": {
+        "absolute_drift_sum": 0.0,
+        "ceiling": 0,
+        "floor": 0,
+        "persistent_tie": 3,
+        "reversal": 0,
+        "stable_strict": 0,
+        "tie_transition": 0,
+        "unchanged": 3
+      },
+      "preservation": {
+        "absolute_drift_sum": 0.0,
+        "ceiling": 6,
+        "floor": 0,
+        "persistent_tie": 3,
+        "reversal": 0,
+        "stable_strict": 0,
+        "tie_transition": 0,
+        "unchanged": 3
+      }
+    }
+  }
+}
