@@ -5,9 +5,11 @@ This does not evaluate the writing, change a score, or generate advice.
 from __future__ import annotations
 
 import argparse
+from bisect import bisect_left
 import codecs
 import hashlib
 import json
+import re
 import sys
 import unicodedata
 from pathlib import Path
@@ -74,9 +76,36 @@ def _span(
     }
 
 
+def _crlf_location(encoded: bytes, sources: Mapping[str, tuple[bytes, str, int]]) -> dict[str, Any]:
+    """Map a unique CRLF projection back to the original byte interval."""
+    match = None
+    for source_id, source in sources.items():
+        raw, _, bom = source
+        if b"\r\n" not in raw:
+            continue
+        for replacement, name in ((b"\n", "LF"), (b" ", "SPACE")):
+            if replacement not in encoded:
+                continue
+            projected = raw.replace(b"\r\n", replacement)
+            at = projected.find(encoded, bom)
+            if at < 0:
+                continue
+            if match is not None or projected.find(encoded, at + 1) >= 0:
+                return {"status": "ambiguous_crlf"}
+            # Each collapsed pair before a boundary removes one byte.
+            breaks = [m.start() - i for i, m in enumerate(re.finditer(b"\r\n", raw))]
+            start = at + bisect_left(breaks, at)
+            end = at + len(encoded) + bisect_left(breaks, at + len(encoded))
+            if raw[start:end].replace(b"\r\n", replacement) != encoded:
+                raise ValueError("CRLF source span did not reproduce the quote")
+            match = _span("located_crlf_unclaimed", source_id, source, start, end)
+            match["crlf_as"] = name
+    return match or {"status": "not_found"}
+
+
 def _locate(
     evidence: Mapping[str, Any], sources: Mapping[str, tuple[bytes, str, int]],
-    claim: Mapping[str, Any] | None,
+    claim: Mapping[str, Any] | None, *, locate_crlf: bool = False,
 ) -> dict[str, Any]:
     quote = evidence.get("exact_quote")
     if not isinstance(quote, str) or not quote.strip() or {"summary", "quote"}.intersection(evidence):
@@ -106,13 +135,16 @@ def _locate(
         if match is not None or raw.find(encoded, start + 1) >= 0:
             return {"status": "ambiguous"}
         match = (source_id, source, start, start + len(encoded))
-    return _span("located_unique_unclaimed", *match) if match is not None else {"status": "not_found"}
+    if match is not None:
+        return _span("located_unique_unclaimed", *match)
+    return _crlf_location(encoded, sources) if locate_crlf else {"status": "not_found"}
 
 
 def make_findings(
     compiled: Mapping[str, Any], manifest: Mapping[str, Any], verdicts: Any, *,
     source_bytes: Mapping[str, bytes] | None = None,
     evidence_claims: Sequence[Mapping[str, Any]] = (),
+    locate_crlf: bool = False,
 ) -> dict[str, Any]:
     """Join existing verdicts to their exact run-bound questions; retain missingness."""
     config = manifest.get("configuration")
@@ -133,6 +165,8 @@ def make_findings(
         raise ValueError("Expected a verdict array or JSONL file")
     if evidence_claims and source_bytes is None:
         raise ValueError("Evidence location claims require explicit run source bytes")
+    if locate_crlf and source_bytes is None:
+        raise ValueError("CRLF location requires explicit run source bytes")
     sources = _bound_sources(config, source_bytes) if source_bytes is not None else None
     run_id = manifest.get("run_id")
     if sources is not None and (not isinstance(run_id, str) or not run_id.strip()):
@@ -171,7 +205,7 @@ def make_findings(
                 if not isinstance(item, Mapping):
                     raise ValueError("Invalid evidence entry")
                 claim = claims.pop((qid, i), None)
-                located.append({**item, "evidence_location": _locate(item, sources, claim)})
+                located.append({**item, "evidence_location": _locate(item, sources, claim, locate_crlf=locate_crlf)})
             evidence = located
         findings.append({
             "question_id": qid,
@@ -198,6 +232,11 @@ def make_findings(
             "The judge's free-text reference and the quote's support for the verdict remain unverified. "
             "Explicit locations are caller claims."
         )
+        if locate_crlf:
+            result["evidence_location_policy"] = "exact_then_crlf_spans_v1"
+            result["evidence_location_interpretation"] += (
+                " Unclaimed quotes without a literal match may show a CRLF projection, not an exact match."
+            )
     return result
 
 
@@ -252,7 +291,9 @@ def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mappi
         if not isinstance(run_id, str) or not run_id.strip() or run_id in runs:
             raise ValueError("Repeat comparison requires distinct, nonempty run IDs")
         # Caller byte-span claims identify only the primary reading.
-        inputs = options if not runs else {"source_bytes": options.get("source_bytes") if repeat_evidence else None}
+        inputs = options if not runs else {}
+        if runs and repeat_evidence:
+            inputs = {"source_bytes": options.get("source_bytes"), "locate_crlf": options.get("locate_crlf", False)}
         reading = make_findings(compiled, manifest, verdicts, **inputs)
         config = manifest["configuration"]
         judge = config.get("judge_id")
@@ -302,10 +343,14 @@ def _append_evidence(lines, entries, state, located, display, prefix=""):
                 "located_unique_unclaimed": "Unique exact occurrence; judge reference unverified",
                 "claim_mismatch": "Caller claim does not match",
                 "ambiguous": "Multiple exact occurrences; location unresolved",
+                "ambiguous_crlf": "Multiple CRLF matches; location unresolved",
+                "located_crlf_unclaimed": "CRLF projection; not a literal quote",
                 "not_found": "Exact quote not found",
                 "not_checkable": "No typed exact quote to locate",
             }[status]
-            if status in ("verified_claim", "located_unique_unclaimed"):
+            if status == "located_crlf_unclaimed":
+                label += " (CRLF as " + location["crlf_as"] + ")"
+            if status in ("verified_claim", "located_unique_unclaimed", "located_crlf_unclaimed"):
                 has_usable_highlight = True
                 label += f" ({location['source_id']}, bytes [{location['start_byte']}, {location['end_byte']}))"
             lines.append(f"  {prefix}Location: " + label)
@@ -316,7 +361,7 @@ def _append_evidence(lines, entries, state, located, display, prefix=""):
 def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> str:
     """Show review items first, keeping model observations and uncertainty explicit."""
     counts = result["counts"]
-    located = result.get("evidence_location_policy") == "exact_source_spans_v1"
+    located = result.get("evidence_location_policy") in ("exact_source_spans_v1", "exact_then_crlf_spans_v1")
     comparison = result.get("repeat_comparison")
     display = _display_located if located or comparison else _display
     lines = [
@@ -392,6 +437,8 @@ def main() -> None:
     parser.add_argument("--include-yes", action="store_true", help="include YES observations in the text view")
     parser.add_argument("--json", action="store_true", help="output all selected observations as JSON")
     parser.add_argument("--artifact", type=Path, help="locate evidence against this run-bound artifact")
+    parser.add_argument("--locate-crlf", action="store_true",
+                        help="also locate unclaimed quotes with CRLF rendered as LF or one space")
     parser.add_argument("--context", type=Path, action="append", default=[], help="run-bound context in recorded order; repeat as needed")
     parser.add_argument("--evidence-claims", type=Path, help="verify explicit caller source and byte-span claims from JSON")
     args = parser.parse_args()
@@ -403,8 +450,8 @@ def main() -> None:
         verdicts, _ = load_verdict_input(args.verdicts, policy=JSONL_LF_POLICY)
         if not isinstance(compiled, Mapping) or not isinstance(manifest, Mapping):
             raise ValueError("Compiled bundle and run manifest must be objects")
-        if args.artifact is None and (args.context or args.evidence_claims is not None):
-            raise ValueError("--context and --evidence-claims require --artifact")
+        if args.artifact is None and (args.context or args.evidence_claims is not None or args.locate_crlf):
+            raise ValueError("--context, --evidence-claims and --locate-crlf require --artifact")
         source_bytes = None
         if args.artifact is not None:
             source_bytes = {"artifact": args.artifact.read_bytes()}
@@ -423,9 +470,10 @@ def main() -> None:
                 records, _ = load_verdict_input(verdict_path, policy=JSONL_LF_POLICY)
                 readings.append((other, records))
             result = compare_readings(compiled, readings, repeat_evidence=args.repeat_evidence,
-                                      source_bytes=source_bytes, evidence_claims=claims)
+                                      source_bytes=source_bytes, evidence_claims=claims, locate_crlf=args.locate_crlf)
         else:
-            result = make_findings(compiled, manifest, verdicts, source_bytes=source_bytes, evidence_claims=claims)
+            result = make_findings(compiled, manifest, verdicts, source_bytes=source_bytes,
+                                   evidence_claims=claims, locate_crlf=args.locate_crlf)
         output = (json.dumps(result, ensure_ascii=True, indent=2, allow_nan=False) + "\n"
                   if args.json else format_findings(result, include_yes=args.include_yes))
         sys.stdout.buffer.write(output.encode("utf-8"))

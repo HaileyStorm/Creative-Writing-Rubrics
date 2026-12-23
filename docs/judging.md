@@ -284,6 +284,20 @@ lengths and hashes. The view reports a unique occurrence as unclaimed, reports
 repeated or absent quotes without choosing a location, and does not locate
 summaries or legacy untyped quotes.
 
+For Windows text, add `--locate-crlf` with `--artifact` to find unclaimed
+quotes that have no literal match. The view tries replacing CRLF throughout
+each source with LF or with one ordinary space. It keeps the original quote
+and maps a unique match back to the unchanged source bytes. It does not
+collapse other whitespace, join sources or repair a failed caller claim.
+Literal matches take priority, including ambiguous ones. Multiple projected
+matches give no highlight. With `--repeat-evidence` the same rule applies
+to later NOs. This display option never changes admission or scoring.
+
+JSON uses `exact_then_crlf_spans_v1` for this option. Look for
+`located_crlf_unclaimed` with `crlf_as` set to `LF` or `SPACE`, or
+`ambiguous_crlf`. Byte offsets include any UTF-8 BOM; character offsets
+exclude it. Caller claims still require the exact policy shown below.
+
 When considering a revision, verify each relevant finding in context and keep
 the original draft. Make changes in a separate copy, then compare it with the
 original in your editor or with `git diff --no-index -- original.txt revised.txt`.

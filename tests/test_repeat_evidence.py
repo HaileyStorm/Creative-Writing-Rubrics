@@ -1,6 +1,6 @@
 from hashlib import sha256
 
-from hbqrs.editorial_findings import _canonical_hash, compare_readings, format_findings
+from hbqrs.editorial_findings import _canonical_hash, compare_readings, format_findings, make_findings
 
 
 def test_primary_span_cannot_resolve_another_readings_ambiguous_quote():
@@ -26,3 +26,28 @@ def test_primary_span_cannot_resolve_another_readings_ambiguous_quote():
     text = format_findings(result)
     assert "Primary Location: Caller claim verified" in text
     assert "Reading 2 (NO) Location: Multiple exact occurrences" in text
+
+
+def test_crlf_locations_keep_original_offsets_and_never_repair_a_claim():
+    source = "\ufeff🌒\r\nα\r\nβ\r\nend".encode()
+    digest = sha256(source).hexdigest()
+    bundle = {"bundle_id": "b", "bundle_version": "1",
+              "domain_questions": [{"question": {"id": "q", "text": "Is the image clear?"}}]}
+    config = {"bundle_id": "b", "bundle_version": "1", "compiled_bundle_sha256": _canonical_hash(bundle),
+              "question_ids": ["q"], "artifact_id": "a", "contexts": [],
+              "artifact": {"bytes": len(source), "sha256": digest}}
+    manifest = {"run_id": "r", "configuration": config, "config_sha256": _canonical_hash(config)}
+    verdict = {"run_id": "r", "question_id": "q", "artifact_id": "a", "bundle_id": "b",
+               "verdict": "NO", "evidence": [{"exact_quote": "α β"}, {"exact_quote": "α\nβ"}]}
+    claim = {"question_id": "q", "evidence_index": 0, "source_id": "artifact",
+             "source_sha256": digest, "start_byte": 9, "end_byte": 15}
+    options = {"source_bytes": {"artifact": source}, "evidence_claims": [claim]}
+    default = make_findings(bundle, manifest, [verdict], **options)
+    assert default["findings"][0]["evidence"][1]["evidence_location"]["status"] == "not_found"
+    result = make_findings(bundle, manifest, [verdict], locate_crlf=True, **options)
+    first, second = result["findings"][0]["evidence"]
+    assert first["evidence_location"]["status"] == "claim_mismatch"
+    loc = second["evidence_location"]
+    assert loc["status"] == "located_crlf_unclaimed" and second["exact_quote"] == "α\nβ"
+    assert (loc["start_character"], loc["end_character"]) == (3, 7)
+    assert source[loc["start_byte"]:loc["end_byte"]].decode() == "α\r\nβ"
