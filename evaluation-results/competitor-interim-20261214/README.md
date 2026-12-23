@@ -1,5 +1,13 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**Prospective imagery update.** On [40 of 41 reserved poems](../hbq-graded-imagery-41-20261223/README.md)
+with reader means, graded imagery earned .6444 versus CWR .5205,
+direct vividness .6438 and words .6393. Its gain over CWR was +.1239
+[.026, .201]; it did not clearly beat either simple comparator. Direct
+had lower mapped error. No same-method repeats were collected. Graded
+scores tied 304/779 pairs versus CWR's 665. No grade separated vivid
+but inert imagery from active imagery at the two binary cutoffs.
+
 These are **matched comparisons within each row**, not a combined leaderboard. Kyoto’s historical model rows match story identities, but their supplied text and context are not reliably identical to CWR’s; that exception is marked below. Higher is better for correlation and pair credit; lower is better for error. Δ is CWR minus the named comparator unless the row specifies another contrast. The panels, human populations, constructs and units differ. All are development results or exposure-qualified; none establishes independent confirmation or a release. Individual scores, reference ratings and stories are not reproduced here. Each linked source report describes its sample, methods and evidence limitations.
 
 The [individual-reader extension](../hbq-poetry-confidence-reader-expansion-20261223/README.md) found a small, uncertain confidence advantage over direct vividness on 28 poems: +.0111 [−.0608, +.0835]. The [four-panel imagery comparison](../hbq-poetry-image-components-20261223/README.md) found a larger gain from separating imagery from other language criteria on 23 Chaudhuri poems, but the two imagery criteria together still trailed word count and direct vividness there.

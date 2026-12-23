@@ -1,0 +1,1095 @@
+{
+  "common": 40,
+  "estimates": {
+    "all": {
+      "graded_minus": {
+        "active": {
+          "ci95": [
+            -0.026421828934360903,
+            0.10789829068719231
+          ],
+          "correct_lost_by_cut": 146,
+          "errors_avoided_by_cut": 73,
+          "estimate": 0.046854942233632846,
+          "undefined": 0
+        },
+        "confidence": {
+          "ci95": [
+            -0.08333609271523171,
+            0.11644848787544779
+          ],
+          "estimate": 0.023748395378690557,
+          "undefined": 0
+        },
+        "cwr": {
+          "ci95": [
+            0.025648937381736632,
+            0.20092549069510166
+          ],
+          "estimate": 0.12387676508344025,
+          "undefined": 0
+        },
+        "direct": {
+          "ci95": [
+            -0.09596121605830811,
+            0.08045802023528097
+          ],
+          "estimate": 0.0006418485237483784,
+          "undefined": 0
+        },
+        "present": {
+          "ci95": [
+            0.027043964075769762,
+            0.22864843990270362
+          ],
+          "correct_lost_by_cut": 350,
+          "errors_avoided_by_cut": 125,
+          "estimate": 0.14441591784338892,
+          "undefined": 0
+        },
+        "transformative": {
+          "ci95": [
+            -0.0026497158612374364,
+            0.11921321337167892
+          ],
+          "correct_lost_by_cut": 133,
+          "errors_avoided_by_cut": 43,
+          "estimate": 0.0577663671373555,
+          "undefined": 0
+        },
+        "vivid": {
+          "ci95": [
+            -0.026421828934360903,
+            0.10789829068719231
+          ],
+          "correct_lost_by_cut": 146,
+          "errors_avoided_by_cut": 73,
+          "estimate": 0.046854942233632846,
+          "undefined": 0
+        },
+        "words": {
+          "ci95": [
+            -0.14730169630906242,
+            0.15498051050737868
+          ],
+          "estimate": 0.005134788189987138,
+          "undefined": 0
+        }
+      },
+      "higher_reader_grade_by_lower_reader_grade": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          28,
+          0,
+          43,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          133,
+          0,
+          231,
+          73
+        ],
+        [
+          0,
+          71,
+          0,
+          146,
+          45
+        ]
+      ],
+      "methods": {
+        "active": {
+          "agree": 204,
+          "ci95": [
+            0.5098798061999462,
+            0.6751352688534255
+          ],
+          "estimate": 0.5975609756097561,
+          "reverse": 52,
+          "ties": 523,
+          "undefined": 0
+        },
+        "confidence": {
+          "agree": 482,
+          "ci95": [
+            0.4986386685856828,
+            0.7263245614035089
+          ],
+          "estimate": 0.6206675224646984,
+          "reverse": 294,
+          "ties": 3,
+          "undefined": 0
+        },
+        "cwr": {
+          "agree": 73,
+          "ci95": [
+            0.46031746031746035,
+            0.5816736348413986
+          ],
+          "estimate": 0.5205391527599487,
+          "reverse": 41,
+          "ties": 665,
+          "undefined": 0
+        },
+        "direct": {
+          "agree": 395,
+          "ci95": [
+            0.5361190725009571,
+            0.728478242802278
+          ],
+          "estimate": 0.6437740693196405,
+          "reverse": 171,
+          "ties": 213,
+          "undefined": 0
+        },
+        "graded": {
+          "agree": 350,
+          "ci95": [
+            0.5270439640757698,
+            0.7286484399027037
+          ],
+          "estimate": 0.6444159178433889,
+          "reverse": 125,
+          "ties": 304,
+          "undefined": 0
+        },
+        "present": {
+          "agree": 0,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "estimate": 0.5,
+          "reverse": 0,
+          "ties": 779,
+          "undefined": 0
+        },
+        "transformative": {
+          "agree": 217,
+          "ci95": [
+            0.4927707479324926,
+            0.6563324538258575
+          ],
+          "estimate": 0.5866495507060334,
+          "reverse": 82,
+          "ties": 480,
+          "undefined": 0
+        },
+        "vivid": {
+          "agree": 204,
+          "ci95": [
+            0.5098798061999462,
+            0.6751352688534255
+          ],
+          "estimate": 0.5975609756097561,
+          "reverse": 52,
+          "ties": 523,
+          "undefined": 0
+        },
+        "words": {
+          "agree": 455,
+          "ci95": [
+            0.49998355263157895,
+            0.7503480832137478
+          ],
+          "estimate": 0.6392811296534018,
+          "reverse": 238,
+          "ties": 86,
+          "undefined": 0
+        }
+      },
+      "reader_ties": 1,
+      "strict": 779
+    },
+    "canonical_ties": {
+      "graded_minus": {
+        "active": {
+          "ci95": [
+            -0.031153727789565756,
+            0.12430793427446843
+          ],
+          "correct_lost_by_cut": 146,
+          "errors_avoided_by_cut": 73,
+          "estimate": 0.05488721804511276,
+          "undefined": 0
+        },
+        "confidence": {
+          "ci95": [
+            -0.09725499427408066,
+            0.13595001961530237
+          ],
+          "estimate": 0.02781954887218041,
+          "undefined": 0
+        },
+        "cwr": {
+          "ci95": [
+            0.03152262223251185,
+            0.226156528189911
+          ],
+          "estimate": 0.1451127819548872,
+          "undefined": 0
+        },
+        "direct": {
+          "ci95": [
+            -0.12166559227697249,
+            0.08013041881797449
+          ],
+          "estimate": -0.012030075187969946,
+          "undefined": 0
+        },
+        "present": {
+          "ci95": [
+            0.03152262223251185,
+            0.226156528189911
+          ],
+          "correct_lost_by_cut": 286,
+          "errors_avoided_by_cut": 93,
+          "estimate": 0.1451127819548872,
+          "undefined": 0
+        },
+        "transformative": {
+          "ci95": [
+            0.005442812880514056,
+            0.11322761352986276
+          ],
+          "correct_lost_by_cut": 92,
+          "errors_avoided_by_cut": 18,
+          "estimate": 0.05563909774436082,
+          "undefined": 0
+        },
+        "vivid": {
+          "ci95": [
+            -0.031153727789565756,
+            0.12430793427446843
+          ],
+          "correct_lost_by_cut": 146,
+          "errors_avoided_by_cut": 73,
+          "estimate": 0.05488721804511276,
+          "undefined": 0
+        },
+        "words": {
+          "ci95": [
+            -0.19366127413657816,
+            0.12253308844824604
+          ],
+          "estimate": -0.03609022556390984,
+          "undefined": 0
+        }
+      },
+      "higher_reader_grade_by_lower_reader_grade": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          18,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          92,
+          0,
+          231,
+          73
+        ],
+        [
+          0,
+          48,
+          0,
+          146,
+          45
+        ]
+      ],
+      "methods": {
+        "active": {
+          "agree": 140,
+          "ci95": [
+            0.515651031975496,
+            0.6651174723936455
+          ],
+          "estimate": 0.5902255639097744,
+          "reverse": 20,
+          "ties": 505,
+          "undefined": 0
+        },
+        "confidence": {
+          "agree": 409,
+          "ci95": [
+            0.4914568736701842,
+            0.7285388985398377
+          ],
+          "estimate": 0.6172932330827068,
+          "reverse": 253,
+          "ties": 3,
+          "undefined": 0
+        },
+        "cwr": {
+          "agree": 0,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "estimate": 0.5,
+          "reverse": 0,
+          "ties": 665,
+          "undefined": 0
+        },
+        "direct": {
+          "agree": 335,
+          "ci95": [
+            0.548119228020978,
+            0.7426209851665785
+          ],
+          "estimate": 0.6571428571428571,
+          "reverse": 126,
+          "ties": 204,
+          "undefined": 0
+        },
+        "graded": {
+          "agree": 286,
+          "ci95": [
+            0.5315226222325119,
+            0.7261565281899109
+          ],
+          "estimate": 0.6451127819548872,
+          "reverse": 93,
+          "ties": 286,
+          "undefined": 0
+        },
+        "present": {
+          "agree": 0,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "estimate": 0.5,
+          "reverse": 0,
+          "ties": 665,
+          "undefined": 0
+        },
+        "transformative": {
+          "agree": 194,
+          "ci95": [
+            0.49221153425576275,
+            0.6619628626646307
+          ],
+          "estimate": 0.5894736842105264,
+          "reverse": 75,
+          "ties": 396,
+          "undefined": 0
+        },
+        "vivid": {
+          "agree": 140,
+          "ci95": [
+            0.515651031975496,
+            0.6651174723936455
+          ],
+          "estimate": 0.5902255639097744,
+          "reverse": 20,
+          "ties": 505,
+          "undefined": 0
+        },
+        "words": {
+          "agree": 416,
+          "ci95": [
+            0.5370534784296644,
+            0.7849800547789394
+          ],
+          "estimate": 0.681203007518797,
+          "reverse": 175,
+          "ties": 74,
+          "undefined": 0
+        }
+      },
+      "reader_ties": 1,
+      "strict": 665
+    },
+    "same_direct_and_verdicts": {
+      "graded_minus": {
+        "active": {
+          "ci95": [
+            -0.11321519632840385,
+            0.15790776446065669
+          ],
+          "correct_lost_by_cut": 35,
+          "errors_avoided_by_cut": 23,
+          "estimate": 0.042857142857142816,
+          "undefined": 0
+        },
+        "confidence": {
+          "ci95": [
+            -0.18679956896551725,
+            0.1407200162781233
+          ],
+          "estimate": -0.0071428571428571175,
+          "undefined": 0
+        },
+        "cwr": {
+          "ci95": [
+            -0.10001865671641788,
+            0.19308128393484508
+          ],
+          "estimate": 0.06428571428571428,
+          "undefined": 0
+        },
+        "direct": {
+          "ci95": [
+            -0.10001865671641788,
+            0.19308128393484508
+          ],
+          "estimate": 0.06428571428571428,
+          "undefined": 0
+        },
+        "present": {
+          "ci95": [
+            -0.10001865671641788,
+            0.19308128393484508
+          ],
+          "correct_lost_by_cut": 44,
+          "errors_avoided_by_cut": 26,
+          "estimate": 0.06428571428571428,
+          "undefined": 0
+        },
+        "transformative": {
+          "ci95": [
+            -0.01941747572815533,
+            0.0972267316017316
+          ],
+          "correct_lost_by_cut": 9,
+          "errors_avoided_by_cut": 3,
+          "estimate": 0.021428571428571463,
+          "undefined": 0
+        },
+        "vivid": {
+          "ci95": [
+            -0.11321519632840385,
+            0.15790776446065669
+          ],
+          "correct_lost_by_cut": 35,
+          "errors_avoided_by_cut": 23,
+          "estimate": 0.042857142857142816,
+          "undefined": 0
+        },
+        "words": {
+          "ci95": [
+            -0.390625,
+            0.009194954128440389
+          ],
+          "estimate": -0.18928571428571428,
+          "undefined": 0
+        }
+      },
+      "higher_reader_grade_by_lower_reader_grade": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          44,
+          23
+        ],
+        [
+          0,
+          0,
+          0,
+          35,
+          22
+        ]
+      ],
+      "methods": {
+        "active": {
+          "agree": 9,
+          "ci95": [
+            0.48058252427184467,
+            0.5972267316017316
+          ],
+          "estimate": 0.5214285714285715,
+          "reverse": 3,
+          "ties": 128,
+          "undefined": 0
+        },
+        "confidence": {
+          "agree": 80,
+          "ci95": [
+            0.3864896136045636,
+            0.763157894736842
+          ],
+          "estimate": 0.5714285714285714,
+          "reverse": 60,
+          "ties": 0,
+          "undefined": 0
+        },
+        "cwr": {
+          "agree": 0,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "estimate": 0.5,
+          "reverse": 0,
+          "ties": 140,
+          "undefined": 0
+        },
+        "direct": {
+          "agree": 0,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "estimate": 0.5,
+          "reverse": 0,
+          "ties": 140,
+          "undefined": 0
+        },
+        "graded": {
+          "agree": 44,
+          "ci95": [
+            0.3999813432835821,
+            0.6930812839348451
+          ],
+          "estimate": 0.5642857142857143,
+          "reverse": 26,
+          "ties": 70,
+          "undefined": 0
+        },
+        "present": {
+          "agree": 0,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "estimate": 0.5,
+          "reverse": 0,
+          "ties": 140,
+          "undefined": 0
+        },
+        "transformative": {
+          "agree": 35,
+          "ci95": [
+            0.3867848036715962,
+            0.6579077644606567
+          ],
+          "estimate": 0.5428571428571428,
+          "reverse": 23,
+          "ties": 82,
+          "undefined": 0
+        },
+        "vivid": {
+          "agree": 9,
+          "ci95": [
+            0.48058252427184467,
+            0.5972267316017316
+          ],
+          "estimate": 0.5214285714285715,
+          "reverse": 3,
+          "ties": 128,
+          "undefined": 0
+        },
+        "words": {
+          "agree": 98,
+          "ci95": [
+            0.5855050933786078,
+            0.8660230504415507
+          ],
+          "estimate": 0.7535714285714286,
+          "reverse": 27,
+          "ties": 15,
+          "undefined": 0
+        }
+      },
+      "reader_ties": 0,
+      "strict": 140
+    },
+    "same_verdicts": {
+      "graded_minus": {
+        "active": {
+          "ci95": [
+            -0.04834365531990734,
+            0.11850329449087921
+          ],
+          "correct_lost_by_cut": 99,
+          "errors_avoided_by_cut": 59,
+          "estimate": 0.04166666666666674,
+          "undefined": 0
+        },
+        "confidence": {
+          "ci95": [
+            -0.1221964019301599,
+            0.13770113516282942
+          ],
+          "estimate": 0.015625,
+          "undefined": 0
+        },
+        "cwr": {
+          "ci95": [
+            0.02114839901477836,
+            0.23700548441874347
+          ],
+          "estimate": 0.14583333333333337,
+          "undefined": 0
+        },
+        "direct": {
+          "ci95": [
+            -0.124061483495974,
+            0.09034577232955042
+          ],
+          "estimate": -0.006249999999999978,
+          "undefined": 0
+        },
+        "present": {
+          "ci95": [
+            0.02114839901477836,
+            0.23700548441874347
+          ],
+          "correct_lost_by_cut": 214,
+          "errors_avoided_by_cut": 74,
+          "estimate": 0.14583333333333337,
+          "undefined": 0
+        },
+        "transformative": {
+          "ci95": [
+            0.007789288562314881,
+            0.12370478484526827
+          ],
+          "correct_lost_by_cut": 72,
+          "errors_avoided_by_cut": 13,
+          "estimate": 0.06145833333333339,
+          "undefined": 0
+        },
+        "vivid": {
+          "ci95": [
+            -0.04834365531990734,
+            0.11850329449087921
+          ],
+          "correct_lost_by_cut": 99,
+          "errors_avoided_by_cut": 59,
+          "estimate": 0.04166666666666674,
+          "undefined": 0
+        },
+        "words": {
+          "ci95": [
+            -0.2250178571428572,
+            0.10462357833984041
+          ],
+          "estimate": -0.06562499999999993,
+          "undefined": 0
+        }
+      },
+      "higher_reader_grade_by_lower_reader_grade": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          13,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          72,
+          0,
+          146,
+          59
+        ],
+        [
+          0,
+          43,
+          0,
+          99,
+          36
+        ]
+      ],
+      "methods": {
+        "active": {
+          "agree": 115,
+          "ci95": [
+            0.5210059205500382,
+            0.6826802893427851
+          ],
+          "estimate": 0.6041666666666666,
+          "reverse": 15,
+          "ties": 350,
+          "undefined": 0
+        },
+        "confidence": {
+          "agree": 301,
+          "ci95": [
+            0.48866399485576706,
+            0.7526896490606168
+          ],
+          "estimate": 0.6302083333333334,
+          "reverse": 176,
+          "ties": 3,
+          "undefined": 0
+        },
+        "cwr": {
+          "agree": 0,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "estimate": 0.5,
+          "reverse": 0,
+          "ties": 480,
+          "undefined": 0
+        },
+        "direct": {
+          "agree": 243,
+          "ci95": [
+            0.5347609481987694,
+            0.7460952524038461
+          ],
+          "estimate": 0.6520833333333333,
+          "reverse": 97,
+          "ties": 140,
+          "undefined": 0
+        },
+        "graded": {
+          "agree": 214,
+          "ci95": [
+            0.5211483990147784,
+            0.7370054844187435
+          ],
+          "estimate": 0.6458333333333334,
+          "reverse": 74,
+          "ties": 192,
+          "undefined": 0
+        },
+        "present": {
+          "agree": 0,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "estimate": 0.5,
+          "reverse": 0,
+          "ties": 480,
+          "undefined": 0
+        },
+        "transformative": {
+          "agree": 142,
+          "ci95": [
+            0.47910986725091853,
+            0.6670565800969627
+          ],
+          "estimate": 0.584375,
+          "reverse": 61,
+          "ties": 277,
+          "undefined": 0
+        },
+        "vivid": {
+          "agree": 115,
+          "ci95": [
+            0.5210059205500382,
+            0.6826802893427851
+          ],
+          "estimate": 0.6041666666666666,
+          "reverse": 15,
+          "ties": 350,
+          "undefined": 0
+        },
+        "words": {
+          "agree": 314,
+          "ci95": [
+            0.5657485291413863,
+            0.8111330501064478
+          ],
+          "estimate": 0.7114583333333333,
+          "reverse": 111,
+          "ties": 55,
+          "undefined": 0
+        }
+      },
+      "reader_ties": 0,
+      "strict": 480
+    },
+    "vivid_both": {
+      "graded_minus": {
+        "active": {
+          "ci95": [
+            -0.04101964613970588,
+            0.1606774765931743
+          ],
+          "correct_lost_by_cut": 146,
+          "errors_avoided_by_cut": 73,
+          "estimate": 0.07373737373737377,
+          "undefined": 0
+        },
+        "confidence": {
+          "ci95": [
+            -0.1393843897921383,
+            0.13995738250153328
+          ],
+          "estimate": 0.008080808080808133,
+          "undefined": 0
+        },
+        "cwr": {
+          "ci95": [
+            -0.04101964613970588,
+            0.1606774765931743
+          ],
+          "estimate": 0.07373737373737377,
+          "undefined": 0
+        },
+        "direct": {
+          "ci95": [
+            -0.16390471813725488,
+            0.09621500600556997
+          ],
+          "estimate": -0.02323232323232316,
+          "undefined": 0
+        },
+        "present": {
+          "ci95": [
+            -0.04101964613970588,
+            0.1606774765931743
+          ],
+          "correct_lost_by_cut": 146,
+          "errors_avoided_by_cut": 73,
+          "estimate": 0.07373737373737377,
+          "undefined": 0
+        },
+        "transformative": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "correct_lost_by_cut": 0,
+          "errors_avoided_by_cut": 0,
+          "estimate": 0.0,
+          "undefined": 0
+        },
+        "vivid": {
+          "ci95": [
+            -0.04101964613970588,
+            0.1606774765931743
+          ],
+          "correct_lost_by_cut": 146,
+          "errors_avoided_by_cut": 73,
+          "estimate": 0.07373737373737377,
+          "undefined": 0
+        },
+        "words": {
+          "ci95": [
+            -0.268393690847594,
+            0.08840096005796577
+          ],
+          "estimate": -0.09292929292929286,
+          "undefined": 0
+        }
+      },
+      "higher_reader_grade_by_lower_reader_grade": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          231,
+          73
+        ],
+        [
+          0,
+          0,
+          0,
+          146,
+          45
+        ]
+      ],
+      "methods": {
+        "active": {
+          "agree": 0,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "estimate": 0.5,
+          "reverse": 0,
+          "ties": 495,
+          "undefined": 0
+        },
+        "confidence": {
+          "agree": 279,
+          "ci95": [
+            0.4320452213988241,
+            0.6892174369747899
+          ],
+          "estimate": 0.5656565656565656,
+          "reverse": 214,
+          "ties": 2,
+          "undefined": 0
+        },
+        "cwr": {
+          "agree": 0,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "estimate": 0.5,
+          "reverse": 0,
+          "ties": 495,
+          "undefined": 0
+        },
+        "direct": {
+          "agree": 203,
+          "ci95": [
+            0.4730022375633109,
+            0.710717827318819
+          ],
+          "estimate": 0.5969696969696969,
+          "reverse": 107,
+          "ties": 185,
+          "undefined": 0
+        },
+        "graded": {
+          "agree": 146,
+          "ci95": [
+            0.4589803538602941,
+            0.6606774765931743
+          ],
+          "estimate": 0.5737373737373738,
+          "reverse": 73,
+          "ties": 276,
+          "undefined": 0
+        },
+        "present": {
+          "agree": 0,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "estimate": 0.5,
+          "reverse": 0,
+          "ties": 495,
+          "undefined": 0
+        },
+        "transformative": {
+          "agree": 146,
+          "ci95": [
+            0.4589803538602941,
+            0.6606774765931743
+          ],
+          "estimate": 0.5737373737373738,
+          "reverse": 73,
+          "ties": 276,
+          "undefined": 0
+        },
+        "vivid": {
+          "agree": 0,
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "estimate": 0.5,
+          "reverse": 0,
+          "ties": 495,
+          "undefined": 0
+        },
+        "words": {
+          "agree": 300,
+          "ci95": [
+            0.5156548128669276,
+            0.7803311054397487
+          ],
+          "estimate": 0.6666666666666666,
+          "reverse": 135,
+          "ties": 60,
+          "undefined": 0
+        }
+      },
+      "reader_ties": 1,
+      "strict": 495
+    }
+  },
+  "levels": [
+    0,
+    8,
+    0,
+    22,
+    10
+  ],
+  "primary_sha256": "63a246098438658af3303fd4bf4775cb165ac5f1109c1a9e0e8ccd58d9a88913",
+  "script_sha256": "d73797855d3f65feef92e169566a0fb25db2574ac2111ab046a5adc40eb0f11a",
+  "status": "secondary_only_no_screen_change"
+}
