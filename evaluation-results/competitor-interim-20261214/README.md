@@ -17,6 +17,10 @@ all eight targeted criteria on the clean story and poem were already YES
 on both original readings. All stayed YES under both revisions despite
 wording changes. These judgments cannot tell whether the edits improved
 already-passing passages. The exception excerpt showed the same ceiling.
+In the [first round across twelve roots](../hbq-revision-utility-later-cycles-v1/README.md#first-round-was-there-a-failed-target-to-repair),
+23 of 48 original target judgments had documented tools-off execution.
+All 23 passed. Only two targets had that evidence across all three
+versions, one in the exception stratum. A repair rate is undefined.
 
 On [imagery pairs selected by a two-to-one reader majority](../hbq-poetry-confidence-reader-expansion-20261223/README.md#does-cwr-distinguish-poems-when-readers-agree),
 other readers agreed about 91% of the time on both opened panels. The

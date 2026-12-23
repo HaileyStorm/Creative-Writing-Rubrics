@@ -1,0 +1,170 @@
+{
+  "arm_order": [
+    "original",
+    "generic",
+    "cwr"
+  ],
+  "design_sha256": "e770510e5f7415859c104645ff97719a577be2f652e46fd218be7afabf4c0ac1",
+  "dispositions_sha256": "07bb0e64f19afa2e22fc096e99515859b91529ee1d4bb30aac73f20efd0bc8f2",
+  "forms": {
+    "excerpt": {
+      "generic_exception": true,
+      "targets": 17,
+      "tools_off_pairs": {
+        "generic/cwr": {
+          "YES/NO": 1,
+          "YES/YES": 4
+        },
+        "original/cwr": {
+          "YES/YES": 3
+        },
+        "original/generic": {
+          "YES/YES": 2
+        }
+      },
+      "tools_off_states": {
+        "cwr": {
+          "NO": 1,
+          "YES": 7
+        },
+        "generic": {
+          "YES": 9
+        },
+        "original": {
+          "YES": 7
+        }
+      },
+      "triples_by_tools_off_mask": {
+        "000": {
+          "YES/YES/YES": 2
+        },
+        "001": {
+          "YES/YES/YES": 1
+        },
+        "010": {
+          "YES/YES/YES": 3
+        },
+        "011": {
+          "NO/YES/NO": 1,
+          "YES/YES/YES": 3
+        },
+        "100": {
+          "YES/YES/YES": 3
+        },
+        "101": {
+          "YES/YES/YES": 2
+        },
+        "110": {
+          "YES/YES/YES": 1
+        },
+        "111": {
+          "YES/YES/YES": 1
+        }
+      }
+    },
+    "poem": {
+      "generic_exception": false,
+      "targets": 15,
+      "tools_off_pairs": {
+        "generic/cwr": {
+          "YES/YES": 3
+        },
+        "original/cwr": {
+          "YES/YES": 3
+        },
+        "original/generic": {
+          "YES/YES": 1
+        }
+      },
+      "tools_off_states": {
+        "cwr": {
+          "YES": 7
+        },
+        "generic": {
+          "YES": 3
+        },
+        "original": {
+          "YES": 9
+        }
+      },
+      "triples_by_tools_off_mask": {
+        "000": {
+          "YES/YES/YES": 2
+        },
+        "001": {
+          "YES/YES/YES": 2
+        },
+        "011": {
+          "YES/YES/YES": 2
+        },
+        "100": {
+          "YES/YES/YES": 6
+        },
+        "101": {
+          "YES/YES/YES": 2
+        },
+        "111": {
+          "YES/YES/YES": 1
+        }
+      }
+    },
+    "story": {
+      "generic_exception": false,
+      "targets": 16,
+      "tools_off_pairs": {
+        "generic/cwr": {
+          "YES/YES": 3
+        },
+        "original/cwr": {
+          "YES/YES": 3
+        },
+        "original/generic": {
+          "YES/YES": 2
+        }
+      },
+      "tools_off_states": {
+        "cwr": {
+          "YES": 8
+        },
+        "generic": {
+          "YES": 5
+        },
+        "original": {
+          "YES": 7
+        }
+      },
+      "triples_by_tools_off_mask": {
+        "000": {
+          "YES/YES/YES": 4
+        },
+        "001": {
+          "YES/YES/YES": 2
+        },
+        "011": {
+          "YES/YES/YES": 3
+        },
+        "100": {
+          "YES/YES/YES": 2
+        },
+        "101": {
+          "YES/YES/YES": 3
+        },
+        "110": {
+          "YES/YES/YES": 2
+        }
+      }
+    }
+  },
+  "manifest_sha256": "2bfa2df083cf3d39ccadac4a236665f10de62d73b3b72c541dee064b057f4ec7",
+  "packets": {
+    "semantic_rejected": 2,
+    "tools_off": 307,
+    "unadmitted_no_resend": 1,
+    "unproven": 374
+  },
+  "report_hashes": {
+    "p5-original-historical-admission-027": "509cb781315518c9336e130568b5d159550ac23dd1274bac9ad8189df4e423c5",
+    "p5-sol-terminal-admission-021": "e437aeffa95c6dbebe71642530b9ed1ce9dc4a9bfe97f4eadfc4441b85837328",
+    "p5-sol002-historical-admission-023": "4f2c8a8d9c5d1e1fe1fdae0091ef06f149c806bcfcd4a21898d22dfe69686315"
+  }
+}

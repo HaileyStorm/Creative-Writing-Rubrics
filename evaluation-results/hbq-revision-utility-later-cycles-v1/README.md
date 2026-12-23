@@ -100,6 +100,54 @@ A separate recount on a retained byte-identical copy matched target states,
 invariance, quote absences, voice scores and defect counts. This is a
 post-judgment join, not new blind grading or human feedback.
 
+## First round: was there a failed target to repair?
+
+Cycle 0 covers all twelve development roots. Of 48 intended feedback
+targets, **23 had an original judgment with documented tools-off
+execution. All 23 were YES.** Only one clean target and one exception
+target had that evidence for all three versions. Both stayed YES.
+There is no qualified original NO here from which to estimate a repair
+rate. Reporting zero percent repaired would misstate the denominator.
+
+| Four roots per form | Targets | Original with tools off | Original + CWR | Original + generic | Both revisions | All three |
+|---|---:|---:|---:|---:|---:|---:|
+| Story | 16 | 7 | 3 | 2 | 3 | 0 |
+| Poem | 15 | 9 | 3 | 1 | 3 | 1 |
+| Excerpt, generic execution exception | 17 | 7 | 3 | 2 | 5 | 1 |
+
+Each comparison column requires tools-off evidence for the named versions.
+Columns overlap. All nine original/CWR and five original/generic comparisons
+were YES/YES. The six clean revision pairs were also YES/YES. In the excerpt
+stratum four revision pairs were YES/YES and one point-of-view question
+received generic YES and CWR NO. The original's recorded NO lacked tools-off
+evidence, so this apparent generic repair does not qualify. The generic
+excerpt generation exception is separate from evaluation settings.
+
+**Coverage sensitivity.** Across the 48 original judgments, the 25 with
+unproven tool settings contained 24 YES and that one NO. Even if every
+unproven original were a failure, at most 15 of 31 clean targets and
+10 of 17 excerpt targets could have room for binary repair. Those are
+missing-qualification bounds, not imputations. A passing judgment still
+allows refinement of the writing. These observations neither establish
+that criticisms were unnecessary nor identify a superior editor.
+
+Of 684 planned Sol rubric packets in cycle 0, 307 were admitted with
+tools off documented and 374 admitted without that proof. Two rejected
+packets and one unadmitted no-resend packet were outside the target
+questions. All 144 target slots have saved judgments; only 63 have
+tools-off evidence. No partial bank was scored. Do not add the later
+cycles to these counts: they repeat three of these roots.
+
+The [aggregate](cycle-zero.json) records YES/NO patterns separately by
+three-bit qualification mask (original, generic, CWR; 1 means documented).
+Run `python -B cycle_zero.py OWNER_ROOT DISPOSITIONS_JSON` with the
+retained P5 owner directory and Sol disposition ledger. The analyzer
+matches the frozen design to feedback IDs, checks source hashes against
+the public texts, and joins manifest requests to three pinned admission
+reports and their records. A separate design-first lookup on retained
+copies reproduced every qualification pattern and pair count. This
+checks saved evidence, not native execution or human benefit.
+
 ## Evidence and limits
 
 This analysis reused the independently checked cached projection. It made zero native-admission, compiler/scorer, provider or human-target calls and added no votes. Original request identities, missing cells and historical qualifications are preserved. Native evidence supports the recorded local tools-off checks; backend identity, exact physical-contact cardinality and equal hidden compute are not independently established.
