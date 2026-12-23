@@ -1,0 +1,849 @@
+{
+  "draws": 4000,
+  "loader": "f1f2ce7268bfcc9b0131c810b6c1e2417d458b93f9c0826df837d0d1b31d5074",
+  "numpy": "2.5.2",
+  "panels": {
+    "chaudhuri-poetry-source-20261215": {
+      "best_binary_credit": 0.6839464882943144,
+      "ci95_reselecting_best": [
+        -0.01770028634092848,
+        0.10976569162544775
+      ],
+      "direct_counts": [
+        0,
+        3,
+        3,
+        4,
+        8,
+        7,
+        0
+      ],
+      "direct_minus_best": 0.058528428093645446,
+      "higher_reader_by_lower_reader": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          3,
+          5,
+          5,
+          2,
+          0
+        ],
+        [
+          0,
+          12,
+          7,
+          6,
+          9,
+          4,
+          0
+        ],
+        [
+          0,
+          24,
+          19,
+          23,
+          28,
+          21,
+          0
+        ],
+        [
+          0,
+          21,
+          19,
+          24,
+          35,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "methods": {
+        "at_least_2": {
+          "agree": 0,
+          "ci95_direct_minus": [
+            0.12042179896593676,
+            0.34441152597402597
+          ],
+          "correct_lost": 192,
+          "credit": 0.5,
+          "direct_minus": 0.24247491638795987,
+          "errors_hidden": 47,
+          "reverse": 0,
+          "ties": 299
+        },
+        "at_least_3": {
+          "agree": 65,
+          "ci95_direct_minus": [
+            0.030913567746686417,
+            0.2375929921142688
+          ],
+          "correct_lost": 127,
+          "credit": 0.6070234113712375,
+          "direct_minus": 0.1354515050167224,
+          "errors_hidden": 46,
+          "reverse": 1,
+          "ties": 233
+        },
+        "at_least_4": {
+          "agree": 102,
+          "ci95_direct_minus": [
+            0.008619949046095471,
+            0.17534950657894746
+          ],
+          "correct_lost": 90,
+          "credit": 0.6505016722408027,
+          "direct_minus": 0.09197324414715718,
+          "errors_hidden": 35,
+          "reverse": 12,
+          "ties": 185
+        },
+        "at_least_5": {
+          "agree": 130,
+          "ci95_direct_minus": [
+            -0.012238835725677884,
+            0.12186490748128732
+          ],
+          "correct_lost": 62,
+          "credit": 0.6839464882943144,
+          "direct_minus": 0.05852842809364549,
+          "errors_hidden": 27,
+          "reverse": 20,
+          "ties": 149
+        },
+        "at_least_6": {
+          "agree": 99,
+          "ci95_direct_minus": [
+            0.03298611111111105,
+            0.215034965034965
+          ],
+          "correct_lost": 93,
+          "credit": 0.6204013377926422,
+          "direct_minus": 0.12207357859531773,
+          "errors_hidden": 20,
+          "reverse": 27,
+          "ties": 173
+        },
+        "at_least_7": {
+          "agree": 0,
+          "ci95_direct_minus": [
+            0.12042179896593676,
+            0.34441152597402597
+          ],
+          "correct_lost": 192,
+          "credit": 0.5,
+          "direct_minus": 0.24247491638795987,
+          "errors_hidden": 47,
+          "reverse": 0,
+          "ties": 299
+        },
+        "canonical": {
+          "agree": 61,
+          "ci95_direct_minus": [
+            0.1453885371420158,
+            0.43080940226131886
+          ],
+          "credit": 0.45484949832775917,
+          "direct_minus": 0.28762541806020064,
+          "reverse": 88,
+          "ties": 150
+        },
+        "confidence": {
+          "agree": 162,
+          "ci95_direct_minus": [
+            0.058288597444957846,
+            0.35490665584415587
+          ],
+          "credit": 0.5418060200668896,
+          "direct_minus": 0.20066889632107024,
+          "reverse": 137,
+          "ties": 0
+        },
+        "direct": {
+          "agree": 192,
+          "ci95_direct_minus": [
+            0.0,
+            0.0
+          ],
+          "credit": 0.7424749163879598,
+          "direct_minus": 0.0,
+          "reverse": 47,
+          "ties": 60
+        },
+        "words": {
+          "agree": 210,
+          "ci95_direct_minus": [
+            -0.09398248028567177,
+            0.14655400877299868
+          ],
+          "credit": 0.7107023411371237,
+          "direct_minus": 0.03177257525083612,
+          "reverse": 84,
+          "ties": 5
+        }
+      },
+      "poems": 25,
+      "reader_ties": 1,
+      "strict": 299,
+      "undefined": 0
+    },
+    "on006648-imagery-expansion-20261217": {
+      "best_binary_credit": 0.5795755968169761,
+      "ci95_reselecting_best": [
+        -0.08425414364640882,
+        0.0234175950869824
+      ],
+      "direct_counts": [
+        0,
+        1,
+        1,
+        6,
+        10,
+        10,
+        0
+      ],
+      "direct_minus_best": -0.01458885941644561,
+      "higher_reader_by_lower_reader": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          6,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          5,
+          8,
+          8,
+          0
+        ],
+        [
+          0,
+          4,
+          1,
+          15,
+          31,
+          19,
+          0
+        ],
+        [
+          0,
+          4,
+          2,
+          29,
+          45,
+          32,
+          0
+        ],
+        [
+          0,
+          9,
+          2,
+          41,
+          68,
+          44,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "methods": {
+        "at_least_2": {
+          "agree": 0,
+          "ci95_direct_minus": [
+            -0.0351148322519386,
+            0.16573854313732966
+          ],
+          "correct_lost": 161,
+          "credit": 0.5,
+          "direct_minus": 0.0649867374005305,
+          "errors_hidden": 112,
+          "reverse": 0,
+          "ties": 377
+        },
+        "at_least_3": {
+          "agree": 18,
+          "ci95_direct_minus": [
+            -0.052197802197802234,
+            0.16028248641616294
+          ],
+          "correct_lost": 143,
+          "credit": 0.5119363395225465,
+          "direct_minus": 0.05305039787798409,
+          "errors_hidden": 103,
+          "reverse": 9,
+          "ties": 350
+        },
+        "at_least_4": {
+          "agree": 22,
+          "ci95_direct_minus": [
+            -0.020445901453224308,
+            0.1712707182320442
+          ],
+          "correct_lost": 139,
+          "credit": 0.48938992042440316,
+          "direct_minus": 0.07559681697612732,
+          "errors_hidden": 82,
+          "reverse": 30,
+          "ties": 325
+        },
+        "at_least_5": {
+          "agree": 87,
+          "ci95_direct_minus": [
+            -0.03324796112598468,
+            0.12670346642045927
+          ],
+          "correct_lost": 74,
+          "credit": 0.5185676392572944,
+          "direct_minus": 0.046419098143236075,
+          "errors_hidden": 39,
+          "reverse": 73,
+          "ties": 217
+        },
+        "at_least_6": {
+          "agree": 120,
+          "ci95_direct_minus": [
+            -0.08055555555555549,
+            0.04532967032967028
+          ],
+          "correct_lost": 41,
+          "credit": 0.5795755968169761,
+          "direct_minus": -0.014588859416445624,
+          "errors_hidden": 52,
+          "reverse": 60,
+          "ties": 197
+        },
+        "at_least_7": {
+          "agree": 0,
+          "ci95_direct_minus": [
+            -0.0351148322519386,
+            0.16573854313732966
+          ],
+          "correct_lost": 161,
+          "credit": 0.5,
+          "direct_minus": 0.0649867374005305,
+          "errors_hidden": 112,
+          "reverse": 0,
+          "ties": 377
+        },
+        "canonical": {
+          "agree": 18,
+          "ci95_direct_minus": [
+            -0.052197802197802234,
+            0.16028248641616294
+          ],
+          "credit": 0.5119363395225465,
+          "direct_minus": 0.05305039787798409,
+          "reverse": 9,
+          "ties": 350
+        },
+        "confidence": {
+          "agree": 223,
+          "ci95_direct_minus": [
+            -0.16169195881812623,
+            0.1101968721147567
+          ],
+          "credit": 0.5915119363395226,
+          "direct_minus": -0.026525198938992044,
+          "reverse": 154,
+          "ties": 0
+        },
+        "direct": {
+          "agree": 161,
+          "ci95_direct_minus": [
+            0.0,
+            0.0
+          ],
+          "credit": 0.5649867374005305,
+          "direct_minus": 0.0,
+          "reverse": 112,
+          "ties": 104
+        },
+        "words": {
+          "agree": 182,
+          "ci95_direct_minus": [
+            -0.14850410611565246,
+            0.19421684108875317
+          ],
+          "credit": 0.5411140583554377,
+          "direct_minus": 0.023872679045092837,
+          "reverse": 151,
+          "ties": 44
+        }
+      },
+      "poems": 28,
+      "reader_ties": 1,
+      "strict": 377,
+      "undefined": 0
+    },
+    "poetry-sensory-reader-20261216": {
+      "best_binary_credit": 0.5911680911680912,
+      "ci95_reselecting_best": [
+        -0.06717426381605483,
+        0.04896142433234418
+      ],
+      "direct_counts": [
+        0,
+        1,
+        2,
+        3,
+        11,
+        10,
+        0
+      ],
+      "direct_minus_best": 0.01851851851851849,
+      "higher_reader_by_lower_reader": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          6,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          4,
+          3,
+          18,
+          14,
+          0
+        ],
+        [
+          0,
+          7,
+          16,
+          15,
+          55,
+          38,
+          0
+        ],
+        [
+          0,
+          10,
+          19,
+          16,
+          72,
+          45,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "methods": {
+        "at_least_2": {
+          "agree": 0,
+          "ci95_direct_minus": [
+            -0.010449329926941864,
+            0.2159772251917267
+          ],
+          "correct_lost": 162,
+          "credit": 0.5,
+          "direct_minus": 0.10968660968660969,
+          "errors_hidden": 85,
+          "reverse": 0,
+          "ties": 351
+        },
+        "at_least_3": {
+          "agree": 20,
+          "ci95_direct_minus": [
+            -0.029940119760479056,
+            0.19970414201183428
+          ],
+          "correct_lost": 142,
+          "credit": 0.51994301994302,
+          "direct_minus": 0.08974358974358974,
+          "errors_hidden": 79,
+          "reverse": 6,
+          "ties": 325
+        },
+        "at_least_4": {
+          "agree": 58,
+          "ci95_direct_minus": [
+            -0.06250913742690058,
+            0.15829217987450617
+          ],
+          "correct_lost": 104,
+          "credit": 0.5626780626780626,
+          "direct_minus": 0.04700854700854701,
+          "errors_hidden": 71,
+          "reverse": 14,
+          "ties": 279
+        },
+        "at_least_5": {
+          "agree": 83,
+          "ci95_direct_minus": [
+            -0.03115727002967361,
+            0.13283582089552237
+          ],
+          "correct_lost": 79,
+          "credit": 0.5569800569800569,
+          "direct_minus": 0.05270655270655271,
+          "errors_hidden": 42,
+          "reverse": 43,
+          "ties": 225
+        },
+        "at_least_6": {
+          "agree": 117,
+          "ci95_direct_minus": [
+            -0.0341271681150205,
+            0.07544938370235119
+          ],
+          "correct_lost": 45,
+          "credit": 0.5911680911680912,
+          "direct_minus": 0.018518518518518517,
+          "errors_hidden": 32,
+          "reverse": 53,
+          "ties": 181
+        },
+        "at_least_7": {
+          "agree": 0,
+          "ci95_direct_minus": [
+            -0.010449329926941864,
+            0.2159772251917267
+          ],
+          "correct_lost": 162,
+          "credit": 0.5,
+          "direct_minus": 0.10968660968660969,
+          "errors_hidden": 85,
+          "reverse": 0,
+          "ties": 351
+        },
+        "canonical": {
+          "agree": 25,
+          "ci95_direct_minus": [
+            -0.04042219614824406,
+            0.18693498261834987
+          ],
+          "credit": 0.5341880341880342,
+          "direct_minus": 0.0754985754985755,
+          "reverse": 1,
+          "ties": 325
+        },
+        "confidence": {
+          "agree": 242,
+          "ci95_direct_minus": [
+            -0.19910937054462508,
+            0.04559838104381217
+          ],
+          "credit": 0.6923076923076923,
+          "direct_minus": -0.08262108262108261,
+          "reverse": 107,
+          "ties": 2
+        },
+        "direct": {
+          "agree": 162,
+          "ci95_direct_minus": [
+            0.0,
+            0.0
+          ],
+          "credit": 0.6096866096866097,
+          "direct_minus": 0.0,
+          "reverse": 85,
+          "ties": 104
+        },
+        "words": {
+          "agree": 166,
+          "ci95_direct_minus": [
+            -0.10237388724035612,
+            0.2522447316050393
+          ],
+          "credit": 0.5398860398860399,
+          "direct_minus": 0.0698005698005698,
+          "reverse": 138,
+          "ties": 47
+        }
+      },
+      "poems": 27,
+      "reader_ties": 0,
+      "strict": 351,
+      "undefined": 0
+    },
+    "porter-machery-poetry-source-20261216": {
+      "best_binary_credit": 0.5,
+      "ci95_reselecting_best": [
+        -0.3571886446886447,
+        0.0
+      ],
+      "direct_counts": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        1,
+        0
+      ],
+      "direct_minus_best": -0.13333333333333336,
+      "higher_reader_by_lower_reader": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          5,
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          3,
+          6,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "methods": {
+        "at_least_2": {
+          "agree": 0,
+          "ci95_direct_minus": [
+            -0.35714285714285715,
+            0.11257211538461569
+          ],
+          "correct_lost": 13,
+          "credit": 0.5,
+          "direct_minus": -0.13333333333333333,
+          "errors_hidden": 25,
+          "reverse": 0,
+          "ties": 45
+        },
+        "at_least_3": {
+          "agree": 4,
+          "ci95_direct_minus": [
+            -0.3333333333333333,
+            0.07317073170731703
+          ],
+          "correct_lost": 9,
+          "credit": 0.4888888888888889,
+          "direct_minus": -0.12222222222222222,
+          "errors_hidden": 20,
+          "reverse": 5,
+          "ties": 36
+        },
+        "at_least_4": {
+          "agree": 5,
+          "ci95_direct_minus": [
+            -0.17073973042362006,
+            0.1282051282051282
+          ],
+          "correct_lost": 8,
+          "credit": 0.37777777777777777,
+          "direct_minus": -0.011111111111111112,
+          "errors_hidden": 9,
+          "reverse": 16,
+          "ties": 24
+        },
+        "at_least_5": {
+          "agree": 7,
+          "ci95_direct_minus": [
+            -0.15476190476190477,
+            0.12202743902439057
+          ],
+          "correct_lost": 6,
+          "credit": 0.3888888888888889,
+          "direct_minus": -0.022222222222222223,
+          "errors_hidden": 8,
+          "reverse": 17,
+          "ties": 21
+        },
+        "at_least_6": {
+          "agree": 3,
+          "ci95_direct_minus": [
+            -0.34624999999999995,
+            0.16249999999999998
+          ],
+          "correct_lost": 10,
+          "credit": 0.4666666666666667,
+          "direct_minus": -0.1,
+          "errors_hidden": 19,
+          "reverse": 6,
+          "ties": 36
+        },
+        "at_least_7": {
+          "agree": 0,
+          "ci95_direct_minus": [
+            -0.35714285714285715,
+            0.11257211538461569
+          ],
+          "correct_lost": 13,
+          "credit": 0.5,
+          "direct_minus": -0.13333333333333333,
+          "errors_hidden": 25,
+          "reverse": 0,
+          "ties": 45
+        },
+        "canonical": {
+          "agree": 8,
+          "ci95_direct_minus": [
+            -0.10263157894736842,
+            0.3250892857142861
+          ],
+          "credit": 0.25555555555555554,
+          "direct_minus": 0.1111111111111111,
+          "reverse": 30,
+          "ties": 7
+        },
+        "confidence": {
+          "agree": 14,
+          "ci95_direct_minus": [
+            -0.14102564102564097,
+            0.2857589285714287
+          ],
+          "credit": 0.3111111111111111,
+          "direct_minus": 0.05555555555555555,
+          "reverse": 31,
+          "ties": 0
+        },
+        "direct": {
+          "agree": 13,
+          "ci95_direct_minus": [
+            0.0,
+            0.0
+          ],
+          "credit": 0.36666666666666664,
+          "direct_minus": 0.0,
+          "reverse": 25,
+          "ties": 7
+        },
+        "words": {
+          "agree": 21,
+          "ci95_direct_minus": [
+            -0.38157894736842096,
+            0.125
+          ],
+          "credit": 0.4666666666666667,
+          "direct_minus": -0.1,
+          "reverse": 24,
+          "ties": 0
+        }
+      },
+      "poems": 10,
+      "reader_ties": 0,
+      "strict": 45,
+      "undefined": 0
+    }
+  },
+  "script": "171cbb6373fe83b51d1d26608b0a68fa3528840415420ffff041732d3dad2972",
+  "seed": 20261223
+}

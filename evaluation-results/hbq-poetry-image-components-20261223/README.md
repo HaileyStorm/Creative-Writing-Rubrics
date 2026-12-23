@@ -37,6 +37,43 @@ Chaudhuri gives the clearest example of information lost in aggregation. Droppin
 
 Equality is literal string equality within a poem, ignoring duplicate copies of the same quote. Different excerpts can refer to the same image, and one passage can support two valid judgments. A reference without an exact quote can still be valid. Neither reuse nor its absence proves evidential quality or independence.
 
+## Does preserving more vividness levels improve ordering?
+
+Sometimes. On Chaudhuri, converting the direct 1–7 vividness rating to
+“at least 5” erased 62 correct orders and 27 reversals. Keeping the finer
+distinctions gained (62 − 27)/(2 × 299) = .0585 credit. On the on006648
+expansion, a cutoff of 6 erased 41 correct orders but hid 52 errors.
+The extra distinctions there cost .0146. More discrimination can expose
+mistakes as well as recover information.
+
+| Panel | Poems / strict pairs | Direct credit (ties) | Best binary cutoff in hindsight | Correct lost / errors hidden | Direct − best binary [95% range] |
+|---|---:|---:|---:|---:|---:|
+| Chaudhuri | 25 / 299 | .7425 (60) | ≥5: .6839 | 62 / 27 | +.0585 [−.0177, .1098] |
+| Porter–Machery, no framing | 10 / 45 | .3667 (7) | ≥2 or ≥7: .5000 | 13 / 25 | −.1333 [−.3572, .0000] |
+| on006648 sensory | 27 / 351 | .6097 (104) | ≥6: .5912 | 45 / 32 | +.0185 [−.0672, .0490] |
+| on006648 expansion | 28 / 377 | .5650 (104) | ≥6: .5796 | 41 / 52 | −.0146 [−.0843, .0234] |
+
+All 90 direct ratings fell between 2 and 6. The two best Porter–Machery
+cuts therefore **tie every pair**. Even its best nonconstant split (≥3,
+.4889) fell below half credit. No ranking improvement follows from avoiding
+a reversal by withholding all distinctions.
+
+The six cutoffs recode the same direct response. They do not simulate a new
+binary prompt or isolate why CWR's six other questions behaved differently.
+The best cutoff uses the same reader outcomes it is evaluated against. Each
+of 4,000 poem resamples per panel reselects the best cutoff on that draw;
+the reported percentile ranges describe sensitivity to poem selection, not
+out-of-sample performance. No draw was undefined. Reader means and judgments
+remain fixed. Chaudhuri and the expansion each excluded one reader tie.
+All 25 Chaudhuri poems qualify because applicability of the two CWR image
+questions is not required for this comparison.
+
+[Full partitions and 7×7 rating tables](vividness-resolution.json) ·
+[Analyzer](vividness_resolution.py). Rows index the direct score of the poem
+with the higher reader mean and columns the lower, both from 1 to 7. With
+the retained inputs below, run
+`python -B vividness_resolution.py LIVE STUDIES NEW_OUTPUT.json`.
+
 ## Do the highlighted words predict reader ratings better?
 
 **No observed gain on any panel.** We kept only words cited by the
