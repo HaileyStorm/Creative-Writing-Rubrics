@@ -36,6 +36,11 @@ The intervals condition on the selected stories and their observed pooled human 
 
 ## Transfer of the PsychDepth scoring rules (23 December follow-up)
 
+The [absolute score comparison](../psychdepth-strategy-20261223/README.md#does-the-calibration-transfer-without-refitting)
+found higher mean absolute error for both focused projections than
+for full CWR on both axes after applying PsychDepth scale mappings
+without refitting. The ordering results below measure a different property.
+
 The [balanced and weakest-area rules](../psychdepth-strategy-20261223/README.md#does-focusing-on-psychological-depth-help)
 were applied without refitting to the 30 previously analyzed stories.
 Balanced improved both point estimates, but neither paired interval rules

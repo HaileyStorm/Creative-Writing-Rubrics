@@ -224,3 +224,70 @@ The [aggregate](calibration.json) gives mapped score bins, mean-target
 pair points (distinct from individual-reader credit), and all deletion
 ranges. A separate weighted polynomial fit matched all eight MAEs and
 every paired deletion range.
+
+## Does the calibration transfer without refitting?
+
+**The pooled score's lower error did not transfer.** On the
+[30 previously opened Dryad development stories](../hbq-dryad-sol-dev30-development-20261023/README.md),
+pooled error exceeded full CWR error by .043 points for writing quality
+and .190 for enjoyment. Neither paired range excludes an advantage in
+the other direction. The improvement in rank correlation reported
+earlier does not imply accurate scores.
+
+We fit the same nonnegative lines on all 51 PsychDepth stories, weighting
+premises equally. We clipped predictions to 1–5 and converted to Dryad's
+1–9 endpoints with twice the prediction minus one. No Dryad rating set
+a coefficient. The two targets are pooled means from 362 rating events;
+neither asks directly about psychological depth. Equal endpoint spacing
+and comparable judgments across sources are assumptions under test.
+
+| Source of prediction | Writing MAE | Enjoyment MAE | Writing / enjoyment bias | Ties / 435 |
+|---|---:|---:|---:|---:|
+| PsychDepth mean | 1.103 | .911 | −.047 / +.100 | 435 |
+| PsychDepth median | 1.119 | .919 | −.293 / −.146 | 435 |
+| Fixed midpoint 5 | 1.103 | .921 | +.107 / +.254 | 435 |
+| Word count | 1.450 | 1.223 | −1.162 / −1.015 | 6 |
+| Full CWR | 1.059 | .862 | −.024 / +.123 | 0 |
+| Balanced facets | 1.064 | 1.006 | +.542 / +.689 | 17 |
+| Pooled answers | 1.102 | 1.052 | +.572 / +.719 | 13 |
+
+All seven predictors covered 30/30 stories. None hit 1 or 9. Bias is
+prediction minus observed mean. Full CWR was closer than pooling on
+16/30 stories for writing and 18/30 for enjoyment. Balanced was closer
+than pooling on 21 and 22. Pooled minus balanced MAE was +.037
+[+.014, +.060] and +.047 [+.014, +.085], respectively.
+
+### Does an overall offset explain the difference?
+
+As a follow-up, subtract one story's score from the other's and compare
+that signed gap with the reader gap. Mean absolute gap error over 435
+pairs is unchanged by adding a constant to every prediction.
+
+| Pooled minus full error | Writing | Enjoyment |
+|---|---:|---:|
+| Absolute scores | +.043 [−.243, +.323] | +.190 [−.090, +.457] |
+| Between-story gaps | −.021 [−.304, +.245] | +.015 [−.273, +.287] |
+
+The gap comparison has no consistent winner. Brackets are pointwise
+95% percentiles of 10,000 shared story resamples with fixed fits and
+reader means. Each distinct story pair gets the product of its two
+multiplicities. These ranges omit training uncertainty, shared evaluators,
+topic dependence and selection. The original selected-100 study's holds
+and requirements are unchanged.
+
+### Repeat drift on a different panel
+
+Dryad lacks matched repeat grades here. On the [three P2 repeat stories](../hbq-p2-repeatability-pooled-20261115/README.md#do-the-focused-depth-scores-repeat),
+the same mappings imply mean / maximum absolute changes on a 1–9 scale
+of .014 / .016 for full CWR, .087 / .262 for balanced and .103 / .309
+for pooled. These follow directly from the published score changes
+because each line has positive slope and stays inside the endpoints
+across the entire score range. All three rankings remained stable on
+all three pairs. Only one story changed either focused score. These
+estimates cannot establish repeatability on Dryad.
+
+Run `python -B transport.py VISUAL_ROOT REPLAY_JSON RETAINED_ROOT` with
+the calibration and Dryad transfer inputs. The [reproducer](transport.py)
+and [aggregate](transport.json) use the exposed DEV panel only; intervals
+are stored as point, lower, upper. No additional judgments, PDS scores
+on Dryad, or independent confirmation. Keep the mapping experimental.

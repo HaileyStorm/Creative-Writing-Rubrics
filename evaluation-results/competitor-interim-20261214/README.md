@@ -58,6 +58,13 @@ adapted PDS. The advantage over PDS changed sign in deletion checks.
 Pooled predictions tied 12/110 pairs, had no endpoint scores, and
 lack matched repeat grades. Only the calibration fit was held out.
 
+That lower error [did not carry over to Dryad without refitting](../psychdepth-strategy-20261223/README.md#does-the-calibration-transfer-without-refitting).
+On 30/30 development stories, pooled versus full CWR error was
+1.102 versus 1.059 for writing and 1.052 versus .862 for enjoyment
+on a 1–9 scale. Both paired ranges included zero. Pooled tied 13/435
+pairs versus none for full CWR. Neither reached a scale endpoint.
+The separate three-story P2 repeat showed greater pooled drift.
+
 PsychDepth's 110 within-prompt comparisons describe observed score
 orders. Only one pair passed the stricter report comparison: the other
 109 differed in applicability. Even with hindsight, [a fixed set of six
