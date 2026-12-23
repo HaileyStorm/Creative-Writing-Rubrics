@@ -13,6 +13,7 @@ import json
 import math
 from pathlib import Path
 import re
+import sys
 from typing import Any, Mapping, Sequence
 
 from .core import HBQError
@@ -187,6 +188,41 @@ def _structure(report: Mapping[str, Any]) -> dict[str, Any]:
     }
 
 
+def _weight_adjustments(report: Mapping[str, Any]) -> dict | None:
+    """Read effective overrides, not profile labels or rounded leaf weights."""
+    audit = report.get("weight_profile")
+    if (not isinstance(audit, Mapping) or type(audit.get("materialization_version")) is not int
+            or audit["materialization_version"] != 1 or audit.get("bundle_id") != report["bundle_id"]):
+        return None
+    fields = {
+        "domain_weights": (("domain_id",), "effective_points"),
+        "component_weights": (("domain_id", "module_id"), "effective_weight"),
+        "group_weights": (("group_id",), "effective_weight"),
+        "question_weights": (("question_id",), "effective_weight"),
+        "penalty_caps": (("module_id",), "effective_cap_points"),
+    }
+    effective = audit.get("effective")
+    if not isinstance(effective, Mapping) or effective.keys() != fields.keys():
+        return None
+    values = {}
+    for collection, (ids, field) in fields.items():
+        if not isinstance(effective[collection], list):
+            return None
+        for row in effective[collection]:
+            if not isinstance(row, Mapping):
+                return None
+            key = (collection, *(row.get(k) for k in ids))
+            if any(not isinstance(k, str) or not k for k in key) or key in values:
+                return None
+            value = row.get(field)
+            if type(value) not in (float, int) or not 0 <= value <= sys.float_info.max:
+                return None
+            if field == "effective_weight" and value == 0:
+                return None
+            values[key] = value
+    return values if audit.get("identity") is (not values) else None
+
+
 def comparison_visible_differences(left: Mapping[str, Any], right: Mapping[str, Any]) -> dict[str, Any]:
     """Describe differing report-visible structures without changing comparison results.
 
@@ -201,6 +237,8 @@ def comparison_visible_differences(left: Mapping[str, Any], right: Mapping[str, 
                                 "task_contract", "domains", "penalties", "hard_gates")
               if a[name] != b[name]]
     fields.extend(name for name in ("scoring_policy", "scoring_context") if left.get(name) != right.get(name))
+    if _weight_adjustments(left) != _weight_adjustments(right):
+        fields.append("weight_profile")
     return {"policy": "visible_comparison_differences_v1", "left_bundle_id": left["bundle_id"],
             "right_bundle_id": right["bundle_id"], "different_fields": fields}
 
@@ -314,6 +352,7 @@ def interval_comparison(
     left: Mapping[str, Any], right: Mapping[str, Any], *,
     comparison_context_sha256: str | None = None,
     require_matching_coverage_policy: bool = False,
+    require_matching_weight_audit: bool = False,
 ) -> dict[str, Any]:
     """Compare compatible eligible report bounds with strict separation.
 
@@ -343,6 +382,13 @@ def interval_comparison(
         result.update(policy=MATCHING_COVERAGE_POLICY,
                       left_coverage_threshold_policy=left_policy,
                       right_coverage_threshold_policy=right_policy)
+    if require_matching_weight_audit:
+        left_weights, right_weights = _weight_adjustments(left), _weight_adjustments(right)
+        result.update(policy="strict_interval_comparison_weight_audit_v1",
+                      compatibility_basis="report_visible_structure_and_recorded_weight_adjustments",
+                      require_matching_coverage_policy=require_matching_coverage_policy,
+                      left_weight_audit_available=left_weights is not None,
+                      right_weight_audit_available=right_weights is not None)
     if not a["eligible"] or not b["eligible"]:
         result.update(relation="INELIGIBLE", reason="hard_gate_invalid_or_unresolved")
     elif any(not report.get("standard") or not report.get("bundle_version") for report in (left, right)):
@@ -361,6 +407,10 @@ def interval_comparison(
         result.update(relation="INCOMPARABLE", reason="coverage_threshold_policy_unavailable")
     elif require_matching_coverage_policy and left_policy != right_policy:
         result.update(relation="INCOMPARABLE", reason="coverage_threshold_policy_differs")
+    elif require_matching_weight_audit and (left_weights is None or right_weights is None):
+        result.update(relation="INCOMPARABLE", reason="weight_audit_unavailable")
+    elif require_matching_weight_audit and left_weights != right_weights:
+        result.update(relation="INCOMPARABLE", reason="effective_weight_adjustments_differ")
     elif any(report["status"] != "SCORED" for report in (left, right)):
         result.update(reason="report_status_not_scored")
     elif any(item["scalar_interval"]["observed"] is None for item in (a, b)):
@@ -415,10 +465,12 @@ def rounding_aware_readiness(report: Mapping[str, Any], *, threshold: float | No
 
 def rounding_aware_comparison(left: Mapping[str, Any], right: Mapping[str, Any], *,
                               comparison_context_sha256: str | None = None,
-                              require_matching_coverage_policy: bool = False) -> dict[str, Any]:
+                              require_matching_coverage_policy: bool = False,
+                              require_matching_weight_audit: bool = False) -> dict[str, Any]:
     """Conservatively compare reported bounds, preserving all historical gates."""
     saved = interval_comparison(left, right, comparison_context_sha256=comparison_context_sha256,
-                                require_matching_coverage_policy=require_matching_coverage_policy)
+                                require_matching_coverage_policy=require_matching_coverage_policy,
+                                require_matching_weight_audit=require_matching_weight_audit)
     a, b = _rounding_interval(left), _rounding_interval(right)
     relation, reason = saved["relation"], saved["reason"]
     if relation in {"LEFT_ABOVE", "RIGHT_ABOVE"}:
@@ -426,7 +478,8 @@ def rounding_aware_comparison(left: Mapping[str, Any], right: Mapping[str, Any],
                      else b["lower"] > a["upper"])
         if not separated:
             relation, reason = "INCONCLUSIVE", "rounding_enclosures_overlap_or_touch"
-    return {"policy": ("four_decimal_rounding_comparison_matching_coverage_v1"
+    return {"policy": ("four_decimal_rounding_comparison_weight_audit_v1" if require_matching_weight_audit
+                       else "four_decimal_rounding_comparison_matching_coverage_v1"
                        if require_matching_coverage_policy else "four_decimal_rounding_comparison_v1"),
             "assumption": "final_bounds_rounded_to_four_decimals_by_cwr_scorer",
             "left_unrounded_interval_enclosure": a, "right_unrounded_interval_enclosure": b,
@@ -445,6 +498,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--comparison-context-sha256", help="Caller attests both reports share this frozen context")
     parser.add_argument("--require-matching-coverage-policy", action="store_true",
                         help="Require matching supported coverage policies, interpreting absent metadata as historical")
+    parser.add_argument("--require-matching-weight-audit", action="store_true",
+                        help="Require matching effective adjustments in both saved weight profiles")
     args = parser.parse_args(argv)
     try:
         report_bytes = args.report.read_bytes()
@@ -463,11 +518,13 @@ def main(argv: Sequence[str] | None = None) -> int:
             output["comparison"] = interval_comparison(
                 report, other, comparison_context_sha256=args.comparison_context_sha256,
                 require_matching_coverage_policy=args.require_matching_coverage_policy,
+                require_matching_weight_audit=args.require_matching_weight_audit,
             )
             if args.rounding_aware:
                 output["rounding_aware_comparison"] = rounding_aware_comparison(
                     report, other, comparison_context_sha256=args.comparison_context_sha256,
                     require_matching_coverage_policy=args.require_matching_coverage_policy,
+                    require_matching_weight_audit=args.require_matching_weight_audit,
                 )
             if args.explain:
                 output["comparison_visible_differences"] = comparison_visible_differences(report, other)
@@ -475,6 +532,8 @@ def main(argv: Sequence[str] | None = None) -> int:
                 output["comparison_question_differences"] = comparison_question_differences(report, other)
             if args.explain_support:
                 output["comparison_assessed_support"] = comparison_assessed_support(report, other)
+        elif args.require_matching_weight_audit:
+            raise HBQError("--require-matching-weight-audit requires --compare")
         elif args.require_matching_coverage_policy:
             raise HBQError("--require-matching-coverage-policy requires --compare")
         elif args.explain:

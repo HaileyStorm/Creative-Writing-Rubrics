@@ -8,8 +8,41 @@ from hbqrs.cli import main
 from hbqrs.core import compile_bundle, compiled_questions, load_bundles, load_modules, resolve_bundle, score_bundle
 from hbqrs.longform import normalize_score_result
 from hbqrs.readiness import workflow_scorer_readiness
-from hbqrs.decision_readiness import decision_readiness
+from hbqrs.decision_readiness import decision_readiness, interval_comparison, main as readiness_main
+from hbqrs.weights import materialize_weight_profile
 from test_html_report import _report
+
+
+def test_weight_audit_distinguishes_penalties_hidden_by_display_rounding(
+        modules, bundle_by_id, tmp_path, capsys):
+    bundle = bundle_by_id["prose.short_story"]
+    compiled = compile_bundle(modules, bundle)
+    ids = [r["question"]["id"] for r in compiled["penalty_groups"][0]["questions"]]
+    bank = [dict(question_id=r["question"]["id"], confidence=1, evidence=[], note="Synthetic",
+                 verdict="NO" if r["question"]["id"] == ids[0] else "YES")
+            for r in compiled_questions(compiled)]
+    reports, paths = [], []
+    for name, weight in (("left", 0.0000006), ("right", 0.0000014)):
+        profile = dict(profile_id="same-name", profile_version=1, question_weights=[
+            dict(question_id=q, weight=weight if q == ids[0] else 0.000001) for q in ids])
+        m, b, audit = materialize_weight_profile(modules, bundle, profile)
+        report = dict(score_bundle(m, b, bank), weight_profile=audit)
+        path = tmp_path / (name + ".json")
+        path.write_text(json.dumps(report), encoding="utf-8")
+        reports.append(report)
+        paths.append(str(path))
+    assert interval_comparison(*reports)["relation"] == "LEFT_ABOVE"
+    readiness_main([paths[0], "--compare", paths[1], "--explain", "--rounding-aware",
+                    "--require-matching-weight-audit", "--require-matching-coverage-policy"])
+    output = json.loads(capsys.readouterr().out)
+    assert output["comparison_visible_differences"]["different_fields"] == ["weight_profile"]
+    assert output["comparison"]["reason"] == "effective_weight_adjustments_differ"
+    assert output["rounding_aware_comparison"]["relation"] == "INCOMPARABLE"
+    other = deepcopy(reports[0])
+    other["weight_profile"]["effective"]["question_weights"].reverse()
+    assert interval_comparison(reports[0], other, require_matching_weight_audit=True)["relation"] == "INCONCLUSIVE"
+    del other["weight_profile"]
+    assert interval_comparison(reports[0], other, require_matching_weight_audit=True)["reason"] == "weight_audit_unavailable"
 
 
 def test_threshold_rejects_contradictory_point_but_preserves_bounds_without_observation():

@@ -318,6 +318,20 @@ different full-precision weight configurations can therefore have identical
 visible weights, especially when weights are very small; even their relative
 influence can differ substantially. A compatible result or an empty
 `--explain-questions` list does not prove identical underlying weights.
+When both reports include the scorer's version 1 weight audit, use
+`python -m hbqrs.decision_readiness LEFT --compare RIGHT --require-matching-weight-audit --explain`.
+This optional `strict_interval_comparison_weight_audit_v1` policy requires
+matching recorded effective domain, component, group, question and penalty
+adjustments. It ignores profile names and override order. A missing or
+unsupported audit, or different adjustments, makes the pair incomparable.
+It works with both the matching coverage and rounding-aware options.
+Without the flag, the historical decision is unchanged. The explanation
+now lists `weight_profile` for differing effective adjustments or when
+only one audit is usable.
+
+For example, penalty question weights 0.0000006 and 0.0000014 both display
+as 0.000001. The audit can distinguish those overrides. It cannot verify
+the report, recover unmodified registry weights or prove identical inputs.
 For comparisons that require that guarantee, independently verify matching
 full-precision effective scoring inputs or their trusted frozen binding;
 the comparator cannot reconstruct those weights from rounded reports.
