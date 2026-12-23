@@ -1,0 +1,120 @@
+{
+  "canonical_rows_confidence_columns_match_tie_opposition": [
+    [
+      58,
+      0,
+      0
+    ],
+    [
+      134,
+      33,
+      190
+    ],
+    [
+      0,
+      0,
+      53
+    ]
+  ],
+  "draws": 5000,
+  "inputs": {
+    "prediction_sha256": "82a2e17c5064590ce0490c08b09c827bf205d8eb6f4bb763b7fbd0c5cc21b032",
+    "reference_sha256": "0d8742afe2d30503900fcd3801ee41a485e54ac6916818cfde50e8a1ddccb3b7",
+    "selection_sha256": "bc1e58b1e9aaecb257473937213f31249d5dbd72d978abf50ccec0fa5d6f69d1"
+  },
+  "methods": {
+    "canonical": {
+      "high": 28,
+      "low": 0,
+      "match": 58,
+      "opposition": 53,
+      "tie": 357
+    },
+    "confidence": {
+      "high": 28,
+      "low": 0,
+      "match": 192,
+      "opposition": 243,
+      "tie": 33
+    },
+    "direct": {
+      "high": 25,
+      "low": 0,
+      "match": 80,
+      "opposition": 90,
+      "tie": 298
+    },
+    "shorter": {
+      "match": 239,
+      "opposition": 219,
+      "tie": 10
+    }
+  },
+  "point_and_story_percentiles": {
+    "credit_canonical": [
+      0.505342,
+      0.427617,
+      0.587336
+    ],
+    "credit_confidence": [
+      0.445513,
+      0.315673,
+      0.578652
+    ],
+    "credit_confidence_minus_canonical": [
+      -0.059829,
+      -0.166667,
+      0.0475
+    ],
+    "credit_confidence_minus_direct": [
+      -0.043803,
+      -0.136261,
+      0.055076
+    ],
+    "credit_confidence_minus_shorter": [
+      -0.075855,
+      -0.275378,
+      0.115476
+    ],
+    "credit_direct": [
+      0.489316,
+      0.389888,
+      0.584061
+    ],
+    "credit_shorter": [
+      0.521368,
+      0.393593,
+      0.655435
+    ],
+    "mae_canonical": [
+      0.243101,
+      0.206039,
+      0.279876
+    ],
+    "mae_confidence": [
+      0.227568,
+      0.190618,
+      0.264877
+    ],
+    "mae_confidence_minus_canonical": [
+      -0.015533,
+      -0.019522,
+      -0.011783
+    ],
+    "mae_confidence_minus_direct": [
+      0.002959,
+      -0.011605,
+      0.022309
+    ],
+    "mae_direct": [
+      0.224609,
+      0.184784,
+      0.263895
+    ]
+  },
+  "repeat_grading": null,
+  "seed": 5401,
+  "stories": 32,
+  "strict_pairs": 468,
+  "usable": 5000
+}

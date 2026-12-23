@@ -43,3 +43,18 @@ This comparison was chosen after the results were known; the direct-tie subset i
 Resampling the 32 stories 5,000 times gives a conditional 95% percentile interval of **−0.132 to +0.048** for confidence-tie-break minus canonical-tie-break credit; the observed difference is −0.0406. For canonical tie-break minus direct alone, the interval is **−0.011 to +0.017**, around an observed +0.0021. These intervals include both directions. They condition on the observed reader means and selected panel: readers may be shared across stories, and source selection and reference uncertainty are not resampled. They do not establish a general effect, causal mechanism, or candidate improvement.
 
 The [aggregate](verdict-confidence-bootstrap.json) records the seed and resampling rules. With the same private inputs, run `python verdict_confidence_bootstrap.py --analysis verdict_vs_confidence.py --prediction PRIVATE_PREDICTIONS.json --selection PRIVATE_SELECTION.json --reference PRIVATE_REFERENCE.csv`. It reuses the pinned matched analysis and resamples whole stories, rather than treating their pairs as independent observations.
+
+### Where the standalone projection lost agreement
+
+Confidence preserved all 58 correct and 53 incorrect strict canonical rankings. Of the **357 canonical ties**, it agreed with readers on 134, disagreed on 190 and left 33 tied. Those new distinctions account for the entire loss: (134 − 190) / (2 × 468) = −0.0598. In the [IDEST holdout](../hbq-idest-comprehensibility-holdout-20261214/README.md), the same projection resolved more ties correctly than incorrectly. The natural-story study's prediction freezer called the IDEST holdout projection function (source SHA-256 `717f84b696cc389a9fa228e930d3fb4bbf191c863caf1d9c377679e3e7d5e427`). Reader clarity and comprehensibility, prompts, stories and sampling differ. This is a post-hoc comparison of exposed results, separate from the frozen direct-first screen.
+
+| Standalone score, 32/32 | Credit (95% story range) | Match / tie / opposite | Low / high | Mean absolute error |
+| --- | ---: | ---: | ---: | ---: |
+| Canonical | 0.5053 (0.428–0.587) | 58 / 357 / 53 | 0 / 28 | 0.2431 |
+| Confidence | 0.4455 (0.316–0.579) | 192 / 33 / 243 | 0 / 28 | 0.2276 |
+| Direct clarity | 0.4893 (0.390–0.584) | 80 / 298 / 90 | 0 / 25 | 0.2246 |
+| Shorter first (IDEST control) | 0.5214 (0.394–0.655) | 239 / 10 / 219 | — | — |
+
+Paired 95% ranges for confidence minus canonical, direct and shorter-first credit are −0.167 to +0.048, −0.136 to +0.055 and −0.275 to +0.115. All include zero. Map canonical 0–100 and direct and reader means 1–5 linearly to 0–1, retaining confidence on 0–1. Low/high include the outer tenths. Confidence reduced absolute error versus canonical by 0.0155 (paired reduction 0.0118–0.0195) despite worse ordering. The mapping assumes comparable spacing; it does not establish calibration. Independent repeat grades are unavailable for these arms. Reusing the same leaves cannot measure repeatability.
+
+Run [standalone.py](standalone.py) with the same three arguments as `verdict_vs_confidence.py`. The [aggregate](standalone.json) reports nearest-rank percentiles from 5,000 paired story bootstrap draws conditional on fixed reader means. Neither readers nor source selection are resampled. No ranking benefit transfers clearly enough to recommend the projection as a general default.
