@@ -15,6 +15,7 @@ PINS = {
     "hbq-p2-repeatability-pooled-20261115/facet-repeat.json": "e3f0835d840e09d699dce4c1b4d38555fcdd3fee2d87ebe15f258c7e26d82606",
     "hbq-evidence-census-pass-c-v1/profile-comparison.json": "a04f5cabf0975b1a42031183e287ddca33a893e90681fc31f167a027d775a46f",
     "hbq-graded-imagery-41-20261223/repeat.json": "94349771b2ac1a993b5c8d91eb06025a77fbee4f8af0ca6019f3649d0657e003",
+    "hbq-multisample-human-direction-v1/depth-transfer.json": "c78716d44d2c97f1799d5b8e1a4679e7c929473fa8af172838b7222ccbb9afa8",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
@@ -46,7 +47,7 @@ def row(source,study,cohort,method,design,planned,n,count,floor,ceiling,trials,
 
 
 def rows():
-    cohe,single,double,poetry,p2,lamp,imagery = PINS
+    cohe,single,double,poetry,p2,lamp,imagery,depth = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -63,9 +64,13 @@ def rows():
                   correct_both=round(h*x["correct_both"]["mean"]),wrong_both=round(h*x["wrong_both"]["mean"]))
     cohorts = load(single)["cohorts"]
     means = load(double)["cohorts"]
+    focused = load(depth)["cohorts"]
     for name,c in cohorts.items():
         n = c["stories"]
-        for src,arms,averaged in ((single,c["arms"],False),(double,means[name],True)):
+        if focused[name]["stories"] != n:
+            raise ValueError("HANNA transfer coverage mismatch")
+        for src,arms,averaged in ((single,c["arms"],False),(double,means[name],True),
+                                  (depth,focused[name]["arms"],False)):
             trials = comb(n,2)*(15 if averaged else 10)
             for k,x in arms.items():
                 if averaged:

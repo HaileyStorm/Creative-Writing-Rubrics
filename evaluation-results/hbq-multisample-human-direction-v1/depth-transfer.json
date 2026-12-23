@@ -1,0 +1,522 @@
+{
+  "cohorts": {
+    "original_rubric_v1_0_0": {
+      "arms": {
+        "balanced": {
+          "correct_both": 57,
+          "distinct": 8,
+          "drift_pairs": 60,
+          "exact_ceiling": 0,
+          "exact_floor": 3,
+          "from_cwr": {
+            "correct->correct": 35,
+            "correct->tie": 23,
+            "correct->wrong": 1,
+            "tie->tie": 1,
+            "wrong->correct": 5,
+            "wrong->tie": 9,
+            "wrong->wrong": 1
+          },
+          "max_drift": 30.555555555555557,
+          "metrics": {
+            "correct_both": 0.38,
+            "drift": 4.351851851851852,
+            "reader_credit": 0.7533333333333333,
+            "reversal": 0.006666666666666667,
+            "strict_stability": 0.38
+          },
+          "near_ceiling": 1,
+          "near_floor": 23,
+          "omit_prompt_range": {
+            "correct_both": [
+              0.07,
+              0.46
+            ],
+            "drift": [
+              2.5555555555555554,
+              5.222222222222222
+            ],
+            "reader_credit": [
+              0.63,
+              0.8
+            ],
+            "reversal": [
+              0.0,
+              0.01
+            ],
+            "strict_stability": [
+              0.07,
+              0.46
+            ]
+          },
+          "omit_prompt_range_minus_cwr": {
+            "correct_both": [
+              -0.44,
+              -0.2
+            ],
+            "drift": [
+              -0.2222444444444447,
+              2.6868142222222224
+            ],
+            "reader_credit": [
+              -0.09999999999999998,
+              0.010000000000000009
+            ],
+            "reversal": [
+              -0.3,
+              -0.11
+            ],
+            "strict_stability": [
+              -0.5800000000000001,
+              -0.3
+            ]
+          },
+          "orders": {
+            "both_tied": 40,
+            "reversed": 1,
+            "same_strict": 57,
+            "strict_to_tied": 40,
+            "tied_to_strict": 12
+          },
+          "reader_directions": {
+            "agree": 40,
+            "reverse": 2,
+            "tie": 33
+          },
+          "scores": 30,
+          "strict_reader_pairs": 15
+        },
+        "effect": {
+          "correct_both": 69,
+          "distinct": 5,
+          "drift_pairs": 60,
+          "exact_ceiling": 0,
+          "exact_floor": 0,
+          "from_cwr": {
+            "correct->correct": 38,
+            "correct->tie": 12,
+            "correct->wrong": 9,
+            "tie->tie": 1,
+            "wrong->correct": 4,
+            "wrong->tie": 7,
+            "wrong->wrong": 4
+          },
+          "max_drift": 9.343,
+          "metrics": {
+            "correct_both": 0.46,
+            "drift": 2.5559,
+            "reader_credit": 0.6933333333333334,
+            "reversal": 0.04,
+            "strict_stability": 0.5733333333333334
+          },
+          "near_ceiling": 0,
+          "near_floor": 0,
+          "omit_prompt_range": {
+            "correct_both": [
+              0.19,
+              0.56
+            ],
+            "drift": [
+              1.94592,
+              3.06708
+            ],
+            "reader_credit": [
+              0.54,
+              0.79
+            ],
+            "reversal": [
+              0.0,
+              0.06
+            ],
+            "strict_stability": [
+              0.36,
+              0.67
+            ]
+          },
+          "omit_prompt_range_minus_cwr": {
+            "correct_both": [
+              -0.32,
+              -0.13
+            ],
+            "drift": [
+              -0.83188,
+              0.4057679999999997
+            ],
+            "reader_credit": [
+              -0.19000000000000006,
+              -0.020000000000000018
+            ],
+            "reversal": [
+              -0.25,
+              -0.11
+            ],
+            "strict_stability": [
+              -0.29000000000000004,
+              -0.13
+            ]
+          },
+          "orders": {
+            "both_tied": 22,
+            "reversed": 6,
+            "same_strict": 86,
+            "strict_to_tied": 18,
+            "tied_to_strict": 18
+          },
+          "reader_directions": {
+            "agree": 42,
+            "reverse": 13,
+            "tie": 20
+          },
+          "scores": 30,
+          "strict_reader_pairs": 15
+        },
+        "pooled": {
+          "correct_both": 57,
+          "distinct": 8,
+          "drift_pairs": 60,
+          "exact_ceiling": 0,
+          "exact_floor": 3,
+          "from_cwr": {
+            "correct->correct": 35,
+            "correct->tie": 23,
+            "correct->wrong": 1,
+            "tie->tie": 1,
+            "wrong->correct": 5,
+            "wrong->tie": 9,
+            "wrong->wrong": 1
+          },
+          "max_drift": 28.03030303030303,
+          "metrics": {
+            "correct_both": 0.38,
+            "drift": 3.9393939393939394,
+            "reader_credit": 0.7533333333333333,
+            "reversal": 0.006666666666666667,
+            "strict_stability": 0.38
+          },
+          "near_ceiling": 1,
+          "near_floor": 24,
+          "omit_prompt_range": {
+            "correct_both": [
+              0.07,
+              0.46
+            ],
+            "drift": [
+              2.393939393939394,
+              4.7272727272727275
+            ],
+            "reader_credit": [
+              0.63,
+              0.8
+            ],
+            "reversal": [
+              0.0,
+              0.01
+            ],
+            "strict_stability": [
+              0.07,
+              0.46
+            ]
+          },
+          "omit_prompt_range_minus_cwr": {
+            "correct_both": [
+              -0.44,
+              -0.2
+            ],
+            "drift": [
+              -0.383860606060606,
+              2.255974666666667
+            ],
+            "reader_credit": [
+              -0.09999999999999998,
+              0.010000000000000009
+            ],
+            "reversal": [
+              -0.3,
+              -0.11
+            ],
+            "strict_stability": [
+              -0.5800000000000001,
+              -0.3
+            ]
+          },
+          "orders": {
+            "both_tied": 40,
+            "reversed": 1,
+            "same_strict": 57,
+            "strict_to_tied": 40,
+            "tied_to_strict": 12
+          },
+          "reader_directions": {
+            "agree": 40,
+            "reverse": 2,
+            "tie": 33
+          },
+          "scores": 30,
+          "strict_reader_pairs": 15
+        }
+      },
+      "coverage": {
+        "NO": 290,
+        "NOT_APPLICABLE": 3,
+        "YES": 67
+      },
+      "prompt_groups": 6,
+      "stories": 6
+    },
+    "v8_rubric_v1_2_1": {
+      "arms": {
+        "balanced": {
+          "correct_both": 0,
+          "distinct": 5,
+          "drift_pairs": 50,
+          "exact_ceiling": 0,
+          "exact_floor": 20,
+          "from_cwr": {
+            "correct->tie": 4,
+            "tie->tie": 15,
+            "wrong->tie": 11,
+            "wrong->wrong": 20
+          },
+          "max_drift": 33.333333333333336,
+          "metrics": {
+            "correct_both": 0.0,
+            "drift": 3.0,
+            "reader_credit": 0.3,
+            "reversal": 0.0,
+            "strict_stability": 0.4
+          },
+          "near_ceiling": 0,
+          "near_floor": 20,
+          "omit_prompt_range": {
+            "correct_both": [
+              0.0,
+              0.0
+            ],
+            "drift": [
+              0.0,
+              3.75
+            ],
+            "reader_credit": [
+              0.25,
+              0.5
+            ],
+            "reversal": [
+              0.0,
+              0.0
+            ],
+            "strict_stability": [
+              0.0,
+              0.5
+            ]
+          },
+          "omit_prompt_range_minus_cwr": {
+            "correct_both": [
+              -0.2,
+              0.0
+            ],
+            "drift": [
+              -1.6760533333333334,
+              1.798755
+            ],
+            "reader_credit": [
+              0.033333333333333326,
+              0.13333333333333333
+            ],
+            "reversal": [
+              -0.13333333333333333,
+              0.0
+            ],
+            "strict_stability": [
+              -0.4,
+              0.0
+            ]
+          },
+          "orders": {
+            "both_tied": 60,
+            "reversed": 0,
+            "same_strict": 40,
+            "strict_to_tied": 0,
+            "tied_to_strict": 0
+          },
+          "reader_directions": {
+            "agree": 0,
+            "reverse": 20,
+            "tie": 30
+          },
+          "scores": 25,
+          "strict_reader_pairs": 10
+        },
+        "effect": {
+          "correct_both": 6,
+          "distinct": 9,
+          "drift_pairs": 50,
+          "exact_ceiling": 0,
+          "exact_floor": 3,
+          "from_cwr": {
+            "correct->correct": 4,
+            "tie->tie": 6,
+            "tie->wrong": 9,
+            "wrong->tie": 1,
+            "wrong->wrong": 30
+          },
+          "max_drift": 32.432,
+          "metrics": {
+            "correct_both": 0.06,
+            "drift": 4.86484,
+            "reader_credit": 0.15,
+            "reversal": 0.0,
+            "strict_stability": 0.78
+          },
+          "near_ceiling": 0,
+          "near_floor": 4,
+          "omit_prompt_range": {
+            "correct_both": [
+              0.0,
+              0.2
+            ],
+            "drift": [
+              1.0810666666666666,
+              6.08105
+            ],
+            "reader_credit": [
+              0.016666666666666666,
+              0.43333333333333335
+            ],
+            "reversal": [
+              0.0,
+              0.0
+            ],
+            "strict_stability": [
+              0.5333333333333333,
+              0.9333333333333333
+            ]
+          },
+          "omit_prompt_range_minus_cwr": {
+            "correct_both": [
+              0.0,
+              0.0
+            ],
+            "drift": [
+              -0.5949866666666668,
+              4.129805
+            ],
+            "reader_credit": [
+              -0.11666666666666667,
+              0.0
+            ],
+            "reversal": [
+              -0.13333333333333333,
+              0.0
+            ],
+            "strict_stability": [
+              0.1333333333333333,
+              0.2333333333333334
+            ]
+          },
+          "orders": {
+            "both_tied": 6,
+            "reversed": 0,
+            "same_strict": 78,
+            "strict_to_tied": 8,
+            "tied_to_strict": 8
+          },
+          "reader_directions": {
+            "agree": 4,
+            "reverse": 39,
+            "tie": 7
+          },
+          "scores": 25,
+          "strict_reader_pairs": 10
+        },
+        "pooled": {
+          "correct_both": 0,
+          "distinct": 5,
+          "drift_pairs": 50,
+          "exact_ceiling": 0,
+          "exact_floor": 20,
+          "from_cwr": {
+            "correct->tie": 4,
+            "tie->tie": 15,
+            "wrong->tie": 11,
+            "wrong->wrong": 20
+          },
+          "max_drift": 33.333333333333336,
+          "metrics": {
+            "correct_both": 0.0,
+            "drift": 3.0,
+            "reader_credit": 0.3,
+            "reversal": 0.0,
+            "strict_stability": 0.4
+          },
+          "near_ceiling": 0,
+          "near_floor": 20,
+          "omit_prompt_range": {
+            "correct_both": [
+              0.0,
+              0.0
+            ],
+            "drift": [
+              0.0,
+              3.75
+            ],
+            "reader_credit": [
+              0.25,
+              0.5
+            ],
+            "reversal": [
+              0.0,
+              0.0
+            ],
+            "strict_stability": [
+              0.0,
+              0.5
+            ]
+          },
+          "omit_prompt_range_minus_cwr": {
+            "correct_both": [
+              -0.2,
+              0.0
+            ],
+            "drift": [
+              -1.6760533333333334,
+              1.798755
+            ],
+            "reader_credit": [
+              0.033333333333333326,
+              0.13333333333333333
+            ],
+            "reversal": [
+              -0.13333333333333333,
+              0.0
+            ],
+            "strict_stability": [
+              -0.4,
+              0.0
+            ]
+          },
+          "orders": {
+            "both_tied": 60,
+            "reversed": 0,
+            "same_strict": 40,
+            "strict_to_tied": 0,
+            "tied_to_strict": 0
+          },
+          "reader_directions": {
+            "agree": 0,
+            "reverse": 20,
+            "tie": 30
+          },
+          "scores": 25,
+          "strict_reader_pairs": 10
+        }
+      },
+      "coverage": {
+        "NO": 274,
+        "YES": 26
+      },
+      "prompt_groups": 4,
+      "stories": 5
+    }
+  },
+  "provenance": "cc7d765690f3d092b53a4d6d6272753c66d603e23afe26c5e3af4427da7f3eda"
+}

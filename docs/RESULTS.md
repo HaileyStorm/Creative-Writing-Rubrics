@@ -16,7 +16,9 @@ rule; the clock and pear tree did not. Some swapped endings also made
 sense. No reader or revision advantage follows.
 
 After 1.4.6 the [repeat index](../evaluation-results/competitor-interim-20261214/README.md)
-grew to 51 rows. On [41 poems](../evaluation-results/hbq-graded-imagery-41-20261223/README.md#second-reading),
+grew to 57 rows. On [five later HANNA stories](../evaluation-results/hbq-multisample-human-direction-v1/README.md#does-the-psychdepth-score-transfer),
+both focused depth rules scored zero on 20 of 25 readings and kept 40
+strict orders, all opposed to the human aggregate. On [41 poems](../evaluation-results/hbq-graded-imagery-41-20261223/README.md#second-reading),
 graded imagery improved first-pass reader agreement over six CWR questions
 but retained fewer strict rankings than direct vividness (359 vs 566 of
 820). Its repeat credit was .640 versus .661 for direct. No promotion.

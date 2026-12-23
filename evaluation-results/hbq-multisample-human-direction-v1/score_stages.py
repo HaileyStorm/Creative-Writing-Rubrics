@@ -101,7 +101,7 @@ def stages(items, reports, human, panel, prompts):
     return dict(stories=len(items), phases=phases, base_net_final=patterns, unanimous_final_errors=diagnostics)
 
 
-def analyze(root, contract):
+def load_reports(root, contract):
     for name, pin in (("analyze.py", READER), ("profile.json", PROFILE)):
         if sha256((HERE/name).read_bytes()).hexdigest() != pin:
             raise ValueError("Reader or profile changed")
@@ -120,6 +120,11 @@ def analyze(root, contract):
             reports[key] = score(cell)
     if set(reports) != {(i,t) for i in human for t in range(5)}:
         raise ValueError("Unexpected historical reading grid")
+    return panel, prompts, groups, human, reports
+
+
+def analyze(root, contract):
+    panel, prompts, groups, human, reports = load_reports(root, contract)
     return dict(provenance=PROVENANCE, reader=READER, profile=PROFILE,
                 cohorts={k:stages(v,reports,human,panel,prompts) for k,v in groups.items()})
 

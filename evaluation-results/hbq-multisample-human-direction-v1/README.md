@@ -1,5 +1,39 @@
 # Historical human-reference scalar directions
 
+## Does the PsychDepth score transfer?
+
+**Do not adopt either focused rule as a general score.** On the later
+five stories, balanced and pooled depth earned .300 versus full CWR's
+.230. Neither made a single correct strict choice in 50 comparisons.
+Both turned 11 incorrect and four correct CWR orders into ties. The
+other 20 incorrect orders and 15 ties persisted. The apparent gain
+survives omitting any one prompt (+.033 to +.133), yet it comes entirely
+from tying. All 40 strict orders retained across readings were wrong.
+
+On the original six, both scored .753 versus .793 (difference −.100 to
++.010 across prompt omissions). They repaired five strict mistakes and
+introduced one, but tied 23 previously correct and nine previously wrong
+orders. Only 57 of 150 repeat comparisons kept a correct strict order,
+versus 101 for full CWR. See the [matched table](../competitor-interim-20261214/README.md#human-alignment-repeatability-and-saturation)
+for endpoints, drift, effect-only scores and five independent comparator
+arms. Different stories and rubric versions prevent a version comparison.
+
+These [12 questions](../psychdepth-strategy-20261223/README.md#does-focusing-on-psychological-depth-help)
+cover characterization, subtext and emotional effect. Pooling divides
+YES by all assessed answers; balancing averages the three within-area
+fractions. Original: 67 YES, 290 NO, three inapplicable; later: 26 YES,
+274 NO. Every area was assessable. The effect comparison uses its full
+observed domain score divided by nominal points. Matching question IDs
+does not establish identical wording across versions.
+
+Run `python -B depth_transfer.py SOURCE_ROOT FROZEN_CONTRACT` with the
+same inputs as the stage analysis. All 55 CWR reports passed the original
+run-tree, gate and final-score checks. A separate recount from saved
+answers reproduced credit and stable, reversed and tied counts.
+[Aggregate and omission ranges](depth-transfer.json). These are
+projections of five grades, not new calls or a new reader panel.
+HANNA's overall human aggregate is not a psychological-depth instrument.
+
 ## Stability of the original grades
 
 The [matched competitor table](../competitor-interim-20261214/README.md#human-alignment-repeatability-and-saturation)

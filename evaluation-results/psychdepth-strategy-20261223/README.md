@@ -4,6 +4,13 @@ On the 47 pairs of stories written using the same strategy, CWR ranked stories n
 
 ## Does focusing on psychological depth help?
 
+[Transfer to HANNA](../hbq-multisample-human-direction-v1/README.md#does-the-psychdepth-score-transfer)
+found no consistent broader benefit over five gradings per story. On
+the later five stories both focused rules tied 30 of 50 comparisons
+and reversed all 20 remaining reader orders. Neither that panel nor
+the three P2 repeats supplies matched repeated PDS and CWR judgments
+on the 51 PsychDepth stories. Historical personas vary instructions.
+
 A focused score corrected some strict rankings but still trailed word
 count, adapted PDS and the existing effect domain. Requiring strength in
 every area created a new floor: **27 of 51 stories scored zero**.

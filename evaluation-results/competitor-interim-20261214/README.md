@@ -95,7 +95,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 51 rows from seven public aggregates with Python 3.10+ in this directory:
+all 57 rows from eight public aggregates with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
@@ -204,15 +204,25 @@ The difference is sensitivity to who rated each story, not a scoring gain.
 | HANNA cohort and method | Per-pass reader credit | Stable strict (correct both) | Reversed | Tied twice / changed tie state | Drift, % of scale | Floor exact / near | Ceiling exact / near |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Original 6 · CWR 1.0.0 | .793 | 115 (101) | 31 | 0 / 4 | 2.65 | 4 / 23 | 0 / 0 |
+| Pooled depth | .753 | 57 (57) | 1 | 40 / 52 | 3.94 | 3 / 24 | 0 / 1 |
+| Balanced depth | .753 | 57 (57) | 1 | 40 / 52 | 4.35 | 3 / 23 | 0 / 1 |
+| Effect domain | .693 | 86 (69) | 6 | 22 / 36 | 2.56 | 0 / 0 | 0 / 0 |
 | Compact and holistic, each | .667 | 50 (50) | 0 | 100 / 0 | 1.67 | 25 / 25 | 0 / 0 |
 | Cambridge | .927 | 124 (124) | 8 | 2 / 16 | 2.92 | 0 / 0 | 0 / 0 |
 | NAPLAN | .873 | 136 (124) | 10 | 0 / 4 | 3.05 | 0 / 0 | 0 / 5 |
 | Oregon | .953 | 136 (136) | 0 | 6 / 8 | 2.89 | 1 / 10 | 0 / 1 |
 | Later 5 · CWR 1.2.1 | .230 | 58 (6) | 4 | 22 / 16 | 2.38 | 15 / 20 | 0 / 0 |
+| Pooled and balanced depth, each | .300 | 40 (0) | 0 | 60 / 0 | 3.00 | 20 / 20 | 0 / 0 |
+| Effect domain | .150 | 78 (6) | 0 | 6 / 16 | 4.86 | 3 / 4 | 0 / 0 |
 | Compact and holistic, each | .500 | 0 (0) | 0 | 100 / 0 | 0.00 | 25 / 25 | 0 / 0 |
 | Cambridge | .640 | 67 (48) | 10 | 1 / 22 | 3.00 | 0 / 1 | 0 / 0 |
 | NAPLAN | .640 | 76 (53) | 9 | 1 / 14 | 3.06 | 0 / 0 | 0 / 0 |
 | Oregon | .420 | 47 (15) | 14 | 9 / 30 | 3.73 | 1 / 5 | 0 / 0 |
+
+The [depth projections](../hbq-multisample-human-direction-v1/README.md#does-the-psychdepth-score-transfer)
+reuse the five CWR grades. On the later stories, moving from .230 to .300
+was entirely a move to ties: **every strict depth order was wrong**.
+This tests broader HANNA reader agreement, not PDS repeatability.
 
 All methods have 30 original and 25 later scores. The 15 and 10 story
 pairs have distinct human means. Reader credit averages all five passes
