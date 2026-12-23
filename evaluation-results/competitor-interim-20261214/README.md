@@ -461,6 +461,14 @@ A subsequent [controlled repair sensitivity](../hbq-repair-preservation-sensitiv
 
 ## Repeatability and available unmatched controls
 
+[LAMP professional preferences, historical Batch-3/5](../hbq-evidence-census-pass-c-v1/README.md#did-repeated-rankings-agree-with-professional-writers):
+on 11/12 common passages and 10/12 within-triplet pairs, R391 credit
+fell from .55 to .50 for Grok and .60 to .50 for Sol. Grok retained nine
+strict ranks (five correct, four wrong); Sol retained seven (four correct,
+three wrong). Mean absolute drift was 3.42 and 5.41 points respectively,
+with no outer-tenth scores. This opened profile is distinct from the
+one-triplet matched compact study. No promotion follows.
+
 **Long-form context changes what can be assessed.** On [two novellas
 with six dependency cases](../hbq-longform-representation-supplement-v1/README.md#does-a-rating-mean-the-original-dependency-was-assessable),
 the holistic judge rated all six matched anchored maps and four of six

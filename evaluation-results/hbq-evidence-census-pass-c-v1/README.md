@@ -1,5 +1,45 @@
 # Evidence census C: retained LAMP Batch-3/5
 
+## Did repeated rankings agree with professional writers?
+
+On ten shared within-group comparisons, both historical judges scored
+**.50 on the repeat** against the three assessors' majority. R391 is a
+five-module profile selected on opened labels. These four groups are
+development data, not a test of canonical CWR or fresh confirmation.
+
+| Historical judge | First → repeat credit | Correct twice / wrong twice | Reversed / one tie / both tied | Mean absolute change (0–100) | Original baseline / scene variant, first only |
+|---|---:|---:|---:|---:|---:|
+| Grok | .55 → .50 | 5 / 4 | 0 / 1 / 0 | 3.42 | .55 / .60 |
+| Sol | .60 → .50 | 4 / 3 | 3 / 0 / 0 | 5.41 | .70 / .70 |
+
+All methods in the table use the same ten pairs. A model tie receives
+half credit against a strict majority. Of 12 passages in four triplets,
+11 have scores on both passes for both judges. Neither judge hit an exact
+or near endpoint (outer tenth) in its 22 matched R391 scores. The two
+judges never gave opposing strict orders on the first pass (one pair had
+a tie), but opposed each other on four repeat pairs. This between-judge
+comparison is distinct from the within-judge reversals above.
+
+The four groups contribute three, three, three and one shared pairs.
+Dropping one group at a time gives repeat credit ranges .429–.571 for
+Grok and .286–.571 for Sol, not confidence intervals. One unadmitted
+Sol packet left 39/47 answers for a passage; its two comparisons are
+missing, not ties. Across all 12 available Grok pairs, five orders
+were correct twice, five wrong twice, one reversed and one changed tie
+state. The original baseline and scene repeat summaries use different
+coverage by judge; the retained aggregate does not give their matched
+repeat human credits. None of this supports promoting R391.
+
+[Aggregate](matched-preference.json) · [Reproducer](matched_preference.py).
+Run `python -B matched_preference.py LAMP_ROOT` on the retained study
+directory. Five pinned historical files bind selected passages, repeat
+identities, the prior repeat summary, R391 scores, original predictions
+and previously opened majority decisions. An independent recount from
+the three assessor orders reproduced both judges' counts. No new labels,
+provider calls, native admission or repair are involved.
+
+## Census scope and reproduction
+
 This provider-free projection reads only the descriptor's retained plans, source artifacts, collection roots, receipts and code bytes. Historical collectors and admission readers are never imported or executed. It adds the main Batch-3/5 native leaf joins and the separately identified planned-repeat joins to the partial census begun in passes A and B. Earlier LAMP collections remain unresolved.
 
 The main denominator is 522 planned requests per endpoint and 8,107 observed accepted leaves. Planned repeats have 72 requests per endpoint and 1,120 observed leaves, which are not extra human-alignment votes. Preserve all 29 source groups, including the separately retained 25 admitted and four excluded groups. Only two excluded groups have unadmitted requests; two retain complete request leaves but fail the historical score/admission criteria, which this census does not recompute. The 1,188 client sessions include 1,178 accepted native identities, two unadmitted Sol native identities, and eight Grok slots classified definitely not contacted.
