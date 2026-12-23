@@ -7,7 +7,7 @@ import pytest
 from hbqrs import HBQError, book_root
 from hbqrs.core import load_bundles
 from hbqrs.html_report import CARD_LAYOUTS, render_html_report, render_html_scorecard, write_workflow_html_exports
-from hbqrs.longform import render_local_scores_svg, render_workflow_markdown
+from hbqrs.longform import compute_hierarchical_score, render_local_scores_svg, render_workflow_markdown
 from hbqrs.longform_runner import _write_or_verify_report_markdown
 
 
@@ -131,14 +131,14 @@ def _report(with_hierarchy: bool = True):
             "profile_id": "wip-balanced",
             "method": "weighted_global_local",
             "local_reducer": "weighted_mean",
-            "score": _interval(80),
+            "score": _interval(81.333333),
             "global_component": {
                 "score": _interval(81),
                 "requested_weight": 2,
                 "effective_weight": 2 / 3,
             },
             "local_component": {
-                "score": _interval(79),
+                "score": _interval(82),
                 "requested_weight": 1,
                 "effective_weight": 1 / 3,
                 "selected_weakest_unit_id": None,
@@ -528,6 +528,26 @@ def test_chapter_cannot_be_relabelled_as_whole_work():
         render_html_scorecard(report)
 
 
+def test_custom_score_must_follow_its_source_intervals_and_weights():
+    report = _report()
+    report["hierarchical_score"]["score"] = _interval(95)
+    with pytest.raises(HBQError, match="Hierarchical score"):
+        render_html_scorecard(report)
+    report["global_result"] = None
+    with pytest.raises(HBQError, match="global_weight"):
+        render_workflow_markdown(report)
+    locals_ = report["local_results"]
+    locals_[0]["score"] = None
+    with pytest.raises(HBQError, match="Positive unit weight"):
+        render_html_report({**report, "global_result": _report()["global_result"]})
+    report["hierarchical_score"] = compute_hierarchical_score(
+        {"profile_version": 1, "profile_id": "local", "global_weight": 0, "local_weight": 1,
+         "local_reducer": "weighted_mean", "unfinished_unit_ids": [UNIT_ONE], "unfinished_unit_weight": 0},
+        global_result=None, local_results=locals_,
+    )
+    assert "Custom-weighted composite" in render_html_scorecard(report)
+
+
 def test_zero_local_coverage_is_not_described_as_complete():
     report = _report(with_hierarchy=False)
     report["local_results"].clear()
@@ -630,45 +650,14 @@ def _matrix_report(
             for domain in result["domains"]:
                 domain["score"] = None
     if hierarchy and not null_scores:
-        assignments = []
-        for index, result in enumerate(locals_):
-            assignments.append(
-                {
-                    "unit_id": result["scope_id"],
-                    "weight_class": "unfinished" if modifiers and index == 0 else "ordinary",
-                    "class_modifier": 0.5 if modifiers and index == 0 else 1.0,
-                    "effective_weight": 1 / len(locals_) if locals_ else 0.0,
-                }
-            )
-        report["hierarchical_score"] = {
-            "profile_version": 1,
-            "profile_id": "matrix-profile",
-            "method": "weighted_global_local",
-            "local_reducer": "weakest_unit" if modifiers else "weighted_mean",
-            "score": _interval(79),
-            "global_component": {
-                "score": None if null_scores else _interval(81),
-                "requested_weight": 1.0,
-                "effective_weight": 1.0 if not locals_ else 0.5,
-            },
-            "local_component": {
-                "score": None if (null_scores or not locals_) else _interval(77),
-                "requested_weight": 0.0 if not locals_ else 1.0,
-                "effective_weight": 0.0 if not locals_ else 0.5,
-                "selected_weakest_unit_id": locals_[0]["scope_id"] if modifiers and locals_ else None,
-                "trimmed_tail": None,
-                "unit_weight_assignments": assignments,
-            },
-            "unit_weight_policy": {
-                "ordinary_unit_weight": 1.0,
-                "unfinished_unit_weight": 0.5 if modifiers else 1.0,
-                "unfinished_unit_ids": [locals_[0]["scope_id"]] if modifiers and locals_ else [],
-                "prologue_epilogue_weight": 1.0,
-                "prologue_epilogue_unit_ids": [],
-                "overlap_precedence": "unfinished_before_prologue_epilogue",
-            },
-            "policy": "Synthetic matrix profile over existing results only.",
-        }
+        report["hierarchical_score"] = compute_hierarchical_score(
+            {"profile_version": 1, "profile_id": "matrix-profile",
+             "global_weight": 1, "local_weight": 1 if locals_ else 0,
+             "local_reducer": "weakest_unit" if modifiers else "weighted_mean",
+             "unfinished_unit_weight": 0.5 if modifiers else 1.0,
+             "unfinished_unit_ids": [locals_[0]["scope_id"]] if modifiers and locals_ else []},
+            global_result=global_result, local_results=locals_,
+        )
     return report
 
 

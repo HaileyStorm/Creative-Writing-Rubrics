@@ -1026,6 +1026,48 @@ def _validate_workflow_score_details(report: Mapping[str, Any]) -> None:
     if hierarchy is not None:
         for part in (hierarchy, hierarchy["global_component"], hierarchy["local_component"]):
             _interval(part["score"])
+        _validate_report_hierarchy(hierarchy, report["global_result"], report["local_results"])
+
+
+def _validate_report_hierarchy(
+    hierarchy: Mapping[str, Any], global_result: Mapping[str, Any] | None,
+    local_results: Sequence[Mapping[str, Any]],
+) -> None:
+    """Rebuild from the report's declared classes; original headings are not in the report."""
+    policy = hierarchy["unit_weight_policy"]
+    profile = {
+        "profile_version": hierarchy["profile_version"],
+        "profile_id": hierarchy["profile_id"],
+        "local_reducer": hierarchy["local_reducer"],
+        "global_weight": hierarchy["global_component"]["requested_weight"],
+        "local_weight": hierarchy["local_component"]["requested_weight"],
+        "unfinished_unit_ids": policy["unfinished_unit_ids"],
+        "unfinished_unit_weight": policy["unfinished_unit_weight"],
+        "prologue_epilogue_weight": policy["prologue_epilogue_weight"],
+    }
+    # The producer only tests for a prologue/epilogue prefix. Replay that
+    # classification without inferring it from a possibly edited display label.
+    expected = compute_hierarchical_score(
+        profile, global_result=global_result, local_results=local_results,
+        unit_headings={unit: "prologue" for unit in policy["prologue_epilogue_unit_ids"]},
+    )
+    assert expected is not None
+    if hierarchy["score"] != expected["score"] or policy != expected["unit_weight_policy"]:
+        raise HBQError("Hierarchical score or unit policy differs from the supplied results")
+    for key in ("global_component", "local_component"):
+        saved, rebuilt = hierarchy[key], expected[key]
+        if saved["score"] != rebuilt["score"] or round(saved["effective_weight"], 12) != rebuilt["effective_weight"]:
+            raise HBQError(f"Hierarchical {key} differs from the supplied results")
+    local = hierarchy["local_component"]
+    rebuilt = expected["local_component"]
+    if (local.get("selected_weakest_unit_id") != rebuilt["selected_weakest_unit_id"]
+            or local.get("trimmed_tail") != rebuilt["trimmed_tail"]):
+        validate_hierarchical_score_provenance(hierarchy, local_results=local_results)
+        raise HBQError("Hierarchical reducer metadata differs from the supplied results")
+    assignments = [dict(a, effective_weight=round(a["effective_weight"], 12))
+                   for a in local["unit_weight_assignments"]]
+    if assignments != rebuilt["unit_weight_assignments"]:
+        raise HBQError("Hierarchical assignments differ from the supplied results")
 
 
 def _without_report_score_details(result: Mapping[str, Any]) -> dict[str, Any]:
@@ -1589,8 +1631,6 @@ def render_workflow_markdown(
 
     _validate_workflow_score_details(report)
     hierarchy = report["hierarchical_score"]
-    if isinstance(hierarchy, Mapping):
-        validate_hierarchical_score_provenance(hierarchy, local_results=report["local_results"])
     orientation = report["orientation"]
     lines = [
         "# Long-form evaluation",

@@ -19,15 +19,7 @@ from .longform import (
     _legacy_pre_scope_compatible,
     _reported_score_label,
     _validate_workflow_score_details,
-    validate_hierarchical_score_provenance,
 )
-
-
-def _validate_report(report: Mapping[str, Any]) -> None:
-    _validate_workflow_score_details(report)
-    hierarchy = report["hierarchical_score"]
-    if isinstance(hierarchy, Mapping):
-        validate_hierarchical_score_provenance(hierarchy, local_results=report["local_results"])
 
 
 def _text(value: Any) -> str:
@@ -327,7 +319,7 @@ def render_html_scorecard(
     a standalone ``.html`` file without changing how it embeds in a document.
     """
 
-    _validate_report(report)
+    _validate_workflow_score_details(report)
     return f'<meta charset="utf-8"><style>{_scorecard_css()}</style>\n{_scorecard_markup(report, layout=layout, _legacy_pre_scope_note=_legacy_pre_scope_note)}'
 
 
@@ -547,7 +539,7 @@ def render_html_report(
     leaves the supplied report untouched.
     """
 
-    _validate_report(report)
+    _validate_workflow_score_details(report)
     if not isinstance(title, str) or not title:
         raise ValueError("title must be a non-empty string")
     orientation = report["orientation"]

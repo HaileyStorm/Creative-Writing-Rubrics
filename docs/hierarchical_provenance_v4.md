@@ -1,0 +1,37 @@
+# Checking a custom whole-work and chapter score
+
+Before rendering or checking readiness, CWR reconstructs the custom
+composite from the report's component scores, requested weights and
+declared unit classifications. A stale score or a missing positively
+weighted input stops the report. Zero-weight chapters may be unscored.
+An explicitly identified chapter cannot serve as the whole-work result.
+The check uses recorded classifications, not the text of display labels.
+It cannot detect a consistent rewrite of both the inputs and the result.
+
+For a separate comparison with the original inputs, use:
+
+```python
+from hbqrs.hierarchical_provenance_v4 import validate_hierarchical_score_provenance_v4
+
+receipt = validate_hierarchical_score_provenance_v4(
+    report["hierarchical_score"],
+    profile=original_profile,
+    global_result=original_whole_work_result,
+    local_results=ordered_chapter_results,
+    unit_headings=original_headings_by_unit_id,
+)
+```
+
+Supply the original normalized results and profile, including the same
+headings used for prologue and epilogue weighting. The verifier compares
+the complete canonical JSON, including the policy and effective weights.
+It raises `HBQError` on mismatch. A successful receipt establishes
+consistency with those supplied inputs, not their origin or literary validity.
+
+Policy `strict_hierarchical_provenance_reconstruction_v4` pins
+`longform.py` SHA-256
+`763177bf13fe37b238a2fe732e7c2b2667d4da0745496514d27d2aceb2421de6`.
+It retains the [v3](hierarchical_provenance_v3.md) schema and helper pins.
+The [v2](hierarchical_provenance_v2.md) and v3 verifiers require their own
+historical producer bytes. A source mismatch is not a reason to substitute
+a newer policy in a historical receipt.
