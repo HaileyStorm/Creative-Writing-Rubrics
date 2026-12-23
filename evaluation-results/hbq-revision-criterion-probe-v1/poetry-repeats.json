@@ -1,0 +1,292 @@
+{
+  "by_root": [
+    {
+      "brief": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      },
+      "offline": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      },
+      "static": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      },
+      "visible": {
+        "absolute_drift_sum": 1,
+        "ceiling": 3,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "became_tied": 1,
+          "stable_strict": 1,
+          "tie_broken": 1
+        },
+        "scored": 6
+      }
+    },
+    {
+      "brief": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      },
+      "offline": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      },
+      "static": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      },
+      "visible": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      }
+    },
+    {
+      "brief": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      },
+      "offline": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      },
+      "static": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      },
+      "visible": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      }
+    },
+    {
+      "brief": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      },
+      "offline": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      },
+      "static": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      },
+      "visible": {
+        "absolute_drift_sum": 0,
+        "ceiling": 6,
+        "drift_pairs": 3,
+        "floor": 0,
+        "ranks": {
+          "persistent_tie": 3
+        },
+        "scored": 6
+      }
+    }
+  ],
+  "methods": {
+    "brief": {
+      "absolute_drift_sum": 0,
+      "ceiling": 24,
+      "drift_pairs": 12,
+      "floor": 0,
+      "ranks": {
+        "persistent_tie": 12
+      },
+      "revision_pair": {
+        "tie": 4
+      },
+      "scored": 24,
+      "unscored": {},
+      "versus_static": {
+        "complete_count_difference_bounds": [
+          0,
+          0
+        ],
+        "range95": [
+          0.0,
+          0.0
+        ],
+        "shared": 12,
+        "stable_rate_difference": 0.0,
+        "transitions": {
+          "persistent_tie->persistent_tie": 12
+        },
+        "undefined": 0
+      }
+    },
+    "offline": {
+      "absolute_drift_sum": 0,
+      "ceiling": 24,
+      "drift_pairs": 12,
+      "floor": 0,
+      "ranks": {
+        "persistent_tie": 12
+      },
+      "revision_pair": {
+        "tie": 4
+      },
+      "scored": 24,
+      "unscored": {},
+      "versus_static": {
+        "complete_count_difference_bounds": [
+          0,
+          0
+        ],
+        "range95": [
+          0.0,
+          0.0
+        ],
+        "shared": 12,
+        "stable_rate_difference": 0.0,
+        "transitions": {
+          "persistent_tie->persistent_tie": 12
+        },
+        "undefined": 0
+      }
+    },
+    "static": {
+      "absolute_drift_sum": 0,
+      "ceiling": 24,
+      "drift_pairs": 12,
+      "floor": 0,
+      "ranks": {
+        "persistent_tie": 12
+      },
+      "revision_pair": {
+        "tie": 4
+      },
+      "scored": 24,
+      "unscored": {}
+    },
+    "visible": {
+      "absolute_drift_sum": 1,
+      "ceiling": 21,
+      "drift_pairs": 12,
+      "floor": 0,
+      "ranks": {
+        "became_tied": 1,
+        "persistent_tie": 9,
+        "stable_strict": 1,
+        "tie_broken": 1
+      },
+      "revision_pair": {
+        "changed_or_unavailable": 1,
+        "tie": 3
+      },
+      "scored": 24,
+      "unscored": {},
+      "versus_static": {
+        "complete_count_difference_bounds": [
+          1,
+          1
+        ],
+        "range95": [
+          0.0,
+          0.25
+        ],
+        "shared": 12,
+        "stable_rate_difference": 0.08333333333333333,
+        "transitions": {
+          "persistent_tie->became_tied": 1,
+          "persistent_tie->persistent_tie": 9,
+          "persistent_tie->stable_strict": 1,
+          "persistent_tie->tie_broken": 1
+        },
+        "undefined": 0
+      }
+    }
+  },
+  "observations_sha256": "75299969734bd323a43b60defe7a28ad2f9395b1e67b3bab0570d409e49022c6",
+  "settings": "62227681a43d909df5fdf380d47a1550957598e7451f122e0bf9859bace643a6",
+  "slot_digest": "5198f5446000663d2991806ba3ff514ff5961175e7f2cc1829ffd25c8a3ebd9e",
+  "supplied": 96,
+  "terminal_sha256": "67425a844aec464ba004c0e229e77a1910535dec90c3e2a9cb4309eea260e94c"
+}

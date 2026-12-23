@@ -1,12 +1,53 @@
 # Revision criteria: can a question distinguish refinement from a pass?
 
-**Historical baseline and offline preparation only.** On 12 AI-written
+**Poetry result: the replacement did not distinguish revisions.** On
+four public AI-written poem families, the graded existing question and
+its replacement each returned the maximum 24 times out of 24. Adding
+a focus from the brief made no difference. Do not advance the replacement
+on this evidence.
+
+| Question or focus | Maximum / scored | Stable strict orders | Tied twice | Tie status changed | Reversals | Mean absolute drift |
+|---|---:|---:|---:|---:|---:|---:|
+| Existing question, graded | 24/24 | 0 | 12 | 0 | 0 | 0 |
+| Replacement | 24/24 | 0 | 12 | 0 | 0 | 0 |
+| Replacement + brief | 24/24 | 0 | 12 | 0 | 0 | 0 |
+| Replacement + visible critique | 21/24 | 1 | 9 | 2 | 0 | .083 |
+
+Sol (GPT-6.1, high) read each of 12 drafts twice per arm. Each family
+contributed an original and two edits, giving three dependent pairs.
+Across the 96 ratings there were no missing values or zeros; on the
+integer 0–3 scale the outer 5% bands equal the endpoints. Drift is in
+score points over 12 repeats per arm. The two changes were one tie
+broken and one created. No arm consistently distinguished the CWR edit
+from the generic edit in any family. The visible critique was informed
+by the original and cannot be treated as a blind improvement.
+
+Relative to the graded existing question, the replacement and brief
+each gained zero stable orders. Visible critique gained 1/12, with a
+descriptive range of 0 to 25 percentage points across all 256 ordered
+four-family resamples. This is too small a set for population inference.
+No human reference or independent literary quality label is available.
+
+[Aggregate by arm and family](poetry-repeats.json) ·
+[Projection](poetry_repeats.py). The first 96 positions of the frozen
+288-position schedule ran serially on one endpoint. Each of 48 prompt
+hashes occurred twice across 96 distinct recorded sessions. Local receipt
+replay checked the chain and all quoted spans. An independent recount
+from saved responses reproduced the rank partitions, drift and endpoint
+counts. This does not authenticate backend execution. Run
+`python -B poetry_repeats.py PRIVATE_REPLAY_JSON` on the retained
+four-root projection of `measure.analyze` with the terminal digest.
+Raw receipts and private execution details are not distributed.
+
+## Historical binary baseline
+
+On 12 AI-written
 development roots, each of three selected questions returned YES for
 every original and both revisions in its form. Of 36 first readings,
 15 have documented tools-off execution. All 18 later judgments on the
 three repeated roots have that documentation and also returned YES.
 These are 54 observations, not 54 independent works. No new grade was
-collected. There are no human outcomes or promotion claims.
+collected for that historical recount. There are no human outcomes or promotion claims.
 
 | Form | Existing question | First readings with tools off / total | Proposed replacement for this diagnostic |
 |---|---|---:|---|
@@ -55,8 +96,8 @@ vary what the reader is asked to inspect:
 
 The [preparation](preparation.json) binds 12 roots × 3 versions × 4 arms
 × 2 reading positions = 288 slots, 144 distinct prompts. Repeats have
-distinct positions and identical bytes. No backend, attempt or capacity is
-allocated. The 576-slot two-endpoint design has not run. No held-back
+distinct positions and identical bytes. Preparation itself allocates no
+capacity. The 576-slot two-endpoint design has not run. No held-back
 drafts were used. The controller wrote the proposals offline; no separate
 proposal-generation or grading calls were made.
 
@@ -67,7 +108,7 @@ and no CWR-only hits across 12 roots. This includes ordinary function
 words; the brief is already present in all arms. This narrow check does
 not establish blindness, semantic neutrality or a quality advantage.
 
-For a future comparison, keep judge, settings and single-draft context
+For the comparison, keep judge, settings and single-draft context
 fixed. Contrast offline with static first. Count strict version orders
 preserved on both readings, reversals, ties twice, changes of tie status,
 score drift, 0/3 endpoints and missing or inapplicable readings separately.

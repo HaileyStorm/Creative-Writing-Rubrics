@@ -20,6 +20,14 @@ matching weight adjustments changed no decision.
 
 ### Human alignment, repeatability and saturation
 
+In the [four-family poetry revision experiment](../hbq-revision-criterion-probe-v1/README.md),
+the existing image-interaction question, its graded replacement and
+the brief-guided replacement each scored 24/24 at the ceiling. All
+12 draft pairs tied twice in each arm. Showing a prior critique produced
+one stable distinction, but no stable separation of the two edits.
+There were no human quality labels. This is repeatability without useful
+revision discrimination, not evidence for changing the rubric.
+
 In the [revision study's feedback-target check](../hbq-revision-utility-later-cycles-v1/README.md#could-the-rubric-detect-improvement-on-the-feedback-targets),
 all eight targeted criteria on the clean story and poem were already YES
 on both original readings. All stayed YES under both revisions despite
