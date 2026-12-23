@@ -1,5 +1,51 @@
 # Partial census of completed study records
 
+## Reservation chain and seven recent runs
+
+The [new snapshot](capacity-prefix.json) covers **5,367 reservation
+records**, positions 35–5401 across 95 study directories. These are not
+5,367 completed judgments. Every consecutive predecessor hash matches.
+Position 35 also links to the separate position 34 commit and its intent.
+That commit says `COMMITTED_NO_PROVIDER`; it does not establish what
+happened after allocation. Positions 1–33 are outside this check.
+
+| Recent run | Positions | Completed | Distinct prompt hashes within run |
+|---|---:|---:|---:|
+| [Poetry criterion probe](../hbq-revision-criterion-probe-v1/README.md) | 4916–5011 | 96 | 48 |
+| [Reader imagery](../hbq-graded-imagery-41-20261223/README.md) | 5012–5134 | 123 | 123 |
+| [Same imagery repeated](../hbq-graded-imagery-41-20261223/REPEAT.md) | 5135–5257 | 123 | 123 |
+| [Context cross](../hbq-imagery-context-cross-v1/README.md) | 5258–5281 | 24 | 12 |
+| [Detail cross](../hbq-imagery-detail-cross-v1/README.md) | 5282–5329 | 48 | 24 |
+| [Revision triples](../hbq-revision-triples-v1/README.md) | 5330–5377 | 48 | 24 |
+| [Revision targets](../hbq-revision-targets-v1/README.md) | 5378–5401 | 24 | 24 |
+
+The 486 locally completed positions have 486 distinct recorded sessions
+but only 379 distinct response byte strings and 255 distinct prompt hashes.
+231 prompts occurred twice; 24 occurred once. The imagery runs share
+their prompts. Content deduplication would discard planned observations.
+The two imagery runs include 82 six-question CWR requests with 466 YES,
+10 NO and 16 not applicable answers. These 492 answers are not 492 calls.
+
+The remaining 4,881 earlier reservations receive no completion inference
+here. There are 21 separately retained hold markers in the snapshot;
+18 link to a latest allocation and three lack that link. None authorizes
+automatic resend or releases capacity. A marker need not identify a
+failed position or represent exactly one failure. Do not add these counts
+to the six overlays below: historical studies may overlap.
+
+Run `python -B capacity_prefix.py PRIVATE_STUDY_ROOT IMAGERY_PROJECTIONS`
+with the retained inputs. The [reader](capacity_prefix.py) checks direct
+non-fixture study directories, numbered capacity files in range and
+one-level hold markers in those directories. A changed snapshot fails
+closed. The recent join checks terminal and response commitments, schema
+bytes, admission or completion markers and recorded Sol/high sessions.
+A separate traversal of saved response files matched session, byte,
+prompt-frequency and verdict totals. This relies on prior study-specific
+replays; it does not reauthenticate providers, establish current scoring
+compatibility, or inspect human ratings. Private inputs are not distributed.
+
+## Earlier six overlays
+
 This snapshot links retained request and criterion metadata for six selected
 study overlays. It is a partial inventory, not a count of the whole research
 program. The source-bound aggregate is in [aggregate.json](aggregate.json).

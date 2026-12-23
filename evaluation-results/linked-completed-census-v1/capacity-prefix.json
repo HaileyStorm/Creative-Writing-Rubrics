@@ -1,0 +1,113 @@
+{
+  "prefix": {
+    "directories": 95,
+    "first": 35,
+    "historical_not_adjudicated": 4881,
+    "hold_snapshot": "3dc6dfd6b56648520722df679dacdfa90e08ad628fbf061c2a90648c2ae62d85",
+    "holds": 21,
+    "holds_with_latest_link": 18,
+    "holds_without_latest_link": 3,
+    "last": 5401,
+    "links": {
+      "prior": 49,
+      "prior_commit_sha256": 10,
+      "prior_position_sha256": 1,
+      "prior_sha256": 5306
+    },
+    "predecessor_position": 34,
+    "predecessor_state": "COMMITTED_NO_PROVIDER",
+    "reservations": 5367,
+    "snapshot": "fe2c9e7b8fb95c95d99a863362e47459ecb7b25a1ffa7ad293d5d0efc391efb5"
+  },
+  "recent": {
+    "completed": 486,
+    "distinct_messages": 379,
+    "distinct_prompts": 255,
+    "distinct_sessions": 486,
+    "prompt_multiplicity": {
+      "1": 24,
+      "2": 231
+    },
+    "studies": {
+      "context_cross": {
+        "arms": {},
+        "binary_states": {},
+        "completed": 24,
+        "distinct_prompts": 12,
+        "first": 5258,
+        "last": 5281,
+        "terminal": "693c8208d1d9637e91896b12461e06f2753644690fe0ad8b7666888ca1413231"
+      },
+      "detail_cross": {
+        "arms": {},
+        "binary_states": {},
+        "completed": 48,
+        "distinct_prompts": 24,
+        "first": 5282,
+        "last": 5329,
+        "terminal": "2aafeaac62c00add18087d6c7d5820a7daf9426af8308f72d559a0a8773f834e"
+      },
+      "imagery": {
+        "arms": {
+          "cwr": 41,
+          "direct": 41,
+          "graded": 41
+        },
+        "binary_states": {
+          "NO": 6,
+          "NOT_APPLICABLE": 7,
+          "YES": 233
+        },
+        "completed": 123,
+        "distinct_prompts": 123,
+        "first": 5012,
+        "last": 5134,
+        "terminal": "83173af35a1739ff06ecec7b48e52a88fc3be2985696a05d0a56c452724db7bb"
+      },
+      "imagery_repeat": {
+        "arms": {
+          "cwr": 41,
+          "direct": 41,
+          "graded": 41
+        },
+        "binary_states": {
+          "NO": 4,
+          "NOT_APPLICABLE": 9,
+          "YES": 233
+        },
+        "completed": 123,
+        "distinct_prompts": 123,
+        "first": 5135,
+        "last": 5257,
+        "terminal": "75c44ec5f3e6d35011fea2c1f008bed5bd1956428567cde0bc019dba3f357337"
+      },
+      "poetry_probe": {
+        "arms": {},
+        "binary_states": {},
+        "completed": 96,
+        "distinct_prompts": 48,
+        "first": 4916,
+        "last": 5011,
+        "terminal": "67425a844aec464ba004c0e229e77a1910535dec90c3e2a9cb4309eea260e94c"
+      },
+      "revision_targets": {
+        "arms": {},
+        "binary_states": {},
+        "completed": 24,
+        "distinct_prompts": 24,
+        "first": 5378,
+        "last": 5401,
+        "terminal": "26ca3e3c0624b46178a6575fb2bb3bf8647eb413ad60c14ef54548bb409b4b83"
+      },
+      "revision_triples": {
+        "arms": {},
+        "binary_states": {},
+        "completed": 48,
+        "distinct_prompts": 24,
+        "first": 5330,
+        "last": 5377,
+        "terminal": "47f48f55f9b37cda0619348a91d4b542549528d768b85a8fc5ebf7f4457a68eb"
+      }
+    }
+  }
+}
