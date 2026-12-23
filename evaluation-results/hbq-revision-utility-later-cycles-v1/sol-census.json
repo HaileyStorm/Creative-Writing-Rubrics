@@ -1,0 +1,298 @@
+{
+  "dispositions": "07bb0e64f19afa2e22fc096e99515859b91529ee1d4bb30aac73f20efd0bc8f2",
+  "distinct_planned_prompts": 864,
+  "groups": {
+    "excerpt_cycle_0": {
+      "banks": {
+        "complete_mixed": 10,
+        "incomplete": 2
+      },
+      "compact": {
+        "semantic_rejected": 3,
+        "tools_off": 4,
+        "tools_unproven": 5
+      },
+      "hbq": {
+        "semantic_rejected": 2,
+        "tools_off": 126,
+        "tools_unproven": 135,
+        "unadmitted_no_resend": 1
+      },
+      "hbq_leaves": {
+        "semantic_rejected": 16,
+        "tools_off": 966,
+        "tools_unproven": 1050,
+        "unadmitted_no_resend": 8
+      },
+      "holistic": {
+        "tools_off": 3,
+        "tools_unproven": 9
+      },
+      "pairwise": {
+        "tools_off": 7,
+        "tools_unproven": 17
+      },
+      "preservation": {
+        "tools_off": 4,
+        "tools_unproven": 8
+      },
+      "root_cycles": {
+        "incomplete": 4
+      }
+    },
+    "excerpt_cycle_1": {
+      "banks": {
+        "all_tools_off": 3
+      },
+      "compact": {
+        "tools_off": 3
+      },
+      "hbq": {
+        "tools_off": 66
+      },
+      "hbq_leaves": {
+        "tools_off": 510
+      },
+      "holistic": {
+        "tools_off": 3
+      },
+      "pairwise": {
+        "tools_off": 6
+      },
+      "preservation": {
+        "tools_off": 3
+      },
+      "root_cycles": {
+        "all_tools_off": 1
+      }
+    },
+    "excerpt_cycle_2": {
+      "banks": {
+        "all_tools_off": 3
+      },
+      "compact": {
+        "tools_off": 3
+      },
+      "hbq": {
+        "tools_off": 66
+      },
+      "hbq_leaves": {
+        "tools_off": 510
+      },
+      "holistic": {
+        "tools_off": 3
+      },
+      "pairwise": {
+        "tools_off": 6
+      },
+      "preservation": {
+        "tools_off": 3
+      },
+      "root_cycles": {
+        "all_tools_off": 1
+      }
+    },
+    "poem_cycle_0": {
+      "banks": {
+        "complete_mixed": 12
+      },
+      "compact": {
+        "tools_off": 7,
+        "tools_unproven": 5
+      },
+      "hbq": {
+        "tools_off": 67,
+        "tools_unproven": 77
+      },
+      "hbq_leaves": {
+        "tools_off": 522,
+        "tools_unproven": 546
+      },
+      "holistic": {
+        "tools_off": 7,
+        "tools_unproven": 5
+      },
+      "pairwise": {
+        "tools_off": 10,
+        "tools_unproven": 14
+      },
+      "preservation": {
+        "tools_off": 6,
+        "tools_unproven": 6
+      },
+      "root_cycles": {
+        "complete_mixed": 4
+      }
+    },
+    "poem_cycle_1": {
+      "banks": {
+        "all_tools_off": 3
+      },
+      "compact": {
+        "tools_off": 3
+      },
+      "hbq": {
+        "tools_off": 36
+      },
+      "hbq_leaves": {
+        "tools_off": 267
+      },
+      "holistic": {
+        "tools_off": 3
+      },
+      "pairwise": {
+        "tools_off": 6
+      },
+      "preservation": {
+        "tools_off": 3
+      },
+      "root_cycles": {
+        "all_tools_off": 1
+      }
+    },
+    "poem_cycle_2": {
+      "banks": {
+        "all_tools_off": 3
+      },
+      "compact": {
+        "tools_off": 3
+      },
+      "hbq": {
+        "tools_off": 36
+      },
+      "hbq_leaves": {
+        "tools_off": 267
+      },
+      "holistic": {
+        "tools_off": 3
+      },
+      "pairwise": {
+        "tools_off": 6
+      },
+      "preservation": {
+        "tools_off": 3
+      },
+      "root_cycles": {
+        "all_tools_off": 1
+      }
+    },
+    "story_cycle_0": {
+      "banks": {
+        "complete_mixed": 12
+      },
+      "compact": {
+        "tools_off": 3,
+        "tools_unproven": 9
+      },
+      "hbq": {
+        "tools_off": 114,
+        "tools_unproven": 162
+      },
+      "hbq_leaves": {
+        "tools_off": 888,
+        "tools_unproven": 1248
+      },
+      "holistic": {
+        "tools_off": 8,
+        "tools_unproven": 4
+      },
+      "pairwise": {
+        "tools_off": 9,
+        "tools_unproven": 15
+      },
+      "preservation": {
+        "tools_off": 8,
+        "tools_unproven": 4
+      },
+      "root_cycles": {
+        "complete_mixed": 4
+      }
+    },
+    "story_cycle_1": {
+      "banks": {
+        "all_tools_off": 3
+      },
+      "compact": {
+        "tools_off": 3
+      },
+      "hbq": {
+        "tools_off": 69
+      },
+      "hbq_leaves": {
+        "tools_off": 534
+      },
+      "holistic": {
+        "tools_off": 3
+      },
+      "pairwise": {
+        "tools_off": 6
+      },
+      "preservation": {
+        "tools_off": 3
+      },
+      "root_cycles": {
+        "all_tools_off": 1
+      }
+    },
+    "story_cycle_2": {
+      "banks": {
+        "all_tools_off": 3
+      },
+      "compact": {
+        "tools_off": 3
+      },
+      "hbq": {
+        "tools_off": 69
+      },
+      "hbq_leaves": {
+        "tools_off": 534
+      },
+      "holistic": {
+        "tools_off": 3
+      },
+      "pairwise": {
+        "tools_off": 6
+      },
+      "preservation": {
+        "tools_off": 3
+      },
+      "root_cycles": {
+        "all_tools_off": 1
+      }
+    }
+  },
+  "manifest": "2bfa2df083cf3d39ccadac4a236665f10de62d73b3b72c541dee064b057f4ec7",
+  "reports": {
+    "p5-original-historical-admission-027": "509cb781315518c9336e130568b5d159550ac23dd1274bac9ad8189df4e423c5",
+    "p5-sol-terminal-admission-021": "e437aeffa95c6dbebe71642530b9ed1ce9dc4a9bfe97f4eadfc4441b85837328",
+    "p5-sol002-historical-admission-023": "4f2c8a8d9c5d1e1fe1fdae0091ef06f149c806bcfcd4a21898d22dfe69686315"
+  },
+  "saved_threads": 1290,
+  "three_cycle_leaves": {
+    "excerpt": {
+      "all_tools_off": 244,
+      "changed": 3,
+      "complete_mixed": 258,
+      "ever_NO": 3,
+      "incomplete": 8,
+      "stable_NO": 3,
+      "stable_NOT_APPLICABLE": 14,
+      "stable_YES": 224
+    },
+    "poem": {
+      "all_tools_off": 161,
+      "changed": 1,
+      "complete_mixed": 106,
+      "ever_NO": 2,
+      "stable_NO": 1,
+      "stable_NOT_APPLICABLE": 28,
+      "stable_YES": 131
+    },
+    "story": {
+      "all_tools_off": 188,
+      "complete_mixed": 346,
+      "stable_NOT_APPLICABLE": 11,
+      "stable_YES": 177
+    }
+  }
+}

@@ -148,6 +148,61 @@ reports and their records. A separate design-first lookup on retained
 copies reproduced every qualification pattern and pair count. This
 checks saved evidence, not native execution or human benefit.
 
+## How much of the planned Sol comparison survives?
+
+Only six of 18 root–cycle sets have every planned judgment admitted
+with documented tools-off execution. These are precisely the later
+readings of the story, poem and exception excerpt above. In cycle 0
+eight sets are complete but mix execution qualifications. All four
+excerpt sets lack at least one admission. This is why the first round
+cannot simply be added to the later-cycle comparison.
+
+| Sol instrument | Planned requests | Admitted, tools off | Admitted, tools unproven | Rejected | Other unadmitted |
+|---|---:|---:|---:|---:|---:|
+| HBQ packets | 1,026 | 649 | 374 | 2 | 1 |
+| Holistic | 54 | 36 | 18 | 0 | 0 |
+| Compact | 54 | 32 | 19 | 3 | 0 |
+| Preservation | 54 | 36 | 18 | 0 | 0 |
+| Direct, both orders | 108 | 62 | 46 | 0 | 0 |
+| Total | 1,296 | 815 | 475 | 5 | 1 |
+
+The 7,866 planned HBQ question slots split into 4,998 with tools off,
+2,844 with tools unproven, 16 rejected and eight otherwise unadmitted.
+Of 54 banks, 18 have tools off throughout, 34 mix qualifications and
+two are incomplete. None of the six unadmitted requests was retried
+for this analysis. All 1,296 reservations remain no-resend. The plan has
+864 distinct prompt hashes; shared bytes do not erase scheduled repeats.
+
+### Same version and question across all three cycles
+
+Each comparison below is one question on one version of the same root,
+with all three packets admitted under documented tools-off execution.
+Versions include the original and both revisions. The matching checks
+source, context, prompt, compiled bank, schema and packet order. Counts
+are clustered within a single root per form.
+
+| Root | Matched / planned | YES throughout | NO throughout | Inapplicable throughout | Changed | Mixed qualification / incomplete |
+|---|---:|---:|---:|---:|---:|---:|
+| Story | 188/534 | 177 | 0 | 11 | 0 | 346 / 0 |
+| Poem | 161/267 | 131 | 1 | 28 | 1 | 106 / 0 |
+| Excerpt, exception | 244/510 | 224 | 3 | 14 | 3 | 258 / 8 |
+
+Across the clean roots, 348/349 matched states recurred, but **308 were
+repeated YES and 39 repeated inapplicability**. Only two comparisons ever
+had a NO: one repeated it three times and one changed from YES to NO in
+the last cycle. In the exception excerpt the three changes all involved
+applicability. This is sparse evidence about recurring criticism. Neither
+partial banks nor high state agreement establish reliable ranking or repair.
+
+Run `python -B sol_census.py OWNER_ROOT DISPOSITIONS_JSON` with the same
+inputs as the first-round analysis. The [aggregate](sol-census.json)
+retains counts by form, cycle and instrument. The census joins exact
+planned requests to the disposition ledger and 1,290 distinct admitted
+thread IDs, checking published source hashes for each displayed version.
+A second join by prompt hash and question ID on retained copies reproduced
+the three-cycle table. This reconciles saved Sol records only; it neither
+replays native admissions nor measures physical contacts or Grok coverage.
+
 ## Evidence and limits
 
 This analysis reused the independently checked cached projection. It made zero native-admission, compiler/scorer, provider or human-target calls and added no votes. Original request identities, missing cells and historical qualifications are preserved. Native evidence supports the recorded local tools-off checks; backend identity, exact physical-contact cardinality and equal hidden compute are not independently established.

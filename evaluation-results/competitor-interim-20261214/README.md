@@ -21,6 +21,10 @@ In the [first round across twelve roots](../hbq-revision-utility-later-cycles-v1
 23 of 48 original target judgments had documented tools-off execution.
 All 23 passed. Only two targets had that evidence across all three
 versions, one in the exception stratum. A repair rate is undefined.
+Across [all three cycles](../hbq-revision-utility-later-cycles-v1/README.md#same-version-and-question-across-all-three-cycles),
+348/349 matched clean states repeated, but only one was a recurring NO.
+The comparison covered 349 of 801 planned question–version combinations
+on one story and one poem.
 
 On [imagery pairs selected by a two-to-one reader majority](../hbq-poetry-confidence-reader-expansion-20261223/README.md#does-cwr-distinguish-poems-when-readers-agree),
 other readers agreed about 91% of the time on both opened panels. The
