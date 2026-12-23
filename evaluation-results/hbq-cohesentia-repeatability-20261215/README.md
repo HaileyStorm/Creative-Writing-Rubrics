@@ -32,6 +32,49 @@ The original analysis wrote its prediction freeze after receipt replay, then fai
 
 [Aggregate](aggregate.json) · [Frozen protocol](PROTOCOL.md). With the separately retained private prediction freeze, run `python -B recount.py PATH` to independently recount the verdict and pair-order totals and check them against the aggregate. The private freeze includes individual records and is not published. See the [49-story human comparison](../hbq-cohesentia-coherence-20261215/) for the distinct alignment study.
 
+## Do recurring criticisms point to the same passage?
+
+All 13 recurring NOs cited overlapping text, but only six repeated the
+entire set of located quotations. These 13 judgments came from **five
+stories**. The distinction matters for revision: two readings can direct a
+writer to the same scene while selecting different details.
+
+| First and second state | Pairs | Located in both | Any overlap | At least half overlap | Share an exact span | Identical nonempty span sets |
+|---|---:|---:|---:|---:|---:|---:|
+| NO | 13 | 13 | 13 | 12 | 9 | 6 |
+| YES | 56 | 31 | 26 | 26 | 22 | 13 |
+| CANNOT_ASSESS | 2 | 2 | 2 | 2 | 1 | 1 |
+| NOT_APPLICABLE | 6 | 0 | — | — | — | — |
+| Different states | 7 | 3 | 2 | 2 | 1 | 0 |
+
+The judge often cited the same passage for **different** questions too.
+For each first-reading NO with a repeated NO, compare its highlights with
+each other second-reading NO on that story that has a located quotation.
+Average those alternatives within each question before averaging across the
+12 questions with alternatives. Any overlap occurred in 12/12 matched cases
+versus 77.8% across alternatives. A stricter check, added after seeing the
+initial overlap, found at least half overlap in **11/12 (91.7%) versus
+43.1%**. An independent byte-set recount confirmed these numbers. Counting
+unlocated alternatives as misses instead yielded 41.7%. For recurring YES
+judgments with located alternatives the stricter comparison was 25/30
+(83.3%) versus 20.6%.
+
+Of 212 evidence entries, 152 were exact quotes with one occurrence across
+the bound story and title. The other 60 were summaries or untyped evidence.
+The comparison uses distinct located spans only. At least half overlap means
+one pair of spans in the same source shared at least half the bytes in their
+union. The best match can hide disagreement on additional passages. The
+questions and their alternatives share stories and often cover related
+concepts. These are descriptive results for selected readings, not independent
+trials or evidence that a criticism was correct or a suggested edit useful.
+
+[Counts](passages.json) · [Reproducer](passages.py). Run
+`python -B passages.py FIRST_ROOT REPEAT_ROOT FRESH_OUTPUT.json` with the
+private study directories containing `prepared-v1` and respectively
+`live-cohesentia-v1` and `live-repeatability-v1`. The script checks the
+matched run and verdict commitment, story and title bytes, and all published
+state transitions. It needs no human ratings or provider calls.
+
 ## Would a repeat help decide which rankings to show?
 
 A post-hoc decision analysis displays a ranking only if both passes give the same strict order. On the 45 pairs whose reader means differ, the two-pass canonical, confidence-projection and direct gates respectively show **30 correct / 4 wrong / 11 withheld**, **39 / 5 / 1**, and **38 / 6 / 1**. Withheld rankings are not counted as correct.

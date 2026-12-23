@@ -1,0 +1,65 @@
+{
+  "by_transition": {
+    "CANNOT_ASSESS": {
+      "both_located": 2,
+      "common_exact_span": 1,
+      "half_overlap": 2,
+      "identical_sets": 1,
+      "overlap": 2,
+      "pairs": 2,
+      "stories": 2
+    },
+    "NO": {
+      "both_located": 13,
+      "common_exact_span": 9,
+      "control_half_sum": 5.166666666666666,
+      "control_overlap_sum": 9.333333333333332,
+      "half_overlap": 12,
+      "identical_sets": 6,
+      "matched_half": 11,
+      "matched_overlap": 12,
+      "overlap": 13,
+      "pairs": 13,
+      "stories": 5,
+      "with_control": 12
+    },
+    "NOT_APPLICABLE": {
+      "pairs": 6,
+      "stories": 6
+    },
+    "YES": {
+      "both_located": 31,
+      "common_exact_span": 22,
+      "control_half_sum": 6.166666666666667,
+      "control_overlap_sum": 12.416666666666664,
+      "half_overlap": 26,
+      "identical_sets": 13,
+      "matched_half": 25,
+      "matched_overlap": 25,
+      "overlap": 26,
+      "pairs": 56,
+      "stories": 12,
+      "with_control": 30
+    },
+    "changed": {
+      "both_located": 3,
+      "common_exact_span": 1,
+      "control_half_sum": 0.8333333333333333,
+      "control_overlap_sum": 1.3333333333333333,
+      "half_overlap": 2,
+      "identical_sets": 0,
+      "matched_half": 1,
+      "matched_overlap": 1,
+      "overlap": 2,
+      "pairs": 7,
+      "stories": 5,
+      "with_control": 2
+    }
+  },
+  "entries": {
+    "unique": 152,
+    "untyped_or_summary": 60
+  },
+  "run_and_verdict_sha256": "321e869038f6a07f3db0108e7cc2ab11476a5459a6b90c184673f10055fdd237",
+  "stories": 12
+}
