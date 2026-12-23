@@ -8,6 +8,8 @@ product test succeeded; `Negative` means a proposed claim or treatment failed;
 
 ## Recent reader and revision development evidence
 
+The [perceptual-strength baseline](../evaluation-results/hbq-poetry-perceptual-strength-20261223/README.md) passed its development screen in two additional reader groups on ten Porter–Machery poems. It scored .591 and .556, ahead of direct vividness and the six-question CWR score, but tied word count in the second group. It lost to direct vividness on Chaudhuri and the first on006648 panel. This supports including a lexical comparator, not a new default.
+
 The [MFA confirmation eligibility check](../evaluation-results/hbq-mfa-confirmation-plan-v1/README.md) found six proposed confirmation targets already used for development. Excluding them brings the fine-tuned development count to at least 16, above the original limit of 12. The 20/30 design is infeasible, and none of the remaining targets is certified unused.
 
 The [interim matched competitor table](../evaluation-results/competitor-interim-20261214/README.md) brings together the available expert, reader, specialist, direct-judge and simple-control comparisons. It remains a selected and incomplete evidence map: cohorts, target constructs, scales and missingness differ, so its rows are not a pooled leaderboard. The [selected cross-dataset evidence matrix](../evaluation-results/hbq-cross-dataset-evidence-matrix-v1/README.md) is a companion source-hashed view of matched panels and mechanism studies; it keeps the same population and overlap limits.

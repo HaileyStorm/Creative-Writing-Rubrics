@@ -1,5 +1,10 @@
 # Poetry imagery: Porter–Machery comparison
 
+A [later lexical comparison](../hbq-poetry-perceptual-strength-20261223/README.md)
+keeps these original no-information results separate from two additional
+reader groups told different authorship information. The original screen
+and its failure below are unchanged.
+
 The direct vividness rating ranked these ten poems closer to their readers' average imagery ratings than the six-question CWR image diagnostic did, but worse than simple word count. The predeclared screen therefore **failed**. This small, exposure-qualified development comparison does not validate a candidate or establish full-rubric performance.
 
 The 2024 [study](https://doi.org/10.1038/s41598-024-76900-1) and its [source project](https://osf.io/by4cg/) contain ten poems assessed by readers under three authorship-framing conditions. This comparison uses the 230 readers told nothing about authorship: all ten poems had 230 valid ratings. Readers rated imagery generally on a 1–7 scale; the direct model question asks specifically about vividness. They are related, not identical, constructs.

@@ -8,6 +8,8 @@ On [47 same-strategy PsychDepth pairs](../psychdepth-strategy-20261223/README.md
 
 ## At a glance
 
+The [frozen lexical imagery comparison](../hbq-poetry-perceptual-strength-20261223/README.md) adds a local word-norm baseline to four poetry panels. On ten Porter–Machery poems, perceptual strength earned .591 versus .193 CWR, .375 direct and .523 length among readers told all poems were AI-generated. Among readers told all were human-written, scores were .556, .189, .367 and .556 respectively. Both groups assessed the same poems; the baseline's lead did not hold consistently across other sources.
+
 These examples orient the full table below; they are not a leaderboard or a
 complete list of competitors. Each row uses its own matched cases, human
 reference and metric. Pair-credit rules vary: most award half for a model tie and exclude human

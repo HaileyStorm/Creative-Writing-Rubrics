@@ -1,0 +1,431 @@
+{
+  "advance": true,
+  "framing": {
+    "AI": {
+      "common": 10,
+      "invalid": 0,
+      "methods": {
+        "canonical": {
+          "agree": 5,
+          "credit": 0.19318181818181818,
+          "oppose": 32,
+          "ties": 7
+        },
+        "direct": {
+          "agree": 13,
+          "credit": 0.375,
+          "oppose": 24,
+          "ties": 7
+        },
+        "perceptual": {
+          "agree": 26,
+          "credit": 0.5909090909090909,
+          "oppose": 18,
+          "ties": 0
+        },
+        "visual": {
+          "agree": 22,
+          "credit": 0.5,
+          "oppose": 22,
+          "ties": 0
+        },
+        "words": {
+          "agree": 23,
+          "credit": 0.5227272727272727,
+          "oppose": 21,
+          "ties": 0
+        }
+      },
+      "perceptual_minus": {
+        "canonical": {
+          "ci95": [
+            0.025641025641025605,
+            0.726190476190476
+          ],
+          "point": 0.3977272727272727
+        },
+        "direct": {
+          "ci95": [
+            -0.2619196428571428,
+            0.6216216216216216
+          ],
+          "point": 0.2159090909090909
+        },
+        "visual": {
+          "ci95": [
+            -0.17948717948717952,
+            0.34146341463414637
+          ],
+          "point": 0.09090909090909091
+        },
+        "words": {
+          "ci95": [
+            -0.525,
+            0.564102564102564
+          ],
+          "point": 0.06818181818181818
+        }
+      },
+      "reader_range": [
+        237,
+        237
+      ],
+      "reader_ties": 1,
+      "readers": 237,
+      "screen": "pass",
+      "strict": 44,
+      "undefined": 0
+    },
+    "human": {
+      "common": 10,
+      "invalid": 0,
+      "methods": {
+        "canonical": {
+          "agree": 5,
+          "credit": 0.18888888888888888,
+          "oppose": 33,
+          "ties": 7
+        },
+        "direct": {
+          "agree": 13,
+          "credit": 0.36666666666666664,
+          "oppose": 25,
+          "ties": 7
+        },
+        "perceptual": {
+          "agree": 25,
+          "credit": 0.5555555555555556,
+          "oppose": 20,
+          "ties": 0
+        },
+        "visual": {
+          "agree": 21,
+          "credit": 0.4666666666666667,
+          "oppose": 24,
+          "ties": 0
+        },
+        "words": {
+          "agree": 25,
+          "credit": 0.5555555555555556,
+          "oppose": 20,
+          "ties": 0
+        }
+      },
+      "perceptual_minus": {
+        "canonical": {
+          "ci95": [
+            0.012187862950058085,
+            0.6969796650717704
+          ],
+          "point": 0.36666666666666664
+        },
+        "direct": {
+          "ci95": [
+            -0.26831613508442775,
+            0.6447368421052632
+          ],
+          "point": 0.18888888888888888
+        },
+        "visual": {
+          "ci95": [
+            -0.175,
+            0.3414634146341463
+          ],
+          "point": 0.08888888888888889
+        },
+        "words": {
+          "ci95": [
+            -0.5610537836147592,
+            0.5641025641025641
+          ],
+          "point": 0.0
+        }
+      },
+      "reader_range": [
+        229,
+        229
+      ],
+      "reader_ties": 0,
+      "readers": 229,
+      "screen": "pass",
+      "strict": 45,
+      "undefined": 0
+    }
+  },
+  "freeze_sha256": "1b4827a219e77cedef9846cbac20499bafdcd17feb7b14af51b1b4c3f142abc2",
+  "historical": {
+    "chaudhuri-poetry-source-20261215": {
+      "common": 25,
+      "methods": {
+        "canonical": {
+          "agree": 61,
+          "credit": 0.45484949832775917,
+          "oppose": 88,
+          "ties": 150
+        },
+        "direct": {
+          "agree": 192,
+          "credit": 0.7424749163879598,
+          "oppose": 47,
+          "ties": 60
+        },
+        "perceptual": {
+          "agree": 171,
+          "credit": 0.5719063545150501,
+          "oppose": 128,
+          "ties": 0
+        },
+        "visual": {
+          "agree": 201,
+          "credit": 0.6722408026755853,
+          "oppose": 98,
+          "ties": 0
+        },
+        "words": {
+          "agree": 210,
+          "credit": 0.7107023411371237,
+          "oppose": 84,
+          "ties": 5
+        }
+      },
+      "perceptual_minus": {
+        "canonical": {
+          "ci95": [
+            -0.11538793103448274,
+            0.3432327019760559
+          ],
+          "point": 0.11705685618729098
+        },
+        "direct": {
+          "ci95": [
+            -0.33510685960497216,
+            -0.012414886236622551
+          ],
+          "point": -0.1705685618729097
+        },
+        "visual": {
+          "ci95": [
+            -0.23184163371230845,
+            0.04196916158046906
+          ],
+          "point": -0.10033444816053512
+        },
+        "words": {
+          "ci95": [
+            -0.32801695478723397,
+            0.04063964488885544
+          ],
+          "point": -0.13879598662207357
+        }
+      },
+      "reader_ties": 1,
+      "strict": 299,
+      "undefined": 0
+    },
+    "on006648-imagery-expansion-20261217": {
+      "common": 28,
+      "methods": {
+        "canonical": {
+          "agree": 18,
+          "credit": 0.5119363395225465,
+          "oppose": 9,
+          "ties": 350
+        },
+        "direct": {
+          "agree": 161,
+          "credit": 0.5649867374005305,
+          "oppose": 112,
+          "ties": 104
+        },
+        "perceptual": {
+          "agree": 219,
+          "credit": 0.5809018567639257,
+          "oppose": 158,
+          "ties": 0
+        },
+        "visual": {
+          "agree": 214,
+          "credit": 0.5676392572944297,
+          "oppose": 163,
+          "ties": 0
+        },
+        "words": {
+          "agree": 182,
+          "credit": 0.5411140583554377,
+          "oppose": 151,
+          "ties": 44
+        }
+      },
+      "perceptual_minus": {
+        "canonical": {
+          "ci95": [
+            -0.06749777407424319,
+            0.1914680742669535
+          ],
+          "point": 0.06896551724137931
+        },
+        "direct": {
+          "ci95": [
+            -0.1359983766233767,
+            0.15774834762766546
+          ],
+          "point": 0.015915119363395226
+        },
+        "visual": {
+          "ci95": [
+            -0.11814000393545845,
+            0.15000683060109293
+          ],
+          "point": 0.013262599469496022
+        },
+        "words": {
+          "ci95": [
+            -0.15940858689070544,
+            0.22392346243674588
+          ],
+          "point": 0.03978779840848806
+        }
+      },
+      "reader_ties": 1,
+      "strict": 377,
+      "undefined": 0
+    },
+    "poetry-sensory-reader-20261216": {
+      "common": 27,
+      "methods": {
+        "canonical": {
+          "agree": 25,
+          "credit": 0.5341880341880342,
+          "oppose": 1,
+          "ties": 325
+        },
+        "direct": {
+          "agree": 162,
+          "credit": 0.6096866096866097,
+          "oppose": 85,
+          "ties": 104
+        },
+        "perceptual": {
+          "agree": 170,
+          "credit": 0.4843304843304843,
+          "oppose": 181,
+          "ties": 0
+        },
+        "visual": {
+          "agree": 177,
+          "credit": 0.5042735042735043,
+          "oppose": 174,
+          "ties": 0
+        },
+        "words": {
+          "agree": 166,
+          "credit": 0.5398860398860399,
+          "oppose": 138,
+          "ties": 47
+        }
+      },
+      "perceptual_minus": {
+        "canonical": {
+          "ci95": [
+            -0.17567772317772315,
+            0.08529411764705885
+          ],
+          "point": -0.04985754985754986
+        },
+        "direct": {
+          "ci95": [
+            -0.2901881189422672,
+            0.04666448151534502
+          ],
+          "point": -0.12535612535612536
+        },
+        "visual": {
+          "ci95": [
+            -0.09764037890892495,
+            0.055882352941176494
+          ],
+          "point": -0.019943019943019943
+        },
+        "words": {
+          "ci95": [
+            -0.28871005639097747,
+            0.18437375428525873
+          ],
+          "point": -0.05555555555555555
+        }
+      },
+      "reader_ties": 0,
+      "strict": 351,
+      "undefined": 0
+    },
+    "porter-machery-poetry-source-20261216": {
+      "common": 10,
+      "methods": {
+        "canonical": {
+          "agree": 8,
+          "credit": 0.25555555555555554,
+          "oppose": 30,
+          "ties": 7
+        },
+        "direct": {
+          "agree": 13,
+          "credit": 0.36666666666666664,
+          "oppose": 25,
+          "ties": 7
+        },
+        "perceptual": {
+          "agree": 27,
+          "credit": 0.6,
+          "oppose": 18,
+          "ties": 0
+        },
+        "visual": {
+          "agree": 23,
+          "credit": 0.5111111111111111,
+          "oppose": 22,
+          "ties": 0
+        },
+        "words": {
+          "agree": 21,
+          "credit": 0.4666666666666667,
+          "oppose": 24,
+          "ties": 0
+        }
+      },
+      "perceptual_minus": {
+        "canonical": {
+          "ci95": [
+            0.0,
+            0.6973684210526316
+          ],
+          "point": 0.34444444444444444
+        },
+        "direct": {
+          "ci95": [
+            -0.21052631578947362,
+            0.6842105263157895
+          ],
+          "point": 0.23333333333333334
+        },
+        "visual": {
+          "ci95": [
+            -0.175,
+            0.34146341463414637
+          ],
+          "point": 0.08888888888888889
+        },
+        "words": {
+          "ci95": [
+            -0.4166666666666666,
+            0.675
+          ],
+          "point": 0.13333333333333333
+        }
+      },
+      "reader_ties": 0,
+      "strict": 45,
+      "undefined": 0
+    }
+  },
+  "numpy": "2.4.2"
+}
