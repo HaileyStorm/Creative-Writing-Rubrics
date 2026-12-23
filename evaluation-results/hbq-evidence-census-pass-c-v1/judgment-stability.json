@@ -1,0 +1,828 @@
+{
+  "census_join": "081268b5804c4039e9ccc34b128a1a39b97e448c0394f13e1944585b55edda64",
+  "contrasts": {
+    "grok_main_vs_grok_repeat": {
+      "both_binary": 519,
+      "both_no": 207,
+      "exact": 504,
+      "kappa": 0.8308121741267621,
+      "left_no": 237,
+      "n": 556,
+      "omit_group_agreement_range": [
+        0.9036144578313253,
+        0.908433734939759
+      ],
+      "opposed": 49,
+      "right_no": 226,
+      "transitions": {
+        "CANNOT_ASSESS->YES": 1,
+        "NO->NO": 207,
+        "NO->YES": 30,
+        "NOT_APPLICABLE->NOT_APPLICABLE": 34,
+        "YES->CANNOT_ASSESS": 1,
+        "YES->NO": 19,
+        "YES->NOT_APPLICABLE": 1,
+        "YES->YES": 263
+      }
+    },
+    "grok_main_vs_sol_main": {
+      "both_binary": 519,
+      "both_no": 174,
+      "exact": 467,
+      "kappa": 0.7061467840876026,
+      "left_no": 237,
+      "n": 556,
+      "omit_group_agreement_range": [
+        0.8216867469879519,
+        0.8674698795180723
+      ],
+      "opposed": 82,
+      "right_no": 195,
+      "transitions": {
+        "CANNOT_ASSESS->YES": 1,
+        "NO->NO": 174,
+        "NO->NOT_APPLICABLE": 1,
+        "NO->YES": 62,
+        "NOT_APPLICABLE->NO": 1,
+        "NOT_APPLICABLE->NOT_APPLICABLE": 30,
+        "NOT_APPLICABLE->YES": 3,
+        "YES->NO": 20,
+        "YES->NOT_APPLICABLE": 1,
+        "YES->YES": 263
+      }
+    },
+    "grok_repeat_vs_sol_repeat": {
+      "both_binary": 516,
+      "both_no": 183,
+      "exact": 482,
+      "kappa": 0.7567947793396148,
+      "left_no": 226,
+      "n": 556,
+      "omit_group_agreement_range": [
+        0.8530120481927711,
+        0.8867469879518072
+      ],
+      "opposed": 66,
+      "right_no": 208,
+      "transitions": {
+        "CANNOT_ASSESS->YES": 1,
+        "NO->NO": 183,
+        "NO->NOT_APPLICABLE": 2,
+        "NO->YES": 41,
+        "NOT_APPLICABLE->NOT_APPLICABLE": 32,
+        "NOT_APPLICABLE->YES": 3,
+        "YES->CANNOT_ASSESS": 1,
+        "YES->NO": 25,
+        "YES->NOT_APPLICABLE": 1,
+        "YES->YES": 267
+      }
+    },
+    "sol_main_vs_sol_repeat": {
+      "both_binary": 518,
+      "both_no": 179,
+      "exact": 506,
+      "kappa": 0.8313188680161158,
+      "left_no": 195,
+      "n": 556,
+      "omit_group_agreement_range": [
+        0.9036144578313253,
+        0.9156626506024096
+      ],
+      "opposed": 42,
+      "right_no": 208,
+      "transitions": {
+        "NO->NO": 179,
+        "NO->NOT_APPLICABLE": 2,
+        "NO->YES": 14,
+        "NOT_APPLICABLE->NO": 1,
+        "NOT_APPLICABLE->NOT_APPLICABLE": 30,
+        "NOT_APPLICABLE->YES": 1,
+        "YES->CANNOT_ASSESS": 1,
+        "YES->NO": 28,
+        "YES->NOT_APPLICABLE": 3,
+        "YES->YES": 297
+      }
+    }
+  },
+  "four_readings": {
+    "one_or_both_changed": 93,
+    "stable_opposite_binary": 32,
+    "stable_other_disagreement": 2,
+    "stable_same": 429
+  },
+  "matched": 556,
+  "modules": {
+    "core.economy_and_relevance": {
+      "grok_main_vs_grok_repeat": {
+        "both_binary": 69,
+        "both_no": 22,
+        "exact": 78,
+        "kappa": 0.8806818181818182,
+        "left_no": 26,
+        "n": 84,
+        "opposed": 5,
+        "right_no": 23,
+        "transitions": {
+          "NO->NO": 22,
+          "NO->YES": 4,
+          "NOT_APPLICABLE->NOT_APPLICABLE": 14,
+          "YES->NO": 1,
+          "YES->NOT_APPLICABLE": 1,
+          "YES->YES": 42
+        }
+      },
+      "grok_main_vs_sol_main": {
+        "both_binary": 70,
+        "both_no": 19,
+        "exact": 71,
+        "kappa": 0.7358490566037735,
+        "left_no": 26,
+        "n": 84,
+        "opposed": 11,
+        "right_no": 23,
+        "transitions": {
+          "NO->NO": 19,
+          "NO->YES": 7,
+          "NOT_APPLICABLE->NOT_APPLICABLE": 12,
+          "NOT_APPLICABLE->YES": 2,
+          "YES->NO": 4,
+          "YES->YES": 40
+        }
+      },
+      "grok_repeat_vs_sol_repeat": {
+        "both_binary": 69,
+        "both_no": 21,
+        "exact": 78,
+        "kappa": 0.8777885548011639,
+        "left_no": 23,
+        "n": 84,
+        "opposed": 4,
+        "right_no": 23,
+        "transitions": {
+          "NO->NO": 21,
+          "NO->YES": 2,
+          "NOT_APPLICABLE->NOT_APPLICABLE": 13,
+          "NOT_APPLICABLE->YES": 2,
+          "YES->NO": 2,
+          "YES->YES": 44
+        }
+      },
+      "sol_main_vs_sol_repeat": {
+        "both_binary": 71,
+        "both_no": 22,
+        "exact": 81,
+        "kappa": 0.9372978352824085,
+        "left_no": 23,
+        "n": 84,
+        "opposed": 2,
+        "right_no": 23,
+        "transitions": {
+          "NO->NO": 22,
+          "NO->YES": 1,
+          "NOT_APPLICABLE->NOT_APPLICABLE": 12,
+          "YES->NO": 1,
+          "YES->NOT_APPLICABLE": 1,
+          "YES->YES": 47
+        }
+      }
+    },
+    "core.freshness_and_non_genericness": {
+      "grok_main_vs_grok_repeat": {
+        "both_binary": 88,
+        "both_no": 64,
+        "exact": 84,
+        "kappa": 0.8788713007570543,
+        "left_no": 67,
+        "n": 88,
+        "opposed": 4,
+        "right_no": 65,
+        "transitions": {
+          "NO->NO": 64,
+          "NO->YES": 3,
+          "YES->NO": 1,
+          "YES->YES": 20
+        }
+      },
+      "grok_main_vs_sol_main": {
+        "both_binary": 88,
+        "both_no": 65,
+        "exact": 86,
+        "kappa": 0.9394356503785272,
+        "left_no": 67,
+        "n": 88,
+        "opposed": 2,
+        "right_no": 65,
+        "transitions": {
+          "NO->NO": 65,
+          "NO->YES": 2,
+          "YES->YES": 21
+        }
+      },
+      "grok_repeat_vs_sol_repeat": {
+        "both_binary": 88,
+        "both_no": 63,
+        "exact": 83,
+        "kappa": 0.8507462686567164,
+        "left_no": 65,
+        "n": 88,
+        "opposed": 5,
+        "right_no": 66,
+        "transitions": {
+          "NO->NO": 63,
+          "NO->YES": 2,
+          "YES->NO": 3,
+          "YES->YES": 20
+        }
+      },
+      "sol_main_vs_sol_repeat": {
+        "both_binary": 88,
+        "both_no": 64,
+        "exact": 85,
+        "kappa": 0.9104477611940298,
+        "left_no": 65,
+        "n": 88,
+        "opposed": 3,
+        "right_no": 66,
+        "transitions": {
+          "NO->NO": 64,
+          "NO->YES": 1,
+          "YES->NO": 2,
+          "YES->YES": 21
+        }
+      }
+    },
+    "core.language_craft": {
+      "grok_main_vs_grok_repeat": {
+        "both_binary": 100,
+        "both_no": 51,
+        "exact": 95,
+        "kappa": 0.7837338262476895,
+        "left_no": 59,
+        "n": 108,
+        "opposed": 13,
+        "right_no": 56,
+        "transitions": {
+          "NO->NO": 51,
+          "NO->YES": 8,
+          "NOT_APPLICABLE->NOT_APPLICABLE": 8,
+          "YES->NO": 5,
+          "YES->YES": 36
+        }
+      },
+      "grok_main_vs_sol_main": {
+        "both_binary": 100,
+        "both_no": 32,
+        "exact": 73,
+        "kappa": 0.4385026737967914,
+        "left_no": 59,
+        "n": 108,
+        "opposed": 33,
+        "right_no": 39,
+        "transitions": {
+          "NO->NO": 32,
+          "NO->YES": 27,
+          "NOT_APPLICABLE->NO": 1,
+          "NOT_APPLICABLE->NOT_APPLICABLE": 6,
+          "NOT_APPLICABLE->YES": 1,
+          "YES->NO": 6,
+          "YES->YES": 35
+        }
+      },
+      "grok_repeat_vs_sol_repeat": {
+        "both_binary": 99,
+        "both_no": 41,
+        "exact": 84,
+        "kappa": 0.6086956521739131,
+        "left_no": 56,
+        "n": 108,
+        "opposed": 22,
+        "right_no": 48,
+        "transitions": {
+          "NO->NO": 41,
+          "NO->YES": 15,
+          "NOT_APPLICABLE->NOT_APPLICABLE": 7,
+          "NOT_APPLICABLE->YES": 1,
+          "YES->NO": 7,
+          "YES->NOT_APPLICABLE": 1,
+          "YES->YES": 36
+        }
+      },
+      "sol_main_vs_sol_repeat": {
+        "both_binary": 99,
+        "both_no": 33,
+        "exact": 84,
+        "kappa": 0.5992578849721707,
+        "left_no": 39,
+        "n": 108,
+        "opposed": 20,
+        "right_no": 48,
+        "transitions": {
+          "NO->NO": 33,
+          "NO->NOT_APPLICABLE": 1,
+          "NO->YES": 5,
+          "NOT_APPLICABLE->NOT_APPLICABLE": 5,
+          "NOT_APPLICABLE->YES": 1,
+          "YES->NO": 15,
+          "YES->NOT_APPLICABLE": 2,
+          "YES->YES": 46
+        }
+      }
+    },
+    "core.specificity_and_embodiment": {
+      "grok_main_vs_grok_repeat": {
+        "both_binary": 84,
+        "both_no": 47,
+        "exact": 74,
+        "kappa": 0.7475961538461539,
+        "left_no": 52,
+        "n": 84,
+        "opposed": 10,
+        "right_no": 52,
+        "transitions": {
+          "NO->NO": 47,
+          "NO->YES": 5,
+          "YES->NO": 5,
+          "YES->YES": 27
+        }
+      },
+      "grok_main_vs_sol_main": {
+        "both_binary": 82,
+        "both_no": 36,
+        "exact": 67,
+        "kappa": 0.615301724137931,
+        "left_no": 52,
+        "n": 84,
+        "opposed": 15,
+        "right_no": 36,
+        "transitions": {
+          "NO->NO": 36,
+          "NO->NOT_APPLICABLE": 1,
+          "NO->YES": 15,
+          "YES->NOT_APPLICABLE": 1,
+          "YES->YES": 31
+        }
+      },
+      "grok_repeat_vs_sol_repeat": {
+        "both_binary": 82,
+        "both_no": 33,
+        "exact": 63,
+        "kappa": 0.5273311897106109,
+        "left_no": 52,
+        "n": 84,
+        "opposed": 19,
+        "right_no": 35,
+        "transitions": {
+          "NO->NO": 33,
+          "NO->NOT_APPLICABLE": 2,
+          "NO->YES": 17,
+          "YES->NO": 2,
+          "YES->YES": 30
+        }
+      },
+      "sol_main_vs_sol_repeat": {
+        "both_binary": 81,
+        "both_no": 31,
+        "exact": 75,
+        "kappa": 0.7917355371900826,
+        "left_no": 36,
+        "n": 84,
+        "opposed": 7,
+        "right_no": 35,
+        "transitions": {
+          "NO->NO": 31,
+          "NO->NOT_APPLICABLE": 1,
+          "NO->YES": 4,
+          "NOT_APPLICABLE->NO": 1,
+          "NOT_APPLICABLE->NOT_APPLICABLE": 1,
+          "YES->NO": 3,
+          "YES->YES": 43
+        }
+      }
+    },
+    "craft.narrative.scene_construction": {
+      "grok_main_vs_grok_repeat": {
+        "both_binary": 94,
+        "both_no": 2,
+        "exact": 101,
+        "kappa": 0.7718080289767583,
+        "left_no": 6,
+        "n": 108,
+        "opposed": 5,
+        "right_no": 3,
+        "transitions": {
+          "CANNOT_ASSESS->YES": 1,
+          "NO->NO": 2,
+          "NO->YES": 4,
+          "NOT_APPLICABLE->NOT_APPLICABLE": 12,
+          "YES->CANNOT_ASSESS": 1,
+          "YES->NO": 1,
+          "YES->YES": 87
+        }
+      },
+      "grok_main_vs_sol_main": {
+        "both_binary": 95,
+        "both_no": 5,
+        "exact": 105,
+        "kappa": 0.9067357512953368,
+        "left_no": 6,
+        "n": 108,
+        "opposed": 2,
+        "right_no": 6,
+        "transitions": {
+          "CANNOT_ASSESS->YES": 1,
+          "NO->NO": 5,
+          "NO->YES": 1,
+          "NOT_APPLICABLE->NOT_APPLICABLE": 12,
+          "YES->NO": 1,
+          "YES->YES": 88
+        }
+      },
+      "grok_repeat_vs_sol_repeat": {
+        "both_binary": 94,
+        "both_no": 2,
+        "exact": 100,
+        "kappa": 0.746031746031746,
+        "left_no": 3,
+        "n": 108,
+        "opposed": 6,
+        "right_no": 7,
+        "transitions": {
+          "CANNOT_ASSESS->YES": 1,
+          "NO->NO": 2,
+          "NO->YES": 1,
+          "NOT_APPLICABLE->NOT_APPLICABLE": 12,
+          "YES->CANNOT_ASSESS": 1,
+          "YES->NO": 5,
+          "YES->YES": 86
+        }
+      },
+      "sol_main_vs_sol_repeat": {
+        "both_binary": 95,
+        "both_no": 6,
+        "exact": 106,
+        "kappa": 0.93929173693086,
+        "left_no": 6,
+        "n": 108,
+        "opposed": 1,
+        "right_no": 7,
+        "transitions": {
+          "NO->NO": 6,
+          "NOT_APPLICABLE->NOT_APPLICABLE": 12,
+          "YES->CANNOT_ASSESS": 1,
+          "YES->NO": 1,
+          "YES->YES": 88
+        }
+      }
+    },
+    "penalty.purple_prose": {
+      "grok_main_vs_grok_repeat": {
+        "both_binary": 84,
+        "both_no": 21,
+        "exact": 72,
+        "kappa": 0.672514619883041,
+        "left_no": 27,
+        "n": 84,
+        "opposed": 12,
+        "right_no": 27,
+        "transitions": {
+          "NO->NO": 21,
+          "NO->YES": 6,
+          "YES->NO": 6,
+          "YES->YES": 51
+        }
+      },
+      "grok_main_vs_sol_main": {
+        "both_binary": 84,
+        "both_no": 17,
+        "exact": 65,
+        "kappa": 0.4763779527559055,
+        "left_no": 27,
+        "n": 84,
+        "opposed": 19,
+        "right_no": 26,
+        "transitions": {
+          "NO->NO": 17,
+          "NO->YES": 10,
+          "YES->NO": 9,
+          "YES->YES": 48
+        }
+      },
+      "grok_repeat_vs_sol_repeat": {
+        "both_binary": 84,
+        "both_no": 23,
+        "exact": 74,
+        "kappa": 0.7323135755258127,
+        "left_no": 27,
+        "n": 84,
+        "opposed": 10,
+        "right_no": 29,
+        "transitions": {
+          "NO->NO": 23,
+          "NO->YES": 4,
+          "YES->NO": 6,
+          "YES->YES": 51
+        }
+      },
+      "sol_main_vs_sol_repeat": {
+        "both_binary": 84,
+        "both_no": 23,
+        "exact": 75,
+        "kappa": 0.7570694087403599,
+        "left_no": 26,
+        "n": 84,
+        "opposed": 9,
+        "right_no": 29,
+        "transitions": {
+          "NO->NO": 23,
+          "NO->YES": 3,
+          "YES->NO": 6,
+          "YES->YES": 52
+        }
+      }
+    }
+  },
+  "no_by_other_first_state": {
+    "grok_main": {
+      "CANNOT_ASSESS": {
+        "both_repeat_no": 0,
+        "first_no": 0,
+        "same_judge_no": 0
+      },
+      "NO": {
+        "both_repeat_no": 159,
+        "first_no": 174,
+        "same_judge_no": 166
+      },
+      "NOT_APPLICABLE": {
+        "both_repeat_no": 0,
+        "first_no": 1,
+        "same_judge_no": 1
+      },
+      "YES": {
+        "both_repeat_no": 14,
+        "first_no": 62,
+        "same_judge_no": 40
+      }
+    },
+    "sol_main": {
+      "CANNOT_ASSESS": {
+        "both_repeat_no": 0,
+        "first_no": 0,
+        "same_judge_no": 0
+      },
+      "NO": {
+        "both_repeat_no": 159,
+        "first_no": 174,
+        "same_judge_no": 166
+      },
+      "NOT_APPLICABLE": {
+        "both_repeat_no": 0,
+        "first_no": 1,
+        "same_judge_no": 0
+      },
+      "YES": {
+        "both_repeat_no": 7,
+        "first_no": 20,
+        "same_judge_no": 13
+      }
+    }
+  },
+  "persistent_binary_disagreement": {
+    "core.economy_and_relevance.detail_relevance": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "core.economy_and_relevance.digression": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "core.economy_and_relevance.earns_place": {
+      "groups": 1,
+      "matched": 12,
+      "opposite": 1
+    },
+    "core.economy_and_relevance.functional_repetition": {
+      "groups": 1,
+      "matched": 12,
+      "opposite": 1
+    },
+    "core.economy_and_relevance.length_fit": {
+      "groups": 1,
+      "matched": 12,
+      "opposite": 2
+    },
+    "core.economy_and_relevance.no_flattening": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "core.economy_and_relevance.no_restatement": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "core.freshness_and_non_genericness.no_cliche": {
+      "groups": 0,
+      "matched": 11,
+      "opposite": 0
+    },
+    "core.freshness_and_non_genericness.no_default_metaphors": {
+      "groups": 0,
+      "matched": 11,
+      "opposite": 0
+    },
+    "core.freshness_and_non_genericness.no_emotion_summary": {
+      "groups": 0,
+      "matched": 11,
+      "opposite": 0
+    },
+    "core.freshness_and_non_genericness.no_forced_novelty": {
+      "groups": 0,
+      "matched": 11,
+      "opposite": 0
+    },
+    "core.freshness_and_non_genericness.no_llm_phrasing": {
+      "groups": 0,
+      "matched": 11,
+      "opposite": 0
+    },
+    "core.freshness_and_non_genericness.no_rare_word_chasing": {
+      "groups": 0,
+      "matched": 11,
+      "opposite": 0
+    },
+    "core.freshness_and_non_genericness.no_stock_beats": {
+      "groups": 0,
+      "matched": 11,
+      "opposite": 0
+    },
+    "core.freshness_and_non_genericness.unpredictable_specificity": {
+      "groups": 1,
+      "matched": 11,
+      "opposite": 1
+    },
+    "core.language_craft.cadence": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "core.language_craft.diction": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "core.language_craft.emphasis": {
+      "groups": 3,
+      "matched": 12,
+      "opposite": 5
+    },
+    "core.language_craft.images": {
+      "groups": 1,
+      "matched": 12,
+      "opposite": 1
+    },
+    "core.language_craft.no_awkwardness": {
+      "groups": 1,
+      "matched": 12,
+      "opposite": 2
+    },
+    "core.language_craft.paragraph_movement": {
+      "groups": 1,
+      "matched": 12,
+      "opposite": 1
+    },
+    "core.language_craft.sound": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "core.language_craft.syntax": {
+      "groups": 2,
+      "matched": 12,
+      "opposite": 3
+    },
+    "core.language_craft.variation": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "core.specificity_and_embodiment.abstract_support": {
+      "groups": 1,
+      "matched": 12,
+      "opposite": 1
+    },
+    "core.specificity_and_embodiment.character_particularity": {
+      "groups": 3,
+      "matched": 12,
+      "opposite": 3
+    },
+    "core.specificity_and_embodiment.concrete_detail": {
+      "groups": 2,
+      "matched": 12,
+      "opposite": 2
+    },
+    "core.specificity_and_embodiment.grounded_thought": {
+      "groups": 1,
+      "matched": 12,
+      "opposite": 2
+    },
+    "core.specificity_and_embodiment.physical_action": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "core.specificity_and_embodiment.sensory_presence": {
+      "groups": 1,
+      "matched": 12,
+      "opposite": 1
+    },
+    "core.specificity_and_embodiment.setting_particularity": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "craft.narrative.scene_construction.changed_state": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "craft.narrative.scene_construction.context_fit": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "craft.narrative.scene_construction.entry": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "craft.narrative.scene_construction.exit": {
+      "groups": 1,
+      "matched": 12,
+      "opposite": 1
+    },
+    "craft.narrative.scene_construction.objective": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "craft.narrative.scene_construction.pressure": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "craft.narrative.scene_construction.progression": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "craft.narrative.scene_construction.purpose": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "craft.narrative.scene_construction.turn": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "penalty.purple_prose.attention": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "penalty.purple_prose.clarity": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "penalty.purple_prose.fatigue": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "penalty.purple_prose.metaphor": {
+      "groups": 2,
+      "matched": 12,
+      "opposite": 2
+    },
+    "penalty.purple_prose.proportion": {
+      "groups": 2,
+      "matched": 12,
+      "opposite": 2
+    },
+    "penalty.purple_prose.specificity": {
+      "groups": 0,
+      "matched": 12,
+      "opposite": 0
+    },
+    "penalty.purple_prose.tone": {
+      "groups": 1,
+      "matched": 12,
+      "opposite": 1
+    }
+  },
+  "planned": 564
+}

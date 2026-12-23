@@ -62,6 +62,47 @@ and previously opened majority decisions. An independent recount from
 the three assessor orders reproduced both judges' counts. No new labels,
 provider calls, native admission or repair are involved.
 
+## When both judges repeat themselves but disagree
+
+Both judges kept their own answers while giving **opposite YES/NO
+judgments on 32 of 556** shared passage-question slots. They held the
+same state throughout on 429 slots, held different states involving
+applicability or assessment on two, and changed at least one answer on
+93. A repeatable verdict can therefore be specific to one judge.
+
+| Comparison | Same state / 556 | Four-state κ | YES vs NO / both assessed | Both NO | Agreement omitting one group |
+|---|---:|---:|---:|---:|---:|
+| Grok first → repeat | 504 | .831 | 49 / 519 | 207 | .904–.908 |
+| Sol first → repeat | 506 | .831 | 42 / 518 | 179 | .904–.916 |
+| Grok vs Sol, first | 467 | .706 | 82 / 519 | 174 | .822–.867 |
+| Grok vs Sol, repeat | 482 | .757 | 66 / 516 | 183 | .853–.887 |
+
+Where both initially said NO, each repeated NO on 166/174 slots and
+both did so together on 159/174. Where the other judge initially said
+YES, Grok repeated its NO on 40/62 and Sol on 13/20. These are recorded
+states, not confirmed defects or evidence that acting on them helps.
+
+Persistent binary disagreement affected 18 of 47 questions. The
+largest counts were language emphasis (5/12 passages across three groups),
+syntax (3/12 across two) and character particularity (3/12 across three).
+These are leads for checking criterion wording and evidence, not grounds
+to remove difficult questions. The professional rankings above concern
+passages, not individual verdicts.
+
+The planned 12 × 47 slots include eight missing Sol repeats. Unlike
+the score comparison, this analysis keeps the 39 available questions
+on the incomplete passage. Matching uses original request ordinals
+and source, group, prompt, schema and question commitments. A separate
+source-hash and question-ID join reproduced all four transition tables
+and the original unmatched-denominator agreements (512/564 Grok,
+506/556 Sol). Omission ranges are descriptive, not confidence intervals:
+passages share four groups and judgments share packets. The original
+runtime limitations below still apply.
+
+[Aggregate including module counts and state transitions](judgment-stability.json)
+· `python -B judgment_stability.py PRIVATE_SLOTS_JSON` uses the same
+private census output as the profile reconstruction.
+
 ## Census scope and reproduction
 
 This provider-free projection reads only the descriptor's retained plans, source artifacts, collection roots, receipts and code bytes. Historical collectors and admission readers are never imported or executed. It adds the main Batch-3/5 native leaf joins and the separately identified planned-repeat joins to the partial census begun in passes A and B. Earlier LAMP collections remain unresolved.

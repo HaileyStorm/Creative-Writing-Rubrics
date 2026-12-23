@@ -472,6 +472,13 @@ R391's repeat advantage was confined to Grok and came with higher drift
 there (3.42 versus 2.85). This opened profile is distinct from the
 one-triplet matched compact study. No promotion follows.
 
+At the [individual-question level](../hbq-evidence-census-pass-c-v1/README.md#when-both-judges-repeat-themselves-but-disagree),
+Grok and Sol repeated 504 and 506 of their own 556 shared verdicts.
+They agreed with each other on 467 first-pass and 482 repeat verdicts.
+On 32 slots each repeated its answer and the two stayed in direct YES/NO
+conflict. Language emphasis accounted for five of those slots. The eight
+missing repeat answers are excluded, not counted as agreement.
+
 **Long-form context changes what can be assessed.** On [two novellas
 with six dependency cases](../hbq-longform-representation-supplement-v1/README.md#does-a-rating-mean-the-original-dependency-was-assessable),
 the holistic judge rated all six matched anchored maps and four of six
