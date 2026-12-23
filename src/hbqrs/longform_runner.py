@@ -31,6 +31,8 @@ from .longform import (
     _legacy_pre_scope_compatible,
     _report_score_result,
     _report_with_score_details,
+    _validate_local_plan,
+    _validate_schema,
     _validate_source_excerpts,
     build_route_sample,
     build_workflow_report,
@@ -960,24 +962,17 @@ def _exact_selected_bundle_geometry(
     }
 
 
-def _freeze_sampling_ordinals(
-    route: Mapping[str, Any], segmentation: Mapping[str, Any], ordinals: Sequence[int]
+def _frozen_sampling_plan(
+    segmentation: Mapping[str, Any], ordinals: Sequence[int], eligible_unit_ids: Sequence[str]
 ) -> dict[str, Any]:
-    value = deepcopy(dict(route))
     unit_ids = [segmentation["units"][ordinal - 1]["unit_id"] for ordinal in ordinals]
-    eligible_unit_ids = [
-        unit["unit_id"]
-        for unit in segmentation["units"]
-        if unit["local_evaluation"]["eligible"]
-    ]
-    value["sampling_plan"] = {
-        "coverage_mode": "complete" if unit_ids == eligible_unit_ids else "sampled",
+    return {
+        "coverage_mode": "complete" if unit_ids == list(eligible_unit_ids) else "sampled",
         "unit_ids": unit_ids,
         "strata": [{"name": "frozen ordinal comparison", "unit_ids": unit_ids}],
         "global_map_required": True,
         "rationale": "Caller-frozen unit ordinals provide matched positions across comparison artifacts.",
     }
-    return value
 
 
 def _run_binary_jobs(
@@ -1357,6 +1352,19 @@ def run_longform_judge(
         raise HBQError("frozen_sample_ordinals must reference existing one-based unit ordinals")
     if local_sample_limit is not None and len(frozen_ordinals) > local_sample_limit:
         raise HBQError("frozen_sample_ordinals exceed local_sample_limit")
+    fixed_plan = sampling_plan_override
+    if fixed_plan is None and frozen_ordinals:
+        fixed_plan = _frozen_sampling_plan(segmentation, frozen_ordinals, eligible_unit_ids)
+    validated_local_sample_limit = local_sample_limit
+    if fixed_plan is not None:
+        _validate_schema(fixed_plan, _schema("hbq_route_selection.schema.json")["properties"]["sampling_plan"],
+                         "Frozen sampling plan")
+        # Complete overrides historically recorded a null limit in plan.json.
+        validated_local_sample_limit = (
+            None if sampling_plan_override is not None and fixed_plan["coverage_mode"] == "complete"
+            else len(frozen_ordinals)
+        )
+        _validate_local_plan(fixed_plan, segmentation, validated_local_sample_limit)
     frozen_module_ids = tuple(module_ids)
     if len(set(frozen_module_ids)) != len(frozen_module_ids):
         raise HBQError("module_ids must be unique")
@@ -1414,14 +1422,24 @@ def run_longform_judge(
         local_sample_limit=local_sample_limit,
         required_bundle_id=bundle_id,
     )
-    if frozen_ordinals:
+    if fixed_plan is not None:
         route_request["required_sample_ordinals"] = list(frozen_ordinals)
-        route_request["local_coverage_mode"] = "sampled"
+        route_request["local_coverage_mode"] = fixed_plan["coverage_mode"]
     route_instructions = (prompts_dir() / "judge" / "ROUTE_SELECTION_PROMPT.md").read_text(encoding="utf-8")
     map_instructions = (prompts_dir() / "judge" / "LONG_FORM_MAP_PROMPT.md").read_text(encoding="utf-8")
     synthesis_instructions = (prompts_dir() / "judge" / "LONG_FORM_SYNTHESIS_PROMPT.md").read_text(
         encoding="utf-8"
     )
+    coverage_mode = route_request["local_coverage_mode"]
+    if resume and fixed_plan is not None and coverage_mode == "complete":
+        # Earlier runs always requested "sampled" for frozen ordinals. Only
+        # reproduce those bytes when the saved route actually commits to them.
+        prior_path = selector_workflow_path.parent / ".private" / "passes" / "route" / "pass.json"
+        if prior_path.is_file():
+            legacy_request = dict(route_request, local_coverage_mode="sampled")
+            legacy_prompt = _structured_prompt("route", route_instructions, legacy_request)
+            if load_data(prior_path)["configuration"]["prompt_sha256"] == _sha256_bytes(legacy_prompt.encode("utf-8")):
+                route_request = legacy_request
     route_prompt = _structured_prompt("route", route_instructions, route_request)
     organized_source = _organized_source(segmentation)
     eligible_local_unit_count = sum(
@@ -1538,7 +1556,7 @@ def run_longform_judge(
             "local_evaluations": {
                 "maximum_scopes": maximum_local_scopes,
                 "frozen_ordinals": list(frozen_ordinals),
-                "coverage_mode": "sampled" if frozen_ordinals or local_sample_limit is not None else "complete",
+                "coverage_mode": coverage_mode,
                 "candidate_units": [_record_without_text(unit) for unit in segmentation["units"]],
                 "generated_dependencies": [
                     "validated route",
@@ -1765,21 +1783,11 @@ def run_longform_judge(
         route_raw["selection_reasons"] = [
             {"catalog_id": bundle_id, "reason": "Explicit caller override for a frozen comparison route."}
         ]
-    if sampling_plan_override is not None:
+    if fixed_plan is not None:
         route_raw = deepcopy(route_raw)
-        route_raw["sampling_plan"] = deepcopy(sampling_plan_override)
-    elif frozen_ordinals:
-        route_raw = _freeze_sampling_ordinals(route_raw, segmentation, frozen_ordinals)
+        route_raw["sampling_plan"] = deepcopy(fixed_plan)
     elif local_sample_limit is None:
         route_raw = complete_local_evaluation_plan(route_raw, segmentation)
-    validated_local_sample_limit = (
-        None
-        if sampling_plan_override is not None
-        and sampling_plan_override.get("coverage_mode") == "complete"
-        else len(frozen_ordinals)
-        if frozen_ordinals
-        else local_sample_limit
-    )
     try:
         route = validate_route_selection(
             route_raw,

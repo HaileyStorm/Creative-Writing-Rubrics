@@ -1903,6 +1903,12 @@ def test_reviewed_stack_override_preserves_plan_and_resumes_exactly(
         "task_contract_path": contract_path,
         "sampling_plan_override": original["route"]["sampling_plan"],
     }
+    disclosure = run_longform_judge(**arguments, dry_run=True)
+    local = disclosure["payloads"]["local_evaluations"]
+    assert (local["coverage_mode"], local["maximum_scopes"]) == ("complete", 2)
+    invalid = dict(original["route"]["sampling_plan"], coverage_mode="sampled")
+    with pytest.raises(HBQError, match="Local coverage mode"):
+        run_longform_judge(**{**arguments, "sampling_plan_override": invalid}, dry_run=True)
     run_longform_judge(**arguments, plan_only=True)
     approved = json.loads((approved_dir / "plan.json").read_text(encoding="utf-8"))
     assert approved["route"]["task_contract"] == original["route"]["task_contract"]

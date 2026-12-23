@@ -678,6 +678,51 @@ def validate_task_contract(
     return value
 
 
+def _validate_local_plan(
+    plan: Mapping[str, Any], segmentation: Mapping[str, Any], local_sample_limit: int | None
+) -> None:
+    """Check a schema-valid local plan against the actual source inventory."""
+    unit_ids = [unit["unit_id"] for unit in segmentation["units"]]
+    eligible_unit_ids = [
+        unit["unit_id"]
+        for unit in segmentation["units"]
+        if unit["local_evaluation"]["eligible"]
+    ]
+    local_unit_ids = plan["unit_ids"]
+    coverage_mode = plan["coverage_mode"]
+    if local_sample_limit is None:
+        if local_unit_ids != eligible_unit_ids or coverage_mode != "complete":
+            raise HBQError(
+                "Without an explicit local sample limit, local evaluation must cover every substantive unit in order"
+            )
+    elif len(local_unit_ids) > local_sample_limit:
+        raise HBQError(
+            f"Sampling plan selected {len(local_unit_ids)} units, exceeding the declared limit of {local_sample_limit}"
+        )
+    expected_mode = "complete" if local_unit_ids == eligible_unit_ids else "sampled"
+    if coverage_mode != expected_mode:
+        raise HBQError(f"Local coverage mode must be {expected_mode!r} for the selected unit set")
+    unknown_units = set(local_unit_ids) - set(unit_ids)
+    if unknown_units:
+        raise HBQError(f"Sampling plan references unknown units: {sorted(unknown_units)}")
+    ineligible_units = set(local_unit_ids) - set(eligible_unit_ids)
+    if ineligible_units:
+        raise HBQError(
+            f"Local evaluation plan includes non-substantive front matter: {sorted(ineligible_units)}"
+        )
+    unit_position = {unit_id: index for index, unit_id in enumerate(unit_ids)}
+    if local_unit_ids != sorted(local_unit_ids, key=unit_position.__getitem__):
+        raise HBQError("Local evaluation unit IDs must preserve deterministic source order")
+    stratified: set[str] = set()
+    for stratum in plan["strata"]:
+        outside_sample = set(stratum["unit_ids"]) - set(local_unit_ids)
+        if outside_sample:
+            raise HBQError(f"Sampling stratum {stratum['name']!r} contains unselected units")
+        stratified.update(stratum["unit_ids"])
+    if stratified != set(local_unit_ids):
+        raise HBQError("Every selected local unit must appear in at least one declared stratum")
+
+
 def validate_route_selection(
     selection: Mapping[str, Any],
     *,
@@ -723,46 +768,8 @@ def validate_route_selection(
     if valid_scopes and profile["declared_scope"] not in valid_scopes:
         raise HBQError(f"Bundle {bundle_id} does not support scope {profile['declared_scope']!r}")
 
+    _validate_local_plan(value["sampling_plan"], segmentation, local_sample_limit)
     unit_ids = [unit["unit_id"] for unit in segmentation["units"]]
-    eligible_unit_ids = [
-        unit["unit_id"]
-        for unit in segmentation["units"]
-        if unit["local_evaluation"]["eligible"]
-    ]
-    local_unit_ids = value["sampling_plan"]["unit_ids"]
-    coverage_mode = value["sampling_plan"]["coverage_mode"]
-    if local_sample_limit is None:
-        if local_unit_ids != eligible_unit_ids or coverage_mode != "complete":
-            raise HBQError(
-                "Without an explicit local sample limit, local evaluation must cover every substantive unit in order"
-            )
-    elif len(local_unit_ids) > local_sample_limit:
-        raise HBQError(
-            f"Sampling plan selected {len(local_unit_ids)} units, exceeding the declared limit of {local_sample_limit}"
-        )
-    expected_mode = "complete" if local_unit_ids == eligible_unit_ids else "sampled"
-    if coverage_mode != expected_mode:
-        raise HBQError(f"Local coverage mode must be {expected_mode!r} for the selected unit set")
-    unknown_units = set(local_unit_ids) - set(unit_ids)
-    if unknown_units:
-        raise HBQError(f"Sampling plan references unknown units: {sorted(unknown_units)}")
-    ineligible_units = set(local_unit_ids) - set(eligible_unit_ids)
-    if ineligible_units:
-        raise HBQError(
-            f"Local evaluation plan includes non-substantive front matter: {sorted(ineligible_units)}"
-        )
-    unit_position = {unit_id: index for index, unit_id in enumerate(unit_ids)}
-    if local_unit_ids != sorted(local_unit_ids, key=unit_position.__getitem__):
-        raise HBQError("Local evaluation unit IDs must preserve deterministic source order")
-    stratified: set[str] = set()
-    for stratum in value["sampling_plan"]["strata"]:
-        outside_sample = set(stratum["unit_ids"]) - set(local_unit_ids)
-        if outside_sample:
-            raise HBQError(f"Sampling stratum {stratum['name']!r} contains unselected units")
-        stratified.update(stratum["unit_ids"])
-    if stratified != set(local_unit_ids):
-        raise HBQError("Every selected local unit must appear in at least one declared stratum")
-
     reason_ids = {reason["catalog_id"] for reason in value["selection_reasons"]}
     unknown_reason_ids = reason_ids - {bundle_id, *selected_modules}
     if unknown_reason_ids:

@@ -384,7 +384,7 @@ Custom evaluator score reports must use numbers, not booleans, for coverage and 
 
 `--wip` is the explicit shortcut for `--completion-status work_in_progress`. Completion-only whole-work criteria resolve as `NOT_APPLICABLE` rather than failures; evidence that should already exist inside the supplied scope can still be `CANNOT_ASSESS`, and ordinary craft, continuity, applicable requirements, and weighted goals remain active.
 
-For constrained local hardware, `--local-sample-limit N` explicitly switches local coverage to a bounded diagnostic sample (maximum 64). The whole-work pass still receives the complete source, and the report labels the local coverage as sampled. Omit the flag for complete local coverage.
+For constrained local hardware, `--local-sample-limit N` caps the number of local diagnostics (maximum 64). The whole-work pass still receives the complete source. The report says **sampled** when the selection omits eligible units and **complete** when it includes every eligible unit in source order. Omit the flag and any frozen ordinals to require complete local coverage.
 
 ### Optional composite and offline report
 
@@ -403,6 +403,8 @@ The generated starter profile uses 70% whole-work and 30% equal-weight local mea
 `--html-report` writes a self-contained offline `report.html` plus a compact `scorecard.html`. The card prints the custom component weights, reducer, and active class modifiers. Render an existing strict report with `cwr render-report report.json -o report.html`; add `--scorecard` for the compact embeddable form. The browser editor previews and downloads a profile locally; it has no network calls, telemetry, storage, or server dependency.
 
 Automatic bundle/module selection is useful for a standalone evaluation. For matched revisions, `--bundle prose.novel` freezes the complete bundle stack, `--task-contract contract.json` freezes the weighted author goals and objective requirements, and repeated `--frozen-sample-ordinal N` flags select the same one-based unit positions in each draft. A contract is artifact-bound, so give each draft a copy with its own `artifact_id`; keep every other contract field identical for a controlled comparison.
+
+Use `--dry-run` to check fixed selections before judging. For example, selecting chapters 1 and 2 is complete for a two-chapter draft and sampled for a three-chapter draft. Positions refer to the segmentation inventory, including any front matter. Selecting an ineligible unit or supplying an inconsistent sampling plan now fails before the route request. Historical resumes retain the saved route prompt even if it called a complete fixed selection sampled.
 
 Generic OpenAI-compatible endpoints receive the strict response schema in the prompt and are validated locally. Add `--openai-structured-outputs` only when the endpoint supports OpenAI's strict JSON Schema response format; Codex uses a schema-constrained response file automatically.
 
