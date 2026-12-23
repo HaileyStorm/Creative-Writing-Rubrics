@@ -509,6 +509,20 @@ def test_renderers_distinguish_missing_results_from_a_declared_sample():
         render_html_scorecard(report)
 
 
+def test_score_labels_require_consistent_gate_and_observation():
+    report = _report(with_hierarchy=False)
+    report["global_result"].update(control_state="INVALID", score_status="SCORED")
+    with pytest.raises(HBQError, match="control gate"):
+        render_html_scorecard(report)
+    report["global_result"]["score_status"] = "INELIGIBLE"
+    chapter = report["local_results"][0]
+    chapter.update(score_status="SCORED", score=None, unobserved_bounds={"lower": 0, "upper": 100})
+    with pytest.raises(HBQError, match="observed score"):
+        render_workflow_markdown(report)
+    chapter["score_status"] = "PROVISIONAL"
+    assert "score status: PROVISIONAL" in render_workflow_markdown(report)
+
+
 def test_report_checks_composite_interval_before_display_rounding():
     report = _report()
     report["hierarchical_score"]["score"] = {"lower": 80, "observed": 79.99999, "upper": 85}

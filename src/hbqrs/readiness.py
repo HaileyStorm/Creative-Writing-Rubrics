@@ -8,7 +8,10 @@ from pathlib import Path
 from typing import Any, Mapping
 
 from .core import HBQError
-from .longform import _report_score_result, _schema, _validate_schema, _validate_workflow_score_details, normalize_score_result
+from .longform import (
+    _report_score_result, _schema, _validate_schema, _validate_score_status,
+    _validate_workflow_score_details, normalize_score_result,
+)
 from .strict_input import POLICY as STRICT_INPUT_POLICY, POLICIES as STRICT_INPUT_POLICIES, load_structured_input
 
 
@@ -116,10 +119,7 @@ def workflow_scorer_readiness(output_dir: str | Path, *, input_policy: str = "hi
                 item["reason"] = "scorer_status_missing"
             else:
                 status = score["status"]
-                allowed = {"VALID": {"SCORED", "PROVISIONAL"}, "INVALID": {"INELIGIBLE"},
-                           "UNRESOLVED": {"UNRESOLVED"}}
-                if not isinstance(status, str) or status not in allowed.get(score["hard_gate_status"], set()):
-                    raise HBQError(f"Saved scorer status conflicts with its control gate: {source}")
+                _validate_score_status(score["hard_gate_status"], status, normalized["score"])
                 item["scorer_status"] = status
         output.append(item)
     view = {"readiness_view_version": 1, "report_sha256": report_sha256,

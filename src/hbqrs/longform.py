@@ -999,6 +999,17 @@ def _report_with_score_details(
     return enriched
 
 
+def _validate_score_status(control: str, status: Any, score: Mapping[str, Any] | None) -> None:
+    """Check recorded scorer claims without inferring eligibility from rounded coverage."""
+    allowed = {"VALID": {"SCORED", "PROVISIONAL"}, "INVALID": {"INELIGIBLE"},
+               "UNRESOLVED": {"UNRESOLVED"}, "INELIGIBLE": {"INELIGIBLE"},
+               "PROVISIONAL": {"PROVISIONAL"}}
+    if not isinstance(status, str) or status not in allowed.get(control, set()):
+        raise HBQError("Saved scorer status conflicts with its control gate")
+    if status == "SCORED" and score is None:
+        raise HBQError("SCORED requires an observed score")
+
+
 def _validate_workflow_score_details(report: Mapping[str, Any]) -> None:
     _validate_schema(report, _schema("hbq_long_form_workflow_report.schema.json"), "Long-form workflow report")
     if report["global_result"] is not None and report["global_result"]["scope_id"] != "work":
@@ -1022,6 +1033,8 @@ def _validate_workflow_score_details(report: Mapping[str, Any]) -> None:
     for result in (report["global_result"], *report["local_results"]):
         if result is None:
             continue
+        if "score_status" in result:
+            _validate_score_status(result["control_state"], result["score_status"], result["score"])
         for item in (result, *result["domains"]):
             _interval(item["score"])
             if "unobserved_bounds" not in item:

@@ -961,8 +961,11 @@ evaluated scope. A null observation can still have lower and upper bounds.
 
 For an existing run, use `cwr workflow-readiness OUTPUT_DIR` to read the
 same fields from its saved score files without resuming or grading again.
-Missing score files are reported as unavailable. The frozen report and
-summary files retain their original format.
+Missing score files are reported as unavailable. Both report rendering
+and saved-score readiness reject an explicit scorer status that conflicts
+with its control gate, or a `SCORED` label without an observation. Bounds
+alone can accompany a provisional score. Historical reports without the
+optional label remain readable; rounded coverage does not determine status.
 
 Long-form segmentation version 6 retains version 5's handling of compact numbered contents lists, wrapped repeated title lines and repeated standalone prologue, epilogue, interlude or afterword entries. With an explicit contents label, it also recognizes entries where an unpunctuated title follows a chapter number, provided at least three distinct list identities match later standalone headings. This handles, for example, hyphenated written numbers in the Project Gutenberg edition of *Little Women*. Source text stays in front matter, which may still be eligible for local evaluation. Detection remains heuristic: inspect all units and scope, including nested headings and front matter, before judging. Recorded versions 2 through 5 remain available for workflow resume and proof reconstruction; new workflows record version 6.
 
