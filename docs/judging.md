@@ -256,9 +256,16 @@ Add another `--repeat RUN VERDICTS` for each further reading. For example,
 response flagged the question and the third could not assess it. The display
 shows every question marked NO at least once, including those marked YES or
 NOT_APPLICABLE in the first reading. Notes from later NO judgments identify
-their reading number. Counts by state, evidence and optional source locations
-belong to the first reading; switch the primary run to inspect another run's
-evidence. A missing record stays MISSING and still occupies its input position.
+their reading number. Counts by state and default evidence belong to the first
+reading. A missing record stays MISSING and still occupies its input position.
+
+Add `--repeat-evidence` to inspect the passages behind later NO judgments
+alongside the primary evidence. This can expose additional private text.
+For example, when the first reading says YES and the second says NO, compare
+the two passages before revising. An empty evidence list is reported explicitly.
+With `--artifact`, later quotes are located against the same source bytes,
+but `--evidence-claims` verifies only the primary reading. To verify explicit
+claims for another run, make it primary and supply its own claims.
 
 Each run must have a distinct ID. Its verdicts must match its run and judge IDs.
 The recorded configurations must match, including the question order, judge,
@@ -266,7 +273,8 @@ batch settings and compiled bundle. Only file paths for the artifact, contexts
 and task contract may differ; names, byte counts and hashes must match.
 With `--json`, `repeat_comparison.runs` lists the run IDs and configuration hashes
 in input order. Each finding has `reading_states` and, when present, later
-`repeat_no_notes`. The comparison cannot authenticate independent execution,
+`repeat_no_notes`. With `--repeat-evidence`, `repeat_no_evidence` entries pair
+a one-based reading number with that NO's evidence list. The comparison cannot authenticate independent execution,
 determine whether a repeated criticism is correct, or establish that a revision
 will help. Without `--repeat` the original single-run view is unchanged.
 

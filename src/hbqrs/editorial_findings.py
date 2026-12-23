@@ -240,8 +240,8 @@ def _reading_condition(config: Mapping[str, Any]) -> str:
 
 
 def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mapping[str, Any], Any]],
-                     **options: Any) -> dict[str, Any]:
-    """Keep primary evidence; compare only raw states from distinct matching runs."""
+                     *, repeat_evidence: bool = False, **options: Any) -> dict[str, Any]:
+    """Compare matching runs and optionally show evidence for subsequent NOs."""
     if len(readings) < 2:
         raise ValueError("Repeat comparison requires at least two readings")
     runs = {}
@@ -251,7 +251,9 @@ def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mappi
         run_id = manifest.get("run_id")
         if not isinstance(run_id, str) or not run_id.strip() or run_id in runs:
             raise ValueError("Repeat comparison requires distinct, nonempty run IDs")
-        reading = make_findings(compiled, manifest, verdicts, **(options if not runs else {}))
+        # Caller byte-span claims identify only the primary reading.
+        inputs = options if not runs else {"source_bytes": options.get("source_bytes") if repeat_evidence else None}
+        reading = make_findings(compiled, manifest, verdicts, **inputs)
         config = manifest["configuration"]
         judge = config.get("judge_id")
         if (not isinstance(judge, str) or not judge.strip()
@@ -267,15 +269,48 @@ def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mappi
             row.setdefault("reading_states", []).append(other["verdict"])
             if len(runs) > 1 and other["verdict"] == "NO" and other["note"]:
                 row.setdefault("repeat_no_notes", []).append({"reading": len(runs), "note": other["note"]})
+            if repeat_evidence and len(runs) > 1 and other["verdict"] == "NO":
+                row.setdefault("repeat_no_evidence", []).append({
+                    "reading": len(runs), "evidence": other["evidence"],
+                })
     primary["repeat_comparison"] = {
         "policy": "matched_raw_states_v1",
         "runs": [{"run_id": k, "config_sha256": v} for k, v in runs.items()],
         "interpretation": (
-            "States follow input order, primary first. Counts and evidence refer to the primary reading. "
+            "States follow input order, primary first. Counts and unnumbered evidence refer to the primary reading. "
             "Recurrence does not establish correctness or independent execution."
         ),
     }
     return primary
+
+
+def _append_evidence(lines, entries, state, located, display, prefix=""):
+    has_usable_highlight = False
+    for evidence in entries:
+        if not isinstance(evidence, Mapping):
+            raise ValueError("Invalid evidence entry")
+        reference = evidence.get("reference", "")
+        detail = next((evidence[k] for k in ("exact_quote", "summary", "quote") if k in evidence), "")
+        if not isinstance(reference, str) or not isinstance(detail, str):
+            raise ValueError("Invalid evidence text")
+        lines.append(f"  {prefix}Evidence" + (f" ({display(reference)})" if reference else "") + (f": {display(detail)}" if detail else ""))
+        if located:
+            location = evidence["evidence_location"]
+            status = location["status"]
+            label = {
+                "verified_claim": "Caller claim verified",
+                "located_unique_unclaimed": "Unique exact occurrence; judge reference unverified",
+                "claim_mismatch": "Caller claim does not match",
+                "ambiguous": "Multiple exact occurrences; location unresolved",
+                "not_found": "Exact quote not found",
+                "not_checkable": "No typed exact quote to locate",
+            }[status]
+            if status in ("verified_claim", "located_unique_unclaimed"):
+                has_usable_highlight = True
+                label += f" ({location['source_id']}, bytes [{location['start_byte']}, {location['end_byte']}))"
+            lines.append(f"  {prefix}Location: " + label)
+    if located and state in ("NO", "CANNOT_ASSESS") and not has_usable_highlight:
+        lines.append(f"  {prefix}No usable highlight. Review the relevant source text.")
 
 
 def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> str:
@@ -329,35 +364,16 @@ def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> 
             if row["note"]:
                 label = "Primary note" if comparison else "Judge note"
                 lines.append(f"  {label}: " + display(row["note"]).replace("\n", "\n    "))
-            has_usable_highlight = False
-            for evidence in row["evidence"]:
-                if not isinstance(evidence, Mapping):
-                    raise ValueError("Invalid evidence entry")
-                reference = evidence.get("reference", "")
-                detail = next((evidence[k] for k in ("exact_quote", "summary", "quote") if k in evidence), "")
-                if not isinstance(reference, str) or not isinstance(detail, str):
-                    raise ValueError("Invalid evidence text")
-                lines.append("  Evidence" + (f" ({display(reference)})" if reference else "") + (f": {display(detail)}" if detail else ""))
-                if located:
-                    location = evidence["evidence_location"]
-                    status = location["status"]
-                    label = {
-                        "verified_claim": "Caller claim verified",
-                        "located_unique_unclaimed": "Unique exact occurrence; judge reference unverified",
-                        "claim_mismatch": "Caller claim does not match",
-                        "ambiguous": "Multiple exact occurrences; location unresolved",
-                        "not_found": "Exact quote not found",
-                        "not_checkable": "No typed exact quote to locate",
-                    }[status]
-                    if status in ("verified_claim", "located_unique_unclaimed"):
-                        has_usable_highlight = True
-                        label += f" ({location['source_id']}, bytes [{location['start_byte']}, {location['end_byte']}))"
-                    lines.append("  Location: " + label)
-            if located and state in ("NO", "CANNOT_ASSESS") and not has_usable_highlight:
-                lines.append("  No usable highlight. Review the relevant source text.")
+            _append_evidence(lines, row["evidence"], state, located, display, "Primary " if comparison else "")
             if comparison:
                 for repeat in row.get("repeat_no_notes", []):
                     lines.append(f"  Reading {repeat['reading']} (NO): " + display(repeat["note"]))
+                for repeat in row.get("repeat_no_evidence", []):
+                    prefix = f"Reading {repeat['reading']} (NO) "
+                    if not repeat["evidence"]:
+                        lines.append(f"  {prefix}No evidence recorded.")
+                    else:
+                        _append_evidence(lines, repeat["evidence"], "NO", located, display, prefix)
     if omitted_yes and not include_yes:
         prefix = "Other YES" if comparison else "YES"
         lines.extend(("", prefix + " observations are omitted here; add --include-yes or use --json to inspect them."))
@@ -371,12 +387,16 @@ def main() -> None:
     parser.add_argument("--verdicts", type=Path, required=True)
     parser.add_argument("--repeat", type=Path, nargs=2, action="append", metavar=("RUN", "VERDICTS"),
                         help="compare raw states from another matching reading; repeat for additional runs")
+    parser.add_argument("--repeat-evidence", action="store_true",
+                        help="include private evidence from later NO judgments; requires --repeat")
     parser.add_argument("--include-yes", action="store_true", help="include YES observations in the text view")
     parser.add_argument("--json", action="store_true", help="output all selected observations as JSON")
     parser.add_argument("--artifact", type=Path, help="locate evidence against this run-bound artifact")
     parser.add_argument("--context", type=Path, action="append", default=[], help="run-bound context in recorded order; repeat as needed")
     parser.add_argument("--evidence-claims", type=Path, help="verify explicit caller source and byte-span claims from JSON")
     args = parser.parse_args()
+    if args.repeat_evidence and not args.repeat:
+        parser.error("--repeat-evidence requires --repeat")
     try:
         compiled, _ = load_structured_input(args.compiled)
         manifest, _ = load_structured_input(args.run)
@@ -402,7 +422,8 @@ def main() -> None:
                 other, _ = load_structured_input(run_path)
                 records, _ = load_verdict_input(verdict_path, policy=JSONL_LF_POLICY)
                 readings.append((other, records))
-            result = compare_readings(compiled, readings, source_bytes=source_bytes, evidence_claims=claims)
+            result = compare_readings(compiled, readings, repeat_evidence=args.repeat_evidence,
+                                      source_bytes=source_bytes, evidence_claims=claims)
         else:
             result = make_findings(compiled, manifest, verdicts, source_bytes=source_bytes, evidence_claims=claims)
         output = (json.dumps(result, ensure_ascii=True, indent=2, allow_nan=False) + "\n"
