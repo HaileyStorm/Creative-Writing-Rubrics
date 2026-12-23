@@ -77,6 +77,49 @@ assessable pairs while reporting all exclusions. Report by form and root;
 never infer a better edit from fewer ties. Do not select a rule on the
 critique arm or carry these retrospective proposals into protected cohorts.
 
+## Reading the offline comparison
+
+Run `python -B check_controls.py` here to exercise the prepared slots
+with mechanical fixtures. None of these values is a grade. The constant
+maximum control ties every pair twice and earns zero stable strict orders.
+The reversal control switches the preferred revision while keeping both
+above the original. Other controls check changes to and from ties, absent
+observations, invalid evidence and mixed settings.
+
+For an already admitted set, `measure.analyze(records)` takes tuples of
+slot, prompt SHA-256, unique observation ID, shared judge-settings SHA-256
+and original JSON response text (or `None` for a recorded nonresponse).
+Slots are tuples of root, question arm, version and cycle, as returned
+by `prepare.inventory()`. The settings commitment must cover the same
+endpoint, account, model, sampler and execution policy. The caller must
+retain and verify those receipts separately. This calculator checks
+consistency with the supplied commitments, not their authenticity. It
+cannot establish that two IDs represent independent executions.
+
+The calculator rejects reused IDs, duplicate slots and substituted
+prompts. Numeric levels require an exact nonblank quote in that version
+and a nonblank reason. Mechanical validation cannot establish that the
+quote supports the reason. Invalid responses, recorded nonresponses,
+absent slots and the two abstention states remain separate. No class
+authorizes a retry. The observations hash commits to the supplied slots,
+prompt hashes, hashed IDs, settings and raw response hashes in slot order.
+
+For each root, rank outcomes are ordered original/generic, original/CWR,
+generic/CWR. Winners are listed separately in cycle order. Drift is the
+sum of absolute changes over drafts with two numeric readings; divide by
+`drift_pairs` only when positive. Floor and ceiling count numeric 0s and
+3s. Compare strict-order counts on shared assessable pairs only. A zero
+delta with zero shared pairs is **undefined as a rate**, not equality.
+
+Bounds give the smallest and largest stable strict counts if every
+unscored position could take any level from 0 to 3. All pairs sharing a
+draft must use the same assigned level. The difference bounds subtract
+opposite endpoints across arms. They describe a hypothetical completion,
+not imputation, a claim that inapplicable questions can be answered, or
+a confidence interval. An independent enumeration of all 4,096 complete
+six-score vectors and their missingness masks matched the bounds on all
+15,625 distinct partial or complete vectors.
+
 ## Reproduce
 
 From this directory, `python -B prepare.py` prints the aggregate from public

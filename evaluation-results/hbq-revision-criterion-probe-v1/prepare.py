@@ -76,10 +76,12 @@ def words(text):
     return set(re.findall(r"[^\W\d_]+", text.casefold()))
 
 
-def audit():
+def inventory():
     cases, prompts = {}, set()
     cues = defaultdict(Counter)
+    sources = {}
     for key, form, common, arms, drafts in inputs():
+        sources[key] = form, drafts
         for name, criterion in arms.items():
             new = words(criterion["focus"]) - words(drafts["original"])
             for arm, other in (("cwr", "generic"), ("generic", "cwr")):
@@ -95,8 +97,13 @@ def audit():
                     cases[key, name, arm, cycle] = h
     if len(cases) != 288:
         raise ValueError("Incomplete design")
+    return cases, sources, cues
+
+
+def audit():
+    cases, _, cues = inventory()
     return dict(protocol=PROTOCOL, proposals=PROPOSALS, registry=REGISTRY, sources=PINS,
-                slots=len(cases), distinct_prompts=len(prompts), calls=0, cues=cues,
+                slots=len(cases), distinct_prompts=len(set(cases.values())), calls=0, cues=cues,
                 ordered_slot_digest=digest(canonical([list(k)+[v] for k, v in sorted(cases.items())])))
 
 
