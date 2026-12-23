@@ -1,0 +1,317 @@
+{
+  "draws": 4000,
+  "first": "6abc45d89e6d8dc1cfbc3832422b88265c49ddae1ef36209012f950750b6d46d",
+  "groups": {
+    "different_states": {
+      "confidence": {
+        "became_tied": 1,
+        "correct": 95,
+        "flipped": 20,
+        "minus_direct": {
+          "ci95": [
+            -0.6286255411255411,
+            0.21751454946819185
+          ],
+          "point": -0.21081081081081082,
+          "undefined": 9
+        },
+        "minus_words": {
+          "ci95": [
+            -0.5688571428571428,
+            0.5225370531822144
+          ],
+          "point": -0.06486486486486487,
+          "undefined": 9
+        },
+        "net": {
+          "ci95": [
+            -0.212152133580705,
+            0.49196748591909883
+          ],
+          "point": 0.14054054054054055,
+          "undefined": 9
+        },
+        "newly_strict": 0,
+        "tied_twice": 0,
+        "wrong": 69
+      },
+      "direct": {
+        "became_tied": 4,
+        "correct": 91,
+        "flipped": 0,
+        "minus_words": {
+          "ci95": [
+            -0.32492641156007496,
+            0.6934945631796026
+          ],
+          "point": 0.14594594594594595,
+          "undefined": 9
+        },
+        "net": {
+          "ci95": [
+            0.06490863787375414,
+            0.5631018949984468
+          ],
+          "point": 0.35135135135135137,
+          "undefined": 9
+        },
+        "newly_strict": 5,
+        "tied_twice": 59,
+        "wrong": 26
+      },
+      "figurative_yes_higher": {
+        "correct": 105,
+        "net": {
+          "ci95": [
+            -0.4094279322467242,
+            0.5613567073170732
+          ],
+          "point": 0.13513513513513514,
+          "undefined": 9
+        }
+      },
+      "graded": {
+        "became_tied": 22,
+        "correct": 56,
+        "flipped": 3,
+        "minus_direct": {
+          "ci95": [
+            -0.3758054376866258,
+            0.17484676300836655
+          ],
+          "point": -0.10270270270270271,
+          "undefined": 9
+        },
+        "minus_words": {
+          "ci95": [
+            -0.338822467854726,
+            0.4342780822868244
+          ],
+          "point": 0.043243243243243246,
+          "undefined": 9
+        },
+        "net": {
+          "ci95": [
+            0.0481590877867839,
+            0.4244318181818182
+          ],
+          "point": 0.24864864864864866,
+          "undefined": 9
+        },
+        "newly_strict": 24,
+        "tied_twice": 70,
+        "wrong": 10
+      },
+      "pairs": 185,
+      "word_net": {
+        "ci95": [
+          -0.2577853598014888,
+          0.5882352941176471
+        ],
+        "point": 0.20540540540540542,
+        "undefined": 9
+      }
+    },
+    "same_states": {
+      "confidence": {
+        "became_tied": 4,
+        "correct": 261,
+        "flipped": 62,
+        "minus_direct": {
+          "ci95": [
+            -0.37096860169200085,
+            0.21814204455367056
+          ],
+          "point": -0.08333333333333331,
+          "undefined": 0
+        },
+        "minus_words": {
+          "ci95": [
+            -0.5174138513419976,
+            0.1683591656757325
+          ],
+          "point": -0.19166666666666665,
+          "undefined": 0
+        },
+        "net": {
+          "ci95": [
+            -0.03451155825205436,
+            0.46290139926733653
+          ],
+          "point": 0.23125,
+          "undefined": 0
+        },
+        "newly_strict": 3,
+        "tied_twice": 0,
+        "wrong": 150
+      },
+      "direct": {
+        "became_tied": 21,
+        "correct": 235,
+        "flipped": 0,
+        "minus_words": {
+          "ci95": [
+            -0.3881133650743507,
+            0.24450472912109125
+          ],
+          "point": -0.10833333333333334,
+          "undefined": 0
+        },
+        "net": {
+          "ci95": [
+            0.08960811021749149,
+            0.48990838907543033
+          ],
+          "point": 0.3145833333333333,
+          "undefined": 0
+        },
+        "newly_strict": 23,
+        "tied_twice": 117,
+        "wrong": 84
+      },
+      "graded": {
+        "became_tied": 70,
+        "correct": 180,
+        "flipped": 4,
+        "minus_direct": {
+          "ci95": [
+            -0.22222916666666667,
+            0.17588744638524437
+          ],
+          "point": -0.010416666666666685,
+          "undefined": 0
+        },
+        "minus_words": {
+          "ci95": [
+            -0.3952086802173982,
+            0.2061036176450766
+          ],
+          "point": -0.11875000000000002,
+          "undefined": 0
+        },
+        "net": {
+          "ci95": [
+            0.11234776199536577,
+            0.45438695424684616
+          ],
+          "point": 0.30416666666666664,
+          "undefined": 0
+        },
+        "newly_strict": 44,
+        "tied_twice": 148,
+        "wrong": 34
+      },
+      "pairs": 480,
+      "word_net": {
+        "ci95": [
+          0.12862990896854914,
+          0.6191441355187909
+        ],
+        "point": 0.42291666666666666,
+        "undefined": 0
+      }
+    },
+    "same_states_direct_tie": {
+      "confidence": {
+        "became_tied": 1,
+        "correct": 68,
+        "flipped": 14,
+        "minus_direct": {
+          "ci95": [
+            -0.2522397575250836,
+            0.45454545454545453
+          ],
+          "point": 0.07857142857142857,
+          "undefined": 0
+        },
+        "minus_words": {
+          "ci95": [
+            -0.8278197674418605,
+            0.042438905180840716
+          ],
+          "point": -0.42857142857142855,
+          "undefined": 0
+        },
+        "net": {
+          "ci95": [
+            -0.2522397575250836,
+            0.45454545454545453
+          ],
+          "point": 0.07857142857142857,
+          "undefined": 0
+        },
+        "newly_strict": 0,
+        "tied_twice": 0,
+        "wrong": 57
+      },
+      "direct": {
+        "became_tied": 0,
+        "correct": 0,
+        "flipped": 0,
+        "minus_words": {
+          "ci95": [
+            -0.7388949275362319,
+            -0.16576324744773938
+          ],
+          "point": -0.5071428571428571,
+          "undefined": 0
+        },
+        "net": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0,
+          "undefined": 0
+        },
+        "newly_strict": 23,
+        "tied_twice": 117,
+        "wrong": 0
+      },
+      "graded": {
+        "became_tied": 26,
+        "correct": 32,
+        "flipped": 3,
+        "minus_direct": {
+          "ci95": [
+            -0.030199353448275856,
+            0.36030315814850533
+          ],
+          "point": 0.16428571428571428,
+          "undefined": 0
+        },
+        "minus_words": {
+          "ci95": [
+            -0.6354403409090909,
+            0.039700577200577236
+          ],
+          "point": -0.34285714285714286,
+          "undefined": 0
+        },
+        "net": {
+          "ci95": [
+            -0.030199353448275856,
+            0.36030315814850533
+          ],
+          "point": 0.16428571428571428,
+          "undefined": 0
+        },
+        "newly_strict": 20,
+        "tied_twice": 50,
+        "wrong": 9
+      },
+      "pairs": 140,
+      "word_net": {
+        "ci95": [
+          0.16576324744773943,
+          0.738894927536232
+        ],
+        "point": 0.5071428571428571,
+        "undefined": 0
+      }
+    }
+  },
+  "readers": "d236c1d292ecefc6650c148df7616305f1c22a3df22dab2cc9e3206b00080b7f",
+  "repeat": "00cf04559aae67e37b86de10e4f2718d23eeb1769837a6d1f054bca22b90fbb9",
+  "seed": 20261224
+}

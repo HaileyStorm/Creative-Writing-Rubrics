@@ -16,6 +16,13 @@ was −.044 [−.221, .120]. Graded also trailed on repeat credit (.640 vs
 .661). Do not prioritize it over direct. CWR hit the ceiling on 39/41
 repeats versus graded 8 and direct 0. Only graded hit the floor (once).
 
+On [480 reader pairs with identical CWR verdicts](../hbq-graded-imagery-41-20261223/README.md#which-new-rankings-survived-a-second-reading),
+confidence got 261 right twice but 150 wrong twice and flipped 62.
+Direct vividness got 235 right twice, 84 wrong twice and flipped none.
+The other 185 CWR ties differed only in figurative applicability.
+Neither reweighting identical verdicts nor treating applicability as
+quality offers a supported fix.
+
 At [two calls per poem](../hbq-graded-imagery-41-20261223/README.md#is-a-second-question-worth-a-second-call),
 mixing direct and graded scores earned .671 versus .655 for averaging two
 direct judgments (difference +.017 [−.024, .064]). The mix also had

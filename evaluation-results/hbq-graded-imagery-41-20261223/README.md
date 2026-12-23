@@ -166,6 +166,44 @@ The full grade's advantage over the vivid cutoff was +.0469
 2, full grades earned .574 versus direct .597 and length .667. Reader
 imagery ratings are not a direct measure of literary effectiveness.
 
+## Which new rankings survived a second reading?
+
+All 665 first-pass CWR ties on strict reader pairs stayed tied. **480
+had identical verdicts**: no scoring rule using only those six states
+can separate them. On the other 185, the only difference was YES versus
+NOT_APPLICABLE on figurative language. Ranking YES higher on the first
+pass agreed with readers on 105 and disagreed on 80 (net .135, 95%
+range −.409 to .561). This does not justify penalizing literal poems.
+
+| First-pass answers | Method | Right twice | Wrong twice | Flipped | Tied at least once | Net [95% range] |
+|---|---|---:|---:|---:|---:|---:|
+| Identical (480) | Confidence | 261 | 150 | 62 | 7 | .231 [−.035, .463] |
+| | Direct vividness | 235 | 84 | 0 | 161 | .315 [.090, .490] |
+| | Graded imagery | 180 | 34 | 4 | 262 | .304 [.112, .454] |
+| Different (185) | Confidence | 95 | 69 | 20 | 1 | .141 [−.212, .492] |
+| | Direct vividness | 91 | 26 | 0 | 68 | .351 [.065, .563] |
+| | Graded imagery | 56 | 10 | 3 | 116 | .249 [.048, .424] |
+
+Net is (right twice − wrong twice) divided by **all** strict reader
+pairs in the row. Confidence produced the most repeated correct orders,
+but also the most repeated errors. Against direct, its paired net gaps
+were −.083 [−.371, .218] and −.211 [−.629, .218]. Graded imagery gave
+up many correct orders as well as errors. Neither result supports a
+replacement for direct vividness.
+
+On the 140 identical-verdict pairs also tied by first-pass direct,
+confidence kept 68 correct and 57 wrong, versus 32 and 9 for graded.
+Longer-first net was .507 versus .079 and .164 respectively. Length
+is a deterministic control, not repeat grading. Selection forces
+direct's two-pass net to zero here. The subset overlaps the 480.
+
+This post-hoc analysis holds first-pass group membership fixed and
+recomputes strict reader orders in 4,000 joint poem and reader draws.
+Nine draws had no eligible different-state pair and were omitted for
+that group. Pairs share poems and readers. Run [tie_repeat.py](tie_repeat.py)
+with the first three repeat-analysis arguments to regenerate the
+[partitions and paired ranges](tie-repeat.json).
+
 ## Design and limits
 
 The frozen selection took all 41 remaining identity-qualified H/S poems
