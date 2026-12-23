@@ -29,7 +29,10 @@ It raises `HBQError` on mismatch. A successful receipt establishes
 consistency with those supplied inputs, not their origin or literary validity.
 
 Policy `strict_hierarchical_provenance_reconstruction_v4` checks exactly
-one `longform.py` SHA-256 per application build. In CWR 1.4.5 through 1.4.7 it is
+one `longform.py` SHA-256 per application build. The current producer
+includes the local SVG score-status correction and uses
+`5f996bd38fd68356ccba112cd697f3abdbe55a9bb72dea62d668b99fcc1fe58c`.
+For CWR 1.4.5 through 1.4.7 use the corresponding historical build with
 `83d3731e71f58cd510c052dd2cc1a60e4c5d5ce15bdc4ba4e65701b3277f7af6`.
 For 1.4.4 use its original verifier and producer
 (`104f635f33c60eca0fa805f1c82e7374d1e49ae32f82b1496caee53526841daa`).

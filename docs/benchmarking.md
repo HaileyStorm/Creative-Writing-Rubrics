@@ -1020,6 +1020,13 @@ with no local results shows local coverage as unavailable. These consistency
 checks cannot verify the segmentation against a manuscript that was not
 supplied, or guarantee that every criterion received an assessment.
 
+The local SVG shows a provisional or otherwise restricted status below
+the affected bar. When no observed score is available it says
+`Not observed` and shows any recorded bounds without drawing a zero bar.
+An otherwise compatible resume preserves an exact earlier SVG, which
+may lack those labels. Consult the saved report for its score status.
+This does not relax source bindings for native runs.
+
 When a single-work local chart contains repeated printed headings, it prefixes every chart label with its displayed local order. The report retains the original headings and unit IDs. The separate multi-series comparison still requires unique labels within each series, so it does not silently match ambiguous chapters across works.
 
 When creating a composite-score profile with `init-score-profile`, pass the same

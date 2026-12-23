@@ -572,18 +572,33 @@ def _write_or_verify(path: Path, content: bytes) -> None:
     _atomic_write(path, content)
 
 
-def _write_or_verify_report_markdown(path: Path, report: Mapping[str, Any], *, resume: bool) -> None:
+def _check_report_export(path: Path) -> None:
     try:
         info = path.lstat()
     except FileNotFoundError:
         info = None
     if info is not None and (path.is_symlink() or getattr(info, "st_file_attributes", 0) & 1024):
         raise HBQError(f"Persisted workflow artifact is not a regular file: {path}")
+
+
+def _write_or_verify_report_markdown(path: Path, report: Mapping[str, Any], *, resume: bool) -> None:
+    _check_report_export(path)
     current = render_workflow_markdown(report).encode("utf-8")
     if resume and path.is_file() and _legacy_pre_scope_compatible(report):
         legacy = render_workflow_markdown(report, _legacy_pre_scope_note=True).encode("utf-8")
         if path.read_bytes() == legacy:
             return
+    _write_or_verify(path, current)
+
+
+def _write_or_verify_local_svg(path: Path, report: Mapping[str, Any], *, resume: bool) -> None:
+    _check_report_export(path)
+    current = render_local_scores_svg(report).encode("utf-8")
+    if resume and path.is_file():
+        saved = path.read_bytes()
+        if saved == current or saved == render_local_scores_svg(report, _legacy_unqualified=True).encode("utf-8"):
+            return
+        raise HBQError(f"Persisted workflow artifact changed: {path}")
     _write_or_verify(path, current)
 
 
@@ -2174,7 +2189,7 @@ def run_longform_judge(
         )
     _write_or_verify(report_path, _json_bytes(report))
     _write_or_verify_report_markdown(markdown_path, report, resume=resume)
-    _write_or_verify(svg_path, render_local_scores_svg(report).encode("utf-8"))
+    _write_or_verify_local_svg(svg_path, report, resume=resume)
     summary = {
         "status": global_result["control_state"],
         "workflow_id": f"longform-{config_sha256[:16]}",

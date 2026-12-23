@@ -8,7 +8,7 @@ from hbqrs import HBQError, book_root
 from hbqrs.core import load_bundles
 from hbqrs.html_report import CARD_LAYOUTS, render_html_report, render_html_scorecard, write_workflow_html_exports
 from hbqrs.longform import compute_hierarchical_score, render_local_scores_svg, render_workflow_markdown
-from hbqrs.longform_runner import _write_or_verify_report_markdown
+from hbqrs.longform_runner import _write_or_verify_local_svg, _write_or_verify_report_markdown
 
 
 UNIT_ONE = "unit-0001-0123456789ab"
@@ -507,6 +507,25 @@ def test_renderers_distinguish_missing_results_from_a_declared_sample():
     report["route"]["local_coverage_mode"] = "complete"
     with pytest.raises(HBQError, match="positions"):
         render_html_scorecard(report)
+
+
+def test_local_chart_reports_provisional_and_unobserved_chapters_on_resume(tmp_path):
+    report = _report(with_hierarchy=False)
+    first, second = report["local_results"]
+    first.update(score_status="PROVISIONAL", score=None, unobserved_bounds={"lower": 5, "upper": 87})
+    second.update(score_status="PROVISIONAL")
+    path = tmp_path / "local-scores.svg"
+    _write_or_verify_local_svg(path, report, resume=True)
+    chart = path.read_text(encoding="utf-8")
+    assert "Not observed · bounds 5.0–87.0" in chart and ">84.0<" in chart
+    assert chart.count(">PROVISIONAL<") == 2
+    old = render_local_scores_svg(report, _legacy_unqualified=True).encode()
+    path.write_bytes(old)
+    _write_or_verify_local_svg(path, report, resume=True)
+    assert path.read_bytes() == old
+    path.write_bytes(old.replace(b">84.0<", b">99.0<"))
+    with pytest.raises(HBQError, match="artifact changed"):
+        _write_or_verify_local_svg(path, report, resume=True)
 
 
 def test_score_labels_require_consistent_gate_and_observation():

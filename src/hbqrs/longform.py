@@ -1868,7 +1868,8 @@ def render_workflow_markdown(
 
 
 def render_chapter_comparison_svg(
-    series: Sequence[Mapping[str, Any]], *, title: str = "Chapter-by-chapter comparison", width: int = 960
+    series: Sequence[Mapping[str, Any]], *, title: str = "Chapter-by-chapter comparison", width: int = 960,
+    _legacy_unqualified: bool = False,
 ) -> str:
     """Render grouped local-score bars; no cross-unit aggregate is computed."""
 
@@ -1898,7 +1899,14 @@ def render_chapter_comparison_svg(
     left = 180
     right = 70
     top = 72
-    row_height = max(34, 22 * len(series) + 12)
+    def qualification(result: Mapping[str, Any]) -> str:
+        if _legacy_unqualified:
+            return ""
+        status = result.get("score_status") or result.get("control_state")
+        return "" if status in (None, "VALID", "SCORED") else str(status)
+
+    stride = 38 if any(qualification(r) for group in by_name for r in group.values()) else 22
+    row_height = stride * len(series) + 12
     height = top + len(labels) * row_height + 72
     chart_width = width - left - right
     colors = ("#2563eb", "#d97706", "#059669", "#7c3aed", "#dc2626")
@@ -1934,7 +1942,22 @@ def render_chapter_comparison_svg(
         )
         for index, indexed in enumerate(by_name):
             result = indexed.get(label)
-            if result is None or not isinstance(result.get("score"), Mapping):
+            if result is None:
+                continue
+            bar_y = y0 + 6 + index * stride
+            status = qualification(result)
+            if status:
+                parts.append(
+                    f'<text x="{left + 4}" y="{bar_y + 29}" font-family="sans-serif" font-size="11" fill="#92400e">{escape(status)}</text>'
+                )
+            if not isinstance(result.get("score"), Mapping):
+                if not _legacy_unqualified:
+                    note = "Not observed"
+                    if result.get("unobserved_bounds") is not None:
+                        note += " · bounds " + _uncertainty_bounds_text(result)
+                    parts.append(
+                        f'<text x="{left + 4}" y="{bar_y + 11}" font-family="sans-serif" font-size="12" fill="#374151">{escape(note)}</text>'
+                    )
                 continue
             score = result["score"]
             observed = float(score["observed"])
@@ -1942,7 +1965,6 @@ def render_chapter_comparison_svg(
             upper = float(score["upper"])
             if not 0 <= lower <= observed <= upper <= 100:
                 raise HBQError("Chart score intervals must satisfy 0 <= lower <= observed <= upper <= 100")
-            bar_y = y0 + 6 + index * 22
             bar_width = chart_width * observed / 100
             lower_x = left + chart_width * lower / 100
             upper_x = left + chart_width * upper / 100
@@ -1963,7 +1985,9 @@ def render_chapter_comparison_svg(
     return "\n".join(parts) + "\n"
 
 
-def render_local_scores_svg(report: Mapping[str, Any], *, title: str = "Local score profile") -> str:
+def render_local_scores_svg(
+    report: Mapping[str, Any], *, title: str = "Local score profile", _legacy_unqualified: bool = False
+) -> str:
     """Render the local results from one validated workflow report."""
 
     _validate_workflow_score_details(report)
@@ -1976,7 +2000,8 @@ def render_local_scores_svg(report: Mapping[str, Any], *, title: str = "Local sc
         results = [{**result, "label": f"Local {i}: {result['label']}"}
                    for i, result in enumerate(results, 1)]
     return render_chapter_comparison_svg(
-        [{"name": report["artifact"]["artifact_id"], "results": results}], title=title
+        [{"name": report["artifact"]["artifact_id"], "results": results}], title=title,
+        _legacy_unqualified=_legacy_unqualified,
     )
 
 
