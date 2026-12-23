@@ -1,0 +1,49 @@
+{
+  "analysis": "31cbc8121d122fe57de5ec6a063db053986d6646e927991d9708fe820a23ab34",
+  "norms": "445d363fb1f9f3e50b86d88e2f46cdc9a22b5dd8a713ce4e7be2a773d57f43c5",
+  "panels": {
+    "chaudhuri-poetry-source-20261215": {
+      "matched_fraction_range": [
+        0.8571428571428571,
+        0.9803921568627451
+      ],
+      "planned": 25,
+      "predictions_sha256": "ffd489eee291de445c95f362ed1149209fb1015a0e5680dbd48a05b132622c4c",
+      "tokens": 1237,
+      "unmatched": 101
+    },
+    "on006648-imagery-expansion-20261217": {
+      "matched_fraction_range": [
+        0.6,
+        1.0
+      ],
+      "planned": 28,
+      "predictions_sha256": "7d39539219b25191232a02325a5666c49270f544a428781a456c53bfb0113d55",
+      "tokens": 242,
+      "unmatched": 34
+    },
+    "poetry-sensory-reader-20261216": {
+      "matched_fraction_range": [
+        0.7142857142857143,
+        1.0
+      ],
+      "planned": 27,
+      "predictions_sha256": "c9586afe34ab7662f509ddb8d4a281b21667aa2299ad642290ef43601f24cde6",
+      "tokens": 233,
+      "unmatched": 30
+    },
+    "porter-machery-poetry-source-20261216": {
+      "matched_fraction_range": [
+        0.75,
+        0.972972972972973
+      ],
+      "planned": 10,
+      "predictions_sha256": "7079498c5ca28eda904b0d0c7e43797e8bd5ae99eba1e4c0bf2b1c6693d8e96a",
+      "tokens": 1168,
+      "unmatched": 102
+    }
+  },
+  "protocol": "b3c80585b46735199f790b8d5ca2d782e90138c07130c27288df6afb7837fab5",
+  "response_csv": "4c0442ace467845c06633d36e9b7f1afc55a6985e3e978d59005b902521d70de",
+  "source_index": "f1f2ce7268bfcc9b0131c810b6c1e2417d458b93f9c0826df837d0d1b31d5074"
+}
