@@ -37,6 +37,61 @@ The 4,000 bootstrap draws (seed 20261223) resample reader identities together ac
 
 These comparisons condition on retained predictions. They do not capture model rerun variability, source selection, possible differences in presentation, or the fixed block design. The panels share readers. No new ratings or model calls were used. Agreement with imagery ratings does not demonstrate literary effectiveness or revision utility.
 
+## Does CWR distinguish poems when readers agree?
+
+Often it ties them. When one group of readers preferred a poem's imagery
+by at least two to one, a separate group picked the same poem about **91%**
+of the time on both panels. The canonical six-question image/language
+score tied 162.3 of 183.3 such comparisons on average on the first panel
+and 190.4 of 201.3 on the second. Reader disagreement alone cannot explain
+the lack of distinctions.
+
+| Predictor | Strong consensus, 27 poems | Strong consensus, 28 | Remaining, 27 | Remaining, 28 |
+|---|---:|---:|---:|---:|
+| Canonical six-question score | .555 | .506 | .513 | .515 |
+| Confidence, same six questions | .772 | .656 | .584 | .544 |
+| Confidence, two imagery questions | .720 | .693 | .588 | .553 |
+| Confidence, concrete detail alone | .673 | .647 | .551 | .581 |
+| Direct vividness | .670 | .613 | .544 | .522 |
+| Word count | .508 | .589 | .530 | .545 |
+| Screening readers' majority | .911 | .912 | .654 | .627 |
+
+On strong pairs the six-question confidence advantage over direct vividness
+was +.102 [−.060, +.276] and +.042 [−.140, +.218], respectively.
+Restricting confidence to the two imagery questions gave +.050
+[−.100, +.199] and +.079 [−.072, +.227]. The better projection switches
+between panels. Neither consistently beats direct across resamples.
+Reader consensus is informative for diagnosing lost distinctions, but
+it is unavailable for a new poem. No reader-based selection rule or new
+scoring default follows.
+
+**How to read this comparison.** Each of 2,000 random splits assigns
+25 readers to screening and 26 others to evaluation, using the same split
+on both panels. A vote compares a reader's two imagery ratings. Missing
+ratings and equal ratings cast no vote. The screen selects pairs where
+one direction gets at least twice as many votes as the other. The smallest
+screening vote count was three; requiring at least 12 strict votes changed
+each strong-pair credit by less than .005. The remaining column uses the
+complement of the original two-to-one screen, including screening ties.
+
+Unlike the equal-reader result above, each pair with a strict evaluation
+majority gets equal weight within its split. A tied prediction earns half
+credit. The strong screen selected 189.1/351 and 207.1/378 pairs on average;
+5.9 and 5.8 had tied evaluation votes. Means average splits equally.
+Brackets are descriptive 2.5–97.5 percentiles across splits with one paired
+poem bootstrap per split, weighting pairs by both poems' multiplicities.
+They are not confidence intervals for a new reader population. Splits reuse
+the same readers and poems; no model grades were repeated. The screen tests
+imagery judgments, not whether images serve a poem's purpose.
+
+[Counts, ties and paired sensitivity](split-readers.json) ·
+[Analyzer](split_readers.py). Run `python -B split_readers.py STUDIES ADAPTERS`
+using the roots below. The adapter supplies the retained live root. The
+[component loader](../hbq-poetry-image-components-20261223/image_components.py)
+checks the two opened panels. An independent directional vote count
+reproduced credits, ties and correct and wrong counts for all seven methods
+in all three subsets.
+
 ## Reproduction
 
 The [calibration correction](../hbq-poetry-confidence-scoring-step-20261221/README.md)

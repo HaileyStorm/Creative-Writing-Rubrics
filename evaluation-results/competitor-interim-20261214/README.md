@@ -12,6 +12,13 @@ On [47 same-strategy PsychDepth pairs](../psychdepth-strategy-20261223/README.md
 
 ### Human alignment, repeatability and saturation
 
+On [imagery pairs selected by a two-to-one reader majority](../hbq-poetry-confidence-reader-expansion-20261223/README.md#does-cwr-distinguish-poems-when-readers-agree),
+other readers agreed about 91% of the time on both opened panels. The
+canonical six-question score tied 89% and 95% of those scored pairs.
+Confidence scored .772 and .656 versus direct vividness .670 and .613;
+paired sensitivity ranges include losses. Reader splits reuse grades
+and cannot establish grading repeatability.
+
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
 all 47 rows from six public aggregates with Python 3.10+ in this directory:
 
