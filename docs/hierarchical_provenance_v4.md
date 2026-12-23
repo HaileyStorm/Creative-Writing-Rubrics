@@ -30,8 +30,10 @@ consistency with those supplied inputs, not their origin or literary validity.
 
 Policy `strict_hierarchical_provenance_reconstruction_v4` checks exactly
 one `longform.py` SHA-256 per application build. The current producer
-includes the local SVG score-status correction and uses
-`5f996bd38fd68356ccba112cd697f3abdbe55a9bb72dea62d668b99fcc1fe58c`.
+includes the opt-in volume segmentation rule and uses
+`8af4d636f2c44bec5a93d391d66dc8c9827277f658f75cd833af5b530e6be84f`.
+For the earlier SVG correction at `3788c45` use its original producer
+and verifier (`5f996bd38fd68356ccba112cd697f3abdbe55a9bb72dea62d668b99fcc1fe58c`).
 For CWR 1.4.5 through 1.4.7 use the corresponding historical build with
 `83d3731e71f58cd510c052dd2cc1a60e4c5d5ce15bdc4ba4e65701b3277f7af6`.
 For 1.4.4 use its original verifier and producer

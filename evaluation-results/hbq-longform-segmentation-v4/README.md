@@ -1,5 +1,24 @@
 # Long-form chapter boundary check
 
+## Volume boundaries in Emma
+
+On the pinned [Gutenberg 158](https://www.gutenberg.org/cache/epub/158/pg158.txt)
+file below, version 9 left Volume I in front matter and Volumes II and III
+at the ends of preceding chapters (units 1, 19 and 37). Opt-in version 10
+starts units 2, 20 and 38 at those headings. Both return one front-matter
+unit and 55 chapters, reconstructing all 933,709 bytes. The printed chapter
+label remains Chapter I for all three. Run `python -B volume_check.py pg158.txt`
+with the updated package to verify every chapter offset and the source hash.
+
+A local CLI dry run selected those three units without grading. On six
+retained inputs (*Emma*, *Sense and Sensibility*, *Treasure Island*,
+*Phases of an Inferior Planet*, *Otherwise Phyllis* and the Joyce novel
+development input), versions 2–9 reproduced the 1.4.7 wheel's complete
+segmentation outputs. Only *Emma* differed between 9 and 10. This checks
+input scope, not model accuracy, human reception or literary quality.
+
+## Historical version 4 check
+
 The version 4 segmenter was developed after a Gutenberg edition of *Sense and Sensibility* exposed a contents-list failure in version 3. This additional development check uses three other public Gutenberg plain-text editions, identified by their SHA-256 hashes in `observed.json`:
 
 | Source edition | Body chapter headings | Matched offsets | Extra detected headings |

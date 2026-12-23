@@ -855,7 +855,7 @@ def build_parser() -> argparse.ArgumentParser:
     profile.add_argument("-o", "--output", required=True, help="profile JSON path")
     profile.add_argument("--profile-id", default="balanced-70-30")
     profile.add_argument(
-        "--segmentation-version", type=int, choices=[6, 7, 8, 9], default=6,
+        "--segmentation-version", type=int, choices=[6, 7, 8, 9, 10], default=6,
         help="use the same segmentation version as the intended long-form run",
     )
     profile.add_argument("--global-weight", type=float, default=7.0)
@@ -1121,7 +1121,7 @@ def build_parser() -> argparse.ArgumentParser:
         choices=[runner.ATTEMPT_LIFECYCLE_POLICY],
         help="fresh opt-in terminal attempt sidecars for every long-form binary scope",
     )
-    longform.add_argument("--segmentation-version", type=int, choices=[6, 7, 8, 9], default=None, help="6: standard headings; 7: chapter-only boundaries; 8: also detect standalone Roman chapters; 9: attach recognized parent introductions to first chapters; resume retains its recorded version")
+    longform.add_argument("--segmentation-version", type=int, choices=[6, 7, 8, 9, 10], default=None, help="6: standard headings; 7: chapter-only boundaries; 8: also detect standalone Roman chapters; 9: attach recognized parent introductions to first chapters; 10: also attach numbered volumes; resume retains its recorded version")
     longform.add_argument("--codex-receipt-policy", choices=["codex_native_rollout_agents_observed_v8"], help="opt in to the qualified native tools-off receipt for every long-form pass")
     longform.add_argument("--codex-model-catalog", help="path to the exact qualified tools-off Sol catalog")
     longform.add_argument("--dry-run", action="store_true")

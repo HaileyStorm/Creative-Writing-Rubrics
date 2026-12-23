@@ -154,9 +154,9 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
     if not isinstance(artifact_id, str) or not artifact_id:
         raise HBQError("artifact_id must be a non-empty string")
 
-    if type(segmentation_version) is not int or segmentation_version not in {2, 3, 4, 5, 6, 7, 8, 9}:
+    if type(segmentation_version) is not int or not 2 <= segmentation_version <= 10:
         raise HBQError("Unsupported long-form segmentation version")
-    heading_pattern = {2: _CHAPTER_HEADING, 3: _CHAPTER_HEADING_V3, 4: _CHAPTER_HEADING_V4, 5: _CHAPTER_HEADING_V4, 6: _CHAPTER_HEADING_V4, 7: _CHAPTER_HEADING_V4, 8: _CHAPTER_HEADING_V4, 9: _CHAPTER_HEADING_V4}[segmentation_version]
+    heading_pattern = {2: _CHAPTER_HEADING, 3: _CHAPTER_HEADING_V3}.get(segmentation_version, _CHAPTER_HEADING_V4)
 
     lines = text.splitlines(keepends=True)
     starts: list[int] = []
@@ -171,11 +171,11 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
             heading_ends[offset] = offset + len(line)
         offset += len(line)
 
-    if segmentation_version in {4, 5, 6, 7, 8, 9} and len(starts) >= 3:
+    if segmentation_version >= 4 and len(starts) >= 3:
         # A compact list of headings followed by the same numbered headings
         # later is likely a table of contents. Preserve its text as front matter.
         def has_contents_prefix(pos: int) -> bool:
-            if segmentation_version not in {5, 6, 7, 8, 9}:
+            if segmentation_version < 5:
                 return False
             prefix = text[max(0, pos - 2000):pos].splitlines()
             for index in range(len(prefix) - 1, -1, -1):
@@ -245,9 +245,9 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
             return ignored
 
         ignored = contents_entries(False)
-        if segmentation_version in {5, 6, 7, 8, 9}:
+        if segmentation_version >= 5:
             ignored |= contents_entries(True)
-        if segmentation_version in {6, 7, 8, 9}:
+        if segmentation_version >= 6:
             # Some contents lines put an unpunctuated title after the number.
             # A hyphen in a number can make just those entries look like a
             # regular heading. Match a whole explicit list against later,
@@ -292,7 +292,7 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
         headings = {pos: heading for pos, heading in headings.items() if pos not in ignored}
 
     roman_chapters = False
-    if segmentation_version in {8, 9} and not any(
+    if segmentation_version >= 8 and not any(
         (_numbered_heading_identity(headings[pos]) or (None,))[0] == "chapter"
         for pos in starts
     ):
@@ -318,7 +318,7 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
                 headings[pos] = number
             starts.sort()
 
-    if segmentation_version in {7, 8, 9} and (roman_chapters or any(
+    if segmentation_version >= 7 and (roman_chapters or any(
         (_numbered_heading_identity(headings[pos]) or (None,))[0] == "chapter"
         for pos in starts
     )):
@@ -328,13 +328,14 @@ def segment_longform(text: str, *, artifact_id: str = "artifact", segmentation_v
                   (_numbered_heading_identity(headings[pos]) or (None,))[0] not in {"book", "part"}]
         headings = {pos: headings[pos] for pos in starts}
 
-    if segmentation_version == 9:
+    if segmentation_version >= 9:
         # Opt-in: attach a parent heading and its brief formatted epigraph to
         # the first chapter of that part, rather than the preceding chapter.
         # This deliberately recognizes a narrow print convention, not document
         # hierarchy or all possible epigraphs. Ambiguous matches stay unchanged.
+        parent_kinds = "part|book|phase|volume" if segmentation_version >= 10 else "part|book|phase"
         parent = re.compile(
-            r"(?:part|book|phase)[ \t]+(?:[0-9]+|[ivxlcdm]+|"
+            rf"(?:{parent_kinds})[ \t]+(?:[0-9]+|[ivxlcdm]+|"
             r"one|two|three|four|five|six|seven|eight|nine|ten|"
             r"first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth)\.?",
             re.IGNORECASE,

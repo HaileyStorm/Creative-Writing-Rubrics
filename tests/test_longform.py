@@ -294,6 +294,19 @@ def test_segmentation_preserves_source_spans_hashes_and_stable_ids():
     assert all(unit["unit_id"].endswith(unit["sha256"][:12]) for unit in first["units"])
 
 
+def test_volume_moves_only_with_an_unambiguous_first_chapter():
+    text = "Chapter XVIII\r\nLast scene.\r\n\r\nVOLUME II\r\n\r\nChapter I\r\nNext scene.\r\n"
+    old = segment_longform(text, segmentation_version=9)["units"]
+    new = segment_longform(text, segmentation_version=10)["units"]
+    assert "VOLUME II" in old[0]["text"]
+    assert new[1]["span"]["start"] == text.index("VOLUME II")
+    assert new[1]["heading"] == "Chapter I"
+    assert "".join(u["text"] for u in new) == text
+    for middle in ("VOLUME II\r\n\r\nIntervening prose.", "VOLUME II\r\n\r\nBook One"):
+        variant = text.replace("VOLUME II", middle)
+        assert "VOLUME II" in segment_longform(variant, segmentation_version=10)["units"][0]["text"]
+
+
 def test_complete_local_plan_excludes_only_brief_nonprose_front_matter():
     title_text = "Synthetic Title\n\nChapter One\nA scene begins.\n\nChapter Two\nThe scene continues.\n"
     segmentation = segment_longform(title_text, artifact_id="synthetic-story")

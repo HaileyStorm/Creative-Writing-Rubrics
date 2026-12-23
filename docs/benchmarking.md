@@ -1011,6 +1011,14 @@ Long-form segmentation version 8 is an explicit option for editions that place a
 
 Long-form segmentation version 9 is an explicit option that extends version 8 by moving a bare, numbered part, book or phase heading, with an optional adjacent blank-separated quoted underscore-formatted epigraph and optional nonempty -- attribution, into the following first chapter. It requires the next recognized chapter to be numbered 1, I, one or first, with no intervening recognized unit and at most 1,200 characters between the end of the parent-heading line and the chapter. Ambiguous multiple parent headings are left unchanged. This source-preserving lexical rule does not prove document hierarchy; inspect the resulting units, especially epigraphs and front matter, before judging. Existing versions and the default remain unchanged.
 
+Use `--segmentation-version 10` when a numbered **Volume** introduces
+a new first chapter. It adds Volume to version 9's parent labels under
+the same placement and ambiguity rules. In the tested *Emma* edition,
+Volume II now starts the new Chapter I instead of ending Chapter XVIII.
+Inspect front matter separately. Use the same version with
+`init-score-profile` and `longform`; regenerate samples and profiles
+for a new segmentation rather than reusing earlier unit IDs.
+
 For a long-form report, **complete local coverage** means every unit except
 declared non-substantive front matter was selected. A sample must leave at
 least one eligible unit out. When local results are supplied, Markdown, HTML
@@ -1037,7 +1045,7 @@ created by an older version from CRLF text can contain mismatched unit IDs;
 for a new workflow, regenerate it from the original text. Preserve an existing
 run and its frozen profile rather than rewriting its history.
 
-Batch manifests may set `segmentation_version` to 6, 7, 8 or 9 in `defaults` or override it per job. The option controls that job's long-form route plan and, for long-form jobs, its grading workflow. For single-workflow jobs it affects routing only. Omission preserves existing behavior and saved workflow versions. Explicit choices are recorded in batch configuration, so changing or adding one to an existing batch is rejected; start a new batch for a different scope. Version 7 remains an explicit chapter-only lexical choice, with the source-preservation and heading-placement caveats above.
+Batch manifests may set `segmentation_version` to 6, 7, 8, 9 or 10 in `defaults` or override it per job. The option controls that job's long-form route plan and, for long-form jobs, its grading workflow. For single-workflow jobs it affects routing only. Omission preserves existing behavior and saved workflow versions. Explicit choices are recorded in batch configuration, so changing or adding one to an existing batch is rejected; start a new batch for a different scope.
 
 Direct `longform` workflows can opt in to the existing Codex V8 tools-off receipt condition with `--codex-receipt-policy codex_native_rollout_agents_observed_v8 --codex-model-catalog PATH --batch-attempts 1 --attempt-lifecycle-policy terminal_sidecar_v1 --structured-reasoning high --judge-reasoning high`, using provider `codex`, model `gpt-6.1-sol`, an explicit `CODEX_HOME`, and the exact qualified tools-off catalog. Route, map, global/local judging and synthesis use that condition; the outer workflow binds the local instruction and catalog inputs and checks them again before each dispatch. This V8 condition records the global AGENTS instructions and environment as an augmented input, not an instruction-free measurement. Its receipts record observed native behavior; they do not prove the backend model, every possible enabled tool or the physical number of transmissions. Structured starts are retained even after an error or semantic rejection and cannot be silently resent. Preserve those attempts and investigate ambiguity separately. Existing workflows keep their original configuration; switching policy requires a fresh workflow. When stderr is empty, a recognized Codex JSON terminal event can identify a selected-model capacity failure in the error summary; unknown event text is not copied into that summary. This diagnostic does not establish a reset time or change attempt retention and retry rules.
 
