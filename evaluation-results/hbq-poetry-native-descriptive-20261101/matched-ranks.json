@@ -1,0 +1,384 @@
+{
+  "free_verse_imagery": {
+    "complete": {
+      "compact_image_relations": 6,
+      "image": 5,
+      "image_confidence": 5,
+      "language": 5,
+      "language_confidence": 5
+    },
+    "excluding_reused_banks": {
+      "cycle_contrasts": 12,
+      "forms": {
+        "poetry.free_verse": 4
+      },
+      "matching_hbq_config": 1,
+      "methods": {
+        "compact_image_relations": {
+          "always_tied": 3,
+          "ceiling": 0,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 0.0,
+          "hbq_config_matched_transitions": {},
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.0,
+          "reversed": 0,
+          "scale": [
+            1,
+            5
+          ],
+          "stable_strict": 3,
+          "unchanged": 12
+        },
+        "image": {
+          "always_tied": 6,
+          "ceiling": 12,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 0.0,
+          "hbq_config_matched_transitions": {},
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.0,
+          "reversed": 0,
+          "scale": [
+            0,
+            100
+          ],
+          "stable_strict": 0,
+          "unchanged": 12
+        },
+        "image_confidence": {
+          "always_tied": 0,
+          "ceiling": 0,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 2.0,
+          "hbq_config_matched_transitions": {},
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.9166666666666666,
+          "reversed": 2,
+          "scale": [
+            0,
+            100
+          ],
+          "stable_strict": 4,
+          "unchanged": 2
+        },
+        "language": {
+          "always_tied": 3,
+          "ceiling": 9,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 0.0,
+          "hbq_config_matched_transitions": {},
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.0,
+          "reversed": 0,
+          "scale": [
+            0,
+            100
+          ],
+          "stable_strict": 3,
+          "unchanged": 12
+        },
+        "language_confidence": {
+          "always_tied": 0,
+          "ceiling": 0,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 2.0,
+          "hbq_config_matched_transitions": {},
+          "intermittent_tie": 0,
+          "mean_absolute_change": 1.2280701754385965,
+          "reversed": 3,
+          "scale": [
+            0,
+            100
+          ],
+          "stable_strict": 3,
+          "unchanged": 1
+        }
+      },
+      "pairs": 6,
+      "poems": 4
+    },
+    "matched": {
+      "cycle_contrasts": 15,
+      "forms": {
+        "poetry.free_verse": 5
+      },
+      "matching_hbq_config": 4,
+      "methods": {
+        "compact_image_relations": {
+          "always_tied": 6,
+          "ceiling": 0,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 0.0,
+          "hbq_config_matched_transitions": {
+            "both_tied": 1
+          },
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.0,
+          "reversed": 0,
+          "scale": [
+            1,
+            5
+          ],
+          "stable_strict": 4,
+          "unchanged": 15
+        },
+        "image": {
+          "always_tied": 10,
+          "ceiling": 15,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 0.0,
+          "hbq_config_matched_transitions": {
+            "both_tied": 1
+          },
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.0,
+          "reversed": 0,
+          "scale": [
+            0,
+            100
+          ],
+          "stable_strict": 0,
+          "unchanged": 15
+        },
+        "image_confidence": {
+          "always_tied": 0,
+          "ceiling": 0,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 1.0,
+          "hbq_config_matched_transitions": {
+            "reversal": 1
+          },
+          "intermittent_tie": 2,
+          "mean_absolute_change": 0.8666666666666667,
+          "reversed": 3,
+          "scale": [
+            0,
+            100
+          ],
+          "stable_strict": 5,
+          "unchanged": 3
+        },
+        "language": {
+          "always_tied": 6,
+          "ceiling": 12,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 0.0,
+          "hbq_config_matched_transitions": {
+            "both_tied": 1
+          },
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.0,
+          "reversed": 0,
+          "scale": [
+            0,
+            100
+          ],
+          "stable_strict": 4,
+          "unchanged": 15
+        },
+        "language_confidence": {
+          "always_tied": 0,
+          "ceiling": 0,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 1.3421052631578947,
+          "hbq_config_matched_transitions": {
+            "stable": 1
+          },
+          "intermittent_tie": 0,
+          "mean_absolute_change": 1.207017543859649,
+          "reversed": 4,
+          "scale": [
+            0,
+            100
+          ],
+          "stable_strict": 6,
+          "unchanged": 1
+        }
+      },
+      "pairs": 10,
+      "poems": 5
+    },
+    "planned": 6
+  },
+  "overall": {
+    "complete": {
+      "compact": 12,
+      "hbq": 9,
+      "holistic": 12,
+      "poemetric": 9
+    },
+    "excluding_reused_banks": {
+      "cycle_contrasts": 15,
+      "forms": {
+        "poetry.free_verse": 2,
+        "poetry.sonnet.contemporary": 2,
+        "poetry.sonnet.petrarchan": 1
+      },
+      "matching_hbq_config": 2,
+      "methods": {
+        "compact": {
+          "always_tied": 1,
+          "ceiling": 0,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 0.0,
+          "hbq_config_matched_transitions": {
+            "both_tied": 1
+          },
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.0,
+          "reversed": 0,
+          "scale": [
+            1,
+            5
+          ],
+          "stable_strict": 1,
+          "unchanged": 15
+        },
+        "hbq": {
+          "always_tied": 0,
+          "ceiling": 0,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 0.7463,
+          "hbq_config_matched_transitions": {
+            "stable": 1
+          },
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.7201733333333333,
+          "reversed": 0,
+          "scale": [
+            0,
+            100
+          ],
+          "stable_strict": 2,
+          "unchanged": 5
+        },
+        "holistic": {
+          "always_tied": 1,
+          "ceiling": 0,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 0.0,
+          "hbq_config_matched_transitions": {
+            "both_tied": 1
+          },
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.13333333333333333,
+          "reversed": 0,
+          "scale": [
+            1,
+            7
+          ],
+          "stable_strict": 1,
+          "unchanged": 13
+        },
+        "poemetric": {
+          "always_tied": 1,
+          "ceiling": 0,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 0.0,
+          "hbq_config_matched_transitions": {
+            "both_tied": 1
+          },
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.0,
+          "reversed": 0,
+          "scale": [
+            1,
+            5
+          ],
+          "stable_strict": 1,
+          "unchanged": 15
+        }
+      },
+      "pairs": 2,
+      "poems": 5
+    },
+    "matched": {
+      "cycle_contrasts": 18,
+      "forms": {
+        "poetry.free_verse": 3,
+        "poetry.sonnet.contemporary": 2,
+        "poetry.sonnet.petrarchan": 1
+      },
+      "matching_hbq_config": 5,
+      "methods": {
+        "compact": {
+          "always_tied": 2,
+          "ceiling": 0,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 0.0,
+          "hbq_config_matched_transitions": {
+            "both_tied": 1
+          },
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.0,
+          "reversed": 0,
+          "scale": [
+            1,
+            5
+          ],
+          "stable_strict": 2,
+          "unchanged": 18
+        },
+        "hbq": {
+          "always_tied": 1,
+          "ceiling": 0,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 0.29852,
+          "hbq_config_matched_transitions": {
+            "stable": 1
+          },
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.6001444444444445,
+          "reversed": 0,
+          "scale": [
+            0,
+            100
+          ],
+          "stable_strict": 3,
+          "unchanged": 8
+        },
+        "holistic": {
+          "always_tied": 1,
+          "ceiling": 0,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 0.0,
+          "hbq_config_matched_transitions": {
+            "both_tied": 1
+          },
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.1111111111111111,
+          "reversed": 0,
+          "scale": [
+            1,
+            7
+          ],
+          "stable_strict": 3,
+          "unchanged": 16
+        },
+        "poemetric": {
+          "always_tied": 1,
+          "ceiling": 3,
+          "floor": 0,
+          "hbq_config_matched_absolute_change": 0.0,
+          "hbq_config_matched_transitions": {
+            "both_tied": 1
+          },
+          "intermittent_tie": 0,
+          "mean_absolute_change": 0.0,
+          "reversed": 0,
+          "scale": [
+            1,
+            5
+          ],
+          "stable_strict": 3,
+          "unchanged": 18
+        }
+      },
+      "pairs": 4,
+      "poems": 6
+    },
+    "planned": 12
+  },
+  "report_sha256": "4fea1950e29aad7442d37ae0ce9dbdbfc091069e53131261e7455f2e85cc46d7"
+}

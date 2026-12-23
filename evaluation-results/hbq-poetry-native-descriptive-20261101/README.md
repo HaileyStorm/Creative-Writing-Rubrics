@@ -74,6 +74,67 @@ separate planned/observed/missing pair counts remain in aggregate.json. Differen
 comparators/cycles can have different matched subsets. These are between-method
 descriptions, not agreement with a correct human ranking.
 
+## Does added imagery resolution survive three readings?
+
+On five synthetic free-verse poems, both image questions received YES
+every time. Projecting the saved confidence values broke all persistent
+ties but reversed three of ten pairs. The six-question projection
+reversed four. Neither result supports promoting confidence on the
+strength of its lower saturation or its reader alignment elsewhere.
+
+| Free verse, three cycles | Stable strict | Reversed | Sometimes tied | Always tied | Exact ceiling / 15 | Unchanged / 15 | Mean absolute change |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Two imagery verdicts | 0 | 0 | 0 | 10 | 15 | 15 | 0 |
+| Two imagery confidences | 5 | 3 | 2 | 0 | 0 | 3 | 0.867 |
+| Six language/imagery verdicts | 4 | 0 | 0 | 6 | 12 | 15 | 0 |
+| Six language/imagery confidences | 6 | 4 | 0 | 0 | 0 | 1 | 1.207 |
+| Compact image relations | 4 | 0 | 0 | 6 | 0 | 15 | 0 |
+
+Five of six free-verse poems have eligible HBQ scores in all cycles;
+compact covers six. The first four rows use 0–100 projections from the
+larger poetry bank, not fresh standalone imagery prompts. Average the
+assessed weights using YES=1 and NO=0, or confidence for YES and its
+complement for NO. The six include diction, figurative language,
+compression and cliché. Compact image relations is a distinct 1–5
+dimension, not a direct vividness or effectiveness rating.
+
+### Full scores on the common three-cycle subset
+
+Of twelve sentinels, HBQ and POEMetric each cover nine across all cycles,
+holistic and compact twelve. Only six intersect: three free verse, two
+contemporary sonnets and one Petrarchan sonnet. This leaves just four
+within-form pairs (three plus one; no Petrarchan pair).
+
+| Overall | Stable strict / 4 | Always tied / 4 | Exact ceiling / 18 | Unchanged / 18 | Mean absolute change |
+|---|---:|---:|---:|---:|---:|
+| HBQ | 3 | 1 | 0 | 8 | 0.600 |
+| Holistic | 3 | 1 | 0 | 16 | 0.111 |
+| Compact | 2 | 2 | 0 | 18 | 0 |
+| POEMetric | 3 | 1 | 3 | 18 | 0 |
+
+No full-score pair reversed or tied intermittently. No method in either
+table hit its floor. Drift is in native points across the three cycle
+contrasts per poem; endpoints count scores. A reversal means both strict
+directions occurred, even if a third grade tied. A stable strict rank
+requires one strict direction throughout. Counts need not refer to the
+same pairs across methods.
+
+Only 4/15 imagery and 5/18 overall poem-cycle contrasts have matching
+recorded HBQ contracts and settings. Requiring that match for both poems
+leaves one pair-transition per table. Comparator equivalence is unknown.
+Excluding poems with any reused HBQ score leaves four free-verse poems:
+two- and six-question confidence still reverse 2/6 and 3/6 pairs, but
+no rank transition also meets that configuration restriction. These
+are descriptive stability checks across saved cycles, not independent
+same-runtime replications. The tiny dependent samples do not support
+population intervals. No human reference, effectiveness test or new
+vote is supplied.
+
+Reproduce [the matched counts and sensitivities](matched-ranks.json)
+with `python -B matched_ranks.py <closed1396-report.json>` (pass the
+retained report path as the sole argument). This separate analysis reads
+the pinned report's saved scores and question fields, not new grading.
+
 ## Repeats, coverage and recovery provenance
 
 The aggregate retains original form/cycle summaries and same-data concordance.

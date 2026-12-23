@@ -94,6 +94,17 @@ original six stories showed a small increase (.793 to .800). A second
 grading per score is not justified as an alignment fix by these data.
 [Disjoint repeat pairs for all six methods](../hbq-multisample-human-direction-v1/README.md#does-averaging-two-grades-help).
 
+**Poetry: fewer ties came with rank reversals.** Across [three saved
+cycles](../hbq-poetry-native-descriptive-20261101/README.md#does-added-imagery-resolution-survive-three-readings)
+on five synthetic free-verse poems, the six-question projection hit ceiling
+12/15 times and kept 4/10 strict ranks with six persistent ties. Confidence
+hit neither endpoint, sustained six strict ranks and reversed four. Compact
+image relations kept four strict ranks and tied six throughout. On the
+separate overall intersection, HBQ, holistic and POEMetric each kept 3/4
+within-form ranks; compact kept 2/4. The rest stayed tied. Recorded settings
+varied, and these poems have no human targets. Do not transfer these rates
+to the reader panels or select confidence solely for breaking ties.
+
 For other rows below, **matched repeatability is unavailable unless explicitly
 reported**. In particular, the four imagery panels and the 51-story PsychDepth
 domain vote do not provide a second same-condition grade for each method.
