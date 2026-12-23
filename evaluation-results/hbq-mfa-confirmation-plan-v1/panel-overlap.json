@@ -1,0 +1,80 @@
+{
+  "all_excluded_quality": {
+    "pairs_with_both_panels_intact_and_disjoint": 0,
+    "pairs_with_disjoint_id_majority_both_panels": 0,
+    "pairs_without_shared_writer": 11,
+    "panels": {
+      "expert": {
+        "distinct_pair_raters": 333,
+        "pairs_with_any_disjoint_slot": 5,
+        "pairs_with_disjoint_id_majority": 0,
+        "pairs_with_no_shared_ids": 0,
+        "pairs_with_panel": 111,
+        "reference_ids": 26,
+        "remaining_pool_ids": 26,
+        "shared_ids": 25,
+        "slots": 333,
+        "slots_with_shared_ids": 328,
+        "targets_with_any_disjoint_slot": 5
+      },
+      "lay": {
+        "distinct_pair_raters": 2181,
+        "pairs_with_any_disjoint_slot": 20,
+        "pairs_with_disjoint_id_majority": 0,
+        "pairs_with_no_shared_ids": 0,
+        "pairs_with_panel": 112,
+        "reference_ids": 505,
+        "remaining_pool_ids": 504,
+        "shared_ids": 496,
+        "slots": 2187,
+        "slots_with_shared_ids": 2165,
+        "targets_with_any_disjoint_slot": 14
+      }
+    },
+    "shared_writer_ids": 18,
+    "such_pairs_without_shared_writer": 0,
+    "targets_with_such_a_pair": 0,
+    "targets_without_shared_writer": 0,
+    "writer_ids": 22
+  },
+  "certified_unused": 0,
+  "known_selected": {
+    "pairs_with_both_panels_intact_and_disjoint": 0,
+    "pairs_with_disjoint_id_majority_both_panels": 23,
+    "pairs_without_shared_writer": 83,
+    "panels": {
+      "expert": {
+        "distinct_pair_raters": 333,
+        "pairs_with_any_disjoint_slot": 74,
+        "pairs_with_disjoint_id_majority": 23,
+        "pairs_with_no_shared_ids": 3,
+        "pairs_with_panel": 111,
+        "reference_ids": 13,
+        "remaining_pool_ids": 26,
+        "shared_ids": 13,
+        "slots": 333,
+        "slots_with_shared_ids": 233,
+        "targets_with_any_disjoint_slot": 23
+      },
+      "lay": {
+        "distinct_pair_raters": 2181,
+        "pairs_with_any_disjoint_slot": 112,
+        "pairs_with_disjoint_id_majority": 110,
+        "pairs_with_no_shared_ids": 1,
+        "pairs_with_panel": 112,
+        "reference_ids": 135,
+        "remaining_pool_ids": 504,
+        "shared_ids": 135,
+        "slots": 2187,
+        "slots_with_shared_ids": 549,
+        "targets_with_any_disjoint_slot": 24
+      }
+    },
+    "shared_writer_ids": 5,
+    "such_pairs_without_shared_writer": 18,
+    "targets_with_such_a_pair": 18,
+    "targets_without_shared_writer": 8,
+    "writer_ids": 22
+  },
+  "selection_exposure_sha256": "cc70c551bd41c7adb3f3a65fe4faae25073a1d59bb1bb2f8ae6148ca0ef852fa"
+}

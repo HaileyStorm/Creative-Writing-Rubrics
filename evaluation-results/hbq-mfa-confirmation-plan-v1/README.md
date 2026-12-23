@@ -23,6 +23,48 @@ development set out of confirmation leaves at most 24 targets (13 fine-tuned),
 lay ballot slots. These are upper bounds on the remaining inventory, not an
 approved replacement design. **Zero targets are certified unused.**
 
+### Are the remaining panels independent of the opened sample?
+
+**No pair retains both original panels with entirely different rater IDs.**
+This is a stronger requirement than holding out targets. It matters for
+claims about new readers, not just new writing. The comparison uses the
+eight quality pairs whose preferences were previously examined (24 expert
+and 160 lay ballots). It compares identifiers only within the same panel.
+
+| Remaining quality inventory | Expert | Lay |
+|---|---:|---:|
+| Pairs with that panel | 111 | 112 |
+| Distinct rater IDs, of which also in the opened sample | 26; 13 shared | 504; 135 shared |
+| Ballot slots using a shared ID / all slots | 233/333 | 549/2,187 |
+| Pairs with no shared IDs in that panel | 3 | 1 |
+| Pairs where more than half the distinct IDs are absent from the opened sample | 23 | 110 |
+
+The three expert pairs and one lay pair in the fourth row do not overlap.
+One pair lacks any expert ballots. Of 2,187 lay slots, 2,181 represent
+distinct pair–rater combinations. Six combinations occur twice with the
+same judgment identifier and excerpt order. All slots remain in the ledger;
+the majority calculation counts an ID once per pair. We did not compare
+preference values or infer that repeated records carry the same vote.
+
+On **23 pairs across 18 targets**, both panels could retain more than half
+their distinct IDs after removing known overlap. Only 18 of those pairs
+also avoid shared writer IDs. Writer and target fields are separate source
+groupings. Changing panel membership could change its preferences; these
+counts do not authorize a redefinition of the target or an outcome read.
+
+As a sensitivity check, treating every Author-Style quality rater on all
+18 excluded targets as potentially reused leaves **zero** pairs with a
+disjoint majority on both panels. This broader exclusion is precautionary,
+not a claim that all those ballots were opened. Hash equality indicates a
+shared recorded identifier, not confirmed personal identity. Reuse also
+does not imply that a remaining preference was previously observed.
+
+[Aggregate counts](panel-overlap.json) · [Metadata-only recount](panel_overlap.py).
+After producing the private exclusions below, run
+`python -B panel_overlap.py CONFIRMATION_ROOT PREDICTIONS_V2 PRIVATE_EXCLUSIONS NEW_OUTPUT.json`.
+The script checks the existing selection, prediction, exclusion and metadata
+commitments. It reads no excerpt bodies, preferences or rationales.
+
 ### Reproduce the corrected exposure check
 
 With the retained metadata and prediction freeze, run from this directory.
