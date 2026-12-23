@@ -1,5 +1,47 @@
 # Historical human-reference scalar directions
 
+## Stability of the original grades
+
+The [matched competitor table](../competitor-interim-20261214/README.md#human-alignment-repeatability-and-saturation)
+shows five separate gradings per method on the same stories. The later CWR
+cohort had 58 stable strict orders in 100 comparisons: six consistent with
+the human aggregate and 52 opposed. Across the five passes it earned .230
+reader credit. Compact and holistic each earned .500 by always tying. A
+stable output can therefore hide both directional errors and a lack of
+discrimination.
+
+Use the [aggregate](rank-stability.json) to compare methods within each
+cohort. For each story pair, compare the signs of the two score differences
+at each of the ten unordered pairs of repeat indices. Count the same strict
+direction, reversal, persistent tie, and each direction of tie change. A
+strict order counts as correct both times only when it matches the human
+direction. Reported drift averages absolute within-story score differences
+over ten repeat pairs, as a percentage of the declared score range.
+Endpoint counts use all five scores, not their mean.
+
+As a sensitivity, the crossed calculation chooses two different repeat
+indices independently for each story, using all 20 × 20 ordered choices per
+story pair. This removes dependence on matching repeat indices across
+stories. Later CWR strict stability changes from 58.0% to 56.8%; NAPLAN
+changes from 76.0% to 77.2%. These are alternative uses of the same
+judgments, not new observations.
+
+Ranges omit one of six original or four later prompt clusters at a time,
+using the same omission across methods. They are sensitivity ranges, not
+confidence intervals. An independent count using the number of agreeing,
+opposing and tied passes per pair reproduced the transition totals. The
+story-weighted drift matched the [six published overall values](../hbq-multisample-repeatability-v1-completed-result-v1/README.md).
+The two cohorts differ in stories and CWR versions; only one pair shares
+a prompt. These estimates do not isolate a version effect or reauthenticate
+the judge's runtime.
+
+With the same private roots as below, run
+`python -B rank_stability.py SOURCE_ROOT FROZEN_CONTRACT NEW_OUTPUT.json`.
+The [reproducer](rank_stability.py) checks the earlier reader and profile
+before using their pinned scalar and human-reference projections.
+
+## Historical direction analysis
+
 This retrospective secondary diagnostic uses the completed, already-opened
 HANNA development repeat panel. It adds correct/reversed direction accounting
 to the existing rank association, repeat variation and model-tie diagnostics.

@@ -50,9 +50,38 @@ had only two distinct repeat means and were constant on the later five
 stories. Their small drift is not a useful ranking win. CWR's pooled ρ is
 non-primary: .714 on six original-version stories and −.872 on five different
 later-version stories. The [10-prompt paired bootstrap](../hbq-multisample-repeatability-v1-completed-result-v1/README.md)
-does not separate any competitor's drift from CWR. Matched endpoint counts
-and rank transitions are unavailable in that aggregate. Do not substitute
-the separate ten-story HANNA floor counts.
+does not separate any competitor's drift from CWR.
+
+**How often did a stable order match readers?** On the later five HANNA
+stories, CWR retained 58 strict orders across pairs of passes. Only six
+matched the human ordering both times; **52 were consistently wrong**.
+Compact and holistic stayed at the floor for all 25 scores each. Neither
+offered a single strict ranking.
+
+| HANNA cohort and method | Per-pass reader credit | Stable strict (correct both) | Reversed | Tied twice / changed tie state | Drift, % of scale | Floor exact / near | Ceiling exact / near |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Original 6 · CWR 1.0.0 | .793 | 115 (101) | 31 | 0 / 4 | 2.65 | 4 / 23 | 0 / 0 |
+| Compact and holistic, each | .667 | 50 (50) | 0 | 100 / 0 | 1.67 | 25 / 25 | 0 / 0 |
+| Cambridge | .927 | 124 (124) | 8 | 2 / 16 | 2.92 | 0 / 0 | 0 / 0 |
+| NAPLAN | .873 | 136 (124) | 10 | 0 / 4 | 3.05 | 0 / 0 | 0 / 5 |
+| Oregon | .953 | 136 (136) | 0 | 6 / 8 | 2.89 | 1 / 10 | 0 / 1 |
+| Later 5 · CWR 1.2.1 | .230 | 58 (6) | 4 | 22 / 16 | 2.38 | 15 / 20 | 0 / 0 |
+| Compact and holistic, each | .500 | 0 (0) | 0 | 100 / 0 | 0.00 | 25 / 25 | 0 / 0 |
+| Cambridge | .640 | 67 (48) | 10 | 1 / 22 | 3.00 | 0 / 1 | 0 / 0 |
+| NAPLAN | .640 | 76 (53) | 9 | 1 / 14 | 3.06 | 0 / 0 | 0 / 0 |
+| Oregon | .420 | 47 (15) | 14 | 9 / 30 | 3.73 | 1 / 5 | 0 / 0 |
+
+All methods have 30 original and 25 later scores. The 15 and 10 story
+pairs have distinct human means. Reader credit averages all five passes
+(75 and 50 comparisons; model ties earn half). Stability compares the ten
+pairs of passes for each story pair (150 and 100 comparisons). These reuse
+the same stories and grades. Near endpoints include the outer 10%.
+Omitting one prompt group at a time puts later CWR strict stability at
+40–70% and correct-both at 0–20%. NAPLAN retained more strict orders than
+CWR under every omission in both cohorts, but its later reader-credit
+advantage ranged from −.333 to +.650. Keep it as a comparator; neither
+these small panels nor pooled drift establish a general winner.
+[Recount, sensitivity and limitations](../hbq-multisample-human-direction-v1/README.md#stability-of-the-original-grades).
 
 For other rows below, **matched repeatability is unavailable unless explicitly
 reported**. In particular, the four imagery panels and the 51-story PsychDepth
