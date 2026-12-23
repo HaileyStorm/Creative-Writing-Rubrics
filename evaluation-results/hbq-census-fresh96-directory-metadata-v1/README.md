@@ -66,3 +66,38 @@ All 64 saved responses match the collector projections: 63 ordinary
 receipt entries and one reconciled terminal message. This resolves the
 file location for that analysis. It does not revise this immutable
 directory census, replay the native lifecycle or add votes.
+
+### Original file links for the recovered collectors
+
+The [offline file check](receipt_links.py) follows each pinned collector
+entry back to its saved output folder. Run from this directory with the
+original frozen schedule and both retained output directories:
+
+```text
+python -B receipt_links.py SCHEDULE_JSON SOL_ROOT GROK_ROOT
+```
+
+The Sol and Grok collectors must be siblings of those directories, with
+`.collector.json` and `.reconciled-v1.collector.json` appended respectively.
+The check uses the [ranking analysis](../competitor-interim-20261214/fresh96_rank.py)
+for its pinned inputs and byte decoding. It emits counts only.
+
+| Historical records | Frozen payload and launch links | Distinct identifiers | Source of final output |
+|---|---:|---:|---|
+| Sol | 64/64 | 64 local thread IDs | 63 ordinary receipts, one reconciled terminal message |
+| Grok | 64/64 | 64 request IDs | 64 reconciled envelopes |
+
+Both sets matched the original prepared records, launch intents, schemas
+and outbound payloads. Sol's event streams ended in completed turns.
+One contained two completed messages; only the last matched the recorded
+answer. An in-memory substitution of the first message for both saved
+answer and collector projection failed the event check. Grok's runner
+prompts and response envelopes matched the reconstructed requests and
+saved responses. The Grok output schedule and all 64 reservation names
+matched the expected cells.
+
+These are the same 64 scheduled comparisons per judge, not repeat
+judgments. The historical post-launch reconciliation records remain
+intact. A local thread or saved request ID does not prove provider
+contact counts, internal retries or independent attempts. No historical
+executor runs, and this check grants no retry or promotion authority.
