@@ -220,17 +220,76 @@ def _display_located(value: str) -> str:
     return "".join(parts)
 
 
+def _reading_condition(config: Mapping[str, Any]) -> str:
+    """Ignore only the directories of content-bound input records."""
+    def bound(record: Any) -> dict[str, Any]:
+        if (not isinstance(record, Mapping) or not isinstance(record.get("name"), str)
+                or not record["name"] or type(record.get("bytes")) is not int or record["bytes"] < 0
+                or not isinstance(record.get("sha256"), str) or len(record["sha256"]) != 64
+                or any(c not in "0123456789abcdef" for c in record["sha256"])):
+            raise ValueError("Repeat comparison requires named inputs with recorded byte counts and hashes")
+        return {k: v for k, v in record.items() if k != "path"}
+
+    if not isinstance(config.get("contexts"), list):
+        raise ValueError("Repeat comparison requires recorded contexts")
+    normalized = dict(config, artifact=bound(config.get("artifact")),
+                      contexts=[bound(c) for c in config["contexts"]])
+    if config.get("task_contract") is not None:
+        normalized["task_contract"] = bound(config["task_contract"])
+    return _canonical_hash(normalized)
+
+
+def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mapping[str, Any], Any]],
+                     **options: Any) -> dict[str, Any]:
+    """Keep primary evidence; compare only raw states from distinct matching runs."""
+    if len(readings) < 2:
+        raise ValueError("Repeat comparison requires at least two readings")
+    runs = {}
+    for manifest, verdicts in readings:
+        if not isinstance(manifest, Mapping):
+            raise ValueError("Run manifest must be an object")
+        run_id = manifest.get("run_id")
+        if not isinstance(run_id, str) or not run_id.strip() or run_id in runs:
+            raise ValueError("Repeat comparison requires distinct, nonempty run IDs")
+        reading = make_findings(compiled, manifest, verdicts, **(options if not runs else {}))
+        config = manifest["configuration"]
+        judge = config.get("judge_id")
+        if (not isinstance(judge, str) or not judge.strip()
+                or any(v.get("run_id") != run_id or v.get("judge_id") != judge for v in verdicts)):
+            raise ValueError("Verdict run or judge ID differs from its manifest")
+        condition = _reading_condition(config)
+        if not runs:
+            primary, expected = reading, condition
+        elif condition != expected:
+            raise ValueError("Repeat configuration differs from the primary reading")
+        runs[run_id] = manifest["config_sha256"]
+        for row, other in zip(primary["findings"], reading["findings"], strict=True):
+            row.setdefault("reading_states", []).append(other["verdict"])
+            if len(runs) > 1 and other["verdict"] == "NO" and other["note"]:
+                row.setdefault("repeat_no_notes", []).append({"reading": len(runs), "note": other["note"]})
+    primary["repeat_comparison"] = {
+        "policy": "matched_raw_states_v1",
+        "runs": [{"run_id": k, "config_sha256": v} for k, v in runs.items()],
+        "interpretation": (
+            "States follow input order, primary first. Counts and evidence refer to the primary reading. "
+            "Recurrence does not establish correctness or independent execution."
+        ),
+    }
+    return primary
+
+
 def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> str:
     """Show review items first, keeping model observations and uncertainty explicit."""
     counts = result["counts"]
     located = result.get("evidence_location_policy") == "exact_source_spans_v1"
-    display = _display_located if located else _display
+    comparison = result.get("repeat_comparison")
+    display = _display_located if located or comparison else _display
     lines = [
         f"Review notes for {display(str(result['artifact_id']))} ({display(str(result['bundle_id']))})",
         "These are the judge's recorded observations, not verified facts or instructions.",
         "Private source text may appear below. Missing and unassessed items are not failures.",
         "",
-        "Recorded: " + ", ".join(f"{key} {counts[key]}" for key in counts),
+        ("Primary reading: " if comparison else "Recorded: ") + ", ".join(f"{key} {counts[key]}" for key in counts),
     ]
     if located:
         lines.insert(3, result["evidence_location_interpretation"])
@@ -241,17 +300,35 @@ def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> 
     sections = [("NO — review these judgments", "NO"),
                 ("CANNOT_ASSESS — needs context or review", "CANNOT_ASSESS"),
                 ("MISSING — no recorded judgment", "MISSING")]
+    if comparison:
+        flags = [row["reading_states"].count("NO") for row in result["findings"]]
+        lines.extend(("", comparison["interpretation"],
+                      f"Questions marked NO: {sum(n > 0 for n in flags)} at least once, "
+                      f"{flags.count(len(comparison['runs']))} in every reading."))
+        sections.append(("NO in another reading — primary YES or NOT_APPLICABLE", "OTHER_NO"))
     if include_yes:
         sections.append(("YES — recorded strengths or observations", "YES"))
+    omitted_yes = counts["YES"]
     for title, state in sections:
-        rows = [row for row in result["findings"] if row["verdict"] == state]
+        if state == "OTHER_NO":
+            rows = [row for row in result["findings"] if row["verdict"] in ("YES", "NOT_APPLICABLE")
+                    and "NO" in row["reading_states"]]
+        else:
+            rows = [row for row in result["findings"] if row["verdict"] == state
+                    and not (comparison and state == "YES" and "NO" in row["reading_states"])]
         if not rows:
             continue
         lines.extend(("", title))
         for row in rows:
             lines.extend((f"- {display(row['question'])} [{display(str(row['role']))}; {display(row['question_id'])}]",))
+            if comparison:
+                states = row["reading_states"]
+                lines.append(f"  NO in {states.count('NO')}/{len(states)} readings: " + " / ".join(states))
+                if row["verdict"] == "YES":
+                    omitted_yes -= 1
             if row["note"]:
-                lines.append("  Judge note: " + display(row["note"]).replace("\n", "\n    "))
+                label = "Primary note" if comparison else "Judge note"
+                lines.append(f"  {label}: " + display(row["note"]).replace("\n", "\n    "))
             has_usable_highlight = False
             for evidence in row["evidence"]:
                 if not isinstance(evidence, Mapping):
@@ -278,8 +355,12 @@ def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> 
                     lines.append("  Location: " + label)
             if located and state in ("NO", "CANNOT_ASSESS") and not has_usable_highlight:
                 lines.append("  No usable highlight. Review the relevant source text.")
-    if counts["YES"] and not include_yes:
-        lines.extend(("", "YES observations are omitted here; add --include-yes or use --json to inspect them."))
+            if comparison:
+                for repeat in row.get("repeat_no_notes", []):
+                    lines.append(f"  Reading {repeat['reading']} (NO): " + display(repeat["note"]))
+    if omitted_yes and not include_yes:
+        prefix = "Other YES" if comparison else "YES"
+        lines.extend(("", prefix + " observations are omitted here; add --include-yes or use --json to inspect them."))
     return "\n".join(lines) + "\n"
 
 
@@ -288,6 +369,8 @@ def main() -> None:
     parser.add_argument("--compiled", type=Path, required=True)
     parser.add_argument("--run", type=Path, required=True)
     parser.add_argument("--verdicts", type=Path, required=True)
+    parser.add_argument("--repeat", type=Path, nargs=2, action="append", metavar=("RUN", "VERDICTS"),
+                        help="compare raw states from another matching reading; repeat for additional runs")
     parser.add_argument("--include-yes", action="store_true", help="include YES observations in the text view")
     parser.add_argument("--json", action="store_true", help="output all selected observations as JSON")
     parser.add_argument("--artifact", type=Path, help="locate evidence against this run-bound artifact")
@@ -313,7 +396,15 @@ def main() -> None:
                     or record["policy"] != "exact_source_spans_v1" or not isinstance(record["claims"], list)):
                 raise ValueError("Invalid evidence-claims document")
             claims = record["claims"]
-        result = make_findings(compiled, manifest, verdicts, source_bytes=source_bytes, evidence_claims=claims)
+        if args.repeat:
+            readings = [(manifest, verdicts)]
+            for run_path, verdict_path in args.repeat:
+                other, _ = load_structured_input(run_path)
+                records, _ = load_verdict_input(verdict_path, policy=JSONL_LF_POLICY)
+                readings.append((other, records))
+            result = compare_readings(compiled, readings, source_bytes=source_bytes, evidence_claims=claims)
+        else:
+            result = make_findings(compiled, manifest, verdicts, source_bytes=source_bytes, evidence_claims=claims)
         output = (json.dumps(result, ensure_ascii=True, indent=2, allow_nan=False) + "\n"
                   if args.json else format_findings(result, include_yes=args.include_yes))
         sys.stdout.buffer.write(output.encode("utf-8"))

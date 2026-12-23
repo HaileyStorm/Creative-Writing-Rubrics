@@ -241,6 +241,35 @@ it does not change the score, establish human alignment or generate advice.
 Its output can contain private source excerpts and should be handled like the
 run directory.
 
+To check which questions were flagged consistently, compare existing readings
+of the **same draft**. This is a local operation; it does not request another
+judgment or vote on a replacement score.
+
+```bash
+python -m hbqrs.editorial_findings --compiled compiled.json \
+  --run first/run.json --verdicts first/verdicts.jsonl \
+  --repeat second/run.json second/verdicts.jsonl
+```
+
+Add another `--repeat RUN VERDICTS` for each further reading. For example,
+`NO in 1/3 readings: YES / NO / CANNOT_ASSESS` means only the second judge
+response flagged the question and the third could not assess it. The display
+shows every question marked NO at least once, including those marked YES or
+NOT_APPLICABLE in the first reading. Notes from later NO judgments identify
+their reading number. Counts by state, evidence and optional source locations
+belong to the first reading; switch the primary run to inspect another run's
+evidence. A missing record stays MISSING and still occupies its input position.
+
+Each run must have a distinct ID. Its verdicts must match its run and judge IDs.
+The recorded configurations must match, including the question order, judge,
+batch settings and compiled bundle. Only file paths for the artifact, contexts
+and task contract may differ; names, byte counts and hashes must match.
+With `--json`, `repeat_comparison.runs` lists the run IDs and configuration hashes
+in input order. Each finding has `reading_states` and, when present, later
+`repeat_no_notes`. The comparison cannot authenticate independent execution,
+determine whether a repeated criticism is correct, or establish that a revision
+will help. Without `--repeat` the original single-run view is unchanged.
+
 To add exact quote locations, pass `--artifact FILE` and repeat `--context FILE`
 for every context in the recorded order. Files must match the run's byte
 lengths and hashes. The view reports a unique occurrence as unclaimed, reports
