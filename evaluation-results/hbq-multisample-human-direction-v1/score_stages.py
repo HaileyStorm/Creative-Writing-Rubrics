@@ -14,10 +14,12 @@ from rank_stability import HBQ, HERE, READER, PROFILE, sign
 PROVENANCE = "cc7d765690f3d092b53a4d6d6272753c66d603e23afe26c5e3af4427da7f3eda"
 
 
-def score(cell):
+def verified_result(cell):
     binding = Path(cell["run_binding_path"])
     root = Path(cell["source_root"])
-    expected = root/"runs"/cell["item_id"]/HBQ/f"run-{cell['repetition']:02d}"/"run.json"
+    arm = cell["arm_id"]
+    manifest, result = ("run.json", "score.json") if arm == HBQ else ("pass.json", "result.json")
+    expected = root/"runs"/cell["item_id"]/arm/f"run-{cell['repetition']:02d}"/manifest
     if binding != expected or not binding.resolve().is_relative_to(root.resolve()):
         raise ValueError("Unexpected run path")
     records = []
@@ -29,13 +31,13 @@ def score(cell):
             raw = path.read_bytes()
             name = path.relative_to(binding.parent).as_posix()
             records.append(dict(path=name, bytes=len(raw), sha256=sha256(raw).hexdigest()))
-            if name in ("run.json", "score.json"):
+            if name in (manifest, result):
                 files[name] = raw
     encoded = json.dumps(records, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode()
     if (sha256(encoded).hexdigest() != cell["run_tree_sha256"]
-            or sha256(files["run.json"]).hexdigest() != cell["run_binding_sha256"]):
+            or sha256(files[manifest]).hexdigest() != cell["run_binding_sha256"]):
         raise ValueError("Run tree differs")
-    return json.loads(files["score.json"], parse_float=Decimal)
+    return json.loads(files[result], parse_float=Decimal)
 
 
 def stages(items, reports, human, panel, prompts):
@@ -117,7 +119,7 @@ def load_reports(root, contract):
             key = cell["item_id"], cell["repetition"]-1
             if key in reports:
                 raise ValueError("Duplicate reading")
-            reports[key] = score(cell)
+            reports[key] = verified_result(cell)
     if set(reports) != {(i,t) for i in human for t in range(5)}:
         raise ValueError("Unexpected historical reading grid")
     return panel, prompts, groups, human, reports

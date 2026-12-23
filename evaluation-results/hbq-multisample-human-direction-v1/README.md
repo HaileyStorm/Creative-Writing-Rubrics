@@ -226,6 +226,59 @@ Its 33 rows reproduce all eleven original means. In direction tables,
 A separate join by worker ID using integer sums on a retained copy
 reproduced all 54 method/reference rows and the omission counts.
 
+## Which competitor components helped on persistent errors?
+
+**One reader-direction change reversed several apparent explanations.**
+On the three later CWR errors with a strict common-reader direction,
+the same 15 model comparisons give the counts below. Two story pairs
+kept their reference direction and one reversed. The fourth error tied
+on the common-reader mean and is excluded from both columns.
+
+| Method | Original mean: right / tie / wrong | Shared-reader mean: right / tie / wrong |
+|---|---:|---:|
+| CWR | 0 / 0 / 15 | 5 / 0 / 10 |
+| Cambridge | 10 / 3 / 2 | 11 / 3 / 1 |
+| NAPLAN | 11 / 2 / 2 | 12 / 2 / 1 |
+| Oregon | 4 / 3 / 8 | 9 / 3 / 3 |
+
+For each component, compare the complete competitor total with the
+same total minus that component. The table gives **net credit points
+gained by including it** across those 15 comparisons. A tie earns
+half a point. Terms are not additive: several components can each
+decide the same near-tie. This is an arithmetic diagnostic of already
+graded stories, not a fresh evaluation without the component.
+
+| Selected component | Original mean | Shared-reader mean |
+|---|---:|---:|
+| NAPLAN spelling, vocabulary (each) | +1 | −1 |
+| NAPLAN audience, cohesion (each) | −2 | +2 |
+| NAPLAN ideas | −1 | +1 |
+| Cambridge style and accuracy | −.5 | +1.5 |
+| Cambridge content and structure | 0 | 0 |
+| Oregon ideas and content | +2.5 | +2.5 |
+
+A large score gap need not decide the ranking. NAPLAN spelling supplied
+a net 25 raw points toward the shared-reader direction but cost one
+credit point: its helpful margins were redundant with other components.
+On the remaining six later pairs outside the four CWR errors, NAPLAN
+got 14 right, two tied and 14 wrong against the original aggregate;
+Cambridge got 15, three and 12. Selecting persistent CWR errors favors
+competitors, and the four errors share one story. These results do not
+justify telling a writer to prioritize spelling over cohesion, or the
+reverse. No edits were judged.
+
+[All components and cohorts](component-gaps.json) · run
+`python -B component_gaps.py SOURCE_ROOT FROZEN_CONTRACT SELECTED_ANNOTATIONS`
+with the inputs above. This checks 165 competitor run trees and component
+sums against five grades per method per story, alongside the 55 CWR
+reports. `points` sums signed raw score differences toward the reference;
+`gain_units` and `loss_units` count half-credit units. `errors` and
+`rest` partition the original later panel. `matched_errors` and
+`shared_errors` use identical pairs with different reader membership.
+The original cohort has no persistent CWR errors. Independent sums
+excluding each component reproduced every gain and loss; shared-reader
+totals matched the earlier analysis.
+
 ## Does averaging two grades help?
 
 Each comparison uses two means of two separate grades of the same stories,

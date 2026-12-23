@@ -1,0 +1,1371 @@
+{
+  "annotations": "ae162603a8e9f593fcd9ca502e6ecb1014463be361f354bfdb7dd2de9d02cab0",
+  "cohorts": {
+    "original_rubric_v1_0_0": {
+      "all": {
+        "cambridge_igcse_0500_p2_mj_2024": {
+          "components": {
+            "content_and_structure": {
+              "gain_units": 0,
+              "loss_units": 1,
+              "negative": 6,
+              "points": 298,
+              "positive": 44,
+              "ties": 25
+            },
+            "style_and_accuracy": {
+              "gain_units": 26,
+              "loss_units": 0,
+              "negative": 2,
+              "points": 468,
+              "positive": 67,
+              "ties": 6
+            }
+          },
+          "correct": 67,
+          "pairs": 15,
+          "tied": 5,
+          "wrong": 3
+        },
+        "naplan_narrative_2022": {
+          "components": {
+            "audience": {
+              "gain_units": 2,
+              "loss_units": 1,
+              "negative": 12,
+              "points": 111,
+              "positive": 39,
+              "ties": 24
+            },
+            "character_and_setting": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 6,
+              "points": 72,
+              "positive": 47,
+              "ties": 22
+            },
+            "cohesion": {
+              "gain_units": 1,
+              "loss_units": 0,
+              "negative": 3,
+              "points": 84,
+              "positive": 44,
+              "ties": 28
+            },
+            "ideas": {
+              "gain_units": 1,
+              "loss_units": 0,
+              "negative": 13,
+              "points": 92,
+              "positive": 42,
+              "ties": 20
+            },
+            "paragraphing": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 0,
+              "positive": 0,
+              "ties": 75
+            },
+            "punctuation": {
+              "gain_units": 8,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 117,
+              "positive": 65,
+              "ties": 10
+            },
+            "sentence_structure": {
+              "gain_units": 6,
+              "loss_units": 0,
+              "negative": 1,
+              "points": 119,
+              "positive": 64,
+              "ties": 10
+            },
+            "spelling": {
+              "gain_units": 1,
+              "loss_units": 3,
+              "negative": 18,
+              "points": 37,
+              "positive": 39,
+              "ties": 18
+            },
+            "text_structure": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 75,
+              "positive": 25,
+              "ties": 50
+            },
+            "vocabulary": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 6,
+              "points": 82,
+              "positive": 47,
+              "ties": 22
+            }
+          },
+          "correct": 65,
+          "pairs": 15,
+          "tied": 1,
+          "wrong": 9
+        },
+        "oregon_narrative_2017": {
+          "components": {
+            "conventions": {
+              "gain_units": 4,
+              "loss_units": 0,
+              "negative": 1,
+              "points": 117,
+              "positive": 56,
+              "ties": 18
+            },
+            "ideas_and_content": {
+              "gain_units": 1,
+              "loss_units": 0,
+              "negative": 1,
+              "points": 104,
+              "positive": 44,
+              "ties": 30
+            },
+            "organization": {
+              "gain_units": 1,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 120,
+              "positive": 45,
+              "ties": 30
+            },
+            "sentence_fluency": {
+              "gain_units": 3,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 127,
+              "positive": 64,
+              "ties": 11
+            },
+            "voice": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 1,
+              "points": 98,
+              "positive": 28,
+              "ties": 46
+            },
+            "word_choice": {
+              "gain_units": 0,
+              "loss_units": 2,
+              "negative": 3,
+              "points": 97,
+              "positive": 40,
+              "ties": 32
+            }
+          },
+          "correct": 69,
+          "pairs": 15,
+          "tied": 5,
+          "wrong": 1
+        }
+      },
+      "shared": {
+        "cambridge_igcse_0500_p2_mj_2024": {
+          "components": {
+            "content_and_structure": {
+              "gain_units": 0,
+              "loss_units": 1,
+              "negative": 10,
+              "points": 284,
+              "positive": 40,
+              "ties": 25
+            },
+            "style_and_accuracy": {
+              "gain_units": 20,
+              "loss_units": 6,
+              "negative": 12,
+              "points": 404,
+              "positive": 57,
+              "ties": 6
+            }
+          },
+          "correct": 57,
+          "pairs": 15,
+          "tied": 5,
+          "wrong": 13
+        },
+        "naplan_narrative_2022": {
+          "components": {
+            "audience": {
+              "gain_units": 2,
+              "loss_units": 1,
+              "negative": 16,
+              "points": 103,
+              "positive": 35,
+              "ties": 24
+            },
+            "character_and_setting": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 15,
+              "points": 54,
+              "positive": 38,
+              "ties": 22
+            },
+            "cohesion": {
+              "gain_units": 1,
+              "loss_units": 0,
+              "negative": 10,
+              "points": 70,
+              "positive": 37,
+              "ties": 28
+            },
+            "ideas": {
+              "gain_units": 1,
+              "loss_units": 0,
+              "negative": 17,
+              "points": 84,
+              "positive": 38,
+              "ties": 20
+            },
+            "paragraphing": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 0,
+              "positive": 0,
+              "ties": 75
+            },
+            "punctuation": {
+              "gain_units": 8,
+              "loss_units": 0,
+              "negative": 10,
+              "points": 93,
+              "positive": 55,
+              "ties": 10
+            },
+            "sentence_structure": {
+              "gain_units": 6,
+              "loss_units": 0,
+              "negative": 11,
+              "points": 87,
+              "positive": 54,
+              "ties": 10
+            },
+            "spelling": {
+              "gain_units": 1,
+              "loss_units": 3,
+              "negative": 22,
+              "points": 29,
+              "positive": 35,
+              "ties": 18
+            },
+            "text_structure": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 75,
+              "positive": 25,
+              "ties": 50
+            },
+            "vocabulary": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 15,
+              "points": 64,
+              "positive": 38,
+              "ties": 22
+            }
+          },
+          "correct": 55,
+          "pairs": 15,
+          "tied": 1,
+          "wrong": 19
+        },
+        "oregon_narrative_2017": {
+          "components": {
+            "conventions": {
+              "gain_units": 4,
+              "loss_units": 0,
+              "negative": 7,
+              "points": 97,
+              "positive": 50,
+              "ties": 18
+            },
+            "ideas_and_content": {
+              "gain_units": 1,
+              "loss_units": 0,
+              "negative": 7,
+              "points": 92,
+              "positive": 38,
+              "ties": 30
+            },
+            "organization": {
+              "gain_units": 1,
+              "loss_units": 0,
+              "negative": 5,
+              "points": 110,
+              "positive": 40,
+              "ties": 30
+            },
+            "sentence_fluency": {
+              "gain_units": 2,
+              "loss_units": 1,
+              "negative": 10,
+              "points": 99,
+              "positive": 54,
+              "ties": 11
+            },
+            "voice": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 2,
+              "points": 96,
+              "positive": 27,
+              "ties": 46
+            },
+            "word_choice": {
+              "gain_units": 0,
+              "loss_units": 2,
+              "negative": 8,
+              "points": 87,
+              "positive": 35,
+              "ties": 32
+            }
+          },
+          "correct": 59,
+          "pairs": 15,
+          "tied": 5,
+          "wrong": 11
+        }
+      }
+    },
+    "v8_rubric_v1_2_1": {
+      "all": {
+        "cambridge_igcse_0500_p2_mj_2024": {
+          "components": {
+            "content_and_structure": {
+              "gain_units": 6,
+              "loss_units": 0,
+              "negative": 6,
+              "points": 28,
+              "positive": 28,
+              "ties": 16
+            },
+            "style_and_accuracy": {
+              "gain_units": 4,
+              "loss_units": 12,
+              "negative": 17,
+              "points": 22,
+              "positive": 25,
+              "ties": 8
+            }
+          },
+          "correct": 29,
+          "pairs": 10,
+          "tied": 6,
+          "wrong": 15
+        },
+        "naplan_narrative_2022": {
+          "components": {
+            "audience": {
+              "gain_units": 0,
+              "loss_units": 4,
+              "negative": 12,
+              "points": -8,
+              "positive": 4,
+              "ties": 34
+            },
+            "character_and_setting": {
+              "gain_units": 4,
+              "loss_units": 0,
+              "negative": 2,
+              "points": 20,
+              "positive": 22,
+              "ties": 26
+            },
+            "cohesion": {
+              "gain_units": 0,
+              "loss_units": 4,
+              "negative": 21,
+              "points": -20,
+              "positive": 1,
+              "ties": 28
+            },
+            "ideas": {
+              "gain_units": 2,
+              "loss_units": 2,
+              "negative": 8,
+              "points": 8,
+              "positive": 16,
+              "ties": 26
+            },
+            "paragraphing": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 0,
+              "positive": 0,
+              "ties": 50
+            },
+            "punctuation": {
+              "gain_units": 1,
+              "loss_units": 1,
+              "negative": 9,
+              "points": 12,
+              "positive": 21,
+              "ties": 20
+            },
+            "sentence_structure": {
+              "gain_units": 0,
+              "loss_units": 1,
+              "negative": 9,
+              "points": 10,
+              "positive": 20,
+              "ties": 21
+            },
+            "spelling": {
+              "gain_units": 5,
+              "loss_units": 3,
+              "negative": 15,
+              "points": 34,
+              "positive": 28,
+              "ties": 7
+            },
+            "text_structure": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 0,
+              "positive": 0,
+              "ties": 50
+            },
+            "vocabulary": {
+              "gain_units": 3,
+              "loss_units": 3,
+              "negative": 11,
+              "points": 26,
+              "positive": 27,
+              "ties": 12
+            }
+          },
+          "correct": 30,
+          "pairs": 10,
+          "tied": 4,
+          "wrong": 16
+        },
+        "oregon_narrative_2017": {
+          "components": {
+            "conventions": {
+              "gain_units": 2,
+              "loss_units": 0,
+              "negative": 19,
+              "points": -12,
+              "positive": 8,
+              "ties": 23
+            },
+            "ideas_and_content": {
+              "gain_units": 8,
+              "loss_units": 0,
+              "negative": 10,
+              "points": 8,
+              "positive": 18,
+              "ties": 22
+            },
+            "organization": {
+              "gain_units": 1,
+              "loss_units": 3,
+              "negative": 13,
+              "points": -10,
+              "positive": 3,
+              "ties": 34
+            },
+            "sentence_fluency": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 15,
+              "points": -10,
+              "positive": 5,
+              "ties": 30
+            },
+            "voice": {
+              "gain_units": 0,
+              "loss_units": 5,
+              "negative": 15,
+              "points": -16,
+              "positive": 1,
+              "ties": 34
+            },
+            "word_choice": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 5,
+              "points": -4,
+              "positive": 2,
+              "ties": 43
+            }
+          },
+          "correct": 15,
+          "pairs": 10,
+          "tied": 12,
+          "wrong": 23
+        }
+      },
+      "errors": {
+        "cambridge_igcse_0500_p2_mj_2024": {
+          "components": {
+            "content_and_structure": {
+              "gain_units": 2,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 17,
+              "positive": 13,
+              "ties": 7
+            },
+            "style_and_accuracy": {
+              "gain_units": 1,
+              "loss_units": 3,
+              "negative": 3,
+              "points": 19,
+              "positive": 12,
+              "ties": 5
+            }
+          },
+          "correct": 14,
+          "pairs": 4,
+          "tied": 3,
+          "wrong": 3
+        },
+        "naplan_narrative_2022": {
+          "components": {
+            "audience": {
+              "gain_units": 0,
+              "loss_units": 4,
+              "negative": 4,
+              "points": -4,
+              "positive": 0,
+              "ties": 16
+            },
+            "character_and_setting": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 10,
+              "positive": 10,
+              "ties": 10
+            },
+            "cohesion": {
+              "gain_units": 0,
+              "loss_units": 4,
+              "negative": 19,
+              "points": -19,
+              "positive": 0,
+              "ties": 1
+            },
+            "ideas": {
+              "gain_units": 0,
+              "loss_units": 2,
+              "negative": 3,
+              "points": 4,
+              "positive": 7,
+              "ties": 10
+            },
+            "paragraphing": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 0,
+              "positive": 0,
+              "ties": 20
+            },
+            "punctuation": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 13,
+              "positive": 13,
+              "ties": 7
+            },
+            "sentence_structure": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 16,
+              "positive": 15,
+              "ties": 5
+            },
+            "spelling": {
+              "gain_units": 3,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 40,
+              "positive": 18,
+              "ties": 2
+            },
+            "text_structure": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 0,
+              "positive": 0,
+              "ties": 20
+            },
+            "vocabulary": {
+              "gain_units": 2,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 30,
+              "positive": 20,
+              "ties": 0
+            }
+          },
+          "correct": 16,
+          "pairs": 4,
+          "tied": 2,
+          "wrong": 2
+        },
+        "oregon_narrative_2017": {
+          "components": {
+            "conventions": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 7,
+              "points": -7,
+              "positive": 1,
+              "ties": 12
+            },
+            "ideas_and_content": {
+              "gain_units": 7,
+              "loss_units": 0,
+              "negative": 1,
+              "points": 10,
+              "positive": 11,
+              "ties": 8
+            },
+            "organization": {
+              "gain_units": 0,
+              "loss_units": 1,
+              "negative": 6,
+              "points": -5,
+              "positive": 1,
+              "ties": 13
+            },
+            "sentence_fluency": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 5,
+              "points": -5,
+              "positive": 0,
+              "ties": 15
+            },
+            "voice": {
+              "gain_units": 0,
+              "loss_units": 5,
+              "negative": 11,
+              "points": -12,
+              "positive": 0,
+              "ties": 9
+            },
+            "word_choice": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 1,
+              "points": 0,
+              "positive": 1,
+              "ties": 18
+            }
+          },
+          "correct": 6,
+          "pairs": 4,
+          "tied": 4,
+          "wrong": 10
+        }
+      },
+      "matched_errors": {
+        "cambridge_igcse_0500_p2_mj_2024": {
+          "components": {
+            "content_and_structure": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 12,
+              "positive": 9,
+              "ties": 6
+            },
+            "style_and_accuracy": {
+              "gain_units": 1,
+              "loss_units": 2,
+              "negative": 2,
+              "points": 17,
+              "positive": 10,
+              "ties": 3
+            }
+          },
+          "correct": 10,
+          "pairs": 3,
+          "tied": 3,
+          "wrong": 2
+        },
+        "naplan_narrative_2022": {
+          "components": {
+            "audience": {
+              "gain_units": 0,
+              "loss_units": 4,
+              "negative": 4,
+              "points": -4,
+              "positive": 0,
+              "ties": 11
+            },
+            "character_and_setting": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 7,
+              "positive": 7,
+              "ties": 8
+            },
+            "cohesion": {
+              "gain_units": 0,
+              "loss_units": 4,
+              "negative": 15,
+              "points": -15,
+              "positive": 0,
+              "ties": 0
+            },
+            "ideas": {
+              "gain_units": 0,
+              "loss_units": 2,
+              "negative": 3,
+              "points": 3,
+              "positive": 6,
+              "ties": 6
+            },
+            "paragraphing": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 0,
+              "positive": 0,
+              "ties": 15
+            },
+            "punctuation": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 11,
+              "positive": 11,
+              "ties": 4
+            },
+            "sentence_structure": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 12,
+              "positive": 11,
+              "ties": 4
+            },
+            "spelling": {
+              "gain_units": 2,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 31,
+              "positive": 13,
+              "ties": 2
+            },
+            "text_structure": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 0,
+              "positive": 0,
+              "ties": 15
+            },
+            "vocabulary": {
+              "gain_units": 2,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 25,
+              "positive": 15,
+              "ties": 0
+            }
+          },
+          "correct": 11,
+          "pairs": 3,
+          "tied": 2,
+          "wrong": 2
+        },
+        "oregon_narrative_2017": {
+          "components": {
+            "conventions": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 6,
+              "points": -6,
+              "positive": 1,
+              "ties": 8
+            },
+            "ideas_and_content": {
+              "gain_units": 5,
+              "loss_units": 0,
+              "negative": 1,
+              "points": 6,
+              "positive": 7,
+              "ties": 7
+            },
+            "organization": {
+              "gain_units": 0,
+              "loss_units": 1,
+              "negative": 5,
+              "points": -5,
+              "positive": 0,
+              "ties": 10
+            },
+            "sentence_fluency": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 5,
+              "points": -5,
+              "positive": 0,
+              "ties": 10
+            },
+            "voice": {
+              "gain_units": 0,
+              "loss_units": 3,
+              "negative": 8,
+              "points": -9,
+              "positive": 0,
+              "ties": 7
+            },
+            "word_choice": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 1,
+              "points": 0,
+              "positive": 1,
+              "ties": 13
+            }
+          },
+          "correct": 4,
+          "pairs": 3,
+          "tied": 3,
+          "wrong": 8
+        }
+      },
+      "rest": {
+        "cambridge_igcse_0500_p2_mj_2024": {
+          "components": {
+            "content_and_structure": {
+              "gain_units": 4,
+              "loss_units": 0,
+              "negative": 6,
+              "points": 11,
+              "positive": 15,
+              "ties": 9
+            },
+            "style_and_accuracy": {
+              "gain_units": 3,
+              "loss_units": 9,
+              "negative": 14,
+              "points": 3,
+              "positive": 13,
+              "ties": 3
+            }
+          },
+          "correct": 15,
+          "pairs": 6,
+          "tied": 3,
+          "wrong": 12
+        },
+        "naplan_narrative_2022": {
+          "components": {
+            "audience": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 8,
+              "points": -4,
+              "positive": 4,
+              "ties": 18
+            },
+            "character_and_setting": {
+              "gain_units": 4,
+              "loss_units": 0,
+              "negative": 2,
+              "points": 10,
+              "positive": 12,
+              "ties": 16
+            },
+            "cohesion": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 2,
+              "points": -1,
+              "positive": 1,
+              "ties": 27
+            },
+            "ideas": {
+              "gain_units": 2,
+              "loss_units": 0,
+              "negative": 5,
+              "points": 4,
+              "positive": 9,
+              "ties": 16
+            },
+            "paragraphing": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 0,
+              "positive": 0,
+              "ties": 30
+            },
+            "punctuation": {
+              "gain_units": 1,
+              "loss_units": 1,
+              "negative": 9,
+              "points": -1,
+              "positive": 8,
+              "ties": 13
+            },
+            "sentence_structure": {
+              "gain_units": 0,
+              "loss_units": 1,
+              "negative": 9,
+              "points": -6,
+              "positive": 5,
+              "ties": 16
+            },
+            "spelling": {
+              "gain_units": 2,
+              "loss_units": 3,
+              "negative": 15,
+              "points": -6,
+              "positive": 10,
+              "ties": 5
+            },
+            "text_structure": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 0,
+              "positive": 0,
+              "ties": 30
+            },
+            "vocabulary": {
+              "gain_units": 1,
+              "loss_units": 3,
+              "negative": 11,
+              "points": -4,
+              "positive": 7,
+              "ties": 12
+            }
+          },
+          "correct": 14,
+          "pairs": 6,
+          "tied": 2,
+          "wrong": 14
+        },
+        "oregon_narrative_2017": {
+          "components": {
+            "conventions": {
+              "gain_units": 2,
+              "loss_units": 0,
+              "negative": 12,
+              "points": -5,
+              "positive": 7,
+              "ties": 11
+            },
+            "ideas_and_content": {
+              "gain_units": 1,
+              "loss_units": 0,
+              "negative": 9,
+              "points": -2,
+              "positive": 7,
+              "ties": 14
+            },
+            "organization": {
+              "gain_units": 1,
+              "loss_units": 2,
+              "negative": 7,
+              "points": -5,
+              "positive": 2,
+              "ties": 21
+            },
+            "sentence_fluency": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 10,
+              "points": -5,
+              "positive": 5,
+              "ties": 15
+            },
+            "voice": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 4,
+              "points": -4,
+              "positive": 1,
+              "ties": 25
+            },
+            "word_choice": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 4,
+              "points": -4,
+              "positive": 1,
+              "ties": 25
+            }
+          },
+          "correct": 9,
+          "pairs": 6,
+          "tied": 8,
+          "wrong": 13
+        }
+      },
+      "shared": {
+        "cambridge_igcse_0500_p2_mj_2024": {
+          "components": {
+            "content_and_structure": {
+              "gain_units": 4,
+              "loss_units": 0,
+              "negative": 7,
+              "points": 21,
+              "positive": 23,
+              "ties": 15
+            },
+            "style_and_accuracy": {
+              "gain_units": 6,
+              "loss_units": 9,
+              "negative": 15,
+              "points": 22,
+              "positive": 24,
+              "ties": 6
+            }
+          },
+          "correct": 26,
+          "pairs": 9,
+          "tied": 6,
+          "wrong": 13
+        },
+        "naplan_narrative_2022": {
+          "components": {
+            "audience": {
+              "gain_units": 4,
+              "loss_units": 0,
+              "negative": 8,
+              "points": 0,
+              "positive": 8,
+              "ties": 29
+            },
+            "character_and_setting": {
+              "gain_units": 4,
+              "loss_units": 0,
+              "negative": 3,
+              "points": 15,
+              "positive": 18,
+              "ties": 24
+            },
+            "cohesion": {
+              "gain_units": 4,
+              "loss_units": 0,
+              "negative": 12,
+              "points": -6,
+              "positive": 6,
+              "ties": 27
+            },
+            "ideas": {
+              "gain_units": 4,
+              "loss_units": 0,
+              "negative": 7,
+              "points": 9,
+              "positive": 16,
+              "ties": 22
+            },
+            "paragraphing": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 0,
+              "positive": 0,
+              "ties": 45
+            },
+            "punctuation": {
+              "gain_units": 1,
+              "loss_units": 1,
+              "negative": 10,
+              "points": 8,
+              "positive": 18,
+              "ties": 17
+            },
+            "sentence_structure": {
+              "gain_units": 0,
+              "loss_units": 1,
+              "negative": 10,
+              "points": 4,
+              "positive": 15,
+              "ties": 20
+            },
+            "spelling": {
+              "gain_units": 2,
+              "loss_units": 5,
+              "negative": 18,
+              "points": 19,
+              "positive": 20,
+              "ties": 7
+            },
+            "text_structure": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 0,
+              "positive": 0,
+              "ties": 45
+            },
+            "vocabulary": {
+              "gain_units": 1,
+              "loss_units": 5,
+              "negative": 16,
+              "points": 7,
+              "positive": 17,
+              "ties": 12
+            }
+          },
+          "correct": 26,
+          "pairs": 9,
+          "tied": 4,
+          "wrong": 15
+        },
+        "oregon_narrative_2017": {
+          "components": {
+            "conventions": {
+              "gain_units": 2,
+              "loss_units": 0,
+              "negative": 13,
+              "points": 1,
+              "positive": 13,
+              "ties": 19
+            },
+            "ideas_and_content": {
+              "gain_units": 6,
+              "loss_units": 0,
+              "negative": 9,
+              "points": 6,
+              "positive": 15,
+              "ties": 21
+            },
+            "organization": {
+              "gain_units": 1,
+              "loss_units": 3,
+              "negative": 10,
+              "points": -6,
+              "positive": 4,
+              "ties": 31
+            },
+            "sentence_fluency": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 10,
+              "points": 0,
+              "positive": 10,
+              "ties": 25
+            },
+            "voice": {
+              "gain_units": 0,
+              "loss_units": 3,
+              "negative": 9,
+              "points": -5,
+              "positive": 4,
+              "ties": 32
+            },
+            "word_choice": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 4,
+              "points": -2,
+              "positive": 3,
+              "ties": 38
+            }
+          },
+          "correct": 18,
+          "pairs": 9,
+          "tied": 11,
+          "wrong": 16
+        }
+      },
+      "shared_errors": {
+        "cambridge_igcse_0500_p2_mj_2024": {
+          "components": {
+            "content_and_structure": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 1,
+              "points": 10,
+              "positive": 8,
+              "ties": 6
+            },
+            "style_and_accuracy": {
+              "gain_units": 3,
+              "loss_units": 0,
+              "negative": 1,
+              "points": 19,
+              "positive": 11,
+              "ties": 3
+            }
+          },
+          "correct": 11,
+          "pairs": 3,
+          "tied": 3,
+          "wrong": 1
+        },
+        "naplan_narrative_2022": {
+          "components": {
+            "audience": {
+              "gain_units": 4,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 4,
+              "positive": 4,
+              "ties": 11
+            },
+            "character_and_setting": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 1,
+              "points": 5,
+              "positive": 6,
+              "ties": 8
+            },
+            "cohesion": {
+              "gain_units": 4,
+              "loss_units": 0,
+              "negative": 10,
+              "points": -5,
+              "positive": 5,
+              "ties": 0
+            },
+            "ideas": {
+              "gain_units": 2,
+              "loss_units": 0,
+              "negative": 2,
+              "points": 5,
+              "positive": 7,
+              "ties": 6
+            },
+            "paragraphing": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 0,
+              "positive": 0,
+              "ties": 15
+            },
+            "punctuation": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 1,
+              "points": 9,
+              "positive": 10,
+              "ties": 4
+            },
+            "sentence_structure": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 1,
+              "points": 10,
+              "positive": 10,
+              "ties": 4
+            },
+            "spelling": {
+              "gain_units": 0,
+              "loss_units": 2,
+              "negative": 3,
+              "points": 25,
+              "positive": 10,
+              "ties": 2
+            },
+            "text_structure": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 0,
+              "positive": 0,
+              "ties": 15
+            },
+            "vocabulary": {
+              "gain_units": 0,
+              "loss_units": 2,
+              "negative": 5,
+              "points": 11,
+              "positive": 10,
+              "ties": 0
+            }
+          },
+          "correct": 12,
+          "pairs": 3,
+          "tied": 2,
+          "wrong": 1
+        },
+        "oregon_narrative_2017": {
+          "components": {
+            "conventions": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 1,
+              "points": 6,
+              "positive": 6,
+              "ties": 8
+            },
+            "ideas_and_content": {
+              "gain_units": 5,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 8,
+              "positive": 8,
+              "ties": 7
+            },
+            "organization": {
+              "gain_units": 0,
+              "loss_units": 1,
+              "negative": 3,
+              "points": -1,
+              "positive": 2,
+              "ties": 10
+            },
+            "sentence_fluency": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 5,
+              "positive": 5,
+              "ties": 10
+            },
+            "voice": {
+              "gain_units": 0,
+              "loss_units": 3,
+              "negative": 5,
+              "points": -1,
+              "positive": 3,
+              "ties": 7
+            },
+            "word_choice": {
+              "gain_units": 0,
+              "loss_units": 0,
+              "negative": 0,
+              "points": 2,
+              "positive": 2,
+              "ties": 13
+            }
+          },
+          "correct": 9,
+          "pairs": 3,
+          "tied": 3,
+          "wrong": 3
+        }
+      }
+    }
+  },
+  "provenance": "cc7d765690f3d092b53a4d6d6272753c66d603e23afe26c5e3af4427da7f3eda",
+  "reports": 165
+}

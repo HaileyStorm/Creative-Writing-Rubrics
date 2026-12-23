@@ -201,6 +201,11 @@ On the nine later pairs with a strict common-reader reference, CWR credit
 was .256 against the full aggregate and .367 against the common readers.
 The difference is sensitivity to who rated each story, not a scoring gain.
 
+On [three persistent CWR errors with strict shared-reader orders](../hbq-multisample-human-direction-v1/README.md#which-competitor-components-helped-on-persistent-errors),
+NAPLAN matched 12/15 and Cambridge 11/15, versus CWR 5/15. But changing
+the reader mix reversed whether spelling and cohesion helped NAPLAN.
+Those selected errors do not support component weights or revision advice.
+
 | HANNA cohort and method | Per-pass reader credit | Stable strict (correct both) | Reversed | Tied twice / changed tie state | Drift, % of scale | Floor exact / near | Ceiling exact / near |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Original 6 · CWR 1.0.0 | .793 | 115 (101) | 31 | 0 / 4 | 2.65 | 4 / 23 | 0 / 0 |
