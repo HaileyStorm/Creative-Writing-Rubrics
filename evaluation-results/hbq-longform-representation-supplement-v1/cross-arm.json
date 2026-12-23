@@ -1,0 +1,143 @@
+{
+  "planned_per_context": 18,
+  "policies": {
+    "projected": {
+      "anchored_map": {
+        "cross_arm": {
+          "all_abstain_rated": 6,
+          "hbq_only": 3,
+          "holistic_only": 1,
+          "neither": 8,
+          "rated_with_available_quotes_only": 6
+        },
+        "within_arm": {
+          "hbq": {
+            "CANNOT_ASSESS->CANNOT_ASSESS": 9,
+            "matched": 3,
+            "missing": 15
+          },
+          "holistic": {
+            "absolute_drift_sum": 1,
+            "both_rated": 1,
+            "matched": 1,
+            "missing": 17,
+            "unchanged": 0
+          }
+        }
+      },
+      "raw_full": {
+        "cross_arm": {
+          "all_assessed_rated": 7,
+          "holistic_only": 1,
+          "neither": 10,
+          "rated_with_available_quotes_only": 7
+        },
+        "within_arm": {
+          "hbq": {
+            "NO->NO": 1,
+            "YES->YES": 2,
+            "matched": 1,
+            "missing": 17
+          },
+          "holistic": {
+            "absolute_drift_sum": 0,
+            "both_rated": 2,
+            "matched": 2,
+            "missing": 16,
+            "unchanged": 2
+          }
+        }
+      },
+      "summary_only": {
+        "cross_arm": {
+          "all_abstain_abstain": 2,
+          "all_abstain_rated": 4,
+          "hbq_only": 1,
+          "holistic_only": 3,
+          "neither": 8,
+          "rated_with_available_quotes_only": 4
+        },
+        "within_arm": {
+          "hbq": {
+            "CANNOT_ASSESS->CANNOT_ASSESS": 3,
+            "matched": 1,
+            "missing": 17
+          },
+          "holistic": {
+            "absolute_drift_sum": 1,
+            "both_abstain": 2,
+            "both_rated": 1,
+            "matched": 3,
+            "missing": 15,
+            "unchanged": 0
+          }
+        }
+      }
+    },
+    "strict": {
+      "anchored_map": {
+        "cross_arm": {
+          "all_abstain_rated": 6,
+          "hbq_only": 3,
+          "holistic_only": 1,
+          "neither": 8,
+          "rated_with_available_quotes_only": 6
+        },
+        "within_arm": {
+          "hbq": {
+            "CANNOT_ASSESS->CANNOT_ASSESS": 9,
+            "matched": 3,
+            "missing": 15
+          },
+          "holistic": {
+            "absolute_drift_sum": 1,
+            "both_rated": 1,
+            "matched": 1,
+            "missing": 17,
+            "unchanged": 0
+          }
+        }
+      },
+      "raw_full": {
+        "cross_arm": {
+          "hbq_only": 1,
+          "neither": 17
+        },
+        "within_arm": {
+          "hbq": {
+            "missing": 18
+          },
+          "holistic": {
+            "missing": 18
+          }
+        }
+      },
+      "summary_only": {
+        "cross_arm": {
+          "all_abstain_abstain": 2,
+          "all_abstain_rated": 4,
+          "hbq_only": 1,
+          "holistic_only": 3,
+          "neither": 8,
+          "rated_with_available_quotes_only": 4
+        },
+        "within_arm": {
+          "hbq": {
+            "CANNOT_ASSESS->CANNOT_ASSESS": 3,
+            "matched": 1,
+            "missing": 17
+          },
+          "holistic": {
+            "absolute_drift_sum": 1,
+            "both_abstain": 2,
+            "both_rated": 1,
+            "matched": 3,
+            "missing": 15,
+            "unchanged": 0
+          }
+        }
+      }
+    }
+  },
+  "profile_sha256": "a781feea1f5ccf80c8dfad63fe78ca0b5187c81b632eaa924588110d130130e5"
+}

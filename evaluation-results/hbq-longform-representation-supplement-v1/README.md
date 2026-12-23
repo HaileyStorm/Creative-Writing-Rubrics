@@ -46,6 +46,44 @@ and 279,465 bytes. The public aggregate contains its commitment and saved summar
 fields; private source paths, case/profile identifiers, text and raw judgments are
 excluded.
 
+## Does a rating mean the original dependency was assessable?
+
+On the same restricted inputs, the holistic judge gave **10 ratings in
+12 matched cases** where all three HBQ questions returned CANNOT_ASSESS.
+The ten ratings included quotes located in the supplied map or summary.
+A quote can establish what the shorter representation says without
+establishing what the original work does. The arms ask different questions;
+this is neither an error count nor evidence that abstaining is better.
+
+| Input | Both arms / 18 planned | All three assessed + rated | All three abstain + rated | Both abstain | HBQ only / holistic only / neither |
+|---|---:|---:|---:|---:|---:|
+| Raw full, projected | 7 | 7 | 0 | 0 | 0 / 1 / 10 |
+| Anchored map | 6 | 0 | 6 | 0 | 3 / 1 / 8 |
+| Summary | 6 | 0 | 4 | 2 | 1 / 3 / 8 |
+
+The map and summary counts hold under both admission rules. Strict
+matching leaves zero raw pairs, one HBQ-only slot and 17 with neither
+arm. Matching requires the same work, case, cycle, available-source hash
+and task-context hash. The six map and six summary comparisons cover
+the same six dependent cases, not twelve independent works.
+
+**Within-representation repeats** tell a different story. Of 18 planned
+cycle pairs per input per arm, only one full-text HBQ pair matched after
+projection. Two YES and one NO repeated. All nine map and three summary
+matched leaf pairs repeated an abstention. For holistic ratings, both
+full-text repeats were unchanged, the single map and single numeric
+summary repeat each moved one point on the 1–7 scale, and two more
+summary pairs abstained twice. No raw repeats survive strict admission.
+These sparse comparisons cannot estimate population reliability.
+
+[Cross-arm counts and repeats](cross-arm.json) ·
+`python -B cross_arm.py GROUNDING_CAPACITY_PREFIX` uses the same private
+inputs as the admission check. The quote indicator counts a rating only
+when its certificate has quotes and all are located exclusively in the
+available representation. It overlaps the rating counts. An independent
+byte-offset check matched all 97 certified quotes across the 20 scored
+holistic responses, including those without an HBQ counterpart.
+
 ## How much depends on quote matching?
 
 The original rule required exact evidence. The later exploratory policy
