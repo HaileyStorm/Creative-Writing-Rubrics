@@ -8,6 +8,61 @@ On [47 same-strategy PsychDepth pairs](../psychdepth-strategy-20261223/README.md
 
 ## At a glance
 
+### Human alignment, repeatability and saturation
+
+**Zero reversals can conceal lost distinctions.** On the same 12 selected
+CoheSentia stories, canonical CWR never reversed a pair, but tied 15 pairs
+twice and lost seven more strict orders. Direct coherence preserved 63 strict
+orders versus 44 for CWR. The confidence projection preserved 61 and matched
+readers on both passes for one more pair than direct. Its scores moved more.
+
+| CoheSentia method | Human credit, first → repeat | Correct both / 45 | Strict order retained / 66 | Reversed | Tied twice / became tied / broke tie | Mean absolute drift [95% range] | Exact / near ceiling, first → repeat |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Canonical CWR | .767 → .789 | 30 | 44 | 0 | 15 / 7 / 0 | 4.00 [1.94, 5.96] | 6 / 6 → 7 / 7 |
+| Confidence projection | .867 → .889 | 39 | 61 | 2 | 3 / 0 / 0 | 3.60 [2.06, 5.09] | 0 / 5 → 0 / 6 |
+| Direct coherence | .867 → .844 | 38 | 63 | 1 | 0 / 1 / 1 | 1.33 [0.67, 2.08] | 0 / 5 → 1 / 5 |
+
+Two separate gradings covered all 12 stories per method; the projection
+reuses each pass's CWR answers. All 66 pairs count for stability. Twenty-one
+tied trained-rater means leave 45 for alignment. Human credit gives a model
+tie half credit; “correct both” requires two matching strict orders. Scores
+use 0–100 for drift (projection multiplied by 100). All methods had zero
+exact and near floors in both passes. Near endpoints include the outer 10%.
+These 12 stories were selected after first-pass results, six at the CWR
+ceiling and six below it. [Paired uncertainty and source](../hbq-cohesentia-repeatability-20261215/README.md#which-orders-survive-and-agree-with-readers).
+
+**Candidate decision:** retain the confidence projection as a diagnostic.
+Versus direct, its both-correct advantage was +2.2 percentage points
+[−11.1, +18.8], with +2.27 points more mean absolute drift [+0.70, +3.73].
+This selected comparison does not justify replacing direct or canonical scores.
+
+| HANNA, five gradings per story | Human ρ of repeat means | Mean absolute pairwise drift, % of scale | Drift minus CWR, percentage points [95% interval] |
+|---|---:|---:|---:|
+| CWR, mixed versions | −.041 | 2.53 | reference |
+| Compact analytic | .500 | 0.91 | −1.62 [−3.12, +0.73] |
+| Holistic anchored | .500 | 0.91 | −1.62 [−3.11, +0.81] |
+| Cambridge | .629 | 2.95 | +0.43 [−0.28, +1.20] |
+| NAPLAN | .626 | 3.06 | +0.53 [−0.56, +1.93] |
+| Oregon | .032 | 3.27 | +0.74 [−0.69, +2.41] |
+
+All six methods covered 11/11 stories (330/330 cells). Compact and holistic
+had only two distinct repeat means and were constant on the later five
+stories. Their small drift is not a useful ranking win. CWR's pooled ρ is
+non-primary: .714 on six original-version stories and −.872 on five different
+later-version stories. The [10-prompt paired bootstrap](../hbq-multisample-repeatability-v1-completed-result-v1/README.md)
+does not separate any competitor's drift from CWR. Matched endpoint counts
+and rank transitions are unavailable in that aggregate. Do not substitute
+the separate ten-story HANNA floor counts.
+
+For other rows below, **matched repeatability is unavailable unless explicitly
+reported**. In particular, the four imagery panels and the 51-story PsychDepth
+domain vote do not provide a second same-condition grade for each method.
+Different readers, personas, judges, order swaps, and batch changes test
+different questions. Recomputing scores from a saved response is deterministic
+replay. None counts as another grading. See [partial repeats and order controls](#repeatability-and-available-unmatched-controls).
+
+### Other matched human comparisons
+
 The [frozen lexical imagery comparison](../hbq-poetry-perceptual-strength-20261223/README.md) adds a local word-norm baseline to four poetry panels. On ten Porter–Machery poems, perceptual strength earned .591 versus .193 CWR, .375 direct and .523 length among readers told all poems were AI-generated. Among readers told all were human-written, scores were .556, .189, .367 and .556 respectively. Both groups assessed the same poems; the baseline's lead did not hold consistently across other sources.
 
 These examples orient the full table below; they are not a leaderboard or a

@@ -183,6 +183,18 @@ For a human-alignment improvement claim: frozen intervention, independent existi
 
 For repeatability: require a current-contract multi-item result with stated form/population/scope, repeat/batch/order factors, denominators, rare-state behavior and statistical limits; don't pool versions or count repairs as repeats. For floor/ceiling claims: report original scalar ranges, exact/near thresholds and missingness on the same dataset/cohort as competitors.
 
+For each candidate decision, put human alignment, repeatability and
+floor/ceiling rates side by side for the candidate, baseline, alternative
+aggregations, direct judge and available competitors on matched items.
+Report actual repeat coverage, within-item drift, stable strict orders,
+reversals, persistent ties and changes into or out of ties with paired
+uncertainty where possible. Count stable correct and stable incorrect
+orders separately when human references permit. A constant score earns no
+strict-order credit. Separate fresh grading passes from deterministic replay,
+shared-response projections, inter-judge, order and context changes. Mark
+unavailable repeats explicitly; never infer repeatability from one pass.
+This reporting rule does not change frozen screens or authorize collection.
+
 Decision order:
 
 1. Source/replay unresolved → repair bounded compatibility or classify exclusion; continue independent work.

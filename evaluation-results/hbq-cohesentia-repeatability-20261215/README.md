@@ -32,6 +32,41 @@ The original analysis wrote its prediction freeze after receipt replay, then fai
 
 [Aggregate](aggregate.json) · [Frozen protocol](PROTOCOL.md). With the separately retained private prediction freeze, run `python -B recount.py PATH` to independently recount the verdict and pair-order totals and check them against the aggregate. The private freeze includes individual records and is not published. See the [49-story human comparison](../hbq-cohesentia-coherence-20261215/) for the distinct alignment study.
 
+## Which orders survive and agree with readers?
+
+The direct score produced the most stable strict rankings, but it also
+repeated six orders opposed to the trained-rater means. Compare repeated
+agreement with readers and repeated errors separately:
+
+| Method | Same strict order / 66 (95% range) | Correct both / 45 (95% range) | Wrong both / 45 |
+|---|---:|---:|---:|
+| Canonical | 44 (48.3–81.4%) | 30 (44.7–100%) | 4 |
+| Confidence | 61 (83.1–100%) | 39 (65.9–100%) | 5 |
+| Direct | 63 (88.3–100%) | 38 (61.7–100%) | 6 |
+
+Neither ties nor reversals count as retained strict orders. In paired
+differences, confidence retained 25.8 percentage points more strict orders
+than canonical [8.3, 44.3], but 3.0 points fewer than direct [−13.3, +6.7].
+Confidence and direct were both correct on 86.7% and 84.4% of strict reader
+pairs respectively, a difference of +2.2 points [−11.1, +18.8]. On a
+0–100 scale the mean absolute drift difference was +2.27 [+0.70, +3.73]
+for confidence minus direct. Apparent ranking gains alone are insufficient
+to select the confidence projection.
+
+The 95% ranges are percentiles of 10,000 paired draws (seed 20261223).
+Resample six stories with replacement in each original ceiling stratum,
+carrying both grades, all methods and the fixed human mean together.
+Weight distinct-story pairs by the product of multiplicities; exclude
+same-story copies. No draw was undefined. These ranges describe sensitivity
+to story selection within the two strata. They cannot capture new readers,
+new grading runs or reversals absent from the observed sample. In particular
+an all-zero reversal range does not bound future risk.
+
+[Joint aggregate](joint-repeat.json) · [Reproducer](joint_repeat.py).
+Run `python -B joint_repeat.py FIRST_STUDY REPEAT_STUDY NEW_OUTPUT.json`
+with NumPy and the private study directories containing the four inputs
+identified by the alignment analysis above. No source prose is required.
+
 ## Do recurring criticisms point to the same passage?
 
 All 13 recurring NOs cited overlapping text, but only six repeated the
