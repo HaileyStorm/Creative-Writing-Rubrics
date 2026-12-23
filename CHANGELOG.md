@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.1 — 2026-12-23
+
+- Reject missing, duplicated or misordered local results presented as a complete chapter assessment. A whole-work view without local results no longer claims local coverage in Markdown.
+- Reject an observed score outside its reported interval before displaying a threshold decision, scorecard or local chart. Bounds without an observation remain available.
+- Add optional `--repeat-evidence` and `--locate-crlf` to the review view. Later criticisms can show their own evidence. Quotes recovered across Windows line endings are explicitly distinguished from literal matches.
+- Report the limitations of voting across domains, scoring highlighted imagery, and comparing different representations of long works. HBQ-RS remains at 1.2.1. Neither score defaults nor historical admission rules change.
+
 ## 1.4.0 — 2026-12-23
 
 - Compare existing matched readings with `python -m hbqrs.editorial_findings --repeat RUN VERDICTS`. The view distinguishes recurring NO judgments from changes and missing observations. It shows later criticisms even when the first run passed the question. It does not rescore the work.

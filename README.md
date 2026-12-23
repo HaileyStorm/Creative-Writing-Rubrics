@@ -1,6 +1,6 @@
 # Creative-Writing-Rubrics
 
-**CWR 1.4.0 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
+**CWR 1.4.1 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
 brief into small, inspectable questions about creative work, then aggregating
 the answers deterministically. It supports draft review, critique, model and
 dataset evaluation, benchmarking, and synthetic-data workflows without hiding
@@ -8,8 +8,9 @@ the rubric, coverage, or uncertainty behind one opaque score. It does not turn
 a literary judgment into an unquestionable truth.
 
 This [application release](CHANGELOG.md) lets you compare saved readings of the
-same draft and see which criticisms recur. It also fixes offline HTML exports
-and adds reader comparisons. The scoring defaults are unchanged. Study
+same draft and inspect the passages behind later criticisms. It also checks
+chapter coverage and rejects contradictory score intervals before reporting
+readiness. The scoring defaults are unchanged. Study
 packages retain their own frozen runtime pins.
 
 The current HBQ-RS catalog contains **279 modules**, **2,147 atomic leaves**,
@@ -167,13 +168,7 @@ The live release-facing work is narrower than the historical experiment log:
 
 ## Install and try it
 
-Install the [1.4.0 source release](https://github.com/HaileyStorm/Creative-Writing-Rubrics/commit/1a92d3ae33e0d44bcd983d448db2661f91a2bfee) with Git:
-
-```bash
-python -m pip install "git+https://github.com/HaileyStorm/Creative-Writing-Rubrics.git@1a92d3ae33e0d44bcd983d448db2661f91a2bfee"
-```
-
-Or, from the root of the 1.4.0 source distribution or checkout:
+From the root of the 1.4.1 source distribution or checkout:
 
 ```bash
 python -m pip install .
