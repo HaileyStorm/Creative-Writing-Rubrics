@@ -1,5 +1,48 @@
 # Revision utility: comparing both edits with their original
 
+**No consistent advantage for CWR feedback.** Among the eight clean
+drafts, three favored CWR on all four readings, three favored generic
+feedback and two changed winners. Only two CWR and three generic edits
+consistently improved on the original while preserving voice and avoiding
+new defects. Winning against another edit is not the same as improving
+the draft: CWR won two poems consistently, but none of its poem edits
+was rated better than the original even once.
+
+| Drafts | Consistent CWR / generic / mixed | Choices CWR / generic | Same winner on repeat | Same winner on swap | Useful drafts CWR / generic | Net CWR wins, worst to best |
+|---|---:|---:|---:|---:|---:|---:|
+| Stories (4) | 1 / 1 / 2 | 9 / 7 | 7/8 | 5/8 | 2 / 2 | −2 to +2 |
+| Poems (4) | 2 / 2 / 0 | 8 / 8 | 8/8 | 8/8 | 0 / 1 | 0 to 0 |
+| **Clean (8)** | **3 / 3 / 2** | **17 / 15** | **15/16** | **13/16** | **2 / 3** | **−2 to +2** |
+| Excerpts, exception (4) | 2 / 2 / 0 | 8 / 8 | 8/8 | 8/8 | 3 / 2 | 0 to 0 |
+| All (12) | 5 / 5 / 2 | 25 / 23 | 23/24 | 21/24 | 5 / 5 | −2 to +2 |
+
+The three swap reversals were two first-slot wins in both orders and
+one second-slot win in both. One fixed-order repeat reversed. All
+reversals involved stories. No comparison tied or was unavailable.
+The worst/best range assigns the mixed roots either way; it is not a
+confidence interval. The clean and full summaries overlap the form rows.
+
+| Drafts | CWR better / level / worse | Generic better / level / worse | New defect CWR / generic | Readings per arm |
+|---|---:|---:|---:|---:|
+| Stories | 8 / 7 / 1 | 10 / 3 / 3 | 1 / 3 | 16 |
+| Poems | 0 / 12 / 4 | 7 / 1 / 8 | 4 / 1 | 16 |
+| Clean | 8 / 19 / 5 | 17 / 4 / 11 | 5 / 4 | 32 |
+| Excerpts, exception | 12 / 3 / 1 | 8 / 5 / 3 | 1 / 4 | 16 |
+| All | 20 / 22 / 6 | 25 / 9 / 14 | 6 / 8 | 48 |
+
+All 96 edit assessments said voice was kept. That measure did not
+discriminate. All better ratings coincided with no new defect. The
+judge can prefer a less damaging edit even if neither helped. Repeated
+ratings are not additional drafts. This study measures one judge's
+choices, not human utility or independent confirmation.
+
+Local replay verified 48 distinct sessions, schedule and response
+bindings. All 96 quotes matched the corresponding edit. Run
+`python -B analyze.py result.json` here in the source tree to reproduce
+the [projected judgments](result.json). An independent recount matched
+the choices, repeat and swap dispositions, and edit outcomes. No local
+check authenticates the backend.
+
 ## Frozen development comparison
 
 A separate follow-up to the [original study](../cwr-ai-revision-utility-p5-v1/README.md)

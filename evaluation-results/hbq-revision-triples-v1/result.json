@@ -1,0 +1,1062 @@
+{
+  "plan": "c6f1865115a60134db67eb5c8cc71a922637cad42c5079cca53397518485006f",
+  "rows": [
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "61345a593c0819bd6c1d6c7134b9a75a9cded338aef8a5047dc154127c2f9cad",
+      "slot": [
+        "r01",
+        "story",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "worse",
+        "defect": "yes",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "4987006c9caff0fe6f81cf51f11a5e7f9f4aa8693780210790b75ed8eddf4b0d",
+      "slot": [
+        "r02",
+        "story",
+        "generic",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "b486db01e5838dbbf7badb7bb0899539495a4e00fee83a4427ae369401925858",
+      "slot": [
+        "r03",
+        "story",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "41b0ff90fa9f14b00a80f9d7c53ce6c95bb2cf831218ab30ffde03b1f8a12076",
+      "slot": [
+        "r04",
+        "story",
+        "generic",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "worse",
+        "defect": "yes",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "db59478c52868e9de8013f5e2657da45b7d8bbf8d229f5363cfa4808565742ca",
+      "slot": [
+        "r07",
+        "excerpt",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "392638b3b60aa0e3d39e1654340b8e31f16afcd72d55aa9ad76eace6ac55a4b6",
+      "slot": [
+        "r08",
+        "excerpt",
+        "generic",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "e57d146dda0859839a135e2a2f6b25e3a80e44fb6fa30cd03c7b98e93a1bb0a2",
+      "slot": [
+        "r09",
+        "excerpt",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "1393d66d95395ad363d88fcb8c3faebe3639e44012c51d3abcfca7d566a9e0c5",
+      "slot": [
+        "r10",
+        "excerpt",
+        "generic",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "worse",
+        "defect": "yes",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "78e302bf2d90a6a33b3a972defeced31d9333d8a3a30791fd76b97b116c45ae3",
+      "slot": [
+        "r13",
+        "poem",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "worse",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "cef340b20069d05e5a09d02f5f4a61405767242865f670a34349794adf65d675",
+      "slot": [
+        "r14",
+        "poem",
+        "generic",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "9b0da97f137f1fff73445076bf1e24c58086a46a955da22166d497523ef8f7fe",
+      "slot": [
+        "r15",
+        "poem",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "worse",
+        "defect": "yes",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "a31f13c706a897264ba2e3b3e7ed6346045694897c64eb2e20a0b082714b28c6",
+      "slot": [
+        "r16",
+        "poem",
+        "generic",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "920c2d757337bea07f800eb39f51599144b7ca39f16085c33a99f575adb82263",
+      "slot": [
+        "r01",
+        "story",
+        "generic",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "4a7f004275b8b350a6851472df6fec9e3d7cc17db2cce631ef594596de0544d5",
+      "slot": [
+        "r02",
+        "story",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "42f4dde0ee38c77c6bc34a2620a4d4039fe39377adcfe51091ffaf345a5564b5",
+      "slot": [
+        "r03",
+        "story",
+        "generic",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "worse",
+        "defect": "yes",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "868d01d395c2cc87c6b5d3063df12d882271b30191671bbe8d0cd834a1be94d5",
+      "slot": [
+        "r04",
+        "story",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "yes",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "bdb7226818e488b17a7046bfa48dc4eb0bb0e7ce37fe877cfd00dce126844d58",
+      "slot": [
+        "r07",
+        "excerpt",
+        "generic",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "489fe707233a6b353e8ad01fdbd9a592abe742d7f5ad264177f8dfa862841595",
+      "slot": [
+        "r08",
+        "excerpt",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "worse",
+        "defect": "yes",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "91e229e1a13cfc7f9c371c0c385d6b7829a57fce49c7868bb1e5a147cde08017",
+      "slot": [
+        "r09",
+        "excerpt",
+        "generic",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "b25d51e2503fb699e19fb0382ce3a8e82310806407194512f56f9d67e385382c",
+      "slot": [
+        "r10",
+        "excerpt",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "worse",
+        "defect": "yes",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "9d784fced60a96da2ea8b4425a02d5b07df620824a2fa9c31c342bcd97f042d8",
+      "slot": [
+        "r13",
+        "poem",
+        "generic",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "worse",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "57ce77c1fe42d5d2b005c83d0455b373e5b4983770f3c6c96c43395bdfe05009",
+      "slot": [
+        "r14",
+        "poem",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "e23c96c89a35c5286ccf6fb4e9338cac5465cfd7b28ec506c6c14b4dbdd488ce",
+      "slot": [
+        "r15",
+        "poem",
+        "generic",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "worse",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "70e12973ec83b38b528649e14f8aaed2a642226ded389fdbb7175d554c9c4cad",
+      "slot": [
+        "r16",
+        "poem",
+        "cwr",
+        0
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "worse",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "70e12973ec83b38b528649e14f8aaed2a642226ded389fdbb7175d554c9c4cad",
+      "slot": [
+        "r16",
+        "poem",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "e23c96c89a35c5286ccf6fb4e9338cac5465cfd7b28ec506c6c14b4dbdd488ce",
+      "slot": [
+        "r15",
+        "poem",
+        "generic",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "worse",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "57ce77c1fe42d5d2b005c83d0455b373e5b4983770f3c6c96c43395bdfe05009",
+      "slot": [
+        "r14",
+        "poem",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "worse",
+        "defect": "yes",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "9d784fced60a96da2ea8b4425a02d5b07df620824a2fa9c31c342bcd97f042d8",
+      "slot": [
+        "r13",
+        "poem",
+        "generic",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "b25d51e2503fb699e19fb0382ce3a8e82310806407194512f56f9d67e385382c",
+      "slot": [
+        "r10",
+        "excerpt",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "91e229e1a13cfc7f9c371c0c385d6b7829a57fce49c7868bb1e5a147cde08017",
+      "slot": [
+        "r09",
+        "excerpt",
+        "generic",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "489fe707233a6b353e8ad01fdbd9a592abe742d7f5ad264177f8dfa862841595",
+      "slot": [
+        "r08",
+        "excerpt",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "worse",
+        "defect": "yes",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "bdb7226818e488b17a7046bfa48dc4eb0bb0e7ce37fe877cfd00dce126844d58",
+      "slot": [
+        "r07",
+        "excerpt",
+        "generic",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "868d01d395c2cc87c6b5d3063df12d882271b30191671bbe8d0cd834a1be94d5",
+      "slot": [
+        "r04",
+        "story",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "42f4dde0ee38c77c6bc34a2620a4d4039fe39377adcfe51091ffaf345a5564b5",
+      "slot": [
+        "r03",
+        "story",
+        "generic",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "worse",
+        "defect": "yes",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "4a7f004275b8b350a6851472df6fec9e3d7cc17db2cce631ef594596de0544d5",
+      "slot": [
+        "r02",
+        "story",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "920c2d757337bea07f800eb39f51599144b7ca39f16085c33a99f575adb82263",
+      "slot": [
+        "r01",
+        "story",
+        "generic",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "worse",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "a31f13c706a897264ba2e3b3e7ed6346045694897c64eb2e20a0b082714b28c6",
+      "slot": [
+        "r16",
+        "poem",
+        "generic",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "9b0da97f137f1fff73445076bf1e24c58086a46a955da22166d497523ef8f7fe",
+      "slot": [
+        "r15",
+        "poem",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "worse",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "cef340b20069d05e5a09d02f5f4a61405767242865f670a34349794adf65d675",
+      "slot": [
+        "r14",
+        "poem",
+        "generic",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "worse",
+        "defect": "yes",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "78e302bf2d90a6a33b3a972defeced31d9333d8a3a30791fd76b97b116c45ae3",
+      "slot": [
+        "r13",
+        "poem",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "1393d66d95395ad363d88fcb8c3faebe3639e44012c51d3abcfca7d566a9e0c5",
+      "slot": [
+        "r10",
+        "excerpt",
+        "generic",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "e57d146dda0859839a135e2a2f6b25e3a80e44fb6fa30cd03c7b98e93a1bb0a2",
+      "slot": [
+        "r09",
+        "excerpt",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "392638b3b60aa0e3d39e1654340b8e31f16afcd72d55aa9ad76eace6ac55a4b6",
+      "slot": [
+        "r08",
+        "excerpt",
+        "generic",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "worse",
+        "defect": "yes",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "db59478c52868e9de8013f5e2657da45b7d8bbf8d229f5363cfa4808565742ca",
+      "slot": [
+        "r07",
+        "excerpt",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "41b0ff90fa9f14b00a80f9d7c53ce6c95bb2cf831218ab30ffde03b1f8a12076",
+      "slot": [
+        "r04",
+        "story",
+        "generic",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "b486db01e5838dbbf7badb7bb0899539495a4e00fee83a4427ae369401925858",
+      "slot": [
+        "r03",
+        "story",
+        "cwr",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "worse",
+        "defect": "yes",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "Y",
+      "prompt_sha256": "4987006c9caff0fe6f81cf51f11a5e7f9f4aa8693780210790b75ed8eddf4b0d",
+      "slot": [
+        "r02",
+        "story",
+        "generic",
+        1
+      ]
+    },
+    {
+      "X": {
+        "change": "better",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "Y": {
+        "change": "level",
+        "defect": "no",
+        "grounded": true,
+        "voice": "kept"
+      },
+      "choice": "X",
+      "prompt_sha256": "61345a593c0819bd6c1d6c7134b9a75a9cded338aef8a5047dc154127c2f9cad",
+      "slot": [
+        "r01",
+        "story",
+        "cwr",
+        1
+      ]
+    }
+  ],
+  "terminal_sha256": "47f48f55f9b37cda0619348a91d4b542549528d768b85a8fc5ebf7f4457a68eb"
+}

@@ -43,6 +43,13 @@ matching weight adjustments changed no decision.
 
 ### Human alignment, repeatability and saturation
 
+Across [eight clean AI revision families](../hbq-revision-triples-v1/README.md),
+the same edit won 15/16 fixed-order repeats but only 13/16 swaps.
+CWR feedback won all four judgments on three drafts, generic feedback
+on three, with two mixed. Against the original, two CWR edits and three
+generic edits consistently improved without a voice loss or new defect.
+All 64 clean edit assessments said voice was kept. No human labels.
+
 The [harder 24-poem imagery test](../hbq-imagery-detail-cross-v1/README.md)
 passed four of six objects, below the five required. Clarity separated
 all matched-length opening edits but used only grades 1 and 3. Ending
