@@ -92,6 +92,34 @@ checks the two opened panels. An independent directional vote count
 reproduced credits, ties and correct and wrong counts for all seven methods
 in all three subsets.
 
+### Which distinctions did aggregation lose?
+
+Among the strong pairs above, just over half of the canonical ties had
+**identical answers to all six questions**. The rest differed only on
+figurative language: YES versus NOT_APPLICABLE, with five other YES
+answers. Any positive weighted average of assessed binary answers must
+still give both poems full credit. Counting YES answers instead favors
+the poem judged to use figurative language successfully, but that choice
+agreed with the separate reader majority only .138 and .369 of the time.
+This does not justify rewarding non-applicability either.
+
+| Panel and reason for tie | Mean scored pairs | Screening majority | YES count | Six confidence | Two imagery confidences | Direct | Words |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 27 · identical verdicts | 86.9 | .880 | .500 | .711 | .778 | .680 | .578 |
+| 27 · applicability only | 75.5 | .929 | .138 | .785 | .633 | .608 | .563 |
+| 28 · identical verdicts | 99.8 | .922 | .500 | .660 | .725 | .650 | .590 |
+| 28 · applicability only | 90.6 | .907 | .369 | .656 | .667 | .573 | .578 |
+
+Even when **direct vividness also tied** within identical verdicts,
+the two imagery confidences scored .739 and .755 on 28.8 and 26.3
+comparisons per split. Sensitivity ranges were wide [.412, 1] and
+[.395, 1]; one of 2,000 poem resamples on the first panel had no such
+pair and was omitted from its range. These are nested subsets, not
+extra observations. The separate vote recount also matched all eight
+predictors on the three tie subsets in each panel. See the
+[four-panel check of the tie-break](../hbq-poetry-image-components-20261223/README.md#should-imagery-confidence-break-direct-vividness-ties)
+before applying this result to other poetry.
+
 ## Reproduction
 
 The [calibration correction](../hbq-poetry-confidence-scoring-step-20261221/README.md)

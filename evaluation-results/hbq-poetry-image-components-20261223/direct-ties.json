@@ -1,0 +1,255 @@
+{
+  "draws": 4000,
+  "loader": "f1f2ce7268bfcc9b0131c810b6c1e2417d458b93f9c0826df837d0d1b31d5074",
+  "panels": {
+    "chaudhuri-poetry-source-20261215": {
+      "direct_credit": 0.7043650793650793,
+      "direct_ties": 57,
+      "planned": 25,
+      "poems": 23,
+      "predictions": "2ac0e25e51f05994005514d7ded8e1caf28eccfa448f5a5d439813f9a1a47e47",
+      "reader_ties": 1,
+      "references": "820644d012289f40cf6179aa2771c97a81e42aa37e5aafbe57f51afa9a68e208",
+      "secondary": {
+        "both": {
+          "correct": 23,
+          "credit": 0.6964285714285714,
+          "gain": -0.007936507936507936,
+          "gain_range": [
+            -0.055805391630901285,
+            0.03556485355648536
+          ],
+          "remaining_ties": 7,
+          "wrong": 27
+        },
+        "canonical": {
+          "correct": 6,
+          "credit": 0.6726190476190477,
+          "gain": -0.031746031746031744,
+          "gain_range": [
+            -0.07646220730027548,
+            0.010460251046025104
+          ],
+          "remaining_ties": 29,
+          "wrong": 22
+        },
+        "confidence": {
+          "correct": 21,
+          "credit": 0.6746031746031746,
+          "gain": -0.02976190476190476,
+          "gain_range": [
+            -0.08438818565400844,
+            0.026748971193415638
+          ],
+          "remaining_ties": 0,
+          "wrong": 36
+        },
+        "words": {
+          "correct": 30,
+          "credit": 0.7123015873015873,
+          "gain": 0.007936507936507936,
+          "gain_range": [
+            -0.050209433410681334,
+            0.06485355648535565
+          ],
+          "remaining_ties": 1,
+          "wrong": 26
+        }
+      },
+      "strict": 252,
+      "two_minus_six": 0.021825396825396824,
+      "two_minus_six_range": [
+        -0.008475477821853587,
+        0.0625
+      ],
+      "undefined": 0
+    },
+    "on006648-imagery-expansion-20261217": {
+      "direct_credit": 0.5649867374005305,
+      "direct_ties": 104,
+      "planned": 28,
+      "poems": 28,
+      "predictions": "82380c962d2b3892b949ee8f77f242569016bdce2b34789b23b17b118acf7817",
+      "reader_ties": 1,
+      "references": "6314498344bce861a89f67cc3c97ef3f018fbe7d901431cb31775ee150b0d1ba",
+      "secondary": {
+        "both": {
+          "correct": 58,
+          "credit": 0.5954907161803713,
+          "gain": 0.03050397877984085,
+          "gain_range": [
+            -0.030058773194019093,
+            0.09452703974108086
+          ],
+          "remaining_ties": 11,
+          "wrong": 35
+        },
+        "canonical": {
+          "correct": 0,
+          "credit": 0.5649867374005305,
+          "gain": 0.0,
+          "gain_range": [
+            0.0,
+            0.0
+          ],
+          "remaining_ties": 104,
+          "wrong": 0
+        },
+        "confidence": {
+          "correct": 52,
+          "credit": 0.5649867374005305,
+          "gain": 0.0,
+          "gain_range": [
+            -0.06392858843321482,
+            0.058435917957117375
+          ],
+          "remaining_ties": 0,
+          "wrong": 52
+        },
+        "words": {
+          "correct": 43,
+          "credit": 0.553050397877984,
+          "gain": -0.011936339522546418,
+          "gain_range": [
+            -0.0733705061423582,
+            0.04657534246575343
+          ],
+          "remaining_ties": 9,
+          "wrong": 52
+        }
+      },
+      "strict": 377,
+      "two_minus_six": 0.03050397877984085,
+      "two_minus_six_range": [
+        -0.009642539153463312,
+        0.07703341667245411
+      ],
+      "undefined": 0
+    },
+    "poetry-sensory-reader-20261216": {
+      "direct_credit": 0.6096866096866097,
+      "direct_ties": 104,
+      "planned": 27,
+      "poems": 27,
+      "predictions": "939f59370272f692ab37552877f92d1576d2d6e86cd432c7b62c2bb93d690d69",
+      "reader_ties": 0,
+      "references": "ff552f4492165b0245a2725c1d2c8b904761b93a68fbd44e6e7ac3ede626df45",
+      "secondary": {
+        "both": {
+          "correct": 66,
+          "credit": 0.6595441595441596,
+          "gain": 0.04985754985754986,
+          "gain_range": [
+            -0.008849557522123894,
+            0.1117690956979807
+          ],
+          "remaining_ties": 7,
+          "wrong": 31
+        },
+        "canonical": {
+          "correct": 2,
+          "credit": 0.6125356125356125,
+          "gain": 0.002849002849002849,
+          "gain_range": [
+            0.0,
+            0.013313609467455622
+          ],
+          "remaining_ties": 102,
+          "wrong": 0
+        },
+        "confidence": {
+          "correct": 73,
+          "credit": 0.6695156695156695,
+          "gain": 0.05982905982905983,
+          "gain_range": [
+            0.013471048973481609,
+            0.10997067448680352
+          ],
+          "remaining_ties": 0,
+          "wrong": 31
+        },
+        "words": {
+          "correct": 50,
+          "credit": 0.6225071225071225,
+          "gain": 0.01282051282051282,
+          "gain_range": [
+            -0.041423076923076924,
+            0.0625
+          ],
+          "remaining_ties": 13,
+          "wrong": 41
+        }
+      },
+      "strict": 351,
+      "two_minus_six": -0.009971509971509973,
+      "two_minus_six_range": [
+        -0.06697729513584574,
+        0.04925373134328358
+      ],
+      "undefined": 0
+    },
+    "porter-machery-poetry-source-20261216": {
+      "direct_credit": 0.3666666666666667,
+      "direct_ties": 7,
+      "planned": 10,
+      "poems": 10,
+      "predictions": "3678955959891c4516904ad1dce44d44cf8f2f00ce81e4daf8e318d6b1b6f7ff",
+      "reader_ties": 0,
+      "references": "d54e707395eb4fa8f39406c7aa97a0d1f2ac9755f990ccdc34d942930c3f7eeb",
+      "secondary": {
+        "both": {
+          "correct": 2,
+          "credit": 0.33333333333333337,
+          "gain": -0.03333333333333333,
+          "gain_range": [
+            -0.1375,
+            0.0625
+          ],
+          "remaining_ties": 0,
+          "wrong": 5
+        },
+        "canonical": {
+          "correct": 0,
+          "credit": 0.3,
+          "gain": -0.06666666666666667,
+          "gain_range": [
+            -0.1625,
+            0.0
+          ],
+          "remaining_ties": 1,
+          "wrong": 6
+        },
+        "confidence": {
+          "correct": 1,
+          "credit": 0.3111111111111111,
+          "gain": -0.05555555555555555,
+          "gain_range": [
+            -0.1625,
+            0.038461538461538464
+          ],
+          "remaining_ties": 0,
+          "wrong": 6
+        },
+        "words": {
+          "correct": 4,
+          "credit": 0.37777777777777777,
+          "gain": 0.011111111111111112,
+          "gain_range": [
+            -0.08536585365853659,
+            0.1375
+          ],
+          "remaining_ties": 0,
+          "wrong": 3
+        }
+      },
+      "strict": 45,
+      "two_minus_six": 0.02222222222222222,
+      "two_minus_six_range": [
+        0.0,
+        0.14634146341463414
+      ],
+      "undefined": 0
+    }
+  },
+  "seed": 20261223
+}

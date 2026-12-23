@@ -9,6 +9,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"hbq-poetry-image-components-20261223"))
 from image_components import SOURCES, checked, panel
+from verdict_bound import patterns
 
 METHODS = ("canonical", "confidence", "both", "concrete", "direct", "words")
 SEED = 20261223
@@ -46,7 +47,32 @@ def summarize(mask, truth, directions, weights):
     return result
 
 
-def evaluate(rows, ratings, splits, rng):
+def tied_subsets(states, i, j, strong, truth, directions, weights):
+    same = np.array([states[a] == states[b] for a, b in zip(i, j)])
+    tied = directions["canonical"] == 0
+    if np.any(same & ~tied):
+        raise ValueError("Equal verdicts yielded unequal scores")
+    different = tied & ~same
+    # Check that the direction tested below isolates applicability alone.
+    for a, b in zip(i[different], j[different]):
+        left, right = dict(states[a]), dict(states[b])
+        if left.keys() != right.keys() or len(left) != 6:
+            raise ValueError("Question identity differs")
+        for key in left:
+            expected = {"YES", "NOT_APPLICABLE"} if key.endswith(".figurative") else {"YES"}
+            if {left[key], right[key]} != expected:
+                raise ValueError("Different contrast among tied patterns")
+    yes = np.array([sum(v == "YES" for _, v in pattern) for pattern in states])
+    subsets = {}
+    for key, subset in (("same", same), ("applicability", different),
+                        ("same_and_direct_tied", same & (directions["direct"] == 0))):
+        predictors = dict(directions, yes_count=np.sign(yes[i] - yes[j]))
+        subsets[key] = dict(summarize(strong & subset, truth, predictors, weights),
+                            possible=int(subset.sum()))
+    return subsets
+
+
+def evaluate(rows, ratings, splits, rng, states):
     n = len(rows)
     for row, values in zip(rows, ratings.T, strict=True):
         if Fraction(int(values.sum()), int(np.count_nonzero(values))) != row["reader"]:
@@ -66,6 +92,7 @@ def evaluate(rows, ratings, splits, rng):
     samples = rng.multinomial(n, np.full(n, 1/n), DRAWS)
     weights = samples[:, i] * samples[:, j]
     return {"poems": n, "pairs": len(i), "min_screen_votes": int(support.min()),
+            "strong_ties": tied_subsets(states, i, j, strong, truth, directions, weights),
             "strong": summarize(strong, truth, directions, weights),
             "strong_min_12": summarize(strong & (support >= 12), truth, directions, weights),
             "remaining": summarize(~strong, truth, directions, weights)}
@@ -86,7 +113,8 @@ def main(studies, adapters):
     results, used = {}, set()
     for source in SOURCES[2:]:
         folder, _, n, _, pin, ref, _ = source
-        rows = panel(SimpleNamespace(studies=studies, live=VIS), source)
+        paths = SimpleNamespace(studies=studies, live=VIS)
+        rows = panel(paths, source)
         cases = json.loads(checked(studies/folder/"predictions-v1.private.json", pin))["rows"]
         ids = {c["item_id"] for c in cases}
         if len(ids) != n or used & ids:
@@ -95,7 +123,7 @@ def main(studies, adapters):
         projected, _, _, _ = project_selected({"cases": cases}, ids)
         ratings = np.array([[p["panels"]["all_behavioral"]["ratings_by_reader"].get(reader, 0)
                              for p in projected] for reader in sorted(BEHAVIORAL)])
-        results[folder] = dict(evaluate(rows, ratings, splits, rng),
+        results[folder] = dict(evaluate(rows, ratings, splits, rng, list(patterns(paths, source))),
                                predictions_sha256=pin, references_sha256=ref)
     print(json.dumps(dict(seed=SEED, splits=DRAWS, panels=results, numpy=np.__version__),
                      indent=2, sort_keys=True, allow_nan=False))

@@ -71,6 +71,35 @@ is unavailable here. Reproduce with
 `python -B verdict_bound.py LIVE STUDIES > verdict-bound.json` using the
 private roots below.
 
+## Should imagery confidence break direct vividness ties?
+
+**Do not adopt this rule.** It improved ordering on both on006648
+panels but made more wrong than correct distinctions on the other two.
+The question arose from [strong reader preferences on tied poems](../hbq-poetry-confidence-reader-expansion-20261223/README.md#which-distinctions-did-aggregation-lose).
+Here every eligible pair counts, regardless of reader consensus.
+
+| Panel | Poems · strict pairs | Direct | Then canonical | Then words | Then six confidence | Then two imagery confidences | Two vs direct, paired 95% range | Direct ties resolved correctly / wrongly / still tied |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Chaudhuri | 23/25 · 252 | .7044 | .6726 | .7123 | .6746 | .6964 | −.0079 [−.0558, .0356] | 23 / 27 / 7 |
+| Porter–Machery | 10/10 · 45 | .3667 | .3000 | .3778 | .3111 | .3333 | −.0333 [−.1375, .0625] | 2 / 5 / 0 |
+| on006648 sensory | 27/27 · 351 | .6097 | .6125 | .6225 | .6695 | .6595 | +.0499 [−.0088, .1118] | 66 / 31 / 7 |
+| on006648 expansion | 28/28 · 377 | .5650 | .5650 | .5531 | .5650 | .5955 | +.0305 [−.0301, .0945] | 58 / 35 / 11 |
+
+Each column after direct tests a separate secondary key, leaving every
+strict direct ranking intact. The two-question key uses concrete detail
+and interaction. Both must be assessed for inclusion in **all** columns.
+This excludes two Chaudhuri poems, unlike the 25-poem direct-only
+analysis. A direct grade plus a rubric judgment uses more information
+than direct alone. These orderings supply no new absolute scores: the
+1–7 direct ratings retain zero exact floors and ceilings. The panels
+have no repeat grades, so the stability of these tie-breaks is unknown.
+
+[Results](direct-ties.json) · run `python -B direct_ties.py LIVE STUDIES`.
+Intervals use the paired poem bootstrap below. A separate lexicographic
+sort and pair recount reproduced all 16 credit and tie partitions.
+The on006648 panels share readers and the rule was chosen after seeing
+the data. No panel is independent confirmation.
+
 ## Does calibration transfer between the two on006648 panels?
 
 Fitting a scale correction on the 27 sensory poems cut confidence MAE

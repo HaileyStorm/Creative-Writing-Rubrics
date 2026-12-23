@@ -19,6 +19,14 @@ Confidence scored .772 and .656 versus direct vividness .670 and .613;
 paired sensitivity ranges include losses. Reader splits reuse grades
 and cannot establish grading repeatability.
 
+On those strong pairs, over half the ties had identical verdicts; the
+rest differed only in whether figurative language applied. Using two
+imagery confidences to [break direct vividness ties](../hbq-poetry-image-components-20261223/README.md#should-imagery-confidence-break-direct-vividness-ties)
+across all eligible pairs gained .050 and .031 on the two on006648
+panels but lost .008 on Chaudhuri and .033 on Porter–Machery. All four
+paired ranges include zero. Keep graded vividness and effectiveness
+separate in further tests.
+
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
 all 47 rows from six public aggregates with Python 3.10+ in this directory:
 
