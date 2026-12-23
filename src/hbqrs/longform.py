@@ -882,12 +882,11 @@ def _interval(value: Any) -> dict[str, float] | None:
     keys = ("observed", "lower", "upper")
     if not all(isinstance(value.get(key), (int, float)) for key in keys):
         return None
-    result = {key: round(float(value[key]), 4) for key in keys}
-    if not 0 <= result["lower"] <= result["upper"] <= 100:
+    if not 0 <= value["lower"] <= value["upper"] <= 100:
         raise HBQError("Score interval must stay within 0..100 and lower must not exceed upper")
-    if not result["lower"] <= result["observed"] <= result["upper"]:
+    if not value["lower"] <= value["observed"] <= value["upper"]:
         raise HBQError("Observed score must fall inside its interval")
-    return result
+    return {key: round(float(value[key]), 4) for key in keys}
 
 
 def normalize_score_result(
@@ -1013,11 +1012,16 @@ def _validate_workflow_score_details(report: Mapping[str, Any]) -> None:
         if result is None:
             continue
         for item in (result, *result["domains"]):
+            _interval(item["score"])
             if "unobserved_bounds" not in item:
                 continue
             bounds = item["unobserved_bounds"]
             if not 0 <= bounds["lower"] <= bounds["upper"] <= 100:
                 raise HBQError("Unobserved score bounds must be finite and ordered within 0..100")
+    hierarchy = report["hierarchical_score"]
+    if hierarchy is not None:
+        for part in (hierarchy, hierarchy["global_component"], hierarchy["local_component"]):
+            _interval(part["score"])
 
 
 def _without_report_score_details(result: Mapping[str, Any]) -> dict[str, Any]:
@@ -1898,9 +1902,7 @@ def render_chapter_comparison_svg(
 def render_local_scores_svg(report: Mapping[str, Any], *, title: str = "Local score profile") -> str:
     """Render the local results from one validated workflow report."""
 
-    _validate_schema(
-        report, _schema("hbq_long_form_workflow_report.schema.json"), "Long-form workflow report"
-    )
+    _validate_workflow_score_details(report)
     results = report["local_results"]
     labels = [result["label"] for result in results]
     if len(set(labels)) != len(labels):

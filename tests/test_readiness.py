@@ -12,6 +12,20 @@ from hbqrs.decision_readiness import decision_readiness
 from test_html_report import _report
 
 
+def test_threshold_rejects_contradictory_point_but_preserves_bounds_without_observation():
+    report = {"bundle_id": "b", "artifact_id": "a", "status": "SCORED",
+              "hard_gate_status": "VALID", "coverage": 1,
+              "domains": [{"questions": [{"weight": 1, "verdict": "YES"}]}], "penalties": [],
+              "final_score": {"observed": 10, "lower": 90, "upper": 90}}
+    with pytest.raises(HBQError, match="outside"):
+        decision_readiness(report, threshold=80)
+    report.update(status="PROVISIONAL", coverage=0, final_score={"observed": None, "lower": 0, "upper": 100})
+    report["domains"][0]["questions"][0]["verdict"] = "CANNOT_ASSESS"
+    view = decision_readiness(report, threshold=80)
+    assert view["threshold"]["relation"] == "UNRESOLVED"
+    assert not view["fully_assessed_point_score"]
+
+
 def test_decision_readiness_rejects_unrepresentable_and_overflowing_weights():
     report = {"bundle_id": "b", "artifact_id": "a", "status": "SCORED",
               "hard_gate_status": "VALID", "coverage": 1, "domains": [],

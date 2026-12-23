@@ -7,7 +7,7 @@ import pytest
 from hbqrs import HBQError, book_root
 from hbqrs.core import load_bundles
 from hbqrs.html_report import CARD_LAYOUTS, render_html_report, render_html_scorecard, write_workflow_html_exports
-from hbqrs.longform import render_workflow_markdown
+from hbqrs.longform import render_local_scores_svg, render_workflow_markdown
 from hbqrs.longform_runner import _write_or_verify_report_markdown
 
 
@@ -496,6 +496,8 @@ def test_renderers_distinguish_missing_results_from_a_declared_sample():
     report["local_results"].pop()
     with pytest.raises(HBQError, match="every selected unit"):
         render_html_report(report)
+    with pytest.raises(HBQError, match="every selected unit"):
+        render_local_scores_svg(report)
     report["route"]["local_unit_ids"].pop()
     with pytest.raises(HBQError, match="coverage mode"):
         render_workflow_markdown(report)
@@ -504,6 +506,13 @@ def test_renderers_distinguish_missing_results_from_a_declared_sample():
     report["route"]["non_substantive_unit_ids"] = ["unit-0001-abcdef012345"]
     report["route"]["local_coverage_mode"] = "complete"
     with pytest.raises(HBQError, match="positions"):
+        render_html_scorecard(report)
+
+
+def test_report_checks_composite_interval_before_display_rounding():
+    report = _report()
+    report["hierarchical_score"]["score"] = {"lower": 80, "observed": 79.99999, "upper": 85}
+    with pytest.raises(HBQError, match="inside its interval"):
         render_html_scorecard(report)
 
 

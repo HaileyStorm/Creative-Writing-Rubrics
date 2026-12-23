@@ -241,7 +241,10 @@ status, separates positive coverage from penalty assessment, and reports the
 width of the unresolved score bounds. Positive coverage of 1 can coexist with
 unassessed penalties; `SCORED` alone does not mean every applicable leaf was
 assessed. `fully_assessed_point_score` requires valid hard gates, complete
-positive and penalty assessment, `SCORED` status, and equal lower/upper bounds.
+positive and penalty assessment, `SCORED` status, and an observed score equal
+to both bounds. When an observation and bounds are present, the observation
+must lie inside the interval. A report with bounds but no observation can
+still describe threshold uncertainty.
 
 Each assessment section also lists `unassessed_items`: the saved question ID,
 module ID and saved assessment weight for each `CANNOT_ASSESS` criterion, in report
@@ -973,8 +976,8 @@ Long-form segmentation version 9 is an explicit option that extends version 8 by
 
 For a long-form report, **complete local coverage** means every unit except
 declared non-substantive front matter was selected. A sample must leave at
-least one eligible unit out. When local results are supplied, Markdown and
-HTML require exactly those selected IDs in source order. Dropping results
+least one eligible unit out. When local results are supplied, Markdown, HTML
+and the local SVG chart require exactly those selected IDs in source order. Dropping results
 from a complete report does not turn it into a sample. A standalone report
 with no local results shows local coverage as unavailable. These consistency
 checks cannot verify the segmentation against a manuscript that was not

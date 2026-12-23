@@ -118,6 +118,8 @@ def decision_readiness(report: Mapping[str, Any], *, threshold: float | None = N
         _number(upper, "final_score.upper", high=100)
         if lower > upper:
             raise HBQError("final_score lower exceeds upper")
+        if observed is not None and not lower <= observed <= upper:
+            raise HBQError("final_score.observed falls outside the reported bounds")
     eligible = gate == "VALID"
     fully_assessed = eligible and positive["complete"] and penalty["complete"]
     usable = observed is not None and lower is not None
