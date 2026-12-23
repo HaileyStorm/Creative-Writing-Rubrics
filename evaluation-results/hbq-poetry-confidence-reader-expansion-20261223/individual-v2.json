@@ -1,0 +1,331 @@
+{
+  "change_in_confidence_minus_direct_28_vs_27": {
+    "percentile95": [
+      -0.12214867651141087,
+      0.06130673533962245
+    ],
+    "point": -0.02832162777015157,
+    "undefined": 0
+  },
+  "draws": 4000,
+  "numpy": "2.4.2",
+  "panels": {
+    "expansion_28": {
+      "confidence_minus": {
+        "canonical": {
+          "percentile95": [
+            -0.003602691305833408,
+            0.13146375128109972
+          ],
+          "point": 0.061954732863631956,
+          "undefined": 0
+        },
+        "direct": {
+          "percentile95": [
+            -0.06079509633224342,
+            0.08353513184164105
+          ],
+          "point": 0.011081126858970225,
+          "undefined": 0
+        },
+        "direct_then_confidence": {
+          "percentile95": [
+            -0.055762008314421414,
+            0.05845450968352914
+          ],
+          "point": 0.0018604689463979085,
+          "undefined": 0
+        },
+        "peers": {
+          "percentile95": [
+            -0.17279228981268774,
+            -0.016995406854217802
+          ],
+          "point": -0.09960729777282284,
+          "undefined": 0
+        },
+        "words": {
+          "percentile95": [
+            -0.0931589644132308,
+            0.143708285154397
+          ],
+          "point": 0.022005149604109486,
+          "undefined": 0
+        }
+      },
+      "confidence_vs_direct_reader_wins_ties_losses": [
+        29,
+        0,
+        22
+      ],
+      "equal_reader": {
+        "canonical": {
+          "percentile95": [
+            0.49256245996752124,
+            0.5238226711050422
+          ],
+          "point": 0.5036008950159441,
+          "undefined": 0
+        },
+        "confidence": {
+          "percentile95": [
+            0.4979993444258133,
+            0.6352104934353031
+          ],
+          "point": 0.565555627879576,
+          "undefined": 0
+        },
+        "direct": {
+          "percentile95": [
+            0.48430816396876275,
+            0.6307149333100538
+          ],
+          "point": 0.5544745010206058,
+          "undefined": 0
+        },
+        "direct_then_confidence": {
+          "percentile95": [
+            0.49095418526475415,
+            0.6409302280920467
+          ],
+          "point": 0.5636951589331781,
+          "undefined": 0
+        },
+        "peers": {
+          "percentile95": [
+            0.575615665360493,
+            0.7305165687890174
+          ],
+          "point": 0.6651629256523989,
+          "undefined": 0
+        },
+        "words": {
+          "percentile95": [
+            0.4414967446221816,
+            0.6441361013666634
+          ],
+          "point": 0.5435504782754665,
+          "undefined": 0
+        }
+      },
+      "missing": 1058,
+      "peer_range": [
+        43,
+        50
+      ],
+      "poems": 28,
+      "pooled": {
+        "canonical": {
+          "agree": 506,
+          "credit": 0.5023804039007909,
+          "oppose": 444,
+          "ties": 12073
+        },
+        "confidence": {
+          "agree": 7311,
+          "credit": 0.5613913844736236,
+          "oppose": 5712,
+          "ties": 0
+        },
+        "direct": {
+          "agree": 5393,
+          "credit": 0.5482223757966674,
+          "oppose": 4137,
+          "ties": 3493
+        },
+        "direct_then_confidence": {
+          "agree": 7259,
+          "credit": 0.5573984488981033,
+          "oppose": 5764,
+          "ties": 0
+        },
+        "peers": {
+          "agree": 8569,
+          "credit": 0.6637103585963295,
+          "oppose": 4305,
+          "ties": 149
+        },
+        "words": {
+          "agree": 6298,
+          "credit": 0.540735621592567,
+          "oppose": 5237,
+          "ties": 1488
+        }
+      },
+      "possible": 19278,
+      "predictions_sha256": "82380c962d2b3892b949ee8f77f242569016bdce2b34789b23b17b118acf7817",
+      "reader_ties": 5197,
+      "reference_sha256": "6314498344bce861a89f67cc3c97ef3f018fbe7d901431cb31775ee150b0d1ba",
+      "strict": 13023,
+      "tie_break_minus_direct": {
+        "percentile95": [
+          -0.018625437713803407,
+          0.038540418278135695
+        ],
+        "point": 0.009220657912572316,
+        "undefined": 0
+      }
+    },
+    "sensory_27": {
+      "confidence_minus": {
+        "canonical": {
+          "percentile95": [
+            0.015585150046956394,
+            0.14024143959680033
+          ],
+          "point": 0.07730813610260068,
+          "undefined": 0
+        },
+        "direct": {
+          "percentile95": [
+            -0.021201739290123776,
+            0.10005463836951127
+          ],
+          "point": 0.039402754629121794,
+          "undefined": 0
+        },
+        "direct_then_confidence": {
+          "percentile95": [
+            -0.032006583093285,
+            0.062344447552907245
+          ],
+          "point": 0.014556618110036723,
+          "undefined": 0
+        },
+        "peers": {
+          "percentile95": [
+            -0.09974660953015589,
+            0.0200952160484354
+          ],
+          "point": -0.043873594592317766,
+          "undefined": 0
+        },
+        "words": {
+          "percentile95": [
+            -0.0034289910597294733,
+            0.2114951525698058
+          ],
+          "point": 0.09782666011743746,
+          "undefined": 0
+        }
+      },
+      "confidence_vs_direct_reader_wins_ties_losses": [
+        30,
+        2,
+        19
+      ],
+      "equal_reader": {
+        "canonical": {
+          "percentile95": [
+            0.5,
+            0.5725119116052086
+          ],
+          "point": 0.5231355625087064,
+          "undefined": 0
+        },
+        "confidence": {
+          "percentile95": [
+            0.5313112334172122,
+            0.6651815550204659
+          ],
+          "point": 0.6004436986113071,
+          "undefined": 0
+        },
+        "direct": {
+          "percentile95": [
+            0.49552149026441467,
+            0.6250428150004546
+          ],
+          "point": 0.5610409439821853,
+          "undefined": 0
+        },
+        "direct_then_confidence": {
+          "percentile95": [
+            0.5157014911427138,
+            0.653540759244929
+          ],
+          "point": 0.5858870805012704,
+          "undefined": 0
+        },
+        "peers": {
+          "percentile95": [
+            0.5636376099871596,
+            0.6966881584067767
+          ],
+          "point": 0.6443172932036249,
+          "undefined": 0
+        },
+        "words": {
+          "percentile95": [
+            0.41809622783644984,
+            0.5805366412718913
+          ],
+          "point": 0.5026170384938696,
+          "undefined": 0
+        }
+      },
+      "missing": 1014,
+      "peer_range": [
+        43,
+        50
+      ],
+      "poems": 27,
+      "pooled": {
+        "canonical": {
+          "agree": 741,
+          "credit": 0.5225592658679582,
+          "oppose": 210,
+          "ties": 10818
+        },
+        "confidence": {
+          "agree": 7011,
+          "credit": 0.5983516016653921,
+          "oppose": 4696,
+          "ties": 62
+        },
+        "direct": {
+          "agree": 4912,
+          "credit": 0.562749596397315,
+          "oppose": 3435,
+          "ties": 3422
+        },
+        "direct_then_confidence": {
+          "agree": 6904,
+          "credit": 0.586625881553233,
+          "oppose": 4865,
+          "ties": 0
+        },
+        "peers": {
+          "agree": 7555,
+          "credit": 0.649120570991588,
+          "oppose": 4045,
+          "ties": 169
+        },
+        "words": {
+          "agree": 5145,
+          "credit": 0.5032713059733197,
+          "oppose": 5068,
+          "ties": 1556
+        }
+      },
+      "possible": 17901,
+      "predictions_sha256": "939f59370272f692ab37552877f92d1576d2d6e86cd432c7b62c2bb93d690d69",
+      "reader_ties": 5118,
+      "reference_sha256": "ff552f4492165b0245a2725c1d2c8b904761b93a68fbd44e6e7ac3ede626df45",
+      "strict": 11769,
+      "tie_break_minus_direct": {
+        "percentile95": [
+          0.0010453212927038686,
+          0.047980765140941344
+        ],
+        "point": 0.02484613651908507,
+        "undefined": 0
+      }
+    }
+  },
+  "projector_sha256": "1d369576eb4a250e26651c5b476a5437951396ac284d9b3cdd19bd1568373bf3",
+  "scope": "Post-hoc development; same reader draws across panels, independent poem draws; peer means recomputed excluding all focal copies.",
+  "script_sha256": "14872113944fa0ebdccbbff9e67b70299d02b89e233fd13d33f07d612167de53",
+  "seed": 20261223,
+  "source_sha256": "8dbff1461d8f3cd8f4820bbf49c684772257050e691c5059d9cec2eb2e38c035"
+}

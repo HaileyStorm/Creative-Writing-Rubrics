@@ -1,0 +1,936 @@
+{
+  "draws": 4000,
+  "numpy": "2.4.2",
+  "panels": {
+    "chaudhuri-poetry-source-20261215": {
+      "all_evidence": {
+        "both_quoted": 24,
+        "distinct_quote_counts": {
+          "image_concrete": {
+            "0": 1,
+            "1": 19,
+            "2": 5
+          },
+          "image_relation": {
+            "0": 1,
+            "1": 15,
+            "2": 9
+          }
+        },
+        "n": 25,
+        "same_nonempty_sets": 0,
+        "shared_quote": 5
+      },
+      "both_yes": {
+        "cases": 23,
+        "deltas": {
+          "both_minus_canonical": {
+            "percentile95": [
+              0.04916904001111415,
+              0.30372096976671203
+            ],
+            "point": 0.17857142857142858
+          },
+          "both_minus_concrete": {
+            "percentile95": [
+              -0.06330351096525498,
+              0.06694560669456062
+            ],
+            "point": 0.003968253968253968
+          },
+          "both_minus_confidence": {
+            "percentile95": [
+              0.01882649058577408,
+              0.2345921334557699
+            ],
+            "point": 0.11706349206349206
+          },
+          "both_minus_direct": {
+            "percentile95": [
+              -0.17083333333333328,
+              0.050005230125522965
+            ],
+            "point": -0.05555555555555555
+          },
+          "both_minus_words": {
+            "percentile95": [
+              -0.20940525587828496,
+              0.12396694214876036
+            ],
+            "point": -0.03373015873015873
+          },
+          "relation_minus_concrete": {
+            "percentile95": [
+              -0.1318099692243854,
+              0.08713692946058083
+            ],
+            "point": -0.017857142857142856
+          }
+        },
+        "methods": {
+          "both": {
+            "agree": 156,
+            "credit": 0.6488095238095238,
+            "oppose": 81,
+            "ties": 15
+          },
+          "canonical": {
+            "agree": 59,
+            "credit": 0.47023809523809523,
+            "oppose": 74,
+            "ties": 119
+          },
+          "concrete": {
+            "agree": 149,
+            "credit": 0.6448412698412699,
+            "oppose": 76,
+            "ties": 27
+          },
+          "confidence": {
+            "agree": 134,
+            "credit": 0.5317460317460317,
+            "oppose": 118,
+            "ties": 0
+          },
+          "direct": {
+            "agree": 149,
+            "credit": 0.7043650793650793,
+            "oppose": 46,
+            "ties": 57
+          },
+          "relation": {
+            "agree": 142,
+            "credit": 0.626984126984127,
+            "oppose": 78,
+            "ties": 32
+          },
+          "words": {
+            "agree": 170,
+            "credit": 0.6825396825396826,
+            "oppose": 78,
+            "ties": 4
+          }
+        },
+        "reader_ties": 1,
+        "strict": 252,
+        "undefined": 0
+      },
+      "both_yes_evidence": {
+        "both_quoted": 23,
+        "distinct_quote_counts": {
+          "image_concrete": {
+            "1": 18,
+            "2": 5
+          },
+          "image_relation": {
+            "1": 15,
+            "2": 8
+          }
+        },
+        "n": 23,
+        "same_nonempty_sets": 0,
+        "shared_quote": 4
+      },
+      "common": {
+        "cases": 23,
+        "deltas": {
+          "both_minus_canonical": {
+            "percentile95": [
+              0.04916904001111415,
+              0.30372096976671203
+            ],
+            "point": 0.17857142857142858
+          },
+          "both_minus_concrete": {
+            "percentile95": [
+              -0.06330351096525498,
+              0.06694560669456062
+            ],
+            "point": 0.003968253968253968
+          },
+          "both_minus_confidence": {
+            "percentile95": [
+              0.01882649058577408,
+              0.2345921334557699
+            ],
+            "point": 0.11706349206349206
+          },
+          "both_minus_direct": {
+            "percentile95": [
+              -0.17083333333333328,
+              0.050005230125522965
+            ],
+            "point": -0.05555555555555555
+          },
+          "both_minus_words": {
+            "percentile95": [
+              -0.20940525587828496,
+              0.12396694214876036
+            ],
+            "point": -0.03373015873015873
+          },
+          "relation_minus_concrete": {
+            "percentile95": [
+              -0.1318099692243854,
+              0.08713692946058083
+            ],
+            "point": -0.017857142857142856
+          }
+        },
+        "methods": {
+          "both": {
+            "agree": 156,
+            "credit": 0.6488095238095238,
+            "oppose": 81,
+            "ties": 15
+          },
+          "canonical": {
+            "agree": 59,
+            "credit": 0.47023809523809523,
+            "oppose": 74,
+            "ties": 119
+          },
+          "concrete": {
+            "agree": 149,
+            "credit": 0.6448412698412699,
+            "oppose": 76,
+            "ties": 27
+          },
+          "confidence": {
+            "agree": 134,
+            "credit": 0.5317460317460317,
+            "oppose": 118,
+            "ties": 0
+          },
+          "direct": {
+            "agree": 149,
+            "credit": 0.7043650793650793,
+            "oppose": 46,
+            "ties": 57
+          },
+          "relation": {
+            "agree": 142,
+            "credit": 0.626984126984127,
+            "oppose": 78,
+            "ties": 32
+          },
+          "words": {
+            "agree": 170,
+            "credit": 0.6825396825396826,
+            "oppose": 78,
+            "ties": 4
+          }
+        },
+        "reader_ties": 1,
+        "strict": 252,
+        "undefined": 0
+      },
+      "predictions": "2ac0e25e51f05994005514d7ded8e1caf28eccfa448f5a5d439813f9a1a47e47",
+      "references": "820644d012289f40cf6179aa2771c97a81e42aa37e5aafbe57f51afa9a68e208",
+      "verdicts": {
+        "NOT_APPLICABLE/NOT_APPLICABLE": 1,
+        "NOT_APPLICABLE/YES": 1,
+        "YES/YES": 23
+      }
+    },
+    "on006648-imagery-expansion-20261217": {
+      "all_evidence": {
+        "both_quoted": 21,
+        "distinct_quote_counts": {
+          "image_concrete": {
+            "1": 17,
+            "2": 11
+          },
+          "image_relation": {
+            "0": 7,
+            "1": 19,
+            "2": 1,
+            "3": 1
+          }
+        },
+        "n": 28,
+        "same_nonempty_sets": 3,
+        "shared_quote": 4
+      },
+      "both_yes": {
+        "cases": 27,
+        "deltas": {
+          "both_minus_canonical": {
+            "percentile95": [
+              -0.01627461080586083,
+              0.2181102447853669
+            ],
+            "point": 0.10571428571428572
+          },
+          "both_minus_concrete": {
+            "percentile95": [
+              -0.11870319344354952,
+              0.0981322528729142
+            ],
+            "point": -0.008571428571428572
+          },
+          "both_minus_confidence": {
+            "percentile95": [
+              -0.06784660766961648,
+              0.10736882178907067
+            ],
+            "point": 0.02
+          },
+          "both_minus_direct": {
+            "percentile95": [
+              -0.06361418625884506,
+              0.16163255060875234
+            ],
+            "point": 0.04857142857142857
+          },
+          "both_minus_words": {
+            "percentile95": [
+              -0.12986857256742987,
+              0.2742137096774195
+            ],
+            "point": 0.06857142857142857
+          },
+          "relation_minus_concrete": {
+            "percentile95": [
+              -0.25882483466759487,
+              0.08955894181785688
+            ],
+            "point": -0.07428571428571429
+          }
+        },
+        "methods": {
+          "both": {
+            "agree": 196,
+            "credit": 0.6057142857142858,
+            "oppose": 122,
+            "ties": 32
+          },
+          "canonical": {
+            "agree": 0,
+            "credit": 0.5,
+            "oppose": 0,
+            "ties": 350
+          },
+          "concrete": {
+            "agree": 174,
+            "credit": 0.6142857142857143,
+            "oppose": 94,
+            "ties": 82
+          },
+          "confidence": {
+            "agree": 205,
+            "credit": 0.5857142857142857,
+            "oppose": 145,
+            "ties": 0
+          },
+          "direct": {
+            "agree": 143,
+            "credit": 0.5571428571428572,
+            "oppose": 103,
+            "ties": 104
+          },
+          "relation": {
+            "agree": 172,
+            "credit": 0.54,
+            "oppose": 144,
+            "ties": 34
+          },
+          "words": {
+            "agree": 169,
+            "credit": 0.5371428571428571,
+            "oppose": 143,
+            "ties": 38
+          }
+        },
+        "reader_ties": 1,
+        "strict": 350,
+        "undefined": 0
+      },
+      "both_yes_evidence": {
+        "both_quoted": 20,
+        "distinct_quote_counts": {
+          "image_concrete": {
+            "1": 16,
+            "2": 11
+          },
+          "image_relation": {
+            "0": 7,
+            "1": 18,
+            "2": 1,
+            "3": 1
+          }
+        },
+        "n": 27,
+        "same_nonempty_sets": 2,
+        "shared_quote": 3
+      },
+      "common": {
+        "cases": 28,
+        "deltas": {
+          "both_minus_canonical": {
+            "percentile95": [
+              -0.012264106806000555,
+              0.2064622007816317
+            ],
+            "point": 0.09814323607427056
+          },
+          "both_minus_concrete": {
+            "percentile95": [
+              -0.11050120007245715,
+              0.09178712554568721
+            ],
+            "point": -0.007957559681697613
+          },
+          "both_minus_confidence": {
+            "percentile95": [
+              -0.058583106267030005,
+              0.10274266144814098
+            ],
+            "point": 0.01856763925729443
+          },
+          "both_minus_direct": {
+            "percentile95": [
+              -0.05906593406593408,
+              0.15290586437224044
+            ],
+            "point": 0.04509283819628647
+          },
+          "both_minus_words": {
+            "percentile95": [
+              -0.11570501272321937,
+              0.2652073715280406
+            ],
+            "point": 0.06896551724137931
+          },
+          "relation_minus_concrete": {
+            "percentile95": [
+              -0.24589011234914654,
+              0.08039707426970917
+            ],
+            "point": -0.07427055702917772
+          }
+        },
+        "methods": {
+          "both": {
+            "agree": 214,
+            "credit": 0.6100795755968169,
+            "oppose": 131,
+            "ties": 32
+          },
+          "canonical": {
+            "agree": 18,
+            "credit": 0.5119363395225465,
+            "oppose": 9,
+            "ties": 350
+          },
+          "concrete": {
+            "agree": 192,
+            "credit": 0.6180371352785146,
+            "oppose": 103,
+            "ties": 82
+          },
+          "confidence": {
+            "agree": 223,
+            "credit": 0.5915119363395226,
+            "oppose": 154,
+            "ties": 0
+          },
+          "direct": {
+            "agree": 161,
+            "credit": 0.5649867374005305,
+            "oppose": 112,
+            "ties": 104
+          },
+          "relation": {
+            "agree": 188,
+            "credit": 0.5437665782493368,
+            "oppose": 155,
+            "ties": 34
+          },
+          "words": {
+            "agree": 182,
+            "credit": 0.5411140583554377,
+            "oppose": 151,
+            "ties": 44
+          }
+        },
+        "reader_ties": 1,
+        "strict": 377,
+        "undefined": 0
+      },
+      "predictions": "82380c962d2b3892b949ee8f77f242569016bdce2b34789b23b17b118acf7817",
+      "references": "6314498344bce861a89f67cc3c97ef3f018fbe7d901431cb31775ee150b0d1ba",
+      "verdicts": {
+        "NO/YES": 1,
+        "YES/YES": 27
+      }
+    },
+    "poetry-sensory-reader-20261216": {
+      "all_evidence": {
+        "both_quoted": 22,
+        "distinct_quote_counts": {
+          "image_concrete": {
+            "1": 20,
+            "2": 6,
+            "3": 1
+          },
+          "image_relation": {
+            "0": 5,
+            "1": 20,
+            "2": 2
+          }
+        },
+        "n": 27,
+        "same_nonempty_sets": 1,
+        "shared_quote": 2
+      },
+      "both_yes": {
+        "cases": 27,
+        "deltas": {
+          "both_minus_canonical": {
+            "percentile95": [
+              -0.02359882005899705,
+              0.2919191484288061
+            ],
+            "point": 0.14245014245014245
+          },
+          "both_minus_concrete": {
+            "percentile95": [
+              -0.01923219584569737,
+              0.13382615546218496
+            ],
+            "point": 0.05698005698005698
+          },
+          "both_minus_confidence": {
+            "percentile95": [
+              -0.15088825046904314,
+              0.12910755359682552
+            ],
+            "point": -0.01566951566951567
+          },
+          "both_minus_direct": {
+            "percentile95": [
+              -0.047624559082892357,
+              0.1826646886824906
+            ],
+            "point": 0.06695156695156695
+          },
+          "both_minus_words": {
+            "percentile95": [
+              -0.04399038675806002,
+              0.3274931096623735
+            ],
+            "point": 0.13675213675213677
+          },
+          "relation_minus_concrete": {
+            "percentile95": [
+              -0.13423526587600243,
+              0.14265757851813302
+            ],
+            "point": 0.009971509971509971
+          }
+        },
+        "methods": {
+          "both": {
+            "agree": 227,
+            "credit": 0.6766381766381766,
+            "oppose": 103,
+            "ties": 21
+          },
+          "canonical": {
+            "agree": 25,
+            "credit": 0.5341880341880342,
+            "oppose": 1,
+            "ties": 325
+          },
+          "concrete": {
+            "agree": 183,
+            "credit": 0.6196581196581197,
+            "oppose": 99,
+            "ties": 69
+          },
+          "confidence": {
+            "agree": 242,
+            "credit": 0.6923076923076923,
+            "oppose": 107,
+            "ties": 2
+          },
+          "direct": {
+            "agree": 162,
+            "credit": 0.6096866096866097,
+            "oppose": 85,
+            "ties": 104
+          },
+          "relation": {
+            "agree": 196,
+            "credit": 0.6296296296296297,
+            "oppose": 105,
+            "ties": 50
+          },
+          "words": {
+            "agree": 166,
+            "credit": 0.5398860398860399,
+            "oppose": 138,
+            "ties": 47
+          }
+        },
+        "reader_ties": 0,
+        "strict": 351,
+        "undefined": 0
+      },
+      "both_yes_evidence": {
+        "both_quoted": 22,
+        "distinct_quote_counts": {
+          "image_concrete": {
+            "1": 20,
+            "2": 6,
+            "3": 1
+          },
+          "image_relation": {
+            "0": 5,
+            "1": 20,
+            "2": 2
+          }
+        },
+        "n": 27,
+        "same_nonempty_sets": 1,
+        "shared_quote": 2
+      },
+      "common": {
+        "cases": 27,
+        "deltas": {
+          "both_minus_canonical": {
+            "percentile95": [
+              -0.02359882005899705,
+              0.2919191484288061
+            ],
+            "point": 0.14245014245014245
+          },
+          "both_minus_concrete": {
+            "percentile95": [
+              -0.01923219584569737,
+              0.13382615546218496
+            ],
+            "point": 0.05698005698005698
+          },
+          "both_minus_confidence": {
+            "percentile95": [
+              -0.15088825046904314,
+              0.12910755359682552
+            ],
+            "point": -0.01566951566951567
+          },
+          "both_minus_direct": {
+            "percentile95": [
+              -0.047624559082892357,
+              0.1826646886824906
+            ],
+            "point": 0.06695156695156695
+          },
+          "both_minus_words": {
+            "percentile95": [
+              -0.04399038675806002,
+              0.3274931096623735
+            ],
+            "point": 0.13675213675213677
+          },
+          "relation_minus_concrete": {
+            "percentile95": [
+              -0.13423526587600243,
+              0.14265757851813302
+            ],
+            "point": 0.009971509971509971
+          }
+        },
+        "methods": {
+          "both": {
+            "agree": 227,
+            "credit": 0.6766381766381766,
+            "oppose": 103,
+            "ties": 21
+          },
+          "canonical": {
+            "agree": 25,
+            "credit": 0.5341880341880342,
+            "oppose": 1,
+            "ties": 325
+          },
+          "concrete": {
+            "agree": 183,
+            "credit": 0.6196581196581197,
+            "oppose": 99,
+            "ties": 69
+          },
+          "confidence": {
+            "agree": 242,
+            "credit": 0.6923076923076923,
+            "oppose": 107,
+            "ties": 2
+          },
+          "direct": {
+            "agree": 162,
+            "credit": 0.6096866096866097,
+            "oppose": 85,
+            "ties": 104
+          },
+          "relation": {
+            "agree": 196,
+            "credit": 0.6296296296296297,
+            "oppose": 105,
+            "ties": 50
+          },
+          "words": {
+            "agree": 166,
+            "credit": 0.5398860398860399,
+            "oppose": 138,
+            "ties": 47
+          }
+        },
+        "reader_ties": 0,
+        "strict": 351,
+        "undefined": 0
+      },
+      "predictions": "939f59370272f692ab37552877f92d1576d2d6e86cd432c7b62c2bb93d690d69",
+      "references": "ff552f4492165b0245a2725c1d2c8b904761b93a68fbd44e6e7ac3ede626df45",
+      "verdicts": {
+        "YES/YES": 27
+      }
+    },
+    "porter-machery-poetry-source-20261216": {
+      "all_evidence": {
+        "both_quoted": 8,
+        "distinct_quote_counts": {
+          "image_concrete": {
+            "1": 1,
+            "2": 9
+          },
+          "image_relation": {
+            "0": 2,
+            "1": 1,
+            "2": 1,
+            "3": 6
+          }
+        },
+        "n": 10,
+        "same_nonempty_sets": 0,
+        "shared_quote": 0
+      },
+      "both_yes": {
+        "cases": 8,
+        "deltas": {
+          "both_minus_canonical": {
+            "percentile95": [
+              0.02083333333333326,
+              0.3157894736842105
+            ],
+            "point": 0.14285714285714285
+          },
+          "both_minus_concrete": {
+            "percentile95": [
+              -0.18181818181818188,
+              0.1739130434782608
+            ],
+            "point": 0.0
+          },
+          "both_minus_confidence": {
+            "percentile95": [
+              0.0,
+              0.2608695652173913
+            ],
+            "point": 0.07142857142857142
+          },
+          "both_minus_direct": {
+            "percentile95": [
+              -0.3043478260869565,
+              0.2826086956521739
+            ],
+            "point": 0.017857142857142856
+          },
+          "both_minus_words": {
+            "percentile95": [
+              -0.64,
+              0.3636363636363637
+            ],
+            "point": -0.14285714285714285
+          },
+          "relation_minus_concrete": {
+            "percentile95": [
+              -0.391304347826087,
+              0.33333333333333337
+            ],
+            "point": -0.017857142857142856
+          }
+        },
+        "methods": {
+          "both": {
+            "agree": 10,
+            "credit": 0.35714285714285715,
+            "oppose": 18,
+            "ties": 0
+          },
+          "canonical": {
+            "agree": 3,
+            "credit": 0.2142857142857143,
+            "oppose": 19,
+            "ties": 6
+          },
+          "concrete": {
+            "agree": 10,
+            "credit": 0.35714285714285715,
+            "oppose": 18,
+            "ties": 0
+          },
+          "confidence": {
+            "agree": 8,
+            "credit": 0.2857142857142857,
+            "oppose": 20,
+            "ties": 0
+          },
+          "direct": {
+            "agree": 7,
+            "credit": 0.3392857142857143,
+            "oppose": 16,
+            "ties": 5
+          },
+          "relation": {
+            "agree": 9,
+            "credit": 0.3392857142857143,
+            "oppose": 18,
+            "ties": 1
+          },
+          "words": {
+            "agree": 14,
+            "credit": 0.5,
+            "oppose": 14,
+            "ties": 0
+          }
+        },
+        "reader_ties": 0,
+        "strict": 28,
+        "undefined": 0
+      },
+      "both_yes_evidence": {
+        "both_quoted": 7,
+        "distinct_quote_counts": {
+          "image_concrete": {
+            "1": 1,
+            "2": 7
+          },
+          "image_relation": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 5
+          }
+        },
+        "n": 8,
+        "same_nonempty_sets": 0,
+        "shared_quote": 0
+      },
+      "common": {
+        "cases": 10,
+        "deltas": {
+          "both_minus_canonical": {
+            "percentile95": [
+              0.02439024390243899,
+              0.21250000000000002
+            ],
+            "point": 0.1
+          },
+          "both_minus_concrete": {
+            "percentile95": [
+              -0.2682926829268293,
+              0.125
+            ],
+            "point": -0.044444444444444446
+          },
+          "both_minus_confidence": {
+            "percentile95": [
+              0.0,
+              0.1578947368421053
+            ],
+            "point": 0.044444444444444446
+          },
+          "both_minus_direct": {
+            "percentile95": [
+              -0.2375,
+              0.1707317073170732
+            ],
+            "point": -0.011111111111111112
+          },
+          "both_minus_words": {
+            "percentile95": [
+              -0.4878048780487804,
+              0.23684210526315785
+            ],
+            "point": -0.1111111111111111
+          },
+          "relation_minus_concrete": {
+            "percentile95": [
+              -0.35000000000000003,
+              0.2
+            ],
+            "point": -0.07777777777777778
+          }
+        },
+        "methods": {
+          "both": {
+            "agree": 16,
+            "credit": 0.35555555555555557,
+            "oppose": 29,
+            "ties": 0
+          },
+          "canonical": {
+            "agree": 8,
+            "credit": 0.25555555555555554,
+            "oppose": 30,
+            "ties": 7
+          },
+          "concrete": {
+            "agree": 18,
+            "credit": 0.4,
+            "oppose": 27,
+            "ties": 0
+          },
+          "confidence": {
+            "agree": 14,
+            "credit": 0.3111111111111111,
+            "oppose": 31,
+            "ties": 0
+          },
+          "direct": {
+            "agree": 13,
+            "credit": 0.3666666666666667,
+            "oppose": 25,
+            "ties": 7
+          },
+          "relation": {
+            "agree": 14,
+            "credit": 0.3222222222222222,
+            "oppose": 30,
+            "ties": 1
+          },
+          "words": {
+            "agree": 21,
+            "credit": 0.4666666666666667,
+            "oppose": 24,
+            "ties": 0
+          }
+        },
+        "reader_ties": 0,
+        "strict": 45,
+        "undefined": 0
+      },
+      "predictions": "3678955959891c4516904ad1dce44d44cf8f2f00ce81e4daf8e318d6b1b6f7ff",
+      "references": "d54e707395eb4fa8f39406c7aa97a0d1f2ac9755f990ccdc34d942930c3f7eeb",
+      "verdicts": {
+        "NO/YES": 1,
+        "YES/NO": 1,
+        "YES/YES": 8
+      }
+    }
+  },
+  "scope": "Retrospective; poem bootstrap per panel conditional on reader means; exact quote equality, not semantic identity.",
+  "script_sha256": "f1f2ce7268bfcc9b0131c810b6c1e2417d458b93f9c0826df837d0d1b31d5074",
+  "seed": 20261223
+}
