@@ -71,6 +71,48 @@ is unavailable here. Reproduce with
 `python -B verdict_bound.py LIVE STUDIES > verdict-bound.json` using the
 private roots below.
 
+## Does calibration transfer between the two on006648 panels?
+
+Fitting a scale correction on the 27 sensory poems cut confidence MAE
+on the 28 expansion poems from .2655 to .0775. Yet a **constant training
+median** scored .0721. The fitted length baseline had the smallest point
+error (.0703) by assigning exactly the same value to all 28 poems.
+Neither low error nor eliminating ceiling scores establishes discrimination.
+
+| Method | 27 → 28 MAE | Credit (ties / 377) | 28 → 27 MAE | Credit (ties / 351) |
+|---|---:|---:|---:|---:|
+| Training median | .0721 | .5000 (377) | .0640 | .5000 (351) |
+| Fitted word count | .0703 | .5000 (377) | .0702 | .5399 (47) |
+| Fitted canonical | .0743 | .5119 (350) | .0689 | .5342 (325) |
+| Fitted confidence | .0775 | .5915 (0) | .0652 | .6923 (2) |
+| Fitted direct vividness | .0715 | .5650 (104) | .0646 | .6097 (104) |
+
+For each method separately, fit a least-squares line on the training
+poems with nonnegative slope and an intercept. A negative unconstrained
+slope or constant input gives the training mean. Clip test predictions
+to 0–1. Reader means and direct scores use (rating − 1)/6; canonical
+uses score/100. Confidence and word count retain their original inputs.
+No fitted method reached either exact endpoint. On the expansion, 27/28
+fitted confidence predictions landed in [.50, .75), averaging .7000
+against .6618 observed there. The reverse fit put 27/27 in the same
+bin, averaging .6605 against .6880. Calibration beyond that narrow
+region is poorly tested.
+
+Confidence minus median MAE was +.0054 [−.0094, .0275] forward and
++.0012 [−.0153, .0250] in reverse. Confidence minus fitted direct was
++.0060 [−.0111, .0265] and +.0006 [−.0152, .0166]. The 95% percentile
+ranges use 4,000 paired draws, independently resampling training and test
+poems and refitting each time. Both panels were already exposed; item IDs
+and text hashes are disjoint, but the reader pool and source are shared.
+Reader means and grades are fixed. No repeat grades, probability targets
+or independent confirmation are available. Do not adopt the mapping.
+
+[Transfer results and calibration bins](scale-transfer.json) ·
+[Corrected raw-scale comparisons](../hbq-poetry-confidence-scoring-step-20261221/README.md#calibration).
+Run `python -B scale_transfer.py LIVE STUDIES` using the roots below.
+Bin means are omitted for fewer than three poems. An exact fractional
+recount reproduced MAE, credit and ties for both directions.
+
 ## Evidence reuse when both judgments were YES
 
 | Panel | Both YES | Both have exact quotes | At least one identical quote | Identical nonempty quote sets |

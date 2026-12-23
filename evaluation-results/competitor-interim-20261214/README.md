@@ -147,6 +147,14 @@ replay. None counts as another grading. See [partial repeats and order controls]
 
 ### Other matched human comparisons
 
+[Imagery calibration transfer](../hbq-poetry-image-components-20261223/README.md#does-calibration-transfer-between-the-two-on006648-panels):
+fitting on 27 poems cut confidence MAE from .2655 to .0775 on 28 other
+poems, still above the training median's .0721. Fitted word count had the
+lowest point error (.0703) but tied every pair. The [corrected raw-error
+intervals](../hbq-poetry-confidence-scoring-step-20261221/README.md#calibration)
+supersede the original direct and midpoint intervals. No ordering result
+changed.
+
 The [frozen lexical imagery comparison](../hbq-poetry-perceptual-strength-20261223/README.md) adds a local word-norm baseline to four poetry panels. On ten Porter–Machery poems, perceptual strength earned .591 versus .193 CWR, .375 direct and .523 length among readers told all poems were AI-generated. Among readers told all were human-written, scores were .556, .189, .367 and .556 respectively. Both groups assessed the same poems; the baseline's lead did not hold consistently across other sources.
 
 These examples orient the full table below; they are not a leaderboard or a
