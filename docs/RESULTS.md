@@ -14,6 +14,12 @@ graded imagery improved first-pass reader agreement over six CWR questions
 but retained fewer strict rankings than direct vividness (359 vs 566 of
 820). Its repeat credit was .640 versus .661 for direct. No promotion.
 
+The [evidence behind those scores](../evaluation-results/hbq-graded-imagery-41-20261223/README.md#do-the-two-imagery-questions-find-different-evidence)
+was more repeatable than the grades suggest. Six of nine grade changes
+cited identical text. On 24 poems with matched CWR quotes, overlap was
+.907 for the same question across readings versus .516 when swapped.
+Preserve the diagnostic distinction; its scoring value remains unproven.
+
 **Imagery calibration correction (affects 1.4.0–1.4.3 source archives):**
 the original scoring-step bootstrap
 compared absolute scores instead of absolute errors. Use

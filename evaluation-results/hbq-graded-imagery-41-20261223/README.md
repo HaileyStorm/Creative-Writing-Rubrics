@@ -63,6 +63,49 @@ verified credits, rank partitions, drift means and both stable counts.
 See [aggregate estimates](repeat.json) and [length analysis](length_split.py)
 (the same four arguments as the [repeat analysis](REPEAT.md)).
 
+## Do the two imagery questions find different evidence?
+
+**Keep the distinction for diagnosis.** On the 24 poems with usable
+YES quotes for both CWR questions on both readings, the same question
+selected more similar word positions across readings than the other
+question did. Mean overlap was .907 for matching questions and .516
+when swapped, a gap of .391 [.286, .499]. Matching won on 20 poems
+and tied on four. This qualifies the [earlier overlap finding](../hbq-poetry-image-components-20261223/README.md#do-the-highlighted-words-predict-reader-ratings-better):
+two questions can share words yet repeatedly highlight different spans.
+
+| Question | Same answer / 41 | Both readings locatable | Identical positions | At least half overlap |
+|---|---:|---:|---:|---:|
+| Concrete imagery | 40 | 38 | 27 | 34 |
+| Image relationships | 41 | 25 | 20 | 25 |
+| Graded imagery | 32 | 40 | 36 | 39 |
+
+Six of nine grade changes cited byte-identical text. One change went to
+zero with no quote. Finding the same passage does not ensure agreement
+on what it contributes. Direct vividness returned a number only.
+
+For each question take the union of whole word positions inside unique
+exact quotes, as in the earlier analysis. Of 113 concrete and 95
+relationship YES evidence entries, 112 and 74 supplied unique quotes;
+the rest lacked an exact quote. All 81 positive grades supplied unique
+quotes. The final two columns count only paired locatable selections;
+missing evidence is neither overlap nor disagreement.
+
+Overlap is intersection size divided by union size. Average the two
+within-poem overlaps before taking the paired difference. Unequal span
+sizes alone predict a .118 mean gap for independent random word sets
+of the same sizes. Rotating both second-reading selections together
+through every circular word offset (including zero) preserves grouping
+and predicts .124. The observed excess over rotation was .267
+[.193, .347]. Both controls ignore meaning. The intervals resample
+24 poems 4,000 times (seed 20261224), conditional on usable evidence.
+Neither selection stability nor distinct spans establish literary
+effectiveness, correct reasoning or added reader alignment.
+
+[Counts and contrasts](evidence-repeat.json) · [Analyzer](evidence_repeat.py).
+Run with the private study directory and the two verified live directories
+in reading order. A separate byte-offset and integer-mask recount matched
+the observed and rotated gaps. No new judgments or reader data were used.
+
 ## Is a second question worth a second call?
 
 **No clear advantage.** With two calls per poem, averaging direct and

@@ -1,0 +1,85 @@
+{
+  "ci95": [
+    0.2859470072751323,
+    0.4993412548100048
+  ],
+  "complete": 24,
+  "crossed": 0.5158807627557628,
+  "draws": 4000,
+  "entries": {
+    "graded": {
+      "no_exact_quote": 1,
+      "unique": 81
+    },
+    "image_concrete": {
+      "no_exact_quote": 1,
+      "unique": 112
+    },
+    "image_relation": {
+      "no_exact_quote": 21,
+      "unique": 74
+    }
+  },
+  "excess": 0.2731913737605008,
+  "excess_ci95": [
+    0.19813714469500113,
+    0.35424492725567663
+  ],
+  "gain": 0.3908322002072002,
+  "higher": 20,
+  "lower": 0,
+  "poems": 41,
+  "repeat": {
+    "graded": {
+      "changed": {
+        "at_least_half": 7,
+        "both": 8,
+        "disjoint": 0,
+        "identical": 6,
+        "iou_sum": 6.8173076923076925,
+        "poems": 9
+      },
+      "unchanged": {
+        "at_least_half": 32,
+        "both": 32,
+        "disjoint": 0,
+        "identical": 30,
+        "iou_sum": 31.339285714285715,
+        "poems": 32
+      }
+    },
+    "image_concrete": {
+      "changed": {
+        "poems": 1
+      },
+      "unchanged": {
+        "at_least_half": 34,
+        "both": 38,
+        "disjoint": 0,
+        "identical": 27,
+        "iou_sum": 33.11760461760462,
+        "poems": 40
+      }
+    },
+    "image_relation": {
+      "changed": {},
+      "unchanged": {
+        "at_least_half": 25,
+        "both": 25,
+        "disjoint": 0,
+        "identical": 20,
+        "iou_sum": 23.301984126984127,
+        "poems": 41
+      }
+    }
+  },
+  "residual": 0.2670746146230297,
+  "residual_ci95": [
+    0.1926935796039303,
+    0.34747531988288893
+  ],
+  "rotated": 0.12375758558417045,
+  "same": 0.9067129629629629,
+  "seed": 20261224,
+  "size_only": 0.11764082644669939
+}
