@@ -43,6 +43,7 @@ verdict changed; the subtext and emotional-effect verdicts all repeated.
 |---|---:|---:|---:|---:|---:|
 | Full HBQ | 3 | 3 | 0 | 0.96 / 1.08 | 0 / 0 |
 | Balanced | 3 | 3 | 2 | 2.78 / 8.33 | 0 / 0 |
+| [Pooled assessed answers](../psychdepth-strategy-20261223/README.md#can-one-changed-answer-erase-the-apparent-advantage) | 3 | 3 | 2 | 3.03 / 9.09 | 0 / 0 |
 | Weakest area | 3 | 2 | 3 | 0 / 0 | 2 / 0 |
 | TTCW14 adaptation | 3 | 3 | 2 | 2.38 / 7.14 | 0 / 0 |
 

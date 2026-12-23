@@ -1,0 +1,142 @@
+{
+  "dryad": {
+    "enjoyed": {
+      "balanced": {
+        "at_or_below_full": 0,
+        "binary_slots": 335,
+        "ceiling": 2,
+        "distinct": 18,
+        "floor": 0,
+        "full_cwr": 0.3772535428287276,
+        "maximum": 0.45892995482422444,
+        "maximum_point_change": 33.333333333333336,
+        "minimum": 0.3860863192580401,
+        "original": 0.42586283344672005,
+        "stories": 30,
+        "stories_at_or_below_full": 0,
+        "tied_pairs": 17
+      },
+      "pooled": {
+        "at_or_below_full": 0,
+        "binary_slots": 335,
+        "ceiling": 2,
+        "distinct": 20,
+        "floor": 0,
+        "full_cwr": 0.3772535428287276,
+        "maximum": 0.4461423812814778,
+        "maximum_point_change": 12.5,
+        "minimum": 0.3933992304826428,
+        "original": 0.41431641246715467,
+        "stories": 30,
+        "stories_at_or_below_full": 0,
+        "tied_pairs": 13
+      },
+      "pooled_minus": {
+        "balanced": [
+          -0.06644332921820123,
+          0.046029486426518544
+        ],
+        "cwr": [
+          -0.18728590051897287,
+          0.25643619991379807
+        ]
+      }
+    },
+    "well_written": {
+      "balanced": {
+        "at_or_below_full": 0,
+        "binary_slots": 335,
+        "ceiling": 2,
+        "distinct": 18,
+        "floor": 0,
+        "full_cwr": 0.3419413051091544,
+        "maximum": 0.425511311411681,
+        "maximum_point_change": 33.333333333333336,
+        "minimum": 0.35321864795335306,
+        "original": 0.3957154760728615,
+        "stories": 30,
+        "stories_at_or_below_full": 0,
+        "tied_pairs": 17
+      },
+      "pooled": {
+        "at_or_below_full": 0,
+        "binary_slots": 335,
+        "ceiling": 2,
+        "distinct": 20,
+        "floor": 0,
+        "full_cwr": 0.3419413051091544,
+        "maximum": 0.4133396519359933,
+        "maximum_point_change": 12.5,
+        "minimum": 0.365756101221635,
+        "original": 0.3827369892174129,
+        "stories": 30,
+        "stories_at_or_below_full": 0,
+        "tied_pairs": 13
+      },
+      "pooled_minus": {
+        "balanced": [
+          -0.072199608466381,
+          0.04906720917416928
+        ],
+        "cwr": [
+          -0.1950654279058879,
+          0.27782244717827204
+        ]
+      }
+    }
+  },
+  "psychdepth": {
+    "balanced": {
+      "at_or_below_full": 0,
+      "binary_slots": 571,
+      "ceiling": 0,
+      "distinct": 14,
+      "floor": 0,
+      "full_cwr": 0.5456666666666666,
+      "maximum": 0.6103333333333333,
+      "maximum_point_change": 11.11111111111111,
+      "minimum": 0.5503333333333333,
+      "original": 0.5836666666666667,
+      "stories": 51,
+      "stories_at_or_below_full": 0,
+      "tied_pairs": 8
+    },
+    "pooled": {
+      "at_or_below_full": 0,
+      "binary_slots": 571,
+      "ceiling": 0,
+      "distinct": 14,
+      "floor": 0,
+      "full_cwr": 0.5456666666666666,
+      "maximum": 0.6366666666666667,
+      "maximum_point_change": 10.0,
+      "minimum": 0.5916666666666667,
+      "original": 0.6083333333333333,
+      "stories": 51,
+      "stories_at_or_below_full": 0,
+      "tied_pairs": 12
+    },
+    "pooled_minus": {
+      "balanced": [
+        -0.000666666666666374,
+        0.05334166666666698
+      ],
+      "cwr": [
+        -0.027333333333333213,
+        0.15266666666666678
+      ],
+      "effect": [
+        -0.09466666666666657,
+        0.03799999999999992
+      ],
+      "pds": [
+        -0.10533333333333317,
+        0.13
+      ],
+      "words": [
+        -0.04166666666666685,
+        0.07199999999999984
+      ]
+    }
+  }
+}

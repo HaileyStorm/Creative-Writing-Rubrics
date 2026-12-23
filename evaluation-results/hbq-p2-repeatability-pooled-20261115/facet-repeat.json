@@ -46,6 +46,22 @@
       ],
       "unchanged": 0
     },
+    "pooled": {
+      "ceiling": 0,
+      "floor": 0,
+      "maximum_absolute_points": 9.090909090909092,
+      "mean_absolute_points": 3.0303030303030303,
+      "near_ceiling": 0,
+      "near_floor": 0,
+      "ranks": {
+        "stable": 3
+      },
+      "same_strict_as_full": [
+        3,
+        3
+      ],
+      "unchanged": 2
+    },
     "ttcw14": {
       "ceiling": 0,
       "floor": 0,

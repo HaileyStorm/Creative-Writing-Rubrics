@@ -52,7 +52,7 @@ def main(root):
     terminals = {t["logical_id"]:t for t in map(saved,snapshot["accepted_terminal_refs"])}
     if len(ids)!=3 or len(planned)!=144 or not planned.keys()<=terminals.keys():
         raise ValueError("Incomplete later cycles")
-    scores = {m:defaultdict(dict) for m in ("full","balanced","weakest","ttcw14")}
+    scores = {m:defaultdict(dict) for m in ("full","balanced","pooled","weakest","ttcw14")}
     banks = defaultdict(dict)
     matched = {}
     by_response = {}
@@ -88,10 +88,13 @@ def main(root):
         if len(bank)!=178:
             raise ValueError("Incomplete bank")
         parts = []
+        total = Counter()
         for module,keys in FACETS.items():
             counts = Counter(bank[module+"."+k] for k in keys)
+            total.update(counts)
             parts.append(F(counts["YES"],counts["YES"]+counts["NO"]))
         scores["balanced"][a][i] = sum(parts)/3
+        scores["pooled"][a][i] = F(total["YES"],total["YES"]+total["NO"])
         scores["weakest"][a][i] = min(parts)
     if len(matched)!=72 or any(set(s)!=set(ids) for s in scores.values()):
         raise ValueError("Unmatched stories")

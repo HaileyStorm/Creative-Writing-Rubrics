@@ -41,6 +41,42 @@ Run `python -B facets.py VISUAL_ROOT` with the same private inputs and
 resampling design described below. A separate integer recount from raw
 verdicts matched all twelve method-by-split credits and tie counts.
 
+## Can one changed answer erase the apparent advantage?
+
+No single YES↔NO change anywhere in either exposed panel dropped either
+focused rule below the **unchanged** full-score reference. This is a local
+stress test, not a confidence interval or a simulation of a new grade.
+The full score also uses those leaves; it was held fixed deliberately.
+
+A second rule pools all assessed answers from the same 12 questions,
+giving each answer equal weight instead of giving each area one third.
+It gives less influence to an area with few assessed questions. On Dryad,
+one answer could move the balanced score by up to 33.33 points and the
+pooled score by 12.50. On PsychDepth the maxima were 11.11 and 10.00.
+
+| Outcome | Full | Balanced [single-change range] | Pooled [single-change range] | Pooled − full [95% bootstrap] |
+|---|---:|---:|---:|---:|
+| PsychDepth pair credit | .5457 | .5837 [.5503, .6103] | .6083 [.5917, .6367] | +.0627 [−.0273, .1527] |
+| Dryad well-written rho | .3419 | .3957 [.3532, .4255] | .3827 [.3658, .4133] | +.0408 [−.1951, .2778] |
+| Dryad enjoyment rho | .3773 | .4259 [.3861, .4589] | .4143 [.3934, .4461] | +.0371 [−.1873, .2564] |
+
+Pooling tied 12/110 PsychDepth pairs versus eight for balanced. It beat
+adapted PDS by .0053 [−.1053, .1300] and words by .0140 [−.0417, .0720]
+but trailed effect by .0157 [−.0947, .0380]. Neither focused rule hit a
+PsychDepth endpoint. On Dryad, pooling tied 13/435 pairs versus 17, with
+the same two ceilings and no floors. Its observed drift on the separate
+[three-story repeat](../hbq-p2-repeatability-pooled-20261115/README.md#do-the-focused-depth-scores-repeat)
+was slightly larger, not smaller. Do not promote a rule from these results.
+
+Each range enumerates one change at a time across 571 assessed PsychDepth
+slots or 335 Dryad slots, leaving applicability fixed. We also verified
+the extrema by flipping each binary value and rebuilding the score.
+Bootstrap intervals use 10,000 paired draws: crossed premises and readers
+here, stories with fixed reader means on [Dryad](../hbq-dryad-sol-dev30-development-20261023/README.md).
+They do not measure uncertainty from changing judges or answer patterns.
+[Aggregate](one-change.json) · `python -B one_change.py VISUAL_ROOT REPLAY_JSON RETAINED_ROOT`
+uses both reports' private inputs.
+
 ## Would a vote across scoring domains do better?
 
 **The apparent gain came entirely from ties.** Across 110 pairs the nine
