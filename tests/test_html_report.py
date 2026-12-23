@@ -491,18 +491,29 @@ def test_scorecard_rejects_incoherent_reducer_metadata(reducer, weakest, trimmed
         render_html_scorecard(report)
 
 
-def test_scorecard_zero_local_coverage_is_not_described_as_complete():
-    card = render_html_scorecard(
-        _matrix_report(
-            local_count=0,
-            null_scores=False,
-            control_state="VALID",
-            completion_status="complete",
-            hierarchy=False,
-        )
-    )
+def test_renderers_distinguish_missing_results_from_a_declared_sample():
+    report = _report(with_hierarchy=False)
+    report["local_results"].pop()
+    with pytest.raises(HBQError, match="every selected unit"):
+        render_html_report(report)
+    report["route"]["local_unit_ids"].pop()
+    with pytest.raises(HBQError, match="coverage mode"):
+        render_workflow_markdown(report)
+    report["route"]["local_coverage_mode"] = "sampled"
+    assert "sampled across 1 unit" in render_html_scorecard(report)
+    report["route"]["non_substantive_unit_ids"] = ["unit-0001-abcdef012345"]
+    report["route"]["local_coverage_mode"] = "complete"
+    with pytest.raises(HBQError, match="positions"):
+        render_html_scorecard(report)
+
+
+def test_zero_local_coverage_is_not_described_as_complete():
+    report = _report(with_hierarchy=False)
+    report["local_results"].clear()
+    card = render_html_scorecard(report)
     assert "No local units or scores were observed." in card
     assert "complete across 0" not in card
+    assert "local coverage is unavailable" in render_workflow_markdown(report)
 
 
 @pytest.mark.parametrize("layout", CARD_LAYOUTS)
@@ -585,6 +596,7 @@ def _matrix_report(
     report["route"]["global_bundle_id"] = bundle_id
     report["route"]["local_bundle_id"] = bundle_id
     report["route"]["local_unit_ids"] = [UNIT_ONE] if local_count == 0 else unit_ids[:local_count]
+    report["artifact"]["unit_count"] = max(1, local_count)
     report["local_results"] = locals_
     report["completion_contract"] = _completion_contract(completion_status)
     global_result = report["global_result"]

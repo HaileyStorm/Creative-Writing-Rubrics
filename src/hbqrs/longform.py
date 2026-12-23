@@ -993,6 +993,22 @@ def _report_with_score_details(
 
 def _validate_workflow_score_details(report: Mapping[str, Any]) -> None:
     _validate_schema(report, _schema("hbq_long_form_workflow_report.schema.json"), "Long-form workflow report")
+    route = report["route"]
+    selected = route["local_unit_ids"]
+    # A different digest for the same source position is not another unit.
+    positions = [int(unit_id.split("-")[1]) for unit_id in selected]
+    excluded = [int(unit_id.split("-")[1]) for unit_id in route["non_substantive_unit_ids"]]
+    represented = positions + excluded
+    count = report["artifact"]["unit_count"]
+    if (positions != sorted(positions) or len(set(represented)) != len(represented)
+            or min(represented) < 1 or max(represented) > count):
+        raise HBQError("Invalid local coverage: unit positions must be distinct, in range and selected in source order")
+    expected = "complete" if len(represented) == count else "sampled"
+    if route["local_coverage_mode"] != expected:
+        raise HBQError("Local coverage mode differs from the selected and excluded unit counts")
+    # Standalone whole-work views may omit local diagnostics entirely.
+    if report["local_results"] and [r["scope_id"] for r in report["local_results"]] != selected:
+        raise HBQError("Local results must match every selected unit in source order")
     for result in (report["global_result"], *report["local_results"]):
         if result is None:
             continue
@@ -1611,7 +1627,9 @@ def render_workflow_markdown(
             f"Local bundle `{report['route']['local_bundle_id']}`; selection mode `{report['route']['local_bundle_mode']}`.",
             f"Declared completion status: `{report['completion_contract']['completion_status']}`.",
             (
-                f"Local coverage is complete across all {len(report['route']['local_unit_ids'])} substantive deterministic units."
+                "No local unit results were supplied; local coverage is unavailable."
+                if not report["local_results"]
+                else f"Local coverage is complete across all {len(report['route']['local_unit_ids'])} substantive deterministic units."
                 if report["route"]["local_coverage_mode"] == "complete"
                 else f"Local coverage is an explicitly bounded diagnostic sample of {len(report['route']['local_unit_ids'])} units."
             ),

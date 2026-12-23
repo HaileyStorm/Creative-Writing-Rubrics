@@ -971,6 +971,15 @@ Long-form segmentation version 8 is an explicit option for editions that place a
 
 Long-form segmentation version 9 is an explicit option that extends version 8 by moving a bare, numbered part, book or phase heading, with an optional adjacent blank-separated quoted underscore-formatted epigraph and optional nonempty -- attribution, into the following first chapter. It requires the next recognized chapter to be numbered 1, I, one or first, with no intervening recognized unit and at most 1,200 characters between the end of the parent-heading line and the chapter. Ambiguous multiple parent headings are left unchanged. This source-preserving lexical rule does not prove document hierarchy; inspect the resulting units, especially epigraphs and front matter, before judging. Existing versions and the default remain unchanged.
 
+For a long-form report, **complete local coverage** means every unit except
+declared non-substantive front matter was selected. A sample must leave at
+least one eligible unit out. When local results are supplied, Markdown and
+HTML require exactly those selected IDs in source order. Dropping results
+from a complete report does not turn it into a sample. A standalone report
+with no local results shows local coverage as unavailable. These consistency
+checks cannot verify the segmentation against a manuscript that was not
+supplied, or guarantee that every criterion received an assessment.
+
 When a single-work local chart contains repeated printed headings, it prefixes every chart label with its displayed local order. The report retains the original headings and unit IDs. The separate multi-series comparison still requires unique labels within each series, so it does not silently match ambiguous chapters across works.
 
 When creating a composite-score profile with `init-score-profile`, pass the same
