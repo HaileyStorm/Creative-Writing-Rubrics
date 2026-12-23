@@ -29,7 +29,10 @@ It raises `HBQError` on mismatch. A successful receipt establishes
 consistency with those supplied inputs, not their origin or literary validity.
 
 Policy `strict_hierarchical_provenance_reconstruction_v4` checks exactly
-one `longform.py` SHA-256 per application build. The CWR 1.4.8 producer
+one `longform.py` SHA-256 per application build. The current producer
+checks draft identity and front matter exclusions at report assembly
+and uses `75b8e20751b723893a94566c17fba18eca1328cbb023aaa93a2b1a7792f807d7`.
+For CWR 1.4.8 use its original verifier and producer. That producer
 includes the opt-in volume segmentation rule and uses
 `8af4d636f2c44bec5a93d391d66dc8c9827277f658f75cd833af5b530e6be84f`.
 For the earlier SVG correction at `3788c45` use its original producer

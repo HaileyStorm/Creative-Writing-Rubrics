@@ -879,6 +879,27 @@ def test_hierarchical_tail_trim_requires_three_evaluated_positive_weight_units()
         )
 
 
+def test_report_binds_sample_to_draft_and_map():
+    source = segment_longform(TEXT)
+    revised = segment_longform(TEXT.replace("Rain", "Snow"))
+    route = _route(source)
+    # The selected chapter did not change, but the prologue did.
+    selected = [source["units"][1]["unit_id"]]
+    route["sampling_plan"].update(coverage_mode="sampled", unit_ids=selected,
+                                  strata=[{"name": "chapter", "unit_ids": selected}])
+    args = dict(segmentation=source, route_selection=route, work_map=_map(source),
+                global_result=None, local_results=[dict(scope_id=selected[0], label="Opening", **_result(70))])
+    assert build_workflow_report(**args)["route"]["local_coverage_mode"] == "sampled"
+    with pytest.raises(HBQError, match="segmented draft"):
+        build_workflow_report(**dict(args, segmentation=revised, work_map=_map(revised)))
+    with pytest.raises(HBQError, match="source_sha256"):
+        build_workflow_report(**dict(args, work_map=_map(revised)))
+    selected[0] = revised["units"][0]["unit_id"]
+    args["local_results"][0]["scope_id"] = selected[0]
+    with pytest.raises(HBQError, match="unknown units"):
+        build_workflow_report(**args)
+
+
 def test_hierarchical_tail_trim_leaves_wip_canonical_results_and_trajectory_intact():
     segmentation = segment_longform(TEXT, artifact_id="synthetic-story")
     route = _route(segmentation)

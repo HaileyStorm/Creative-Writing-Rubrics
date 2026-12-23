@@ -503,8 +503,11 @@ def test_renderers_distinguish_missing_results_from_a_declared_sample():
         render_workflow_markdown(report)
     report["route"]["local_coverage_mode"] = "sampled"
     assert "sampled across 1 unit" in render_html_scorecard(report)
-    report["route"]["non_substantive_unit_ids"] = ["unit-0001-abcdef012345"]
+    report["route"]["non_substantive_unit_ids"] = [UNIT_TWO]
     report["route"]["local_coverage_mode"] = "complete"
+    with pytest.raises(HBQError, match="first unit"):
+        render_html_scorecard(report)
+    report["route"]["non_substantive_unit_ids"] = ["unit-0001-abcdef012345"]
     with pytest.raises(HBQError, match="positions"):
         render_html_scorecard(report)
 

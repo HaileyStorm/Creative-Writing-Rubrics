@@ -1025,6 +1025,8 @@ def _validate_workflow_score_details(report: Mapping[str, Any]) -> None:
     if (positions != sorted(positions) or len(set(represented)) != len(represented)
             or min(represented) < 1 or max(represented) > count):
         raise HBQError("Invalid local coverage: unit positions must be distinct, in range and selected in source order")
+    if excluded and excluded != [1]:
+        raise HBQError("Only the first unit can be excluded as non-substantive front matter")
     expected = "complete" if len(represented) == count else "sampled"
     if route["local_coverage_mode"] != expected:
         raise HBQError("Local coverage mode differs from the selected and excluded unit counts")
@@ -1532,7 +1534,26 @@ def build_workflow_report(
 ) -> dict[str, Any]:
     """Assemble and strictly validate the deterministic workflow report."""
 
-    local_unit_ids = list(route_selection["sampling_plan"]["unit_ids"])
+    # Callers can assemble a report independently of the routing workflow.
+    profile = route_selection["artifact_profile"]
+    if any(profile.get(k) != segmentation[k] for k in ("source_sha256", "unit_count")):
+        raise HBQError("Report route does not match the segmented draft")
+    validate_long_form_map(work_map, segmentation=segmentation)
+    plan = route_selection["sampling_plan"]
+    local_unit_ids = list(plan["unit_ids"])
+    units = segmentation["units"]
+    excluded = [unit for unit in units if not unit["local_evaluation"]["eligible"]]
+    if len(units) != segmentation["unit_count"]:
+        raise HBQError("Segmentation unit count differs from its inventory")
+    if excluded:
+        front = excluded[0]
+        if len(excluded) != 1 or front is not units[0] or front.get("kind") != "front_matter":
+            raise HBQError("Only the opening front matter may be excluded from local evaluation")
+        if "text" in front and _local_evaluation_metadata(front["kind"], front["text"])["eligible"]:
+            raise HBQError("Substantive front matter cannot be excluded from local evaluation")
+    # The original sampling limit is not part of the report. Check membership,
+    # order and mode without imposing a new limit on an existing sample.
+    _validate_local_plan(plan, segmentation, local_sample_limit=len(local_unit_ids))
     local_by_id = {result["scope_id"]: deepcopy(dict(result)) for result in local_results}
     if len(local_by_id) != len(local_results):
         raise HBQError("Local results contain duplicate scope IDs")
@@ -1558,11 +1579,7 @@ def build_workflow_report(
             "binding_requirement_count": len(route_selection["task_contract"]["binding_requirements"]),
             "local_coverage_mode": route_selection["sampling_plan"]["coverage_mode"],
             "local_unit_ids": local_unit_ids,
-            "non_substantive_unit_ids": [
-                unit["unit_id"]
-                for unit in segmentation["units"]
-                if not unit["local_evaluation"]["eligible"]
-            ],
+            "non_substantive_unit_ids": [unit["unit_id"] for unit in excluded],
         },
         "completion_contract": make_completion_contract(
             route_selection["artifact_profile"]["completion_status"]

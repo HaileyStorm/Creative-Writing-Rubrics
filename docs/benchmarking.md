@@ -1020,8 +1020,14 @@ Inspect front matter separately. Use the same version with
 for a new segmentation rather than reusing earlier unit IDs.
 
 For a long-form report, **complete local coverage** means every unit except
-declared non-substantive front matter was selected. A sample must leave at
-least one eligible unit out. When local results are supplied, Markdown, HTML
+declared non-substantive front matter was selected. Only the first unit
+can be front matter. A sample must leave at least one eligible unit out.
+When assembling a report, CWR checks the route and work map against
+the supplied segmentation, including the source digest and selected
+unit IDs. A chapter unchanged between drafts does not make the earlier
+route valid for the new manuscript. If the opening text is supplied,
+an excluded unit must satisfy the brief non-prose rule.
+When local results are supplied, Markdown, HTML
 and the local SVG chart require exactly those selected IDs in source order. Dropping results
 from a complete report does not turn it into a sample. A standalone report
 with no local results shows local coverage as unavailable. These consistency
