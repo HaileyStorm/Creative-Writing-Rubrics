@@ -79,6 +79,13 @@ could cover every mismatch in at most 21 pairs including the original
 match. All 51 reports recorded identity weight profiles; requiring
 matching weight adjustments changed no decision.
 
+On [73 generated similes from 21 source sentences](../hauser-simile-quality-v1/README.md),
+HAUSER Quality earned .542 within-source credit versus BERTScore large
+.538 and word count .498. Quality minus BERTScore was +.004 [−.179,
++.197] on 74 strict pairs; 27 human ties were excluded. Neither main
+method tied. This new comparator panel has no CWR scores or independent
+repeat grades. A separate 75 candidates remain reserved.
+
 ## At a glance
 
 ### Human alignment, repeatability and saturation
