@@ -27,6 +27,34 @@ not applicable, model or human uncertainty, or a change in an existing verdict.
 The result does not establish a quality ranking, human alignment, independent
 validation or candidate promotion. Stories, prompts and pairs are dependent.
 
+## Could a small set of questions explain the mismatches?
+
+No single set of six questions accounts for all the applicability
+differences in more than **21 of 110 pairs**, including the one pair
+that already matched. The mismatches span 25 questions in 104 distinct
+patterns. This limits what a small wording repair could accomplish if
+all other answers stayed fixed.
+
+| Maximum questions allowed to change | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Best single set for the panel | 1 | 3 | 6 | 11 | 14 | 17 | 21 |
+| Choosing a different set for every pair | 1 | 8 | 15 | 25 | 34 | 48 | 54 |
+
+These are optimistic counts, not a proposed scoring rule. Each pair
+counts only if every differing applicability flag falls in the allowed
+set. Even allowing a different set per pair leaves 56 pairs with more
+than six differences. A change to a shared instruction could affect many
+questions at once and is not covered by this bound. Differences can be
+legitimate. Removing them would not establish human alignment, and the
+[common-assessed projection](../psychdepth-common-assessed-development-v1/README.md)
+already lost reader agreement on this panel.
+
+For the [aggregate](mismatch-budget.json), run
+`python -B mismatch_budget.py <private-frozen-envelope.json> <private-study-root>`
+with the inputs below. The program enumerates unions of mismatch sets;
+an independent enumeration of every subset of up to six of the 25
+questions reproduced all seven maxima. No reader ratings enter the count.
+
 ## Reproduction
 
 With CWR at commit `129ad33455861007afc1b0d23ebab20b91e11794` and the private,

@@ -8,6 +8,14 @@ The [individual-reader extension](../hbq-poetry-confidence-reader-expansion-2026
 
 On [47 same-strategy PsychDepth pairs](../psychdepth-strategy-20261223/README.md), CWR scored .506 against five readers, versus .621 for adapted PDS and .637 for word count. These are retrospective comparisons on previously opened data; no scoring change follows.
 
+PsychDepth's 110 within-prompt comparisons describe observed score
+orders. Only one pair passed the stricter report comparison: the other
+109 differed in applicability. Even with hindsight, [a fixed set of six
+questions](../psychdepth-binary-envelope-applicability-v1/README.md#could-a-small-set-of-questions-explain-the-mismatches)
+could cover every mismatch in at most 21 pairs including the original
+match. All 51 reports recorded identity weight profiles; requiring
+matching weight adjustments changed no decision.
+
 ## At a glance
 
 ### Human alignment, repeatability and saturation
