@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.3 — 2026-12-23
+
+- Reject a chapter identified as the whole-work result and refuse to relabel explicitly mismatched evaluator output.
+- Reconstruct custom composites before rendering or checking readiness. Missing positively weighted scores and stale composites now stop the report. For exact checks against original inputs, use the v4 hierarchical verifier. Historical v2 and v3 verifiers retain their original producer commitments.
+- Include a reproducible repeatability comparison and matched long-form evidence in the source distribution. HBQ-RS remains at 1.2.1; scoring defaults are unchanged.
+
 ## 1.4.2 — 2026-12-23
 
 - Show missing and unassessed repeat judgments even when the first reading passed the question. Separate unanimous criticism from YES/NO conflicts, incomplete comparisons and applicability changes. Each displayed question appears once. Single-reading reports, JSON states and scoring are unchanged.

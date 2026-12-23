@@ -8,8 +8,9 @@ product test succeeded; `Negative` means a proposed claim or treatment failed;
 
 ## Recent reader and revision development evidence
 
-The 1.4.2 source archive includes the comparison table and reproduction
-notes under `evaluation-results/competitor-interim-20261214/`. Three
+The 1.4.3 source archive includes the comparison table, a 41-row
+`repeat-index.csv` and its standard-library generator `repeat_index.py`
+under `evaluation-results/competitor-interim-20261214/`. Three
 results explain why repeatability and discrimination are reported together:
 
 - On 25 Chaudhuri poems, even the best retrospective ordering of six
@@ -23,6 +24,12 @@ results explain why repeatability and discrimination are reported together:
 - On the clean revision story and poem, all 12 fixed-order choices
   repeated. Swapping positions changed six winners. Every switch favored
   the first slot. These are model judgments, not human revision outcomes.
+
+In the separate two-novella pilot, a holistic judge rated 10 of 12
+matched map or summary inputs where every dependency question went
+unassessed. All 12 matched leaf repeats on those restricted inputs were
+repeated abstentions. See `evaluation-results/hbq-longform-representation-supplement-v1/`
+in the source archive for missingness and admission-policy sensitivity.
 
 The [imagery highlights](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/7df8079a6cad7e26b6b4540752278a7a84f23443/evaluation-results/hbq-poetry-image-components-20261223/README.md) selected by two rubric questions did not improve a sensory-word baseline on any of four reader panels (88 of 90 poems usable). All four paired intervals included zero. On [PsychDepth](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/7df8079a6cad7e26b6b4540752278a7a84f23443/evaluation-results/psychdepth-strategy-20261223/README.md), a vote across nine domains improved agreement by .026 only because it declared ties. The 11 actual order reversals slightly reduced agreement.
 
