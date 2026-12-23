@@ -16,6 +16,49 @@ The [initial batching study](../the-part-that-arrives-first-repeatability/README
 
 Count a question pair with two NOs as B and a pair with exactly one NO as D. Recurrence is 2B/(2B+D), treating either run as the starting point. Pooled list overlap is B/(B+D), the ratio of summed intersections to summed unions, not the average of individual list ratios. In the 32-question arm, B=81 and D=66. Of those 66 differences, 64 were NO versus YES and two were NO versus NOT_APPLICABLE. Thus the gap is mostly a change in definite judgment.
 
+## What should a writer keep from two readings?
+
+**Inspect shared criticisms first, but keep the disagreements visible.** In the
+32-question arm, a third reading repeated 195 of 243 shared flags (80.2%).
+It also repeated 96 of 198 flags raised by just one reading (48.5%). Showing
+only shared flags would have hidden 147 of 342 third-reading NOs: 96 flagged
+once and another 51 flagged by neither of the two readings.
+
+For each question, select two of five runs, then compare with one of the three
+remaining runs. “Third” means held out, not later in time. The 30 choices
+reuse the same five readings. Each recurrence column conditions on the first
+two readings; the last column instead asks how much of the third list survives.
+
+| Study | Third NO given two NOs | Third NO given exactly one NO | Third list covered by shared flags |
+|---|---:|---:|---:|
+| Initial, 24 per batch | 273/333 (82.0%) | 120/186 (64.5%) | 64.1% |
+| Initial, single batch | 408/435 (93.8%) | 54/114 (47.4%) | 82.9% |
+| Established v4, 32 per batch | 195/243 (80.2%) | 96/198 (48.5%) | 57.0% |
+| Historical HBQ 1.0.0, six stories | 94.3–96.2% | 44.4–67.1% | 86.9–88.7% |
+| Historical HBQ 1.2.1, five stories | 95.9–97.2% | 47.3–68.7% | 90.5–91.7% |
+
+The last two rows are **outer bounds from public counts**, not confidence
+intervals. Even the lowest possible pooled recurrence for shared flags exceeds
+the upper bound for single flags in each cohort. This does not prove the
+ordering for every story, validate the criticisms, or measure revision gains.
+Exactly one NO includes splits with NOT_APPLICABLE or CANNOT_ASSESS as well
+as YES; those states do not mean the same thing.
+
+For each historical item, count questions with exactly 0 through 5 NOs.
+Keep the reported count of stable NOs, total NOs (L), and NO/NO pairs (B).
+At least the questions with both YES and NO and at most all changing questions
+have 1–4 NOs. Enumerate integer histograms consistent with those constraints.
+Other state-specific constraints are relaxed, so endpoints need not be
+attainable. Sum the per-item minima and maxima of the number of all-NO
+triples (T). Each such triple gives three shared flags with a held-out NO.
+For exactly one flag, each triple containing two NOs has two choices of
+held-out NO, giving 2(3B − 3T) hits. Each NO is held out six times, so shared
+coverage is 3T/(6L). The first three rows also have a direct sequence recount.
+
+[Paired counts](paired.json) · [Reproducer](paired.py). Run
+`python -B evaluation-results/hbq-review-flag-repeatability-20261223/paired.py paired-output.json`
+from the repository root with a fresh output path. No private labels needed.
+
 ## Does a two-of-three rule help?
 
 Select a flag if at least two of three runs say NO. Compare that list to a fourth run excluded from selection. For the one-run baseline, compare one run to a different run. Each rule yields 20 equally weighted choices of selection set and comparison run, exhausting the available splits. The other states never count as NO; an unassessed result does not turn into YES. The comparison run is another model output, not ground truth.

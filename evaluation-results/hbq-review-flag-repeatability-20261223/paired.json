@@ -1,0 +1,196 @@
+{
+  "exact": {
+    "established_v4_32": {
+      "both": {
+        "fraction_of_held_out_no": [
+          0.5701754385964912,
+          0.5701754385964912
+        ],
+        "hits": [
+          195,
+          195
+        ],
+        "positions": 243,
+        "recurrence": [
+          0.8024691358024691,
+          0.8024691358024691
+        ]
+      },
+      "exactly_one": {
+        "fraction_of_held_out_no": [
+          0.2807017543859649,
+          0.2807017543859649
+        ],
+        "hits": [
+          96,
+          96
+        ],
+        "positions": 198,
+        "recurrence": [
+          0.48484848484848486,
+          0.48484848484848486
+        ]
+      },
+      "held_out_no": 342,
+      "no_triples": [
+        65,
+        65
+      ]
+    },
+    "hbq_batched_24": {
+      "both": {
+        "fraction_of_held_out_no": [
+          0.6408450704225352,
+          0.6408450704225352
+        ],
+        "hits": [
+          273,
+          273
+        ],
+        "positions": 333,
+        "recurrence": [
+          0.8198198198198198,
+          0.8198198198198198
+        ]
+      },
+      "exactly_one": {
+        "fraction_of_held_out_no": [
+          0.28169014084507044,
+          0.28169014084507044
+        ],
+        "hits": [
+          120,
+          120
+        ],
+        "positions": 186,
+        "recurrence": [
+          0.6451612903225806,
+          0.6451612903225806
+        ]
+      },
+      "held_out_no": 426,
+      "no_triples": [
+        91,
+        91
+      ]
+    },
+    "hbq_single_batch": {
+      "both": {
+        "fraction_of_held_out_no": [
+          0.8292682926829268,
+          0.8292682926829268
+        ],
+        "hits": [
+          408,
+          408
+        ],
+        "positions": 435,
+        "recurrence": [
+          0.9379310344827586,
+          0.9379310344827586
+        ]
+      },
+      "exactly_one": {
+        "fraction_of_held_out_no": [
+          0.10975609756097561,
+          0.10975609756097561
+        ],
+        "hits": [
+          54,
+          54
+        ],
+        "positions": 114,
+        "recurrence": [
+          0.47368421052631576,
+          0.47368421052631576
+        ]
+      },
+      "held_out_no": 492,
+      "no_triples": [
+        136,
+        136
+      ]
+    }
+  },
+  "outer_bounds": {
+    "original_rubric_v1_0_0": {
+      "both": {
+        "fraction_of_held_out_no": [
+          0.8687293481525984,
+          0.8866025833583658
+        ],
+        "hits": [
+          17352,
+          17709
+        ],
+        "positions": 18405,
+        "recurrence": [
+          0.9427872860635697,
+          0.9621841890790546
+        ]
+      },
+      "exactly_one": {
+        "fraction_of_held_out_no": [
+          0.06969059777711024,
+          0.10543706818864523
+        ],
+        "hits": [
+          1392,
+          2106
+        ],
+        "positions": 3138,
+        "recurrence": [
+          0.4435946462715105,
+          0.6711281070745698
+        ]
+      },
+      "held_out_no": 19974,
+      "no_triples": [
+        5784,
+        5903
+      ]
+    },
+    "v8_rubric_v1_2_1": {
+      "both": {
+        "fraction_of_held_out_no": [
+          0.9045991298943443,
+          0.9167184586699814
+        ],
+        "hits": [
+          17466,
+          17700
+        ],
+        "positions": 18216,
+        "recurrence": [
+          0.9588274044795784,
+          0.97167325428195
+        ]
+      },
+      "exactly_one": {
+        "fraction_of_held_out_no": [
+          0.053449347420758235,
+          0.07768800497203232
+        ],
+        "hits": [
+          1032,
+          1500
+        ],
+        "positions": 2184,
+        "recurrence": [
+          0.4725274725274725,
+          0.6868131868131868
+        ]
+      },
+      "held_out_no": 19308,
+      "no_triples": [
+        5822,
+        5900
+      ]
+    }
+  },
+  "sources": {
+    "hbq-historical-leaf-repeatability-v1/result.json": "cfdf3819e97a5b1ed712b7ab245d7b16fd8aee202d6a065eefc0464aba6cf178",
+    "the-part-that-arrives-first-repeatability/established-v4/results/hbq-leaf-repeatability.json": "91a629730f990dbfbaa30d077abd2baea4143a6202b11ee0877158ab5f40968a",
+    "the-part-that-arrives-first-repeatability/results/leaf-repeatability.json": "852bce7352fab0f6d341c9d9249bf0bd4bf844f4522cbf3f6669188f584b03ae"
+  }
+}
