@@ -19,6 +19,7 @@ PINS = {
     "hbq-imagery-context-cross-v1/result.json": "135aeab181078d6c1c74cdf318f3180a7287029fce8d9c716b561705ddc53c5e",
     "hbq-imagery-detail-cross-v1/result.json": "f09ca7cb2577853336b5733a270186095e9139e3126745566481fed07dc59cd6",
     "hbq-imagery-bridge-v1/results.json": "0bacbf7a21042538da5e2a7391eb16eecdea0c0fdfa0d9edf591a1439083762e",
+    "hbq-imagery-feature-v1/results.json": "7d8d06c38d7976d5c40aa801fcbf4de34b54df6a5ae70d479daa2445bdedfcb0",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
@@ -83,15 +84,49 @@ def image_swaps(source, cohort, arm, axes, n):
                 values.extend((x,y))
                 changes.append(abs(x-y))
             orders.append(tuple(x-y for x,y in zip(*sides)))
-        yield row(source,"Synthetic imagery",cohort,(arm+" " if arm else "")+axis,
-                  "two readings; fixed image",n,n,len(values),values.count(0),values.count(3),
-                  len(orders),sum(a*b>0 for a,b in orders),sum(a*b<0 for a,b in orders),
-                  orders.count((0,0)),sum((a==0)!=(b==0) for a,b in orders),
-                  100*sum(changes)/(3*n),drift_pairs=n)
+        yield image_row(source, cohort, (arm+" " if arm else "")+axis, "fixed image", values, orders, changes)
+
+
+def image_row(source, cohort, method, design, values, orders, changes):
+    n = len(changes)
+    return row(source,"Synthetic imagery",cohort,method,
+               "two readings; "+design,n,n,len(values),values.count(0),values.count(3),
+               len(orders),sum(a*b>0 for a,b in orders),sum(a*b<0 for a,b in orders),
+               orders.count((0,0)),sum((a==0)!=(b==0) for a,b in orders),
+               100*sum(changes)/(3*n),drift_pairs=n)
+
+
+def fixed_object(source):
+    records = load(source)["rows"]
+    if len(records) != 48:
+        raise ValueError("Incomplete sensory feature experiment")
+    for arm in ("remove", "bridge"):
+        cells = {}
+        for r in records:
+            t,b,c,i,method = r["slot"]
+            if method == arm:
+                cells[b,c,i,t] = r
+        for axis in ("role", "vivid"):
+            orders, changes, values = [], [], []
+            for b in range(2):
+                for c in range(2):
+                    scores = []
+                    for i in (c,1-c,2):
+                        x,y = [cells[b,c,i,t] for t in (0,1)]
+                        if x["prompt_sha256"] != y["prompt_sha256"]:
+                            raise ValueError("Feature prompt changed")
+                        pair = x["result"][axis], y["result"][axis]
+                        values.extend(pair)
+                        changes.append(abs(pair[0]-pair[1]))
+                        scores.append(pair)
+                    # Role contrasts two details; vividness compares each with plain.
+                    for left,right in ([(0,1)] if axis=="role" else [(0,2),(1,2)]):
+                        orders.append(tuple(x-y for x,y in zip(scores[left],scores[right])))
+            yield image_row(source, "fixed object", arm+" "+axis, "fixed context", values, orders, changes)
 
 
 def rows():
-    cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge = PINS
+    cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -195,6 +230,7 @@ def rows():
     yield from image_swaps(detail, "ending swaps by detail", "", ("clarity","use"), 24)
     for arm in ("remove","bridge"):
         yield from image_swaps(bridge, "fresh line swaps", arm, ("vivid","role"), 8)
+    yield from fixed_object(feature)
 
 
 if __name__=="__main__":

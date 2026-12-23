@@ -1,32 +1,32 @@
 {
   "prefix": {
-    "directories": 95,
+    "directories": 98,
     "first": 35,
     "historical_not_adjudicated": 4881,
     "hold_snapshot": "3dc6dfd6b56648520722df679dacdfa90e08ad628fbf061c2a90648c2ae62d85",
     "holds": 21,
     "holds_with_latest_link": 18,
     "holds_without_latest_link": 3,
-    "last": 5401,
+    "last": 5505,
     "links": {
       "prior": 49,
       "prior_commit_sha256": 10,
       "prior_position_sha256": 1,
-      "prior_sha256": 5306
+      "prior_sha256": 5410
     },
     "predecessor_position": 34,
     "predecessor_state": "COMMITTED_NO_PROVIDER",
-    "reservations": 5367,
-    "snapshot": "fe2c9e7b8fb95c95d99a863362e47459ecb7b25a1ffa7ad293d5d0efc391efb5"
+    "reservations": 5471,
+    "snapshot": "48f29aa1d9ec1a177ca7161e69fb8923c7ad359cf8aa8e2114b8675825ec3be6"
   },
   "recent": {
-    "completed": 486,
-    "distinct_messages": 379,
-    "distinct_prompts": 255,
-    "distinct_sessions": 486,
+    "completed": 590,
+    "distinct_messages": 479,
+    "distinct_prompts": 319,
+    "distinct_sessions": 590,
     "prompt_multiplicity": {
-      "1": 24,
-      "2": 231
+      "1": 48,
+      "2": 271
     },
     "studies": {
       "context_cross": {
@@ -64,6 +64,30 @@
         "last": 5134,
         "terminal": "83173af35a1739ff06ecec7b48e52a88fc3be2985696a05d0a56c452724db7bb"
       },
+      "imagery_bridge": {
+        "arms": {
+          "bridge": 24,
+          "remove": 16
+        },
+        "binary_states": {},
+        "completed": 40,
+        "distinct_prompts": 24,
+        "first": 5418,
+        "last": 5457,
+        "terminal": "1fecee1d254716d447ca8d2fb5c3fb3f6676d6d60a26636c45a57244cb2f8957"
+      },
+      "imagery_feature": {
+        "arms": {
+          "bridge": 24,
+          "remove": 24
+        },
+        "binary_states": {},
+        "completed": 48,
+        "distinct_prompts": 24,
+        "first": 5458,
+        "last": 5505,
+        "terminal": "9f3110b81e1ca8a972514eb352c51bd360308807100a2d66e6e390740705b6cb"
+      },
       "imagery_repeat": {
         "arms": {
           "cwr": 41,
@@ -80,6 +104,18 @@
         "first": 5135,
         "last": 5257,
         "terminal": "75c44ec5f3e6d35011fea2c1f008bed5bd1956428567cde0bc019dba3f357337"
+      },
+      "imagery_swap": {
+        "arms": {
+          "old": 8,
+          "split": 8
+        },
+        "binary_states": {},
+        "completed": 16,
+        "distinct_prompts": 16,
+        "first": 5402,
+        "last": 5417,
+        "terminal": "62b28f0c13f8692bd20ee786fc5f4919f92d533d5faa751a864d652631e35440"
       },
       "poetry_probe": {
         "arms": {},

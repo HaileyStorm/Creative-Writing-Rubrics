@@ -64,3 +64,7 @@ Synthetic imagery,fresh line swaps,remove vivid,two readings; fixed image,8,8,16
 Synthetic imagery,fresh line swaps,remove role,two readings; fixed image,8,8,16,2,4,4,2,0,2,0,0.0,,,,,,,8,,,,,,,,hbq-imagery-bridge-v1/results.json
 Synthetic imagery,fresh line swaps,bridge vivid,two readings; fixed image,8,8,16,0,16,4,0,0,4,0,0.0,,,,,,,8,,,,,,,,hbq-imagery-bridge-v1/results.json
 Synthetic imagery,fresh line swaps,bridge role,two readings; fixed image,8,8,16,2,6,4,3,0,1,0,0.0,,,,,,,8,,,,,,,,hbq-imagery-bridge-v1/results.json
+Synthetic imagery,fixed object,remove role,two readings; fixed context,12,12,24,0,13,4,1,0,2,1,2.7777777777777777,,,,,,,12,,,,,,,,hbq-imagery-feature-v1/results.json
+Synthetic imagery,fixed object,remove vivid,two readings; fixed context,12,12,24,0,16,8,8,0,0,0,0.0,,,,,,,12,,,,,,,,hbq-imagery-feature-v1/results.json
+Synthetic imagery,fixed object,bridge role,two readings; fixed context,12,12,24,0,8,4,4,0,0,0,5.555555555555555,,,,,,,12,,,,,,,,hbq-imagery-feature-v1/results.json
+Synthetic imagery,fixed object,bridge vivid,two readings; fixed context,12,12,24,0,16,8,8,0,0,0,0.0,,,,,,,12,,,,,,,,hbq-imagery-feature-v1/results.json

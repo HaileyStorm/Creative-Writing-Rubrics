@@ -1,5 +1,9 @@
 # Can the judge explain how the image supports the inference?
 
+The [same-object follow-up](../hbq-imagery-feature-v1/README.md)
+found a repeatable distinction between details in four synthetic
+contexts, with greater numeric drift than removal alone.
+
 **Advance the contribution prompt to further testing only.** On four
 fresh lines, asking what a particular sensory feature implies preserved
 the intended ranking on both readings for **three**, versus **two**

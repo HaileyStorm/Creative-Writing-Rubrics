@@ -20,7 +20,11 @@ STUDIES = {
     5282: ("detail_cross", 48, "2aafeaac62c00add18087d6c7d5820a7daf9426af8308f72d559a0a8773f834e"),
     5330: ("revision_triples", 48, "47f48f55f9b37cda0619348a91d4b542549528d768b85a8fc5ebf7f4457a68eb"),
     5378: ("revision_targets", 24, "26ca3e3c0624b46178a6575fb2bb3bf8647eb413ad60c14ef54548bb409b4b83"),
+    5402: ("imagery_swap", 16, "62b28f0c13f8692bd20ee786fc5f4919f92d533d5faa751a864d652631e35440"),
+    5418: ("imagery_bridge", 40, "1fecee1d254716d447ca8d2fb5c3fb3f6676d6d60a26636c45a57244cb2f8957"),
+    5458: ("imagery_feature", 48, "9f3110b81e1ca8a972514eb352c51bd360308807100a2d66e6e390740705b6cb"),
 }
+LAST = max(first+n-1 for first, (_,n,_) in STUDIES.items())
 
 
 def need(ok, label):
@@ -45,12 +49,12 @@ def inventory(root):
             continue
         for p in d.glob("capacity*.json"):
             match = re.fullmatch(r"capacity(\d+)-.*\.json", p.name)
-            if not match or not 35 <= (i := int(match[1])) <= 5401:
+            if not match or not 35 <= (i := int(match[1])) <= LAST:
                 continue
             need(i not in records, "Duplicate reservation")
             raw = p.read_bytes()
             records[i] = (p, digest(raw), len(raw), json.loads(raw))
-    need(sorted(records) == list(range(35,5402)), "Incomplete prefix")
+    need(sorted(records) == list(range(35,LAST+1)), "Incomplete prefix")
     links = Counter()
     lines = []
     for i,(path,h,size,r) in sorted(records.items()):
@@ -62,7 +66,10 @@ def inventory(root):
             expected = dict(bytes=length,sha256=previous) if key=="prior" else previous
             need(r[key] == expected, "Broken predecessor")
             links[key] += 1
-    need(digest("".join(lines).encode()) == PREFIX, "Reservation snapshot changed")
+    need(digest("".join(lines[:5401-35+1]).encode()) == PREFIX, "Historical reservation snapshot changed")
+    snapshot = digest("".join(lines).encode())
+    need(snapshot == "48f29aa1d9ec1a177ca7161e69fb8923c7ad359cf8aa8e2114b8675825ec3be6",
+         "Extended reservation snapshot changed")
     anchor = root/"psychdepth-after-two-stops-20261204/cases005-061-v1/capacity34/allocation"
     commit = read(anchor/"commit.json", records[35][3]["prior_commit_sha256"])
     intent = read(anchor/"intent.json", commit["intent_sha256"])
@@ -81,7 +88,7 @@ def inventory(root):
             tail = r["latest_allocated_position"]
             need(records[tail["position"]][1] == tail["sha256"], "Hold tail mismatch")
             linked += 1
-    return records, dict(snapshot=PREFIX, first=35, last=5401, reservations=len(records),
+    return records, dict(snapshot=snapshot, first=35, last=LAST, reservations=len(records),
                          directories=len(folders), links=links, holds=len(held), hold_snapshot=HOLDS,
                          holds_with_latest_link=linked, holds_without_latest_link=len(held)-linked,
                          predecessor_position=34, predecessor_state=commit["state"],
@@ -112,6 +119,14 @@ def image(case, r, h, states, projection):
     return cwd,read(cwd/"provider.json",seal["provider_sha256"]),seal["response_sha256"],None
 
 
+def public_scores(name, pin, count):
+    study = "hbq-" + name.replace("_","-") + "-v1"
+    path = Path(__file__).resolve().parents[1]/study/"results.json"
+    data = json.loads(path.read_bytes())
+    need(data["terminal_sha256"] == pin and len(data["rows"]) == count, "Public run differs")
+    return data
+
+
 def recent(records, projections):
     sessions, prompts, messages, output = set(), Counter(), Counter(), {}
     for first,(name,n,pin) in STUDIES.items():
@@ -122,6 +137,7 @@ def recent(records, projections):
              and terminal["old_positions_released"] is False, "Unexpected terminal state")
         end = records[first+n-1][1]
         is_image = first in IMAGES
+        public = public_scores(name,pin,n) if first >= 5402 else None
         if is_image:
             file, commitment = IMAGES[first]
             projection = read(projections/file,commitment)
@@ -163,6 +179,14 @@ def recent(records, projections):
             path = cwd/"responses/batch-0001.attempt-0001.message.json"
             need((cwd/a["path"]).resolve() == path.resolve() and path.stat().st_size == a["bytes"]
                  and digest(path.read_bytes()) == response == a["sha256"], "Response mismatch")
+            if public:
+                row = public["rows"][offset]
+                value = json.loads(path.read_bytes())
+                value.pop("reason",None)
+                need(public["plan"] == r["plan_sha256"] and row["slot"] == r["slot"]
+                     and row["prompt_sha256"] == r["prompt_sha256"] and row["result"] == value,
+                     "Published score does not match receipt")
+                arms[r["slot"][-1]] += 1
             sessions.add(session)
             messages[response] += 1
             local[r["prompt_sha256"]] += 1

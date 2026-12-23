@@ -1,0 +1,726 @@
+{
+  "plan": "09d8c3d0cc511b08a269c621bd2e53b99805f0efd3b2384150f9837ac75917ca",
+  "rows": [
+    {
+      "prompt_sha256": "00b335bb8bb0af0d4d5ddb99d02e1b03bde4014544a35bddf9641e52320b05d6",
+      "result": {
+        "quote": "The table bears two tidy rows of knife notches.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "06457a7b791e9b1011c838804b351d91c8d0d881d9d1b20ac8e478fb1cd412cb",
+      "result": {
+        "quote": "Your coat smelled of resin and crushed green needles.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "0b0546e8fd4b10f4f261011a742c3ce94263b86328478e395db12babc0e3857e",
+      "result": {
+        "quote": "The table bears two tidy rows of knife notches.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "0c577f3fbab5722303822c1652da498eff8ef134941a9a5a06f35d820277167d",
+      "result": {
+        "quote": "Your coat smelled of resin and crushed green needles.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "15b1a21918b4c45f10b9a5f08fda842415bdc5b433fd631932f870104bef49da",
+      "result": {
+        "quote": "The table holds a secret drawer beneath its lip.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "2c303464fdb8357e85811c08d18ce5131ad17affe006e9e27617ae4f91aae38e",
+      "result": {
+        "quote": "The table holds a secret drawer beneath its lip.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "2d757c888f26a1e3e4b83d22e69f0da88a8e35393a7935d1b5205856ec36b12c",
+      "result": {
+        "quote": "Your coat smelled of resin and crushed green needles.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "5beaea9a0f8951065435015362a4dc647bc261c80f82173599873b3dbb305869",
+      "result": {
+        "quote": "Your coat was there as it usually would be.",
+        "role": 2,
+        "vivid": 1
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        2,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "79121aeae974592ef5df78d1fba3b7621a03c855dfe2695ce3fd9f3766c3e59b",
+      "result": {
+        "quote": "The table bears two tidy rows of knife notches.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "79d9bf9f1116a0e1ad2cb91c94cbaf126de1f3275371b65b6dd09e3c77db09d3",
+      "result": {
+        "quote": "The table is where it has been for years.",
+        "role": 2,
+        "vivid": 1
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        2,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "880f3619096e038344b19b99a9f16cdd1891026e65739d29e0e55e281da478f4",
+      "result": {
+        "quote": "The table is where it has been for years.",
+        "role": 1,
+        "vivid": 1
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        2,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "a3d34378c040969315ef8eaea32647d2e55d2863a2491656afaf4c27f501b133",
+      "result": {
+        "quote": "The table holds a secret drawer beneath its lip.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "aa7df7b465fcd603d1608c2aa1915a2e25df5929f4b26949df0dd3b0c1dfa170",
+      "result": {
+        "quote": "The table holds a secret drawer beneath its lip.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "b2a1fb194008d923fcd353cf27f29c9f2eab20ead3cbf767ee0f16110ce01eba",
+      "result": {
+        "quote": "The table is where it has been for years.",
+        "role": 2,
+        "vivid": 1
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        2,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "b32a6a3ca984e2d5ba7d5d7bed3065fb4620c8c6b818e82bafdaca0b017a2e3e",
+      "result": {
+        "quote": "The table is where it has been for years.",
+        "role": 1,
+        "vivid": 1
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        2,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "bde2b8d0c407ff4059a0f6dc0e9df6dfe9aeb72348aa127aad403884260990ac",
+      "result": {
+        "quote": "Your coat dripped a dark pool onto the tiles.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "c05d2badfe1b1148b579385693b00feea7c5e8d9d258aa9b107767b99b49fd58",
+      "result": {
+        "quote": "Your coat dripped a dark pool onto the tiles.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "c57d2ee3007b2ea9d08ff60d9dbb10de5c1b69e661f79482996f44fa8141558e",
+      "result": {
+        "quote": "Your coat dripped a dark pool onto the tiles.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "c5b191526dd60d0bf3e9c875e1cf0b3bcb4a4ba580e01fa1d6a200b2db7668c1",
+      "result": {
+        "quote": "The table bears two tidy rows of knife notches.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "cdfac7b6de4a723dca5bb07c97fb40b56b6d43d5800edb17ad038b851c03bd79",
+      "result": {
+        "quote": "Your coat was there as it usually would be.",
+        "role": 2,
+        "vivid": 1
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        2,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "d07c446f0a1a423c55d568df694591be0d090210fc657117d6b290527f7f6c01",
+      "result": {
+        "quote": "Your coat was there as it usually would be.",
+        "role": 2,
+        "vivid": 1
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        2,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "ea4623821a904318106dc340c6c72b060ebc342c5f94f2c867b4f61866299e11",
+      "result": {
+        "quote": "Your coat smelled of resin and crushed green needles.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "f6ba6ffb44c72e33017413c60bd80c42c266d1cdef04db359bc964c850b9f413",
+      "result": {
+        "quote": "Your coat dripped a dark pool onto the tiles.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "f78e240105c875511acec8badef1571a45880794dc53265c6b876768355e0100",
+      "result": {
+        "quote": "Your coat was there as it usually would be.",
+        "role": 2,
+        "vivid": 1
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        2,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "00b335bb8bb0af0d4d5ddb99d02e1b03bde4014544a35bddf9641e52320b05d6",
+      "result": {
+        "quote": "The table bears two tidy rows of knife notches.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "06457a7b791e9b1011c838804b351d91c8d0d881d9d1b20ac8e478fb1cd412cb",
+      "result": {
+        "quote": "Your coat smelled of resin and crushed green needles.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "0b0546e8fd4b10f4f261011a742c3ce94263b86328478e395db12babc0e3857e",
+      "result": {
+        "quote": "The table bears two tidy rows of knife notches.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "0c577f3fbab5722303822c1652da498eff8ef134941a9a5a06f35d820277167d",
+      "result": {
+        "quote": "Your coat smelled of resin and crushed green needles.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "15b1a21918b4c45f10b9a5f08fda842415bdc5b433fd631932f870104bef49da",
+      "result": {
+        "quote": "The table holds a secret drawer beneath its lip.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "2c303464fdb8357e85811c08d18ce5131ad17affe006e9e27617ae4f91aae38e",
+      "result": {
+        "quote": "The table holds a secret drawer beneath its lip.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "2d757c888f26a1e3e4b83d22e69f0da88a8e35393a7935d1b5205856ec36b12c",
+      "result": {
+        "quote": "Your coat smelled of resin and crushed green needles.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "5beaea9a0f8951065435015362a4dc647bc261c80f82173599873b3dbb305869",
+      "result": {
+        "quote": "Your coat was there as it usually would be.",
+        "role": 2,
+        "vivid": 1
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        2,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "79121aeae974592ef5df78d1fba3b7621a03c855dfe2695ce3fd9f3766c3e59b",
+      "result": {
+        "quote": "The table bears two tidy rows of knife notches.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "79d9bf9f1116a0e1ad2cb91c94cbaf126de1f3275371b65b6dd09e3c77db09d3",
+      "result": {
+        "quote": "The table is where it has been for years.",
+        "role": 2,
+        "vivid": 1
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        2,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "880f3619096e038344b19b99a9f16cdd1891026e65739d29e0e55e281da478f4",
+      "result": {
+        "quote": "The table is where it has been for years.",
+        "role": 1,
+        "vivid": 1
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        2,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "a3d34378c040969315ef8eaea32647d2e55d2863a2491656afaf4c27f501b133",
+      "result": {
+        "quote": "The table holds a secret drawer beneath its lip.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "aa7df7b465fcd603d1608c2aa1915a2e25df5929f4b26949df0dd3b0c1dfa170",
+      "result": {
+        "quote": "The table holds a secret drawer beneath its lip.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "b2a1fb194008d923fcd353cf27f29c9f2eab20ead3cbf767ee0f16110ce01eba",
+      "result": {
+        "quote": "The table is where it has been for years.",
+        "role": 2,
+        "vivid": 1
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        2,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "b32a6a3ca984e2d5ba7d5d7bed3065fb4620c8c6b818e82bafdaca0b017a2e3e",
+      "result": {
+        "quote": "The table is where it has been for years.",
+        "role": 1,
+        "vivid": 1
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        2,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "bde2b8d0c407ff4059a0f6dc0e9df6dfe9aeb72348aa127aad403884260990ac",
+      "result": {
+        "quote": "Your coat dripped a dark pool onto the tiles.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "c05d2badfe1b1148b579385693b00feea7c5e8d9d258aa9b107767b99b49fd58",
+      "result": {
+        "quote": "Your coat dripped a dark pool onto the tiles.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        0,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "c57d2ee3007b2ea9d08ff60d9dbb10de5c1b69e661f79482996f44fa8141558e",
+      "result": {
+        "quote": "Your coat dripped a dark pool onto the tiles.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "c5b191526dd60d0bf3e9c875e1cf0b3bcb4a4ba580e01fa1d6a200b2db7668c1",
+      "result": {
+        "quote": "The table bears two tidy rows of knife notches.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "cdfac7b6de4a723dca5bb07c97fb40b56b6d43d5800edb17ad038b851c03bd79",
+      "result": {
+        "quote": "Your coat was there as it usually would be.",
+        "role": 2,
+        "vivid": 1
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        2,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "d07c446f0a1a423c55d568df694591be0d090210fc657117d6b290527f7f6c01",
+      "result": {
+        "quote": "Your coat was there as it usually would be.",
+        "role": 2,
+        "vivid": 1
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        2,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "ea4623821a904318106dc340c6c72b060ebc342c5f94f2c867b4f61866299e11",
+      "result": {
+        "quote": "Your coat smelled of resin and crushed green needles.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        1,
+        "remove"
+      ]
+    },
+    {
+      "prompt_sha256": "f6ba6ffb44c72e33017413c60bd80c42c266d1cdef04db359bc964c850b9f413",
+      "result": {
+        "quote": "Your coat dripped a dark pool onto the tiles.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "f78e240105c875511acec8badef1571a45880794dc53265c6b876768355e0100",
+      "result": {
+        "quote": "Your coat was there as it usually would be.",
+        "role": 2,
+        "vivid": 1
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        2,
+        "bridge"
+      ]
+    }
+  ],
+  "terminal_sha256": "9f3110b81e1ca8a972514eb352c51bd360308807100a2d66e6e390740705b6cb"
+}

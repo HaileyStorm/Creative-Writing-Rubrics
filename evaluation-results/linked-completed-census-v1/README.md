@@ -1,10 +1,10 @@
 # Partial census of completed study records
 
-## Reservation chain and seven recent runs
+## Reservation chain and ten recent runs
 
-The [new snapshot](capacity-prefix.json) covers **5,367 reservation
-records**, positions 35–5401 across 95 study directories. These are not
-5,367 completed judgments. Every consecutive predecessor hash matches.
+The [new snapshot](capacity-prefix.json) covers **5,471 reservation
+records**, positions 35–5505 across 98 study directories. These are not
+5,471 completed judgments. Every consecutive predecessor hash matches.
 Position 35 also links to the separate position 34 commit and its intent.
 That commit says `COMMITTED_NO_PROVIDER`; it does not establish what
 happened after allocation. Positions 1–33 are outside this check.
@@ -18,12 +18,15 @@ happened after allocation. Positions 1–33 are outside this check.
 | [Detail cross](../hbq-imagery-detail-cross-v1/README.md) | 5282–5329 | 48 | 24 |
 | [Revision triples](../hbq-revision-triples-v1/README.md) | 5330–5377 | 48 | 24 |
 | [Revision targets](../hbq-revision-targets-v1/README.md) | 5378–5401 | 24 | 24 |
+| [Imagery swap](../hbq-imagery-swap-v1/README.md) | 5402–5417 | 16 | 16 |
+| [Imagery inference](../hbq-imagery-bridge-v1/README.md) | 5418–5457 | 40 | 24 |
+| [Same-object imagery](../hbq-imagery-feature-v1/README.md) | 5458–5505 | 48 | 24 |
 
-The 486 locally completed positions have 486 distinct recorded sessions
-but only 379 distinct response byte strings and 255 distinct prompt hashes.
-231 prompts occurred twice; 24 occurred once. The imagery runs share
+The 590 locally completed positions have 590 distinct recorded sessions
+but only 479 distinct response byte strings and 319 distinct prompt hashes.
+271 prompts occurred twice; 48 occurred once. The two 123-call runs share
 their prompts. Content deduplication would discard planned observations.
-The two imagery runs include 82 six-question CWR requests with 466 YES,
+The two 123-call runs include 82 six-question CWR requests with 466 YES,
 10 NO and 16 not applicable answers. These 492 answers are not 492 calls.
 
 The remaining 4,881 earlier reservations receive no completion inference
@@ -39,6 +42,8 @@ non-fixture study directories, numbered capacity files in range and
 one-level hold markers in those directories. A changed snapshot fails
 closed. The recent join checks terminal and response commitments, schema
 bytes, admission or completion markers and recorded Sol/high sessions.
+For the final three runs it checks the public slots, prompt hashes
+and projected scores against saved reservations and response files.
 A separate traversal of saved response files matched session, byte,
 prompt-frequency and verdict totals. This relies on prior study-specific
 replays; it does not reauthenticate providers, establish current scoring

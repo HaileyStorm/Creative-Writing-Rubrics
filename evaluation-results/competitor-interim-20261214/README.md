@@ -21,6 +21,12 @@ preserved the intended contribution ranking on 3/4 fresh lines versus
 ceiling on 16/16 readings. The one extra distinction was about literal
 evidence; no human reference or general advantage follows.
 
+With [the same object in each version](../hbq-imagery-feature-v1/README.md),
+the feature check favored the intended detail on both readings in 4/4
+contexts versus 1/4 for removal. Its role scores changed more often
+(2/12 vs 1/12), and both arms gave all detailed lines maximum vividness.
+The gain is limited to two constructed blocks with no reader reference.
+
 **[Same-judge repeat](../hbq-graded-imagery-41-20261223/README.md#second-reading).**
 Direct kept 566/820 strict orders versus graded 359, CWR 79 and
 confidence 720. Of 779 reader comparisons, direct was right/wrong twice
@@ -154,7 +160,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 65 rows from eleven public result files with Python 3.10+ in this directory:
+all 69 rows from twelve public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
@@ -173,7 +179,10 @@ the same study, cohort and design. The rows share grades and items.
   takes precedence over an intermittent tie. The synthetic poetry rows use only
   within-form pairs and include changes of recorded settings. HANNA uses
   every pair of grades or every disjoint pair of two-grade means.
-- Synthetic imagery holds the image fixed and compares its two contexts.
+- Synthetic imagery rows labeled “fixed context” compare two details
+  for role (four contrasts) and each detail with the plain line for
+  vividness (eight contrasts). Drift and endpoints cover all 12 poems.
+  Other synthetic imagery rows hold the image fixed across two contexts.
   Counts are per poem for drift and endpoints, per image for rank changes.
   Stable strict includes either direction. In the [ending swaps](../hbq-imagery-context-cross-v1/README.md)
   use preserved all six intended distinctions. When [detail varied](../hbq-imagery-detail-cross-v1/README.md),
