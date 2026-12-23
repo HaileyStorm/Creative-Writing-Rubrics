@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.6 — 2026-12-23
+
+- Add `--require-matching-weight-audit` to saved-score comparisons. It can detect adjustments that round to identical displayed question weights. The optional check requires usable audits on both sides. Historical rankings and HBQ-RS 1.2.1 scoring defaults are unchanged.
+- Report three-cycle comparisons for synthetic stories, segments and poems, bounds on repeated assessed judgments in QPC24, and limits of six-question applicability changes on PsychDepth. The imagery reader comparison did not establish a reliable reader-specific advantage.
+
 ## 1.4.5 — 2026-12-23
 
 - Reject conflicting control and score labels in long-form reports and saved readiness. A score marked `SCORED` must have an observation. Historical reports without a status label remain readable.
