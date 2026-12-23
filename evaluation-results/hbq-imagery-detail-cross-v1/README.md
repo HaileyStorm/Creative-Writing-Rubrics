@@ -5,6 +5,56 @@
 Synthetic development only. The [earlier experiment](../hbq-imagery-context-cross-v1/README.md)
 found a use effect but every clarity score hit the ceiling.
 
+**Four of six objects passed; do not advance to transfer testing.**
+The judge distinguished detailed from plain openings in all 24 comparisons
+and never changed clarity when only the ending changed. Intended endings
+beat swaps on use 20 times, tied four times and never lost. The clock and
+pear tree failed the requirement that the contrast hold on both readings.
+
+| Object | Plain opening: intended − swapped use, first / repeat | Detailed opening: first / repeat | Pass |
+|---|---:|---:|---|
+| Mirror | 2 / 2 | 2 / 2 | Yes |
+| Clock | 0 / 0 | 1 / 0 | No |
+| Pear tree | 2 / 2 | 0 / 2 | No |
+| Clothesline | 2 / 2 | 2 / 2 | Yes |
+| Pencil | 3 / 3 | 3 / 3 | Yes |
+| Compass | 1 / 1 | 2 / 2 | Yes |
+
+**What went wrong?** A swap can still work. In three readings the judge
+treated the clock as a third presence whose glass could be covered,
+leaving the siblings alone. That ending was written for the mirror.
+On the first detailed pear-tree reading, the judge saw the hanging fruit
+as parallel to the laundry and gave both endings 2: picking fruit used
+the tree but did not require the pears' particular color or shape. These
+are post-result interpretations of model explanations, not human labels
+or proof of error. Dependence on the object and dependence on its
+specific sensory properties are different tests.
+
+| Contrast (0–3) | Higher / tied / lower | Mean difference | Range omitting one block |
+|---|---:|---:|---:|
+| Clarity: detailed − plain | 24 / 0 / 0 | +2.000 | +2 to +2 |
+| Clarity: intended − swapped | 0 / 24 / 0 | 0 | 0 to 0 |
+| Use: intended − swapped | 20 / 4 / 0 | +1.708 | +1.438 to +2.000 |
+| Use: detailed − plain | 1 / 19 / 4 | −.125 | −.188 to −.063 |
+
+Each row counts 12 paired comparisons twice. The large clarity contrast
+is between two deliberately different styles: plain openings always got
+1, detailed openings always got 3. It does not demonstrate fine resolution
+among vivid images. The plain versions can also add relational cues
+such as ownership or company; matching length does not isolate detail.
+
+| Axis | Counts at 0 / 1 / 2 / 3, first → repeat | Unchanged / 24 | Mean absolute drift | Same strict order / reversed / tied twice / became tied / tie broken |
+|---|---|---:|---:|---:|
+| Clarity | 0 / 12 / 0 / 12 → 0 / 12 / 0 / 12 | 24 | 0 | 144 / 0 / 132 / 0 / 0 |
+| Use | 2 / 6 / 4 / 12 → 2 / 7 / 1 / 14 | 21 | .125 | 158 / 0 / 83 / 30 / 5 |
+
+All 48 sessions completed without retry. Local replay verified distinct
+sessions, schedule, prompts, allocations and response bindings; it does
+not authenticate the backend. Run `python -B analyze.py result.json` here
+to reproduce the decision from [scores](result.json). A separate recount
+verified all contrasts, omission means, drift and rank counts. The score
+projection excludes private native records and explanations.
+
 ## Before grading
 
 Three new AI-written blocks have two objects each. Cross a plain or

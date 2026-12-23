@@ -8,6 +8,13 @@ product test succeeded; `Negative` means a proposed claim or treatment failed;
 
 ## Recent reader and revision development evidence
 
+On [24 synthetic poems](../evaluation-results/hbq-imagery-detail-cross-v1/README.md),
+varying both sensory detail and the ending exposed a limit of the
+two-rating probe. Clarity separated every plain and detailed version
+but used just two values. Four of six objects met the joint repeat
+rule; the clock and pear tree did not. Some swapped endings also made
+sense. No reader or revision advantage follows.
+
 After 1.4.6 the [repeat index](../evaluation-results/competitor-interim-20261214/README.md)
 grew to 51 rows. On [41 poems](../evaluation-results/hbq-graded-imagery-41-20261223/README.md#second-reading),
 graded imagery improved first-pass reader agreement over six CWR questions

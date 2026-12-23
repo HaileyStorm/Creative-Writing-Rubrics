@@ -43,6 +43,14 @@ matching weight adjustments changed no decision.
 
 ### Human alignment, repeatability and saturation
 
+The [harder 24-poem imagery test](../hbq-imagery-detail-cross-v1/README.md)
+passed four of six objects, below the five required. Clarity separated
+all matched-length opening edits but used only grades 1 and 3. Ending
+dependence favored the intended ending in 20/24 contrasts and tied four.
+It preserved 158/276 strict orders with 83 persistent ties, 35 tie
+changes and no reversals; 12 → 14 of 24 scores reached ceiling.
+Synthetic only; no transfer recommendation.
+
 On [12 crossed synthetic poems](../hbq-imagery-context-cross-v1/README.md),
 ending dependence distinguished all six intended endings from swaps
 twice, preserving 45/66 strict orders with 21 persistent ties. Clarity
