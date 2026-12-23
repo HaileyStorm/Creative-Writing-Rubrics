@@ -98,6 +98,43 @@ complement for NO. The six include diction, figurative language,
 compression and cliché. Compact image relations is a distinct 1–5
 dimension, not a direct vividness or effectiveness rating.
 
+### Would ignoring small confidence gaps help?
+
+**Do not adopt a fixed margin.** Count a pair as tied whenever its absolute
+gap on the 0–100 projection is at most the margin. This changes pair decisions,
+not the scores, endpoints or drift. Such ties need not be transitive. A
+one-point margin eliminated two-question reversals but left just three
+stable ranks; six pairs now alternated between a tie and a strict order.
+
+| Projection | Margin | Stable / reversed / sometimes tied / always tied (10 synthetic pairs) | Chaudhuri | Porter–Machery | Sensory | Expansion |
+|---|---:|---:|---:|---:|---:|---:|
+| Two | 0 | 5 / 3 / 2 / 0 | .6488 | .3556 | .6766 | .6101 |
+| Two | 1 | 3 / 0 / 6 / 1 | .6647 | .3444 | .6481 | .6021 |
+| Two | 2 | 1 / 0 / 4 / 5 | .6548 | .3222 | .6125 | .5676 |
+| Two | 5 | 0 / 0 / 0 / 10 | .5734 | .3556 | .5185 | .5133 |
+| Six | 0 | 6 / 4 / 0 / 0 | .5418 | .3111 | .6923 | .5915 |
+| Six | 1 | 4 / 2 / 4 / 0 | .5385 | .2889 | .6724 | .5875 |
+| Six | 2 | 4 / 1 / 4 / 1 | .5368 | .2778 | .6538 | .5822 |
+| Six | 5 | 4 / 0 / 0 / 6 | .4849 | .2556 | .6040 | .5332 |
+
+The last four columns are ordering credit (half for ties) on **separate**
+[exposed reader panels](../hbq-poetry-image-components-20261223/README.md).
+Two questions require both assessed, leaving 23/25 Chaudhuri poems
+(252 strict reader pairs); six use all 25 (299). Other panels use 10,
+27 and 28 poems (45, 351 and 377 pairs). On sensory, the one-point
+six-question rule erased 37 correct orders and hid 23 errors: −.0199
+credit, paired 95% range [−.066, .023]. On Chaudhuri the two-question
+rule erased 25 correct and hid 33 errors: +.0159 [−.035, .071].
+All twelve nonzero six-question changes were negative in these samples.
+
+[Counts and intervals](confidence-margin.json) use 4,000 within-panel
+poem bootstrap draws conditional on reader means and saved judgments.
+The margins are exploratory, not selected on a held-out set. The synthetic
+comparisons have the same configuration and reuse limitations above;
+they cannot quantify repeatability on reader-rated poems. Run
+`python -B confidence_margin.py LIVE STUDIES REPORT` with the reader
+study roots and retained closed poetry report.
+
 ### Full scores on the common three-cycle subset
 
 Of twelve sentinels, HBQ and POEMetric each cover nine across all cycles,

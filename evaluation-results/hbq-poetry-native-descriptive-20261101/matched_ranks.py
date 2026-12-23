@@ -50,7 +50,7 @@ def summary(ids, form, scores, scales, configs):
     return out
 
 
-def analyze(report):
+def profiles(report):
     form, scores, configs = {}, {}, {}
     for r in report["per_artifact_hbq_repeatability"]:
         cfg = r["contract_and_configuration"]
@@ -83,6 +83,11 @@ def analyze(report):
         scores[key][r["arm"]] = r["score"]
         if r["arm"] == "compact":
             scores[key]["compact_image_relations"] = r["dimensions"]["image_relations"]["value"]
+    return form, scores, configs
+
+
+def analyze(report):
+    form, scores, configs = profiles(report)
     overall = dict(hbq=(0,100),compact=(1,5),holistic=(1,7),poemetric=(1,5))
     imagery = dict(image=(0,100),image_confidence=(0,100),language=(0,100),
                    language_confidence=(0,100),compact_image_relations=(1,5))

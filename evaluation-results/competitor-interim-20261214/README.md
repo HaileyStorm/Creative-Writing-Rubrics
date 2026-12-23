@@ -104,6 +104,10 @@ separate overall intersection, HBQ, holistic and POEMetric each kept 3/4
 within-form ranks; compact kept 2/4. The rest stayed tied. Recorded settings
 varied, and these poems have no human targets. Do not transfer these rates
 to the reader panels or select confidence solely for breaking ties.
+[Treating small gaps as ties](../hbq-poetry-native-descriptive-20261101/README.md#would-ignoring-small-confidence-gaps-help)
+reduced reversals, but every tested six-question margin (1, 2 or 5 points)
+lowered ordering credit on all four exposed reader panels. Keep the margin
+out of scoring.
 
 For other rows below, **matched repeatability is unavailable unless explicitly
 reported**. In particular, the four imagery panels and the 51-story PsychDepth
