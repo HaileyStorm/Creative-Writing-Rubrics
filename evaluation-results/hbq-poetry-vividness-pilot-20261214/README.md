@@ -56,3 +56,67 @@ the public JSON after checking the source hash. These files contain only
 aggregate counts and analysis.
 
 Source instrument: [Chaudhuri and Bhattacharya, Methods and Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12675506/).
+
+## Do the scores separate imagery from aesthetic appeal?
+
+The 11 poems also have [aesthetic appeal ratings](../hbq-poetry-reader-alignment-v1/README.md).
+Reader means ranked **17 of 55 pairs in opposite directions** on
+imagery and appeal. On those 17 pairs, the two direct prompts both
+agreed with their respective reader rankings only twice. At least one
+prompt tied on ten pairs. On the remaining five, both prompts followed
+appeal. On the other 38 pairs the two reader rankings agreed, so a
+single ordering could satisfy both questions.
+
+| Method | All 55: imagery / appeal credit | Imagery when means disagree (17) | Imagery when means agree (38) | Model ties / 55 |
+|---|---:|---:|---:|---:|
+| Direct vividness | .673 / .636 | .559 | .724 | 16 |
+| Direct appeal | .464 / .609 | .265 | .553 | 31 |
+| Anchored vividness | .636 / .636 | .500 | .697 | 22 |
+| CWR image domain | .500 / .500 | .500 | .500 | 55 |
+| CWR image confidence | .509 / .273 | .882 | .342 | 0 |
+| Whole CWR | .455 / .436 | .529 | .421 | 36 |
+| Word count | .491 / .509 | .471 | .500 | 12 |
+| Type–token ratio | .618 / .564 | .588 | .632 | 36 |
+
+The confidence projection followed imagery on 15/17 opposing pairs
+but only 13/38 agreeing pairs. **It still lost to direct vividness
+overall** by .164 (paired 95% range −.440 to +.174). Its advantage
+on opposing pairs was +.324 [0, +.894]; on agreeing pairs it was
+−.382 [−.643, 0]. The subsets depend on the observed outcomes; one
+poem participates in six of the 17 opposing pairs. This cannot be
+used to choose a scoring rule before observing the readers.
+
+Averaging the two direct prompts' credits against their own targets
+rather than each other's gained .091 [−.028, +.260]. The vividness
+prompt beat the appeal prompt on imagery by .209, but also led on
+appeal by .027. Equal model credit across targets need not indicate
+the same ordering of individual pairs.
+
+### Within individual readers
+
+Both dimensions were available for 547 of 561 reader–poem slots.
+Of 2,805 reader–pair slots, 2,676 had all four ratings and 1,412
+were strict on both axes. In **236** the same person ranked the
+poems oppositely. On these slots, confidence followed the imagery
+order 175 times (.742). Giving each of the 37 contributing readers
+equal weight instead gives .701, versus .579 for direct vividness
+and .478 for words. These are descriptive, overlapping comparisons,
+not new readers or repeat grades.
+
+Run `python -B specificity.py PRIVATE_VISUAL_ROOT` with NumPy to
+regenerate [aggregate results](specificity.json). The [analysis](specificity.py)
+checks the original manifest, saved predictions and projection and
+recomputes both means from the previously opened panel. Pair credit
+is 1/½/0 for agreement/tie/opposition. Lexical controls use casefolded
+Unicode word tokens. The direct-order matrix uses imagery correctness
+as rows and appeal correctness as columns (correct, tie, wrong).
+The same 5,000 draws resample poems and reader IDs independently with
+replacement, keeping a reader's data together across poems and axes.
+Recompute both orders and strata per draw; omit ties or missing means
+on either axis. All draws contributed overall, 4,982 to the opposing
+subset. Ranges are descriptive percentiles, not population guarantees.
+
+This is a post-hoc check on 11/12 selected poems; the held case stays
+excluded. No independent repeat grades are available for these matched
+arms. Appeal concerns the whole poem. It does not measure what a
+particular image contributed or validate the [new line-level prompt](../hbq-imagery-bridge-v1/README.md).

@@ -117,7 +117,15 @@ Confidence scored .772 and .656 versus direct vividness .670 and .613;
 paired sensitivity ranges include losses. Reader splits reuse grades
 and cannot establish grading repeatability.
 
-On those strong pairs, over half the ties had identical verdicts; the
+On [11 earlier poems with both imagery and appeal ratings](../hbq-poetry-vividness-pilot-20261214/README.md#do-the-scores-separate-imagery-from-aesthetic-appeal),
+image confidence tracked imagery on 15/17 pairs where the two reader
+orders disagreed and 13/38 where they agreed. Overall it trailed direct
+vividness .509 to .673 (difference −.164 [−.440, +.174]); it tied
+0/55 versus 16/55. No matched repeat grades. Appeal is not a measure
+of an individual image's contribution.
+
+On the two on006648 panels' strong-majority pairs, over half the
+canonical ties had identical verdicts; the
 rest differed only in whether figurative language applied. Using two
 imagery confidences to [break direct vividness ties](../hbq-poetry-image-components-20261223/README.md#should-imagery-confidence-break-direct-vividness-ties)
 across all eligible pairs gained .050 and .031 on the two on006648
