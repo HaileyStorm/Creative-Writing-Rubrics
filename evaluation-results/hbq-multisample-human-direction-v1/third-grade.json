@@ -1,0 +1,1146 @@
+{
+  "baseline_sha256": "85a909e82e8c2feec68305adca294d8133fc7844e890876b12e4bd0419f49f1e",
+  "cohorts": {
+    "original_rubric_v1_0_0": {
+      "cambridge_igcse_0500_p2_mj_2024": {
+        "agree": {
+          "counts": {
+            "correct_held": "708",
+            "correct_reversed": "16",
+            "correct_tied": "20"
+          },
+          "rates": {
+            "correct_and_held": 0.9516129032258065,
+            "human_correct": 1.0,
+            "third_holds": 0.9516129032258065,
+            "wrong_and_held": 0.0
+          }
+        },
+        "agree_minus_gap": {
+          "correct_and_held": 0.03136200716845883,
+          "human_correct": 0.020161290322580627,
+          "third_holds": 0.03136200716845883,
+          "wrong_and_held": 0.0
+        },
+        "distinct_pairs": 15,
+        "gap": {
+          "counts": {
+            "correct_held": "2054/3",
+            "correct_reversed": "19",
+            "correct_tied": "76/3",
+            "wrong_reversed": "23/3",
+            "wrong_tied": "22/3"
+          },
+          "rates": {
+            "correct_and_held": 0.9202508960573477,
+            "human_correct": 0.9798387096774194,
+            "third_holds": 0.9202508960573477,
+            "wrong_and_held": 0.0
+          }
+        },
+        "omissions_without_orders": 0,
+        "omit_prompt_agree": {
+          "correct_and_held": [
+            0.918918918918919,
+            0.989010989010989
+          ],
+          "human_correct": [
+            1.0,
+            1.0
+          ],
+          "third_holds": [
+            0.918918918918919,
+            0.989010989010989
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.0
+          ]
+        },
+        "omit_prompt_agree_minus_gap": {
+          "correct_and_held": [
+            0.01807228915662651,
+            0.052552552552552645
+          ],
+          "human_correct": [
+            0.008620689655172376,
+            0.03378378378378377
+          ],
+          "third_holds": [
+            0.01807228915662651,
+            0.052552552552552645
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.0
+          ]
+        },
+        "omit_prompt_gap": {
+          "correct_and_held": [
+            0.8663663663663663,
+            0.9578754578754579
+          ],
+          "human_correct": [
+            0.9662162162162162,
+            0.9913793103448276
+          ],
+          "third_holds": [
+            0.8663663663663663,
+            0.9578754578754579
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.0
+          ]
+        },
+        "pair_counts": {
+          "ever_correct": 15,
+          "ever_shown": 15,
+          "ever_wrong": 0,
+          "unanimous_correct": 11,
+          "unanimous_wrong": 0
+        },
+        "planned": 900,
+        "shown": 744,
+        "withheld": 156
+      },
+      "compact_analytic": {
+        "agree": {
+          "counts": {
+            "correct_held": "300"
+          },
+          "rates": {
+            "correct_and_held": 1.0,
+            "human_correct": 1.0,
+            "third_holds": 1.0,
+            "wrong_and_held": 0.0
+          }
+        },
+        "agree_minus_gap": {
+          "correct_and_held": 0.0,
+          "human_correct": 0.0,
+          "third_holds": 0.0,
+          "wrong_and_held": 0.0
+        },
+        "distinct_pairs": 15,
+        "gap": {
+          "counts": {
+            "correct_held": "300"
+          },
+          "rates": {
+            "correct_and_held": 1.0,
+            "human_correct": 1.0,
+            "third_holds": 1.0,
+            "wrong_and_held": 0.0
+          }
+        },
+        "omissions_without_orders": 1,
+        "omit_prompt_agree": {
+          "correct_and_held": [
+            1.0,
+            1.0
+          ],
+          "human_correct": [
+            1.0,
+            1.0
+          ],
+          "third_holds": [
+            1.0,
+            1.0
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.0
+          ]
+        },
+        "omit_prompt_agree_minus_gap": {
+          "correct_and_held": [
+            0.0,
+            0.0
+          ],
+          "human_correct": [
+            0.0,
+            0.0
+          ],
+          "third_holds": [
+            0.0,
+            0.0
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.0
+          ]
+        },
+        "omit_prompt_gap": {
+          "correct_and_held": [
+            1.0,
+            1.0
+          ],
+          "human_correct": [
+            1.0,
+            1.0
+          ],
+          "third_holds": [
+            1.0,
+            1.0
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.0
+          ]
+        },
+        "pair_counts": {
+          "ever_correct": 5,
+          "ever_shown": 5,
+          "ever_wrong": 0,
+          "unanimous_correct": 5,
+          "unanimous_wrong": 0
+        },
+        "planned": 900,
+        "shown": 300,
+        "withheld": 600
+      },
+      "hbq_short_story_batch32": {
+        "agree": {
+          "counts": {
+            "correct_held": "546",
+            "correct_reversed": "54",
+            "correct_tied": "6",
+            "wrong_held": "48",
+            "wrong_reversed": "36"
+          },
+          "rates": {
+            "correct_and_held": 0.7913043478260869,
+            "human_correct": 0.8782608695652174,
+            "third_holds": 0.8608695652173913,
+            "wrong_and_held": 0.06956521739130435
+          }
+        },
+        "agree_minus_gap": {
+          "correct_and_held": 0.06594202898550727,
+          "human_correct": 0.05869565217391304,
+          "third_holds": 0.031159420289855078,
+          "wrong_and_held": -0.03478260869565217
+        },
+        "distinct_pairs": 15,
+        "gap": {
+          "counts": {
+            "correct_held": "1001/2",
+            "correct_reversed": "57",
+            "correct_tied": "8",
+            "wrong_held": "72",
+            "wrong_reversed": "105/2"
+          },
+          "rates": {
+            "correct_and_held": 0.7253623188405797,
+            "human_correct": 0.8195652173913044,
+            "third_holds": 0.8297101449275363,
+            "wrong_and_held": 0.10434782608695652
+          }
+        },
+        "omissions_without_orders": 0,
+        "omit_prompt_agree": {
+          "correct_and_held": [
+            0.6307692307692307,
+            0.9047619047619048
+          ],
+          "human_correct": [
+            0.7846153846153846,
+            0.9761904761904762
+          ],
+          "third_holds": [
+            0.7538461538461538,
+            0.9294117647058824
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.12307692307692308
+          ]
+        },
+        "omit_prompt_agree_minus_gap": {
+          "correct_and_held": [
+            0.022222222222222254,
+            0.1166666666666667
+          ],
+          "human_correct": [
+            0.019999999999999907,
+            0.10384615384615381
+          ],
+          "third_holds": [
+            -0.0022222222222221255,
+            0.055128205128205154
+          ],
+          "wrong_and_held": [
+            -0.06153846153846154,
+            -0.015555555555555552
+          ]
+        },
+        "omit_prompt_gap": {
+          "correct_and_held": [
+            0.514102564102564,
+            0.8432539682539683
+          ],
+          "human_correct": [
+            0.6807692307692308,
+            0.9226190476190477
+          ],
+          "third_holds": [
+            0.6987179487179487,
+            0.8803921568627451
+          ],
+          "wrong_and_held": [
+            0.017857142857142856,
+            0.18461538461538463
+          ]
+        },
+        "pair_counts": {
+          "ever_correct": 13,
+          "ever_shown": 15,
+          "ever_wrong": 4,
+          "unanimous_correct": 8,
+          "unanimous_wrong": 0
+        },
+        "planned": 900,
+        "shown": 690,
+        "withheld": 210
+      },
+      "holistic_anchored": {
+        "agree": {
+          "counts": {
+            "correct_held": "300"
+          },
+          "rates": {
+            "correct_and_held": 1.0,
+            "human_correct": 1.0,
+            "third_holds": 1.0,
+            "wrong_and_held": 0.0
+          }
+        },
+        "agree_minus_gap": {
+          "correct_and_held": 0.0,
+          "human_correct": 0.0,
+          "third_holds": 0.0,
+          "wrong_and_held": 0.0
+        },
+        "distinct_pairs": 15,
+        "gap": {
+          "counts": {
+            "correct_held": "300"
+          },
+          "rates": {
+            "correct_and_held": 1.0,
+            "human_correct": 1.0,
+            "third_holds": 1.0,
+            "wrong_and_held": 0.0
+          }
+        },
+        "omissions_without_orders": 1,
+        "omit_prompt_agree": {
+          "correct_and_held": [
+            1.0,
+            1.0
+          ],
+          "human_correct": [
+            1.0,
+            1.0
+          ],
+          "third_holds": [
+            1.0,
+            1.0
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.0
+          ]
+        },
+        "omit_prompt_agree_minus_gap": {
+          "correct_and_held": [
+            0.0,
+            0.0
+          ],
+          "human_correct": [
+            0.0,
+            0.0
+          ],
+          "third_holds": [
+            0.0,
+            0.0
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.0
+          ]
+        },
+        "omit_prompt_gap": {
+          "correct_and_held": [
+            1.0,
+            1.0
+          ],
+          "human_correct": [
+            1.0,
+            1.0
+          ],
+          "third_holds": [
+            1.0,
+            1.0
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.0
+          ]
+        },
+        "pair_counts": {
+          "ever_correct": 5,
+          "ever_shown": 5,
+          "ever_wrong": 0,
+          "unanimous_correct": 5,
+          "unanimous_wrong": 0
+        },
+        "planned": 900,
+        "shown": 300,
+        "withheld": 600
+      },
+      "naplan_narrative_2022": {
+        "agree": {
+          "counts": {
+            "correct_held": "726",
+            "correct_reversed": "16",
+            "correct_tied": "2",
+            "wrong_held": "60",
+            "wrong_reversed": "10",
+            "wrong_tied": "2"
+          },
+          "rates": {
+            "correct_and_held": 0.8897058823529411,
+            "human_correct": 0.9117647058823529,
+            "third_holds": 0.9632352941176471,
+            "wrong_and_held": 0.07352941176470588
+          }
+        },
+        "agree_minus_gap": {
+          "correct_and_held": 0.02450980392156854,
+          "human_correct": 0.014705882352941124,
+          "third_holds": 0.02450980392156865,
+          "wrong_and_held": 0.0
+        },
+        "distinct_pairs": 15,
+        "gap": {
+          "counts": {
+            "correct_held": "706",
+            "correct_reversed": "22",
+            "correct_tied": "4",
+            "wrong_held": "60",
+            "wrong_reversed": "20",
+            "wrong_tied": "4"
+          },
+          "rates": {
+            "correct_and_held": 0.8651960784313726,
+            "human_correct": 0.8970588235294118,
+            "third_holds": 0.9387254901960784,
+            "wrong_and_held": 0.07352941176470588
+          }
+        },
+        "omissions_without_orders": 0,
+        "omit_prompt_agree": {
+          "correct_and_held": [
+            0.8255813953488372,
+            0.9782608695652174
+          ],
+          "human_correct": [
+            0.8604651162790697,
+            0.9891304347826086
+          ],
+          "third_holds": [
+            0.9418604651162791,
+            0.9782608695652174
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.11627906976744186
+          ]
+        },
+        "omit_prompt_agree_minus_gap": {
+          "correct_and_held": [
+            0.00886524822695034,
+            0.03875968992248069
+          ],
+          "human_correct": [
+            0.005319148936170248,
+            0.023255813953488302
+          ],
+          "third_holds": [
+            0.013565891472868241,
+            0.03875968992248058
+          ],
+          "wrong_and_held": [
+            -0.005434782608695652,
+            0.0053191489361702204
+          ]
+        },
+        "omit_prompt_gap": {
+          "correct_and_held": [
+            0.7868217054263565,
+            0.9510869565217391
+          ],
+          "human_correct": [
+            0.8372093023255814,
+            0.9728260869565217
+          ],
+          "third_holds": [
+            0.9031007751937985,
+            0.9565217391304348
+          ],
+          "wrong_and_held": [
+            0.003875968992248062,
+            0.11627906976744186
+          ]
+        },
+        "pair_counts": {
+          "ever_correct": 14,
+          "ever_shown": 15,
+          "ever_wrong": 3,
+          "unanimous_correct": 12,
+          "unanimous_wrong": 1
+        },
+        "planned": 900,
+        "shown": 816,
+        "withheld": 84
+      },
+      "oregon_narrative_2017": {
+        "agree": {
+          "counts": {
+            "correct_held": "804",
+            "correct_tied": "12"
+          },
+          "rates": {
+            "correct_and_held": 0.9852941176470589,
+            "human_correct": 1.0,
+            "third_holds": 0.9852941176470589,
+            "wrong_and_held": 0.0
+          }
+        },
+        "agree_minus_gap": {
+          "correct_and_held": 0.014705882352941235,
+          "human_correct": 0.014705882352941124,
+          "third_holds": 0.014705882352941235,
+          "wrong_and_held": 0.0
+        },
+        "distinct_pairs": 15,
+        "gap": {
+          "counts": {
+            "correct_held": "792",
+            "correct_tied": "12",
+            "wrong_tied": "12"
+          },
+          "rates": {
+            "correct_and_held": 0.9705882352941176,
+            "human_correct": 0.9852941176470589,
+            "third_holds": 0.9705882352941176,
+            "wrong_and_held": 0.0
+          }
+        },
+        "omissions_without_orders": 0,
+        "omit_prompt_agree": {
+          "correct_and_held": [
+            0.9767441860465116,
+            1.0
+          ],
+          "human_correct": [
+            1.0,
+            1.0
+          ],
+          "third_holds": [
+            0.9767441860465116,
+            1.0
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.0
+          ]
+        },
+        "omit_prompt_agree_minus_gap": {
+          "correct_and_held": [
+            0.0,
+            0.023255813953488302
+          ],
+          "human_correct": [
+            0.0,
+            0.023255813953488413
+          ],
+          "third_holds": [
+            0.0,
+            0.023255813953488302
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.0
+          ]
+        },
+        "omit_prompt_gap": {
+          "correct_and_held": [
+            0.9534883720930233,
+            0.9791666666666666
+          ],
+          "human_correct": [
+            0.9767441860465116,
+            1.0
+          ],
+          "third_holds": [
+            0.9534883720930233,
+            0.9791666666666666
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.0
+          ]
+        },
+        "pair_counts": {
+          "ever_correct": 14,
+          "ever_shown": 14,
+          "ever_wrong": 0,
+          "unanimous_correct": 13,
+          "unanimous_wrong": 0
+        },
+        "planned": 900,
+        "shown": 816,
+        "withheld": 84
+      }
+    },
+    "v8_rubric_v1_2_1": {
+      "cambridge_igcse_0500_p2_mj_2024": {
+        "agree": {
+          "counts": {
+            "correct_held": "252",
+            "correct_reversed": "12",
+            "correct_tied": "24",
+            "wrong_held": "72",
+            "wrong_reversed": "14",
+            "wrong_tied": "28"
+          },
+          "rates": {
+            "correct_and_held": 0.6268656716417911,
+            "human_correct": 0.7164179104477612,
+            "third_holds": 0.8059701492537313,
+            "wrong_and_held": 0.1791044776119403
+          }
+        },
+        "agree_minus_gap": {
+          "correct_and_held": 0.022180762852404667,
+          "human_correct": 0.008706467661691475,
+          "third_holds": 0.01036484245439473,
+          "wrong_and_held": -0.011815920398009966
+        },
+        "distinct_pairs": 10,
+        "gap": {
+          "counts": {
+            "correct_held": "2917/12",
+            "correct_reversed": "191/12",
+            "correct_tied": "51/2",
+            "wrong_held": "307/4",
+            "wrong_reversed": "205/12",
+            "wrong_tied": "71/3"
+          },
+          "rates": {
+            "correct_and_held": 0.6046849087893864,
+            "human_correct": 0.7077114427860697,
+            "third_holds": 0.7956053067993366,
+            "wrong_and_held": 0.19092039800995025
+          }
+        },
+        "omissions_without_orders": 0,
+        "omit_prompt_agree": {
+          "correct_and_held": [
+            0.0,
+            0.7906976744186046
+          ],
+          "human_correct": [
+            0.0,
+            0.8636363636363636
+          ],
+          "third_holds": [
+            0.6666666666666666,
+            0.8837209302325582
+          ],
+          "wrong_and_held": [
+            0.09090909090909091,
+            0.6666666666666666
+          ]
+        },
+        "omit_prompt_agree_minus_gap": {
+          "correct_and_held": [
+            -0.04861111111111105,
+            0.07105943152454774
+          ],
+          "human_correct": [
+            -0.041666666666666664,
+            0.04263565891472876
+          ],
+          "third_holds": [
+            -0.024621212121212044,
+            0.046511627906976716
+          ],
+          "wrong_and_held": [
+            -0.024547803617571057,
+            0.02398989898989899
+          ]
+        },
+        "omit_prompt_gap": {
+          "correct_and_held": [
+            0.0,
+            0.7758838383838383
+          ],
+          "human_correct": [
+            0.041666666666666664,
+            0.8977272727272727
+          ],
+          "third_holds": [
+            0.6666666666666666,
+            0.8428030303030303
+          ],
+          "wrong_and_held": [
+            0.06691919191919192,
+            0.6666666666666666
+          ]
+        },
+        "pair_counts": {
+          "ever_correct": 6,
+          "ever_shown": 10,
+          "ever_wrong": 4,
+          "unanimous_correct": 3,
+          "unanimous_wrong": 0
+        },
+        "planned": 600,
+        "shown": 402,
+        "withheld": 198
+      },
+      "compact_analytic": {
+        "agree": {
+          "counts": {},
+          "rates": {
+            "correct_and_held": null,
+            "human_correct": null,
+            "third_holds": null,
+            "wrong_and_held": null
+          }
+        },
+        "agree_minus_gap": {
+          "correct_and_held": null,
+          "human_correct": null,
+          "third_holds": null,
+          "wrong_and_held": null
+        },
+        "distinct_pairs": 10,
+        "gap": {
+          "counts": {},
+          "rates": {
+            "correct_and_held": null,
+            "human_correct": null,
+            "third_holds": null,
+            "wrong_and_held": null
+          }
+        },
+        "omissions_without_orders": 4,
+        "omit_prompt_agree": {
+          "correct_and_held": null,
+          "human_correct": null,
+          "third_holds": null,
+          "wrong_and_held": null
+        },
+        "omit_prompt_agree_minus_gap": {
+          "correct_and_held": null,
+          "human_correct": null,
+          "third_holds": null,
+          "wrong_and_held": null
+        },
+        "omit_prompt_gap": {
+          "correct_and_held": null,
+          "human_correct": null,
+          "third_holds": null,
+          "wrong_and_held": null
+        },
+        "pair_counts": {
+          "ever_correct": 0,
+          "ever_shown": 0,
+          "ever_wrong": 0,
+          "unanimous_correct": 0,
+          "unanimous_wrong": 0
+        },
+        "planned": 600,
+        "shown": 0,
+        "withheld": 600
+      },
+      "hbq_short_story_batch32": {
+        "agree": {
+          "counts": {
+            "correct_held": "24",
+            "correct_reversed": "12",
+            "wrong_held": "288",
+            "wrong_tied": "24"
+          },
+          "rates": {
+            "correct_and_held": 0.06896551724137931,
+            "human_correct": 0.10344827586206896,
+            "third_holds": 0.896551724137931,
+            "wrong_and_held": 0.8275862068965517
+          }
+        },
+        "agree_minus_gap": {
+          "correct_and_held": 0.0,
+          "human_correct": 0.0,
+          "third_holds": 0.0,
+          "wrong_and_held": 0.0
+        },
+        "distinct_pairs": 10,
+        "gap": {
+          "counts": {
+            "correct_held": "24",
+            "correct_reversed": "12",
+            "wrong_held": "288",
+            "wrong_tied": "24"
+          },
+          "rates": {
+            "correct_and_held": 0.06896551724137931,
+            "human_correct": 0.10344827586206896,
+            "third_holds": 0.896551724137931,
+            "wrong_and_held": 0.8275862068965517
+          }
+        },
+        "omissions_without_orders": 0,
+        "omit_prompt_agree": {
+          "correct_and_held": [
+            0.0,
+            0.3333333333333333
+          ],
+          "human_correct": [
+            0.0,
+            0.5
+          ],
+          "third_holds": [
+            0.6666666666666666,
+            1.0
+          ],
+          "wrong_and_held": [
+            0.3333333333333333,
+            1.0
+          ]
+        },
+        "omit_prompt_agree_minus_gap": {
+          "correct_and_held": [
+            0.0,
+            0.0
+          ],
+          "human_correct": [
+            0.0,
+            0.0
+          ],
+          "third_holds": [
+            0.0,
+            0.0
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.0
+          ]
+        },
+        "omit_prompt_gap": {
+          "correct_and_held": [
+            0.0,
+            0.3333333333333333
+          ],
+          "human_correct": [
+            0.0,
+            0.5
+          ],
+          "third_holds": [
+            0.6666666666666666,
+            1.0
+          ],
+          "wrong_and_held": [
+            0.3333333333333333,
+            1.0
+          ]
+        },
+        "pair_counts": {
+          "ever_correct": 1,
+          "ever_shown": 7,
+          "ever_wrong": 6,
+          "unanimous_correct": 0,
+          "unanimous_wrong": 4
+        },
+        "planned": 600,
+        "shown": 348,
+        "withheld": 252
+      },
+      "holistic_anchored": {
+        "agree": {
+          "counts": {},
+          "rates": {
+            "correct_and_held": null,
+            "human_correct": null,
+            "third_holds": null,
+            "wrong_and_held": null
+          }
+        },
+        "agree_minus_gap": {
+          "correct_and_held": null,
+          "human_correct": null,
+          "third_holds": null,
+          "wrong_and_held": null
+        },
+        "distinct_pairs": 10,
+        "gap": {
+          "counts": {},
+          "rates": {
+            "correct_and_held": null,
+            "human_correct": null,
+            "third_holds": null,
+            "wrong_and_held": null
+          }
+        },
+        "omissions_without_orders": 4,
+        "omit_prompt_agree": {
+          "correct_and_held": null,
+          "human_correct": null,
+          "third_holds": null,
+          "wrong_and_held": null
+        },
+        "omit_prompt_agree_minus_gap": {
+          "correct_and_held": null,
+          "human_correct": null,
+          "third_holds": null,
+          "wrong_and_held": null
+        },
+        "omit_prompt_gap": {
+          "correct_and_held": null,
+          "human_correct": null,
+          "third_holds": null,
+          "wrong_and_held": null
+        },
+        "pair_counts": {
+          "ever_correct": 0,
+          "ever_shown": 0,
+          "ever_wrong": 0,
+          "unanimous_correct": 0,
+          "unanimous_wrong": 0
+        },
+        "planned": 600,
+        "shown": 0,
+        "withheld": 600
+      },
+      "naplan_narrative_2022": {
+        "agree": {
+          "counts": {
+            "correct_held": "306",
+            "correct_reversed": "6",
+            "correct_tied": "6",
+            "wrong_held": "108",
+            "wrong_reversed": "14",
+            "wrong_tied": "16"
+          },
+          "rates": {
+            "correct_and_held": 0.6710526315789473,
+            "human_correct": 0.6973684210526315,
+            "third_holds": 0.9078947368421053,
+            "wrong_and_held": 0.23684210526315788
+          }
+        },
+        "agree_minus_gap": {
+          "correct_and_held": 0.03947368421052633,
+          "human_correct": 0.016447368421052544,
+          "third_holds": 0.004385964912280715,
+          "wrong_and_held": -0.03508771929824564
+        },
+        "distinct_pairs": 10,
+        "gap": {
+          "counts": {
+            "correct_held": "288",
+            "correct_reversed": "12",
+            "correct_tied": "21/2",
+            "wrong_held": "124",
+            "wrong_reversed": "12",
+            "wrong_tied": "19/2"
+          },
+          "rates": {
+            "correct_and_held": 0.631578947368421,
+            "human_correct": 0.680921052631579,
+            "third_holds": 0.9035087719298246,
+            "wrong_and_held": 0.2719298245614035
+          }
+        },
+        "omissions_without_orders": 0,
+        "omit_prompt_agree": {
+          "correct_and_held": [
+            0.0,
+            0.851063829787234
+          ],
+          "human_correct": [
+            0.0,
+            0.8775510204081632
+          ],
+          "third_holds": [
+            0.8181818181818182,
+            0.9361702127659575
+          ],
+          "wrong_and_held": [
+            0.08163265306122448,
+            0.8181818181818182
+          ]
+        },
+        "omit_prompt_agree_minus_gap": {
+          "correct_and_held": [
+            0.0,
+            0.08510638297872342
+          ],
+          "human_correct": [
+            -0.011363636363636354,
+            0.042553191489361764
+          ],
+          "third_holds": [
+            -0.022727272727272707,
+            0.042553191489361764
+          ],
+          "wrong_and_held": [
+            -0.042553191489361694,
+            0.0
+          ]
+        },
+        "omit_prompt_gap": {
+          "correct_and_held": [
+            0.0,
+            0.814625850340136
+          ],
+          "human_correct": [
+            0.0,
+            0.8520408163265306
+          ],
+          "third_holds": [
+            0.8409090909090909,
+            0.9251700680272109
+          ],
+          "wrong_and_held": [
+            0.11054421768707483,
+            0.8409090909090909
+          ]
+        },
+        "pair_counts": {
+          "ever_correct": 6,
+          "ever_shown": 10,
+          "ever_wrong": 4,
+          "unanimous_correct": 5,
+          "unanimous_wrong": 1
+        },
+        "planned": 600,
+        "shown": 456,
+        "withheld": 144
+      },
+      "oregon_narrative_2017": {
+        "agree": {
+          "counts": {
+            "correct_held": "60",
+            "correct_reversed": "14",
+            "correct_tied": "16",
+            "wrong_held": "180",
+            "wrong_reversed": "8",
+            "wrong_tied": "4"
+          },
+          "rates": {
+            "correct_and_held": 0.2127659574468085,
+            "human_correct": 0.3191489361702128,
+            "third_holds": 0.851063829787234,
+            "wrong_and_held": 0.6382978723404256
+          }
+        },
+        "agree_minus_gap": {
+          "correct_and_held": -0.020685579196217496,
+          "human_correct": 0.0,
+          "third_holds": -0.0011820330969266601,
+          "wrong_and_held": 0.019503546099290836
+        },
+        "distinct_pairs": 10,
+        "gap": {
+          "counts": {
+            "correct_held": "395/6",
+            "correct_reversed": "71/6",
+            "correct_tied": "37/3",
+            "wrong_held": "349/2",
+            "wrong_reversed": "17/2",
+            "wrong_tied": "9"
+          },
+          "rates": {
+            "correct_and_held": 0.233451536643026,
+            "human_correct": 0.3191489361702128,
+            "third_holds": 0.8522458628841607,
+            "wrong_and_held": 0.6187943262411347
+          }
+        },
+        "omissions_without_orders": 0,
+        "omit_prompt_agree": {
+          "correct_and_held": [
+            0.0,
+            0.29411764705882354
+          ],
+          "human_correct": [
+            0.047619047619047616,
+            0.7142857142857143
+          ],
+          "third_holds": [
+            0.0,
+            0.9523809523809523
+          ],
+          "wrong_and_held": [
+            0.0,
+            0.9523809523809523
+          ]
+        },
+        "omit_prompt_agree_minus_gap": {
+          "correct_and_held": [
+            -0.09126984126984126,
+            -0.007352941176470562
+          ],
+          "human_correct": [
+            -0.03571428571428571,
+            0.1428571428571429
+          ],
+          "third_holds": [
+            -0.10317460317460317,
+            0.023809523809523725
+          ],
+          "wrong_and_held": [
+            -0.011904761904761904,
+            0.0357142857142857
+          ]
+        },
+        "omit_prompt_gap": {
+          "correct_and_held": [
+            0.011904761904761904,
+            0.30392156862745096
+          ],
+          "human_correct": [
+            0.08333333333333333,
+            0.5714285714285714
+          ],
+          "third_holds": [
+            0.10317460317460317,
+            0.9285714285714286
+          ],
+          "wrong_and_held": [
+            0.011904761904761904,
+            0.9166666666666666
+          ]
+        },
+        "pair_counts": {
+          "ever_correct": 6,
+          "ever_shown": 9,
+          "ever_wrong": 5,
+          "unanimous_correct": 1,
+          "unanimous_wrong": 3
+        },
+        "planned": 600,
+        "shown": 282,
+        "withheld": 318
+      }
+    }
+  },
+  "profile_sha256": "d1e9d5cc3432f5edaeba63f2c4d74fba0dac87364f26ad8f3f1bc08f123c8767",
+  "reader_sha256": "4c4aab65fc660862597efda95d518f48710e613c7b9f80e29b48ad49feb05fb5"
+}

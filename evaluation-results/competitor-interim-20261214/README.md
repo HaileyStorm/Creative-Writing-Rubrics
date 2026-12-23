@@ -127,6 +127,13 @@ matched the human ordering both times; **52 were consistently wrong**.
 Compact and holistic stayed at the floor for all 25 scores each. Neither
 offered a single strict ranking.
 
+On those later stories, [checking a third reading](../hbq-multisample-human-direction-v1/README.md#does-agreement-on-two-readings-predict-a-useful-third)
+shows why agreement alone is risky. Four of ten story pairs opposed the
+human aggregate on **all five** CWR grades. Of 348 orders selected by
+two agreeing readings across all ordered triples, 312 persisted on the
+third but only 24 both persisted and matched readers. Selecting the
+same number by first-reading score gap gave the same joint rate, .069.
+
 | HANNA cohort and method | Per-pass reader credit | Stable strict (correct both) | Reversed | Tied twice / changed tie state | Drift, % of scale | Floor exact / near | Ceiling exact / near |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Original 6 · CWR 1.0.0 | .793 | 115 (101) | 31 | 0 / 4 | 2.65 | 4 / 23 | 0 / 0 |

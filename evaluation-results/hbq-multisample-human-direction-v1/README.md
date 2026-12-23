@@ -40,6 +40,57 @@ With the same private roots as below, run
 The [reproducer](rank_stability.py) checks the earlier reader and profile
 before using their pinned scalar and human-reference projections.
 
+## Does agreement on two readings predict a useful third?
+
+**Do not treat agreement as permission to recommend a ranking.** On the
+later five stories, 312 of 348 CWR orders displayed after two readings
+survived a third. Of those 312, **288 still opposed the human aggregate**.
+This is not just one unstable pair. Of ten distinct story pairs, four
+were wrong on all five grades and none was right on all five. Seven
+pairs ever passed the agreement rule: six in the wrong direction and
+one in the right direction.
+
+| Cohort and method | Shown / planned | Human match | Third preserves | Both | Both using first gap | Difference in both, omit one prompt |
+|---|---:|---:|---:|---:|---:|---:|
+| Original 6 · CWR | 690/900 | .878 | .861 | .791 | .725 | +.022 to +.117 |
+| Compact and holistic, each | 300/900 | 1 | 1 | 1 | 1 | 0 to 0¹ |
+| Cambridge | 744/900 | 1 | .952 | .952 | .920 | +.018 to +.053 |
+| NAPLAN | 816/900 | .912 | .963 | .890 | .865 | +.009 to +.039 |
+| Oregon | 816/900 | 1 | .985 | .985 | .971 | 0 to +.023 |
+| Later 5 · CWR | 348/600 | .103 | .897 | .069 | .069 | 0 to 0 |
+| Compact and holistic, each | 0/600 | — | — | — | — | — |
+| Cambridge | 402/600 | .716 | .806 | .627 | .605 | −.049 to +.071 |
+| NAPLAN | 456/600 | .697 | .908 | .671 | .632 | 0 to +.085 |
+| Oregon | 282/600 | .319 | .851 | .213 | .233 | −.091 to −.007 |
+
+¹ One of six prompt omissions left no displayed compact or holistic orders.
+The later cohort's constant scores never produced a strict order. On later
+CWR the human match rate ranged from 0 to .333 when omitting a prompt,
+even though the difference between the two selection rules stayed zero.
+
+Each cohort uses all 60 ordered triples of distinct indices from five saved
+grades. For each story pair, show the first order only when the second
+agrees strictly. “Both” means the order agrees with the human aggregate
+**and** the third reading preserves it strictly. A third-reading tie fails
+that test. Rates condition on shown orders, so compare coverage too.
+The 900 and 600 opportunities reuse 15 and ten pairs; they are not new
+grades or independent observations.
+
+The alternative keeps the same number of pairs for each triple, ranked
+by absolute gap on the first reading alone. It splits the last tied gap
+proportionally without consulting the third reading or the human reference.
+This comparison borrows the display count from the agreement rule; it does
+not give a threshold usable on a new story. On the original stories CWR
+gained .066 in joint success over that alternative; the advantage vanished
+on the later stories. Version and story membership changed together.
+The omission ranges are paired sensitivity checks, not confidence intervals.
+
+[Full counts and ranges](third-grade.json) · run
+`python -B third_grade.py SOURCE_ROOT FROZEN_CONTRACT` with the same
+private inputs as above. Counts are exact fraction strings; omitted keys
+are zero. A separate recount using first-gap ranks and the distribution
+of the remaining three grades matched both rules in every row.
+
 ## Does averaging two grades help?
 
 Each comparison uses two means of two separate grades of the same stories,
