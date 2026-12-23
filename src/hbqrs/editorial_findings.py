@@ -358,6 +358,16 @@ def _append_evidence(lines, entries, state, located, display, prefix=""):
         lines.append(f"  {prefix}No usable highlight. Review the relevant source text.")
 
 
+def _repeat_section(states: list[str]) -> str:
+    if "NO" in states:
+        if "YES" in states:
+            return "CONFLICT"
+        return "NO" if all(s == "NO" for s in states) else "PARTIAL_NO"
+    if "MISSING" in states or "CANNOT_ASSESS" in states:
+        return "GAP"
+    return "APPLICABILITY" if len(set(states)) > 1 else states[0]
+
+
 def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> str:
     """Show review items first, keeping model observations and uncertainty explicit."""
     counts = result["counts"]
@@ -385,17 +395,20 @@ def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> 
         lines.extend(("", comparison["interpretation"],
                       f"Questions marked NO: {sum(n > 0 for n in flags)} at least once, "
                       f"{flags.count(len(comparison['runs']))} in every reading."))
-        sections.append(("NO in another reading — primary YES or NOT_APPLICABLE", "OTHER_NO"))
+        sections = [("NO in every reading — review these judgments", "NO"),
+                    ("Conflicting judgments — both YES and NO", "CONFLICT"),
+                    ("NO with missing, unassessed or inapplicable readings", "PARTIAL_NO"),
+                    ("Missing or unassessed in at least one reading — no negative judgment", "GAP"),
+                    ("Applicability changed — YES and NOT_APPLICABLE", "APPLICABILITY")]
     if include_yes:
         sections.append(("YES — recorded strengths or observations", "YES"))
     omitted_yes = counts["YES"]
+    grouped = {}
+    for row in result["findings"]:
+        section = _repeat_section(row["reading_states"]) if comparison else row["verdict"]
+        grouped.setdefault(section, []).append(row)
     for title, state in sections:
-        if state == "OTHER_NO":
-            rows = [row for row in result["findings"] if row["verdict"] in ("YES", "NOT_APPLICABLE")
-                    and "NO" in row["reading_states"]]
-        else:
-            rows = [row for row in result["findings"] if row["verdict"] == state
-                    and not (comparison and state == "YES" and "NO" in row["reading_states"])]
+        rows = grouped.get(state, [])
         if not rows:
             continue
         lines.extend(("", title))
@@ -403,7 +416,8 @@ def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> 
             lines.extend((f"- {display(row['question'])} [{display(str(row['role']))}; {display(row['question_id'])}]",))
             if comparison:
                 states = row["reading_states"]
-                lines.append(f"  NO in {states.count('NO')}/{len(states)} readings: " + " / ".join(states))
+                label = f"NO in {states.count('NO')}/{len(states)} readings" if "NO" in states else "Readings"
+                lines.append(f"  {label}: " + " / ".join(states))
                 if row["verdict"] == "YES":
                     omitted_yes -= 1
             if row["note"]:

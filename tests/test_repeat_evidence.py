@@ -28,6 +28,25 @@ def test_primary_span_cannot_resolve_another_readings_ambiguous_quote():
     assert "Reading 2 (NO) Location: Multiple exact occurrences" in text
 
 
+def test_repeat_gaps_are_visible_without_turning_them_into_disagreements():
+    states = {"absence": ["YES", "MISSING"], "context": ["YES", "CANNOT_ASSESS"],
+              "scope": ["NOT_APPLICABLE", "YES"], "partial": ["NO", "MISSING"],
+              "conflict": ["YES", "NO"], "strength": ["YES", "YES"]}
+    result = {"artifact_id": "a", "bundle_id": "b", "counts": {"YES": 4, "NO": 1, "NOT_APPLICABLE": 1},
+              "repeat_comparison": {"interpretation": "Primary first", "runs": [{}, {}]},
+              "findings": [dict(question=k, question_id=k, role="review", note="", evidence=[],
+                                verdict=v[0], reading_states=v) for k,v in states.items()]}
+    text = format_findings(result)
+    assert "Readings: YES / MISSING" in text and "Readings: YES / CANNOT_ASSESS" in text
+    assert "Readings: NOT_APPLICABLE / YES" in text
+    assert text.index("Conflicting judgments") < text.index("YES / NO") < text.index("NO with missing")
+    assert text.index("NO with missing") < text.index("NO / MISSING")
+    assert "strength" not in text
+    expanded = format_findings(result, include_yes=True)
+    for sequence in states.values():
+        assert expanded.count(": " + " / ".join(sequence) + "\n") == 1
+
+
 def test_crlf_locations_keep_original_offsets_and_never_repair_a_claim():
     source = "\ufeff🌒\r\nα\r\nβ\r\nend".encode()
     digest = sha256(source).hexdigest()

@@ -259,6 +259,14 @@ NOT_APPLICABLE in the first reading. Notes from later NO judgments identify
 their reading number. Counts by state and default evidence belong to the first
 reading. A missing record stays MISSING and still occupies its input position.
 
+The text view groups repeated NOs separately from YES/NO conflicts and
+NOs with gaps in assessment or applicability. It also shows missing or
+unassessed readings and YES/NOT_APPLICABLE changes even when no judge
+flagged a problem. For example, `YES / MISSING` means the second reading
+provides no comparison. Each question appears once. Only consistent YES
+observations require `--include-yes`; consistently inapplicable questions
+remain available in JSON. These groups do not alter scores or JSON states.
+
 Add `--repeat-evidence` to inspect the passages behind later NO judgments
 alongside the primary evidence. This can expose additional private text.
 For example, when the first reading says YES and the second says NO, compare
