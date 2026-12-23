@@ -140,6 +140,58 @@ directions relative to readers (1 correct, −1 wrong, 0 tied). An independent
 count by sign frequencies reproduced all six repeat partitions and the
 stage transitions. No native replay or new grading was performed.
 
+## Did the same readers prefer the other story?
+
+**On two of the four persistent disagreements, yes.** Restricting each
+pair to people recorded as rating both stories preserved two reference
+directions, reversed one and tied one. The six shared-reader comparisons
+on those pairs split three against CWR, two for it and one tie. They came
+from only three worker IDs. The original result describes disagreement
+with the published aggregate, not four unanimous reader preferences.
+
+Two checks answer different questions. Omitting each of seven worker IDs
+globally, including omissions that leave a pair unchanged, retained the
+aggregate direction in 26 of 28 checks. Restricting to common readers
+instead holds the rater mix constant within a pair but leaves only
+one shared reader on two pairs and two on the others. With all three
+ratings per story, mean coherence, surprise and complexity each opposed
+the model on all four pairs. No single dimension explains the difference.
+
+| Method | Original 6: aggregate / common mean / individual | Later 5: aggregate / common mean / individual |
+|---|---:|---:|
+| CWR | .793 / .713 / .658 | .256 / .367 / .400 |
+| Cambridge | .927 / .793 / .735 | .622 / .644 / .546 |
+| Compact and holistic, each | .667 / .667 / .654 | .500 / .500 / .500 |
+| NAPLAN | .873 / .740 / .677 | .600 / .622 / .531 |
+| Oregon | .953 / .820 / .762 | .411 / .522 / .485 |
+
+The first two numbers in each cell compare **the same pairs**.
+Of 15 original pairs, 13 maintained their direction and two reversed.
+Of ten later pairs, eight maintained direction, one reversed and one
+tied. Excluding that tie from both calculations gives 75 and 45 grade
+comparisons. This is why later aggregate CWR credit here differs from
+.230 on all ten pairs. Matching readers reduces the later CWR shortfall
+but leaves it below half credit. Compact and holistic tied every later
+comparison, so their .500 does not represent discrimination.
+
+For the third number, each worker who rated both stories supplies a
+direction from their two six-axis means. One of 27 original and two of
+15 later worker–pair comparisons tied. The 26 and 13 strict directions
+give 130 and 65 comparisons across five grades. This weights observations,
+not workers, equally. These are derived directions, not explicit preference
+ballots. Four distinct worker IDs contribute within each cohort; repeated
+IDs, stories and prompts make the comparisons dependent. Replacing the
+aggregate after seeing errors would not be a valid confirmation test.
+
+[Recount](shared-readers.json) · run
+`python -B shared_readers.py SOURCE_ROOT FROZEN_CONTRACT SELECTED_ANNOTATIONS`.
+The last file is the pinned private projection from the
+[annotator analysis](../hbq-historical-annotator-sensitivity-v1/README.md).
+Its 33 rows reproduce all eleven original means. In direction tables,
+1 preserves the original human direction, −1 reverses it and 0 ties it.
+A separate join by worker ID using integer sums on a retained copy
+reproduced all 54 method/reference rows and the omission counts.
+
 ## Does averaging two grades help?
 
 Each comparison uses two means of two separate grades of the same stories,

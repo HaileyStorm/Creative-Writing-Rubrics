@@ -141,6 +141,12 @@ three correct orders. It corrected none. On the original six stories
 penalties improved credit from .640 to .800 before clipping. Neither
 cohort supports a general fix through removing the floor or penalties.
 
+The [same-reader check](../hbq-multisample-human-direction-v1/README.md#did-the-same-readers-prefer-the-other-story)
+retained two of those four human directions, reversed one and tied one.
+On the nine later pairs with a strict common-reader reference, CWR credit
+was .256 against the full aggregate and .367 against the common readers.
+The difference is sensitivity to who rated each story, not a scoring gain.
+
 | HANNA cohort and method | Per-pass reader credit | Stable strict (correct both) | Reversed | Tied twice / changed tie state | Drift, % of scale | Floor exact / near | Ceiling exact / near |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Original 6 · CWR 1.0.0 | .793 | 115 (101) | 31 | 0 / 4 | 2.65 | 4 / 23 | 0 / 0 |
