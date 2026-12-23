@@ -1,4 +1,4 @@
-"""Stream matched repeatability rows from five public aggregates. No private inputs."""
+"""Stream matched repeatability rows from public aggregates. No private inputs."""
 import csv
 from hashlib import sha256
 import json
@@ -13,6 +13,7 @@ PINS = {
     "hbq-multisample-human-direction-v1/two-pass.json": "306a9608c8f387ed1f4bad013bb8b8939c8885d004e82b1d9bb5e23a564bbbaf",
     "hbq-poetry-native-descriptive-20261101/matched-ranks.json": "e7236cda0d7dd18f8cb414cf4093da76d9ac71295a94fed7d1b614b4634f97b4",
     "hbq-p2-repeatability-pooled-20261115/facet-repeat.json": "e3f0835d840e09d699dce4c1b4d38555fcdd3fee2d87ebe15f258c7e26d82606",
+    "hbq-evidence-census-pass-c-v1/profile-comparison.json": "a04f5cabf0975b1a42031183e287ddca33a893e90681fc31f167a027d775a46f",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
@@ -44,7 +45,7 @@ def row(source,study,cohort,method,design,planned,n,count,floor,ceiling,trials,
 
 
 def rows():
-    cohe,single,double,poetry,p2 = PINS
+    cohe,single,double,poetry,p2,lamp = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -107,6 +108,21 @@ def rows():
         yield row(p2,"P2","short stories",k,"cycles 1 and 2",n,n,2*n,x["floor"],x["ceiling"],
                   comb(n,2),o.get("stable",0),o.get("reversed",0),o.get("both_tied",0),
                   o.get("one_tie",0),x["mean_absolute_points"],drift_pairs=n)
+    d = load(lamp)
+    n = d["common_passages"]
+    for judge,methods in d["methods"].items():
+        for rule,panels in methods.items():
+            x = panels["common"]
+            o,r,h = x["outcomes"],x["omit_group_range"],x["pairs"]
+            correct,wrong = o["correct_both"],o["wrong_both"]
+            yield row(lamp,"LAMP","Batch-3/5", "scene" if rule=="candidate" else rule,
+                      judge+" two readings",12,n,x["scores"],x["floor"],x["ceiling"],
+                      h,correct+wrong,o.get("reversed",0),o.get("both_tied",0),
+                      o.get("one_tied",0),x["mean_absolute_drift"],drift_pairs=n,
+                      bounds=("omit one group",r["drift"],r["stable_strict"],r["correct_both"]),
+                      reader_trials=h,credit_first_or_mean=x["credit"]["main"],
+                      credit_repeat=x["credit"]["repeat"],strict_reader_rank_trials=h,
+                      correct_both=correct,wrong_both=wrong)
 
 
 if __name__=="__main__":

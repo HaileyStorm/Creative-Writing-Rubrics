@@ -25,9 +25,14 @@ a tie), but opposed each other on four repeat pairs. This between-judge
 comparison is distinct from the within-judge reversals above.
 
 The four groups contribute three, three, three and one shared pairs.
-The omission ranges are sensitivity checks, not confidence intervals.
-One unadmitted
-Sol packet left 39/47 answers for a passage; its two comparisons are
+The [repeat index](../competitor-interim-20261214/repeat-index.csv) also
+reports sensitivity to omitting one group for strict order retention,
+drift and correct orders on both readings. For R391, Grok retained
+86–100% of strict directions measured against all remaining pairs and
+Sol retained 57–86%. Drift ranged from 2.82 to 3.76 points for Grok
+and 4.08 to 6.53 for Sol across the remaining passages. These ranges
+are sensitivity checks, not confidence intervals.
+One unadmitted Sol packet left 39/47 answers for a passage; its two comparisons are
 missing, not ties. Across all 12 available Grok pairs under R391, five orders
 were correct twice, five wrong twice, one reversed and one changed tie
 state. Adding scene construction produced no repeat gain over the

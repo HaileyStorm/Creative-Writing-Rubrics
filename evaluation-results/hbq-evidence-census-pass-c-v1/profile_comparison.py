@@ -107,9 +107,19 @@ def main(root,ledger):
             def compare(selected):
                 rows=[(g,*(truth*direction(point(a,t),point(b,t)) for t in ("main","repeat")))
                       for g,a,b,truth in pairs if {a,b}<=selected]
-                drift=[abs(point(s,"main")-point(s,"repeat")) for s in sorted(selected)]
+                drift={s:abs(point(s,"main")-point(s,"repeat")) for s in sorted(selected)}
+                result=summary(rows)
+                stable_rates=[]
+                mean_drifts=[]
+                for omitted,variants in groups.items():
+                    kept=[x==y!=0 for g,x,y in rows if g!=omitted]
+                    stable_rates.append(mean(kept))
+                    mean_drifts.append(mean(v for s,v in drift.items() if s not in variants.values()))
+                result["omit_group_range"].update(
+                    stable_strict=[min(stable_rates),max(stable_rates)],
+                    drift=[min(mean_drifts),max(mean_drifts)])
                 values=[point(s,t) for s in selected for t in ("main","repeat")]
-                return dict(summary(rows),mean_absolute_drift=mean(drift),max_drift=max(drift),
+                return dict(result,mean_absolute_drift=mean(drift.values()),max_drift=max(drift.values()),
                             scores=len(values),floor=values.count(0),ceiling=values.count(100),
                             near_floor=sum(x<=10 for x in values),near_ceiling=sum(x>=90 for x in values))
             full=compare(available)

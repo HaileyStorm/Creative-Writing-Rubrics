@@ -13,7 +13,7 @@ On [47 same-strategy PsychDepth pairs](../psychdepth-strategy-20261223/README.md
 ### Human alignment, repeatability and saturation
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 41 rows from five public aggregates with Python 3.10+ in this directory:
+all 47 rows from six public aggregates with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
@@ -32,14 +32,23 @@ the same study, cohort and design. The rows share grades and items.
   takes precedence over an intermittent tie. The poetry rows use only
   within-form pairs and include changes of recorded settings. HANNA uses
   every pair of grades or every disjoint pair of two-grade means.
-- Reader credit uses `reader_trials` comparisons per CoheSentia pass or
+- Reader credit uses `reader_trials` comparisons per CoheSentia or LAMP pass or
   across all HANNA grades or means. Only strict reader pairs contribute.
   Divide correct and wrong repeat counts by `strict_reader_rank_trials`,
   not by the count of stable rankings. Blank reader fields mean unavailable.
 - Range columns give 95% bootstrap intervals for CoheSentia or descriptive
-  prompt-omission ranges for single-grade HANNA. Blank ranges are not
+  omission ranges by prompt for single-grade HANNA and by group for LAMP.
+  Blank ranges are not
   zero uncertainty. Two-grade means are recombinations of existing grades,
   not additional model calls. See each source report for provenance and limits.
+
+**Strict rankings can be consistently wrong.** On [LAMP Batch-3/5](../hbq-evidence-census-pass-c-v1/README.md),
+the historical R391 rule kept nine of ten Grok orders, but four opposed
+the professional majority both times. For Sol it kept seven, down from
+eight at baseline, with four correct twice instead of five. All six rows
+use the same 11 of 12 passages and ten within-group comparisons; one
+incomplete passage removes two pairs. Compare rules within judge. They
+reuse the same grades and are distinct from the compact comparison below.
 
 **Zero reversals can conceal lost distinctions.** On the same 12 selected
 CoheSentia stories, canonical CWR never reversed a pair, but tied 15 pairs
