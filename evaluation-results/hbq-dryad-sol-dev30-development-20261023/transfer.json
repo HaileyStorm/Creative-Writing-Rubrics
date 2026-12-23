@@ -1,0 +1,218 @@
+{
+  "axes": {
+    "enjoyed": {
+      "balanced": {
+        "interval": [
+          0.07994059760741933,
+          0.6871919792797047
+        ],
+        "point": 0.42586283344672,
+        "undefined": 0
+      },
+      "balanced_minus_characters": {
+        "interval": [
+          -0.34485432315506487,
+          0.52944401932013
+        ],
+        "point": 0.0975743522240809,
+        "undefined": 0
+      },
+      "balanced_minus_cwr": {
+        "interval": [
+          -0.16146661898327144,
+          0.25796360763953535
+        ],
+        "point": 0.048609290617992296,
+        "undefined": 0
+      },
+      "characters": {
+        "interval": [
+          -0.06121886182077637,
+          0.6595071528288599
+        ],
+        "point": 0.3282884812226391,
+        "undefined": 0
+      },
+      "cwr": {
+        "interval": [
+          -0.002472220835848992,
+          0.6750212712309935
+        ],
+        "point": 0.3772535428287277,
+        "undefined": 0
+      },
+      "weakest": {
+        "interval": [
+          0.0763035350006547,
+          0.6754177334375725
+        ],
+        "point": 0.4092234839237097,
+        "undefined": 0
+      },
+      "weakest_minus_characters": {
+        "interval": [
+          -0.3685203918767454,
+          0.5347054792992468
+        ],
+        "point": 0.08093500270107062,
+        "undefined": 0
+      },
+      "weakest_minus_cwr": {
+        "interval": [
+          -0.20607662380193778,
+          0.3044184420215636
+        ],
+        "point": 0.031969941094982024,
+        "undefined": 0
+      }
+    },
+    "well_written": {
+      "balanced": {
+        "interval": [
+          0.05503257671656049,
+          0.6642777433448026
+        ],
+        "point": 0.3957154760728615,
+        "undefined": 0
+      },
+      "balanced_minus_characters": {
+        "interval": [
+          -0.3015967854007991,
+          0.6847619045478105
+        ],
+        "point": 0.19958898531689467,
+        "undefined": 0
+      },
+      "balanced_minus_cwr": {
+        "interval": [
+          -0.17634508384839373,
+          0.274673050183864
+        ],
+        "point": 0.05377417096370701,
+        "undefined": 0
+      },
+      "characters": {
+        "interval": [
+          -0.20727248152645514,
+          0.5538344504073474
+        ],
+        "point": 0.19612649075596683,
+        "undefined": 0
+      },
+      "cwr": {
+        "interval": [
+          -0.04849173336127598,
+          0.6503623687219942
+        ],
+        "point": 0.3419413051091545,
+        "undefined": 0
+      },
+      "weakest": {
+        "interval": [
+          0.054853845269310586,
+          0.6604369581188896
+        ],
+        "point": 0.39220687859593734,
+        "undefined": 0
+      },
+      "weakest_minus_characters": {
+        "interval": [
+          -0.30367770477411055,
+          0.6747745553167969
+        ],
+        "point": 0.1960803878399705,
+        "undefined": 0
+      },
+      "weakest_minus_cwr": {
+        "interval": [
+          -0.2279883754812432,
+          0.3550917584025476
+        ],
+        "point": 0.050265573486782844,
+        "undefined": 0
+      }
+    }
+  },
+  "coverage": {
+    "core.emotional_and_intellectual_effect": {
+      "CANNOT_ASSESS": 2,
+      "NO": 53,
+      "YES": 65
+    },
+    "craft.narrative.characterization": {
+      "CANNOT_ASSESS": 4,
+      "NO": 39,
+      "NOT_APPLICABLE": 1,
+      "YES": 76
+    },
+    "craft.narrative.theme_and_subtext": {
+      "CANNOT_ASSESS": 7,
+      "NO": 56,
+      "NOT_APPLICABLE": 11,
+      "YES": 46
+    }
+  },
+  "distributions": {
+    "balanced": {
+      "ceiling": 2,
+      "distinct": 18,
+      "floor": 0,
+      "near_ceiling": 3,
+      "near_floor": 0,
+      "ties": 17
+    },
+    "characters": {
+      "distinct": 30,
+      "ties": 0
+    },
+    "cwr": {
+      "ceiling": 0,
+      "distinct": 30,
+      "floor": 0,
+      "near_ceiling": 1,
+      "near_floor": 0,
+      "ties": 0
+    },
+    "weakest": {
+      "ceiling": 2,
+      "distinct": 6,
+      "floor": 11,
+      "near_ceiling": 2,
+      "near_floor": 11,
+      "ties": 96
+    }
+  },
+  "draws": 10000,
+  "facets": {
+    "core.emotional_and_intellectual_effect": [
+      "intended_effect",
+      "earned_emotion",
+      "modulation",
+      "aftermath"
+    ],
+    "craft.narrative.characterization": [
+      "dimensionality",
+      "behavior",
+      "motives",
+      "contradiction"
+    ],
+    "craft.narrative.theme_and_subtext": [
+      "subtext",
+      "development",
+      "counterpoint",
+      "open_questions"
+    ]
+  },
+  "inputs": {
+    "manifest": "d95ccf315193a77575259fdedd280984442c62148f9917da6157cc57701f712e",
+    "panel": "cbfc8eea8c5855b1e3cd0c30e5c14c3d53db42869ade3faf6e3b84b99c6f7b6c",
+    "replay": "fc70eb43be0608e787eeb877b0d42bb81cc08efe47646c8759f69c5f3c57613f"
+  },
+  "requests": {
+    "completed_with_unknown_exit_retained_message": 16,
+    "owner_authorized_transport_replacement": 10,
+    "selected_native_completion": 664
+  },
+  "seed": 20261223,
+  "stories": 30
+}

@@ -34,6 +34,49 @@ The intervals condition on the selected stories and their observed pooled human 
 
 `boring` retains its negative orientation. Humor, twist and future expectations are not universal measures of quality. The source audit does not supply full questionnaire wording; its documented well-written correction is retained without reversing that axis. See the [source audit](../hbq-human-alignment-dryad-source-audit-v1/README.md) and [human-agreement limitations](../hbq-human-agreement-story-bootstrap-v1/README.md).
 
+## Transfer of the PsychDepth scoring rules (23 December follow-up)
+
+The [balanced and weakest-area rules](../psychdepth-strategy-20261223/README.md#does-focusing-on-psychological-depth-help)
+were applied without refitting to the 30 previously analyzed stories.
+Balanced improved both point estimates, but neither paired interval rules
+out deterioration. The outcomes here are enjoyment and writing quality,
+not psychological depth. This is cross-dataset development evidence.
+
+| Pooled reader measure | Full HBQ | Characters | Balanced | Weakest | Balanced minus full [95% interval] |
+|---|---:|---:|---:|---:|---:|
+| Well-written | .3419 | .1961 | .3957 | .3922 | +.0538 [−.1763, .2747] |
+| Enjoyed | .3773 | .3283 | .4259 | .4092 | +.0486 [−.1615, .2580] |
+
+These are Spearman correlations with average ranks for ties. Character
+count uses decoded Unicode code points. The two projections use the same
+12 question IDs from the historical Sol bank. Each area divides YES by
+YES plus NO; all areas have at least one assessed answer per story.
+Of 360 answers, 13 were unassessable and 12 inapplicable. Neither enters
+the denominator. The balanced score averages the three fractions; the
+weakest score takes their minimum. Matching IDs do not prove identical
+question wording or collection conditions across datasets.
+
+| Score | Distinct / 30 | Tied pairs / 435 | Exact floor / ceiling | Bottom / top tenth |
+|---|---:|---:|---:|---:|
+| Full HBQ | 30 | 0 | 0 / 0 | 0 / 1 |
+| Balanced | 18 | 17 | 0 / 2 | 0 / 3 |
+| Weakest | 6 | 96 | 11 / 2 | 11 / 2 |
+
+Weakest again compresses the low end. Balanced merits further testing,
+but neither has matched repeated grades here. Do not promote either.
+The historical 690 request commitments include 664 selected completions,
+16 retained messages with unknown exit and 10 authorized transport
+replacements. This analysis preserves those classifications and adds no
+requests. The 57 confirmation stories were outside this collection.
+
+[Transfer aggregate](transfer.json) · [Reproducer](transfer.py):
+`python -B transfer.py REPLAY_JSON RETAINED_ROOT`. Inputs are the pinned
+selected-100 replay, DEV30 panel and matched manifest plus its committed
+texts. The paired percentile intervals use 10,000 shared story resamples
+(seed 20261223), recomputing midranks and holding reader means fixed.
+All draws were defined. This separate draw set does not replace the
+historical intervals above. The same selection and dependence limits apply.
+
 ## Original study and historical limits
 
 The [selected-100 collection](../hbq-human-alignment-dryad-full-hbq-analysis-v1/README.md) retains 2,300 logical requests, 17,800 verdicts and 2,300 distinct local thread identities. Two TRAIN stories remain below the original 0.88 coverage floor, at 0.8607 and 0.8648. They are preserved as failures. Full-study admission remains false. Twenty-six unknown-exit commitments do not prove successful process exits or account-wide quiescence.
