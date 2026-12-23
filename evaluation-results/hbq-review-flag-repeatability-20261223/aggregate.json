@@ -1,0 +1,380 @@
+{
+  "cross_arm": {
+    "hbq_batched_24 vs established_v4_32": {
+      "both_no": 206,
+      "established_v4_32 to hbq_batched_24": {
+        "single": {
+          "held_out_no_retained": 0.5802816901408451,
+          "mean_list_size": 11.4,
+          "missed_held_out_no": 149,
+          "recurrence": 0.7228070175438597,
+          "selected_by_held_out_state": {
+            "NO": 206,
+            "NOT_APPLICABLE": 2,
+            "YES": 77
+          },
+          "selection_size": 1,
+          "splits": 25
+        },
+        "two_of_three": {
+          "held_out_no_retained": 0.5830985915492958,
+          "mean_list_size": 11.3,
+          "missed_held_out_no": 296,
+          "recurrence": 0.7327433628318584,
+          "selected_by_held_out_state": {
+            "NO": 414,
+            "YES": 151
+          },
+          "selection_size": 3,
+          "splits": 50
+        }
+      },
+      "four_state_agreement": 0.9024719101123595,
+      "hbq_batched_24 to established_v4_32": {
+        "single": {
+          "held_out_no_retained": 0.7228070175438597,
+          "mean_list_size": 14.2,
+          "missed_held_out_no": 79,
+          "recurrence": 0.5802816901408451,
+          "selected_by_held_out_state": {
+            "CANNOT_ASSESS": 5,
+            "NO": 206,
+            "YES": 144
+          },
+          "selection_size": 1,
+          "splits": 25
+        },
+        "two_of_three": {
+          "held_out_no_retained": 0.7894736842105263,
+          "mean_list_size": 15.1,
+          "missed_held_out_no": 120,
+          "recurrence": 0.5960264900662252,
+          "selected_by_held_out_state": {
+            "NO": 450,
+            "YES": 305
+          },
+          "selection_size": 3,
+          "splits": 50
+        }
+      },
+      "one_no_by_other_state": {
+        "CANNOT_ASSESS": 5,
+        "NOT_APPLICABLE": 2,
+        "YES": 221
+      },
+      "pooled_jaccard": 0.47465437788018433,
+      "recurrence": 0.64375
+    },
+    "hbq_batched_24 vs hbq_single_batch": {
+      "both_no": 313,
+      "four_state_agreement": 0.9235955056179775,
+      "hbq_batched_24 to hbq_single_batch": {
+        "single": {
+          "held_out_no_retained": 0.7634146341463415,
+          "mean_list_size": 14.2,
+          "missed_held_out_no": 97,
+          "recurrence": 0.8816901408450705,
+          "selected_by_held_out_state": {
+            "CANNOT_ASSESS": 3,
+            "NO": 313,
+            "YES": 39
+          },
+          "selection_size": 1,
+          "splits": 25
+        },
+        "two_of_three": {
+          "held_out_no_retained": 0.8378048780487805,
+          "mean_list_size": 15.1,
+          "missed_held_out_no": 133,
+          "recurrence": 0.909933774834437,
+          "selected_by_held_out_state": {
+            "NO": 687,
+            "YES": 68
+          },
+          "selection_size": 3,
+          "splits": 50
+        }
+      },
+      "hbq_single_batch to hbq_batched_24": {
+        "single": {
+          "held_out_no_retained": 0.8816901408450705,
+          "mean_list_size": 16.4,
+          "missed_held_out_no": 42,
+          "recurrence": 0.7634146341463415,
+          "selected_by_held_out_state": {
+            "CANNOT_ASSESS": 8,
+            "NO": 313,
+            "YES": 89
+          },
+          "selection_size": 1,
+          "splits": 25
+        },
+        "two_of_three": {
+          "held_out_no_retained": 0.9197183098591549,
+          "mean_list_size": 16.3,
+          "missed_held_out_no": 57,
+          "recurrence": 0.8012269938650307,
+          "selected_by_held_out_state": {
+            "CANNOT_ASSESS": 12,
+            "NO": 653,
+            "YES": 150
+          },
+          "selection_size": 3,
+          "splits": 50
+        }
+      },
+      "one_no_by_other_state": {
+        "CANNOT_ASSESS": 11,
+        "NOT_APPLICABLE": 0,
+        "YES": 128
+      },
+      "pooled_jaccard": 0.6924778761061947,
+      "recurrence": 0.8183006535947712
+    },
+    "hbq_single_batch vs established_v4_32": {
+      "both_no": 227,
+      "established_v4_32 to hbq_single_batch": {
+        "single": {
+          "held_out_no_retained": 0.5536585365853659,
+          "mean_list_size": 11.4,
+          "missed_held_out_no": 183,
+          "recurrence": 0.7964912280701755,
+          "selected_by_held_out_state": {
+            "NO": 227,
+            "NOT_APPLICABLE": 5,
+            "YES": 53
+          },
+          "selection_size": 1,
+          "splits": 25
+        },
+        "two_of_three": {
+          "held_out_no_retained": 0.5597560975609757,
+          "mean_list_size": 11.3,
+          "missed_held_out_no": 361,
+          "recurrence": 0.8123893805309734,
+          "selected_by_held_out_state": {
+            "NO": 459,
+            "YES": 106
+          },
+          "selection_size": 3,
+          "splits": 50
+        }
+      },
+      "four_state_agreement": 0.8784269662921348,
+      "hbq_single_batch to established_v4_32": {
+        "single": {
+          "held_out_no_retained": 0.7964912280701755,
+          "mean_list_size": 16.4,
+          "missed_held_out_no": 58,
+          "recurrence": 0.5536585365853659,
+          "selected_by_held_out_state": {
+            "CANNOT_ASSESS": 10,
+            "NO": 227,
+            "YES": 173
+          },
+          "selection_size": 1,
+          "splits": 25
+        },
+        "two_of_three": {
+          "held_out_no_retained": 0.8070175438596491,
+          "mean_list_size": 16.3,
+          "missed_held_out_no": 110,
+          "recurrence": 0.5644171779141104,
+          "selected_by_held_out_state": {
+            "CANNOT_ASSESS": 15,
+            "NO": 460,
+            "YES": 340
+          },
+          "selection_size": 3,
+          "splits": 50
+        }
+      },
+      "one_no_by_other_state": {
+        "CANNOT_ASSESS": 10,
+        "NOT_APPLICABLE": 5,
+        "YES": 226
+      },
+      "pooled_jaccard": 0.48504273504273504,
+      "recurrence": 0.6532374100719425
+    }
+  },
+  "historical": {
+    "original_rubric_v1_0_0": {
+      "both_no": 6135,
+      "four_state_agreement": 0.8805400372439478,
+      "item_recurrence_range": [
+        0.8247126436781609,
+        0.9410071942446043
+      ],
+      "items": 6,
+      "no_labels": 3329,
+      "one_no_by_other_state": {
+        "CANNOT_ASSESS": 130,
+        "NOT_APPLICABLE": 208,
+        "YES": 708
+      },
+      "pooled_jaccard": 0.854337835955995,
+      "prompt_groups": 6,
+      "raw_labels": 5370,
+      "recurrence": 0.921447882246921
+    },
+    "v8_rubric_v1_2_1": {
+      "both_no": 6072,
+      "four_state_agreement": 0.9052513966480447,
+      "item_recurrence_range": [
+        0.8808463251670379,
+        0.9680555555555556
+      ],
+      "items": 5,
+      "no_labels": 3218,
+      "one_no_by_other_state": {
+        "CANNOT_ASSESS": 65,
+        "NOT_APPLICABLE": 157,
+        "YES": 506
+      },
+      "pooled_jaccard": 0.8929411764705882,
+      "prompt_groups": 4,
+      "raw_labels": 4475,
+      "recurrence": 0.9434431323803605
+    }
+  },
+  "interpretation": "NO recurrence is not correctness or demonstrated revision benefit. All splits reuse runs.",
+  "one_story": {
+    "established_v4_32": {
+      "both_no": 81,
+      "four_state_agreement": 0.952247191011236,
+      "no_repeats_histogram": {
+        "0": 160,
+        "1": 3,
+        "2": 4,
+        "3": 3,
+        "4": 3,
+        "5": 5
+      },
+      "one_no_by_other_state": {
+        "CANNOT_ASSESS": 0,
+        "NOT_APPLICABLE": 2,
+        "YES": 64
+      },
+      "pooled_jaccard": 0.5510204081632653,
+      "recurrence": 0.7105263157894737,
+      "single": {
+        "held_out_no_retained": 0.7105263157894737,
+        "mean_list_size": 11.4,
+        "missed_held_out_no": 66,
+        "recurrence": 0.7105263157894737,
+        "selected_by_held_out_state": {
+          "NO": 162,
+          "NOT_APPLICABLE": 2,
+          "YES": 64
+        },
+        "selection_size": 1,
+        "splits": 20
+      },
+      "two_of_three": {
+        "held_out_no_retained": 0.7280701754385965,
+        "mean_list_size": 11.3,
+        "missed_held_out_no": 62,
+        "recurrence": 0.7345132743362832,
+        "selected_by_held_out_state": {
+          "NO": 166,
+          "YES": 60
+        },
+        "selection_size": 3,
+        "splits": 20
+      }
+    },
+    "hbq_batched_24": {
+      "both_no": 111,
+      "four_state_agreement": 0.9213483146067416,
+      "no_repeats_histogram": {
+        "0": 158,
+        "1": 4,
+        "3": 3,
+        "4": 7,
+        "5": 6
+      },
+      "one_no_by_other_state": {
+        "CANNOT_ASSESS": 4,
+        "NOT_APPLICABLE": 0,
+        "YES": 58
+      },
+      "pooled_jaccard": 0.6416184971098265,
+      "recurrence": 0.7816901408450704,
+      "single": {
+        "held_out_no_retained": 0.7816901408450704,
+        "mean_list_size": 14.2,
+        "missed_held_out_no": 62,
+        "recurrence": 0.7816901408450704,
+        "selected_by_held_out_state": {
+          "CANNOT_ASSESS": 4,
+          "NO": 222,
+          "YES": 58
+        },
+        "selection_size": 1,
+        "splits": 20
+      },
+      "two_of_three": {
+        "held_out_no_retained": 0.8802816901408451,
+        "mean_list_size": 15.1,
+        "missed_held_out_no": 34,
+        "recurrence": 0.8278145695364238,
+        "selected_by_held_out_state": {
+          "NO": 250,
+          "YES": 52
+        },
+        "selection_size": 3,
+        "splits": 20
+      }
+    },
+    "hbq_single_batch": {
+      "both_no": 145,
+      "four_state_agreement": 0.9516853932584269,
+      "no_repeats_histogram": {
+        "0": 157,
+        "1": 4,
+        "2": 1,
+        "4": 4,
+        "5": 12
+      },
+      "one_no_by_other_state": {
+        "CANNOT_ASSESS": 6,
+        "NOT_APPLICABLE": 0,
+        "YES": 32
+      },
+      "pooled_jaccard": 0.7923497267759563,
+      "recurrence": 0.8841463414634146,
+      "single": {
+        "held_out_no_retained": 0.8841463414634146,
+        "mean_list_size": 16.4,
+        "missed_held_out_no": 38,
+        "recurrence": 0.8841463414634146,
+        "selected_by_held_out_state": {
+          "CANNOT_ASSESS": 6,
+          "NO": 290,
+          "YES": 32
+        },
+        "selection_size": 1,
+        "splits": 20
+      },
+      "two_of_three": {
+        "held_out_no_retained": 0.926829268292683,
+        "mean_list_size": 16.3,
+        "missed_held_out_no": 24,
+        "recurrence": 0.9325153374233128,
+        "selected_by_held_out_state": {
+          "CANNOT_ASSESS": 6,
+          "NO": 304,
+          "YES": 16
+        },
+        "selection_size": 3,
+        "splits": 20
+      }
+    }
+  },
+  "sources": {
+    "hbq-historical-leaf-repeatability-v1/result.json": "cfdf3819e97a5b1ed712b7ab245d7b16fd8aee202d6a065eefc0464aba6cf178",
+    "the-part-that-arrives-first-repeatability/established-v4/results/hbq-leaf-repeatability.json": "91a629730f990dbfbaa30d077abd2baea4143a6202b11ee0877158ab5f40968a",
+    "the-part-that-arrives-first-repeatability/results/leaf-repeatability.json": "852bce7352fab0f6d341c9d9249bf0bd4bf844f4522cbf3f6669188f584b03ae"
+  }
+}
