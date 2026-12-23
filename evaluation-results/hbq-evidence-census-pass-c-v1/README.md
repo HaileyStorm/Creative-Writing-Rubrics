@@ -2,33 +2,57 @@
 
 ## Did repeated rankings agree with professional writers?
 
-On ten shared within-group comparisons, both historical judges scored
+On ten shared within-group comparisons, both historical judges using R391 scored
 **.50 on the repeat** against the three assessors' majority. R391 is a
 five-module profile selected on opened labels. These four groups are
 development data, not a test of canonical CWR or fresh confirmation.
 
-| Historical judge | First → repeat credit | Correct twice / wrong twice | Reversed / one tie / both tied | Mean absolute change (0–100) | Original baseline / scene variant, first only |
+| Historical judge and rule | First → repeat credit | Correct twice / wrong twice | Reversed / one tie / both tied | Mean absolute change (0–100) | Repeat credit, omit one group |
 |---|---:|---:|---:|---:|---:|
-| Grok | .55 → .50 | 5 / 4 | 0 / 1 / 0 | 3.42 | .55 / .60 |
-| Sol | .60 → .50 | 4 / 3 | 3 / 0 / 0 | 5.41 | .70 / .70 |
+| Grok · baseline | .55 → .30 | 3 / 4 | 2 / 1 / 0 | 2.85 | .286–.333 |
+| Grok · scene variant | .60 → .30 | 3 / 4 | 3 / 0 / 0 | 2.88 | .286–.333 |
+| Grok · R391 | .55 → .50 | 5 / 4 | 0 / 1 / 0 | 3.42 | .429–.571 |
+| Sol · baseline | .70 → .50 | 5 / 3 | 2 / 0 / 0 | 5.70 | .286–.571 |
+| Sol · scene variant | .70 → .40 | 4 / 3 | 3 / 0 / 0 | 5.17 | .286–.444 |
+| Sol · R391 | .60 → .50 | 4 / 3 | 3 / 0 / 0 | 5.41 | .286–.571 |
 
 All methods in the table use the same ten pairs. A model tie receives
 half credit against a strict majority. Of 12 passages in four triplets,
 11 have scores on both passes for both judges. Neither judge hit an exact
-or near endpoint (outer tenth) in its 22 matched R391 scores. The two
-judges never gave opposing strict orders on the first pass (one pair had
+or near endpoint (outer tenth) in its 22 matched scores per rule. Under
+R391 the judges never gave opposing strict orders on the first pass (one pair had
 a tie), but opposed each other on four repeat pairs. This between-judge
 comparison is distinct from the within-judge reversals above.
 
 The four groups contribute three, three, three and one shared pairs.
-Dropping one group at a time gives repeat credit ranges .429–.571 for
-Grok and .286–.571 for Sol, not confidence intervals. One unadmitted
+The omission ranges are sensitivity checks, not confidence intervals.
+One unadmitted
 Sol packet left 39/47 answers for a passage; its two comparisons are
-missing, not ties. Across all 12 available Grok pairs, five orders
+missing, not ties. Across all 12 available Grok pairs under R391, five orders
 were correct twice, five wrong twice, one reversed and one changed tie
-state. The original baseline and scene repeat summaries use different
-coverage by judge; the retained aggregate does not give their matched
-repeat human credits. None of this supports promoting R391.
+state. Adding scene construction produced no repeat gain over the
+baseline. R391 improved repeat agreement for Grok only, with greater
+score drift. It retained fewer correct Sol orders than the baseline.
+Neither alternative merits promotion.
+
+The baseline equally averages five historical module points (weighted
+YES share among YES/NO answers). The scene variant gives that baseline
+seven eighths and the separately weighted scene module one eighth.
+R391 reweights the baseline modules instead. These are historical
+diagnostic rules, not the production short-form score. They share the
+same answers within a reading, so three rules do not triple the sample.
+
+[Matched profile results](profile-comparison.json) ·
+[Reconstruction](profile_comparison.py). After generating the private
+census below, run `python -B profile_comparison.py LAMP_ROOT PRIVATE_SLOTS_JSON`
+with the repository dependencies and original catalog paths available.
+The reconstruction verifies the census join, compiles the 47 question
+weights from hash-checked historical catalogs, matches the two original
+first-pass scores and all 47 complete R391 scores, and checks historical
+repeat drift and stability before restricting to common pairs. A separate
+recount using integer weight units, exact fractions and original assessor
+orders matched both pass credits and recurring correct and wrong counts
+for all six rows.
 
 [Aggregate](matched-preference.json) · [Reproducer](matched_preference.py).
 Run `python -B matched_preference.py LAMP_ROOT` on the retained study

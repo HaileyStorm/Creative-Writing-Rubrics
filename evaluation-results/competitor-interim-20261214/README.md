@@ -466,7 +466,10 @@ on 11/12 common passages and 10/12 within-triplet pairs, R391 credit
 fell from .55 to .50 for Grok and .60 to .50 for Sol. Grok retained nine
 strict ranks (five correct, four wrong); Sol retained seven (four correct,
 three wrong). Mean absolute drift was 3.42 and 5.41 points respectively,
-with no outer-tenth scores. This opened profile is distinct from the
+with no outer-tenth scores. On the same ten repeat pairs, the historical
+baseline scored .30 and .50, and the scene variant .30 and .40 respectively.
+R391's repeat advantage was confined to Grok and came with higher drift
+there (3.42 versus 2.85). This opened profile is distinct from the
 one-triplet matched compact study. No promotion follows.
 
 **Long-form context changes what can be assessed.** On [two novellas
