@@ -1,0 +1,215 @@
+{
+  "cohorts": {
+    "original_rubric_v1_0_0": {
+      "base_net_final": {
+        "-1/-1/-1": 13,
+        "-1/1/0": 1,
+        "-1/1/1": 13,
+        "1/-1/-1": 2,
+        "1/1/1": 46
+      },
+      "phases": {
+        "base": {
+          "correct": 48,
+          "credit": 0.64,
+          "nonpositive_scores": 0,
+          "repeats": {
+            "correct_twice": 85,
+            "reversal": 22,
+            "wrong_twice": 43
+          },
+          "ties": 0,
+          "unanimous_wrong": 3,
+          "wrong": 27
+        },
+        "final": {
+          "correct": 59,
+          "credit": 0.7933333333333333,
+          "nonpositive_scores": 4,
+          "repeats": {
+            "correct_twice": 101,
+            "one_tie": 4,
+            "reversal": 31,
+            "wrong_twice": 14
+          },
+          "ties": 1,
+          "unanimous_wrong": 0,
+          "wrong": 15
+        },
+        "net": {
+          "correct": 60,
+          "credit": 0.8,
+          "nonpositive_scores": 4,
+          "repeats": {
+            "correct_twice": 104,
+            "reversal": 32,
+            "wrong_twice": 14
+          },
+          "ties": 0,
+          "unanimous_wrong": 0,
+          "wrong": 15
+        }
+      },
+      "stories": 6,
+      "unanimous_final_errors": {}
+    },
+    "v8_rubric_v1_2_1": {
+      "base_net_final": {
+        "-1/-1/-1": 30,
+        "-1/-1/0": 11,
+        "-1/1/1": 1,
+        "1/-1/-1": 1,
+        "1/-1/0": 1,
+        "1/1/0": 3,
+        "1/1/1": 3
+      },
+      "phases": {
+        "base": {
+          "correct": 8,
+          "credit": 0.16,
+          "nonpositive_scores": 0,
+          "repeats": {
+            "correct_twice": 12,
+            "reversal": 8,
+            "wrong_twice": 80
+          },
+          "ties": 0,
+          "unanimous_wrong": 8,
+          "wrong": 42
+        },
+        "final": {
+          "correct": 4,
+          "credit": 0.23,
+          "nonpositive_scores": 15,
+          "repeats": {
+            "correct_twice": 6,
+            "one_tie": 16,
+            "reversal": 4,
+            "tied_twice": 22,
+            "wrong_twice": 52
+          },
+          "ties": 15,
+          "unanimous_wrong": 4,
+          "wrong": 31
+        },
+        "net": {
+          "correct": 7,
+          "credit": 0.14,
+          "nonpositive_scores": 15,
+          "repeats": {
+            "correct_twice": 9,
+            "reversal": 10,
+            "wrong_twice": 81
+          },
+          "ties": 0,
+          "unanimous_wrong": 8,
+          "wrong": 43
+        }
+      },
+      "stories": 5,
+      "unanimous_final_errors": {
+        "base_wrong": 20,
+        "competitors": {
+          "cambridge_igcse_0500_p2_mj_2024": {
+            "correct": 14,
+            "ties": 3,
+            "wrong": 3
+          },
+          "compact_analytic": {
+            "correct": 0,
+            "ties": 20,
+            "wrong": 0
+          },
+          "hbq_short_story_batch32": {
+            "correct": 0,
+            "ties": 0,
+            "wrong": 20
+          },
+          "holistic_anchored": {
+            "correct": 0,
+            "ties": 20,
+            "wrong": 0
+          },
+          "naplan_narrative_2022": {
+            "correct": 16,
+            "ties": 2,
+            "wrong": 2
+          },
+          "oregon_narrative_2017": {
+            "correct": 6,
+            "ties": 4,
+            "wrong": 10
+          }
+        },
+        "domains": {
+          "character": {
+            "higher": 0,
+            "lower": 20,
+            "mean_gap": -6.875605,
+            "tied": 0
+          },
+          "effect": {
+            "higher": 0,
+            "lower": 20,
+            "mean_gap": -5.39188,
+            "tied": 0
+          },
+          "fresh": {
+            "higher": 0,
+            "lower": 20,
+            "mean_gap": -3.41175,
+            "tied": 0
+          },
+          "holistic": {
+            "higher": 0,
+            "lower": 4,
+            "mean_gap": -0.4,
+            "tied": 16
+          },
+          "language": {
+            "higher": 0,
+            "lower": 20,
+            "mean_gap": -6.524305,
+            "tied": 0
+          },
+          "mechanics": {
+            "higher": 0,
+            "lower": 20,
+            "mean_gap": -3.251275,
+            "tied": 0
+          },
+          "movement": {
+            "higher": 0,
+            "lower": 20,
+            "mean_gap": -3.933855,
+            "tied": 0
+          },
+          "setting": {
+            "higher": 11,
+            "lower": 6,
+            "mean_gap": 0.58845,
+            "tied": 3
+          },
+          "task": {
+            "higher": 0,
+            "lower": 20,
+            "mean_gap": -2.074575,
+            "tied": 0
+          }
+        },
+        "omit_one_item_remaining": [
+          0,
+          3,
+          3,
+          3,
+          3
+        ],
+        "same_prompt": 1,
+        "shared_items": 1
+      }
+    }
+  },
+  "profile": "d1e9d5cc3432f5edaeba63f2c4d74fba0dac87364f26ad8f3f1bc08f123c8767",
+  "provenance": "cc7d765690f3d092b53a4d6d6272753c66d603e23afe26c5e3af4427da7f3eda",
+  "reader": "4c4aab65fc660862597efda95d518f48710e613c7b9f80e29b48ad49feb05fb5"
+}

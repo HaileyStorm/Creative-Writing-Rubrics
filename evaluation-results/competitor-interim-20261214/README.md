@@ -134,6 +134,13 @@ two agreeing readings across all ordered triples, 312 persisted on the
 third but only 24 both persisted and matched readers. Selecting the
 same number by first-reading score gap gave the same joint rate, .069.
 
+The [four persistently wrong orders](../hbq-multisample-human-direction-v1/README.md#did-penalties-cause-the-persistent-errors)
+share one story and all predate penalties. On the later five stories
+the zero floor raised credit from .140 to .230 by tying 12 wrong and
+three correct orders. It corrected none. On the original six stories
+penalties improved credit from .640 to .800 before clipping. Neither
+cohort supports a general fix through removing the floor or penalties.
+
 | HANNA cohort and method | Per-pass reader credit | Stable strict (correct both) | Reversed | Tied twice / changed tie state | Drift, % of scale | Floor exact / near | Ceiling exact / near |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Original 6 · CWR 1.0.0 | .793 | 115 (101) | 31 | 0 / 4 | 2.65 | 4 / 23 | 0 / 0 |

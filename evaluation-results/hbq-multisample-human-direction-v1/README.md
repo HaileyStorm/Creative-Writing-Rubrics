@@ -91,6 +91,55 @@ private inputs as above. Counts are exact fraction strings; omitted keys
 are zero. A separate recount using first-gap ranks and the distribution
 of the remaining three grades matched both rules in every row.
 
+## Did penalties cause the persistent errors?
+
+**All four later pairs that were wrong on every reading were already
+wrong before penalties.** They share one story. Removing that story leaves
+zero unanimously wrong final pairs; removing any other leaves three.
+Only one of the four pairs shares a prompt. This concentration limits what
+the result says about the rubric beyond these items.
+
+| Cohort and stage | Correct / wrong / tied | Reader credit | Nonpositive scores | Correct twice / wrong twice | Reversed / tied twice / one tie |
+|---|---:|---:|---:|---:|---:|
+| Original 6 · base | 48 / 27 / 0 | .640 | 0/30 | 85 / 43 | 22 / 0 / 0 |
+| After penalties, before floor | 60 / 15 / 0 | .800 | 4/30 | 104 / 14 | 32 / 0 / 0 |
+| Recorded final | 59 / 15 / 1 | .793 | 4/30 | 101 / 14 | 31 / 0 / 4 |
+| Later 5 · base | 8 / 42 / 0 | .160 | 0/25 | 12 / 80 | 8 / 0 / 0 |
+| After penalties, before floor | 7 / 43 / 0 | .140 | 15/25 | 9 / 81 | 10 / 0 / 0 |
+| Recorded final | 4 / 31 / 15 | .230 | 15/25 | 6 / 52 | 4 / 22 / 16 |
+
+On the later stories, clipping negative values to zero hid **12 wrong
+orders and three correct ones**. It fixed none. The resulting ties earn
+half credit and account for the entire .090 increase from net to final.
+On the earlier stories the penalties themselves corrected 14 orders and
+spoiled two. Removing penalties or lowering the floor would not address
+the main later error and could discard useful distinctions elsewhere.
+
+On the four selected later pairs × five readings, the story preferred
+by readers received fewer points **20/20 times** in each of task,
+character, movement, language, effect, freshness and mechanics. Setting
+favored it 11 times, opposed it six times and tied three times. Holistic
+points opposed it four times and otherwise tied. The discrepancy therefore
+spans several domains. This does not identify a particular faulty question.
+
+On those same 20 comparisons, NAPLAN had 16 correct / 2 wrong / 2 tied,
+Cambridge 14 / 3 / 3, Oregon 6 / 10 / 4, and compact and holistic each
+0 / 0 / 20. Selection on CWR failures favors alternatives; use the full
+cohorts above for method comparisons. The cohorts have only six and four
+prompt groups, and different rubric versions and stories.
+
+[Aggregate](score-stages.json) · run
+`python -B score_stages.py SOURCE_ROOT FROZEN_CONTRACT`. This requires
+all 55 original run directories at their committed paths. The script
+rechecks their tree and manifest hashes and matches every recorded final
+to the consolidated scores. All are scored with valid gate status. Net
+uses printed base minus printed deduction, not a new official score.
+Rounding discrepancies were at most .0001; no net value or comparison
+was close enough to change sign. The transition keys give base/net/final
+directions relative to readers (1 correct, −1 wrong, 0 tied). An independent
+count by sign frequencies reproduced all six repeat partitions and the
+stage transitions. No native replay or new grading was performed.
+
 ## Does averaging two grades help?
 
 Each comparison uses two means of two separate grades of the same stories,
