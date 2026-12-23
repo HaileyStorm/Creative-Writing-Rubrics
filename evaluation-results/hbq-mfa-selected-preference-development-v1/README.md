@@ -1,5 +1,9 @@
 # Selected MFA preference comparison
 
+The [subsequent membership check](../hbq-mfa-confirmation-plan-v1/README.md)
+places all six selected targets in the original proposed confirmation set.
+They must now be treated as development exposure across both releases.
+
 This is a conditional development comparison of saved Sol/high HBQ-RS judgments with existing author-style expert and nonexpert preference ballots. Eight of 145 planned pairs were selected because both text banks had complete saved repeat-0 packets; they comprise 14 distinct banks and six targets. The selected sample is not representative or certified unused. The original individual score bytes were not independently authenticated: the scores were recomputed from saved records and matched the previously recorded aggregate, including the committed inventory of 308 terminal records. Historical helper identity remains a limitation. The ladder candidate and historical baseline returned identical scores in these banks.
 
 | Panel | Correct / binary ballots | Ballot-weighted agreement | Equal-pair agreement |

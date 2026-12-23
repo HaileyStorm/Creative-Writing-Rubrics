@@ -1,5 +1,46 @@
 # Outcome-blind MFA component partition candidate
 
+**The original 20/30 split is no longer feasible for fresh confirmation.** The
+[selected preference comparison](../hbq-mfa-selected-preference-development-v1/README.md)
+used eight quality pairs spanning six targets from the original confirmation
+set. All six were outside the earlier twelve-target quarantine. Five belong to
+the primary fine-tuned subgroup. The earlier exclusion list already covered
+eleven fine-tuned targets. The design allows only twelve in development, so
+the sixteen now excluded cannot fit. No rerandomization fixes that constraint.
+
+The [updated exposure counts](selection-exposure.json) reconcile all 14 selected
+excerpt hashes, 16 pair-panel units and 184 ballot identities (24 expert, 160
+lay) to the frozen membership. The count of opened ballots comes from the
+published development result. The reconciliation itself reads only retained
+commitments, selection metadata, frozen predictions and aggregate results.
+It opens no excerpts, preference choices or rationales.
+
+Keeping targets intact across tasks and releases now excludes at least 18
+targets, 146 text hashes and 6,312 metadata rows. The six newly excluded targets
+account for **33 of 145** registered quality pairs. Keeping the original
+development set out of confirmation leaves at most 24 targets (13 fine-tuned),
+112 quality pairs and 158 distinct quality texts, with 333 expert and 2,187
+lay ballot slots. These are upper bounds on the remaining inventory, not an
+approved replacement design. **Zero targets are certified unused.**
+
+### Reproduce the corrected exposure check
+
+With the retained metadata and prediction freeze, run from this directory.
+Use fresh output paths and keep the exclusion list outside the repository.
+
+```text
+python -B selection_exposure.py --confirmation-root <private-mfa-confirmation> --predictions <private-predictions-v2> --output <new-counts.json> --private-exclusions <private-exclusions.json>
+python -B partition.py --source-root <corrected-v2-private-directory> --private-output <fresh-private-directory> --exposure-metadata <private-exclusions.json> --dry-run
+```
+
+The [reconciler](selection_exposure.py) first reproduces the historical ledger
+byte-for-byte. With the additional exclusions, the unchanged partitioner returns
+`pending_design_decision`, all 50 targets unassigned and no unmatched hashes.
+The historical ledger and earlier receipts remain unchanged. Running the
+original design without the new exclusions cannot establish current eligibility.
+
+### Historical design and earlier exposure snapshot
+
 `partition.py` reads only the corrected v2 seal's `private-metadata.json`, `summary.json` and `source-recipe.json`. It verifies the pinned recipe, whole cohort commitment and each source's metadata receipt without reading sealed sources, outcomes or prose. Source recipe **file SHA-256** and **canonical JSON with trailing LF SHA-256** remain separately named commitments. Author-Style is primary; GoodWriting is related-release sensitivity only.
 
 Targets remain indivisible across releases, tasks, panels and conditions. Exact candidate excerpt and original reference UTF-8 hashes form one shared text namespace: any shared text connects targets, including catalogue references linked through their explicit writer-to-target identifier. Components have a deterministic sorted target-hash order. A bounded two-dimensional subset-sum seeks 20 development / 30 confirmation targets, including 12 / 18 primary fine-tuned targets. Declared exposure components are required in development. An impossible geometry produces `pending_design_decision` with all memberships unassigned; it never splits a component or relaxes counts.

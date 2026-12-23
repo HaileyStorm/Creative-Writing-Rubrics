@@ -1,0 +1,61 @@
+{
+  "closed_fine_targets": 16,
+  "closed_metadata_rows": 6312,
+  "closed_targets": 18,
+  "closed_texts": 146,
+  "exclusion_input_sha256": "084383d6c1f57bdbfb1ff8066ecdb33c9d59a10d7c895361feea49352db36ef1",
+  "exposure_audit": {
+    "declared_targets": 18,
+    "declared_texts": 146,
+    "status": "incomplete",
+    "unmatched_identifiers": 0,
+    "unused_data_certified": false
+  },
+  "input_sha256": {
+    "exposure-audit-003.json": "4bf6eb2a3687870cb8bb7460acb701d1917b4e445cdd4db90c2f1129eac3cabc",
+    "partition.py": "3eb6213c57f0db8c3b4f12600c2bef9cf33865e75edbfdbed07a3b8fc372baff",
+    "predictions": "3cd8fd55d974bacad678a41deb9d2e64775f1f611aa0120816e8b086c7766c66",
+    "private-membership.json": "202ec58ddc0e4cb103bbb62b31c250d92bd8d53bdee84d73f52d4bd1dc0cda6e",
+    "private_metadata_file_sha256": "ba0b418384d55af5b3b97ca40acc67e82f71eebff3fc22d0011196d5870e600a",
+    "project.py": "e3a0204594893b0b7886c08918673d59aab77c6cd47ad4d1878b9b217c9c23f4",
+    "selected-preference-aggregate-v1.json": "bfdb59f93c4919eb382fc12a2faed97d5fe186e53d2ddb0153d8d493762b4675",
+    "selection": "395057cc5f9d909d037af8089fe1f300d52c75c8b4912bc00c50c85990e98803",
+    "source_recipe_file_sha256": "74acddc9ac4c60d0ad813046ef33191e880365a3460c0e356475daf5a04abc77",
+    "summary_file_sha256": "5a224007e7c7b264c464c47de0d8c8a1c529dc3913b5c32510fa2dd46373ed94"
+  },
+  "limits": "Selected development exposure only; other exposure unresolved. No source prose, ballot choices or rationales read.",
+  "matched_binary_ballots": {
+    "expert": 24,
+    "lay": 160
+  },
+  "matched_panel_units": 16,
+  "new_assignment": false,
+  "newly_excluded_confirmation_fine_targets": 5,
+  "newly_excluded_confirmation_targets": 6,
+  "original_confirmation_after_exclusions_upper_bounds": {
+    "fine_targets": 13,
+    "planned_ballot_slots": {
+      "expert": 333,
+      "lay": 2187
+    },
+    "quality_pairs": 112,
+    "quality_texts": 158,
+    "targets": 24
+  },
+  "pending_decisions": [
+    "No whole-component assignment satisfies development counts and exposure constraints"
+  ],
+  "policy": "mfa_selected_exposure_reconciliation_v1",
+  "prior_target_exclusions": 12,
+  "provider_calls": 0,
+  "requested_counts": {
+    "confirmation_fine_targets": 18,
+    "confirmation_targets": 30,
+    "development_fine_targets": 12,
+    "development_targets": 20
+  },
+  "selected_pairs": 8,
+  "selected_texts": 14,
+  "state": "pending_design_decision",
+  "unused_certified": 0
+}
