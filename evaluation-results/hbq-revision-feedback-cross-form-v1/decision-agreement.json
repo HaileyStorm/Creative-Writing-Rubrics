@@ -1,0 +1,284 @@
+{
+  "all": {
+    "blind_loss": {
+      "cwr_derived": 1,
+      "none": 5
+    },
+    "blind_overall": {
+      "cwr_derived": 2,
+      "generic": 4
+    },
+    "blind_voice": {
+      "cwr_derived": 4,
+      "generic": 2
+    },
+    "both_flag_cwr_loss": {
+      "no": 5,
+      "yes": 1
+    },
+    "defect_cwr_derived": {
+      "NONE_OBSERVED": 5,
+      "PRESENT": 1
+    },
+    "defect_generic": {
+      "NONE_OBSERVED": 6
+    },
+    "overall": {
+      "ORDER_DISCORDANT": 1,
+      "cwr_derived": 2,
+      "generic": 3
+    },
+    "overall_and_voice": {
+      "cwr_derived": 1,
+      "generic": 1,
+      "no_shared_choice": 4
+    },
+    "shared_overall": {
+      "cwr_derived": 1,
+      "generic": 3,
+      "no_shared_choice": 2
+    },
+    "shared_voice": {
+      "cwr_derived": 3,
+      "generic": 1,
+      "no_shared_choice": 2
+    },
+    "target": {
+      "NO/YES": 1,
+      "YES/YES": 5
+    },
+    "voice": {
+      "TIE": 2,
+      "cwr_derived": 3,
+      "generic": 1
+    }
+  },
+  "by_form": {
+    "novel_work_segment": {
+      "blind_loss": {
+        "none": 2
+      },
+      "blind_overall": {
+        "cwr_derived": 1,
+        "generic": 1
+      },
+      "blind_voice": {
+        "cwr_derived": 2
+      },
+      "both_flag_cwr_loss": {
+        "no": 2
+      },
+      "defect_cwr_derived": {
+        "NONE_OBSERVED": 2
+      },
+      "defect_generic": {
+        "NONE_OBSERVED": 2
+      },
+      "overall": {
+        "ORDER_DISCORDANT": 1,
+        "generic": 1
+      },
+      "overall_and_voice": {
+        "no_shared_choice": 2
+      },
+      "shared_overall": {
+        "generic": 1,
+        "no_shared_choice": 1
+      },
+      "shared_voice": {
+        "cwr_derived": 1,
+        "no_shared_choice": 1
+      },
+      "target": {
+        "YES/YES": 2
+      },
+      "voice": {
+        "TIE": 1,
+        "cwr_derived": 1
+      }
+    },
+    "poem": {
+      "blind_loss": {
+        "none": 2
+      },
+      "blind_overall": {
+        "cwr_derived": 1,
+        "generic": 1
+      },
+      "blind_voice": {
+        "cwr_derived": 2
+      },
+      "both_flag_cwr_loss": {
+        "no": 2
+      },
+      "defect_cwr_derived": {
+        "NONE_OBSERVED": 2
+      },
+      "defect_generic": {
+        "NONE_OBSERVED": 2
+      },
+      "overall": {
+        "cwr_derived": 2
+      },
+      "overall_and_voice": {
+        "cwr_derived": 1,
+        "no_shared_choice": 1
+      },
+      "shared_overall": {
+        "cwr_derived": 1,
+        "no_shared_choice": 1
+      },
+      "shared_voice": {
+        "cwr_derived": 2
+      },
+      "target": {
+        "YES/YES": 2
+      },
+      "voice": {
+        "cwr_derived": 2
+      }
+    },
+    "short_narrative": {
+      "blind_loss": {
+        "cwr_derived": 1,
+        "none": 1
+      },
+      "blind_overall": {
+        "generic": 2
+      },
+      "blind_voice": {
+        "generic": 2
+      },
+      "both_flag_cwr_loss": {
+        "no": 1,
+        "yes": 1
+      },
+      "defect_cwr_derived": {
+        "NONE_OBSERVED": 1,
+        "PRESENT": 1
+      },
+      "defect_generic": {
+        "NONE_OBSERVED": 2
+      },
+      "overall": {
+        "generic": 2
+      },
+      "overall_and_voice": {
+        "generic": 1,
+        "no_shared_choice": 1
+      },
+      "shared_overall": {
+        "generic": 2
+      },
+      "shared_voice": {
+        "generic": 1,
+        "no_shared_choice": 1
+      },
+      "target": {
+        "NO/YES": 1,
+        "YES/YES": 1
+      },
+      "voice": {
+        "TIE": 1,
+        "generic": 1
+      }
+    }
+  },
+  "by_target_generic_then_cwr": {
+    "NO/YES": {
+      "blind_loss": {
+        "cwr_derived": 1
+      },
+      "blind_overall": {
+        "generic": 1
+      },
+      "blind_voice": {
+        "generic": 1
+      },
+      "both_flag_cwr_loss": {
+        "yes": 1
+      },
+      "defect_cwr_derived": {
+        "PRESENT": 1
+      },
+      "defect_generic": {
+        "NONE_OBSERVED": 1
+      },
+      "overall": {
+        "generic": 1
+      },
+      "overall_and_voice": {
+        "generic": 1
+      },
+      "shared_overall": {
+        "generic": 1
+      },
+      "shared_voice": {
+        "generic": 1
+      },
+      "target": {
+        "NO/YES": 1
+      },
+      "voice": {
+        "generic": 1
+      }
+    },
+    "YES/YES": {
+      "blind_loss": {
+        "none": 5
+      },
+      "blind_overall": {
+        "cwr_derived": 2,
+        "generic": 3
+      },
+      "blind_voice": {
+        "cwr_derived": 4,
+        "generic": 1
+      },
+      "both_flag_cwr_loss": {
+        "no": 5
+      },
+      "defect_cwr_derived": {
+        "NONE_OBSERVED": 5
+      },
+      "defect_generic": {
+        "NONE_OBSERVED": 5
+      },
+      "overall": {
+        "ORDER_DISCORDANT": 1,
+        "cwr_derived": 2,
+        "generic": 2
+      },
+      "overall_and_voice": {
+        "cwr_derived": 1,
+        "no_shared_choice": 4
+      },
+      "shared_overall": {
+        "cwr_derived": 1,
+        "generic": 2,
+        "no_shared_choice": 2
+      },
+      "shared_voice": {
+        "cwr_derived": 3,
+        "no_shared_choice": 2
+      },
+      "target": {
+        "YES/YES": 5
+      },
+      "voice": {
+        "TIE": 2,
+        "cwr_derived": 3
+      }
+    }
+  },
+  "input_sha256": {
+    "blind-review-v1.json": "6d505cece5eea646410d1ea7065e54a48927a9ad15ad331036a9f46b54425b9a",
+    "comparison-analysis-v2.json": "b4df4846433047846f409664315c974232102e9d69ebcea5492b94111329f268",
+    "comparison-plan-v2.json": "37b552a2245f6f14ab61cd85a31ff9eda96144f68c6ecd7a88f635b6064f02a8",
+    "revision-freeze-v1.json": "0dfcc3650918e8db45915b5f4efdd9886eab5e54704b70017d2a0e22510d2926",
+    "targeted-frozen-v1/plan.json": "1563b40a780fc2e1f3ab478b84af6b62c88c187fc7e4d015b95527670ea60689",
+    "targeted-summary-v1.json": "4a3635a35d06209bbbb81842cdeddf041f27726fdc4693dfed145b2eeb0fc7e4"
+  },
+  "limits": "Selected synthetic work. Agreement of two display orders and one blinded review per root is not human validation or revision benefit over the original.",
+  "roots": 6
+}

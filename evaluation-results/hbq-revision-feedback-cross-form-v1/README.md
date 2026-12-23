@@ -21,6 +21,52 @@ For the specific criterion selected on each root, both revisions received YES in
 
 The comparator reported no introduced defect in either order for all six generic revisions and for five CWR-guided revisions; it reported a defect in both orders for one CWR-guided revision. This is the comparator's assessment under this prompt, not an independently verified defect count.
 
+## Did passing the targeted question predict a better revision?
+
+Only one pair separated on the targeted question. In that short story, the
+CWR-guided revision received YES and the generic revision received NO. Yet
+both display orders **and** the separate blinded agent review preferred the
+generic revision for overall effectiveness and voice. The two-order comparison
+flagged an introduced defect in the CWR-guided revision, and the agent flagged
+a possible loss in that same revision. Those signals concern the same draft;
+they need not identify the same defect or prove a contradiction.
+
+In the other five pairs both revisions received YES, so the targeted question
+could not choose between them. This comparison has no uniformly assessed
+original-draft baseline. It cannot tell us that a criterion improved from NO
+to YES, or that either revision improved the original.
+
+The table counts a shared choice only when the first and reversed displays
+and the blinded review all favored the same revision. Each cell gives
+**generic / CWR-guided / no shared choice**. The last column requires the
+same winner across both dimensions as well.
+
+| Form | Overall | Voice | Both dimensions |
+|---|---:|---:|---:|
+| Two short stories | 2 / 0 / 0 | 1 / 0 / 1 | 1 / 0 / 1 |
+| Two poems | 0 / 1 / 1 | 0 / 2 / 0 | 0 / 1 / 1 |
+| Two novel passages | 1 / 0 / 1 | 0 / 1 / 1 | 0 / 0 / 2 |
+| All six pairs | 3 / 1 / 2 | 1 / 3 / 2 | 1 / 1 / 4 |
+
+The two unresolved overall comparisons were one order reversal and one
+disagreement with a decisive two-order choice. The two unresolved voice
+comparisons were ties in both displays. Requiring a shared choice is a
+retrospective description, not a validated voting rule. Each root had
+one blinded agent reviewer, not two. The later review of the flagged
+passage is excluded from these counts.
+
+The [aggregate](decision-agreement.json) and [reproducer](decision_agreement.py)
+join the frozen revision bytes to the targeted plan, both display orders
+and the blinded review packets. The script checks source and revision hashes,
+the target question match, display orientation, the saved summary commitments
+and blinded mappings. It does not repeat native receipt admission or establish
+reviewer independence. The private files include creative text and transcribed
+judgments. With those files, run from this directory:
+
+```text
+python -B decision_agreement.py PRIVATE_STUDY_DIR PRIVATE_REVIEW_DIR NEW_OUTPUT.json
+```
+
 ## Exploratory form breakdown
 
 A post-hoc breakdown gives a different pattern in each form. Of two short stories, both overall comparisons favored the generic revision. Of two poems, both favored the CWR-guided revision. For two novel excerpts, one favored generic and one was order-discordant. The two-condition targeted criterion was YES for both revisions in five roots; the remaining short story was NO for generic and YES for CWR-guided. Each form has only two selected AI-generated examples, and the forms also differ in source and selected criterion. These observations cannot establish a form effect, generalize to a population or validate either judgment method.

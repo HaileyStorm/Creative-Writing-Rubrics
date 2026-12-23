@@ -185,6 +185,8 @@ saved-state contrast with no identical-runtime or human-quality claim.
 
 ## Revision utility
 
+In the [six-pair comparison of targeted and overall judgments](../evaluation-results/hbq-revision-feedback-cross-form-v1/README.md#did-passing-the-targeted-question-predict-a-better-revision), only one pair received different targeted verdicts. The guided revision passed, yet both presentation orders and the blinded reviewer preferred the generic revision overall and for voice. The other five pairs passed in both conditions. These are judgments of synthetic revisions, not changes measured against a common original or human preferences.
+
 The [review-flag repeatability study](../evaluation-results/hbq-review-flag-repeatability-20261223/README.md) found that 95.2% overall agreement on one story could coexist with only 71.1% recurrence of NO judgments. Requiring two of three readings raised recurrence to 73.5% in that arm. The two historical multi-story cohorts had more frequent NOs and over 92% recurrence. These figures concern which questions a writer might revisit, not whether a revision helps.
 
 The [later-cycle revision diagnostics](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/3003c8db3cd54124b9125d915156019c99cf833e/evaluation-results/hbq-revision-utility-later-cycles-v1/README.md)

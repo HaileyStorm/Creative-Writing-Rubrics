@@ -279,8 +279,11 @@ summaries or legacy untyped quotes.
 When considering a revision, verify each relevant finding in context and keep
 the original draft. Make changes in a separate copy, then compare it with the
 original in your editor or with `git diff --no-index -- original.txt revised.txt`.
-A finding is a prompt for judgment, not proof that an edit is needed; keeping
-the original can be the better choice.
+A finding is a prompt for judgment, not proof that an edit is needed. Check the
+specific problem first. Then reread the passage in context: does the voice
+still fit, and can the reader follow what caused the next action? A revision
+can pass the targeted question while weakening the passage. Keep the original
+if it works better.
 
 To check a caller's claimed location, also pass `--evidence-claims claims.json`:
 
