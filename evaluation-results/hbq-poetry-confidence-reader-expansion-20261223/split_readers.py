@@ -98,7 +98,7 @@ def evaluate(rows, ratings, splits, rng, states):
             "remaining": summarize(~strong, truth, directions, weights)}
 
 
-def main(studies, adapters):
+def opened_panels(studies, adapters):
     for name, pin in {
         "freeze.py": "36e84314afddcce330264dd130c1490b46440cf0dcfff93ec5ef424ad1cb733e",
         "project_references.py": "1d369576eb4a250e26651c5b476a5437951396ac284d9b3cdd19bd1568373bf3",
@@ -108,9 +108,7 @@ def main(studies, adapters):
     from freeze import VIS
     from project_references import BEHAVIORAL, project_selected
 
-    rng = np.random.default_rng(SEED)
-    splits = np.array([rng.permutation([1]*25 + [0]*26) for _ in range(DRAWS)])
-    results, used = {}, set()
+    used = set()
     for source in SOURCES[2:]:
         folder, _, n, _, pin, ref, _ = source
         paths = SimpleNamespace(studies=studies, live=VIS)
@@ -123,6 +121,15 @@ def main(studies, adapters):
         projected, _, _, _ = project_selected({"cases": cases}, ids)
         ratings = np.array([[p["panels"]["all_behavioral"]["ratings_by_reader"].get(reader, 0)
                              for p in projected] for reader in sorted(BEHAVIORAL)])
+        yield source, paths, rows, ratings
+
+
+def main(studies, adapters):
+    rng = np.random.default_rng(SEED)
+    splits = np.array([rng.permutation([1]*25 + [0]*26) for _ in range(DRAWS)])
+    results = {}
+    for source, paths, rows, ratings in opened_panels(studies, adapters):
+        folder, _, _, _, pin, ref, _ = source
         results[folder] = dict(evaluate(rows, ratings, splits, rng, list(patterns(paths, source))),
                                predictions_sha256=pin, references_sha256=ref)
     print(json.dumps(dict(seed=SEED, splits=DRAWS, panels=results, numpy=np.__version__),

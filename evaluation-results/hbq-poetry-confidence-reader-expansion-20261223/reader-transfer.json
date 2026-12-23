@@ -1,0 +1,69 @@
+{
+  "crossed": {
+    "after_confidence": 0.029323169742198573,
+    "after_direct": -0.01030766949905245,
+    "difference": 0.03963083924125102,
+    "interval": [
+      -0.07327566250431412,
+      0.11571860747755534
+    ],
+    "undefined": 0
+  },
+  "draws": 4000,
+  "first_by_second": [
+    [
+      20,
+      0,
+      10
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      8,
+      0,
+      11
+    ]
+  ],
+  "fixed_poems": {
+    "after_confidence": 0.029323169742198573,
+    "after_direct": -0.01030766949905245,
+    "difference": 0.03963083924125102,
+    "interval": [
+      -0.015333676528470007,
+      0.09024194172010212
+    ],
+    "undefined": 0
+  },
+  "numpy": "2.4.2",
+  "order": [
+    "confidence",
+    "tie",
+    "direct"
+  ],
+  "panels": {
+    "expansion_28": {
+      "predictions_sha256": "82380c962d2b3892b949ee8f77f242569016bdce2b34789b23b17b118acf7817",
+      "readers": [
+        29,
+        0,
+        22
+      ],
+      "references_sha256": "6314498344bce861a89f67cc3c97ef3f018fbe7d901431cb31775ee150b0d1ba",
+      "strict": 13023
+    },
+    "sensory_27": {
+      "predictions_sha256": "939f59370272f692ab37552877f92d1576d2d6e86cd432c7b62c2bb93d690d69",
+      "readers": [
+        30,
+        2,
+        19
+      ],
+      "references_sha256": "ff552f4492165b0245a2725c1d2c8b904761b93a68fbd44e6e7ac3ede626df45",
+      "strict": 11769
+    }
+  },
+  "seed": 20261223
+}

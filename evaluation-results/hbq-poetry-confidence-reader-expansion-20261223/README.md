@@ -37,6 +37,40 @@ The 4,000 bootstrap draws (seed 20261223) resample reader identities together ac
 
 These comparisons condition on retained predictions. They do not capture model rerun variability, source selection, possible differences in presentation, or the fixed block design. The panels share readers. No new ratings or model calls were used. Agreement with imagery ratings does not demonstrate literary effectiveness or revision utility.
 
+## Did the same method track the same readers on different poems?
+
+For 31 of 49 readers with a strict winner on the first panel, the same
+method won on the second. The other 18 switched. Here a win means higher
+ordering credit against that reader's imagery ratings; readers never
+evaluated the methods themselves.
+
+| Higher credit on 27 poems | Confidence higher on 28 | Direct higher on 28 | Mean confidence − direct on 28 |
+|---|---:|---:|---:|
+| Confidence | 20 | 10 | +.0293 |
+| Equal | 1 | 1 | — |
+| Direct vividness | 8 | 11 | −.0103 |
+
+Some agreement is expected simply because confidence won more often on
+both panels. Randomly matching the 49 readers across panels while keeping
+the margins gives an expected (30 × 28 + 19 × 21) / 49 = **25.3** matches.
+The two readers with a first-panel tie are shown but excluded from this
+calculation and from the contrast below. Nobody tied on the second panel.
+
+The difference in second-panel advantages was **+.0396**. Its descriptive
+95% range was [−.0153, +.0902] resampling readers alone and
+[−.0733, +.1157] resampling readers and poems. The evidence does not
+support choosing an imagery measure for a reader based on the first panel.
+This is a retrospective comparison on disjoint poems with shared readers,
+not repeated grading or a test of literary effectiveness.
+
+[Aggregate](reader-transfer.json) · [Analyzer](reader_transfer.py).
+Run `python -B reader_transfer.py STUDIES ADAPTERS` with the roots below.
+Each of 4,000 draws carries the same sampled reader identities across
+panels. The crossed analysis independently resamples poems within each
+panel, recomputes the first-panel groups and weights each strict pair by
+the product of its poem counts. Neither analysis had undefined draws.
+An independent exact-fraction count reproduced the table and contrast.
+
 ## Does CWR distinguish poems when readers agree?
 
 Often it ties them. When one group of readers preferred a poem's imagery
