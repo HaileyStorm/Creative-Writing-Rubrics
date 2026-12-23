@@ -37,6 +37,59 @@ Chaudhuri gives the clearest example of information lost in aggregation. Droppin
 
 Equality is literal string equality within a poem, ignoring duplicate copies of the same quote. Different excerpts can refer to the same image, and one passage can support two valid judgments. A reference without an exact quote can still be valid. Neither reuse nor its absence proves evidential quality or independence.
 
+## Do the highlighted words predict reader ratings better?
+
+**No observed gain on any panel.** We kept only words cited by the
+concreteness or image-relation question and averaged their
+[Lancaster perceptual strength](../hbq-poetry-perceptual-strength-20261223/README.md).
+The whole-poem lookup ranked poems better in all four comparisons, although
+each paired interval includes zero. On Chaudhuri, highlights also trailed
+direct vividness by .225 (95% interval −.417 to −.045). Keep the highlights
+for inspection. These data do not support using their word ratings as a
+replacement imagery score.
+
+| Panel | Poems used / planned | Strict pairs | Highlights | Whole poem | Difference [95% interval] | CWR | Direct | Length |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Chaudhuri | 24/25 | 275 | .498 | .542 | −.044 [−.148, .074] | .462 | .724 | .704 |
+| Porter–Machery, no framing | 10/10 | 45 | .578 | .600 | −.022 [−.293, .250] | .256 | .367 | .467 |
+| on006648 sensory | 27/27 | 351 | .473 | .484 | −.011 [−.050, .018] | .534 | .610 | .540 |
+| on006648 expansion | 27/28 | 350 | .526 | .580 | −.054 [−.133, .015] | .514 | .561 | .524 |
+
+Each row compares all methods on the same poems. One Chaudhuri and one
+expansion poem had no usable highlighted norm score. Each of those panels
+also had one tied reader pair. Strict reader pairs earn one point for a
+matching order, half for a predictor tie and zero for a reversal. Highlight
+scores had no ties. This retrospective comparison uses the poem bootstrap
+described below, conditional on the existing means.
+
+### Different strings often point to the same words
+
+| Both YES | Both have located words / eligible | Share a word position | Share at least half the union |
+|---|---:|---:|---:|
+| Chaudhuri | 23/23 | 16 | 6 |
+| Porter–Machery | 7/8 | 3 | 1 |
+| on006648 sensory | 22/27 | 21 | 13 |
+| on006648 expansion | 20/27 | 20 | 14 |
+
+In the expansion, only three poems had identical quote strings in common,
+yet all 20 with usable selections on both questions shared a word position.
+An independent byte-offset recount reproduced both on006648 rows. Short
+poems leave little room for distinct selections: in each on006648 panel
+only eight poems had norm matches both inside and outside the selections.
+Overlap alone cannot tell us whether the two questions measure the same thing.
+
+The ranking uses all verdict states, while the overlap table restricts to
+two YES judgments. We located 222 unique-occurrence quote entries in poem
+text, skipped two ambiguous entries and 16 without a typed exact quote.
+We kept complete word occurrences inside each span, counting overlapping
+positions once and repeated words at different positions separately.
+Of 1,452 selected occurrences, 1,293 matched the norms. The whole-poem
+predictions reproduce the existing 90-poem commitments.
+
+[Counts and contrasts](highlight-strength.json) · [Analyzer](highlight_strength.py).
+With the same roots as below and the [norms CSV](https://osf.io/48wsc/), run
+`python -B highlight_strength.py --live LIVE --studies STUDIES --norms NORMS.csv --output NEW.json`.
+
 ## Reproduction and limits
 
 The [analyzer](image_components.py) verifies the pinned private predictions and references, then the saved score and verdict bytes. It checks the six verdicts against scored questions before extracting confidences and quotation sets. It does not send requests or replay the native sessions. The [aggregate](image-components-v1.json) includes source hashes, coverage, pair partitions, uncertainty, and the both-YES sensitivity. No text, quote, participant identifier or individual score is included.
