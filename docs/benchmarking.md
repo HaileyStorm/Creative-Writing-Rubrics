@@ -1040,6 +1040,9 @@ omitted and show the whole-work score and local mean separately. In a
 [six-chapter comparison](../evaluation-results/hbq-chapter-sampling-v1/README.md),
 the blend favored the rewrite even though its mean chapter score fell.
 Bounds on the sampled scores do not cover the effect of omitting chapters.
+New HTML scorecards show the local sample size against all eligible units
+when sampled results are present. Resuming a verified older export preserves
+its original display, which may omit this count.
 
 The local SVG shows a provisional or otherwise restricted status below
 the affected bar. When no observed score is available it says

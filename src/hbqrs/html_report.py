@@ -208,7 +208,8 @@ def _confidence_diagnostics_markup(result: Mapping[str, Any] | None) -> str:
 
 
 def _scorecard_markup(
-    report: Mapping[str, Any], *, layout: str = "summary", _legacy_pre_scope_note: bool = False
+    report: Mapping[str, Any], *, layout: str = "summary", _legacy_pre_scope_note: bool = False,
+    _legacy_pre_sample_note: bool = False,
 ) -> str:
     if layout not in CARD_LAYOUTS:
         raise ValueError(f"layout must be one of: {', '.join(CARD_LAYOUTS)}")
@@ -283,6 +284,13 @@ def _scorecard_markup(
         '<p class="hbqrs-scorecard__note">Whole-work scores and coverage apply to the selected criteria; '
         'scores from different module selections are not automatically comparable.</p>\n  '
     )
+    if (local_results and report["route"]["local_coverage_mode"] == "sampled"
+            and not (_legacy_pre_scope_note or _legacy_pre_sample_note)):
+        eligible = report["artifact"]["unit_count"] - len(report["route"]["non_substantive_unit_ids"])
+        scope_note += (
+            f'<p class="hbqrs-scorecard__note">Local sample: {len(local_results)} of {eligible} eligible units. '
+            'Bounds do not account for omitted units.</p>\n  '
+        )
     return """
 <section class="hbqrs-scorecard">
   <header class="hbqrs-scorecard__header"><div><p class="hbqrs-scorecard__eyebrow">HBQ-RS · long-form</p><h2 class="hbqrs-scorecard__title">Scorecard</h2></div></header>
@@ -311,7 +319,8 @@ def _scorecard_markup(
 
 
 def render_html_scorecard(
-    report: Mapping[str, Any], *, layout: str = "summary", _legacy_pre_scope_note: bool = False
+    report: Mapping[str, Any], *, layout: str = "summary", _legacy_pre_scope_note: bool = False,
+    _legacy_pre_sample_note: bool = False,
 ) -> str:
     """Render an embeddable no-script scorecard with scoped styling.
 
@@ -320,7 +329,9 @@ def render_html_scorecard(
     """
 
     _validate_workflow_score_details(report)
-    return f'<meta charset="utf-8"><style>{_scorecard_css()}</style>\n{_scorecard_markup(report, layout=layout, _legacy_pre_scope_note=_legacy_pre_scope_note)}'
+    card = _scorecard_markup(report, layout=layout, _legacy_pre_scope_note=_legacy_pre_scope_note,
+                             _legacy_pre_sample_note=_legacy_pre_sample_note)
+    return f'<meta charset="utf-8"><style>{_scorecard_css()}</style>\n{card}'
 
 
 def _table_rows(results: Sequence[Mapping[str, Any]]) -> str:
@@ -531,6 +542,7 @@ def _editor_script(*, legacy: bool = False) -> str:
 def render_html_report(
     report: Mapping[str, Any], *, title: str = "HBQ-RS long-form evaluation",
     _legacy_pre_scope_note: bool = False, _legacy_editor: bool = False,
+    _legacy_pre_sample_note: bool = False,
 ) -> str:
     """Render a self-contained, offline interactive HTML report.
 
@@ -563,13 +575,15 @@ __SCORECARD__</div>
 <p class="hbqrs-muted">Formula: reduce selected local intervals by the chosen local reducer, then take the requested global/local weighted mean. Unit weights are normalized inside the local component. Zero-weight units are excluded; weakest-unit selection breaks lowest-score ties by source order. Tail trim removes the earliest lowest and latest highest observed local results, then requires at least three eligible units.</p></section>
 <section class="hbqrs-screen-only" aria-labelledby="hbqrs-embed-title"><h2 id="hbqrs-embed-title">Embeddable scorecard</h2><p>Choose a fixed layout, then copy the complete self-contained fragment. No remote asset loads when the card renders; its repository and support links open only when selected.</p><label for="hbqrs-card-layout">Card layout<select id="hbqrs-card-layout"><option value="summary">Summary: scores, domains, and local trajectory</option><option value="compact">Compact: scores, control, and coverage</option><option value="minimal">Minimal: scores and disclosed weights</option></select></label><label for="hbqrs-embed-code">Embed code<textarea id="hbqrs-embed-code" readonly rows="10"></textarea></label><div class="hbqrs-editor-actions"><button id="hbqrs-select-embed" type="button">Select embed code for copying</button></div></section>
 </main><script id="hbqrs-report-data" type="application/json">__DATA__</script><script id="hbqrs-embed-data" type="application/json">__EMBEDS__</script><script>__SCRIPT__</script></body></html>"""
-    embeds = {layout: render_html_scorecard(report, layout=layout, _legacy_pre_scope_note=_legacy_pre_scope_note) for layout in CARD_LAYOUTS}
+    card_options = dict(_legacy_pre_scope_note=_legacy_pre_scope_note,
+                        _legacy_pre_sample_note=_legacy_pre_sample_note or _legacy_editor)
+    embeds = {layout: render_html_scorecard(report, layout=layout, **card_options) for layout in CARD_LAYOUTS}
     replacements = {
         "__TITLE__": _text(title),
         "__CSS__": _document_css(),
         "__PREMISE__": _text(orientation["premise"]),
         "__SCOPE__": _text(orientation["evaluated_scope"]),
-        "__SCORECARD__": _scorecard_markup(report, _legacy_pre_scope_note=_legacy_pre_scope_note),
+        "__SCORECARD__": _scorecard_markup(report, **card_options),
         "__DOMAIN_ROWS__": _domain_rows(report["global_result"]),
         "__LOCAL_ROWS__": _table_rows(report["local_results"]),
         "__FINDINGS__": _finding_markup(report["findings"]),
@@ -609,6 +623,9 @@ def write_workflow_html_exports(report: Mapping[str, Any], output_dir: Path) -> 
         if not stat.S_ISREG(info.st_mode) or getattr(info, "st_file_attributes", 0) & 1024:
             raise HBQError(f"Persisted workflow artifact is not a regular file: {path}")
         candidates = [content]
+        if report["local_results"] and report["route"]["local_coverage_mode"] == "sampled":
+            renderer = render_html_report if name == "report.html" else render_html_scorecard
+            candidates.append(renderer(report, _legacy_pre_sample_note=True))
         if name == "report.html":
             candidates.append(render_html_report(report, _legacy_editor=True))
         if name in legacy:

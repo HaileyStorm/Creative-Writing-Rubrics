@@ -491,6 +491,26 @@ def test_scorecard_rejects_incoherent_reducer_metadata(reducer, weakest, trimmed
         render_html_scorecard(report)
 
 
+def test_sample_scope_is_visible_even_on_minimal_cards_and_old_exports_resume(tmp_path):
+    report = _report()
+    report["artifact"]["unit_count"] = 4
+    report["route"]["local_coverage_mode"] = "sampled"
+    note = "Local sample: 2 of 4 eligible units. Bounds do not account for omitted units."
+    for layout in CARD_LAYOUTS:
+        assert note in render_html_scorecard(report, layout=layout)
+    assert note in render_html_report(report)
+    saved = {
+        "report.html": render_html_report(report, _legacy_pre_sample_note=True),
+        "scorecard.html": render_html_scorecard(report, _legacy_pre_sample_note=True),
+    }
+    for name, content in saved.items():
+        assert note not in content
+        (tmp_path / name).write_bytes(content.encode())
+    write_workflow_html_exports(report, tmp_path)
+    for name, content in saved.items():
+        assert (tmp_path / name).read_bytes() == content.encode()
+
+
 def test_renderers_distinguish_missing_results_from_a_declared_sample():
     report = _report(with_hierarchy=False)
     report["local_results"].pop()
