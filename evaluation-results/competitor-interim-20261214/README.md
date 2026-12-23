@@ -16,6 +16,13 @@ was −.044 [−.221, .120]. Graded also trailed on repeat credit (.640 vs
 .661). Do not prioritize it over direct. CWR hit the ceiling on 39/41
 repeats versus graded 8 and direct 0. Only graded hit the floor (once).
 
+At [two calls per poem](../hbq-graded-imagery-41-20261223/README.md#is-a-second-question-worth-a-second-call),
+mixing direct and graded scores earned .671 versus .655 for averaging two
+direct judgments (difference +.017 [−.024, .064]). The mix also had
+higher mapped error. Compared with single direct judgments, it preserved
+more strict orders (606 vs 566) but reversed 36 vs zero. These are
+recombinations of saved grades; only one two-direct average is available.
+
 These are **matched comparisons within each row**, not a combined leaderboard. Kyoto’s historical model rows match story identities, but their supplied text and context are not reliably identical to CWR’s; that exception is marked below. Higher is better for correlation and pair credit; lower is better for error. Δ is CWR minus the named comparator unless the row specifies another contrast. The panels, human populations, constructs and units differ. All are development results or exposure-qualified; none establishes independent confirmation or a release. Individual scores, reference ratings and stories are not reproduced here. Each linked source report describes its sample, methods and evidence limitations.
 
 The [individual-reader extension](../hbq-poetry-confidence-reader-expansion-20261223/README.md) found a small, uncertain confidence advantage over direct vividness on 28 poems: +.0111 [−.0608, +.0835]. The [four-panel imagery comparison](../hbq-poetry-image-components-20261223/README.md) found a larger gain from separating imagery from other language criteria on 23 Chaudhuri poems, but the two imagery criteria together still trailed word count and direct vividness there.

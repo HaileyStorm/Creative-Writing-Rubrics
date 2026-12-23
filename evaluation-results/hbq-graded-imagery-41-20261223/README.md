@@ -63,6 +63,40 @@ verified credits, rank partitions, drift means and both stable counts.
 See [aggregate estimates](repeat.json) and [length analysis](length_split.py)
 (the same four arguments as the [repeat analysis](REPEAT.md)).
 
+## Is a second question worth a second call?
+
+**No clear advantage.** With two calls per poem, averaging direct and
+graded imagery gained .0167 [−.0242, +.0641] in reader credit over
+averaging two direct ratings. It increased mapped error by .0164
+[−.0073, +.0382]. Both ranges cross zero. Keep the simpler direct
+comparison; these opened data do not justify adding a call.
+
+| Recipe | Calls per score | Credit [95% range] | Ties / 779 | Mapped MAE | Exact / near ceiling per 41 |
+|---|---:|---:|---:|---:|---:|
+| Direct alone, mean performance | 1 | .6524 [.543, .736] | 213 → 210 | .1244 | 0 / 0 → 0 / 0 |
+| Direct + graded, mean performance | 2 | .6714 [.562, .754] | 111 → 117 | .1407 | 0 / 8 → 0 / 6 |
+| Two direct ratings averaged | 2 | .6547 [.542, .740] | 182 | .1244 | 0 / 0 |
+| Two graded ratings averaged | 2 | .6560 [.546, .733] | 234 | .1769 | 6 / 6 |
+
+The mixed score kept more strict orders than a single direct rating
+(606 vs 566 of 820), but also reversed 36 vs zero. It tied 63 twice,
+lost 65 distinctions and broke 50 ties. Against readers it was right
+427 and wrong 159 times on both passes. Net stable gain over a single
+direct rating was .0436 [−.032, .131]; mean absolute drift rose from
+1.63% to 3.86% of scale range, a +2.24 point change [.20, 4.47].
+No recipe reached or approached the floor.
+
+This is an exploratory recombination, with no fitted weights or new
+judgments. Map 1–7 and 0–4 linearly to 0–1 before taking each mean.
+The first two rows average **metrics** from two disjoint passes. The
+last two average **scores** across passes, leaving only one estimate
+per poem and no second run for repeatability. Recipes share calls;
+call counts do not imply equal token costs. Use the same 40 rated poems,
+779 strict pairs and joint bootstrap as the repeat study. An independent
+fraction-based calculation verified order counts, mapped errors and
+rank reversals. [Aggregate](combined.json) · [Analysis](combine.py)
+(run with the first three arguments of the repeat analysis).
+
 ## Which distinctions mattered?
 
 On 665 pairs tied by CWR, the graded question recovered 286 correct
