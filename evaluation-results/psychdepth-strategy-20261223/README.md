@@ -2,6 +2,45 @@
 
 On the 47 pairs of stories written using the same strategy, CWR ranked stories near chance against readers' psychological-depth ratings. Adapted PDS and even word count did better. The gap was smaller when the two stories used different strategies. This is an exploratory split of existing judgments, and the uncertainty in the difference is substantial.
 
+## Does focusing on psychological depth help?
+
+A focused score corrected some strict rankings but still trailed word
+count, adapted PDS and the existing effect domain. Requiring strength in
+every area created a new floor: **27 of 51 stories scored zero**.
+
+| Within-premise pairs | CWR | Balanced (ties) | Weakest (ties) | Effect | PDS | Words | Balanced − CWR [95% range] |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| All 110 | .5457 | .5837 (8) | .5563 (48) | .6240 | .6030 | .5943 | +.0380 [−.0613, .1263] |
+| Same strategy, 47 | .5057 | .5747 (6) | .5432 (24) | .6122 | .6207 | .6370 | +.0690 [−.0217, .1600] |
+
+We reused four questions per area from the full assessment:
+
+| Area | Question suffixes | YES / NO / not applicable |
+|---|---|---:|
+| Characterization | dimensionality, behavior, motives, contradiction | 127 / 71 / 6 |
+| Theme and subtext | subtext, development, counterpoint, open_questions | 36 / 133 / 35 |
+| Emotional and intellectual effect | intended_effect, earned_emotion, modulation, aftermath | 52 / 152 / 0 |
+
+Each area scores YES divided by YES plus NO. All three were assessable
+for every story. Balanced averages those fractions; weakest takes their
+minimum. Neither applies overall penalties. Balanced produced 14 distinct
+values, no exact endpoints and four scores in the bottom tenth. Weakest
+produced four values with none near ceiling. The target combines five
+reader dimensions; these three areas are a hypothesis about relevant
+craft, not a reproduction of that instrument.
+
+On all pairs, strict reversals contributed +.0247 of the balanced gain
+and new ties +.0133. For weakest, strict reversals **lost** .0133 and
+ties added .0240. Keep both out of production: the balanced advantage
+over CWR is uncertain, the comparator gaps remain, and no matched
+repeat grades establish stability. The same-strategy subset overlaps
+the full exposed panel; it is not confirmation.
+
+[Aggregate and paired intervals](facets.json) · [Reproducer](facets.py).
+Run `python -B facets.py VISUAL_ROOT` with the same private inputs and
+resampling design described below. A separate integer recount from raw
+verdicts matched all twelve method-by-split credits and tie counts.
+
 ## Would a vote across scoring domains do better?
 
 **The apparent gain came entirely from ties.** Across 110 pairs the nine

@@ -330,6 +330,14 @@ With the retained private freeze and selected-reference projection, reproduce th
 
 ## Full-rubric confidence diagnostic on PsychDepth
 
+A [12-question psychological-depth score](../psychdepth-strategy-20261223/README.md#does-focusing-on-psychological-depth-help)
+averaging characterization, subtext and emotional effect reached .5837
+on 110 pairs versus .5457 for CWR (difference +.0380, 95% range
+−.0613 to .1263). It still trailed the existing effect domain (.6240),
+adapted PDS (.6030) and words (.5943). Scoring by the weakest area put
+27/51 stories at zero and tied 48/110 pairs. Neither has matched repeat
+grades or independent confirmation; neither is promoted.
+
 A separate **post-hoc** replay tests the same uncalibrated confidence idea over the full saved CWR rubric on 51 previously analyzed PsychDepth stories. Using the existing five readers, ten premises and 110 within-premise pairs, equal-premise reader agreement was **0.5363 for the projection, 0.5457 for canonical CWR, 0.6030 for adapted PDS, and 0.5943 for word count**. The projection reversed three pair orderings and resolved no ties; its difference from canonical was −0.0093. Omitting one premise at a time gives −0.0148 to −0.0030; this descriptive range is not a confidence interval.
 
 The replay held assessed criteria, compiled weights, coverage, hard gates and observed penalties fixed. It independently reproduced all 51 saved score surfaces. The PDS adaptation more closely matches the human instrument; the selected development panel shares stories, readers and premises and has known encoding and construct limitations. This result argues against this particular full-rubric projection on these data; it does not establish confidence calibration, independent confirmation or that all confidence-based methods fail. [Aggregate summary](psychdepth_confidence_summary.json) and [summary reproducer](psychdepth_confidence_summary.py) project the separately retained private aggregate; they do not themselves replay the original scoring inputs.
