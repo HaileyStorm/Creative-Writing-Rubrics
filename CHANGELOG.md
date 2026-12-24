@@ -1,10 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.4.11 — 2026-12-23
 
 - Before long-form binary judging, check the map's draft and units, scoped task instructions and completion policy even if the saved context hashes agree. Extend saved context verification to individual units.
-
 - Reject saved long-form reports that contradict their declared completion status before rendering or assessing readiness. Update the v4 producer pin.
+- Report unfiltered visual lookup performance, the contribution of fixed word counts to repeated poetry rankings, and PsychDepth comparisons matched on strategy and length. HBQ-RS 1.2.1 scoring is unchanged.
 
 ## 1.4.10 — 2026-12-23
 

@@ -8,6 +8,18 @@ product test succeeded; `Negative` means a proposed claim or treatment failed;
 
 ## Recent reader and revision development evidence
 
+**Repeated imagery rankings.** [Breaking vividness ties by length](../evaluation-results/hbq-graded-imagery-41-20261223/README.md#does-the-length-tie-break-repeat)
+added 97 net correct repeated orders across 779 reader-mean pairs.
+Applying word count twice on pairs tied by both readings accounted for
+87 of those 97. The rule also introduced 20 reversals. The remaining
+gain was uncertain, and two earlier panels gave mixed results.
+
+**Psychological depth.** [Matching premise, strategy and length](../evaluation-results/psychdepth-strategy-20261223/README.md#matching-strategy-and-length-together)
+left 12 pairs within 10% in length and 22 within 20%. A focused score
+earned .725 and .635 versus .538 and .500 for full CWR. Both paired
+ranges for the difference included zero. These small, overlapping
+subsets lack matched repeat grades.
+
 **Visual anchors.** In [eight Oz chapters](../evaluation-results/vdl-visual-anchor-v1/README.md),
 the word with the highest visual rating located a marked description
 with .719 hit credit, compared with .668 for general sensory strength

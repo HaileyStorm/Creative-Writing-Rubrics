@@ -1,13 +1,18 @@
 # Creative-Writing-Rubrics
 
-**CWR 1.4.10 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
+**CWR 1.4.11 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
 brief into small, inspectable questions about creative work, then aggregating
 the answers deterministically. It supports draft review, critique, model and
 dataset evaluation, benchmarking, and synthetic-data workflows without hiding
 the rubric, coverage, or uncertainty behind one opaque score. It does not turn
 a literary judgment into an unquestionable truth.
 
-This [application release](CHANGELOG.md) adds two optional tools. Use
+This [application release](CHANGELOG.md) checks the manuscript map,
+task instructions and completion rules before long-form grading. You can
+also [verify a saved chapter assessment](docs/benchmarking.md) separately
+from the whole work. Reports reject contradictory completion rules.
+
+Use
 [visual anchors](docs/visual-anchor.md) to find a word worth inspecting
 in an English description. When comparing two edits, check whether
 [either improves the original](docs/benchmarking.md#did-the-preferred-revision-improve-the-draft)
@@ -182,7 +187,7 @@ The live release-facing work is narrower than the historical experiment log:
 
 ## Install and try it
 
-From the root of the 1.4.10 source distribution or checkout:
+From the root of the 1.4.11 source distribution or checkout:
 
 ```bash
 python -m pip install .
