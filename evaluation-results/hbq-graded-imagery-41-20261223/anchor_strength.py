@@ -9,7 +9,7 @@ import numpy as np
 
 from combine import REPEAT
 from evidence_repeat import WORD, checked
-from repeat_metrics import FIRST, DRAWS, SEED, interval, load, matched_inputs
+from repeat_metrics import FIRST, DRAWS, SEED, SCALES, interval, load, matched_inputs
 
 NORMS = "445d363fb1f9f3e50b86d88e2f46cdc9a22b5dd8a713ce4e7be2a773d57f43c5"
 
@@ -78,11 +78,21 @@ def measure(rows, votes, equal):
     for key in ("cwr","graded","direct"):
         a,b = [order([r[t][key] for r in rows]) for t in (0,1)]
         results[key] = report(a,b)
+        if not equal:
+            lo,hi = SCALES[key]
+            scores = [r[t][key] for r in rows for t in (0,1)]
+            drift = np.array([float(100*abs(r[0][key]-r[1][key])/(hi-lo)) for r in rows])
+            results[key].update(floor=scores.count(lo), ceiling=scores.count(hi),
+                                drift_pct=interval((poems@drift)/n))
         if key=="cwr":
             continue
         c,d = [np.where(x==0,strength,x) for x in (a,b)]
         e,f = [np.where(x==0,words,x) for x in (a,b)]
         results[key+"_words"] = report(e,f)
+        word_gain = net(np.where(e==f,e,0)-np.where(a==b,a,0))
+        word_replay = net(np.where((a==0)&(b==0),words,0))
+        results[key+"_words"].update(net_gain=interval(word_gain), fixed=interval(word_replay),
+                                     remaining=interval(word_gain-word_replay))
         s = results[key+"_strength"] = report(c,d)
         gain = net(np.where(c==d,c,0)-np.where(a==b,a,0))
         replay = net(np.where((a==0)&(b==0),strength,0))

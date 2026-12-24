@@ -22,13 +22,16 @@ PINS = {
     "hbq-imagery-bridge-v1/results.json": "0bacbf7a21042538da5e2a7391eb16eecdea0c0fdfa0d9edf591a1439083762e",
     "hbq-imagery-feature-v1/results.json": "7d8d06c38d7976d5c40aa801fcbf4de34b54df6a5ae70d479daa2445bdedfcb0",
     "hbq-graded-imagery-41-20261223/span-coverage.json": "a0aadc661d893b97b3b06f0175b0522f82c57ea17805f8be976b95b055eafbd3",
+    "hbq-cohesentia-repeatability-20261215/cap.json": "b161a6ebf2d14d7a890f6c85cc145a69ea4e9eb5863d43d2c04bc14832ac1ea3",
+    "hbq-graded-imagery-41-20261223/anchor-strength.json": "afb6718f153f8b8061ae237cbf524aada6bdafe9f1c49b5916ad9cc853e87cc8",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
 reader_trials credit_first_or_mean credit_repeat strict_reader_rank_trials correct_both wrong_both
 drift_pairs range_type drift_low drift_high stable_rate_low stable_rate_high
 correct_both_rate_low correct_both_rate_high source stable_strict_rate net_stable
-net_low net_high net_undefined_draws""".split()
+net_low net_high net_undefined_draws net_gain fixed_tie_gain remaining_gain
+remaining_low remaining_high""".split()
 
 
 def load(name):
@@ -139,7 +142,7 @@ def fixed_object(source):
 
 
 def rows():
-    metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature,spans = PINS
+    metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature,spans,caps,anchors = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -281,6 +284,46 @@ def rows():
                       reader_trials=h,credit_first_or_mean=x["credit"][0]["point"],
                       credit_repeat=x["credit"][1]["point"],strict_reader_rank_trials=h,
                       correct_both=x["right"],wrong_both=x["wrong"])
+
+
+    data = load(caps)
+    for key in ("negative","both"):
+        x = data["methods"][key]
+        r, o = x["ranks"], x["outcomes"]
+        n,h = x["matched_items"],x["strict_reference_pairs"]
+        point,low,high = x["estimates"]["net_stable"]
+        yield row(caps,"CoheSentia","selected","cap_"+key,"two readings; citation cap",
+                  x["planned_items"],n,2*n,sum(x["floor"]),sum(x["ceiling"]),x["rank_trials"],
+                  r["stable_strict"],r["reversed"],r["tied_twice"],r["tie_broken"]+r["became_tied"],
+                  x["mean_absolute_drift_pct_points"],drift_pairs=n,
+                  bounds=("stratified story bootstrap 95%",("",""),("",""),("","")),
+                  reader_trials=h,credit_first_or_mean=x["first_credit"],credit_repeat=x["repeat_credit"],
+                  strict_reader_rank_trials=h,correct_both=o["right_twice"],wrong_both=o["wrong_twice"],
+                  net=dict(point=point,ci95=[low,high],undefined=data["undefined"]))
+
+    data = load(anchors)
+    n,h = data["rated"],data["all"]["strict"]
+    methods = data["all"]["methods"]
+    for name,x in methods.items():
+        if "net" not in x:
+            continue  # A fixed lookup has no repeat grades.
+        base = methods[name.split("_")[0]]
+        d = base["drift_pct"]
+        result = row(anchors,"Poetry","rated imagery",name,"two readings; strict reader pairs",
+                     41,n,2*n,base["floor"],base["ceiling"],h,x["right"]+x["wrong"],x["flips"],
+                     x["tied_twice"],x["tied_once"],d["point"],drift_pairs=n,net=x["net"],
+                     bounds=("poem and reader bootstrap 95%",d["ci95"],("",""),("","")),
+                     reader_trials=h,credit_first_or_mean=x["credit"][0]["point"],
+                     credit_repeat=x["credit"][1]["point"],strict_reader_rank_trials=h,
+                     correct_both=x["right"],wrong_both=x["wrong"])
+        if "fixed" in x:
+            gain = result["net_stable"]-base["net"]["point"]
+            if not isclose(gain,x["fixed"]["point"]+x["remaining"]["point"],abs_tol=1e-12):
+                raise ValueError("Tie-break gain differs: "+name)
+            result.update(net_gain=gain,fixed_tie_gain=x["fixed"]["point"],
+                          remaining_gain=x["remaining"]["point"],remaining_low=x["remaining"]["ci95"][0],
+                          remaining_high=x["remaining"]["ci95"][1])
+        yield result
 
 
 if __name__=="__main__":

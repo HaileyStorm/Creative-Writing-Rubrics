@@ -439,6 +439,25 @@ paired reader and poem draws as the repeat analysis. Run
 [override.py](override.py) with the four [repeat arguments](REPEAT.md)
 for [aggregate results](override.json).
 
+## How much of the gain comes from replaying a fixed rule?
+
+For each tie-break, subtract the original method's net repeated correct
+orders (right twice minus wrong twice). If both readings tied, applying
+the same lookup twice cannot measure a change in judge reliability.
+
+| Base → tie-break | Extra net orders | From double ties | Remaining / 779 [95%] |
+|---|---:|---:|---:|
+| Graded → length | 100 | 62 | +.049 [−.017, .123] |
+| Graded → sensory strength | 32 | 21 | +.014 [−.052, .089] |
+| Direct → length | 97 | 87 | +.013 [−.013, .046] |
+| Direct → sensory strength | 21 | 4 | +.022 [−.007, .058] |
+
+No remaining range excludes zero. The [matched aggregate](anchor-strength.json)
+uses the 40 rated poems and 4,000 paired poem and reader draws. The
+direct-length analysis below draws from all 41 planned poems, including
+the unrated poem, so percentile endpoints differ slightly. The point
+estimates agree. A separate ordered-pair count verified all four splits.
+
 ## Does the length tie-break repeat?
 
 **Most of the stability gain came from repeating a fixed rule.** Instead

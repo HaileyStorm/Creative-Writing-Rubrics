@@ -288,7 +288,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 86 rows from fourteen public result files with Python 3.10+ in this directory:
+all 95 rows from sixteen public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
@@ -336,7 +336,17 @@ metrics. Zero net can also mean equal numbers right and wrong.
   each reading. They reuse the original imagery grades. For cited word
   count, endpoint and percentage drift fields are blank because there is
   no common upper bound. Raw mean drift was 1.13 and .29 words respectively.
-- Net is available in 60 rows. For 24, `net_low` and `net_high` give
+- The two CoheSentia citation caps reuse the same 12 selected stories.
+  The seven “rated imagery” rows compare 40 poems on 779 strict reader
+  pairs only. Unlike the 41-poem rows, these exclude one unrated poem
+  from drift and endpoint counts. Tie-breaks leave the base scores intact.
+- For the four tie-break rows, `net_gain` compares net stable with the
+  untouched grade. `fixed_tie_gain` counts the contribution from pairs
+  tied on both base readings. `remaining_gain` removes this contribution;
+  `remaining_low` and `remaining_high` are paired bootstrap percentiles.
+  All use the full strict-pair denominator. Even the remainder depends
+  on the lookup; it does not show that the judge improved.
+- Net is available in 69 rows. For 33, `net_low` and `net_high` give
   paired bootstrap percentiles from the source, with undefined resamples
   counted in `net_undefined_draws`. We do not subtract marginal interval
   endpoints to invent missing net ranges.

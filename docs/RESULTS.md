@@ -79,8 +79,11 @@ graded imagery earned .568 and .569. Other readers earned .6535 when
 predicting each reader's ordering. CWR's six questions never reversed
 an order, but tied twice on 22,004 of 26,014 strict reader comparisons.
 The [repeat index](../evaluation-results/competitor-interim-20261214/repeat-index.csv)
-now includes 86 rows. Of those, 60 report the share of strict reader
-comparisons ranked correctly twice minus the share wrong twice. Compare
+now includes 95 rows. Of those, 69 report the share of strict reader
+comparisons ranked correctly twice minus the share wrong twice. Breaking
+graded imagery ties with word count added 100 net correct orders on
+779 pairs, but 62 came from replaying length on double ties. The remaining
+gain was uncertain (+.049 [−.017, .123]). Compare
 methods within the same study and scope. On the [24 poems with both
 questions citing evidence](../evaluation-results/hbq-graded-imagery-41-20261223/README.md#does-broader-evidence-predict-stronger-imagery),
 all 48 CWR scores were at the ceiling. Zero drift here meant no
