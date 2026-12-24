@@ -572,6 +572,18 @@ def test_report_checks_composite_interval_before_display_rounding():
         render_html_scorecard(report)
 
 
+def test_saved_report_cannot_mix_completion_policies():
+    report = _report()
+    report["completion_contract"]["completion_status"] = "complete"
+    with pytest.raises(HBQError, match="completion policy"):
+        render_workflow_markdown(report)
+
+    report["completion_contract"] = _completion_contract("unknown")
+    report["completion_contract"]["completion_only_criterion_verdict"] = "EVALUATE"
+    with pytest.raises(HBQError, match="completion policy"):
+        render_html_scorecard(report)
+
+
 def test_chapter_cannot_be_relabelled_as_whole_work():
     from hbqrs.longform import normalize_score_result
 

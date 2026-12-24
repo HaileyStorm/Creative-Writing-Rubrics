@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Reject saved long-form reports that contradict their declared completion status before rendering or assessing readiness. Update the v4 producer pin.
+
 ## 1.4.10 — 2026-12-23
 
 - Add `VisualAnchorLookup` to locate visual words in English sentences using a local copy of the Lancaster norms. Return every tied match with original offsets and report vocabulary coverage.

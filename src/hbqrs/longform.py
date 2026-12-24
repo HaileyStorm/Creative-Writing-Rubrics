@@ -1017,6 +1017,9 @@ def _validate_score_status(control: str, status: Any, score: Mapping[str, Any] |
 
 def _validate_workflow_score_details(report: Mapping[str, Any]) -> None:
     _validate_schema(report, _schema("hbq_long_form_workflow_report.schema.json"), "Long-form workflow report")
+    contract = report["completion_contract"]
+    if contract != make_completion_contract(contract["completion_status"]):
+        raise HBQError("Report completion policy contradicts the declared completion status")
     if report["global_result"] is not None and report["global_result"]["scope_id"] != "work":
         raise HBQError("Report global result does not identify the whole work")
     route = report["route"]
