@@ -116,6 +116,13 @@ repeat grades. A separate 75 candidates remain reserved.
 
 ### Human alignment, repeatability and saturation
 
+In an [original-only review of 31 suggestions](../hbq-revision-triage-v1/README.md),
+direct advice repeated 31/31 times and advice weighing possible losses
+repeated 29/31 times. Both kept the same six gains and screened out
+four harms **and 11 gains**. Do not automatically discard advice on that
+basis. In three of six unanimous edit choices the preferred version
+did not consistently improve the original.
+
 Across [eight clean AI revision families](../hbq-revision-triples-v1/README.md),
 the same edit won 15/16 fixed-order repeats but only 13/16 swaps.
 CWR feedback won all four judgments on three drafts, generic feedback

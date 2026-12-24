@@ -1,10 +1,10 @@
 # Partial census of completed study records
 
-## Reservation chain and eleven recent runs
+## Reservation chain and twelve recent runs
 
-The [new snapshot](capacity-prefix.json) covers **5,647 reservation
-records**, positions 35–5681 across 99 study directories. These are not
-5,647 completed judgments. Every consecutive predecessor hash matches.
+The [new snapshot](capacity-prefix.json) covers **5,679 reservation
+records**, positions 35–5713 across 100 study directories. These are not
+5,679 completed judgments. Every consecutive predecessor hash matches.
 Position 35 also links to the separate position 34 commit and its intent.
 That commit says `COMMITTED_NO_PROVIDER`; it does not establish what
 happened after allocation. Positions 1–33 are outside this check.
@@ -22,10 +22,11 @@ happened after allocation. Positions 1–33 are outside this check.
 | [Imagery inference](../hbq-imagery-bridge-v1/README.md) | 5418–5457 | 40 | 24 |
 | [Same-object imagery](../hbq-imagery-feature-v1/README.md) | 5458–5505 | 48 | 24 |
 | [Italian metaphor context](../literary-metaphor-context-v1/README.md) | 5506–5681 | 176 | 88 |
+| [Revision triage](../hbq-revision-triage-v1/README.md) | 5682–5713 | 32 | 16 |
 
-The 766 locally completed positions have 766 distinct recorded sessions
-but only 651 distinct response byte strings and 407 distinct prompt hashes.
-359 prompts occurred twice; 48 occurred once. The two 123-call runs share
+The 798 locally completed positions have 798 distinct recorded sessions
+but only 683 distinct response byte strings and 423 distinct prompt hashes.
+375 prompts occurred twice; 48 occurred once. The two 123-call runs share
 their prompts. Content deduplication would discard planned observations.
 The two 123-call runs include 82 six-question CWR requests with 466 YES,
 10 NO and 16 not applicable answers. These 492 answers are not 492 calls.
@@ -47,6 +48,8 @@ For positions 5402–5505 it checks the public slots, prompt hashes
 and projected scores against saved reservations and response files.
 For 5506–5681 it checks the corresponding private projection against
 all 88 direct judgments and 88 sets of four answers.
+For 5682–5713 it matches 124 public numbered decisions to the 32 saved
+responses after removing explanations.
 A separate traversal of saved response files matched session, byte,
 prompt-frequency and verdict totals. This relies on prior study-specific
 replays; it does not reauthenticate providers, establish current scoring

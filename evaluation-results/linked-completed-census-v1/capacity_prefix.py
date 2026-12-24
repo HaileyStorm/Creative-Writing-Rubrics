@@ -24,6 +24,7 @@ STUDIES = {
     5418: ("imagery_bridge", 40, "1fecee1d254716d447ca8d2fb5c3fb3f6676d6d60a26636c45a57244cb2f8957"),
     5458: ("imagery_feature", 48, "9f3110b81e1ca8a972514eb352c51bd360308807100a2d66e6e390740705b6cb"),
     5506: ("metaphor_context", 176, "ca0851e5860366986a3bda9531d06d25687a371f4d94e2503f64c4ddb6039780"),
+    5682: ("revision_triage", 32, "9ae7047ae8bd1dc90f924bb36b96a6e78f21888f9a3393face4cd1e78d4c6e07"),
 }
 LAST = max(first+n-1 for first, (_,n,_) in STUDIES.items())
 
@@ -72,7 +73,10 @@ def inventory(root):
     need(digest("".join(lines[:5505-35+1]).encode()) ==
          "48f29aa1d9ec1a177ca7161e69fb8923c7ad359cf8aa8e2114b8675825ec3be6",
          "Imagery reservation snapshot changed")
-    need(snapshot == "8f46e28000b9203ff17bf9782a05e2e6282f23e4f7013045c606559f269dde46",
+    need(digest("".join(lines[:5681-35+1]).encode()) ==
+         "8f46e28000b9203ff17bf9782a05e2e6282f23e4f7013045c606559f269dde46",
+         "Metaphor reservation snapshot changed")
+    need(snapshot == "1fac9cef0be4eee83e1f4d5fec9bf45040145a7b3e3037578ea86d8be72631d0",
          "Extended reservation snapshot changed")
     anchor = root/"psychdepth-after-two-stops-20261204/cases005-061-v1/capacity34/allocation"
     commit = read(anchor/"commit.json", records[35][3]["prior_commit_sha256"])
@@ -145,7 +149,7 @@ def recent(records, projections, metaphor_path):
             scores = read(metaphor_path, "62a83e7d4e11fe08a6a3f5ea7b9cc2c7d233122f5b5e785899875b127b471cba")
             need(scores["terminal_sha256"] == pin and len(scores["rows"]) == n, "Different metaphor replay")
         else:
-            scores = public_scores(name,pin,n) if first in (5402, 5418, 5458) else None
+            scores = public_scores(name,pin,n) if first in (5402, 5418, 5458, 5682) else None
         if is_image:
             file, commitment = IMAGES[first]
             projection = read(projections/file,commitment)
@@ -191,6 +195,9 @@ def recent(records, projections, metaphor_path):
                 row = scores["rows"][offset]
                 value = json.loads(path.read_bytes())
                 value.pop("reason",None)
+                if name == "revision_triage":
+                    for decision in value["results"]:
+                        del decision["reason"]
                 need(scores["plan"] == r["plan_sha256"] and row["slot"] == r["slot"]
                      and row["prompt_sha256"] == r["prompt_sha256"] and row["result"] == value,
                      "Projected score does not match receipt")

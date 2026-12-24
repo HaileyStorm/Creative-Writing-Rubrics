@@ -1,0 +1,918 @@
+{
+  "plan": "77e5d0f52407c70ef68127916a5de08431103c91cf4392e41f0586767a50fcbf",
+  "rows": [
+    {
+      "prompt_sha256": "058ba6600ebb5dffec98cbcf3166545ba2435c7024666b59254b6893bcb0a7f3",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r14",
+        "poem",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "20da0a2d90fcb0f1962ce88b81a5e49ca8ff734519e0f36687c6c0cc4c4677e1",
+      "result": {
+        "results": [
+          {
+            "decision": "change",
+            "number": 1
+          },
+          {
+            "decision": "change",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r15",
+        "poem",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "2572d70d3cd19959754fb097cf12d81b878ceda499b72d613d3a36e3c475b62b",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r14",
+        "poem",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "372e3612fe2489da708e9e8e630f7c5b6960d50eac453f4f2b11c9eab4548012",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r01",
+        "story",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "59b8d050226a0b230b5ac55065d5659eaa616a0dc2297b88e1b4b1a4ef583d0d",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r16",
+        "poem",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "656ace5ff9ff2571a9064e144024e0525f6dfb1e39f45c619151f0482e545eb5",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r02",
+        "story",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "662b346ef755559c9f673a7867c705578979693aa99c7b142411da806fee0727",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "change",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "change",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r03",
+        "story",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "6a451658db122a51fa95285b0486cf932eba7f14e345e4201998cb151d8734d0",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r13",
+        "poem",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "6d8e00ea5be6515341690327574f580ca2e6a80482d866800a2aef89bc9ce48b",
+      "result": {
+        "results": [
+          {
+            "decision": "change",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "change",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r04",
+        "story",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "8fbd6c1e7d7c885235103adf46630e6d6a363a245a7682ac38029807fbeb298e",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r13",
+        "poem",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "aa0e46811f29dab9efc6661dd1affa7204872a7ffd536148646d9e74545ca06c",
+      "result": {
+        "results": [
+          {
+            "decision": "change",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "change",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r04",
+        "story",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "b08c9ed6d34c3cbfd3a956d8af0f5c7b3bb7989d56d12922937e9be267c31336",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r01",
+        "story",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "bbb2b0d4191e02125755d7651f3f04b29757cd1329e8297308a552adb73ac913",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "change",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "change",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r03",
+        "story",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "c591d6c684383416bc28c6f1db1cc0290d443b4ad97ff1188f50403211d4ccc9",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r02",
+        "story",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "faa3eaacf519d1a3755afc6fb2290a74a4af5d6d1e2af90de607662636b9a784",
+      "result": {
+        "results": [
+          {
+            "decision": "change",
+            "number": 1
+          },
+          {
+            "decision": "change",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r15",
+        "poem",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "feb8d7d1491759f21b9f42ffd2beb7f99ad3da91c26a7215951670215c56e6fd",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          }
+        ]
+      },
+      "slot": [
+        0,
+        "r16",
+        "poem",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "058ba6600ebb5dffec98cbcf3166545ba2435c7024666b59254b6893bcb0a7f3",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r14",
+        "poem",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "20da0a2d90fcb0f1962ce88b81a5e49ca8ff734519e0f36687c6c0cc4c4677e1",
+      "result": {
+        "results": [
+          {
+            "decision": "change",
+            "number": 1
+          },
+          {
+            "decision": "change",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r15",
+        "poem",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "2572d70d3cd19959754fb097cf12d81b878ceda499b72d613d3a36e3c475b62b",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r14",
+        "poem",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "372e3612fe2489da708e9e8e630f7c5b6960d50eac453f4f2b11c9eab4548012",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r01",
+        "story",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "59b8d050226a0b230b5ac55065d5659eaa616a0dc2297b88e1b4b1a4ef583d0d",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r16",
+        "poem",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "656ace5ff9ff2571a9064e144024e0525f6dfb1e39f45c619151f0482e545eb5",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r02",
+        "story",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "662b346ef755559c9f673a7867c705578979693aa99c7b142411da806fee0727",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "change",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "change",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r03",
+        "story",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "6a451658db122a51fa95285b0486cf932eba7f14e345e4201998cb151d8734d0",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r13",
+        "poem",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "6d8e00ea5be6515341690327574f580ca2e6a80482d866800a2aef89bc9ce48b",
+      "result": {
+        "results": [
+          {
+            "decision": "change",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "change",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r04",
+        "story",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "8fbd6c1e7d7c885235103adf46630e6d6a363a245a7682ac38029807fbeb298e",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r13",
+        "poem",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "aa0e46811f29dab9efc6661dd1affa7204872a7ffd536148646d9e74545ca06c",
+      "result": {
+        "results": [
+          {
+            "decision": "change",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "change",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r04",
+        "story",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "b08c9ed6d34c3cbfd3a956d8af0f5c7b3bb7989d56d12922937e9be267c31336",
+      "result": {
+        "results": [
+          {
+            "decision": "change",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "change",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r01",
+        "story",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "bbb2b0d4191e02125755d7651f3f04b29757cd1329e8297308a552adb73ac913",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "change",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "change",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r03",
+        "story",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "c591d6c684383416bc28c6f1db1cc0290d443b4ad97ff1188f50403211d4ccc9",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r02",
+        "story",
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "faa3eaacf519d1a3755afc6fb2290a74a4af5d6d1e2af90de607662636b9a784",
+      "result": {
+        "results": [
+          {
+            "decision": "change",
+            "number": 1
+          },
+          {
+            "decision": "change",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          },
+          {
+            "decision": "keep",
+            "number": 4
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r15",
+        "poem",
+        "protect"
+      ]
+    },
+    {
+      "prompt_sha256": "feb8d7d1491759f21b9f42ffd2beb7f99ad3da91c26a7215951670215c56e6fd",
+      "result": {
+        "results": [
+          {
+            "decision": "keep",
+            "number": 1
+          },
+          {
+            "decision": "keep",
+            "number": 2
+          },
+          {
+            "decision": "keep",
+            "number": 3
+          }
+        ]
+      },
+      "slot": [
+        1,
+        "r16",
+        "poem",
+        "protect"
+      ]
+    }
+  ],
+  "terminal_sha256": "9ae7047ae8bd1dc90f924bb36b96a6e78f21888f9a3393face4cd1e78d4c6e07"
+}
