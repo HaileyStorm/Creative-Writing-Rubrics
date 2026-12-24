@@ -54,3 +54,9 @@ then `python -B analyze.py ZIP NORMS_CSV` for [the aggregate](result.json).
 A separate offset-set and decimal recount verified the chapter counts,
 annotator estimates and all four primary intervals. No VILD reserve,
 Brown samples or additional annotators were used.
+
+The [opt-in application lookup](../../docs/visual-anchor.md) reproduced
+all 916 frozen visual selections and offsets, including 45 tied maxima
+and 19 lines without a matched word. These counts precede selection by
+either annotator. Run `python -B check_anchors.py ZIP NORMS_CSV` in this
+directory from the source checkout; no annotation files are read.

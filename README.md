@@ -195,6 +195,10 @@ when switching versions. Local SVG charts now flag provisional scores.
 When comparing two edits, [check both display orders twice](docs/benchmarking.md#opt-in-pairwise-order-dispositions)
 to distinguish a repeatable preference from always choosing the first slot.
 The optional [experimental comprehensibility ranking feature](docs/benchmarking.md#experimental-comprehensibility-ranking) does not change the canonical score. Use it for experimental relative ranking, not as a calibrated score or a decision threshold.
+To highlight a possible visual detail in an English sentence, see
+[visual anchors](docs/visual-anchor.md). The local lookup returns
+candidate words and offsets for inspection, without changing rubric scores.
+
 For a separate, experimental reader-oriented imagery judgment, the [direct poetry-vividness companion](examples/poetry-vividness-direct/README.md) provides a Python interface for a caller-supplied evaluator. It reports a 1–7 result or abstention separately from canonical CWR scores; the linked evidence is mixed and remains development-only.
 For a separate coherence judgment, the [experimental direct story-coherence companion](examples/direct-story-coherence/README.md) exposes the studied 0–100 prompt through a caller-supplied evaluator. It remains distinct from CWR scores and its evidence is source-specific.
 For an exploratory comparison of how a recurring phrase changes function across two passages, the [direct repetition-pair companion](examples/direct-repetition-pair/README.md) provides a caller-controlled, order-sensitive question. It is not a general quality judgment; its evidence is limited to synthetic examples.

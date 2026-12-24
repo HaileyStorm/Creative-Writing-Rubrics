@@ -9,6 +9,7 @@ from typing import Any
 __version__ = "1.4.9"
 
 _EXPORTS = {
+    "VisualAnchorLookup": (".visual_anchor", "VisualAnchorLookup"),
     "HBQError": (".core", "HBQError"),
     "book_root": (".paths", "book_root"),
     "bundles_path": (".paths", "bundles_path"),
