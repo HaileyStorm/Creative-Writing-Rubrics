@@ -351,7 +351,20 @@ exclude it. Caller claims still require the exact policy shown below.
 ### What else might an edit affect?
 
 Add `--shared-passages` to an editorial findings command with `--artifact`
-and any required contexts. For a NO, the report points to other questions
+and any required contexts. The report groups NO judgments citing the
+same artifact span in the same reading. Review those questions together:
+one revision may affect several findings. The questions, evidence and
+scores remain separate. In a [novella comparison](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/main/evaluation-results/hbq-longform-representation-supplement-v1#did-recurring-criticisms-identify-distinct-passages),
+seven recurring criticisms pointed to four distinct shared spans.
+
+JSON includes `no_passage_groups` with one-based `reading`, half-open
+`span_bytes` and `question_ids`. A group needs two different questions.
+Repeating a quote on one question does not count twice. Partially
+overlapping passages stay separate. With `--repeat`, the same group
+may appear in several readings; one NO in each of two readings cannot
+create a group on its own.
+
+For a NO, the report also points to other questions
 marked YES in the **same reading** that cite much of the same passage.
 For example, a sentence flagged for clarity could also establish voice.
 Read both questions before replacing it. A YES can be an observation

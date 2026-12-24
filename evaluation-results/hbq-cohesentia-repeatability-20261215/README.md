@@ -176,6 +176,14 @@ both readings of the same story. Recurring links need not use identical
 wording. These are leads for inspection, not evidence that a change
 would damage a strength.
 
+The same check found **eight groups of NO judgments** across four
+stories where at least two different questions cited exactly the
+same artifact span in one reading. Two groups repeated with the same
+span and question set on both readings. Each appearance counts toward
+the eight. A question can cite multiple passages. These groups help
+organize review; they do not establish redundant criteria or justify
+changing weights.
+
 Append `--shared` to the preceding reproducer command to compare
 the [shared passage view](../../docs/judging.md#what-else-might-an-edit-affect)
 with an independent search for unique literal quotes in both reading

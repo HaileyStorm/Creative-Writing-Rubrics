@@ -82,7 +82,7 @@ def test_conflict_evidence_shows_both_sides_without_unrelated_repeat_quotes():
 
 def test_shared_passages_stay_within_one_reading_and_exclude_context():
     source, title = b"rainfall and fog", b"cloud"
-    ids = ["problem", "strength", "title"]
+    ids = ["problem", "strength", "title", "second"]
     bundle = {"bundle_id": "b", "bundle_version": "1",
               "domain_questions": [{"question": {"id": k, "text": k}} for k in ids]}
     config = {"bundle_id": "b", "bundle_version": "1", "compiled_bundle_sha256": _canonical_hash(bundle),
@@ -94,17 +94,23 @@ def test_shared_passages_stay_within_one_reading_and_exclude_context():
         manifest = {"run_id": run, "configuration": config, "config_sha256": _canonical_hash(config)}
         readings.append((manifest, [
             {"run_id": run, "question_id": k, "judge_id": "j", "artifact_id": "a", "bundle_id": "b",
-             "verdict": "NO" if k == "problem" else "YES",
+             "verdict": "NO" if k in ("problem", "second") else "YES",
              "evidence": [{"exact_quote": q} for q in quotes]}
-            for k, quotes in zip(ids, [["rainfall", "cloud"], [quote], ["cloud"]])
+            for k, quotes in zip(ids, [["rainfall", "cloud"], [quote], ["cloud"],
+                                       ["cloud", "fall"] if run == "one" else ["rainfall", "rainfall"]])
         ]))
     options = {"source_bytes": {"artifact": source, "context:1": title}}
-    assert "shared_passages" not in compare_readings(bundle, readings, **options)["findings"][0]
+    plain = compare_readings(bundle, readings, **options)
+    assert "shared_passages" not in plain["findings"][0] and "no_passage_groups" not in plain
     result = compare_readings(bundle, readings, shared_passages=True, **options)
+    assert result["no_passage_groups"] == [
+        {"reading": 2, "span_bytes": [0, 8], "question_ids": ["problem", "second"]}]
+    assert result["counts"] == plain["counts"]
     assert result["findings"][0]["shared_passages"] == [
         {"reading": 2, "yes_question_id": "strength", "intersections_bytes": [[0, 4]]}]
     text = format_findings(result)
     assert 'Reading 2: also cited for YES on "strength"' in text and '"rain"' not in text
+    assert 'Reading 2, artifact bytes [0, 8): "problem", "second"' in text
 
 
 def test_repeat_gaps_are_visible_without_turning_them_into_disagreements():

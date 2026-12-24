@@ -241,7 +241,7 @@ def make_findings(
     if shared_passages:
         if sources is None:
             raise ValueError("Shared passages require artifact bytes")
-        _link_passages(findings)
+        result["no_passage_groups"] = _link_passages(findings)
     return result
 
 
@@ -301,12 +301,15 @@ def _artifact_spans(row):
 
 
 def _link_passages(findings):
-    """Link different questions in one reading, without copying the YES evidence."""
+    """Link questions within one reading, without copying evidence or notes."""
     positives = [(r["question_id"], _artifact_spans(r)) for r in findings if r["verdict"] == "YES"]
+    criticisms = {}
     for row in findings:
         if row["verdict"] != "NO":
             continue
         spans = _artifact_spans(row)
+        for span in spans:
+            criticisms.setdefault(span, []).append(row["question_id"])
         for question, other in positives:
             shared = {(max(a,c), min(b,d)) for a,b in spans for c,d in other
                       if 2*(min(b,d)-max(a,c)) >= max(b,d)-min(a,c)}
@@ -315,6 +318,8 @@ def _link_passages(findings):
                     "reading": 1, "yes_question_id": question,
                     "intersections_bytes": [list(pair) for pair in sorted(shared)],
                 })
+    return [{"reading": 1, "span_bytes": list(span), "question_ids": questions}
+            for span, questions in sorted(criticisms.items()) if len(questions) > 1]
 
 
 def _compare_no_passages(row: Mapping[str, Any], *, conflicts: bool = False) -> list[dict[str, Any]]:
@@ -382,6 +387,9 @@ def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mappi
         elif condition != expected:
             raise ValueError("Repeat configuration differs from the primary reading")
         runs[run_id] = manifest["config_sha256"]
+        if len(runs) > 1 and reading.get("no_passage_groups"):
+            primary["no_passage_groups"].extend(
+                dict(group, reading=len(runs)) for group in reading["no_passage_groups"])
         for row, other in zip(primary["findings"], reading["findings"], strict=True):
             row.setdefault("reading_states", []).append(other["verdict"])
             if len(runs) > 1 and other.get("shared_passages"):
@@ -494,6 +502,13 @@ def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> 
                     ("NO with missing, unassessed or inapplicable readings", "PARTIAL_NO"),
                     ("Missing or unassessed in at least one reading — no negative judgment", "GAP"),
                     ("Applicability changed — YES and NOT_APPLICABLE", "APPLICABILITY")]
+    if result.get("no_passage_groups"):
+        lines.extend(("", "Passages cited for multiple NO judgments",
+                      "Review these questions together. A shared passage may raise different issues."))
+        for group in result["no_passage_groups"]:
+            start, end = group["span_bytes"]
+            questions = ", ".join(display(k) for k in group["question_ids"])
+            lines.append(f"  Reading {group['reading']}, artifact bytes [{start}, {end}): {questions}")
     if include_yes:
         sections.append(("YES — recorded strengths or observations", "YES"))
     omitted_yes = counts["YES"]
@@ -561,7 +576,7 @@ def main() -> None:
     parser.add_argument("--conflict-evidence", action="store_true",
                         help="include later YES and NO evidence on conflicting questions; requires --repeat")
     parser.add_argument("--shared-passages", action="store_true",
-                        help="link NO passages to overlapping YES citations in the same reading; requires --artifact")
+                        help="group NOs citing the same passage and link overlapping YES citations; requires --artifact")
     parser.add_argument("--include-yes", action="store_true", help="include YES observations in the text view")
     parser.add_argument("--json", action="store_true", help="output all selected observations as JSON")
     parser.add_argument("--artifact", type=Path, help="locate evidence against this run-bound artifact")

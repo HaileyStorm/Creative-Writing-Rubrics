@@ -1,5 +1,5 @@
 """Check the conflict view on retained CoheSentia readings without publishing source text."""
-from collections import Counter
+from collections import Counter, defaultdict
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -47,11 +47,16 @@ def analyze(first, repeat, registry, bundles, *, shared=False):
         compiled = compile_bundle(modules, bundle, task_contract=json.loads(contract))
         if shared:
             by_pass = []
+            groups = []
             for reading in (original, later):
                 linked = set()
+                cited = defaultdict(set)
                 for q,(state,left) in reading.items():
                     if state != "NO":
                         continue
+                    for source,start,end in left:
+                        if source == 0:
+                            cited[start,end].add(q)
                     links["no"] += 1
                     for k,(answer,right) in reading.items():
                         if answer != "YES":
@@ -62,6 +67,10 @@ def analyze(first, repeat, registry, bundles, *, shared=False):
                             links["exact" if value == 1 else "overlap"] += 1
                 links["linked_no"] += len({q for q,_ in linked})
                 by_pass.append(linked)
+                groups.append({(span,tuple(sorted(ids))) for span,ids in cited.items() if len(ids)>1})
+                links["no_groups"] += len(groups[-1])
+            links["repeated_no_groups"] += len(groups[0] & groups[1])
+            links["stories_with_no_groups"] += int(any(groups))
             links["repeated_links"] += len(by_pass[0] & by_pass[1])
             links["stories_with_links"] += int(any(by_pass))
             for order, expected_links in ((runs,by_pass),(runs[::-1],by_pass[::-1])):
@@ -71,6 +80,11 @@ def analyze(first, repeat, registry, bundles, *, shared=False):
                 expected_set = {(i,q,k) for i,pairs in enumerate(expected_links,1) for q,k in pairs}
                 if set(found) != expected_set or len(found) != len(expected_set):
                     raise ValueError("Cross-question links differ")
+                expected_groups = groups if order is runs else groups[::-1]
+                actual = [(g["reading"],tuple(g["span_bytes"]),tuple(sorted(g["question_ids"])))
+                          for g in report["no_passage_groups"]]
+                if sorted(actual) != sorted((i,s,q) for i,p in enumerate(expected_groups,1) for s,q in p):
+                    raise ValueError("Shared criticism groups differ")
             continue
         expected = {}
         for q,(x,left) in original.items():
