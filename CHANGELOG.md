@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.13 — 2026-12-23
+
+- Add `compare_repeat_methods` to report available and shared coverage, reader agreement, ties, reversals and drift. Optional groups keep rankings within comparable sets.
+- Compare poetry judgments with a single reader and a panel, and test whether repeating a judgment improves ranking accuracy at matched coverage. The gain over selecting first-pass score gaps was uncertain.
+- Bound the effect of missing LAMP answers and check Italian metaphor source overlap. Neither alternative LAMP rule beat baseline repeat credit under any scorable completion. HBQ-RS 1.2.1 scoring is unchanged.
+
 ## 1.4.12 — 2026-12-23
 
 - Add `compare_repeat_orders` to distinguish stable correct rankings from stable mistakes, with ties, missing references, drift and endpoint counts.
