@@ -69,6 +69,13 @@ contexts versus 1/4 for removal. Its role scores changed more often
 (2/12 vs 1/12), and both arms gave all detailed lines maximum vividness.
 The gain is limited to two constructed blocks with no reader reference.
 
+**[Imagery evidence coverage](../hbq-graded-imagery-41-20261223/README.md#does-broader-evidence-predict-stronger-imagery).**
+The two questions together cited every word on 26/38 poems then 25/38.
+Ranking by cited share gave net stable agreement −.020 versus direct
+.343. On 24 poems with both questions citing evidence twice, rewarding
+distinct citations reversed 64 reader comparisons between passes and
+was wrong twice on 144 of 275. Keep the quotations for diagnosis.
+
 **[Tie-breaking on each pass](../hbq-graded-imagery-41-20261223/README.md#does-the-length-tie-break-repeat).**
 Using length to break direct vividness ties raised net stable agreement
 from .300 to .425 but introduced 20 reversals. Reusing length on pairs

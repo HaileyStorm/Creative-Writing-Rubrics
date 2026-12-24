@@ -148,6 +148,50 @@ Run with the private study directory and the two verified live directories
 in reading order. A separate byte-offset and integer-mask recount matched
 the observed and rotated gaps. No new judgments or reader data were used.
 
+## Does broader evidence predict stronger imagery?
+
+**No.** The two CWR questions cited every word on 26 of 38 rated poems
+on the first pass and 25 on the repeat. Ranking by the share of words
+cited therefore produced another ceiling. Giving higher scores to poems
+whose two questions cited more distinct passages also failed: among 275
+strict reader comparisons, that rule got 56 right twice and 144 wrong
+twice. Distinct quotations can still help a writer inspect a judgment.
+
+| Rated poems | Method | Credit first → repeat | Right / wrong twice | Flips | Tied once / twice | Net stable [95%] |
+|---|---|---:|---:|---:|---:|---:|
+| 38 | Cited share | .443 → .469 | 70 / 84 | 93 | 282 / 173 | −.020 [−.155, .118] |
+| | Cited word count | .564 → .596 | 256 / 147 | 173 | 81 / 45 | .155 [−.062, .352] |
+| | CWR | .526 → .526 | 37 / 0 | 0 | 0 / 665 | .053 [.000, .155] |
+| | Graded | .660 → .657 | 244 / 44 | 7 | 189 / 218 | .285 [.113, .415] |
+| | Direct | .667 → .683 | 353 / 112 | 0 | 55 / 182 | .343 [.132, .499] |
+| 24 | Distinct share | .298 → .384 | 56 / 144 | 64 | 11 / 0 | −.320 [−.548, −.073] |
+| | CWR | .500 → .500 | 0 / 0 | 0 | 0 / 275 | .000 [.000, .000] |
+| | Graded | .660 → .695 | 99 / 11 | 1 | 51 / 113 | .320 [.109, .521] |
+| | Direct | .682 → .707 | 143 / 37 | 0 | 36 / 59 | .385 [.130, .583] |
+
+On each pass take the union of word positions cited by either question
+using the YES evidence rules above. Divide its size by all poem words
+for cited share. For distinct share divide positions cited by only one
+question by the union size. Mean absolute drift was .120 and .148 on
+the respective 0–1 scales. Distinct share hit zero on four poems then
+none, and one on none then one. Cited share never hit zero by design.
+Paired net differences against direct were −.363 [−.561, −.123] for
+cited share and −.705 [−1.054, −.276] for distinct share.
+
+Of 41 poems, 39 had some usable citation on both passes; 38 had reader
+ratings (702 strict pairs). Requiring both questions on both passes
+left 24 rated poems (275 strict pairs). Each subset had one reader-mean
+tie. Ordinary word count earned .654 and .620 respectively. The 24 are
+a subset, not confirmation. We did not reverse the failed rule to
+reward duplicate citations. Neither measure tests literary effectiveness.
+
+Run [span_coverage.py](span_coverage.py) with the same directories as
+the evidence analysis above, including the original reader file in the
+study directory. The [aggregate](span-coverage.json) uses 4,000 paired
+reader and poem resamples per subset, recomputing reader means. Net is
+right twice minus wrong twice divided by all strict pairs. These are
+post-hoc projections of existing judgments, not extra model calls.
+
 ## Is a second question worth a second call?
 
 **No clear advantage.** With two calls per poem, averaging direct and
