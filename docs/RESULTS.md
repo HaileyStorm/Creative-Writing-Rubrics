@@ -15,6 +15,11 @@ and .542 for random selection. The paired advantage over general strength
 was +.0512 [.0010, .1003]. The [1.4.10 lookup](visual-anchor.md)
 reproduced all 916 frozen selections. This test covered sentences with
 both marked and unmarked words. It did not measure literary quality.
+In an [unfiltered follow-up](../evaluation-results/vdl-visual-anchor-v1/README.md#unfiltered-use)
+on the same chapters, the lookup suggested a word on 897 of 916 lines.
+Credit for landing inside **both** annotators' descriptions was .356,
+versus .341 for sensory strength (difference +.016 [−.010, .039]).
+Use it to inspect a description already identified by a reader.
 
 **Revision decisions.** Among [eight AI drafts](../evaluation-results/hbq-revision-triage-v1/README.md),
 three of six unanimous winners between edits failed to improve the

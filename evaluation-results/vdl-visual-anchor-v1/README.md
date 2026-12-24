@@ -60,3 +60,34 @@ all 916 frozen visual selections and offsets, including 45 tied maxima
 and 19 lines without a matched word. These counts precede selection by
 either annotator. Run `python -B check_anchors.py ZIP NORMS_CSV` in this
 directory from the source checkout; no annotation files are read.
+
+## Unfiltered use
+
+**Start with a description the reader has already identified.** In this
+post-result audit the lookup suggested a word on 897 of 916 lines, but
+only 393 lines contained any word marked by both annotators. All 393
+retained at least one such word in the matched vocabulary. The other
+504 lines with suggestions could never earn joint credit.
+
+| Selection | Neither | One only | Both | Visual minus method, both [95%] | Tied lines |
+|---|---:|---:|---:|---:|---:|
+| Visual | .449 | .195 | .356 | — | 45 |
+| Sensory | .481 | .178 | .341 | +.016 [−.010, .039] | 47 |
+| Rarest in chapter | .551 | .153 | .297 | +.060 [.029, .089] | 517 |
+| Random matched | .553 | .161 | .286 | +.071 [.046, .096] | 880 |
+
+The joint advantage over sensory strength was positive in five of eight
+chapters. On just the 469 lines where their winning sets differed, the
+gap was +.026 [−.026, .073]. Neither comparison establishes a reliable
+advantage over sensory strength. Lack of agreement need not mean a word
+is wrong. The .719 figure above conditions on mixed sentences separately
+for each annotator; it is not the probability of a joint hit in open use.
+
+All methods share the 897 lines with a match; the other 19 are abstentions.
+Split one unit of credit equally among tied words, count annotators covering
+the entire word, then average within chapter and equally across chapters.
+Random splits credit across all matched words. Rarity counts case-folded
+tokens throughout that chapter. Intervals use the same 10,000 paired
+chapter draws as above. This is a new question on opened labels, not
+independent confirmation or repeated grading. Run
+`python -B deployment.py ZIP NORMS_CSV` for [the aggregate](deployment.json).

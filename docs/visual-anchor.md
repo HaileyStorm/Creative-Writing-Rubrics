@@ -38,4 +38,9 @@ The [source-transfer study](https://github.com/HaileyStorm/Creative-Writing-Rubr
 found .719 hit credit in mixed sentences from eight chapters of one book,
 versus .668 for general sensory strength and .542 for random selection.
 The test used human-marked descriptions, not ratings of literary quality.
+When applied to every line of the same chapters, the lookup returned
+suggestions on 897 of 916 lines. With ties sharing credit, only 35.6%
+of suggestions fell inside descriptions marked by both annotators
+(equal chapter weights). A returned word is a poor reason on its own
+to flag a sentence as visual.
 The lookup does not alter HBQ-RS scoring or require a model call.
