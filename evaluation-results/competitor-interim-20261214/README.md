@@ -170,6 +170,11 @@ could cover every mismatch in at most 21 pairs including the original
 match. All 51 reports recorded identity weight profiles; requiring
 matching weight adjustments changed no decision.
 
+On [62 matched simile pairs](../hauser-simile-quality-v1/README.md#do-good-comparisons-evoke-the-same-senses-as-the-source),
+matching the literal sentence's sensory profile earned .412, behind
+mean sensory strength of new words (.650) and HAUSER Quality (.602).
+Strength's lead over Quality was uncertain: +.048 [−.158, .259].
+
 The [masked-word source-fit test](../hauser-simile-quality-v1/README.md#does-the-literal-sentence-help-predict-a-good-comparison)
 failed its development screen: .467 [.312, .627], with 15/74 orders
 reversing when the comparison sentence changed. No repeat grades or

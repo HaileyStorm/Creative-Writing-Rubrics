@@ -93,6 +93,50 @@ runtime builds may vary. A separate ordered-pair recount verified all
 five fit estimates and reproduced the four published controls across
 all rating columns. No reserve ratings entered scoring.
 
+## Do good comparisons evoke the same senses as the source?
+
+**The proposed sensory match failed.** The [frozen test](SENSORY.md)
+compared six sensory ratings for the new words in a rewrite with the
+literal sentence's profile. Subtracting average similarity to the other
+20 sentences gave .412 [.237, .596] against mean human quality. Simply
+averaging the new words' sensory strength gave .650 [.478, .807].
+The proposed match trailed this control by .238 [.037, .442].
+
+| Predictor | Right / tied / wrong | Equal-source credit | Match minus predictor [95%] |
+|---|---:|---:|---:|
+| Source-specific sensory match | 23 / 2 / 37 | .412 | — |
+| Raw cosine similarity | 23 / 2 / 37 | .361 | +.051 [−.156, .269] |
+| Mean sensory strength | 41 / 2 / 19 | .650 | −.238 [−.442, −.037] |
+| Strongest visual word | 28 / 8 / 26 | .539 | −.127 [−.327, .071] |
+| Number of matched new types | 13 / 26 / 23 | .423 | −.010 [−.204, .179] |
+| Longer rewrite | 21 / 21 / 20 | .502 | −.090 [−.311, .140] |
+| Word-set Jaccard | 24 / 21 / 17 | .563 | −.150 [−.404, .101] |
+| HAUSER Quality | 36 / 0 / 26 | .602 | −.190 [−.465, .080] |
+| KB relevance | 16 / 40 / 6 | .597 | −.184 [−.379, .005] |
+| BERTScore large | 35 / 0 / 27 | .561 | −.149 [−.384, .083] |
+
+Seven rewrites lacked a matched new word. All rows use the same 66
+eligible rewrites, 85 pairs, 23 human ties and 62 strict pairs from
+19 sources. This changes the baseline estimates from the full panel.
+The two similarity measures have identical pooled counts but differ
+on which sources they get right. Substituting each unrelated literal
+for the correct one produced 605 reversals, 595 unchanged strict
+orders and 40 ties. These are 1,240 dependent perturbations, not
+repeated grades.
+
+**Exploratory lead only:** sensory strength beat HAUSER Quality by
+.048 [−.158, .259] on the mean and by .006, .018 and .029 on the
+three individual columns. This contrast was chosen after seeing the
+controls. The result does not establish that stronger sensory words
+improve a simile, let alone a poem. Keep the reserve closed.
+
+Run [sensory.py](sensory.py) with the original CSV followed by the
+[Lancaster norms CSV](../../docs/visual-anchor.md). The [aggregate](sensory.json)
+includes all column results. A separate decimal calculation verified
+the match, strength and HAUSER point estimates and paired strength
+differences on all four targets. Ranges use the same source bootstrap
+as above. No model call, training or new reader judgment.
+
 ## Scope and reproduction
 
 The 150 candidates span 44 distinct literal sentences. Two singletons
