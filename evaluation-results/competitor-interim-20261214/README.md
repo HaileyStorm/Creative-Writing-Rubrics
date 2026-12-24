@@ -754,6 +754,15 @@ The [poetry vividness pilot](../hbq-poetry-vividness-pilot-20261214/README.md) i
 
 ## Revision utility versus generic instruction
 
+**Human revision reference.** On [149 VIST-Edit development cases](../vist-revision-readers-v1/README.md),
+192 of 349 matched reader comparisons tied on willingness to share.
+For the 157 strict comparisons, other readers' focus, coherence and
+detail scores earned .529 versus .570 for direct sharing scores and
+.573 for always choosing the edit. Craft minus direct was −.041
+[−.126, .040]. Including the target reader in the direct score
+inflated it to .713. These are human ratings of existing edits,
+not repeated grades or evidence that CWR feedback caused improvement.
+
 The [held-back four-story revision study](../cwr-guided-revision-gain-v6-heldout-result-v1/README.md) compares one CWR-guided revision with a revision made from the same generic instruction **without feedback** for each source. The historical generator produced both arms; blinded Sol and Grok judges scored the source and both descendants using separate non-CWR holistic and compact instruments. The 60 replayed receipts comprise four CWR feedbacks, eight revisions and 48 endpoint judgments.
 
 | Blinded judge | Guided minus generic, holistic (1–7) | Guided minus generic, compact (1–5) |
