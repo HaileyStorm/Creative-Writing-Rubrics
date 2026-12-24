@@ -285,6 +285,45 @@ paired reader and poem draws as the repeat analysis. Run
 [override.py](override.py) with the four [repeat arguments](REPEAT.md)
 for [aggregate results](override.json).
 
+## Does the length tie-break repeat?
+
+**Most of the stability gain came from repeating a fixed rule.** Instead
+of averaging two readings, rank each pass separately by direct vividness,
+then by whitespace word count on exact ties. The 40 rated poems gained
+credit on both passes, but that pattern did not carry across the two
+earlier panels. All panels were already open.
+
+| Rated poems / pass | Strict pairs | Words | Direct | Then longer | Change vs direct [95%] | Ties resolved right / wrong / left |
+|---|---:|---:|---:|---:|---:|---:|
+| 27 | 351 | .540 | .610 | .623 | +.013 [−.043, .065] | 50 / 41 / 13 |
+| 28 | 377 | .541 | .565 | .553 | −.012 [−.073, .047] | 43 / 52 / 9 |
+| 40 first | 779 | .639 | .644 | .702 | +.058 [.012, .099] | 140 / 49 / 24 |
+| 40 repeat | 779 | .639 | .661 | .723 | +.062 [.015, .099] | 142 / 45 / 23 |
+
+Every paired range against length alone crossed zero. The earlier panels
+have no matched repeat grades. See also [two other sources](../hbq-poetry-tiebreak-20261216/README.md).
+
+| 779 strict reader pairs | Right twice | Wrong twice | Flipped | Tied once | Tied twice | Net stable |
+|---|---:|---:|---:|---:|---:|---:|
+| Direct | 386 | 152 | 0 | 59 | 182 | .300 |
+| Then longer | 531 | 200 | 20 | 9 | 19 | .425 |
+
+Net stable rose by .125 [.030, .201]. But 125 correct and 38 wrong
+orders came from applying word count twice when **both** direct grades
+tied. That explains 87 of 97 extra net correct orders. Removing that
+contribution while keeping the same denominator leaves +.013
+[−.013, .048]. All 20 flips arose when one pass tied and the other
+favored the shorter poem. This is weak evidence for improving the
+judge itself. The underlying scores, ceilings and drift do not change.
+
+Run [length_replay.py](length_replay.py) with the private study root
+followed by the four [repeat arguments](REPEAT.md) for the
+[aggregate](length-replay.json). Paired percentile ranges use 4,000
+poem resamples with fixed reader means for 27 and 28; the 41-poem
+study resamples readers and poems jointly, dropping unobserved and
+equal means in each draw. Pair credit gives half for ties. Panel
+differences are descriptive; the poems differ and readers overlap.
+
 ## Design and limits
 
 The frozen selection took all 41 remaining identity-qualified H/S poems

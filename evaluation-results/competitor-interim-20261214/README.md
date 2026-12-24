@@ -69,6 +69,12 @@ contexts versus 1/4 for removal. Its role scores changed more often
 (2/12 vs 1/12), and both arms gave all detailed lines maximum vividness.
 The gain is limited to two constructed blocks with no reader reference.
 
+**[Tie-breaking on each pass](../hbq-graded-imagery-41-20261223/README.md#does-the-length-tie-break-repeat).**
+Using length to break direct vividness ties raised net stable agreement
+from .300 to .425 but introduced 20 reversals. Reusing length on pairs
+tied both times accounted for 87 of 97 extra net correct orders. The
+remaining gain was +.013 [−.013, .048]. Earlier panels were mixed.
+
 **[Using both readings](../hbq-graded-imagery-41-20261223/README.md#can-repeated-readings-improve-on-word-count).**
 Letting two agreeing direct ratings override word count earned .715
 on 779 reader pairs but produced 33 circular preferences. Sorting by
