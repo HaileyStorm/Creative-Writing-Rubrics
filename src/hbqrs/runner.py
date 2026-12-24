@@ -2044,6 +2044,49 @@ def _longform_plan_scope(
     }, artifact_record, planned_context_hashes, generated_records
 
 
+def _validate_longform_contexts(
+    proof: Mapping[str, Any], contexts: Sequence[Mapping[str, Any]]
+) -> None:
+    """Check the prompt inputs against a reconstructed full-judging proof."""
+    from .longform import validate_long_form_map
+    from .longform_runner import _completion_judge_context, _contract_judge_context
+
+    binding = proof["route_plan"]
+    try:
+        raw = Path(binding["path"]).read_bytes()
+    except OSError as exc:
+        raise HBQError("Long-form route plan is unavailable") from exc
+    if _sha256_bytes(raw) != binding["sha256"]:
+        raise HBQError("Long-form route plan changed during context validation")
+    plan = json.loads(raw)
+    generated = proof["generated_contexts"]
+    if [r["sha256"] for r in contexts] != [
+        *proof["planned_context_sha256s"], *(r["sha256"] for r in generated)
+    ]:
+        raise HBQError("Long-form prompt contexts differ from the scope proof")
+    map_record, task_record, completion_record = contexts[-3:]
+    try:
+        work_map = json.loads(map_record["text"], object_pairs_hook=_unique_json_object)
+    except (ValueError, RecursionError) as exc:
+        raise HBQError("Invalid long-form map JSON") from exc
+    if not isinstance(work_map, dict):
+        raise HBQError("Long-form map must be an object")
+    validate_long_form_map(work_map, segmentation=plan["segmentation"])
+    scope_id = proof["scope_id"]
+    task = _longform_runtime_contract(
+        plan["route"]["task_contract"], scope_id=scope_id, artifact_id=proof["artifact_id"],
+        execution_scope=proof["execution_scope"], normalize_absence=False,
+    )
+    if task_record["sha256"] != _sha256_bytes(_json_bytes(_contract_judge_context(task))):
+        raise HBQError("Long-form task context does not match the scoped contract")
+    completion = _completion_judge_context(
+        plan["route"]["artifact_profile"]["completion_status"],
+        scope_kind="global" if scope_id == "work" else "local", scope_id=scope_id,
+    )
+    if completion_record["sha256"] != _sha256_bytes(_json_bytes(completion)):
+        raise HBQError("Long-form completion context does not match the declared status and scope")
+
+
 def _longform_scope_compatibility_proof(
     *,
     artifact_path: str | Path,
@@ -4116,16 +4159,7 @@ def run_judge(
         # express. Check the actual prompt input before writing a run manifest.
         # Route-only plans have no generated contexts.
         if scope_compatibility["generated_contexts"]:
-            from .longform_runner import _completion_judge_context
-
-            scope_id = scope_compatibility["scope_id"]
-            expected_completion = _completion_judge_context(
-                task_contract["context"]["completion_status"],
-                scope_kind="global" if scope_id == "work" else "local",
-                scope_id=scope_id,
-            )
-            if contexts[-1]["sha256"] != _sha256_bytes(_json_bytes(expected_completion)):
-                raise HBQError("Long-form completion context does not match the declared status and scope")
+            _validate_longform_contexts(scope_compatibility, contexts)
         contract_questions = compiled.get("task_contract")
         actual_dynamic_ids = (
             [*contract_questions.get("weighted_goal_ids", []), *contract_questions.get("binding_requirement_ids", [])]

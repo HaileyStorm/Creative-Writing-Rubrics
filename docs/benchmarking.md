@@ -219,20 +219,24 @@ stable, trusted local files. Saved provider and reviewer claims are not
 independently authenticated, and local verification does not establish human
 preference or literary correctness.
 
-Before dispatch on a `full_judging` plan, the binary runner reconstructs
-the completion instructions for the whole work or selected unit and
-checks the actual prompt input against them. Route-only plans have no
-generated completion context. Historical binary verification alone
-does not establish that the instructions matched the plan.
+Before dispatch on a `full_judging` plan, the binary runner checks the
+map against the manuscript hash and ordered unit inventory. It reconstructs
+task references, binding instructions and completion rules for the whole
+work or selected unit and checks the prompt inputs against them. For
+example, a chapter must receive its own goals even if the whole-work
+context was copied to the right filename and its hash recomputed.
+Route-only plans have no generated contexts. Historical binary verification
+alone does not establish that the instructions matched the plan.
 
-For a saved whole-work `full_judging` binary run, the separate opt-in
+For a saved whole-work or selected-unit `full_judging` run, the opt-in
 `hbqrs.verified_longform_context.verify_longform_contexts` verifies the binary
-run and reconstructs the map's source/unit identity and deterministic task and
-completion contexts. Its local receipt includes the scope proof and binary
+run and applies those same context checks. The receipt identifies whole
+works as `verified_longform_context_v1` and individual units as
+`verified_longform_unit_context_v1`. It includes the scope proof and binary
 verification details, including local paths. The check requires stable, trusted
 files and is not an atomic snapshot. It does not establish that map summaries
 are true, authenticate a provider or review, verify the preceding map-generation
-passes, or compare two works. Other long-form scopes remain unsupported.
+passes, or compare two works. Verifying one unit does not verify its siblings.
 
 Run the optional readiness tool on an existing local v1 or v2 score report:
 

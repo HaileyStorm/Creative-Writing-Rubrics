@@ -153,6 +153,24 @@ def test_generated_workflow_preserves_scoped_goals_absence_and_multiline_quotes(
     assert verified["provider_identity_authenticated"] is False
     assert verified["map_truth_established"] is False
 
+    local_run = run / ".private/evaluations" / first_unit
+    local_path = generated / "contracts" / f"{first_unit}.json"
+    local_manifest = json.loads((local_run / "run.json").read_bytes())
+    local = deepcopy(frozen)
+    local["longform_scope_compatibility_proof"] = local_manifest["configuration"]["scope_compatibility"]
+    local["execution"]["artifact_id"] = f"{artifact_id}-{first_unit}"
+    local["artifact"] = binding(generated / "units" / f"{first_unit}.txt")
+    local["task_contract"] = binding(local_path)
+    local["contexts"][-2:] = [
+        binding(generated / "contracts" / f"{first_unit}.judge-context.json"),
+        binding(generated / "completion-contexts" / f"{first_unit}.json"),
+    ]
+    persist_v2_descendant(output_dir=local_run, registry=registry, bundles=bundles,
+                          weight_profile=None, task_contract_path=local_path)
+    checked = verify_longform_contexts(local_run, local)
+    assert checked["scope_proof"]["scope_id"] == first_unit
+    assert checked["task_context_sha256"] != verified["task_context_sha256"]
+
     # Decode consistently with ingestion while retaining the raw source identity.
     source = run / ".private/inputs/artifact.txt"
     assert source.read_bytes() == source_bytes

@@ -166,9 +166,14 @@ def _full_judging_fixture(
     return run, frozen
 
 
-def test_judging_rejects_rehashed_completion_context_before_dispatch(tmp_path, monkeypatch):
-    with pytest.raises(core.HBQError, match="completion context"):
-        _full_judging_fixture(tmp_path, monkeypatch, alteration="wrong_completion")
+@pytest.mark.parametrize(("alteration", "message"), [
+    ("wrong_completion", "completion context"),
+    ("wrong_map_source", "Long-form map source_sha256 does not match"),
+    ("altered_task_context", "task context does not match"),
+])
+def test_judging_rejects_rehashed_context_before_dispatch(tmp_path, monkeypatch, alteration, message):
+    with pytest.raises(core.HBQError, match=message):
+        _full_judging_fixture(tmp_path, monkeypatch, alteration=alteration)
     assert not (tmp_path / "binary-run" / "run.json").exists()
 
 
@@ -194,12 +199,15 @@ def test_verifies_fresh_binary_run_and_reconstructed_whole_work_contexts(tmp_pat
 
 @pytest.mark.parametrize(("alteration", "message"), [
     ("wrong_map_source", "Long-form map source_sha256 does not match"),
-    ("altered_task_context", "Deterministic context reconstruction differs"),
+    ("altered_task_context", "task context does not match"),
 ])
 def test_rejects_self_consistent_contexts_that_binary_verification_accepts(
     tmp_path, monkeypatch, alteration, message
 ):
-    run, frozen = _full_judging_fixture(tmp_path, monkeypatch, alteration=alteration)
+    # Recreate pre-validation history only inside the offline producer.
+    with monkeypatch.context() as historical:
+        historical.setattr(runner, "_validate_longform_contexts", lambda *_: None)
+        run, frozen = _full_judging_fixture(tmp_path, historical, alteration=alteration)
     assert verify_binary_run(run, frozen)["verdict_count"] > 0
     with pytest.raises(core.HBQError, match=message):
         verify_longform_contexts(run, frozen)

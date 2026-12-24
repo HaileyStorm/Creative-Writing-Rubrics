@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Before long-form binary judging, check the supplied completion instructions against the declared status and the exact work or unit being graded, even if the saved context hashes agree.
+- Before long-form binary judging, check the map's draft and units, scoped task instructions and completion policy even if the saved context hashes agree. Extend saved context verification to individual units.
 
 - Reject saved long-form reports that contradict their declared completion status before rendering or assessing readiness. Update the v4 producer pin.
 
