@@ -122,6 +122,41 @@ both rules. These are historical records, not native revalidation. One
 incomplete bank provides no score, ranking, human comparison or estimate
 of reliability across novels. Do not combine cycles to fill gaps.
 
+## Did recurring criticisms identify distinct passages?
+
+**Seven recurring NOs, four distinct shared passages.** In the
+[later comparison](../hbq-sol-longform-saved-state-contrast-20261029/README.md)
+of cycles 0 and 2 on the same novella, all seven questions marked NO
+twice cited an identical source span on both readings. One span recurred
+under three questions, another under two, and two under one each.
+Inspect the four passages alongside the seven questions. A single passage
+can raise several issues; the counts establish neither seven defects nor
+four necessary edits.
+
+| Repeated state | Questions | Exact shared span | Overlap only | Separate | First only | Later only | Neither |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| NO | 7 | 7 | 0 | 0 | 0 | 0 | 0 |
+| YES | 114 | 13 | 3 | 15 | 19 | 13 | 51 |
+
+These 121 repeated assessed decisions are part of 139 matched questions
+from 18 of 20 selected packets. Ten repeated NOT_APPLICABLE and one
+repeated CANNOT_ASSESS had no uniquely located work citation. Seven
+decisions changed. The 16 unmatched questions stay missing. Of 31
+repeated YES decisions with citations on both sides, 13 shared an exact
+span. Different passages can support the same decision. No NO/YES pair
+of different questions in either matched reading shared half the union
+of two located spans. This does not rule out revision tradeoffs.
+
+Run `python -B tail_evidence.py RETAINED_COPY CAPACITY_PREFIX NARRATIVE`
+for the [aggregate](tail-evidence.json). The script checks the pinned
+historical join, saved projections and exact source bytes. It excludes
+context citations and nonunique locations. Any shared byte counts as
+overlap; an exact match takes precedence. An independent literal search
+and byte-set comparison reproduced the four shared spans and cross-question
+link counts. These are existing CRLF-policy projections across different
+historical runtime conditions. Do not pool with the early packets, infer
+whole-work quality or treat the result as a controlled repeat.
+
 ## How much depends on quote matching?
 
 The original rule required exact evidence. The later exploratory policy

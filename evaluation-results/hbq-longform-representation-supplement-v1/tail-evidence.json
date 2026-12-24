@@ -1,0 +1,60 @@
+{
+  "linked_no": [
+    0,
+    0
+  ],
+  "matched": 139,
+  "most_questions_per_shared_no_span": 3,
+  "no_shared_spans": 4,
+  "no_shared_uses": 7,
+  "no_yes_links": [
+    0,
+    0
+  ],
+  "packets": 18,
+  "quotes": [
+    {
+      "context": 2,
+      "not_unique": 1,
+      "unique": 81
+    },
+    {
+      "context": 1,
+      "not_unique": 1,
+      "unique": 80
+    }
+  ],
+  "repeated_links": 0,
+  "transitions": {
+    "CANNOT_ASSESS->CANNOT_ASSESS": {
+      "neither": 1
+    },
+    "NO->NO": {
+      "same_span": 7
+    },
+    "NO->YES": {
+      "first_only": 1
+    },
+    "NOT_APPLICABLE->CANNOT_ASSESS": {
+      "neither": 2
+    },
+    "NOT_APPLICABLE->NO": {
+      "later_only": 1
+    },
+    "NOT_APPLICABLE->NOT_APPLICABLE": {
+      "neither": 10
+    },
+    "YES->NOT_APPLICABLE": {
+      "first_only": 1,
+      "neither": 2
+    },
+    "YES->YES": {
+      "disjoint": 15,
+      "first_only": 19,
+      "later_only": 13,
+      "neither": 51,
+      "overlap": 3,
+      "same_span": 13
+    }
+  }
+}
