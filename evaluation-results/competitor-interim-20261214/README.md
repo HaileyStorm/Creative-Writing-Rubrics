@@ -28,6 +28,14 @@ preserved the intended contribution ranking on 3/4 fresh lines versus
 ceiling on 16/16 readings. The one extra distinction was about literal
 evidence; no human reference or general advantage follows.
 
+On [eight previously unscored Oz chapters](../vdl-visual-anchor-v1/README.md),
+the highest visual-strength word located human-marked descriptions at
+.719 versus .668 for general sensory strength, .602 for center position,
+.542 for random selection and .488 for word length. The paired visual
+advantage over general strength was +.0512 [.0010, .1003]. This frozen
+test covers mixed sentences only (451 and 359 per annotator); it is
+deterministic word selection, not a quality score or repeat grading.
+
 On [21 contexts with critic-selected images](../vild-image-localization-v1/README.md),
 five-word sensory strength earned .555 author-weighted localization
 credit versus .588 for single words and .565 for word length. Changing
