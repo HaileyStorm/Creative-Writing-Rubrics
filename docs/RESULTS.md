@@ -17,6 +17,10 @@ can reverse. These are bounds on the selected observations, not estimates
 of whole-novel quality. [One coder supplied all six event preferences](../evaluation-results/hbq-narradetect-novel-pilot-v1/README.md#which-preferences-did-another-coder-support)
 scored by both methods. On four other pairs with two coders in agreement,
 direct matched all four and CWR was unavailable.
+On the 18 comparisons with usable direct event ratings, even [optimally
+filling the missing CWR answers](../evaluation-results/hbq-narradetect-novel-pilot-v1/README.md#is-a-binary-answer-the-limiting-factor)
+could reach only .778 versus .972 for direct. Matching that score with a
+binary rule would also require changing at least three assessed answers.
 
 **Repeated imagery rankings.** [Breaking vividness ties by length](../evaluation-results/hbq-graded-imagery-41-20261223/README.md#does-the-length-tie-break-repeat)
 added 97 net correct repeated orders across 779 reader-mean pairs.

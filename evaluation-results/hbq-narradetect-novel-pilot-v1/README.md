@@ -106,6 +106,51 @@ A separate joint enumeration across both genres reproduced all bounds.
 The 12 excerpts were selected and already exposed. The ranges do not
 cover sampling uncertainty, differing constructs or new readers.
 
+## Is a binary answer the limiting factor?
+
+**Not by itself.** On the 18 event comparisons with usable direct
+ratings, the direct score earned .972. A single binary question could
+at best equal it on these excerpts, even with access to the coder
+ratings. But filling every CWR abstention optimally while retaining its
+eight assessed YES answers could reach only .778. Matching direct would
+require changing at least three of those eight answers as well.
+Changing the scale or filling coverage gaps alone is not an established
+remedy. The event and causality questions also ask different things.
+
+| All strict coder slots | Best keeping assessed CWR answers | Best binary | Best 3 levels | Best 4 levels | Unrestricted | Minimum assessed changes to best binary |
+|---|---:|---:|---:|---:|---:|---:|
+| Agency (28) | .500 | .857 | .946 | .964 | .964 | 6 / 12 |
+| Event (21) | .810 | .952 | 1 | 1 | 1 | 2 / 8 |
+| World (20) | .575 | .925 | 1 | 1 | 1 | 3 / 7 |
+
+The table includes strict coder slots even when direct was unsure.
+Restricting instead to the slots with usable direct scores changes
+the possible rankings, especially for world:
+
+| Direct available | Observed direct | Best keeping assessed CWR answers | Best binary | Fewest assessed changes to match or beat direct |
+|---|---:|---:|---:|---:|
+| Agency (28) | .696 | .500 | .857 | 2 |
+| Event (18) | .972 | .778 | .972 | 3 |
+| World (5) | .800 | .800 | 1 | 0 |
+
+These are **hindsight upper bounds**, not model results, proposed
+labels or revised grades. Each assignment gives one score per passage
+shared by every comparison and coder. A correct order earns one point
+and a tie half. For each genre's six passages, enumerate all assignments
+to two, three and four ordered levels. For unrestricted scores check all
+720 strict orders: breaking a tie at random preserves its expected credit,
+so some strict order does at least as well. Sum the two genre optima
+because there are no cross-genre pairs. For the binary change counts,
+only switching an existing YES or NO costs a change. Unassessed passages
+are free to take either value. No optimizing assignments are retained.
+
+Run `python -B resolution.py PRIVATE_STUDY_DIRECTORY` with the original
+pilot inputs for [the aggregate](resolution.json). A separate calculation
+over ordered partitions and all 4,096 joint binary assignments verified
+the [enumeration](resolution.py). The limits are exact only for the
+observed comparisons. They do not quantify sampling uncertainty,
+repeatability or performance on other works.
+
 ## Availability sensitivity
 
 The common comparison excludes pair/coder slots where either selected CWR state is unavailable. A post-hoc direct-only sensitivity examines those slots when the coder gives a strict usable direction and the direct arm is not unsure. Agency adds no slots. Event adds 12 slots, all agreeing with the coder direction, beyond the six common slots. World adds four slots: two agree and two are ties, beyond one common slot. The underlying passage/coder slots are dependent, and the direct-only rows are not a matched comparison with CWR or evidence of causation. The questions and scales also differ, as described above.
