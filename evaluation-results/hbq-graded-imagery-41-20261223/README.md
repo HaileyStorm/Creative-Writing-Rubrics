@@ -246,6 +246,45 @@ that group. Pairs share poems and readers. Run [tie_repeat.py](tie_repeat.py)
 with the first three repeat-analysis arguments to regenerate the
 [partitions and paired ranges](tie-repeat.json).
 
+## Can repeated readings improve on word count?
+
+**No clear advantage over length alone.** A longer-first baseline earned
+.6393 [.499, .753] on 779 strict reader-mean pairs. We tried reversing
+that order or breaking a length tie only when both readings gave the same
+strict order. Otherwise we kept the word-count decision, including ties.
+
+| Override | Reversals right / wrong | Length ties broken right / wrong | Remaining ties | Credit | Minus length [95%] | Cycles |
+|---|---:|---:|---:|---:|---:|---:|
+| Direct | 119 / 63 | 32 / 26 | 28 | .7150 | +.076 [−.051, .205] | 33 |
+| Graded | 60 / 25 | 26 / 14 | 46 | .6919 | +.053 [−.020, .134] | 53 |
+| CWR | 34 / 3 | 5 / 4 | 77 | .6797 | +.040 [−.013, .130] | 0 |
+| Confidence | 115 / 124 | 39 / 32 | 15 | .6322 | −.007 [−.163, .154] | 27 |
+
+A cycle means A beats B, B beats C and C beats A. We counted strict
+cycles among all 9,880 triples of the 40 rated poems, without selecting
+on reader preference. A stable model comparison on one pair and a
+length fallback on another can contradict each other. Do not use this
+pairwise rule to sort poems.
+
+After seeing the cycles we tried sorting by mean score across readings,
+then by length only for exact ties. This guarantees a consistent ranking.
+
+| Mean then longer | Credit | Remaining ties | Minus mean alone [95%] | Minus length alone [95%] |
+|---|---:|---:|---:|---:|
+| Direct | .7105 | 19 | +.056 [.014, .094] | +.071 [−.065, .208] |
+| Graded | .6964 | 23 | +.040 [−.012, .093] | +.057 [−.055, .172] |
+| CWR | .6752 | 74 | +.155 [.031, .252] | +.036 [−.019, .125] |
+| Confidence | .6142 | 1 | +.001 [−.001, .008] | −.025 [−.185, .146] |
+
+Length helped resolve direct and CWR ties here. That does not justify
+rewarding verbosity: the reverse comparison, adding judgments to length,
+remains uncertain. Neither rule measures how well an image serves a poem.
+Both consume both passes, leaving no independent repeat of either rule.
+Credit gives half for ties. These exploratory ranges use the same 4,000
+paired reader and poem draws as the repeat analysis. Run
+[override.py](override.py) with the four [repeat arguments](REPEAT.md)
+for [aggregate results](override.json).
+
 ## Design and limits
 
 The frozen selection took all 41 remaining identity-qualified H/S poems

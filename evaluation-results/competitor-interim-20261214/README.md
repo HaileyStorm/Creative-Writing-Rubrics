@@ -69,6 +69,13 @@ contexts versus 1/4 for removal. Its role scores changed more often
 (2/12 vs 1/12), and both arms gave all detailed lines maximum vividness.
 The gain is limited to two constructed blocks with no reader reference.
 
+**[Using both readings](../hbq-graded-imagery-41-20261223/README.md#can-repeated-readings-improve-on-word-count).**
+Letting two agreeing direct ratings override word count earned .715
+on 779 reader pairs but produced 33 circular preferences. Sorting by
+mean direct score then length earned .711 without cycles, up .056
+[.014, .094] over the mean alone. Its advantage over length alone was
+uncertain (+.071 [−.065, .208]). Neither combined rule has repeat grades.
+
 **[Same-judge repeat](../hbq-graded-imagery-41-20261223/README.md#second-reading).**
 Direct kept 566/820 strict orders versus graded 359, CWR 79 and
 confidence 720. Of 779 reader comparisons, direct was right/wrong twice
