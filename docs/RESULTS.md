@@ -14,7 +14,9 @@ the direct event rating outscored the CWR causality question by at least
 of missing scores. Collapsing the direct scale to two levels or omitting
 one coder can reduce that minimum to zero. For world building the result
 can reverse. These are bounds on the selected observations, not estimates
-of whole-novel quality.
+of whole-novel quality. [One coder supplied all six event preferences](../evaluation-results/hbq-narradetect-novel-pilot-v1/README.md#which-preferences-did-another-coder-support)
+scored by both methods. On four other pairs with two coders in agreement,
+direct matched all four and CWR was unavailable.
 
 **Repeated imagery rankings.** [Breaking vividness ties by length](../evaluation-results/hbq-graded-imagery-41-20261223/README.md#does-the-length-tie-break-repeat)
 added 97 net correct repeated orders across 779 reader-mean pairs.

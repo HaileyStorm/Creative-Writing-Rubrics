@@ -23,6 +23,48 @@ The source codebook describes agency in terms of foregrounded, coherent experien
 
 The direct arm used close versions of the source's three short rating statements and five-point response labels, but did not include the codebook's full explanatory guidance. Because the direct and CWR arms differ in both wording and response scale, the observed difference cannot isolate either factor. All-YES responses and pairwise ties demonstrate limited discrimination by these particular binary leaves on this sample; they do not establish a failure of the full CWR rubric or an underlying absence of narrative quality. An independent agent reviewed the source definitions against the three leaves without seeing individual passages or ratings. Its interpretation is a source comparison, not a human annotation or a replacement for prospective testing.
 
+## Which preferences did another coder support?
+
+**One coder supplied all six matched event preferences.** Each time,
+the other available coders tied. Conversely, four event pairs had two
+coders independently ranking the passages the same way. Direct matched
+all four orders, while CWR lacked an assessed order on every one.
+Restricting to complete comparisons therefore removed every event
+pair with corroboration. This does not identify how CWR would have
+ranked the missing cases.
+
+For each strict coder preference, compare the other available coders'
+mean rating difference on the same two excerpts, excluding the target
+coder. Require each contributing peer to have usable ratings for both
+passages. A peer tie earns half credit, as does a model tie.
+
+| Dimension | Strict slots | With a peer | With peer and both methods | Target coder contributions | Peer right / tied / wrong | CWR | Direct | Words |
+|---|---:|---:|---:|---|---:|---:|---:|---:|
+| Agency | 28 | 26 | 26 | 12 + 14 | 8 / 16 / 2 | .500 | .731 | .500 |
+| Event | 21 | 20 | 6 | 6 | 0 / 6 / 0 | .500 | .917 | .500 |
+| World | 20 | 16 | 1 | 1 | 0 / 1 / 0 | 1.000 | 1.000 | .000 |
+
+The last five columns use only the shared slots. Words ranks longer
+passages first using whitespace counts. Requiring *both* other coders
+to supply usable ratings leaves 20, 3 and 0 shared slots respectively.
+Peer ties do not mean active opposition: among 30 within-genre pairs per
+dimension, only one agency pair and no event or world pair received
+opposing strict human orders.
+
+On the four agency pairs with corroboration, direct ranked three
+correctly and tied one; CWR tied all four. On world, only one
+corroborated pair had a direct score on both sides. Direct tied it
+and CWR was unavailable. These checks select on human agreement and
+count distinct pairs, not independent replications. The small sample
+does not establish model superiority over humans or isolate the effect
+of criterion wording. Matched repeat judgments are unavailable.
+
+[Aggregate with leave-one-passage ranges](peers.json) · Run
+`python -B peers.py PRIVATE_STUDY_DIRECTORY` with the same inputs as
+the bounds analysis. The [script](peers.py) uses only the 12 already
+opened passages. Ranges omit each represented passage and all its
+comparisons in turn; they do not quantify population uncertainty.
+
 ## How much can abstentions change the result?
 
 **Event is the clearest difference.** Among all 21 within-genre

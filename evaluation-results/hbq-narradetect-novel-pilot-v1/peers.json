@@ -1,0 +1,972 @@
+{
+  "dimensions": {
+    "agency": {
+      "all_peers": {
+        "coder_counts": [
+          12,
+          14
+        ],
+        "estimates": {
+          "peers": {
+            "omit_passage": [
+              0.5,
+              0.6904761904761905
+            ],
+            "point": 0.6153846153846154
+          },
+          "words": {
+            "omit_passage": [
+              0.38095238095238093,
+              0.6190476190476191
+            ],
+            "point": 0.5
+          },
+          "words_minus_peers": {
+            "omit_passage": [
+              -0.22727272727272724,
+              0.07894736842105265
+            ],
+            "point": -0.11538461538461542
+          }
+        },
+        "outcomes": {
+          "peers": {
+            "right": 8,
+            "tie": 16,
+            "wrong": 2
+          },
+          "words": {
+            "right": 13,
+            "wrong": 13
+          }
+        },
+        "pairs": 21,
+        "passages": 11,
+        "slots": 26,
+        "undefined_omissions": 0
+      },
+      "common": {
+        "coder_counts": [
+          12,
+          14
+        ],
+        "estimates": {
+          "cwr": {
+            "omit_passage": [
+              0.5,
+              0.5
+            ],
+            "point": 0.5
+          },
+          "cwr_minus_peers": {
+            "omit_passage": [
+              -0.19047619047619047,
+              0.0
+            ],
+            "point": -0.11538461538461542
+          },
+          "direct": {
+            "omit_passage": [
+              0.6666666666666666,
+              0.8095238095238095
+            ],
+            "point": 0.7307692307692307
+          },
+          "direct_minus_peers": {
+            "omit_passage": [
+              0.06818181818181823,
+              0.2142857142857143
+            ],
+            "point": 0.11538461538461531
+          },
+          "peers": {
+            "omit_passage": [
+              0.5,
+              0.6904761904761905
+            ],
+            "point": 0.6153846153846154
+          },
+          "words": {
+            "omit_passage": [
+              0.38095238095238093,
+              0.6190476190476191
+            ],
+            "point": 0.5
+          },
+          "words_minus_peers": {
+            "omit_passage": [
+              -0.22727272727272724,
+              0.07894736842105265
+            ],
+            "point": -0.11538461538461542
+          }
+        },
+        "outcomes": {
+          "cwr": {
+            "tie": 26
+          },
+          "direct": {
+            "right": 13,
+            "tie": 12,
+            "wrong": 1
+          },
+          "peers": {
+            "right": 8,
+            "tie": 16,
+            "wrong": 2
+          },
+          "words": {
+            "right": 13,
+            "wrong": 13
+          }
+        },
+        "pairs": 21,
+        "passages": 11,
+        "slots": 26,
+        "undefined_omissions": 0
+      },
+      "direct_available": {
+        "coder_counts": [
+          12,
+          14
+        ],
+        "estimates": {
+          "direct": {
+            "omit_passage": [
+              0.6666666666666666,
+              0.8095238095238095
+            ],
+            "point": 0.7307692307692307
+          },
+          "direct_minus_peers": {
+            "omit_passage": [
+              0.06818181818181823,
+              0.2142857142857143
+            ],
+            "point": 0.11538461538461531
+          },
+          "peers": {
+            "omit_passage": [
+              0.5,
+              0.6904761904761905
+            ],
+            "point": 0.6153846153846154
+          },
+          "words": {
+            "omit_passage": [
+              0.38095238095238093,
+              0.6190476190476191
+            ],
+            "point": 0.5
+          },
+          "words_minus_peers": {
+            "omit_passage": [
+              -0.22727272727272724,
+              0.07894736842105265
+            ],
+            "point": -0.11538461538461542
+          }
+        },
+        "outcomes": {
+          "direct": {
+            "right": 13,
+            "tie": 12,
+            "wrong": 1
+          },
+          "peers": {
+            "right": 8,
+            "tie": 16,
+            "wrong": 2
+          },
+          "words": {
+            "right": 13,
+            "wrong": 13
+          }
+        },
+        "pairs": 21,
+        "passages": 11,
+        "slots": 26,
+        "undefined_omissions": 0
+      },
+      "pair_orders": {
+        "multiple_same": 4,
+        "no_strict": 7,
+        "one_strict": 18,
+        "opposed": 1
+      },
+      "peer_support": {
+        "0": 2,
+        "1": 6,
+        "2": 20
+      },
+      "peer_supported_common": {
+        "coder_counts": [
+          4,
+          4
+        ],
+        "estimates": {
+          "cwr": {
+            "omit_passage": [
+              0.5,
+              0.5
+            ],
+            "point": 0.5
+          },
+          "cwr_minus_peers": {
+            "omit_passage": [
+              -0.5,
+              -0.5
+            ],
+            "point": -0.5
+          },
+          "direct": {
+            "omit_passage": [
+              0.8333333333333334,
+              1.0
+            ],
+            "point": 0.875
+          },
+          "direct_minus_peers": {
+            "omit_passage": [
+              -0.16666666666666663,
+              0.0
+            ],
+            "point": -0.125
+          },
+          "peers": {
+            "omit_passage": [
+              1.0,
+              1.0
+            ],
+            "point": 1.0
+          },
+          "words": {
+            "omit_passage": [
+              0.3333333333333333,
+              1.0
+            ],
+            "point": 0.5
+          },
+          "words_minus_peers": {
+            "omit_passage": [
+              -0.6666666666666667,
+              0.0
+            ],
+            "point": -0.5
+          }
+        },
+        "outcomes": {
+          "cwr": {
+            "tie": 8
+          },
+          "direct": {
+            "right": 6,
+            "tie": 2
+          },
+          "peers": {
+            "right": 8
+          },
+          "words": {
+            "right": 4,
+            "wrong": 4
+          }
+        },
+        "pairs": 4,
+        "passages": 6,
+        "slots": 8,
+        "undefined_omissions": 0
+      },
+      "peer_supported_direct": {
+        "coder_counts": [
+          4,
+          4
+        ],
+        "estimates": {
+          "direct": {
+            "omit_passage": [
+              0.8333333333333334,
+              1.0
+            ],
+            "point": 0.875
+          },
+          "direct_minus_peers": {
+            "omit_passage": [
+              -0.16666666666666663,
+              0.0
+            ],
+            "point": -0.125
+          },
+          "peers": {
+            "omit_passage": [
+              1.0,
+              1.0
+            ],
+            "point": 1.0
+          },
+          "words": {
+            "omit_passage": [
+              0.3333333333333333,
+              1.0
+            ],
+            "point": 0.5
+          },
+          "words_minus_peers": {
+            "omit_passage": [
+              -0.6666666666666667,
+              0.0
+            ],
+            "point": -0.5
+          }
+        },
+        "outcomes": {
+          "direct": {
+            "right": 6,
+            "tie": 2
+          },
+          "peers": {
+            "right": 8
+          },
+          "words": {
+            "right": 4,
+            "wrong": 4
+          }
+        },
+        "pairs": 4,
+        "passages": 6,
+        "slots": 8,
+        "undefined_omissions": 0
+      },
+      "two_peers_common": {
+        "coder_counts": [
+          8,
+          12
+        ],
+        "estimates": {
+          "cwr": {
+            "omit_passage": [
+              0.5,
+              0.5
+            ],
+            "point": 0.5
+          },
+          "cwr_minus_peers": {
+            "omit_passage": [
+              -0.25,
+              0.0
+            ],
+            "point": -0.15000000000000002
+          },
+          "direct": {
+            "omit_passage": [
+              0.65625,
+              0.8125
+            ],
+            "point": 0.725
+          },
+          "direct_minus_peers": {
+            "omit_passage": [
+              0.0,
+              0.1923076923076923
+            ],
+            "point": 0.07499999999999996
+          },
+          "peers": {
+            "omit_passage": [
+              0.5,
+              0.75
+            ],
+            "point": 0.65
+          },
+          "words": {
+            "omit_passage": [
+              0.4375,
+              0.6923076923076923
+            ],
+            "point": 0.55
+          },
+          "words_minus_peers": {
+            "omit_passage": [
+              -0.25,
+              0.1923076923076923
+            ],
+            "point": -0.09999999999999998
+          }
+        },
+        "outcomes": {
+          "cwr": {
+            "tie": 20
+          },
+          "direct": {
+            "right": 10,
+            "tie": 9,
+            "wrong": 1
+          },
+          "peers": {
+            "right": 8,
+            "tie": 10,
+            "wrong": 2
+          },
+          "words": {
+            "right": 11,
+            "wrong": 9
+          }
+        },
+        "pairs": 15,
+        "passages": 9,
+        "slots": 20,
+        "undefined_omissions": 0
+      }
+    },
+    "event": {
+      "all_peers": {
+        "coder_counts": [
+          4,
+          16
+        ],
+        "estimates": {
+          "peers": {
+            "omit_passage": [
+              0.625,
+              0.75
+            ],
+            "point": 0.7
+          },
+          "words": {
+            "omit_passage": [
+              0.35294117647058826,
+              0.6
+            ],
+            "point": 0.45
+          },
+          "words_minus_peers": {
+            "omit_passage": [
+              -0.3823529411764706,
+              -0.033333333333333326
+            ],
+            "point": -0.24999999999999994
+          }
+        },
+        "outcomes": {
+          "peers": {
+            "right": 8,
+            "tie": 12
+          },
+          "words": {
+            "right": 9,
+            "wrong": 11
+          }
+        },
+        "pairs": 16,
+        "passages": 11,
+        "slots": 20,
+        "undefined_omissions": 0
+      },
+      "common": {
+        "coder_counts": [
+          6
+        ],
+        "estimates": {
+          "cwr": {
+            "omit_passage": [
+              0.5,
+              0.5
+            ],
+            "point": 0.5
+          },
+          "cwr_minus_peers": {
+            "omit_passage": [
+              0.0,
+              0.0
+            ],
+            "point": 0.0
+          },
+          "direct": {
+            "omit_passage": [
+              0.8333333333333334,
+              1.0
+            ],
+            "point": 0.9166666666666666
+          },
+          "direct_minus_peers": {
+            "omit_passage": [
+              0.33333333333333337,
+              0.5
+            ],
+            "point": 0.41666666666666663
+          },
+          "peers": {
+            "omit_passage": [
+              0.5,
+              0.5
+            ],
+            "point": 0.5
+          },
+          "words": {
+            "omit_passage": [
+              0.25,
+              1.0
+            ],
+            "point": 0.5
+          },
+          "words_minus_peers": {
+            "omit_passage": [
+              -0.25,
+              0.5
+            ],
+            "point": 0.0
+          }
+        },
+        "outcomes": {
+          "cwr": {
+            "tie": 6
+          },
+          "direct": {
+            "right": 5,
+            "tie": 1
+          },
+          "peers": {
+            "tie": 6
+          },
+          "words": {
+            "right": 3,
+            "wrong": 3
+          }
+        },
+        "pairs": 6,
+        "passages": 7,
+        "slots": 6,
+        "undefined_omissions": 0
+      },
+      "direct_available": {
+        "coder_counts": [
+          4,
+          13
+        ],
+        "estimates": {
+          "direct": {
+            "omit_passage": [
+              0.9583333333333334,
+              1.0
+            ],
+            "point": 0.9705882352941176
+          },
+          "direct_minus_peers": {
+            "omit_passage": [
+              0.1785714285714286,
+              0.3076923076923077
+            ],
+            "point": 0.23529411764705876
+          },
+          "peers": {
+            "omit_passage": [
+              0.6538461538461539,
+              0.7857142857142857
+            ],
+            "point": 0.7352941176470589
+          },
+          "words": {
+            "omit_passage": [
+              0.2857142857142857,
+              0.5833333333333334
+            ],
+            "point": 0.4117647058823529
+          },
+          "words_minus_peers": {
+            "omit_passage": [
+              -0.5,
+              -0.08333333333333326
+            ],
+            "point": -0.32352941176470595
+          }
+        },
+        "outcomes": {
+          "direct": {
+            "right": 16,
+            "tie": 1
+          },
+          "peers": {
+            "right": 8,
+            "tie": 9
+          },
+          "words": {
+            "right": 7,
+            "wrong": 10
+          }
+        },
+        "pairs": 13,
+        "passages": 10,
+        "slots": 17,
+        "undefined_omissions": 0
+      },
+      "pair_orders": {
+        "multiple_same": 4,
+        "no_strict": 13,
+        "one_strict": 13
+      },
+      "peer_support": {
+        "0": 1,
+        "1": 11,
+        "2": 9
+      },
+      "peer_supported_common": {
+        "slots": 0
+      },
+      "peer_supported_direct": {
+        "coder_counts": [
+          4,
+          4
+        ],
+        "estimates": {
+          "direct": {
+            "omit_passage": [
+              1.0,
+              1.0
+            ],
+            "point": 1.0
+          },
+          "direct_minus_peers": {
+            "omit_passage": [
+              0.0,
+              0.0
+            ],
+            "point": 0.0
+          },
+          "peers": {
+            "omit_passage": [
+              1.0,
+              1.0
+            ],
+            "point": 1.0
+          },
+          "words": {
+            "omit_passage": [
+              0.0,
+              0.5
+            ],
+            "point": 0.25
+          },
+          "words_minus_peers": {
+            "omit_passage": [
+              -1.0,
+              -0.5
+            ],
+            "point": -0.75
+          }
+        },
+        "outcomes": {
+          "direct": {
+            "right": 8
+          },
+          "peers": {
+            "right": 8
+          },
+          "words": {
+            "right": 2,
+            "wrong": 6
+          }
+        },
+        "pairs": 4,
+        "passages": 4,
+        "slots": 8,
+        "undefined_omissions": 0
+      },
+      "two_peers_common": {
+        "coder_counts": [
+          3
+        ],
+        "estimates": {
+          "cwr": {
+            "omit_passage": [
+              0.5,
+              0.5
+            ],
+            "point": 0.5
+          },
+          "cwr_minus_peers": {
+            "omit_passage": [
+              0.0,
+              0.0
+            ],
+            "point": 0.0
+          },
+          "direct": {
+            "omit_passage": [
+              0.5,
+              1.0
+            ],
+            "point": 0.8333333333333334
+          },
+          "direct_minus_peers": {
+            "omit_passage": [
+              0.0,
+              0.5
+            ],
+            "point": 0.33333333333333337
+          },
+          "peers": {
+            "omit_passage": [
+              0.5,
+              0.5
+            ],
+            "point": 0.5
+          },
+          "words": {
+            "omit_passage": [
+              1.0,
+              1.0
+            ],
+            "point": 1.0
+          },
+          "words_minus_peers": {
+            "omit_passage": [
+              0.5,
+              0.5
+            ],
+            "point": 0.5
+          }
+        },
+        "outcomes": {
+          "cwr": {
+            "tie": 3
+          },
+          "direct": {
+            "right": 2,
+            "tie": 1
+          },
+          "peers": {
+            "tie": 3
+          },
+          "words": {
+            "right": 3
+          }
+        },
+        "pairs": 3,
+        "passages": 3,
+        "slots": 3,
+        "undefined_omissions": 0
+      }
+    },
+    "world": {
+      "all_peers": {
+        "coder_counts": [
+          3,
+          4,
+          9
+        ],
+        "estimates": {
+          "peers": {
+            "omit_passage": [
+              0.6666666666666666,
+              0.7857142857142857
+            ],
+            "point": 0.75
+          },
+          "words": {
+            "omit_passage": [
+              0.18181818181818182,
+              0.5833333333333334
+            ],
+            "point": 0.4375
+          },
+          "words_minus_peers": {
+            "omit_passage": [
+              -0.5909090909090908,
+              -0.08333333333333326
+            ],
+            "point": -0.3125
+          }
+        },
+        "outcomes": {
+          "peers": {
+            "right": 8,
+            "tie": 8
+          },
+          "words": {
+            "right": 7,
+            "wrong": 9
+          }
+        },
+        "pairs": 12,
+        "passages": 10,
+        "slots": 16,
+        "undefined_omissions": 0
+      },
+      "common": {
+        "coder_counts": [
+          1
+        ],
+        "estimates": {
+          "cwr": {
+            "omit_passage": null,
+            "point": 1.0
+          },
+          "cwr_minus_peers": {
+            "omit_passage": null,
+            "point": 0.5
+          },
+          "direct": {
+            "omit_passage": null,
+            "point": 1.0
+          },
+          "direct_minus_peers": {
+            "omit_passage": null,
+            "point": 0.5
+          },
+          "peers": {
+            "omit_passage": null,
+            "point": 0.5
+          },
+          "words": {
+            "omit_passage": null,
+            "point": 0.0
+          },
+          "words_minus_peers": {
+            "omit_passage": null,
+            "point": -0.5
+          }
+        },
+        "outcomes": {
+          "cwr": {
+            "right": 1
+          },
+          "direct": {
+            "right": 1
+          },
+          "peers": {
+            "tie": 1
+          },
+          "words": {
+            "wrong": 1
+          }
+        },
+        "pairs": 1,
+        "passages": 2,
+        "slots": 1,
+        "undefined_omissions": 2
+      },
+      "direct_available": {
+        "coder_counts": [
+          1,
+          1,
+          2
+        ],
+        "estimates": {
+          "direct": {
+            "omit_passage": [
+              0.5,
+              1.0
+            ],
+            "point": 0.75
+          },
+          "direct_minus_peers": {
+            "omit_passage": [
+              -0.5,
+              0.5
+            ],
+            "point": 0.0
+          },
+          "peers": {
+            "omit_passage": [
+              0.5,
+              1.0
+            ],
+            "point": 0.75
+          },
+          "words": {
+            "omit_passage": [
+              0.0,
+              1.0
+            ],
+            "point": 0.5
+          },
+          "words_minus_peers": {
+            "omit_passage": [
+              -0.5,
+              0.0
+            ],
+            "point": -0.25
+          }
+        },
+        "outcomes": {
+          "direct": {
+            "right": 2,
+            "tie": 2
+          },
+          "peers": {
+            "right": 2,
+            "tie": 2
+          },
+          "words": {
+            "right": 2,
+            "wrong": 2
+          }
+        },
+        "pairs": 3,
+        "passages": 5,
+        "slots": 4,
+        "undefined_omissions": 0
+      },
+      "pair_orders": {
+        "multiple_same": 4,
+        "no_strict": 14,
+        "one_strict": 12
+      },
+      "peer_support": {
+        "0": 4,
+        "1": 7,
+        "2": 9
+      },
+      "peer_supported_common": {
+        "slots": 0
+      },
+      "peer_supported_direct": {
+        "coder_counts": [
+          1,
+          1
+        ],
+        "estimates": {
+          "direct": {
+            "omit_passage": null,
+            "point": 0.5
+          },
+          "direct_minus_peers": {
+            "omit_passage": null,
+            "point": -0.5
+          },
+          "peers": {
+            "omit_passage": null,
+            "point": 1.0
+          },
+          "words": {
+            "omit_passage": null,
+            "point": 1.0
+          },
+          "words_minus_peers": {
+            "omit_passage": null,
+            "point": 0.0
+          }
+        },
+        "outcomes": {
+          "direct": {
+            "tie": 2
+          },
+          "peers": {
+            "right": 2
+          },
+          "words": {
+            "right": 2
+          }
+        },
+        "pairs": 1,
+        "passages": 2,
+        "slots": 2,
+        "undefined_omissions": 2
+      },
+      "two_peers_common": {
+        "slots": 0
+      }
+    }
+  },
+  "freeze": "b43c765dbe65aeafd1d3d8be3ef917bd0441926943c237c218318106ba62c5ba",
+  "source": "35e10c7755bdf1ee611902bae7387af441dd8cae056414c1b1a9d02bb5e42ccd"
+}
