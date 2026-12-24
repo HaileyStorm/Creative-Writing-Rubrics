@@ -241,7 +241,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 75 rows from thirteen public result files with Python 3.10+ in this directory:
+all 86 rows from fourteen public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
@@ -251,6 +251,15 @@ This companion to the historical benchmark index uses only the standard
 library. It checks SHA-256 after normalizing CRLF to LF. Each row points
 to its aggregate relative to `evaluation-results/`. Compare methods within
 the same study, cohort and design. The rows share grades and items.
+
+Read `stable_strict_rate` (how often a ranking persisted) alongside
+`net_stable` (how often it persisted in the right direction, minus how
+often in the wrong direction). On the later five HANNA stories the effect
+domain held 78/100 rankings, but 72 of those were wrong both times:
+net −.66. NAPLAN held 76/100, with 53 right and 23 wrong: net +.30.
+These are ten story pairs each crossed with ten pairs of grades,
+not 100 independent observations. A constant score gets zero on both
+metrics. Zero net can also mean equal numbers right and wrong.
 
 - Coverage is for the selected repeat panel. Floor and ceiling count exact
   endpoints among `score_count` scores, including both readings or every
@@ -274,12 +283,22 @@ the same study, cohort and design. The rows share grades and items.
   across all HANNA grades or means. Only strict reader pairs contribute.
   Divide correct and wrong repeat counts by `strict_reader_rank_trials`,
   not by the count of stable rankings. Blank reader fields mean unavailable.
+- The two citation cohorts restrict **all** rank counts to strict
+  reader-mean pairs. Of 41 planned poems, 38 had ratings and usable
+  citations on both readings; 24 had both questions citing evidence on
+  each reading. They reuse the original imagery grades. For cited word
+  count, endpoint and percentage drift fields are blank because there is
+  no common upper bound. Raw mean drift was 1.13 and .29 words respectively.
+- Net is available in 60 rows. For 21, `net_low` and `net_high` give
+  paired bootstrap percentiles from the source, with undefined resamples
+  counted in `net_undefined_draws`. We do not subtract marginal interval
+  endpoints to invent missing net ranges.
 - Italian metaphor rows reuse the same 22 expressions. Alone and in-context
   scores range from 1 to 5. Change scores subtract the isolated rating
   from the contextual rating in each pass and range from −4 to +4.
   Their intervals resample six authors, not individual readers.
-- Range columns give 95% bootstrap intervals for CoheSentia and reader
-  imagery (drift and stability only for imagery), or descriptive
+- Range columns give 95% bootstrap intervals for CoheSentia, metaphor and
+  reader imagery where reported, or descriptive
   omission ranges by prompt for single-grade HANNA and by group for LAMP.
   Blank ranges are not
   zero uncertainty. Two-grade means are recombinations of existing grades,

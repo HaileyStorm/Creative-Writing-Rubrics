@@ -65,7 +65,12 @@ graded imagery earned .568 and .569. Other readers earned .6535 when
 predicting each reader's ordering. CWR's six questions never reversed
 an order, but tied twice on 22,004 of 26,014 strict reader comparisons.
 The [repeat index](../evaluation-results/competitor-interim-20261214/repeat-index.csv)
-now includes 75 rows. Compare methods within the same study and scope.
+now includes 86 rows. Of those, 60 report the share of strict reader
+comparisons ranked correctly twice minus the share wrong twice. Compare
+methods within the same study and scope. On the [24 poems with both
+questions citing evidence](../evaluation-results/hbq-graded-imagery-41-20261223/README.md#does-broader-evidence-predict-stronger-imagery),
+all 48 CWR scores were at the ceiling. Zero drift here meant no
+discrimination across any of the 275 strict reader pairs.
 
 The 1.4.8 source distribution includes the [second-source imagery test](../evaluation-results/hbq-chaudhuri-poetry-vividness-20261215/README.md#does-the-imagery-advantage-on-conflicting-rankings-transfer).
 On 84 poem pairs where reader imagery and appeal rankings opposed each

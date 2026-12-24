@@ -9,7 +9,7 @@ import numpy as np
 
 from combine import REPEAT
 from evidence_repeat import QUESTIONS, WORD, checked, selections
-from repeat_metrics import FIRST, DRAWS, SEED, interval, load, matched_inputs
+from repeat_metrics import FIRST, DRAWS, SCALES, SEED, interval, load, matched_inputs
 
 
 def measure(rows, votes, methods):
@@ -47,10 +47,14 @@ def measure(rows, votes, methods):
                       flips=int((strict & (a*b < 0)).sum()),
                       tied_once=int((strict & ((a == 0) != (b == 0))).sum()),
                       tied_twice=int((strict & (a == 0) & (b == 0)).sum()))
-        if key in ("share", "distinct"):
-            x, y = [[r[p][key] for r in rows] for p in (0,1)]
-            result.update(floor=[z.count(0) for z in (x,y)], ceiling=[z.count(1) for z in (x,y)],
-                          drift=float(sum(abs(u-v) for u,v in zip(x,y))/n))
+        x, y = [[r[p][key] for r in rows] for p in (0,1)]
+        delta = np.array([float(abs(u-v)) for u,v in zip(x,y)])
+        result["drift_raw"] = interval((poems @ delta)/n)
+        if key != "count":  # Token counts have no common upper endpoint.
+            lo, hi = SCALES.get(key, (0, 1))
+            result.update(floor=[z.count(lo) for z in (x,y)], ceiling=[z.count(hi) for z in (x,y)],
+                          drift=float(sum(abs(u-v) for u,v in zip(x,y))/n),
+                          scale_range=hi-lo)
         results[key] = result
     return dict(rated=n, strict=int(strict.sum()), words=interval(credit(order("words",0))),
                 methods=results, minus_direct={k:interval(v-net["direct"]) for k,v in net.items()

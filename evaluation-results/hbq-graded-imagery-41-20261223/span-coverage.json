@@ -22,6 +22,14 @@
               "undefined": 0
             }
           ],
+          "drift_raw": {
+            "ci95": [
+              0.0,
+              0.6666666666666666
+            ],
+            "point": 0.2916666666666667,
+            "undefined": 0
+          },
           "flips": 14,
           "net": {
             "ci95": [
@@ -37,6 +45,10 @@
           "wrong": 82
         },
         "cwr": {
+          "ceiling": [
+            24,
+            24
+          ],
           "credit": [
             {
               "ci95": [
@@ -55,7 +67,20 @@
               "undefined": 0
             }
           ],
+          "drift": 0.0,
+          "drift_raw": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "point": 0.0,
+            "undefined": 0
+          },
           "flips": 0,
+          "floor": [
+            0,
+            0
+          ],
           "net": {
             "ci95": [
               0.0,
@@ -65,11 +90,16 @@
             "undefined": 0
           },
           "right": 0,
+          "scale_range": 100,
           "tied_once": 0,
           "tied_twice": 275,
           "wrong": 0
         },
         "direct": {
+          "ceiling": [
+            0,
+            0
+          ],
           "credit": [
             {
               "ci95": [
@@ -88,7 +118,20 @@
               "undefined": 0
             }
           ],
+          "drift": 0.125,
+          "drift_raw": {
+            "ci95": [
+              0.0,
+              0.25
+            ],
+            "point": 0.125,
+            "undefined": 0
+          },
           "flips": 0,
+          "floor": [
+            0,
+            0
+          ],
           "net": {
             "ci95": [
               0.13025576906203387,
@@ -98,6 +141,7 @@
             "undefined": 0
           },
           "right": 143,
+          "scale_range": 6,
           "tied_once": 36,
           "tied_twice": 59,
           "wrong": 37
@@ -126,6 +170,14 @@
             }
           ],
           "drift": 0.14777421652421652,
+          "drift_raw": {
+            "ci95": [
+              0.0653998778998779,
+              0.2416920405982906
+            ],
+            "point": 0.14777421652421652,
+            "undefined": 0
+          },
           "flips": 64,
           "floor": [
             4,
@@ -140,11 +192,16 @@
             "undefined": 0
           },
           "right": 56,
+          "scale_range": 1,
           "tied_once": 11,
           "tied_twice": 0,
           "wrong": 144
         },
         "graded": {
+          "ceiling": [
+            3,
+            4
+          ],
           "credit": [
             {
               "ci95": [
@@ -163,7 +220,20 @@
               "undefined": 0
             }
           ],
+          "drift": 0.125,
+          "drift_raw": {
+            "ci95": [
+              0.0,
+              0.25
+            ],
+            "point": 0.125,
+            "undefined": 0
+          },
           "flips": 1,
+          "floor": [
+            0,
+            0
+          ],
           "net": {
             "ci95": [
               0.1089410367390956,
@@ -173,6 +243,7 @@
             "undefined": 0
           },
           "right": 99,
+          "scale_range": 4,
           "tied_once": 51,
           "tied_twice": 113,
           "wrong": 11
@@ -201,6 +272,14 @@
             }
           ],
           "drift": 0.028935185185185185,
+          "drift_raw": {
+            "ci95": [
+              0.0,
+              0.06597222222222222
+            ],
+            "point": 0.028935185185185185,
+            "undefined": 0
+          },
           "flips": 5,
           "floor": [
             0,
@@ -215,6 +294,7 @@
             "undefined": 0
           },
           "right": 15,
+          "scale_range": 1,
           "tied_once": 57,
           "tied_twice": 171,
           "wrong": 27
@@ -295,6 +375,14 @@
               "undefined": 0
             }
           ],
+          "drift_raw": {
+            "ci95": [
+              0.631578947368421,
+              1.7105263157894737
+            ],
+            "point": 1.131578947368421,
+            "undefined": 0
+          },
           "flips": 173,
           "net": {
             "ci95": [
@@ -310,6 +398,10 @@
           "wrong": 147
         },
         "cwr": {
+          "ceiling": [
+            37,
+            37
+          ],
           "credit": [
             {
               "ci95": [
@@ -328,7 +420,20 @@
               "undefined": 0
             }
           ],
+          "drift": 0.0,
+          "drift_raw": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "point": 0.0,
+            "undefined": 0
+          },
           "flips": 0,
+          "floor": [
+            0,
+            0
+          ],
           "net": {
             "ci95": [
               0.0,
@@ -338,11 +443,16 @@
             "undefined": 0
           },
           "right": 37,
+          "scale_range": 100,
           "tied_once": 0,
           "tied_twice": 665,
           "wrong": 0
         },
         "direct": {
+          "ceiling": [
+            0,
+            0
+          ],
           "credit": [
             {
               "ci95": [
@@ -361,7 +471,20 @@
               "undefined": 0
             }
           ],
+          "drift": 0.07894736842105263,
+          "drift_raw": {
+            "ci95": [
+              0.0,
+              0.18421052631578946
+            ],
+            "point": 0.07894736842105263,
+            "undefined": 0
+          },
           "flips": 0,
+          "floor": [
+            0,
+            0
+          ],
           "net": {
             "ci95": [
               0.13215859030837004,
@@ -371,11 +494,16 @@
             "undefined": 0
           },
           "right": 353,
+          "scale_range": 6,
           "tied_once": 55,
           "tied_twice": 182,
           "wrong": 112
         },
         "graded": {
+          "ceiling": [
+            10,
+            8
+          ],
           "credit": [
             {
               "ci95": [
@@ -394,7 +522,20 @@
               "undefined": 0
             }
           ],
+          "drift": 0.23684210526315788,
+          "drift_raw": {
+            "ci95": [
+              0.10526315789473684,
+              0.39473684210526316
+            ],
+            "point": 0.23684210526315788,
+            "undefined": 0
+          },
           "flips": 7,
+          "floor": [
+            0,
+            1
+          ],
           "net": {
             "ci95": [
               0.11272183279562231,
@@ -404,6 +545,7 @@
             "undefined": 0
           },
           "right": 244,
+          "scale_range": 4,
           "tied_once": 189,
           "tied_twice": 218,
           "wrong": 44
@@ -432,6 +574,14 @@
             }
           ],
           "drift": 0.1199124705703653,
+          "drift_raw": {
+            "ci95": [
+              0.06802197254499885,
+              0.18027174944938107
+            ],
+            "point": 0.1199124705703653,
+            "undefined": 0
+          },
           "flips": 93,
           "floor": [
             0,
@@ -446,6 +596,7 @@
             "undefined": 0
           },
           "right": 70,
+          "scale_range": 1,
           "tied_once": 282,
           "tied_twice": 173,
           "wrong": 84

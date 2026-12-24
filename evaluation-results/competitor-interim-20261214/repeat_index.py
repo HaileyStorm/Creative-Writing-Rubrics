@@ -21,12 +21,14 @@ PINS = {
     "hbq-imagery-detail-cross-v1/result.json": "f09ca7cb2577853336b5733a270186095e9139e3126745566481fed07dc59cd6",
     "hbq-imagery-bridge-v1/results.json": "0bacbf7a21042538da5e2a7391eb16eecdea0c0fdfa0d9edf591a1439083762e",
     "hbq-imagery-feature-v1/results.json": "7d8d06c38d7976d5c40aa801fcbf4de34b54df6a5ae70d479daa2445bdedfcb0",
+    "hbq-graded-imagery-41-20261223/span-coverage.json": "a0aadc661d893b97b3b06f0175b0522f82c57ea17805f8be976b95b055eafbd3",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
 reader_trials credit_first_or_mean credit_repeat strict_reader_rank_trials correct_both wrong_both
 drift_pairs range_type drift_low drift_high stable_rate_low stable_rate_high
-correct_both_rate_low correct_both_rate_high source""".split()
+correct_both_rate_low correct_both_rate_high source stable_strict_rate net_stable
+net_low net_high net_undefined_draws""".split()
 
 
 def load(name):
@@ -37,13 +39,23 @@ def load(name):
 
 
 def row(source,study,cohort,method,design,planned,n,count,floor,ceiling,trials,
-        stable,reversed_count,tied,partial,drift,*,drift_pairs,bounds=None,**human):
-    if stable+reversed_count+tied+partial!=trials or floor+ceiling>count or n>planned:
+        stable,reversed_count,tied,partial,drift,*,drift_pairs,bounds=None,net=None,**human):
+    if (stable+reversed_count+tied+partial!=trials or n>planned or
+            (floor is not None and floor+ceiling>count)):
         raise ValueError("Invalid partition: "+method)
-    if human and human["correct_both"]+human["wrong_both"]>stable:
+    if human and human["correct_both"]+human["wrong_both"]>min(stable,human["strict_reader_rank_trials"]):
         raise ValueError("Stable human subset exceeds all stable ranks")
     result = dict(zip(FIELDS, (study,cohort,method,design,planned,n,count,floor,ceiling,
                               trials,stable,reversed_count,tied,partial,drift)))
+    result["stable_strict_rate"] = stable/trials
+    if human:
+        margin = (human["correct_both"]-human["wrong_both"])/human["strict_reader_rank_trials"]
+        result["net_stable"] = margin
+        if net is not None:
+            if not isclose(margin, net["point"], abs_tol=1e-12):
+                raise ValueError("Stable reader margin differs: "+method)
+            result.update(net_low=net["ci95"][0], net_high=net["ci95"][1],
+                          net_undefined_draws=net["undefined"])
     if bounds:
         result.update(range_type=bounds[0],drift_low=bounds[1][0],drift_high=bounds[1][1],
                       stable_rate_low=bounds[2][0],stable_rate_high=bounds[2][1],
@@ -127,7 +139,7 @@ def fixed_object(source):
 
 
 def rows():
-    metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature = PINS
+    metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature,spans = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -225,7 +237,7 @@ def rows():
                                         e["stable_fraction"]["ci95"],("","")),
                   reader_trials=h,credit_first_or_mean=e["first"]["point"],
                   credit_repeat=e["second"]["point"],strict_reader_rank_trials=h,
-                  correct_both=x["correct_twice"],wrong_both=x["wrong_twice"])
+                  correct_both=x["correct_twice"],wrong_both=x["wrong_twice"],net=e["net_stable"])
 
     yield from image_swaps(context, "ending swaps", "", ("clarity","use"), 12)
     yield from image_swaps(detail, "ending swaps by detail", "", ("clarity","use"), 24)
@@ -248,7 +260,26 @@ def rows():
                               e["stable_rate"]["ci95"], e["correct_both_rate"]["ci95"]),
                       reader_trials=panel["strict"], credit_first_or_mean=e["credit0"]["point"],
                       credit_repeat=e["credit1"]["point"], strict_reader_rank_trials=panel["strict"],
-                      correct_both=r["right_twice"], wrong_both=r["wrong_twice"])
+                      correct_both=r["right_twice"], wrong_both=r["wrong_twice"],net=e["net"])
+
+    for group, panel in load(spans)["groups"].items():
+        n, h = panel["rated"], panel["strict"]
+        cohort = "both questions cited" if group == "distinct" else "any imagery citation"
+        for method, x in panel["methods"].items():
+            floor = ceiling = drift = None
+            limits = ("", "")
+            if "scale_range" in x:
+                floor, ceiling = sum(x["floor"]), sum(x["ceiling"])
+                factor = 100/x["scale_range"]
+                drift = factor*x["drift_raw"]["point"]
+                limits = [factor*v for v in x["drift_raw"]["ci95"]]
+            yield row(spans,"Poetry",cohort,method,"two readings; strict reader pairs",41,n,2*n,
+                      floor,ceiling,h,x["right"]+x["wrong"],x["flips"],x["tied_twice"],
+                      x["tied_once"],drift,drift_pairs=n,net=x["net"],
+                      bounds=("poem and reader bootstrap 95%",limits,("",""),("","")),
+                      reader_trials=h,credit_first_or_mean=x["credit"][0]["point"],
+                      credit_repeat=x["credit"][1]["point"],strict_reader_rank_trials=h,
+                      correct_both=x["right"],wrong_both=x["wrong"])
 
 
 if __name__=="__main__":
