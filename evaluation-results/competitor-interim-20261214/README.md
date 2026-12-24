@@ -28,6 +28,13 @@ preserved the intended contribution ranking on 3/4 fresh lines versus
 ceiling on 16/16 readings. The one extra distinction was about literal
 evidence; no human reference or general advantage follows.
 
+In [one Dutch story](../dutch-style-localization-v1/README.md), mean word
+length ranked stylistically noteworthy spans at .633 across 818 strict
+within-clip pairs and .726 on 287 where style and emotional intensity
+favored opposite spans. Against individual listeners it earned .614;
+other listeners earned .785. These are text controls and inter-reader
+agreement after audio presentation. Model alignment and repeats are unavailable.
+
 On [22 Italian literary metaphors](../literary-metaphor-context-v1/README.md),
 four checks ranked reader-rated meaningfulness gains at .467 → .533
 versus direct .493 → .463. They kept 3 correct and 16 wrong orders,

@@ -63,7 +63,7 @@ def manifest(style, emotion):
     data = dict(workbooks=PINS)
     for sheet, name in [(1, "DH_1st"), (2, "DM_1st")]:
         parts = list(blocks(style, emotion, sheet))
-        sizes = Counter(c for c, _, _ in parts)
+        sizes = Counter(str(c) for c, _, _ in parts)
         obj = [parts, list(features(parts))]
         data[name] = dict(words=sum(len(w) for _, _, w in parts), spans=len(parts),
                           per_clip=sizes, input_sha256=sha256(json.dumps(
