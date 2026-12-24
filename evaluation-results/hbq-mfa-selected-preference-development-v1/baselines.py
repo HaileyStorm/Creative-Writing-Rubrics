@@ -18,6 +18,43 @@ def features(raw):
     return {"words": len(words), "ttr": F(len(set(words)), len(words))}
 
 
+def peer_controls(old, panel, targets):
+    ballots = [b for b in old["planned"] if b["panel"] == panel]
+    if len({(b["pair_id"], b["rater_hash"]) for b in ballots}) != len(ballots):
+        raise ValueError("Cannot subtract one ballot for a repeated voter")
+    rows = defaultdict(list)
+    ties = unanimous = 0
+    for pid, target in targets.items():
+        votes = old["per_pair"][panel,pid]
+        a,b = votes["correct"], votes["incorrect"]
+        n = a+b
+        if n < 2 or votes["ties"] or a == b:
+            raise ValueError("Expected a strict panel majority and determinate predictions")
+        unanimous += min(a,b) == 0
+        # Withhold each focal ballot. The remaining majority can tie.
+        remaining = 0
+        for same,other in ((a,b),(b,a)):
+            if same-1 == other:
+                ties += same
+                remaining += F(same,2)
+            elif same-1 > other:
+                remaining += same
+        single = F(a*(a-1)+b*(b-1), n*(n-1))
+        for name,rate in (("one_peer",single), ("other_majority",F(remaining,n)),
+                          ("inclusive_majority",F(max(a,b),n))):
+            rows[name].append((target,n,rate,F(a,n)))
+    result = {}
+    for key,items in rows.items():
+        delta = [(t,v-cwr) for t,_,v,cwr in items]
+        leave = [mean(d for t,d in delta if t!=omit) for omit in set(targets.values())]
+        result[key] = dict(equal_pair=float(mean(v for _,_,v,_ in items)),
+                           ballot=float(sum(n*v for _,n,v,_ in items)/len(ballots)),
+                           minus_cwr=float(mean(d for _,d in delta)),
+                           omit_target=[float(min(leave)),float(max(leave))])
+    return dict(raters=len({b["rater_hash"] for b in ballots}), ballots=len(ballots),
+                unanimous_pairs=unanimous, other_majority_tied_ballots=ties, methods=result)
+
+
 def analyze():
     script = HERE / "reproduce.py"
     if sha256(script.read_bytes().replace(b"\r\n", b"\n")).hexdigest() != (
@@ -70,6 +107,7 @@ def analyze():
         panels[panel] = results
     scores = [v["cwr"] for v in values.values()]
     return dict(panels=panels, pairs=8, targets=6, excerpts=14,
+                peers={p:peer_controls(old,p,targets) for p in panels},
                 cwr=dict(distinct=len(set(scores)),floor=scores.count(0),ceiling=scores.count(100),
                          near_floor=sum(s<=10 for s in scores),near_ceiling=sum(s>=90 for s in scores)),
                 predictions=old["report"]["prediction_sha256"])

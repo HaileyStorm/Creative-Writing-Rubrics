@@ -80,6 +80,78 @@
       }
     }
   },
+  "peers": {
+    "expert": {
+      "ballots": 24,
+      "methods": {
+        "inclusive_majority": {
+          "ballot": 0.7916666666666666,
+          "equal_pair": 0.7916666666666666,
+          "minus_cwr": 0.16666666666666666,
+          "omit_target": [
+            0.047619047619047616,
+            0.26666666666666666
+          ]
+        },
+        "one_peer": {
+          "ballot": 0.5833333333333334,
+          "equal_pair": 0.5833333333333334,
+          "minus_cwr": -0.041666666666666664,
+          "omit_target": [
+            -0.19047619047619047,
+            0.06666666666666667
+          ]
+        },
+        "other_majority": {
+          "ballot": 0.5833333333333334,
+          "equal_pair": 0.5833333333333334,
+          "minus_cwr": -0.041666666666666664,
+          "omit_target": [
+            -0.19047619047619047,
+            0.06666666666666667
+          ]
+        }
+      },
+      "other_majority_tied_ballots": 10,
+      "raters": 13,
+      "unanimous_pairs": 3
+    },
+    "lay": {
+      "ballots": 160,
+      "methods": {
+        "inclusive_majority": {
+          "ballot": 0.73125,
+          "equal_pair": 0.7233709273182958,
+          "minus_cwr": 0.21553884711779447,
+          "omit_target": [
+            0.021052631578947368,
+            0.24633011099176513
+          ]
+        },
+        "one_peer": {
+          "ballot": 0.6458333333333334,
+          "equal_pair": 0.6384711779448622,
+          "minus_cwr": 0.13063909774436092,
+          "omit_target": [
+            -0.054335839598997494,
+            0.16834944504117436
+          ]
+        },
+        "other_majority": {
+          "ballot": 0.6375,
+          "equal_pair": 0.62468671679198,
+          "minus_cwr": 0.1168546365914787,
+          "omit_target": [
+            -0.1368421052631579,
+            0.1711421410669531
+          ]
+        }
+      },
+      "other_majority_tied_ballots": 30,
+      "raters": 135,
+      "unanimous_pairs": 0
+    }
+  },
   "predictions": "3cd8fd55d974bacad678a41deb9d2e64775f1f611aa0120816e8b086c7766c66",
   "targets": 6
 }

@@ -8,6 +8,13 @@ equal-pair expert credit was .625 for CWR versus .417 for length and
 gap on either panel. One of 14 CWR scores reached the ceiling. No
 matched repeat grades or independent confirmation.
 
+On those same pairs, [one other voter](../hbq-mfa-selected-preference-development-v1/README.md#how-often-did-voters-agree-with-each-other)
+agreed with an expert .583 of the time and with a nonexpert .638
+within their respective panels. Both gaps versus CWR changed sign
+when omitting a target author. Counting the focal expert's own vote
+in the majority inflated agreement from .583 to .792. These are
+between-voter comparisons, not repeat grades.
+
 **Prospective imagery update.** On [40 of 41 reserved poems](../hbq-graded-imagery-41-20261223/README.md)
 with reader means, graded imagery earned .6444 versus CWR .5205,
 direct vividness .6438 and words .6393. Its gain over CWR was +.1239

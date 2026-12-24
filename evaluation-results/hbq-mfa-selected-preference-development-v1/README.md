@@ -47,9 +47,36 @@ each ballot's original order and matched all six rows.
 
 Run [baselines.py](baselines.py) with the same arguments as
 `reproduce.py` below, using a fresh `--output` for the original ballot
-aggregate. Standard output is the [lexical comparison](baselines.json).
+aggregate. Standard output contains the [lexical and peer comparisons](baselines.json).
 It resolves text only for the previously selected ballots and checks
 the original result before computing the controls.
+
+## How often did voters agree with each other?
+
+For each ballot, compare the choice with one uniformly selected **other**
+voter on the same pair (averaged over all possible peers), then with the
+majority of all remaining voters. A split earns half credit. Each pair
+has equal weight. The final column deliberately includes the focal vote
+to show how much that inflates agreement.
+
+| Panel | Voter IDs | Ballots | CWR | One peer | Remaining majority | Including self |
+|---|---:|---:|---:|---:|---:|---:|
+| Expert | 13 | 24 | .625 | .583 | .583 | .792 |
+| Nonexpert | 135 | 160 | .508 | .638 | .625 | .723 |
+
+No ID voted twice on a pair. With three experts per pair, a split
+between the other two gives exactly the same expected credit as one
+random peer. Three pairs were unanimous; the other experts tied on
+10/24 held-out ballots. Nonexperts had 19 or 21 votes per pair, no
+unanimous pairs and 30/160 held-out ties. The one-peer column keeps
+the comparison group the same size across panels. A separate ballot
+recount reproduced both weighting schemes and tie counts.
+
+Dropping one target author at a time reversed the sign of the one-peer
+minus CWR gap on both panels (expert −.190 to +.067; nonexpert −.054
+to +.168). These are sensitivity ranges. The eight selected pairs
+cannot establish that CWR beats experts. Agreement across voters
+measures neither repeatability within a voter nor a ceiling on CWR.
 
 ## Reproduction and scope
 
