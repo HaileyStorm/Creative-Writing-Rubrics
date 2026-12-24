@@ -33,6 +33,12 @@ Credit for landing inside **both** annotators' descriptions was .356,
 versus .341 for sensory strength (difference +.016 [−.010, .039]).
 Use it to inspect a description already identified by a reader.
 
+**Transfer failed for pictured objects.** In [4,913 Flickr30k captions](../evaluation-results/flickr-visual-anchor-v1/README.md),
+the visual word landed in a phrase linked to a human bounding box less
+often than the strongest general sensory word (.825 vs .869; difference
+−.044 [−.057, −.031]). This changes the source and the target together.
+It does not establish which method works better in another novel.
+
 **Revision decisions.** Among [eight AI drafts](../evaluation-results/hbq-revision-triage-v1/README.md),
 three of six unanimous winners between edits failed to improve the
 original consistently. The [revision helper](benchmarking.md#did-the-preferred-revision-improve-the-draft)

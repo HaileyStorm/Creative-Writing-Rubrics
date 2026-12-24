@@ -43,4 +43,7 @@ suggestions on 897 of 916 lines. With ties sharing credit, only 35.6%
 of suggestions fell inside descriptions marked by both annotators
 (equal chapter weights). A returned word is a poor reason on its own
 to flag a sentence as visual.
-The lookup does not alter HBQ-RS scoring or require a model call.
+For [pictured objects in captions](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/main/evaluation-results/flickr-visual-anchor-v1),
+general sensory strength outperformed the visual lookup. Use the lookup
+for close reading, not to identify objects in an image. It does not
+alter HBQ-RS scoring or require a model call.
