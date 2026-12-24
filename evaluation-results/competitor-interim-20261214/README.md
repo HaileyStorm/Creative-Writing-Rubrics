@@ -26,7 +26,10 @@ but inert imagery from active imagery at the two binary cutoffs.
 Against [51 individual readers](../hbq-graded-imagery-41-20261223/README.md#how-well-do-repeated-judgments-match-individual-readers)
 on those same poems, direct vividness earned .574 → .581 versus graded
 .568 → .569, CWR .514 → .519, confidence .559 → .549, words .560 and
-other readers .6535. CWR tied twice on 22,004/26,014 strict reader–pair
+the remaining panel .6535. [One other reader](../hbq-graded-imagery-41-20261223/README.md#one-other-reader-versus-a-panel)
+earned .5525. On 86 pairs of identical word count, one peer earned
+.537 [.507, .583]; all four model methods had intervals spanning .500
+on both passes. CWR tied twice on 22,004/26,014 full-panel strict reader–pair
 slots. Graded's advantage over CWR in repeated correct minus repeated
 wrong orders was uncertain (+.080 [−.024, .183], equal reader weights).
 

@@ -105,6 +105,42 @@ data, not 26,014 independent judgments or a new confirmation. Run
 [individual_repeat.py](individual_repeat.py) with the four arguments
 in [REPEAT.md](REPEAT.md) for the [aggregate](individual_repeat.json).
 
+### One other reader versus a panel
+
+**The panel advantage does not carry over to a single reader.** For
+each strict focal choice, average credit over the 43–50 other readers
+who rated both poems. A peer tie earns half credit. This measures
+agreement with one random peer, whereas the panel orders by the mean
+of their rating differences. The panel gains .101 [.057, .115] over
+one peer. Direct vividness minus one peer was +.022 [−.030, .064]
+then +.028 [−.022, .070]. Neither reading establishes superiority.
+
+| Predictor | All pairs, first → repeat | Same word count, first → repeat | Same length: right twice / wrong twice / flipped / tied once / tied twice |
+|---|---:|---:|---:|
+| One peer | .5525 | .5369 | — |
+| Remaining panel | .6535 | .6303 | — |
+| Words | .5600 | .5000 | — |
+| Direct | .5741 → .5807 | .5280 → .5341 | 1091 / 891 / 0 / 279 / 563 |
+| Graded | .5676 → .5689 | .5353 → .5284 | 754 / 601 / 0 / 715 / 754 |
+| CWR | .5141 → .5190 | .5072 → .5156 | 215 / 123 / 0 / 104 / 2382 |
+| Confidence | .5595 → .5493 | .5278 → .5208 | 1247 / 1091 / 422 / 64 / 0 |
+
+The 86 equal-word pairs span 39 poems in eight length groups. Of
+4,386 slots, 255 lacked ratings and 1,307 tied for the focal reader,
+leaving 2,824. Only the model rows have repeat judgments. Across
+these pairs, one peer beat the all-tie word rule by .037 [.007, .083].
+All four model methods had ranges spanning half credit on both passes.
+Graded minus CWR net stable was +.016 [−.125, .146]. Removing length
+differences leaves a detectable reader signal but no clear evidence
+that the graded rubric consistently captures it. This subset changes
+the mix of poems and cannot identify the causal effect of length.
+
+Append `--peer` to the individual repeat command for the [aggregate](peer.json).
+The same 4,000 draws resample all 40 rated poems and 51 readers before
+restricting pairs; all copies of the focal reader are excluded. A direct
+enumeration verified both single-peer estimates. These are exploratory
+comparisons on the existing data, not independent validation.
+
 ## Do the two imagery questions find different evidence?
 
 **Keep the distinction for diagnosis.** On the 24 poems with usable
