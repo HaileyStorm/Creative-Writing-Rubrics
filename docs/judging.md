@@ -348,6 +348,25 @@ JSON uses `exact_then_crlf_spans_v1` for this option. Look for
 `ambiguous_crlf`. Byte offsets include any UTF-8 BOM; character offsets
 exclude it. Caller claims still require the exact policy shown below.
 
+### What else might an edit affect?
+
+Add `--shared-passages` to an editorial findings command with `--artifact`
+and any required contexts. For a NO, the report points to other questions
+marked YES in the **same reading** that cite much of the same passage.
+For example, a sentence flagged for clarity could also establish voice.
+Read both questions before replacing it. A YES can be an observation
+rather than praise, and a shared quote does not prove a tradeoff.
+
+The text view lists YES question IDs and the shared artifact byte ranges.
+Use `--include-yes` to inspect primary YES observations. The link itself
+adds no later YES notes or quotations. JSON adds `shared_passages` only
+on linked rows, with one-based `reading`, `yes_question_id` and distinct
+`intersections_bytes` as half-open [start, end) pairs. Each pair of
+located artifact spans must share at least half their union in bytes.
+Titles, other context and unresolved quotes cannot create links.
+With `--repeat`, each reading is checked separately; a missing link
+does not mean the passage is safe to cut.
+
 When considering a revision, verify each relevant finding in context and keep
 the original draft. Make changes in a separate copy, then compare it with the
 original in your editor or with `git diff --no-index -- original.txt revised.txt`.

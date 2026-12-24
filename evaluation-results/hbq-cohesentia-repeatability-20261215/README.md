@@ -165,6 +165,23 @@ analysis. The [reproducer](conflicts.py) rebuilds the compiled bundle,
 checks it against each run, and reports [aggregate counts](conflicts.json)
 without emitting passages, questions or individual results. No new grades.
 
+## Could an edit affect another criterion?
+
+In 24 readings of 12 stories, **9 of 33 NO judgments** cited a passage
+also cited for a YES on a different question in the same reading.
+Four stories contributed all 14 question links. Three links had an
+exact span in common; 11 had different boundaries but shared at least
+half the union in bytes. Three directed question pairs recurred on
+both readings of the same story. Recurring links need not use identical
+wording. These are leads for inspection, not evidence that a change
+would damage a strength.
+
+Append `--shared` to the preceding reproducer command to compare
+the [shared passage view](../../docs/judging.md#what-else-might-an-edit-affect)
+with an independent search for unique literal quotes in both reading
+orders. Title matches cannot create a link. A NO can link to multiple
+YES questions; zero links also includes missing or ambiguous evidence.
+
 ## Would a repeat help decide which rankings to show?
 
 A post-hoc decision analysis displays a ranking only if both passes give the same strict order. On the 45 pairs whose reader means differ, the two-pass canonical, confidence-projection and direct gates respectively show **30 correct / 4 wrong / 11 withheld**, **39 / 5 / 1**, and **38 / 6 / 1**. Withheld rankings are not counted as correct.
