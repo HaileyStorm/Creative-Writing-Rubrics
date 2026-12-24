@@ -267,6 +267,21 @@ provides no comparison. Each question appears once. Only consistent YES
 observations require `--include-yes`; consistently inapplicable questions
 remain available in JSON. These groups do not alter scores or JSON states.
 
+Add `--conflict-evidence` to see both sides when a question received
+**both YES and NO**. For example, if the first reading criticized a
+transition and the next found it clear, check whether the readings
+cite the same paragraph before deciding what to revise. This adds
+later YES notes and evidence and later NO evidence for conflicting
+questions only. It can reveal private text. It does not require
+`--include-yes` or show later evidence for unanimous strengths.
+
+With `--artifact`, the report compares each YES to the first NO using
+the passage labels below, regardless of reading order. In JSON,
+`conflict_passage_comparisons` gives the reading numbers `first_no`
+and `yes` and their `relation`. Later YES details appear under
+`conflict_yes_evidence`, later NO details under `repeat_no_evidence`.
+A shared passage may still support different interpretations.
+
 Add `--repeat-evidence` to inspect the passages behind later NO judgments
 alongside the primary evidence. This can expose additional private text.
 For example, when the first reading says YES and the second says NO, compare
@@ -292,6 +307,7 @@ was cited. The JSON field `no_passage_comparisons` records `first_no`,
 | `disjoint` | The located passages are separate. Read both before editing. |
 | `unavailable` | At least one reading has no located artifact quote. |
 
+Use both flags for conflict evidence plus all later NO evidence.
 These labels compare source locations, not the reasoning behind a judgment.
 Unlocated evidence remains visible. On [13 recurring CoheSentia NOs](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/3972df50c4b232f16c2417ad2890bf01f20b282d/evaluation-results/hbq-cohesentia-repeatability-20261215/README.md#do-recurring-criticisms-point-to-the-same-passage),
 nine shared an exact span but only six repeated the complete set.

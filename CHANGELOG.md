@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add `--conflict-evidence` to show both sides of YES/NO disagreements in repeated editorial findings. With `--artifact`, compare each YES citation set to the first NO's located passages.
+
 ## 1.4.11 — 2026-12-23
 
 - Before long-form binary judging, check the map's draft and units, scoped task instructions and completion policy even if the saved context hashes agree. Extend saved context verification to individual units.

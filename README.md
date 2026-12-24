@@ -18,7 +18,8 @@ in an English description. When comparing two edits, check whether
 [either improves the original](docs/benchmarking.md#did-the-preferred-revision-improve-the-draft)
 as well as which edit wins. The
 [repeat report](docs/judging.md) separates consistent criticism from
-conflicting judgments and gaps in assessment. With `--repeat-evidence`
+conflicting judgments and gaps in assessment. Use `--conflict-evidence`
+to see the passages behind opposing judgments. With `--repeat-evidence`
 and `--artifact`, it shows whether repeated criticisms cite the same
 passages. When comparing drafts, [match the chapters](docs/benchmarking.md)
 and check the local results alongside the whole-work score. HTML scorecards

@@ -289,11 +289,16 @@ _PASSAGE_LABELS = {
 }
 
 
-def _compare_no_passages(row: Mapping[str, Any]) -> list[dict[str, Any]]:
-    """Compare later NOs to the first NO on this question, using artifact bytes only."""
+def _compare_no_passages(row: Mapping[str, Any], *, conflicts: bool = False) -> list[dict[str, Any]]:
+    """Compare later NOs or opposing YESs to the first NO, using artifact bytes only."""
     readings = list(row.get("repeat_no_evidence", []))
     if row["verdict"] == "NO":
         readings.insert(0, {"reading": 1, "evidence": row["evidence"]})
+    if conflicts:
+        yes = list(row.get("conflict_yes_evidence", []))
+        if row["verdict"] == "YES":
+            yes.insert(0, {"reading": 1, "evidence": row["evidence"]})
+        readings = readings[:1] + yes
     if len(readings) < 2:
         return []
 
@@ -320,13 +325,15 @@ def _compare_no_passages(row: Mapping[str, Any]) -> list[dict[str, Any]]:
         return best
 
     first = spans(readings[0])
-    return [{"first_no": readings[0]["reading"], "later_no": reading["reading"],
+    other_key = "yes" if conflicts else "later_no"
+    return [{"first_no": readings[0]["reading"], other_key: reading["reading"],
              "relation": relation(first, spans(reading))} for reading in readings[1:]]
 
 
 def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mapping[str, Any], Any]],
-                     *, repeat_evidence: bool = False, **options: Any) -> dict[str, Any]:
-    """Compare matching runs and optionally show evidence for subsequent NOs."""
+                     *, repeat_evidence: bool = False, conflict_evidence: bool = False,
+                     **options: Any) -> dict[str, Any]:
+    """Compare matched readings, optionally including additional private evidence."""
     if len(readings) < 2:
         raise ValueError("Repeat comparison requires at least two readings")
     runs = {}
@@ -338,7 +345,7 @@ def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mappi
             raise ValueError("Repeat comparison requires distinct, nonempty run IDs")
         # Caller byte-span claims identify only the primary reading.
         inputs = options if not runs else {}
-        if runs and repeat_evidence:
+        if runs and (repeat_evidence or conflict_evidence):
             inputs = {"source_bytes": options.get("source_bytes"), "locate_crlf": options.get("locate_crlf", False)}
         reading = make_findings(compiled, manifest, verdicts, **inputs)
         config = manifest["configuration"]
@@ -356,14 +363,25 @@ def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mappi
             row.setdefault("reading_states", []).append(other["verdict"])
             if len(runs) > 1 and other["verdict"] == "NO" and other["note"]:
                 row.setdefault("repeat_no_notes", []).append({"reading": len(runs), "note": other["note"]})
-            if repeat_evidence and len(runs) > 1 and other["verdict"] == "NO":
+            if (repeat_evidence or conflict_evidence) and len(runs) > 1 and other["verdict"] == "NO":
                 row.setdefault("repeat_no_evidence", []).append({
                     "reading": len(runs), "evidence": other["evidence"],
                 })
-    if repeat_evidence and "evidence_location_policy" in primary:
-        for row in primary["findings"]:
+            if conflict_evidence and len(runs) > 1 and other["verdict"] == "YES":
+                row.setdefault("conflict_yes_evidence", []).append({
+                    "reading": len(runs), "evidence": other["evidence"], "note": other["note"],
+                })
+    for row in primary["findings"]:
+        conflict = conflict_evidence and _repeat_section(row["reading_states"]) == "CONFLICT"
+        if not conflict:
+            row.pop("conflict_yes_evidence", None)
+            if not repeat_evidence:
+                row.pop("repeat_no_evidence", None)
+        if "evidence_location_policy" in primary and (repeat_evidence or conflict):
             if comparisons := _compare_no_passages(row):
                 row["no_passage_comparisons"] = comparisons
+            if conflict:
+                row["conflict_passage_comparisons"] = _compare_no_passages(row, conflicts=True)
     primary["repeat_comparison"] = {
         "policy": "matched_raw_states_v1",
         "runs": [{"run_id": k, "config_sha256": v} for k, v in runs.items()],
@@ -471,21 +489,30 @@ def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> 
                 for pair in row.get("no_passage_comparisons", []):
                     lines.append(f"  Artifact quotes for NO readings {pair['first_no']} and {pair['later_no']}: "
                                  + _PASSAGE_LABELS[pair["relation"]])
+                for pair in row.get("conflict_passage_comparisons", []):
+                    lines.append(f"  Artifact quotes for NO reading {pair['first_no']} and YES reading {pair['yes']}: "
+                                 + _PASSAGE_LABELS[pair["relation"]])
                 if row["verdict"] == "YES":
                     omitted_yes -= 1
             if row["note"]:
                 label = "Primary note" if comparison else "Judge note"
                 lines.append(f"  {label}: " + display(row["note"]).replace("\n", "\n    "))
-            _append_evidence(lines, row["evidence"], state, located, display, "Primary " if comparison else "")
+            if comparison and row["verdict"] in ("YES", "NO") and not row["evidence"]:
+                lines.append("  Primary reading: No evidence recorded.")
+            _append_evidence(lines, row["evidence"], row["verdict"], located, display, "Primary " if comparison else "")
             if comparison:
                 for repeat in row.get("repeat_no_notes", []):
                     lines.append(f"  Reading {repeat['reading']} (NO): " + display(repeat["note"]))
-                for repeat in row.get("repeat_no_evidence", []):
-                    prefix = f"Reading {repeat['reading']} (NO) "
+                later = [(r["reading"], "NO", r) for r in row.get("repeat_no_evidence", [])]
+                later.extend((r["reading"], "YES", r) for r in row.get("conflict_yes_evidence", []))
+                for number, verdict, repeat in sorted(later):
+                    prefix = f"Reading {number} ({verdict}) "
+                    if repeat.get("note"):
+                        lines.append(f"  Reading {number} ({verdict}): " + display(repeat["note"]))
                     if not repeat["evidence"]:
                         lines.append(f"  {prefix}No evidence recorded.")
                     else:
-                        _append_evidence(lines, repeat["evidence"], "NO", located, display, prefix)
+                        _append_evidence(lines, repeat["evidence"], verdict, located, display, prefix)
     if omitted_yes and not include_yes:
         prefix = "Other YES" if comparison else "YES"
         lines.extend(("", prefix + " observations are omitted here; add --include-yes or use --json to inspect them."))
@@ -501,6 +528,8 @@ def main() -> None:
                         help="compare raw states from another matching reading; repeat for additional runs")
     parser.add_argument("--repeat-evidence", action="store_true",
                         help="include private evidence from later NO judgments; requires --repeat")
+    parser.add_argument("--conflict-evidence", action="store_true",
+                        help="include later YES and NO evidence on conflicting questions; requires --repeat")
     parser.add_argument("--include-yes", action="store_true", help="include YES observations in the text view")
     parser.add_argument("--json", action="store_true", help="output all selected observations as JSON")
     parser.add_argument("--artifact", type=Path, help="locate evidence against this run-bound artifact")
@@ -511,6 +540,8 @@ def main() -> None:
     args = parser.parse_args()
     if args.repeat_evidence and not args.repeat:
         parser.error("--repeat-evidence requires --repeat")
+    if args.conflict_evidence and not args.repeat:
+        parser.error("--conflict-evidence requires --repeat")
     try:
         compiled, _ = load_structured_input(args.compiled)
         manifest, _ = load_structured_input(args.run)
@@ -537,6 +568,7 @@ def main() -> None:
                 records, _ = load_verdict_input(verdict_path, policy=JSONL_LF_POLICY)
                 readings.append((other, records))
             result = compare_readings(compiled, readings, repeat_evidence=args.repeat_evidence,
+                                      conflict_evidence=args.conflict_evidence,
                                       source_bytes=source_bytes, evidence_claims=claims, locate_crlf=args.locate_crlf)
         else:
             result = make_findings(compiled, manifest, verdicts, source_bytes=source_bytes,

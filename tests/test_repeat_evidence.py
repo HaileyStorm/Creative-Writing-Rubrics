@@ -51,6 +51,35 @@ def test_repeated_criticism_compares_artifact_spans_from_first_no_only():
     assert "NO readings 2 and 4: Located passages are separate." in format_findings(result)
 
 
+def test_conflict_evidence_shows_both_sides_without_unrelated_repeat_quotes():
+    source = b"rain and fog"
+    ids = ["conflict", "strength", "criticism"]
+    bundle = {"bundle_id": "b", "bundle_version": "1",
+              "domain_questions": [{"question": {"id": k, "text": k}} for k in ids]}
+    config = {"bundle_id": "b", "bundle_version": "1", "compiled_bundle_sha256": _canonical_hash(bundle),
+              "question_ids": ids, "judge_id": "j", "artifact_id": "a", "contexts": [],
+              "artifact": {"name": "poem", "bytes": len(source), "sha256": sha256(source).hexdigest()}}
+    runs = []
+    for run, state, quote in (("a", "NO", "rain"), ("b", "YES", "fog"), ("c", "YES", "")):
+        manifest = {"run_id": run, "configuration": config, "config_sha256": _canonical_hash(config)}
+        runs.append((manifest, [
+            {"run_id": run, "question_id": k, "judge_id": "j", "artifact_id": "a", "bundle_id": "b",
+             "verdict": verdict, "evidence": [{"exact_quote": q}] if q else []}
+            for k, verdict, q in zip(ids, [state, "YES", "NO"], [quote, "private-" + run, "other-" + run])
+        ]))
+    for readings, first_no, yes in ((runs, 1, 2), (runs[::-1], 3, 2)):
+        result = compare_readings(bundle, readings, conflict_evidence=True, source_bytes={"artifact": source})
+        row, strength, criticism = result["findings"]
+        pairs = row["conflict_passage_comparisons"]
+        assert {"first_no": first_no, "yes": yes, "relation": "disjoint"} in pairs
+        assert any(p["relation"] == "unavailable" for p in pairs)
+        assert "conflict_yes_evidence" not in strength and "repeat_no_evidence" not in criticism
+        text = format_findings(result)
+        assert 'Reading 2 (YES) Evidence: "fog"' in text and "No evidence recorded." in text
+        assert "private-b" not in text and "other-b" not in text
+    assert "conflict_yes_evidence" not in compare_readings(bundle, runs, repeat_evidence=True)["findings"][0]
+
+
 def test_repeat_gaps_are_visible_without_turning_them_into_disagreements():
     states = {"absence": ["YES", "MISSING"], "context": ["YES", "CANNOT_ASSESS"],
               "scope": ["NOT_APPLICABLE", "YES"], "partial": ["NO", "MISSING"],
