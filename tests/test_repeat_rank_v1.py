@@ -6,7 +6,30 @@ import math
 
 import pytest
 
-from hbqrs.repeat_rank_v1 import POLICY, per_item_leave_one_repeat_out
+from hbqrs.repeat_rank_v1 import POLICY, compare_repeat_orders, per_item_leave_one_repeat_out
+
+
+def test_repeat_orders_keep_unrated_items_and_penalize_stable_errors():
+    first = {"a": 1, "b": 3, "c": 3, "unrated": 0, "missing": 2}
+    second = {"missing": None, "unrated": 1, "c": 3, "b": 3, "a": 1}
+    reference = {"a": 5, "b": 4, "c": 2, "unrated": None, "missing": 1}
+    report = compare_repeat_orders(first, second, reference, score_bounds=(0, 3))
+    assert report["rank_trials"] == 6 and report["missing_reference_pairs"] == 3
+    assert report["missing_scores"]["repeat_only"] == 1
+    assert report["outcomes"]["wrong_twice"] == 2
+    assert report["outcomes"]["tied_twice"] == 1
+    assert report["net_stable"] == -2/3 and report["first_credit"] == 1/6
+    with pytest.raises(ValueError, match="Item IDs"):
+        compare_repeat_orders(first, second, {"a": 5}, score_bounds=(0, 3))
+
+
+def test_constant_scores_do_not_earn_strict_stability():
+    scores = {"a": 10, "b": 10}
+    report = compare_repeat_orders(scores, scores, {"a": 1, "b": 2}, score_bounds=(0, 10))
+    assert report["ceiling"] == [2, 2] and report["net_stable"] == 0
+    assert report["ranks"]["stable_strict"] == 0
+    tied = compare_repeat_orders(scores, scores, scores, score_bounds=(0, 10))
+    assert tied["net_stable"] is None and tied["first_credit"] is None
 
 
 def test_six_item_witness_preserves_item_axis_and_input():

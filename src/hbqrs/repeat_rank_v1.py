@@ -1,17 +1,18 @@
-"""Opt-in per-item leave-one-repeat-out rank diagnostic; no data loading.
+"""Opt-in rank diagnostics for repeated readings; no data loading.
 
 This helper does not alter historical analyzers, persisted reports, or scoring.
 """
 from __future__ import annotations
 
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from decimal import Decimal
 from fractions import Fraction
+from itertools import combinations
 import math
 from typing import Any
 
 POLICY = "per_item_leave_one_repeat_out_tied_spearman_v1"
-__all__ = ["POLICY", "per_item_leave_one_repeat_out"]
+__all__ = ["POLICY", "per_item_leave_one_repeat_out", "compare_repeat_orders"]
 
 
 def _scalar(value: Any) -> Fraction:
@@ -125,4 +126,82 @@ def per_item_leave_one_repeat_out(values: Sequence[Sequence[Any]]) -> dict[str, 
         "defined_correlations": sum(row["defined"] for row in correlations),
         "undefined_correlations": sum(not row["defined"] for row in correlations),
         "correlations": correlations,
+    }
+
+
+def compare_repeat_orders(
+    first: Mapping[str, Any], repeat: Mapping[str, Any], reference: Mapping[str, Any],
+    *, score_bounds: tuple[Any, Any],
+) -> dict[str, Any]:
+    """Compare two higher-is-better readings within one comparable item set.
+
+    Use the same item IDs in all three mappings and None for unavailable
+    observations. All pairs have equal weight. No individual data is returned.
+    """
+    if not all(isinstance(m, Mapping) for m in (first, repeat, reference)):
+        raise ValueError("Expected three item-to-score mappings")
+    if len(first) < 2 or not all(isinstance(k, str) and k.strip() for k in first):
+        raise ValueError("Expected at least two nonblank item IDs")
+    if first.keys() != repeat.keys() or first.keys() != reference.keys():
+        raise ValueError("Item IDs differ; use None for missing observations")
+    if not isinstance(score_bounds, tuple) or len(score_bounds) != 2:
+        raise ValueError("Expected (minimum, maximum) score bounds")
+    lo, hi = map(_scalar, score_bounds)
+    if lo >= hi:
+        raise ValueError("Score bounds must increase")
+
+    rows = []
+    missing = {"first_only": 0, "repeat_only": 0, "both": 0}
+    for key in first:
+        a, b, h = (None if m[key] is None else _scalar(m[key]) for m in (first, repeat, reference))
+        if any(x is not None and not lo <= x <= hi for x in (a, b)):
+            raise ValueError("Score outside declared bounds")
+        if a is None or b is None:
+            missing_pass = "first_only" if a is None else "repeat_only"
+            missing["both" if a is None and b is None else missing_pass] += 1
+        else:
+            rows.append((a, b, h))
+
+    def direction(x, y):
+        return (x > y) - (x < y)
+
+    ranks = dict(stable_strict=0, reversed=0, tied_twice=0, became_tied=0, tie_broken=0)
+    outcomes = dict(right_twice=0, wrong_twice=0, reversed=0, tied_twice=0,
+                    became_tied=0, tie_broken=0)
+    missing_ref = tied_ref = first_points = repeat_points = 0
+    for (a, b, h), (x, y, z) in combinations(rows, 2):
+        u, v = direction(a, x), direction(b, y)
+        if u == v:
+            state = "stable_strict" if u else "tied_twice"
+        elif u and v:
+            state = "reversed"
+        else:
+            state = "became_tied" if u else "tie_broken"
+        ranks[state] += 1
+        if h is None or z is None:
+            missing_ref += 1
+        elif h == z:
+            tied_ref += 1
+        else:
+            sign = direction(h, z)
+            first_points += 1 + u*sign
+            repeat_points += 1 + v*sign
+            if state == "stable_strict":
+                state = "right_twice" if u == sign else "wrong_twice"
+            outcomes[state] += 1
+
+    n, strict = len(rows), sum(outcomes.values())
+    drift = sum((abs(a - b) for a, b, _ in rows), Fraction())
+    return {
+        "policy": "matched_repeat_orders_v1",
+        "planned_items": len(first), "matched_items": n, "missing_scores": missing,
+        "floor": [sum(row[i] == lo for row in rows) for i in (0, 1)],
+        "ceiling": [sum(row[i] == hi for row in rows) for i in (0, 1)],
+        "mean_absolute_drift_pct_points": float(100 * drift / (n * (hi - lo))) if n else None,
+        "rank_trials": sum(ranks.values()), "ranks": ranks,
+        "missing_reference_pairs": missing_ref, "tied_reference_pairs": tied_ref,
+        "strict_reference_pairs": strict, "outcomes": outcomes,
+        "first_credit": first_points / (2 * strict) if strict else None,
+        "repeat_credit": repeat_points / (2 * strict) if strict else None,
+        "net_stable": (outcomes["right_twice"] - outcomes["wrong_twice"]) / strict if strict else None,
     }

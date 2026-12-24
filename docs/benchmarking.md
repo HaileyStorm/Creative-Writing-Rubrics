@@ -1,5 +1,9 @@
 # Benchmarking with HBQ-RS
 
+For two grading passes with reader scores, [compare repeated rankings](repeat_rank_diagnostic.md)
+to separate persistent correct orders, persistent mistakes, ties and
+reversals. Report score drift and endpoint counts on the same items.
+
 When judging or rendering prompts, a warning on stderr identifies artifacts or
 contexts containing replacement characters (U+FFFD) or control characters other
 than tabs and line endings. This

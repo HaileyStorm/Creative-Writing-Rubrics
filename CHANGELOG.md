@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add `compare_repeat_orders` to distinguish stable correct rankings from stable mistakes, with ties, missing references, drift and endpoint counts.
+
 - Add `--conflict-evidence` to show both sides of YES/NO disagreements in repeated editorial findings. With `--artifact`, compare each YES citation set to the first NO's located passages.
 
 ## 1.4.11 — 2026-12-23

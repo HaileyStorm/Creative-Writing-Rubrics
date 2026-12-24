@@ -1,4 +1,50 @@
-# Per-item leave-one-repeat-out rank diagnostic
+# Rank diagnostics for repeated readings
+
+## Did the same rankings agree with readers twice?
+
+Use `compare_repeat_orders` for two readings of the same items. For
+example, the judge below ranks A above B twice, even though readers
+prefer B. It gets both comparisons with C right twice.
+
+```python
+from hbqrs.repeat_rank_v1 import compare_repeat_orders
+
+report = compare_repeat_orders(
+    first={"A": 5, "B": 4, "C": 2},
+    repeat={"C": 1, "B": 4, "A": 5},
+    reference={"A": 7, "B": 9, "C": 3},
+    score_bounds=(1, 5),
+)
+assert report["ranks"]["stable_strict"] == 3
+assert report["outcomes"]["wrong_twice"] == 1
+assert report["net_stable"] == 1/3
+```
+
+Supply one comparable group at a time, with higher scores preferred.
+Use the same nonblank string IDs in every mapping, including `None`
+values for missing observations. The bounds apply to the two readings,
+not the reference. Numeric inputs follow the exact rules below.
+
+- `missing_scores` counts items missing the first reading only, the
+  repeat only, or both. The remaining items contribute to endpoint
+  counts (first, repeat), mean absolute drift in percentage points of
+  the score range, and all unordered pairs in `ranks`.
+- `outcomes` excludes pairs with a missing or tied reference. Each pass
+  earns one point for a correct order, half for a tie. Net stable is
+  (right twice − wrong twice) divided by **all** strict reference pairs,
+  including reversals and ties. A constant scorer gets zero. With no
+  strict reference pairs, both credits and net are null.
+
+Compare methods on common items. Reusing the same scores does not
+establish independent repeatability. The function cannot verify run
+identity, judge settings or the reference source. Pairs share items;
+the output is descriptive and does not estimate uncertainty. On the
+[published comparison](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/main/evaluation-results/competitor-interim-20261214),
+16 aggregate fields per method matched the three CoheSentia and four
+reader imagery rows. The latter include 820 ranking pairs, of which
+40 lack a reader mean and one has tied means, leaving 779 for alignment.
+
+## How well does one reading track the others?
 
 `hbqrs.repeat_rank_v1.per_item_leave_one_repeat_out` is an opt-in pure function
 for a complete item-by-repeat matrix. It loads no files, reads no reference
