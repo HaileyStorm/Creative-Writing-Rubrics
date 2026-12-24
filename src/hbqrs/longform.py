@@ -1904,17 +1904,22 @@ def render_chapter_comparison_svg(
     names: list[str] = []
     by_name: list[dict[str, Mapping[str, Any]]] = []
     labels: list[str] = []
+    comparison = len(series) > 1 and not _legacy_unqualified
     for item in series:
         name = str(item.get("name", "")).strip()
         results = item.get("results")
         if not name or not isinstance(results, Sequence) or isinstance(results, (str, bytes)):
             raise HBQError("Each chart series needs a name and a results array")
+        if comparison and name in names:
+            raise HBQError("Chapter comparison needs distinct series names")
         names.append(name)
         indexed: dict[str, Mapping[str, Any]] = {}
         for result in results:
             if not isinstance(result, Mapping) or not isinstance(result.get("label"), str):
                 raise HBQError("Each chart result needs a label")
             label = result["label"]
+            if comparison and not label.strip():
+                raise HBQError("Chapter comparison needs nonblank labels")
             if label in indexed:
                 raise HBQError(f"Chart series {name!r} repeats label {label!r}")
             indexed[label] = result
@@ -1924,7 +1929,7 @@ def render_chapter_comparison_svg(
 
     left = 180
     right = 70
-    top = 72
+    top = 96 if comparison else 72
     def qualification(result: Mapping[str, Any]) -> str:
         if _legacy_unqualified:
             return ""
@@ -1943,6 +1948,15 @@ def render_chapter_comparison_svg(
         '<rect width="100%" height="100%" fill="#ffffff"/>',
         f'<text x="20" y="30" font-family="sans-serif" font-size="20" font-weight="700" fill="#111827">{escape(title)}</text>',
     ]
+    if comparison:
+        supplied = set.intersection(*(set(group) for group in by_name))
+        observed = sum(all(isinstance(group[label].get("score"), Mapping) for group in by_name)
+                       for label in supplied)
+        parts.append(
+            f'<text x="20" y="78" font-family="sans-serif" font-size="12" fill="#374151">'
+            f'Across all drafts: {observed} of {len(labels)} labels scored, {len(supplied)} supplied. '
+            'Check that matching labels refer to corresponding passages.</text>'
+        )
     legend_x = 20
     for index, name in enumerate(names):
         color = colors[index % len(colors)]
@@ -1968,9 +1982,17 @@ def render_chapter_comparison_svg(
         )
         for index, indexed in enumerate(by_name):
             result = indexed.get(label)
-            if result is None:
-                continue
             bar_y = y0 + 6 + index * stride
+            if comparison and (result is None or not isinstance(result.get("score"), Mapping)):
+                parts.append(
+                    f'<rect x="{left - 9}" y="{bar_y + 2}" width="6" height="10" fill="{colors[index % len(colors)]}"/>'
+                )
+            if result is None:
+                if comparison:
+                    parts.append(
+                        f'<text x="{left + 4}" y="{bar_y + 11}" font-family="sans-serif" font-size="12" fill="#6b7280">Not supplied</text>'
+                    )
+                continue
             status = qualification(result)
             if status:
                 parts.append(

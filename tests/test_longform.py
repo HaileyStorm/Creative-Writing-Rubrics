@@ -1072,6 +1072,18 @@ def test_comparison_svg_shows_each_draft_without_computing_an_average():
     assert "Chapter 1" in svg
 
 
+def test_chapter_comparison_distinguishes_zero_unobserved_and_absent():
+    drafts = [
+        {"name": "A", "results": [{"label": k, **_result(80)} for k in ("I", "II", "III")]},
+        {"name": "B", "results": [{"label": "II", "score": None}, {"label": "I", **_result(0)}]},
+    ]
+    svg = render_chapter_comparison_svg(drafts)
+    assert "1 of 3 labels scored, 2 supplied" in svg
+    assert svg.index(">0.0<") < svg.index(">Not observed<") < svg.index(">Not supplied<")
+    with pytest.raises(HBQError, match="distinct series"):
+        render_chapter_comparison_svg([drafts[0], drafts[0]])
+
+
 def test_strict_task_contract_schema_rejects_unknown_fields():
     segmentation = segment_longform(TEXT, artifact_id="synthetic-story")
     contract = _contract()

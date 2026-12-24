@@ -1096,7 +1096,17 @@ An otherwise compatible resume preserves an exact earlier SVG, which
 may lack those labels. Consult the saved report for its score status.
 This does not relax source bindings for native runs.
 
-When a single-work local chart contains repeated printed headings, it prefixes every chart label with its displayed local order. The report retains the original headings and unit IDs. The separate multi-series comparison still requires unique labels within each series, so it does not silently match ambiguous chapters across works.
+When a single-work local chart contains repeated printed headings, it prefixes every chart label with its displayed local order. The report retains the original headings and unit IDs.
+
+For multiple drafts, `render_chapter_comparison_svg` requires distinct
+series names and unique, nonblank labels within each series. It matches
+exact labels, not array positions. The denominator is the union of
+supplied labels: chapters omitted from every draft cannot be counted.
+The header counts how many labels are present in every draft and how
+many have observed scores in every draft, including provisional scores.
+`Not supplied` means no result for that label; `Not observed` means
+the result has no score. Neither is a zero. Check the underlying scope
+and status before interpreting differences.
 
 When creating a composite-score profile with `init-score-profile`, pass the same
 `--segmentation-version` intended for the long-form run (default 6). The
