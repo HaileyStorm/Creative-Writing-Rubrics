@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.14 — 2026-12-23
+
+- Add `--shared-passages` to editorial findings with `--artifact`. Link criticism to overlapping YES citations on other questions in the same reading. Use links to inspect tradeoffs, not to veto edits.
+- Show shared chapter coverage across drafts and distinguish missing results, unobserved scores and actual zeros.
+- Report revision outcomes, PsychDepth label comparisons and failed sensory and source-fit tests. Breaking graded imagery ties by sensory strength increased reversals from 7 to 89 on 779 reader-ordered pairs. HBQ-RS 1.2.1 scoring is unchanged.
+
 ## 1.4.13 — 2026-12-23
 
 - Add `compare_repeat_methods` to report available and shared coverage, reader agreement, ties, reversals and drift. Optional groups keep rankings within comparable sets.
