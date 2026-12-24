@@ -5,6 +5,7 @@ import json
 from math import isclose
 from pathlib import Path
 from statistics import mean
+from types import SimpleNamespace
 import sys
 
 from census import digest
@@ -85,7 +86,7 @@ def agreement(scores, pairs, common, rule, unanimous):
     return report
 
 
-def main(root,ledger):
+def reconstruct(root,ledger):
     plan,prior,joint,alignment,pred=inputs(root)
     raw=(root/"OPENED_JOINT_MODULE_CANDIDATE_R391.json").read_bytes()
     if sha256(raw).hexdigest()!=joint["candidate_sha256"]:
@@ -134,6 +135,15 @@ def main(root,ledger):
     unanimous={(g["id"],groups[g["id"]][p["a_local"]],groups[g["id"]][p["b_local"]])
                for g in alignment["groups"] if g["id"] in groups for p in g["pairs"]
                if p["assessor_votes_for_a"] in (0,3)}
+    return SimpleNamespace(plan=plan, joint=joint, profile=profile, weights=weights, banks=banks,
+                           scores=scores, groups=groups, pairs=pairs, common=common,
+                           unanimous=unanimous, prior=prior, ids=ids)
+
+
+def main(root,ledger):
+    data = reconstruct(root,ledger)
+    joint, weights, scores, groups = data.joint, data.weights, data.scores, data.groups
+    pairs, common, unanimous, prior, ids = data.pairs, data.common, data.unanimous, data.prior, data.ids
     report={}
     for ep in joint["scores"]:
         report[ep]={}

@@ -333,7 +333,10 @@ the historical R391 rule kept nine of ten Grok orders, but four opposed
 the professional majority both times. For Sol it kept seven, down from
 eight at baseline, with four correct twice instead of five. All six rows
 use the same 11 of 12 passages and ten within-group comparisons; one
-incomplete passage removes two pairs. Compare rules within judge. They
+incomplete passage removes two pairs. [Bounding all scorable completions](../hbq-evidence-census-pass-c-v1/README.md#could-the-missing-sol-answers-reverse-that-decision)
+leaves Sol baseline with five correct orders twice versus four each
+for R391 and scene on 12 pairs. Neither alternative can beat baseline
+on repeat credit. Compare rules within judge. They
 reuse the same grades and are distinct from the compact comparison below.
 
 [Requiring both judges to agree twice](../hbq-evidence-census-pass-c-v1/README.md#can-four-agreeing-rankings-screen-out-mistakes)

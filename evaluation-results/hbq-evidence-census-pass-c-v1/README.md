@@ -40,6 +40,37 @@ baseline. R391 improved repeat agreement for Grok only, with greater
 score drift. It retained fewer correct Sol orders than the baseline.
 Neither alternative merits promotion.
 
+### Could the missing Sol answers reverse that decision?
+
+**No, for these three historical rules on these four groups.** All
+eight absent answers belong to the freshness module. Across every
+scorable completion, baseline kept five correct orders on both readings
+and each alternative kept four. Scene lost one repeat order versus
+baseline; R391 tied baseline or lost one. These are hypothetical
+bounds on all 12 comparisons, not additional admitted grades.
+
+| Rule | Repeat credit | Right twice | Wrong twice | Flips | Net correct twice minus baseline (count) |
+|---|---:|---:|---:|---:|---:|
+| Baseline | .500–.583 | 5 | 3–4 | 3–4 | — |
+| Scene | .417–.500 | 4 | 3–4 | 4–5 | −1 |
+| R391 | .500–.583 | 4 | 3–4 | 4–5 | −2 to −1 |
+
+Hold the 39 admitted answers fixed and enumerate YES, NO or excluded
+for each missing question. The historical projection ignores both
+nonbinary verdicts. If all eight are excluded there is no module
+denominator; the passage remains unscorable. For the other 6,560
+assignments, use the same answers for both affected pairs and all
+rules before differencing. None produced a repeat tie. An independent
+calculation with rational weights enumerated 167 distinct attainable
+module scores and matched the credit and recurring right/wrong bounds.
+These ranges describe sensitivity to missing answers, not sampling
+uncertainty or the likelihood of a particular completion.
+
+Run [completion_bounds.py](completion_bounds.py) with the same two
+arguments as the profile reconstruction below. In the [aggregate](completion-bounds.json),
+divide repeat half-points by 24 for credit. The unknown-exit request
+remains unadmitted. The observed comparison still uses ten shared pairs.
+
 The baseline equally averages five historical module points (weighted
 YES share among YES/NO answers). The scene variant gives that baseline
 seven eighths and the separately weighted scene module one eighth.
