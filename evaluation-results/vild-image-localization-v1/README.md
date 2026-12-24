@@ -1,5 +1,42 @@
 # Locating images noted by literary critics
 
+**The five-word window failed the screen.** Its author-weighted credit
+was .555, below single-word sensory strength (.588) and word length
+(.565). The gap versus single words was −.032 [−.126, .048]; versus
+center proximity it was +.045 [−.094, .181]. No reserve scores were
+computed. These results concern locating an image, not its effectiveness.
+
+| Signal | Marked higher / tied / lower | Credit [95% range] | Top hit | Poetry credit | Poetry top hit |
+|---|---:|---:|---:|---:|---:|
+| Five-word window | 1776 / 1 / 1958 | .555 [.453, .663] | .525 | .514 | .536 |
+| Three-word window | 1943 / 4 / 1788 | .606 [.514, .698] | .500 | .574 | .357 |
+| Single word | 1883 / 50 / 1802 | .588 [.522, .659] | .400 | .582 | .429 |
+| Visual only | 1987 / 55 / 1693 | .597 [.543, .656] | .725 | .598 | .821 |
+| Word length | 1728 / 558 / 1449 | .565 [.502, .632] | .400 | .551 | .429 |
+| Center proximity | 2125 / 104 / 1506 | .511 [.372, .652] | .475 | .431 | .393 |
+| Later position | 2026 / 0 / 1709 | .507 [.342, .676] | .325 | .520 | .393 |
+| Constant | 0 / 3735 / 0 | .500 [.500, .500] | .371 | .500 | .361 |
+
+Counts pool token pairs; credits weight authors equally. The five-word
+window actually lost more pairs than it won in the pooled count.
+Ranking the highest visual word was a stronger **secondary** lead:
+top hit .725 [.525, .900] versus .371 for choosing a random matched
+word. In poetry it reached .821 [.607, 1.000]. The highest-scoring word
+can fall in the image without identifying the rest of the phrase.
+This is not a replacement screen or a reason to open the reserve.
+
+Of 698 tokens, 584 matched the norms (185/225 marked). One poem had no
+match for any of its three marked words. The comparison covers 21/22
+contexts by 20 authors, including 15/16 poem contexts by 14 authors.
+Changing from three to five words reversed 936/3,735 pairs. Both
+windows favored the marked word on 1,391 and the other word on 1,404;
+three tied once and one twice. Across 573 eligible tokens mean absolute
+drift was .385 sensory units (maximum 2.035). No repeated grading.
+
+The [aggregate](result.json) includes all paired ranges. A separate
+decimal recount verified window credit, pooled directions, reversals and
+visual top hits. [Analysis](analyze.py) uses the frozen split below.
+
 ## Frozen development design
 
 The [Verbal Images in Literature Database](https://ideas-block.com/projects/verbal-images/)

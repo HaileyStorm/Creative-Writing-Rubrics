@@ -28,6 +28,14 @@ preserved the intended contribution ranking on 3/4 fresh lines versus
 ceiling on 16/16 readings. The one extra distinction was about literal
 evidence; no human reference or general advantage follows.
 
+On [21 contexts with critic-selected images](../vild-image-localization-v1/README.md),
+five-word sensory strength earned .555 author-weighted localization
+credit versus .588 for single words and .565 for word length. Changing
+the window from three to five words reversed 936/3,735 orders. A visual
+word lookup placed its top hit in a marked passage at .725 versus .371
+for random selection. This secondary result does not measure literary
+effectiveness. No model repeats or reserve evaluation.
+
 In [one Dutch story](../dutch-style-localization-v1/README.md), mean word
 length ranked stylistically noteworthy spans at .633 across 818 strict
 within-clip pairs and .726 on 287 where style and emotional intensity
