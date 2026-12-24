@@ -190,6 +190,37 @@ with an independent search for unique literal quotes in both reading
 orders. Title matches cannot create a link. A NO can link to multiple
 YES questions; zero links also includes missing or ambiguous evidence.
 
+## Should shared citations count only once?
+
+**Keep the questions separate.** Capping repeated NO citations changed
+four of 12 scores on the first pass and three on the repeat. Mean drift
+fell by half a point, but none of the 66 rankings changed on either
+pass. Applying the cap to YES as well changed just one ranking, on a
+reader tie. That introduced a reversal between passes.
+
+| Rule | Reader credit first → repeat | Right / wrong twice | Strict both in same order / reversed / tied once / twice | Mean drift | Ceiling first → repeat |
+|---|---:|---:|---:|---:|---:|
+| Canonical | .767 → .789 | 30 / 4 | 44 / 0 / 7 / 15 | 4.00 | 6 → 7 |
+| Cap NO | .767 → .789 | 30 / 4 | 44 / 0 / 7 / 15 | 3.50 | 6 → 7 |
+| Cap NO and YES separately | .767 → .789 | 30 / 4 | 44 / 1 / 6 / 15 | 3.59 | 6 → 7 |
+| Confidence | .867 → .889 | 39 / 5 | 61 / 2 / 2 / 3 | 3.60 | 0 → 0 |
+| Direct | .867 → .844 | 38 / 6 | 63 / 1 / 2 / 0 | 1.33 | 0 → 1 |
+
+Drift is in percentage points of scale range. No score hit the floor.
+Credit and recurring right/wrong counts use the 45 strict reader pairs;
+stability counts use all 66. Both caps had zero change in credit and
+net stable agreement against canonical in every stratified bootstrap
+draw because every strict reader pair retained its prediction. This
+does not imply zero uncertainty on new stories.
+
+The [development protocol](CAP.md) splits question weight over distinct
+located story spans and retains the largest share per identical span
+within a verdict. Unlocated questions retain their own weight.
+The [screen](cap.json) failed. Run `python -B cap.py FIRST_STUDY REPEAT_STUDY`
+with the two study roots above. A separate literal quote search and
+fractional recount reproduced both candidate scores on all 24 readings.
+These reuse the same answers, not additional judgments.
+
 ## Would a repeat help decide which rankings to show?
 
 A post-hoc decision analysis displays a ranking only if both passes give the same strict order. On the 45 pairs whose reader means differ, the two-pass canonical, confidence-projection and direct gates respectively show **30 correct / 4 wrong / 11 withheld**, **39 / 5 / 1**, and **38 / 6 / 1**. Withheld rankings are not counted as correct.

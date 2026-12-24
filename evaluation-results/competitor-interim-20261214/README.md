@@ -1006,6 +1006,11 @@ not repeated scalar scores. The [full-book V9 scores](../hbq-gray-blood-full-boo
 come from a separate protocol. Neither supplies matched human preferences
 or repeat grades from a competing judge for these texts.
 
+On [12 selected CoheSentia stories](../hbq-cohesentia-repeatability-20261215/README.md#should-shared-citations-count-only-once),
+capping repeated NO citations reduced mean score drift from 4.00 to
+3.50 points but changed no rankings. Capping both verdicts separately
+added one reversal on a reader tie. Neither improved reader agreement.
+
 **Chapter selection can reverse a draft comparison.** In [one six-chapter
 pair](../hbq-chapter-sampling-v1/README.md), the local difference reversed
 in 69/400 independently chosen three-chapter combinations versus 0/20
