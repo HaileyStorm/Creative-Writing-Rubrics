@@ -7,6 +7,39 @@ linked judgments. The result mostly distinguished whether context was
 *shown*, not which metaphors benefited most from it. Direct judgment
 also failed to rank gains reliably. Keep the other 43 expressions reserved.
 
+## Does the Figurative Archive supply independent ratings?
+
+**No new matched context panel in this file.** The [Figurative
+Archive](https://doi.org/10.5281/zenodo.17829093) literary CSV has 532
+entries. Of these, 413 carry the IUSS NEPLab MetaLiterary flag (116
+poetry entries, 293 prose, four unclassified). All 4,130 corresponding
+norm cells are empty across the five measures with and without context.
+This finding concerns the pinned Data.zip, not every file or future
+version. Entries are metaphors, not necessarily distinct works.
+
+The other 119 entries are marked Bambini et al. (2014). Comparing
+nonempty meaningfulness fields against the [original
+workbook](https://doi.org/10.1371/journal.pone.0105634.s001) by
+case-folded letter tokens gives:
+
+| Condition | Workbook | Archive | Shared targets | Shared development targets |
+|---|---:|---:|---:|---:|
+| Alone | 115 | 115 | 115 | 22 |
+| In context | 65 | 65 | 64 | 22 |
+
+Equal row counts conceal a mismatch. The workbook has a value in
+AH22 for the target matching FA_LIT019, whose archive field is blank.
+FA_LIT020 has a populated field but its counterpart AH23 is empty.
+The discrepancy affects one of the 43 reserved workbook targets.
+Keep the original workbook binding; do not fill gaps by row position,
+infer which source is correct, or treat the archive as replication.
+The 22 development items retain coverage. No rating equality is implied.
+
+Run `python -B archive_coverage.py Data.zip FILE.xlsx` here. The script
+checks both file hashes and parses the source tables, testing only
+field presence for ratings. It does not compare, convert or output
+reserved scores. No new model judgments or changes to the split.
+
 ## Repeated judgments of meaning
 
 The [follow-up protocol](PROTOCOL.md) was frozen before grading, after
