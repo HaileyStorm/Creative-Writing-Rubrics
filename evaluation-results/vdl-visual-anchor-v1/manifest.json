@@ -1,0 +1,62 @@
+{
+  "archive": "8e74b72a239ad7e0784dfb79efe715233a126b7fc3262fcec1991d354e28b57c",
+  "chapters": {
+    "1": {
+      "lines": 59,
+      "matched": 1026,
+      "predictions": "bfb7825c41679d02d7552c911f865be80db82b3f343ef153c8c057216b437386",
+      "text": "c7f62d512996d2a5e8f7fc61af39d8c0706ca39f6672dceeb4da7614713c66c6",
+      "tokens": 1144
+    },
+    "11": {
+      "lines": 203,
+      "matched": 3350,
+      "predictions": "9fbe625f35557e046707d81b9ec9dd834ddd2ce54f2d836676f5e6be05fb61e0",
+      "text": "53e644a1b41367b914f95b79b743f517dae4216f6da7024981922787a18c8693",
+      "tokens": 3616
+    },
+    "13": {
+      "lines": 52,
+      "matched": 1080,
+      "predictions": "9e768f0ea4fa86c674fefafc0f6be8550180c6c4e058b1c1ce0d39a88f0f555e",
+      "text": "fb327967d63b170cd2657781f274f6cd106d58e04af54918571968d57eaf9df7",
+      "tokens": 1194
+    },
+    "15": {
+      "lines": 193,
+      "matched": 2544,
+      "predictions": "4cee7a879f79afdd7c86703c5a93653fec69ba54ebffa1b62b33b68e8eaccf71",
+      "text": "d113dbbfe072495d5e070865ea1cfb3e81f4d2426c3f693726f297d44f3cc1bc",
+      "tokens": 2767
+    },
+    "3": {
+      "lines": 124,
+      "matched": 1763,
+      "predictions": "604c9034cac691d68fcf51a7097591b7dd6f96d790881a6c52c5c429f5f3cd62",
+      "text": "9dd449babd39119e5d882a90d0386372ffd5e30d20032180fbede92d40d81fd5",
+      "tokens": 1963
+    },
+    "5": {
+      "lines": 112,
+      "matched": 1950,
+      "predictions": "15189c34b6880465b2f80ef9cab904cdcbdb91d1d1ac024f4ca81d2257aa17aa",
+      "text": "3a93018938d97d88308e7dc54a59fa5692ae5307caba3dfabd8d49ea9e1a31fe",
+      "tokens": 2068
+    },
+    "7": {
+      "lines": 95,
+      "matched": 1671,
+      "predictions": "b76990856e6a41c93bb35ecf5267ce3766908f338c5052758d6a8a7a52cf4f8d",
+      "text": "8471d3a56621874a28909e44834df55057a598039308f2c2bd6d23367ddc9c54",
+      "tokens": 1805
+    },
+    "9": {
+      "lines": 78,
+      "matched": 1308,
+      "predictions": "0401361426ba3079a0b443679a4930ae78d39ada21bb6ad39ed8ccbea5255117",
+      "text": "4612a3586d484cca171aab974de4ec9f08b8618a6f7b7e9aaf48581be7ca6bb7",
+      "tokens": 1392
+    }
+  },
+  "norms": "445d363fb1f9f3e50b86d88e2f46cdc9a22b5dd8a713ce4e7be2a773d57f43c5"
+}
