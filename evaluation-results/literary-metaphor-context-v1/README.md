@@ -1,5 +1,20 @@
 # Does context make a literary metaphor more meaningful?
 
+The [follow-up protocol](PROTOCOL.md) compares repeated direct ratings
+with four checks for a meaningful interpretation. The [analysis](compare.py)
+requires a full projection after separate verification of all native
+receipts. The lexical results below are not results of that experiment.
+
+Run `python -B compare.py FILE.xlsx PROJECTION.json PROJECTION_SHA256`.
+The private projection binds the plan and terminal hashes and supplies
+one row per scheduled prompt in order: slot, prompt SHA-256 and result
+without the rationale. A digest alone does not authenticate execution.
+The analysis joins expressions by text across the two source tables.
+Absolute errors and drift use rating points. Rank reversals and ties
+cover all 231 pairs; right and wrong require a strict reader difference.
+For the four checks, yes counts are indexed by pass then condition
+(alone, context), repeat changes by condition, gains and losses by pass.
+
 ## Development results
 
 Mean meaningfulness increased for **19 of 22** metaphors, stayed the
