@@ -84,6 +84,54 @@ string. A quote counts as changed if absent anywhere in the edit.
 The excerpt exception is separate. An independent recount from the
 published edits and both display positions verified the clean counts.
 
+## Should a positive citation stop a proposed edit?
+
+**Use it as a reason to inspect, not a veto.** Across eight clean
+drafts, 11 of 31 proposals overlapped a YES citation from an original
+assessment with recorded tools-off execution. Rejecting those proposals
+would screen out three of four consistent local harms, but also six of
+17 consistent gains. Including all admitted assessments flags six more
+proposals and catches no additional harm.
+
+| Tools-off evidence | Suggestions | Better / level / worse / mixed for the responding edit |
+|---|---:|---:|
+| Story, link | 6 | 4 / 2 / 0 / 0 |
+| Story, no link found | 10 | 8 / 1 / 0 / 1 |
+| Poem, link | 5 | 2 / 0 / 3 / 0 |
+| Poem, no link found | 10 | 3 / 3 / 1 / 3 |
+
+Score each retained proposal +1 for better in both orders, −1 for
+worse in both, otherwise zero. Divide by all proposals on the draft,
+then average drafts equally. The random comparator excludes the same
+number per draft, averaging over every possible selection.
+
+| Evidence included | Flagged | Keep all | Exclude linked | Random exclusion | Exclude linked minus random [omit one draft] |
+|---|---:|---:|---:|---:|---:|
+| Tools-off records | 11 | .406 | .323 | .234 | +.089 [.054, .119] |
+| All admitted | 17 | .406 | .188 | .195 | −.008 [−.045, .027] |
+
+On poems alone, excluding linked proposals scored .146 using tools-off
+records but −.063 with all admissions, versus .063 keeping all.
+Tools-off records cover just 443/1,068 original questions. Of 396 YES
+judgments, 558 evidence entries located uniquely in the draft and 101
+did not. All admissions give 959 YES, 1,356 located entries and 258
+others. The subsets overlap. Missing evidence does not show an edit
+is safe. Omission ranges are descriptive, not confidence intervals.
+
+This post-hoc analogue of [shared passages](../../docs/judging.md#what-else-might-an-edit-affect)
+compares an issue quote from a separate critique, **not** a NO from
+the same reading, with any unique literal YES quote in the original
+draft. Require at least half the union in shared UTF-8 bytes. A YES
+does not necessarily endorse the quoted wording. Only the original
+draft is searched, without title or context. No filtered revision was
+made; the observed edits address multiple proposals. These are model
+assessments, not evidence of causal effects or human utility.
+
+Run [positive_links.py](positive_links.py) with the two private
+[cycle-zero inputs](../hbq-revision-utility-later-cycles-v1/README.md)
+for the [aggregate](positive-links.json). A separate byte-mask recount
+with exhaustive within-draft selections verified both overall comparisons.
+
 ## Frozen question-specific diagnostic
 
 Unlike the [blind overall comparison](../hbq-revision-triples-v1/README.md),

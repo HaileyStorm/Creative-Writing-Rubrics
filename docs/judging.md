@@ -367,6 +367,11 @@ Titles, other context and unresolved quotes cannot create links.
 With `--repeat`, each reading is checked separately; a missing link
 does not mean the passage is safe to cut.
 
+In an [exploratory revision comparison](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/main/evaluation-results/hbq-revision-targets-v1#should-a-positive-citation-stop-a-proposed-edit),
+11 suggestions overlapped positive citations from a separate review.
+Six of those edits helped the targeted issue consistently and three
+hurt it. Check what the passage contributes before deciding what to keep.
+
 When considering a revision, verify each relevant finding in context and keep
 the original draft. Make changes in a separate copy, then compare it with the
 original in your editor or with `git diff --no-index -- original.txt revised.txt`.
