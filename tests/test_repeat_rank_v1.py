@@ -6,7 +6,34 @@ import math
 
 import pytest
 
-from hbqrs.repeat_rank_v1 import POLICY, compare_repeat_orders, per_item_leave_one_repeat_out
+from hbqrs.repeat_rank_v1 import (
+    POLICY, compare_repeat_methods, compare_repeat_orders, per_item_leave_one_repeat_out,
+)
+
+
+def test_competitor_coverage_cannot_hide_errors_or_create_cross_group_pairs():
+    reference = dict(a=1, b=2, c=3, d=4)
+    scores = {"full": dict(a=1, b=2, c=4, d=3), "partial": dict(a=0, b=1, c=0, d=1)}
+    repeat = deepcopy(scores)
+    repeat["partial"]["d"] = None
+    options = dict(groups=dict(a="x", b="x", c="y", d="y"),
+                   score_bounds={"full": (1, 4), "partial": (0, 1)})
+    report = compare_repeat_methods(scores, repeat, reference, **options)
+    full = report["methods"]["full"]
+    assert full["available"]["net_stable"] == 0
+    assert full["common"]["net_stable"] == 1
+    assert full["common"]["ceiling"] == [1, 1]
+    assert report["methods"]["partial"]["available"]["missing_scores"]["repeat_only"] == 1
+    repeat["full"]["b"] = None
+    report = compare_repeat_methods(scores, repeat, reference, **options)
+    assert report["common_items"] == 2
+    for method in report["methods"].values():
+        assert method["common"]["rank_trials"] == 0
+        assert method["common"]["first_credit"] is None
+    # An excluded peer's missing grade must not mask a broken score.
+    scores["full"]["d"] = 5
+    with pytest.raises(ValueError, match="bounds"):
+        compare_repeat_methods(scores, repeat, reference, **options)
 
 
 def test_repeat_orders_keep_unrated_items_and_penalize_stable_errors():

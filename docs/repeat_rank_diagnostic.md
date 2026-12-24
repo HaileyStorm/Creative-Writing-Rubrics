@@ -44,6 +44,40 @@ the output is descriptive and does not estimate uncertainty. On the
 reader imagery rows. The latter include 820 ranking pairs, of which
 40 lack a reader mean and one has tied means, leaving 779 for alignment.
 
+## Do competitors cover the same comparisons?
+
+Use `compare_repeat_methods` to see both the available results and the
+comparison restricted to items with both readings for **every** method.
+
+```python
+from hbqrs.repeat_rank_v1 import compare_repeat_methods
+
+first = {"full": {"A": 1, "B": 2, "C": 0}, "partial": {"A": 1, "B": 5, "C": 7}}
+second = {"full": first["full"], "partial": {"A": 2, "B": 5, "C": None}}
+report = compare_repeat_methods(
+    first, second, {"A": 1, "B": 2, "C": 3},
+    score_bounds={"full": (0, 2), "partial": (1, 7)},
+)
+assert report["common_items"] == 2
+assert report["methods"]["full"]["available"]["first_credit"] == 1/3
+assert report["methods"]["full"]["common"]["first_credit"] == 1
+```
+
+Here both methods agree with the reference twice on the one shared
+pair. Restricting coverage hides two errors by the full method, so
+report the available results alongside the common ones. Each nested
+report uses the schema above. The common report starts with the shared
+items as its planned set. Missing reference values still exclude only
+alignment comparisons, never score drift or rank stability.
+
+Pass `groups={item_id: group_id, ...}` with nonblank string IDs to
+compare only within prompts or triplets. Each eligible pair counts
+once; larger groups contribute more pairs. Singleton items still count
+toward score distributions and drift. If no shared pair survives,
+alignment is null. Omit groups only when all items are comparable.
+The helper expects a scalar reference per item; do not force cyclic
+preferences into this format.
+
 ## How well does one reading track the others?
 
 `hbqrs.repeat_rank_v1.per_item_leave_one_repeat_out` is an opt-in pure function
