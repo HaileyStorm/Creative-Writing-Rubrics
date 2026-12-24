@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.10 — 2026-12-23
+
+- Add `VisualAnchorLookup` to locate visual words in English sentences using a local copy of the Lancaster norms. Return every tied match with original offsets and report vocabulary coverage.
+- Add `reconcile_revision_orders` to distinguish a preference between edits from consistent improvement over the original draft.
+- Check manuscript identity, completion status and referenced scopes in the task contract during standalone long-form report assembly. Update the v4 producer pin. HBQ-RS 1.2.1 scoring is unchanged.
+- Include 75 repeatability comparisons and evidence on visual localization, metaphor context and revision advice in the source archive. Neither the metaphor checklist nor the revision filter passed its screen.
+
 ## 1.4.9 — 2026-12-23
 
 - Reject mismatched drafts, maps and chapter selections during report assembly. Only the opening unit can be excluded as front matter. The v4 verifier pins the updated producer; HBQ-RS 1.2.1 scoring is unchanged.

@@ -8,6 +8,27 @@ product test succeeded; `Negative` means a proposed claim or treatment failed;
 
 ## Recent reader and revision development evidence
 
+**Visual anchors.** In [eight Oz chapters](../evaluation-results/vdl-visual-anchor-v1/README.md),
+the word with the highest visual rating located a marked description
+with .719 hit credit, compared with .668 for general sensory strength
+and .542 for random selection. The paired advantage over general strength
+was +.0512 [.0010, .1003]. The [1.4.10 lookup](visual-anchor.md)
+reproduced all 916 frozen selections. This test covered sentences with
+both marked and unmarked words. It did not measure literary quality.
+
+**Revision decisions.** Among [eight AI drafts](../evaluation-results/hbq-revision-triage-v1/README.md),
+three of six unanimous winners between edits failed to improve the
+original consistently. The [revision helper](benchmarking.md#did-the-preferred-revision-improve-the-draft)
+reports those outcomes separately. Screening advice before editing
+retained six consistent gains but missed eleven. Do not treat a negative
+review as an automatic veto.
+
+**Metaphor context.** On [22 Italian expressions](../evaluation-results/literary-metaphor-context-v1/README.md),
+three of four checks never varied. The checklist consistently ranked
+only three reader-rated gains correctly and sixteen incorrectly across
+227 strict pairs. It never reversed a ranking, but tied twice on 172
+of the 231 pairs including reader ties.
+
 In [one six-chapter revision](../evaluation-results/hbq-chapter-sampling-v1/README.md),
 the rewrite gained 7.89 points globally but lost 2.22 on the chapter
 mean. Selecting three chapters independently in each draft reversed
@@ -21,7 +42,7 @@ graded imagery earned .568 and .569. Other readers earned .6535 when
 predicting each reader's ordering. CWR's six questions never reversed
 an order, but tied twice on 22,004 of 26,014 strict reader comparisons.
 The [repeat index](../evaluation-results/competitor-interim-20261214/repeat-index.csv)
-now includes 69 rows. Compare methods within the same study and scope.
+now includes 75 rows. Compare methods within the same study and scope.
 
 The 1.4.8 source distribution includes the [second-source imagery test](../evaluation-results/hbq-chaudhuri-poetry-vividness-20261215/README.md#does-the-imagery-advantage-on-conflicting-rankings-transfer).
 On 84 poem pairs where reader imagery and appeal rankings opposed each

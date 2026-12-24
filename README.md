@@ -1,14 +1,17 @@
 # Creative-Writing-Rubrics
 
-**CWR 1.4.9 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
+**CWR 1.4.10 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
 brief into small, inspectable questions about creative work, then aggregating
 the answers deterministically. It supports draft review, critique, model and
 dataset evaluation, benchmarking, and synthetic-data workflows without hiding
 the rubric, coverage, or uncertainty behind one opaque score. It does not turn
 a literary judgment into an unquestionable truth.
 
-This [application release](CHANGELOG.md) lets you compare saved readings of the
-same draft and inspect the passages behind later criticisms. The
+This [application release](CHANGELOG.md) adds two optional tools. Use
+[visual anchors](docs/visual-anchor.md) to find a word worth inspecting
+in an English description. When comparing two edits, check whether
+[either improves the original](docs/benchmarking.md#did-the-preferred-revision-improve-the-draft)
+as well as which edit wins. The
 [repeat report](docs/judging.md) separates consistent criticism from
 conflicting judgments and gaps in assessment. With `--repeat-evidence`
 and `--artifact`, it shows whether repeated criticisms cite the same
@@ -179,7 +182,7 @@ The live release-facing work is narrower than the historical experiment log:
 
 ## Install and try it
 
-From the root of the 1.4.9 source distribution or checkout:
+From the root of the 1.4.10 source distribution or checkout:
 
 ```bash
 python -m pip install .
@@ -195,10 +198,6 @@ when switching versions. Local SVG charts now flag provisional scores.
 When comparing two edits, [check both display orders twice](docs/benchmarking.md#opt-in-pairwise-order-dispositions)
 to distinguish a repeatable preference from always choosing the first slot.
 The optional [experimental comprehensibility ranking feature](docs/benchmarking.md#experimental-comprehensibility-ranking) does not change the canonical score. Use it for experimental relative ranking, not as a calibrated score or a decision threshold.
-To highlight a possible visual detail in an English sentence, see
-[visual anchors](docs/visual-anchor.md). The local lookup returns
-candidate words and offsets for inspection, without changing rubric scores.
-
 For a separate, experimental reader-oriented imagery judgment, the [direct poetry-vividness companion](examples/poetry-vividness-direct/README.md) provides a Python interface for a caller-supplied evaluator. It reports a 1–7 result or abstention separately from canonical CWR scores; the linked evidence is mixed and remains development-only.
 For a separate coherence judgment, the [experimental direct story-coherence companion](examples/direct-story-coherence/README.md) exposes the studied 0–100 prompt through a caller-supplied evaluator. It remains distinct from CWR scores and its evidence is source-specific.
 For an exploratory comparison of how a recurring phrase changes function across two passages, the [direct repetition-pair companion](examples/direct-repetition-pair/README.md) provides a caller-controlled, order-sensitive question. It is not a general quality judgment; its evidence is limited to synthetic examples.
