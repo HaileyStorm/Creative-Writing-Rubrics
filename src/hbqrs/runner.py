@@ -4112,6 +4112,20 @@ def run_judge(
     if bool(profile_context_record) != (prompt_version in PROFILE_PROMPT_RENDERING_VERSIONS):
         raise HBQError("Cannot resume: prompt rendering profile differs")
     if scope_compatibility is not None and scope_compatibility.get("mode") == "longform_prevalidated_route":
+        # A full-judging proof binds file hashes, not the policy those bytes
+        # express. Check the actual prompt input before writing a run manifest.
+        # Route-only plans have no generated contexts.
+        if scope_compatibility["generated_contexts"]:
+            from .longform_runner import _completion_judge_context
+
+            scope_id = scope_compatibility["scope_id"]
+            expected_completion = _completion_judge_context(
+                task_contract["context"]["completion_status"],
+                scope_kind="global" if scope_id == "work" else "local",
+                scope_id=scope_id,
+            )
+            if contexts[-1]["sha256"] != _sha256_bytes(_json_bytes(expected_completion)):
+                raise HBQError("Long-form completion context does not match the declared status and scope")
         contract_questions = compiled.get("task_contract")
         actual_dynamic_ids = (
             [*contract_questions.get("weighted_goal_ids", []), *contract_questions.get("binding_requirement_ids", [])]

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Before long-form binary judging, check the supplied completion instructions against the declared status and the exact work or unit being graded, even if the saved context hashes agree.
+
 - Reject saved long-form reports that contradict their declared completion status before rendering or assessing readiness. Update the v4 producer pin.
 
 ## 1.4.10 — 2026-12-23

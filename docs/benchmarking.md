@@ -219,6 +219,12 @@ stable, trusted local files. Saved provider and reviewer claims are not
 independently authenticated, and local verification does not establish human
 preference or literary correctness.
 
+Before dispatch on a `full_judging` plan, the binary runner reconstructs
+the completion instructions for the whole work or selected unit and
+checks the actual prompt input against them. Route-only plans have no
+generated completion context. Historical binary verification alone
+does not establish that the instructions matched the plan.
+
 For a saved whole-work `full_judging` binary run, the separate opt-in
 `hbqrs.verified_longform_context.verify_longform_contexts` verifies the binary
 run and reconstructs the map's source/unit identity and deterministic task and

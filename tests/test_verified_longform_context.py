@@ -8,7 +8,7 @@ from typing import Any
 
 import pytest
 
-from hbqrs import core, longform, longform_runner, runner, scoring_v2
+from hbqrs import core, longform, longform_runner, runner, scoring_v2, selector_integrity
 from hbqrs.paths import prompts_dir, schema_dir
 from hbqrs.run_verify import verify_binary_run
 from hbqrs.verified_longform_context import verify_longform_contexts
@@ -78,7 +78,7 @@ def _full_judging_fixture(
         map_value["source_sha256"] = "0" * 64
     elif alteration == "altered_task_context":
         task_context["task_contract_questions"][0]["source_reference"] = "invented-other-source"
-    elif alteration is not None:
+    elif alteration not in (None, "wrong_completion"):
         raise ValueError(alteration)
     map_path = plan_root / ".private" / "passes" / "map" / "result.json"
     task_context_path = generated / "contracts" / "work.judge-context.json"
@@ -86,7 +86,8 @@ def _full_judging_fixture(
     write_json(map_path, map_value)
     write_json(task_context_path, task_context)
     write_json(completion_path, longform_runner._completion_judge_context(
-        "work_in_progress", scope_kind="global", scope_id="work"
+        "complete" if alteration == "wrong_completion" else "work_in_progress",
+        scope_kind="global", scope_id="work"
     ))
     contexts = [prompt, map_path, task_context_path, completion_path]
     task_record = runner._manifest_inputs([runner._read_text_record(task_path)])[0]
@@ -158,10 +159,17 @@ def _full_judging_fixture(
             "batch_attempts": 3, "strict_ai": False, "provider": "codex", "model": "gpt-5.6-sol",
             "reasoning": "high", "codex_bin": "codex", "response_schema_mode": "batch_question_ids_v1",
             "response_json_policy": runner.RESPONSE_JSON_FINITE_POLICY,
+            "selector_policy": selector_integrity.UNIQUE_EXACT,
         },
         "provider": {"provider": "openai", "model": "gpt-5.6-sol", "reasoning_effort": "high"},
     }
     return run, frozen
+
+
+def test_judging_rejects_rehashed_completion_context_before_dispatch(tmp_path, monkeypatch):
+    with pytest.raises(core.HBQError, match="completion context"):
+        _full_judging_fixture(tmp_path, monkeypatch, alteration="wrong_completion")
+    assert not (tmp_path / "binary-run" / "run.json").exists()
 
 
 def test_verifies_fresh_binary_run_and_reconstructed_whole_work_contexts(tmp_path, monkeypatch):
