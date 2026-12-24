@@ -23,6 +23,47 @@ The source codebook describes agency in terms of foregrounded, coherent experien
 
 The direct arm used close versions of the source's three short rating statements and five-point response labels, but did not include the codebook's full explanatory guidance. Because the direct and CWR arms differ in both wording and response scale, the observed difference cannot isolate either factor. All-YES responses and pairwise ties demonstrate limited discrimination by these particular binary leaves on this sample; they do not establish a failure of the full CWR rubric or an underlying absence of narrative quality. An independent agent reviewed the source definitions against the three leaves without seeing individual passages or ratings. Its interpretation is a source comparison, not a human annotation or a replacement for prospective testing.
 
+## How much can abstentions change the result?
+
+**Event is the clearest difference.** Among all 21 within-genre
+comparisons where a coder gave a strict event ranking, the direct
+question got 17 right, tied once and abstained on three. The CWR
+causality question tied six times and left 15 unresolved. Even the
+least favorable completion for direct beats the most favorable for
+CWR by .071 on this panel. Leaving out one coder can shrink that
+minimum to zero. These are sensitivity bounds, not confidence intervals.
+
+| Dimension | Strict coder slots / 90 | CWR scored | Direct scored | CWR credit bounds | Direct credit bounds | Direct minus CWR | Binary direct minus CWR |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Agency | 28 | 28 | 28 | .500 | .696 | +.196 | .000 |
+| Event | 21 | 6 | 18 | .429–.810 | .881–.976 | +.071 to +.548 | .000 to +.452 |
+| World | 20 | 8 | 5 | .300–.575 | .350–.800 | −.225 to +.500 | −.075 to +.450 |
+
+The original common comparison above has just **one** world slot.
+The direction can change once all 20 strict coder slots count.
+For agency the direct ratings were all 4 or 5. Collapsing 4–5 to
+high and 1–2 to low turns all 28 orders into ties. For event, the
+same collapse removes the guaranteed strict advantage. This demonstrates
+information lost by coarsening those ratings. It does not show what a
+judge asked a binary question would answer.
+
+Keep every observed score fixed, including ties. For this hypothetical
+exercise only, give each CANNOT_ASSESS passage either NO or YES, and
+each direct unsure (3) any of 1, 2, 4 or 5. Enumerate assignments per
+dimension and genre, using **one value per passage** across all its
+coders and comparisons. Distinct genres share no pairs, so their minimum
+and maximum totals add. A matching order earns one point and a tie half.
+Divide by all strict coder slots; subtract opposite extremes for the gap.
+Human ties and missing or unsure human ratings remain excluded. No saved
+judgment is replaced. No matched repeat grades are available.
+
+Run `python -B bounds.py PRIVATE_STUDY_DIRECTORY` for the
+[aggregate and leave-one-coder ranges](bounds.json). The
+[reproducer](bounds.py) verifies the original common results first.
+A separate joint enumeration across both genres reproduced all bounds.
+The 12 excerpts were selected and already exposed. The ranges do not
+cover sampling uncertainty, differing constructs or new readers.
+
 ## Availability sensitivity
 
 The common comparison excludes pair/coder slots where either selected CWR state is unavailable. A post-hoc direct-only sensitivity examines those slots when the coder gives a strict usable direction and the direct arm is not unsure. Agency adds no slots. Event adds 12 slots, all agreeing with the coder direction, beyond the six common slots. World adds four slots: two agree and two are ties, beyond one common slot. The underlying passage/coder slots are dependent, and the direct-only rows are not a matched comparison with CWR or evidence of causation. The questions and scales also differ, as described above.

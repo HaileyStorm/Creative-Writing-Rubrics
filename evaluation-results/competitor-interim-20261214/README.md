@@ -613,7 +613,7 @@ confirmation or a release decision.
 | Arabic poetry, source-labeled reader A overall | 10/25 poems; 19 strict-reference pairs, two of five groups; equal-group credit | 0.950 | Direct appeal 0.894 | +0.056 | [hbq-arabic-poetry-stopped-prefix-v1/README.md](../hbq-arabic-poetry-stopped-prefix-v1/README.md) |
 | Arabic poetry, reader B overall | Same stopped prefix; 18 strict-reference pairs | 0.944 | Direct appeal 0.861 | +0.083 | same |
 | NarraDetect, trained student coder fields, agency | 12 excerpts; 28/90 pair-coder slots | 0.500 | Direct 0.696 | −0.196 | [hbq-narradetect-novel-pilot-v1/README.md](../hbq-narradetect-novel-pilot-v1/README.md) |
-| NarraDetect, event / world | 6/90 and 1/90 slots respectively | 0.500 / 1.000 | Direct 0.917 / 1.000 | −0.417 / 0.000 | same |
+| NarraDetect, event / world | 6/90 and 1/90 slots respectively | 0.500 / 1.000 | Direct 0.917 / 1.000 | −0.417 / 0.000 | [Abstention bounds on all 21 / 20 strict coder slots](../hbq-narradetect-novel-pilot-v1/README.md#how-much-can-abstentions-change-the-result) |
 | Deep-speare, one poetry expert, emotion | 10/12 domain-eligible excerpts; 35 strict pairs | Image domain 0.8286 | Direct 0.8429 | −0.0143 | [domain study](../deepspeare-flat-expert-development-v1/image-domain-development-v1/README.md) |
 | Deep-speare, same eligible excerpts, readability | 37 strict pairs | Image domain 0.8919 | Direct 0.7568 | +0.1351 | same |
 | Sigma, reader-mean engagement | 25/25 within-prompt pairs, five groups; equal-prompt credit | Voice-pull leaf 0.46 | Two-order pairwise 0.48; direct 0.52; words 0.50 | Pairwise − direct −0.04; prompt-bootstrap [−0.28, +0.18]; screen failed | [paired engagement](../hbq-sigma-engagement-pairwise-20261216/README.md); prior references exposed |

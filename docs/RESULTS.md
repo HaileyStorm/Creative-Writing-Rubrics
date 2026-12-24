@@ -8,6 +8,14 @@ product test succeeded; `Negative` means a proposed claim or treatment failed;
 
 ## Recent reader and revision development evidence
 
+**Novel excerpts.** On [12 selected NarraDetect passages](../evaluation-results/hbq-narradetect-novel-pilot-v1/README.md#how-much-can-abstentions-change-the-result),
+the direct event rating outscored the CWR causality question by at least
+.071 across all 21 strict coder comparisons under every tested assignment
+of missing scores. Collapsing the direct scale to two levels or omitting
+one coder can reduce that minimum to zero. For world building the result
+can reverse. These are bounds on the selected observations, not estimates
+of whole-novel quality.
+
 **Repeated imagery rankings.** [Breaking vividness ties by length](../evaluation-results/hbq-graded-imagery-41-20261223/README.md#does-the-length-tie-break-repeat)
 added 97 net correct repeated orders across 779 reader-mean pairs.
 Applying word count twice on pairs tied by both readings accounted for
