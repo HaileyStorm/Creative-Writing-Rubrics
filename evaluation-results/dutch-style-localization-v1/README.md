@@ -7,6 +7,40 @@ pairs, tied nine and favored emotion on 74. Position worked the other
 way: the later span followed style only 105 times. These are associations,
 not advice to lengthen words or a demonstration that style causes emotion.
 
+## Does contextual surprise help?
+
+**Context helped predict which spans listeners marked, but word length
+still won.** In the [frozen development screen](MASKED.md), giving
+multilingual BERT up to eight words on each side of a masked word
+improved ranking credit by .062 over masking it alone. The improvement
+was positive after every single-clip deletion [.039, .084]. Against
+mean word length the gap was −.084 [−.115, −.070]. On the 301 strict
+disagreements length won 187 and the model won 114. Do not take this
+predictor to the reserved story.
+
+| Measure | Right / tied / wrong | Panel credit [omit one clip] | Opposed panels | Individual credit |
+|---|---|---:|---:|---:|
+| Surprise, eight words per side | 449 / 0 / 369 | .549 [.532, .567] | .596 | .560 |
+| Surprise, four words per side | 450 / 0 / 368 | .550 [.541, .560] | .554 | .560 |
+| Surprise, no context | 398 / 0 / 420 | .487 [.473, .498] | .488 | .492 |
+| Eight minus isolated surprise | 435 / 0 / 383 | .532 [.507, .547] | .589 | .546 |
+| Pieces per word | 414 / 74 / 330 | .551 [.533, .576] | .650 | .562 |
+| Mean word length | 502 / 31 / 285 | .633 [.622, .651] | .726 | .614 |
+
+The two context windows differed by just one correct comparison overall,
+yet **145 of 819 orders reversed**. Neither tied. Of 674 unchanged orders,
+377 agreed with the style panel, 296 disagreed and one was a listener
+tie. Absolute drift averaged .700 nats per piece across the 124 span
+scores (maximum 2.511). These are context changes with a fixed model,
+not independent repeated judgments. Surprise has no fixed upper bound.
+
+All 1,233 words were scored locally: 2,466 contextual evaluations and
+570 distinct isolated token sequences. [Scoring](score.py) reproduced
+the earlier length results. A separate spreadsheet recount matched the
+primary counts, stable and reversed orders, and paired omission ranges.
+See [aggregate, runtime versions and hashes](masked.json). The nine clips
+belong to one story; omission ranges are not confidence intervals.
+
 ## First-person DH results
 
 | Predictor | Right / tied / wrong | Panel credit [omit one clip] | Opposed panels | Individual credit |

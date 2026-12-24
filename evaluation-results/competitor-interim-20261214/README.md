@@ -32,8 +32,12 @@ In [one Dutch story](../dutch-style-localization-v1/README.md), mean word
 length ranked stylistically noteworthy spans at .633 across 818 strict
 within-clip pairs and .726 on 287 where style and emotional intensity
 favored opposite spans. Against individual listeners it earned .614;
-other listeners earned .785. These are text controls and inter-reader
-agreement after audio presentation. Model alignment and repeats are unavailable.
+other listeners earned .785. [Multilingual BERT surprise](../dutch-style-localization-v1/README.md#does-contextual-surprise-help)
+earned .549 with eight words of context per side versus .487 in isolation.
+It trailed length after every clip deletion. Four-word context earned
+.550 but reversed 145/819 orders relative to eight. This measures text
+context sensitivity against listener judgments after audio presentation.
+Independent repeat grades are unavailable. No second-story evaluation.
 
 On [22 Italian literary metaphors](../literary-metaphor-context-v1/README.md),
 four checks ranked reader-rated meaningfulness gains at .467 → .533
