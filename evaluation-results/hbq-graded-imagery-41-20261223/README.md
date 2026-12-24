@@ -326,6 +326,40 @@ that group. Pairs share poems and readers. Run [tie_repeat.py](tie_repeat.py)
 with the first three repeat-analysis arguments to regenerate the
 [partitions and paired ranges](tie-repeat.json).
 
+## Is a second reading worth it for choosing rankings to show?
+
+**No clear gain over selecting the largest first-pass gaps.** Keep an
+order only if both readings strictly agree. For comparison, show the
+same number of orders using the largest absolute score differences
+from the first reading alone. Accuracy here excludes withheld pairs,
+unlike the full-panel credit above. Compare within rows: the rules
+select different pairs, and the number shown varies across methods.
+
+| Method | Shown / 779 | Repeat agreement right / wrong | Accuracy | One-pass gap accuracy | Difference [95%] |
+|---|---:|---:|---:|---:|---:|
+| Graded | 352 | 276 / 76 | .784 | .761 | +.023 [−.069, .096] |
+| Direct | 538 | 386 / 152 | .717 | .700 | +.017 [−.001, .047] |
+| CWR | 77 | 65 / 12 | .844 | .834 | +.010 [.000, .023] |
+| Confidence | 689 | 429 / 260 | .623 | .626 | −.003 [−.043, .021] |
+
+CWR's high accuracy covers less than a tenth of strict reader pairs.
+At the graded method's 352 orders, **one direct reading** reached .728.
+The two-reading graded advantage of +.056 [−.085, .168] is uncertain.
+These results and the [story comparison](../hbq-cohesentia-repeatability-20261215/README.md)
+give little reason to require repeats solely for filtering rankings.
+Repeated judgments remain necessary to measure reliability.
+
+This exploratory comparison on opened data matches coverage retrospectively,
+not a preset deployment threshold. Average over all ways to split equal
+gaps at the boundary; fractional expected counts are not observed wins.
+Recompute strict reader pairs, coverage and cutoffs in each of 4,000
+joint reader and poem draws. Omit 501 draws showing no CWR orders for
+that row, and one with too few direct orders for the cross-method
+comparison. All other draws had support. A separate rational recount
+verified the one-pass point estimates and the repeat counts matched
+the original study. Run [selective.py](selective.py) with the four
+[repeat arguments](REPEAT.md) for [full results](selective.json).
+
 ## Can repeated readings improve on word count?
 
 **No clear advantage over length alone.** A longer-first baseline earned

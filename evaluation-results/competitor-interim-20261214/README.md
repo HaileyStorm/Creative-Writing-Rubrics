@@ -15,6 +15,12 @@ when omitting a target author. Counting the focal expert's own vote
 in the majority inflated agreement from .583 to .792. These are
 between-voter comparisons, not repeat grades.
 
+**Using agreement to select imagery rankings.** [Two graded readings](../hbq-graded-imagery-41-20261223/README.md#is-a-second-reading-worth-it-for-choosing-rankings-to-show)
+agreed strictly on 352/779 reader pairs, with .784 accuracy versus
+.761 for the largest first-pass gaps at the same coverage. The gain
+was uncertain (+.023 [−.069, .096]). CWR reached .844 by showing
+only 77 pairs. No method clearly justified repeating solely to filter.
+
 **Prospective imagery update.** On [40 of 41 reserved poems](../hbq-graded-imagery-41-20261223/README.md)
 with reader means, graded imagery earned .6444 versus CWR .5205,
 direct vividness .6438 and words .6393. Its gain over CWR was +.1239
