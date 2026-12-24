@@ -971,6 +971,35 @@ swap is labeled `both_first` or `both_second`. Repeated ties are
 covers an abstention, which remains visible in the original pass.
 
 This opt-in policy does not validate native provenance or establish accuracy.
+
+### Did the preferred revision improve the draft?
+
+Use `reconcile_revision_orders` when each reading also assessed both edits
+against the unedited draft. For example, a forced choice can consistently
+favor an edit that merely preserves the draft over one that damages it:
+
+```python
+from hbqrs.pairwise_order_v1 import reconcile_revision_orders
+
+level = dict(grounded=True, change="level", voice="kept", defect="no")
+worse = dict(grounded=True, change="worse", voice="kept", defect="yes")
+ab = dict(choice="A", A=level, B=worse)
+ba = dict(choice="B", A=worse, B=level)
+# Illustration of identical recorded outcomes; use fresh readings for repeats.
+result = reconcile_revision_orders(ab, ba, forward_repeat=ab, reverse_repeat=ba)
+assert result["preference"]["status"] == "ORIGINAL_A"
+assert result["consistent_improvements"] == []
+```
+
+Supply the displayed positions in each reading. The output names edits
+by the first presentation: `ORIGINAL_A` is the first edit, not the unedited
+draft. Choices follow the pairwise rule above. Set a missing reading to
+`None`; an ungrounded assessment makes that comparison incomplete.
+For each edit, `against_draft` counts observed change (better/level/worse),
+voice (kept/lost), and new defect (yes/no); each can also be unclear.
+Only four grounded readings of better, kept and no new defect qualify.
+Both edits can qualify even if preferences split. An empty list means
+neither met that standard, not necessarily that both were worse.
 It does not change historical analyses that used other reconciliation rules;
 select it explicitly in new studies and keep their results separate.
 

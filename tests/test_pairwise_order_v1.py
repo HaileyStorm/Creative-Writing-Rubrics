@@ -1,10 +1,33 @@
 """Behavioral check of the complete two-order interpretation."""
 import unittest
 
-from hbqrs.pairwise_order_v1 import reconcile_pairwise_orders, reconcile_repeated_orders
+from hbqrs.pairwise_order_v1 import (
+    reconcile_pairwise_orders, reconcile_repeated_orders, reconcile_revision_orders,
+)
 
 
 class PairwiseOrderTests(unittest.TestCase):
+    def test_preferred_edit_can_still_fall_short_of_original(self):
+        a = dict(grounded=True, change="level", voice="kept", defect="no")
+        b = dict(a, change="worse", defect="yes")
+        first = dict(choice="A", A=a, B=b)
+        second = dict(choice="B", A=b, B=a)
+
+        def reconcile(last):
+            return reconcile_revision_orders(first, second, forward_repeat=first, reverse_repeat=last)
+
+        result = reconcile(second)
+        self.assertEqual(result["preference"]["status"], "ORIGINAL_A")
+        self.assertEqual(result["consistent_improvements"], [])
+        self.assertEqual(result["against_draft"]["ORIGINAL_B"]["defect_yes"], 4)
+        a["change"] = "better"
+        self.assertEqual(reconcile(second)["consistent_improvements"], ["ORIGINAL_A"])
+        for last in (None, dict(second, B=dict(a, grounded=False))):
+            result = reconcile(last)
+            self.assertEqual(result["preference"]["status"], "INCOMPLETE")
+            self.assertEqual(result["consistent_improvements"], [])
+        self.assertEqual(reconcile(dict(second, B=dict(a, voice="lost")))["consistent_improvements"], [])
+
     def test_fixed_order_repeat_does_not_override_position_bias(self):
         report = reconcile_repeated_orders("A", "A", forward_repeat="A", reverse_repeat="A")
         self.assertEqual(report["status"], "MIXED")

@@ -1,6 +1,9 @@
 """Opt-in reconciliation of two independently recorded pairwise orders."""
 from __future__ import annotations
 
+from collections import Counter
+from collections.abc import Mapping
+
 POLICY = "pairwise_order_dispositions_v1"
 _CHOICES = frozenset(("A", "B", "TIE", "CANNOT_ASSESS"))
 
@@ -72,3 +75,55 @@ def reconcile_repeated_orders(
         status = "MIXED"
     return {"policy": "pairwise_repeated_orders_v1", "status": status,
             "passes": passes, "fixed_order": repeats, "swapped_order": swaps}
+
+
+def reconcile_revision_orders(
+    forward: Mapping | None, reverse: Mapping | None, *,
+    forward_repeat: Mapping | None, reverse_repeat: Mapping | None,
+) -> dict:
+    """Separate a preference between edits from improvement over the unedited draft.
+
+    A and B in each input are displayed positions, including on the reverse pass.
+    Each position has an independent assessment against the unedited draft.
+    Missing or ungrounded assessments cannot support a preference.
+    """
+    choices = []
+    evidence = {"ORIGINAL_A": Counter(), "ORIGINAL_B": Counter()}
+    for index, reading in enumerate((forward, reverse, forward_repeat, reverse_repeat)):
+        if reading is None:
+            choices.append(None)
+            for counts in evidence.values():
+                counts["missing"] += 1
+            continue
+        if not isinstance(reading, Mapping) or not {"choice", "A", "B"} <= reading.keys():
+            raise ValueError("Expected a choice and two displayed revision assessments")
+        choice = reading["choice"]
+        if type(choice) is not str or choice not in _CHOICES:
+            raise ValueError("Invalid displayed revision choice")
+        displayed = ("A", "B") if index % 2 == 0 else ("B", "A")
+        for original, side in zip(("ORIGINAL_A", "ORIGINAL_B"), displayed):
+            counts = evidence[original]
+            item = reading[side]
+            if not isinstance(item, Mapping) or type(item.get("grounded")) is not bool:
+                raise ValueError("Expected a grounded flag for each revision")
+            if not item["grounded"]:
+                counts["unsupported"] += 1
+                choice = None
+                continue
+            change, voice, defect = (item.get(k) for k in ("change", "voice", "defect"))
+            if (change not in ("better", "level", "worse", "unclear")
+                    or voice not in ("kept", "lost", "unclear")
+                    or defect not in ("yes", "no", "unclear")):
+                raise ValueError("Invalid assessment against the unedited draft")
+            counts["change_" + change] += 1
+            counts["voice_" + voice] += 1
+            counts["defect_" + defect] += 1
+            if (change, voice, defect) == ("better", "kept", "no"):
+                counts["improved"] += 1
+        choices.append(choice)
+    preference = reconcile_repeated_orders(
+        choices[0], choices[1], forward_repeat=choices[2], reverse_repeat=choices[3])
+    improving = [arm for arm, counts in evidence.items() if counts["improved"] == 4]
+    return {"policy": "revision_orders_v1", "preference": preference,
+            "against_draft": {k: dict(v) for k, v in evidence.items()},
+            "consistent_improvements": improving}
