@@ -1,0 +1,32 @@
+{
+  "development": {
+    "authors": 20,
+    "contexts": 22,
+    "genres": {
+      "Drama": 1,
+      "Poetry": 16,
+      "Prose (Fiction)": 4,
+      "Prose (News)": 1
+    },
+    "pin": "1dcfb12a9718e8ae467c38adca691ae80be72863bfefe9e25b12016da7ece3be",
+    "works": 21
+  },
+  "distinct_contexts": 46,
+  "rejected": {
+    "different_mark": 5,
+    "fully_marked_context": 1,
+    "no_single_span": 29
+  },
+  "reserve": {
+    "authors": 17,
+    "contexts": 23,
+    "genres": {
+      "Drama": 4,
+      "Poetry": 14,
+      "Prose (Fiction)": 4,
+      "Prose (academic)": 1
+    },
+    "pin": "3aafb0a91918670c835e2bde8373ac70dfdfe04971ddbe7e70b2230f48ba4f08",
+    "works": 21
+  }
+}
