@@ -326,6 +326,46 @@ that group. Pairs share poems and readers. Run [tie_repeat.py](tie_repeat.py)
 with the first three repeat-analysis arguments to regenerate the
 [partitions and paired ranges](tie-repeat.json).
 
+## Can sensory strength break ties reliably?
+
+**No.** Breaking exact grade ties by higher sensory strength removed all
+ties but raised reversals from 7 to 89. The gain over graded imagery
+was +.019 [−.036, .081] on the first reading and −.006 [−.071, .062]
+on the second. Both readings trailed breaking ties by word count.
+The [frozen development screen](ANCHORS.md) failed.
+
+| 779 strict reader pairs | Credit first → repeat | Right / wrong twice | Flips | Tied once / twice |
+|---|---:|---:|---:|---:|
+| CWR | .521 → .534 | 65 / 12 | 0 | 37 / 665 |
+| Graded | .644 → .640 | 276 / 76 | 7 | 193 / 227 |
+| Graded then strength | .664 → .634 | 461 / 229 | 89 | 0 / 0 |
+| Graded then length | .702 → .685 | 475 / 175 | 83 | 23 / 23 |
+| Direct | .644 → .661 | 386 / 152 | 0 | 59 / 182 |
+| Direct then strength | .656 → .671 | 501 / 246 | 32 | 0 / 0 |
+| Direct then length | .702 → .723 | 531 / 200 | 20 | 9 / 19 |
+
+Graded then strength added 32 net repeated correct orders (185 more
+right and 153 more wrong). Of these, 21 came from replaying the fixed
+lookup on pairs tied both times. Removing that contribution leaves
++.014 [−.053, .089] over 779 pairs. Direct then strength gained
++.022 [−.007, .058] after the same subtraction. These rules change the
+order only, so grade drift, floors and ceilings remain as reported above.
+
+On the 86 equal-length pairs, graded then strength earned .581 → .570
+versus .581 → .576 unchanged. Direct then strength earned .558 → .570
+versus .523 → .552. All four paired gain ranges included zero.
+
+All 40 rated poems had matched word types. Using the [simile
+control](../hauser-simile-quality-v1/README.md#do-good-comparisons-evoke-the-same-senses-as-the-source)
+on the entire poem rather than just added words gave .521 [.392, .648]
+alone, versus length .639 [.503, .750]. Neither lookup is a repeated
+judgment. This panel was already open; the rating is imagery, not
+simile quality. Run [anchor_strength.py](anchor_strength.py) with the
+private study directory and [Lancaster CSV](../../docs/visual-anchor.md)
+for the [aggregate](anchor-strength.json). A separate decimal recount
+verified both sets of pair outcomes. Ranges use 4,000 joint reader
+and poem draws.
+
 ## Is a second reading worth it for choosing rankings to show?
 
 **No clear gain over selecting the largest first-pass gaps.** Keep an

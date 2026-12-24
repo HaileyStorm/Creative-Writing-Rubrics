@@ -15,6 +15,10 @@ when omitting a target author. Counting the focal expert's own vote
 in the majority inflated agreement from .583 to .792. These are
 between-voter comparisons, not repeat grades.
 
+**Sensory tie-breaking failed.** On [40 reader-rated poems](../hbq-graded-imagery-41-20261223/README.md#can-sensory-strength-break-ties-reliably),
+ordering tied imagery grades by sensory strength removed every tie but
+raised reversals from 7 to 89 of 779. Credit changed by +.019 then −.006.
+
 **Using agreement to select imagery rankings.** [Two graded readings](../hbq-graded-imagery-41-20261223/README.md#is-a-second-reading-worth-it-for-choosing-rankings-to-show)
 agreed strictly on 352/779 reader pairs, with .784 accuracy versus
 .761 for the largest first-pass gaps at the same coverage. The gain
