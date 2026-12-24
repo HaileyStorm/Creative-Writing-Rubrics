@@ -52,6 +52,47 @@ and predictions fixed. They omit rater uncertainty and source filtering,
 and are not adjusted for multiple comparisons. There are no matched
 repeat grades. Deterministic recomputation is not repeatability.
 
+## Does the literal sentence help predict a good comparison?
+
+**Do not advance source fit.** On the same 73 rewrites, we masked
+each newly introduced word and measured how much the original sentence
+helped multilingual BERT predict it compared with two other development
+sentences of similar tokenized length. The [frozen test](FIT.md) required
+at least .60 credit and a .03 lead over five controls. Fit earned .467
+[.312, .627], below even the constant .500 point estimate. The range
+does not establish a population deficit.
+
+| Method | Right / tied / wrong | Credit | Fit minus method [95% range] |
+|---|---:|---:|---:|
+| Source fit | 31 / 0 / 43 | .467 | — |
+| HAUSER Quality | 43 / 0 / 31 | .542 | −.074 [−.320, .182] |
+| BERTScore large | 41 / 0 / 33 | .538 | −.070 [−.306, .167] |
+| Longer rewrite | 25 / 25 / 24 | .498 | −.031 [−.276, .210] |
+| Word-set Jaccard | 27 / 26 / 21 | .548 | −.081 [−.215, .073] |
+| Prediction without source | 28 / 0 / 46 | .355 | +.112 [−.139, .356] |
+| Count of new words | 21 / 26 / 27 | .452 | +.016 [−.239, .268] |
+
+Using one comparison sentence at a time gave .458 and .520, reversing
+15 of 74 strict orders. This is context sensitivity, not repeat grading.
+Three rewrites had no eligible word and received zero on fit and the
+source-free score. Excluding their pairs left 70 strict comparisons
+from 19 contributing sources: fit .464 versus HAUSER .599. Against
+the three individual quality columns fit earned .486, .433 and .372.
+The scores are unbounded differences of log probabilities; no fixed
+floor or ceiling applies. New words need not carry the image, and
+predictability need not capture aptness or originality.
+
+Run `python -B fit_predict.py CSV MODEL_DIRECTORY NEW_PRIVATE_JSON`
+with the [local model files](../dutch-style-localization-v1/predict.py)
+from Xenova/bert-base-multilingual-cased revision
+`17016e764a76e30ed904bc251df4510f27b7f23f`. The [predictor](fit_predict.py)
+uses 150 word occurrences × four contexts. Run
+`python -B fit.py CSV NEW_PRIVATE_JSON` for the [aggregate](fit.json).
+The [analysis](fit.py) requires the exact saved prediction hash; other
+runtime builds may vary. A separate ordered-pair recount verified all
+five fit estimates and reproduced the four published controls across
+all rating columns. No reserve ratings entered scoring.
+
 ## Scope and reproduction
 
 The 150 candidates span 44 distinct literal sentences. Two singletons

@@ -170,6 +170,11 @@ could cover every mismatch in at most 21 pairs including the original
 match. All 51 reports recorded identity weight profiles; requiring
 matching weight adjustments changed no decision.
 
+The [masked-word source-fit test](../hauser-simile-quality-v1/README.md#does-the-literal-sentence-help-predict-a-good-comparison)
+failed its development screen: .467 [.312, .627], with 15/74 orders
+reversing when the comparison sentence changed. No repeat grades or
+reserve evaluation.
+
 On [73 generated similes from 21 source sentences](../hauser-simile-quality-v1/README.md),
 HAUSER Quality earned .542 within-source credit versus BERTScore large
 .538 and word count .498. Quality minus BERTScore was +.004 [−.179,
