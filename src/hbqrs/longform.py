@@ -724,6 +724,17 @@ def _validate_local_plan(
         raise HBQError("Every selected local unit must appear in at least one declared stratum")
 
 
+def _route_contract(route: Mapping[str, Any], segmentation: Mapping[str, Any]) -> dict[str, Any]:
+    profile = route["artifact_profile"]
+    return validate_task_contract(
+        route["task_contract"],
+        artifact_id=segmentation["artifact_id"],
+        unit_ids=[unit["unit_id"] for unit in segmentation["units"]],
+        work_scope_aliases=[profile["declared_scope"]],
+        expected_completion_status=profile["completion_status"],
+    )
+
+
 def validate_route_selection(
     selection: Mapping[str, Any],
     *,
@@ -770,20 +781,13 @@ def validate_route_selection(
         raise HBQError(f"Bundle {bundle_id} does not support scope {profile['declared_scope']!r}")
 
     _validate_local_plan(value["sampling_plan"], segmentation, local_sample_limit)
-    unit_ids = [unit["unit_id"] for unit in segmentation["units"]]
     reason_ids = {reason["catalog_id"] for reason in value["selection_reasons"]}
     unknown_reason_ids = reason_ids - {bundle_id, *selected_modules}
     if unknown_reason_ids:
         raise HBQError(f"Route gives selection reasons for unselected catalog IDs: {sorted(unknown_reason_ids)}")
     if bundle_id not in reason_ids:
         raise HBQError(f"Route lacks a selection reason for bundle {bundle_id}")
-    value["task_contract"] = validate_task_contract(
-        value["task_contract"],
-        artifact_id=segmentation["artifact_id"],
-        unit_ids=unit_ids,
-        work_scope_aliases=[profile["declared_scope"]],
-        expected_completion_status=profile["completion_status"],
-    )
+    value["task_contract"] = _route_contract(value, segmentation)
     if value["task_contract"]["binding_requirements"] and not binding_contract_approved:
         raise HBQError(
             "Automatic route selection cannot create binding requirements; "
@@ -1554,6 +1558,7 @@ def build_workflow_report(
     # The original sampling limit is not part of the report. Check membership,
     # order and mode without imposing a new limit on an existing sample.
     _validate_local_plan(plan, segmentation, local_sample_limit=len(local_unit_ids))
+    contract = _route_contract(route_selection, segmentation)
     local_by_id = {result["scope_id"]: deepcopy(dict(result)) for result in local_results}
     if len(local_by_id) != len(local_results):
         raise HBQError("Local results contain duplicate scope IDs")
@@ -1575,8 +1580,8 @@ def build_workflow_report(
             "local_bundle_id": local_bundle_id,
             "local_bundle_mode": local_bundle_mode,
             "module_ids": list(route_selection["selected_module_ids"]),
-            "weighted_goal_count": len(route_selection["task_contract"]["weighted_goals"]),
-            "binding_requirement_count": len(route_selection["task_contract"]["binding_requirements"]),
+            "weighted_goal_count": len(contract["weighted_goals"]),
+            "binding_requirement_count": len(contract["binding_requirements"]),
             "local_coverage_mode": route_selection["sampling_plan"]["coverage_mode"],
             "local_unit_ids": local_unit_ids,
             "non_substantive_unit_ids": [unit["unit_id"] for unit in excluded],

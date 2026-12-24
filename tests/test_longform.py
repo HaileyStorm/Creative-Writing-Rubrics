@@ -880,8 +880,8 @@ def test_hierarchical_tail_trim_requires_three_evaluated_positive_weight_units()
 
 
 def test_report_binds_sample_to_draft_and_map():
-    source = segment_longform(TEXT)
-    revised = segment_longform(TEXT.replace("Rain", "Snow"))
+    source = segment_longform(TEXT, artifact_id="synthetic-story")
+    revised = segment_longform(TEXT.replace("Rain", "Snow"), artifact_id="synthetic-story")
     route = _route(source)
     # The selected chapter did not change, but the prologue did.
     selected = [source["units"][1]["unit_id"]]
@@ -890,6 +890,9 @@ def test_report_binds_sample_to_draft_and_map():
     args = dict(segmentation=source, route_selection=route, work_map=_map(source),
                 global_result=None, local_results=[dict(scope_id=selected[0], label="Opening", **_result(70))])
     assert build_workflow_report(**args)["route"]["local_coverage_mode"] == "sampled"
+    wrong_contract = dict(route["task_contract"], artifact_id="different-project")
+    with pytest.raises(HBQError, match="Task contract artifact_id"):
+        build_workflow_report(**dict(args, route_selection=dict(route, task_contract=wrong_contract)))
     with pytest.raises(HBQError, match="segmented draft"):
         build_workflow_report(**dict(args, segmentation=revised, work_map=_map(revised)))
     with pytest.raises(HBQError, match="source_sha256"):

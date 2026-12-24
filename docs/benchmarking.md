@@ -1024,7 +1024,9 @@ declared non-substantive front matter was selected. Only the first unit
 can be front matter. A sample must leave at least one eligible unit out.
 When assembling a report, CWR checks the route and work map against
 the supplied segmentation, including the source digest and selected
-unit IDs. A chapter unchanged between drafts does not make the earlier
+unit IDs. Standalone assembly also checks that the task contract names
+the segmented artifact, agrees with the route's completion status and
+refers to known scopes. A chapter unchanged between drafts does not make the earlier
 route valid for the new manuscript. If the opening text is supplied,
 an excluded unit must satisfy the brief non-prose rule.
 When local results are supplied, Markdown, HTML
