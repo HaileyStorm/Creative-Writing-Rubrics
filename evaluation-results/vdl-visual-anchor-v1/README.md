@@ -61,6 +61,40 @@ and 19 lines without a matched word. These counts precede selection by
 either annotator. Run `python -B check_anchors.py ZIP NORMS_CSV` in this
 directory from the source checkout; no annotation files are read.
 
+## Can the lookup choose which lines to inspect?
+
+**Not reliably enough to recommend automatic selection.** Rank each
+chapter's lines by the sum of the three highest visual ratings among
+distinct matched words. At ten lines per chapter, 68 of 80 lines
+contained a word marked by both annotators. The highest-rated visual
+word itself earned 49/80 joint hits, splitting credit for tied words.
+The [development screen](SEARCH.md) failed because the gains over
+longer lines and general sensory strength were uncertain.
+
+| Line selection | Joint word hit | Three visual minus method [95%] | Any joint word on line | Recall of joint lines | Split cutoff, chapters |
+|---|---:|---:|---:|---:|---:|
+| Three visual words | .613 | — | .850 | .187 | 0 |
+| Highest visual word | .321 | +.292 [.146, .440] | .665 | .148 | 3 |
+| Three sensory words | .500 | +.113 [−.088, .300] | .675 | .148 | 1 |
+| Longer line | .494 | +.119 [−.056, .275] | .788 | .172 | 3 |
+| Random eligible line | .356 | +.256 [.121, .384] | .495 | .110 | 8 |
+
+The three-word rule earned .781 and .669 against individual annotators.
+Joint word hits averaged .575 at both five and twenty lines per chapter,
+with joint line recall .094 and .355 respectively. A high hit rate in a
+short list can still miss most descriptions. No line selection method
+changes which word the lookup highlights on that line.
+
+Of 916 lines, 897 had a matched word; all 393 lines containing a jointly
+marked word were eligible. At a tied cutoff, average over the possible
+choices. Rates weight the eight chapters equally; ranges use 10,000
+paired chapter resamples. The columns measure retrieval and location,
+not vividness or literary merit. One previously opened book supplies
+neither independent confirmation nor repeat grades. Run
+`python -B search.py ZIP NORMS_CSV` for the [aggregate](search.json).
+A separate raw offset-set and decimal recount matched word-hit and
+line-precision estimates for all five methods at all three budgets.
+
 ## Unfiltered use
 
 **Start with a description the reader has already identified.** In this

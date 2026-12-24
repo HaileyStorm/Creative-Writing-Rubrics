@@ -64,6 +64,11 @@ advantage over general strength was +.0512 [.0010, .1003]. This frozen
 test covers mixed sentences only (451 and 359 per annotator); it is
 deterministic word selection, not a quality score or repeat grading.
 
+On the same chapters, [selecting ten lines per chapter](../vdl-visual-anchor-v1/README.md#can-the-lookup-choose-which-lines-to-inspect)
+by three visual words gave .613 joint highlight credit versus .494 for
+length and .500 for sensory strength. Neither advantage was clear.
+The selected lines recovered only .187 of jointly marked lines on average.
+
 On [21 contexts with critic-selected images](../vild-image-localization-v1/README.md),
 five-word sensory strength earned .555 author-weighted localization
 credit versus .588 for single words and .565 for word length. Changing
