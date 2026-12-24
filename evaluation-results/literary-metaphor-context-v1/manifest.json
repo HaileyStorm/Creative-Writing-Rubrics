@@ -1,0 +1,24 @@
+{
+  "development": {
+    "authors": 6,
+    "distinct": {
+      "brevity": 20,
+      "length": 18,
+      "recurrence": 4
+    },
+    "inputs_sha256": "8dbd09e8ac510f9cb063544194deead8e998c3a9457ddd6f8b9b3f6067f008ab",
+    "items": 22
+  },
+  "extended_titles": 1,
+  "reserve": {
+    "authors": 5,
+    "distinct": {
+      "brevity": 40,
+      "length": 25,
+      "recurrence": 4
+    },
+    "inputs_sha256": "a62c80052b6ec975a55370b2c932e7297ef2d1626e818302b7c8c0abd2c66509",
+    "items": 43
+  },
+  "workbook_sha256": "dbf2d779888bc883c43404fddba4df7247723b1cff48a995cbbbc3f06279ea8a"
+}
