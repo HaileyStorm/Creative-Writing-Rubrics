@@ -1,5 +1,5 @@
 """Reconstruct three historical LAMP rules on common professional pairs, using census C."""
-from collections import defaultdict
+from collections import Counter, defaultdict
 from hashlib import sha256
 import json
 from math import isclose
@@ -51,6 +51,40 @@ def project(bank,weights,plan,profile):
     return dict(baseline=base,candidate=.875*base+.125*scene,r391=joint)
 
 
+def agreement(scores, pairs, common, rule, unanimous):
+    rows = []
+    for group,a,b,truth in pairs:
+        if not {a,b} <= common:
+            continue
+        orders = tuple(truth*direction(scores[ep,a,t][rule],scores[ep,b,t][rule])
+                       for t in ("main","repeat") for ep in ("grok","sol"))
+        rows.append((group,orders,(group,a,b) in unanimous))
+
+    def measure(subset):
+        outcomes = Counter()
+        for _, signs, _ in subset:
+            if 0 in signs:
+                outcomes["any_tie"] += 1
+            elif len(set(signs)) == 1:
+                outcomes["all_right" if signs[0] == 1 else "all_wrong"] += 1
+            elif signs[:2] == signs[2:]:
+                outcomes["stable_opposition"] += 1
+            else:
+                outcomes["changed"] += 1
+        n = len(subset)
+        return dict(pairs=n, four=dict(outcomes),
+                    unanimous_rate=(outcomes["all_right"]+outcomes["all_wrong"])/n,
+                    net=(outcomes["all_right"]-outcomes["all_wrong"])/n)
+
+    report = measure(rows)
+    report["between"] = [summary([(g,v[i],v[i+1]) for g,v,_ in rows])["outcomes"] for i in (0,2)]
+    report["unanimous_assessors"] = measure([r for r in rows if r[2]])
+    omissions = [measure([r for r in rows if r[0]!=g]) for g in sorted({r[0] for r in rows})]
+    report["omit_group_range"] = {k:[min(v[k] for v in omissions),max(v[k] for v in omissions)]
+                                  for k in ("unanimous_rate","net")}
+    return report
+
+
 def main(root,ledger):
     plan,prior,joint,alignment,pred=inputs(root)
     raw=(root/"OPENED_JOINT_MODULE_CANDIDATE_R391.json").read_bytes()
@@ -97,6 +131,9 @@ def main(root,ledger):
     pairs=[(g["id"],groups[g["id"]][p["a_local"]],groups[g["id"]][p["b_local"]],p["majority_relation"])
            for g in alignment["groups"] if g["id"] in groups for p in g["pairs"]]
     common={s for s in ids.values() if all((ep,s,"repeat") in scores for ep in joint["scores"])}
+    unanimous={(g["id"],groups[g["id"]][p["a_local"]],groups[g["id"]][p["b_local"]])
+               for g in alignment["groups"] if g["id"] in groups for p in g["pairs"]
+               if p["assessor_votes_for_a"] in (0,3)}
     report={}
     for ep in joint["scores"]:
         report[ep]={}
@@ -131,7 +168,8 @@ def main(root,ledger):
                     raise ValueError("Historical repeat readout differs")
             report[ep][rule]=dict(available=full,common=compare(common))
     print(json.dumps(dict(census_join=JOIN,inputs=PINS,profile=joint["candidate_sha256"],
-                          weight_digest=digest(weights),common_passages=len(common),methods=report),
+                          weight_digest=digest(weights),common_passages=len(common),methods=report,
+                          agreement={k:agreement(scores,pairs,common,k,unanimous) for k in RULES}),
                      sort_keys=True,indent=2,allow_nan=False))
 
 

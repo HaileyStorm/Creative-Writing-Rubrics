@@ -14,7 +14,7 @@ PINS = {
     "hbq-multisample-human-direction-v1/two-pass.json": "306a9608c8f387ed1f4bad013bb8b8939c8885d004e82b1d9bb5e23a564bbbaf",
     "hbq-poetry-native-descriptive-20261101/matched-ranks.json": "e7236cda0d7dd18f8cb414cf4093da76d9ac71295a94fed7d1b614b4634f97b4",
     "hbq-p2-repeatability-pooled-20261115/facet-repeat.json": "e3f0835d840e09d699dce4c1b4d38555fcdd3fee2d87ebe15f258c7e26d82606",
-    "hbq-evidence-census-pass-c-v1/profile-comparison.json": "a04f5cabf0975b1a42031183e287ddca33a893e90681fc31f167a027d775a46f",
+    "hbq-evidence-census-pass-c-v1/profile-comparison.json": "571b8a9e27c1f6a530554e619eb30bf9fc965713bae0239cc5bc2f03ed850462",
     "hbq-graded-imagery-41-20261223/repeat.json": "94349771b2ac1a993b5c8d91eb06025a77fbee4f8af0ca6019f3649d0657e003",
     "hbq-multisample-human-direction-v1/depth-transfer.json": "c78716d44d2c97f1799d5b8e1a4679e7c929473fa8af172838b7222ccbb9afa8",
     "hbq-imagery-context-cross-v1/result.json": "135aeab181078d6c1c74cdf318f3180a7287029fce8d9c716b561705ddc53c5e",

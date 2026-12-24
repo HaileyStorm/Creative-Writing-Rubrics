@@ -1,4 +1,140 @@
 {
+  "agreement": {
+    "baseline": {
+      "between": [
+        {
+          "correct_both": 5,
+          "one_tied": 1,
+          "reversed": 1,
+          "wrong_both": 3
+        },
+        {
+          "correct_both": 2,
+          "reversed": 4,
+          "wrong_both": 4
+        }
+      ],
+      "four": {
+        "all_right": 2,
+        "all_wrong": 3,
+        "any_tie": 1,
+        "changed": 3,
+        "stable_opposition": 1
+      },
+      "net": -0.1,
+      "omit_group_range": {
+        "net": [
+          -0.2857142857142857,
+          0.0
+        ],
+        "unanimous_rate": [
+          0.2857142857142857,
+          0.7142857142857143
+        ]
+      },
+      "pairs": 10,
+      "unanimous_assessors": {
+        "four": {
+          "all_right": 1,
+          "all_wrong": 2,
+          "any_tie": 1,
+          "changed": 3,
+          "stable_opposition": 1
+        },
+        "net": -0.125,
+        "pairs": 8,
+        "unanimous_rate": 0.375
+      },
+      "unanimous_rate": 0.5
+    },
+    "candidate": {
+      "between": [
+        {
+          "correct_both": 6,
+          "reversed": 1,
+          "wrong_both": 3
+        },
+        {
+          "correct_both": 1,
+          "reversed": 5,
+          "wrong_both": 4
+        }
+      ],
+      "four": {
+        "all_right": 1,
+        "all_wrong": 3,
+        "changed": 5,
+        "stable_opposition": 1
+      },
+      "net": -0.2,
+      "omit_group_range": {
+        "net": [
+          -0.2857142857142857,
+          -0.1111111111111111
+        ],
+        "unanimous_rate": [
+          0.14285714285714285,
+          0.5714285714285714
+        ]
+      },
+      "pairs": 10,
+      "unanimous_assessors": {
+        "four": {
+          "all_wrong": 2,
+          "changed": 5,
+          "stable_opposition": 1
+        },
+        "net": -0.25,
+        "pairs": 8,
+        "unanimous_rate": 0.25
+      },
+      "unanimous_rate": 0.4
+    },
+    "r391": {
+      "between": [
+        {
+          "correct_both": 5,
+          "one_tied": 1,
+          "wrong_both": 4
+        },
+        {
+          "correct_both": 3,
+          "reversed": 4,
+          "wrong_both": 3
+        }
+      ],
+      "four": {
+        "all_right": 3,
+        "all_wrong": 3,
+        "any_tie": 1,
+        "changed": 3
+      },
+      "net": 0.0,
+      "omit_group_range": {
+        "net": [
+          -0.2857142857142857,
+          0.14285714285714285
+        ],
+        "unanimous_rate": [
+          0.42857142857142855,
+          0.8571428571428571
+        ]
+      },
+      "pairs": 10,
+      "unanimous_assessors": {
+        "four": {
+          "all_right": 2,
+          "all_wrong": 2,
+          "any_tie": 1,
+          "changed": 3
+        },
+        "net": 0.0,
+        "pairs": 8,
+        "unanimous_rate": 0.5
+      },
+      "unanimous_rate": 0.6
+    }
+  },
   "census_join": "081268b5804c4039e9ccc34b128a1a39b97e448c0394f13e1944585b55edda64",
   "common_passages": 11,
   "inputs": {

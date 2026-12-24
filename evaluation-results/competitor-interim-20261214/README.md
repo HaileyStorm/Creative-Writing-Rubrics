@@ -312,6 +312,13 @@ use the same 11 of 12 passages and ten within-group comparisons; one
 incomplete passage removes two pairs. Compare rules within judge. They
 reuse the same grades and are distinct from the compact comparison below.
 
+[Requiring both judges to agree twice](../hbq-evidence-census-pass-c-v1/README.md#can-four-agreeing-rankings-screen-out-mistakes)
+retained six of ten R391 comparisons: three right and three wrong.
+Two wrong orders contradicted all three professionals. The baseline
+retained two right and three wrong; the scene variant one right and
+three wrong. Agreement across judges and passes did not reliably
+identify which rankings to show.
+
 **Zero reversals can conceal lost distinctions.** On the same 12 selected
 CoheSentia stories, canonical CWR never reversed a pair, but tied 15 pairs
 twice and lost seven more strict orders. Direct coherence preserved 63 strict

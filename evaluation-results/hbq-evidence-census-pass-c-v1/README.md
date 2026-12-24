@@ -67,6 +67,35 @@ and previously opened majority decisions. An independent recount from
 the three assessor orders reproduced both judges' counts. No new labels,
 provider calls, native admission or repair are involved.
 
+## Can four agreeing rankings screen out mistakes?
+
+**No reliable screen here.** Require both historical judges to give
+the same strict ranking on both readings. R391 would show six of ten
+comparisons. Three agreed with the professionals' majority and three
+opposed it. Two of those three errors opposed **all three assessors**,
+as a separate recount from the historical R391 scores and vote counts
+confirmed. Withholding the other four does not turn them into successes.
+
+| Rule | Both judges right / wrong, first | Both right / wrong, repeat | All four right / wrong | Withheld | Net over 10 [omit one group] |
+|---|---:|---:|---:|---:|---:|
+| Baseline | 5 / 3 | 2 / 4 | 2 / 3 | 5 | −.10 [−.286, .000] |
+| Scene variant | 6 / 3 | 1 / 4 | 1 / 3 | 6 | −.20 [−.286, −.111] |
+| R391 | 5 / 4 | 3 / 3 | 3 / 3 | 4 | .00 [−.286, .143] |
+
+On the eight pairs with unanimous professional votes, all four orders
+were right / wrong on 1 / 2 pairs for baseline, 0 / 2 for scene, and
+2 / 2 for R391. Restricting to these eight is a follow-up sensitivity,
+not a new test. No rule had more unanimous hits than unanimous errors.
+
+The first two columns measure agreement between judges at a single
+reading. Across both readings we withhold any tie, then any change of
+direction, then any persistent opposition between the judges. Those
+counts were 1/3/1, 0/5/1 and 1/3/0 respectively. Net divides unanimous
+hits minus unanimous errors by **all** matched comparisons left after
+any omission. The ranges are sensitivity to four groups, not confidence
+intervals. See the `agreement` section in the [same aggregate](profile-comparison.json)
+and use the profile reconstruction command above. No new grading.
+
 ## When both judges repeat themselves but disagree
 
 Both judges kept their own answers while giving **opposite YES/NO
