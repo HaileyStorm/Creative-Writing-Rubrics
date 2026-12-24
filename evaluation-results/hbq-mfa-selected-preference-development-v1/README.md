@@ -13,6 +13,44 @@ This is a conditional development comparison of saved Sol/high HBQ-RS judgments 
 
 All 184 planned ballots had binary preferences, and all CWR comparisons were determinate. The panels' majorities agreed on four pairs and disagreed on four; on three of the agreements both favored CWR's choice, and on one both favored the other. There were no tied panel majorities. Ballots, pairs, targets, and raters need not be independent; no population, reliability, superiority, statistical significance, or confirmation claim follows. This does not compare a matched holistic judge or establish a candidate improvement. No new model contact, vote, or promotion occurred.
 
+## Did CWR beat simple text baselines?
+
+**The answer differed by panel.** On the same eight pairs, CWR matched
+15 of 24 expert ballots against 10 for either lexical rule. Nonexperts
+favored the longer excerpt on 108 of 160 ballots, compared with 81
+matching CWR. Removing one target at a time could erase either panel's
+gap between CWR and length. These are development results, not evidence
+that longer writing is better.
+
+| Panel | Method | Ballots matched | Equal-pair credit | Majorities matched / 8 | Minus CWR [omit one target] |
+|---|---|---:|---:|---:|---:|
+| Expert | CWR | 15/24 | .625 | 6 | — |
+| | Longer | 10/24 | .417 | 3 | −.208 [−.238, .000] |
+| | Higher type-token ratio | 10/24 | .417 | 3 | −.208 [−.286, −.095] |
+| Nonexpert | CWR | 81/160 | .508 | 4 | — |
+| | Longer | 108/160 | .664 | 5 | +.156 [.000, .179] |
+| | Higher type-token ratio | 72/160 | .456 | 5 | −.052 [−.265, .056] |
+
+All 14 CWR scores differed. One reached 100, seven were at least 90
+and none was at or below 10. No method tied on any pair. The lexical
+controls are deterministic and have no fixed word-count ceiling.
+Only the first CWR reading is available here; the ladder reuses those
+answers and does not measure repeatability.
+
+Count Unicode word runs (`\w+`) after case folding. Divide the number
+of distinct tokens by the count for type-token ratio. Average ballot
+agreement within each pair, then average the eight pairs equally. A
+majority counts once regardless of its margin. Omission ranges remove
+all pairs for each of six target authors in turn; they are not confidence
+intervals. An independent recount compared the two source excerpts in
+each ballot's original order and matched all six rows.
+
+Run [baselines.py](baselines.py) with the same arguments as
+`reproduce.py` below, using a fresh `--output` for the original ballot
+aggregate. Standard output is the [lexical comparison](baselines.json).
+It resolves text only for the previously selected ballots and checks
+the original result before computing the controls.
+
 ## Reproduction and scope
 
 The JSON files contain aggregate results only. `reproduce.py` and `reproduce-panel.py` require the separately retained private prediction freeze, frozen selection and extractor, and original author-style source blobs. They verify the expected SHA-256 commitments, and the source blobs' byte counts and Git blob hashes. They read the source blobs in full into memory but decode only the selected preference and identity fields; they do not export individual ballots, text, or rationales. The private inputs are not distributed here, so this is not a self-contained public reproduction. The scripts replay the local comparison, not the original model run or its native receipts.

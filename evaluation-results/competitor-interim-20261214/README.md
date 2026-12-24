@@ -1,5 +1,13 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**Expert and nonexpert excerpt preferences.** On [eight selected MFA
+pairs out of 145](../hbq-mfa-selected-preference-development-v1/README.md#did-cwr-beat-simple-text-baselines),
+equal-pair expert credit was .625 for CWR versus .417 for length and
+.417 for vocabulary diversity. Nonexpert credit was .508, .664 and
+.456 respectively. Omitting one target author could erase the length
+gap on either panel. One of 14 CWR scores reached the ceiling. No
+matched repeat grades or independent confirmation.
+
 **Prospective imagery update.** On [40 of 41 reserved poems](../hbq-graded-imagery-41-20261223/README.md)
 with reader means, graded imagery earned .6444 versus CWR .5205,
 direct vividness .6438 and words .6393. Its gain over CWR was +.1239

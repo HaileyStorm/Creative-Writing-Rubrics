@@ -1,0 +1,85 @@
+{
+  "cwr": {
+    "ceiling": 1,
+    "distinct": 14,
+    "floor": 0,
+    "near_ceiling": 7,
+    "near_floor": 0
+  },
+  "excerpts": 14,
+  "pairs": 8,
+  "panels": {
+    "expert": {
+      "cwr": {
+        "ballot": 0.625,
+        "equal_pair": 0.625,
+        "majority_right": 6,
+        "minus_cwr": 0.0,
+        "omit_target": [
+          0.0,
+          0.0
+        ],
+        "ties": 0
+      },
+      "ttr": {
+        "ballot": 0.4166666666666667,
+        "equal_pair": 0.4166666666666667,
+        "majority_right": 3,
+        "minus_cwr": -0.20833333333333334,
+        "omit_target": [
+          -0.2857142857142857,
+          -0.09523809523809523
+        ],
+        "ties": 0
+      },
+      "words": {
+        "ballot": 0.4166666666666667,
+        "equal_pair": 0.4166666666666667,
+        "majority_right": 3,
+        "minus_cwr": -0.20833333333333334,
+        "omit_target": [
+          -0.23809523809523808,
+          0.0
+        ],
+        "ties": 0
+      }
+    },
+    "lay": {
+      "cwr": {
+        "ballot": 0.50625,
+        "equal_pair": 0.5078320802005013,
+        "majority_right": 4,
+        "minus_cwr": 0.0,
+        "omit_target": [
+          0.0,
+          0.0
+        ],
+        "ties": 0
+      },
+      "ttr": {
+        "ballot": 0.45,
+        "equal_pair": 0.45551378446115287,
+        "majority_right": 5,
+        "minus_cwr": -0.05231829573934837,
+        "omit_target": [
+          -0.2646616541353383,
+          0.055853920515574654
+        ],
+        "ties": 0
+      },
+      "words": {
+        "ballot": 0.675,
+        "equal_pair": 0.6641604010025063,
+        "majority_right": 5,
+        "minus_cwr": 0.156328320802005,
+        "omit_target": [
+          0.0,
+          0.1786609380594343
+        ],
+        "ties": 0
+      }
+    }
+  },
+  "predictions": "3cd8fd55d974bacad678a41deb9d2e64775f1f611aa0120816e8b086c7766c66",
+  "targets": 6
+}
