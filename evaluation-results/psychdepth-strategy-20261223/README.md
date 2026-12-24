@@ -2,6 +2,51 @@
 
 On the 47 pairs of stories written using the same strategy, CWR ranked stories near chance against readers' psychological-depth ratings. Adapted PDS and even word count did better. The gap was smaller when the two stories used different strategies. This is an exploratory split of existing judgments, and the uncertainty in the difference is substantial.
 
+## Do the dimension labels matter?
+
+**Matching the labels barely changed agreement, even among readers.**
+For each within-premise pair, compare each predicted dimension with
+each reader dimension. A score that mostly tracks general appeal could
+do well across the board without distinguishing empathy from engagement.
+The test below asks whether the named match does better than the mean
+of all mismatched cells. It does not estimate the cause of the overlap.
+
+| Five dimensions | Named match | Other labels | Difference [95% range] | Better assignments / 119 |
+|---|---:|---:|---:|---:|
+| Adapted PDS | .5403 | .5377 | +.0026 [−.0103, .0173] | 31 |
+| Historical GPT-4 | .5892 | .5884 | +.0009 [−.0140, .0174] | 55 |
+| Historical GPT-3.5 | .5854 | .5835 | +.0019 [−.0065, .0101] | 35 |
+| Other four readers | .5872 | .5885 | −.0013 [−.0235, .0188] | 69 |
+
+For CWR, test a narrower proxy: character for empathy and effect for
+emotion provoked. Character earned .5550 on empathy and .5540 on
+emotion. Effect earned .5973 and .5620 respectively. The proposed
+match earned .5585 versus .5757 swapped, a difference of −.0172
+[−.0747, .0233]. On the same two dimensions the other readers earned
+.5845 versus .5933 swapped, a difference of −.0088 [−.0263, .0073].
+These are not literal equivalences between CWR and reader constructs.
+
+This weakens the case for tuning separate domain weights to these
+labels. Even the reader comparison shows no clear advantage for matching
+names. It does **not** show the dimensions are interchangeable or justify
+dropping diagnostic questions. There are no matched repeat grades here;
+the two historical methods average three different persona instructions.
+
+Each matrix cell uses 110 pairs × five readers, half credit for either
+tie and equal premise weights. Peer predictions use the other four
+readers' mean on each dimension, excluding the focal reader. Resample
+premises and focal readers jointly 10,000 times (seed 20261223), keeping
+their peer predictions fixed. The final column counts strictly better
+one-to-one assignments, including those retaining some original labels;
+one peer alternative tied. These counts are descriptive, not p-values.
+No assignment was selected. The intervals are exploratory on opened data.
+
+Run `python -B specificity.py VISUAL_ROOT` for the [matrices](specificity.json).
+Rows predict columns in order: authenticity, empathy, engagement, emotion
+provoked, narrative complexity. Two-column matrices use empathy and emotion.
+A separate exact recount checked every cell; all 15 named PDS credits
+matched the [earlier comparison](../hbq-psychdepth-author-pds-20261214/README.md).
+
 ## Does focusing on psychological depth help?
 
 [Transfer to HANNA](../hbq-multisample-human-direction-v1/README.md#does-the-psychdepth-score-transfer)
