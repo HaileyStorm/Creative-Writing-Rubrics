@@ -1,9 +1,59 @@
 # Does context make a literary metaphor more meaningful?
 
-The [follow-up protocol](PROTOCOL.md) compares repeated direct ratings
-with four checks for a meaningful interpretation. The [analysis](compare.py)
-requires a full projection after separate verification of all native
-receipts. The lexical results below are not results of that experiment.
+**Do not advance the four-check diagnostic.** Only one check varied:
+whether the text supplied specific support. A coherent reading, a specific
+relation and a substantive inference were each marked present in all 88
+linked judgments. The result mostly distinguished whether context was
+*shown*, not which metaphors benefited most from it. Direct judgment
+also failed to rank gains reliably. Keep the other 43 expressions reserved.
+
+## Repeated judgments of meaning
+
+The [follow-up protocol](PROTOCOL.md) was frozen before grading, after
+the lexical development analysis. All 176 fresh Sol/high sessions
+(22 items × two conditions × two methods × two passes) passed receipt
+replay. A separate calculation from the original messages and workbook
+matched the point estimates and rank counts. This repeats one model
+and order, not independent judges or different presentation orders.
+
+| Target | Method | Credit, first → repeat | Right / wrong twice | Stable / reversed / tied twice / tied once | Mean drift | Ceiling, first → repeat |
+|---|---|---:|---:|---:|---:|---:|
+| Alone | Direct | .564 → .564 | 78 / 49 | 131 / 0 / 100 / 0 | .000 | 11 → 11 |
+| Alone | Four checks | .500 → .509 | 0 / 0 | 0 / 0 / 210 / 21 | .045 | 0 → 1 |
+| In context | Direct | .511 → .500 | 0 / 0 | 0 / 0 / 210 / 21 | .045 | 21 → 22 |
+| In context | Four checks | .476 → .502 | 5 / 15 | 20 / 0 / 190 / 21 | .045 | 21 → 20 |
+| Change | Direct | .493 → .463 | 54 / 64 | 120 / 0 / 91 / 20 | .045 | 0 → 0 |
+| Change | Four checks | .467 → .533 | 3 / 16 | 19 / 0 / 172 / 40 | .091 | 0 → 0 |
+
+All 22 items were scored in each cell. No floors. With integer scores
+on 1–5 and differences on −4 to +4, 10%-near endpoints equal exact
+endpoints. Credit includes half for a tie on 225, 228 and 227 strict
+reader pairs respectively. Stable means strict on both passes in the same
+direction. The four stability counts include reader ties.
+
+On change, four checks minus direct earned −.026 [−.223, .088] then
++.070 [−.075, .155]. Net stable credit (right twice minus wrong twice
+over 227) was −.057 versus −.044, a gap of −.013 [−.447, .190].
+Mean absolute change error was .624 versus .811, gap −.187 [−.370, .145].
+The diagnostic failed the first-pass and net stability requirements.
+Intervals use 4,000 paired author resamples; six authors cannot establish
+generalization. See [all estimates and answer transitions](comparison.json).
+
+Two exploratory checks explain why lower error is insufficient:
+
+- Predicting **+1 for every item** gave .612 absolute error. The
+  diagnostic minus constant gap was +.012 [−.125, .081]. The constant
+  cannot rank any pair. This comparison was added after seeing the
+  frequent 4-to-5 transition.
+- Among the 168 strict reader pairs tied by the diagnostic twice,
+  167 had identical binary answers within each pass in both conditions.
+  The other pair had identical per-check changes. No fixed additive
+  reweighting can split those change ties. On the 167, direct was right
+  twice on 30, wrong twice on 58, and tied at least once on 79.
+
+## Reproducing the comparison
+
+The [analysis](compare.py) requires a complete verified projection.
 
 Run `python -B compare.py FILE.xlsx PROJECTION.json PROJECTION_SHA256`.
 The private projection binds the plan and terminal hashes and supplies
@@ -12,6 +62,9 @@ without the rationale. A digest alone does not authenticate execution.
 The analysis joins expressions by text across the two source tables.
 Absolute errors and drift use rating points. Rank reversals and ties
 cover all 231 pairs; right and wrong require a strict reader difference.
+For the repeat index, the stable rate uses all pairs; the correct-both
+rate uses only strict reader pairs. Both omit pairs of duplicate copies
+of the same item in the author resamples.
 For the four checks, yes counts are indexed by pass then condition
 (alone, context), repeat changes by condition, gains and losses by pass.
 

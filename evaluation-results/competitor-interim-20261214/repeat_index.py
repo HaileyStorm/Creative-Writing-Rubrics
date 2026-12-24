@@ -8,6 +8,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 PINS = {
+    "literary-metaphor-context-v1/comparison.json": "dcf52d477b84a9e4350954445102c94bdc811913175049fd8ca79644c6290a03",
     "hbq-cohesentia-repeatability-20261215/joint-repeat.json": "58dbfb59162b04736d8fe2be5796c8535e5e0e65dbbeccda56b80e1a4f2175e4",
     "hbq-multisample-human-direction-v1/rank-stability.json": "85a909e82e8c2feec68305adca294d8133fc7844e890876b12e4bd0419f49f1e",
     "hbq-multisample-human-direction-v1/two-pass.json": "306a9608c8f387ed1f4bad013bb8b8939c8885d004e82b1d9bb5e23a564bbbaf",
@@ -126,7 +127,7 @@ def fixed_object(source):
 
 
 def rows():
-    cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature = PINS
+    metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -231,6 +232,23 @@ def rows():
     for arm in ("remove","bridge"):
         yield from image_swaps(bridge, "fresh line swaps", arm, ("vivid","role"), 8)
     yield from fixed_object(feature)
+
+    data = load(metaphor)
+    n = data["items"]
+    for key, cohort in (("out", "alone"), ("inside", "in context"), ("gain", "change")):
+        scale = 8 if key == "gain" else 4
+        for method in ("direct", "link"):
+            panel = data[key][method]
+            e, r, p = panel["estimates"], panel["ranks"], panel["passes"]
+            yield row(metaphor, "Italian literary metaphors", cohort, method, "two readings",
+                      22, n, 2*n, sum(x["floor"] for x in p), sum(x["ceiling"] for x in p),
+                      comb(n,2), r["stable_strict"], r["reversed"], r["tied_twice"], r["tied_once"],
+                      100*e["drift"]["point"]/scale, drift_pairs=n,
+                      bounds=("author bootstrap 95%", [100*v/scale for v in e["drift"]["ci95"]],
+                              e["stable_rate"]["ci95"], e["correct_both_rate"]["ci95"]),
+                      reader_trials=panel["strict"], credit_first_or_mean=e["credit0"]["point"],
+                      credit_repeat=e["credit1"]["point"], strict_reader_rank_trials=panel["strict"],
+                      correct_both=r["right_twice"], wrong_both=r["wrong_twice"])
 
 
 if __name__=="__main__":

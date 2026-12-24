@@ -28,11 +28,13 @@ preserved the intended contribution ranking on 3/4 fresh lines versus
 ceiling on 16/16 readings. The one extra distinction was about literal
 evidence; no human reference or general advantage follows.
 
-In [22 Italian literary metaphors](../literary-metaphor-context-v1/README.md),
-context increased reader-rated meaningfulness for 19. Repetition ranked
-the size of that change at .621 [.500, .709], but only three passages
-by one author contained repetitions. This is a deterministic control,
-not repeated grading or a measure of poetic effectiveness.
+On [22 Italian literary metaphors](../literary-metaphor-context-v1/README.md),
+four checks ranked reader-rated meaningfulness gains at .467 → .533
+versus direct .493 → .463. They kept 3 correct and 16 wrong orders,
+versus direct's 54 and 64. In context, 41/44 checklist scores and
+43/44 direct scores hit ceiling. Three checks never varied. The lexical
+repetition control (.621) relied on three passages by one author.
+Do not advance the checklist. This target is meaning, not poetic quality.
 
 With [the same object in each version](../hbq-imagery-feature-v1/README.md),
 the feature check favored the intended detail on both readings in 4/4
@@ -180,7 +182,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 69 rows from twelve public result files with Python 3.10+ in this directory:
+all 75 rows from thirteen public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
@@ -209,10 +211,14 @@ the same study, cohort and design. The rows share grades and items.
   use preserved nine of twelve, tied once on both readings and changed
   tie status twice. Clarity tied across contexts throughout. The detail
   study's main report also gives all-pairs counts, a different denominator.
-- Reader credit uses `reader_trials` comparisons per imagery, CoheSentia or LAMP pass or
+- Reader credit uses `reader_trials` comparisons per imagery, metaphor, CoheSentia or LAMP pass or
   across all HANNA grades or means. Only strict reader pairs contribute.
   Divide correct and wrong repeat counts by `strict_reader_rank_trials`,
   not by the count of stable rankings. Blank reader fields mean unavailable.
+- Italian metaphor rows reuse the same 22 expressions. Alone and in-context
+  scores range from 1 to 5. Change scores subtract the isolated rating
+  from the contextual rating in each pass and range from −4 to +4.
+  Their intervals resample six authors, not individual readers.
 - Range columns give 95% bootstrap intervals for CoheSentia and reader
   imagery (drift and stability only for imagery), or descriptive
   omission ranges by prompt for single-grade HANNA and by group for LAMP.

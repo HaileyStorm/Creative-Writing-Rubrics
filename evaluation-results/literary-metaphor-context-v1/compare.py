@@ -50,6 +50,36 @@ def estimate(series):
                 ci95=np.percentile(valid, [2.5, 97.5]).tolist() if len(valid) else None)
 
 
+def tied_gains(refs, scores, leaves):
+    """Separate lost information from absent distinctions on strict reader pairs."""
+    gain = np.array([r["gain"] for r in refs])
+    i, j = np.triu_indices(len(refs), 1)
+    truth = np.sign(gain[i] - gain[j])
+    delta = leaves[:, 1] - leaves[:, 0]
+    tied = (delta[:, i].sum(axis=2) == delta[:, j].sum(axis=2)) & (truth != 0)
+    same_change = (delta[:, i] == delta[:, j]).all(axis=2)
+    same_answers = (leaves[:, :, i] == leaves[:, :, j]).all(axis=(1, 3))
+    direct = scores["direct"][:, 1] - scores["direct"][:, 0]
+    signed = np.sign(direct[:, i] - direct[:, j]) * truth
+    persistent = tied.all(axis=0)
+    result = {}
+    for name, mask, identical, linear in (
+        ("first", tied[0], same_answers[0], same_change[0]),
+        ("second", tied[1], same_answers[1], same_change[1]),
+        ("both", persistent, same_answers.all(axis=0), same_change.all(axis=0)),
+    ):
+        result[name] = dict(tied=int(mask.sum()), identical_answers=int(sum(mask & identical)),
+                            same_changes_only=int(sum(mask & linear & ~identical)),
+                            different_changes=int(sum(mask & ~linear)))
+    for name, mask in (("all", persistent), ("identical", persistent & same_answers.all(axis=0))):
+        result["direct_on_" + name] = dict(
+            right_twice=int(sum(mask & (signed == 1).all(axis=0))),
+            wrong_twice=int(sum(mask & (signed == -1).all(axis=0))),
+            reversed=int(sum(mask & (signed.prod(axis=0) < 0))),
+            tied_at_least_once=int(sum(mask & (signed == 0).any(axis=0))))
+    return result
+
+
 def compare(refs, scores, leaves):
     authors, ids = np.unique([r["author"] for r in refs], return_inverse=True)
     if len(authors) != 6 or len(refs) != 22:
@@ -69,7 +99,9 @@ def compare(refs, scores, leaves):
         stable = np.where(a == b, a, 0)
         drift = abs(x[0]-x[1])
         with np.errstate(invalid="ignore"):
-            draws = dict(net=(pair @ (stable*truth))/denom, drift=average(drift))
+            draws = dict(net=(pair @ (stable*truth))/denom, drift=average(drift),
+                         stable_rate=(pair @ (stable != 0))/pair.sum(axis=1),
+                         correct_both_rate=(pair @ (stable*truth > 0))/denom)
             passes = []
             for t, order in enumerate((a, b)):
                 status = order * truth
@@ -100,7 +132,15 @@ def compare(refs, scores, leaves):
                            distinct=len(set(v)), mean=float(v.mean()))
         gap = {k: estimate(v-draws["direct"][k]) for k, v in draws["link"].items()}
         results[key] = dict(**arms, link_minus_direct=gap)
+        if key == "gain":
+            # Post hoc: most linked ratings went from 4 to 5.
+            constant = average(abs(truth/100 - 1))
+            results["posthoc_plus_one"] = dict(
+                mae=estimate(constant),
+                link_minus_constant=estimate(draws["link"]["mae"] - constant),
+                direct_minus_constant=estimate(draws["direct"]["mae"] - constant))
     gap = results["gain"]["link_minus_direct"]
+    results["tied_gains"] = tied_gains(refs, scores, leaves)
     results["replication_screen"] = (gap["net"]["ci95"] is not None and gap["net"]["ci95"][0] > 0
                                      and gap["mae"]["point"] <= 0
                                      and all(gap[f"credit{t}"]["point"] > 0 for t in (0, 1)))

@@ -1,10 +1,10 @@
 # Partial census of completed study records
 
-## Reservation chain and ten recent runs
+## Reservation chain and eleven recent runs
 
-The [new snapshot](capacity-prefix.json) covers **5,471 reservation
-records**, positions 35–5505 across 98 study directories. These are not
-5,471 completed judgments. Every consecutive predecessor hash matches.
+The [new snapshot](capacity-prefix.json) covers **5,647 reservation
+records**, positions 35–5681 across 99 study directories. These are not
+5,647 completed judgments. Every consecutive predecessor hash matches.
 Position 35 also links to the separate position 34 commit and its intent.
 That commit says `COMMITTED_NO_PROVIDER`; it does not establish what
 happened after allocation. Positions 1–33 are outside this check.
@@ -21,10 +21,11 @@ happened after allocation. Positions 1–33 are outside this check.
 | [Imagery swap](../hbq-imagery-swap-v1/README.md) | 5402–5417 | 16 | 16 |
 | [Imagery inference](../hbq-imagery-bridge-v1/README.md) | 5418–5457 | 40 | 24 |
 | [Same-object imagery](../hbq-imagery-feature-v1/README.md) | 5458–5505 | 48 | 24 |
+| [Italian metaphor context](../literary-metaphor-context-v1/README.md) | 5506–5681 | 176 | 88 |
 
-The 590 locally completed positions have 590 distinct recorded sessions
-but only 479 distinct response byte strings and 319 distinct prompt hashes.
-271 prompts occurred twice; 48 occurred once. The two 123-call runs share
+The 766 locally completed positions have 766 distinct recorded sessions
+but only 651 distinct response byte strings and 407 distinct prompt hashes.
+359 prompts occurred twice; 48 occurred once. The two 123-call runs share
 their prompts. Content deduplication would discard planned observations.
 The two 123-call runs include 82 six-question CWR requests with 466 YES,
 10 NO and 16 not applicable answers. These 492 answers are not 492 calls.
@@ -36,14 +37,16 @@ automatic resend or releases capacity. A marker need not identify a
 failed position or represent exactly one failure. Do not add these counts
 to the six overlays below: historical studies may overlap.
 
-Run `python -B capacity_prefix.py PRIVATE_STUDY_ROOT IMAGERY_PROJECTIONS`
+Run `python -B capacity_prefix.py PRIVATE_STUDY_ROOT IMAGERY_PROJECTIONS METAPHOR_PROJECTION_JSON`
 with the retained inputs. The [reader](capacity_prefix.py) checks direct
 non-fixture study directories, numbered capacity files in range and
 one-level hold markers in those directories. A changed snapshot fails
 closed. The recent join checks terminal and response commitments, schema
 bytes, admission or completion markers and recorded Sol/high sessions.
-For the final three runs it checks the public slots, prompt hashes
+For positions 5402–5505 it checks the public slots, prompt hashes
 and projected scores against saved reservations and response files.
+For 5506–5681 it checks the corresponding private projection against
+all 88 direct judgments and 88 sets of four answers.
 A separate traversal of saved response files matched session, byte,
 prompt-frequency and verdict totals. This relies on prior study-specific
 replays; it does not reauthenticate providers, establish current scoring

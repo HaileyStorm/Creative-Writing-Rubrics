@@ -23,6 +23,7 @@ STUDIES = {
     5402: ("imagery_swap", 16, "62b28f0c13f8692bd20ee786fc5f4919f92d533d5faa751a864d652631e35440"),
     5418: ("imagery_bridge", 40, "1fecee1d254716d447ca8d2fb5c3fb3f6676d6d60a26636c45a57244cb2f8957"),
     5458: ("imagery_feature", 48, "9f3110b81e1ca8a972514eb352c51bd360308807100a2d66e6e390740705b6cb"),
+    5506: ("metaphor_context", 176, "ca0851e5860366986a3bda9531d06d25687a371f4d94e2503f64c4ddb6039780"),
 }
 LAST = max(first+n-1 for first, (_,n,_) in STUDIES.items())
 
@@ -68,7 +69,10 @@ def inventory(root):
             links[key] += 1
     need(digest("".join(lines[:5401-35+1]).encode()) == PREFIX, "Historical reservation snapshot changed")
     snapshot = digest("".join(lines).encode())
-    need(snapshot == "48f29aa1d9ec1a177ca7161e69fb8923c7ad359cf8aa8e2114b8675825ec3be6",
+    need(digest("".join(lines[:5505-35+1]).encode()) ==
+         "48f29aa1d9ec1a177ca7161e69fb8923c7ad359cf8aa8e2114b8675825ec3be6",
+         "Imagery reservation snapshot changed")
+    need(snapshot == "8f46e28000b9203ff17bf9782a05e2e6282f23e4f7013045c606559f269dde46",
          "Extended reservation snapshot changed")
     anchor = root/"psychdepth-after-two-stops-20261204/cases005-061-v1/capacity34/allocation"
     commit = read(anchor/"commit.json", records[35][3]["prior_commit_sha256"])
@@ -127,7 +131,7 @@ def public_scores(name, pin, count):
     return data
 
 
-def recent(records, projections):
+def recent(records, projections, metaphor_path):
     sessions, prompts, messages, output = set(), Counter(), Counter(), {}
     for first,(name,n,pin) in STUDIES.items():
         folder = records[first][0].parent
@@ -137,7 +141,11 @@ def recent(records, projections):
              and terminal["old_positions_released"] is False, "Unexpected terminal state")
         end = records[first+n-1][1]
         is_image = first in IMAGES
-        public = public_scores(name,pin,n) if first >= 5402 else None
+        if name == "metaphor_context":
+            scores = read(metaphor_path, "62a83e7d4e11fe08a6a3f5ea7b9cc2c7d233122f5b5e785899875b127b471cba")
+            need(scores["terminal_sha256"] == pin and len(scores["rows"]) == n, "Different metaphor replay")
+        else:
+            scores = public_scores(name,pin,n) if first in (5402, 5418, 5458) else None
         if is_image:
             file, commitment = IMAGES[first]
             projection = read(projections/file,commitment)
@@ -179,13 +187,13 @@ def recent(records, projections):
             path = cwd/"responses/batch-0001.attempt-0001.message.json"
             need((cwd/a["path"]).resolve() == path.resolve() and path.stat().st_size == a["bytes"]
                  and digest(path.read_bytes()) == response == a["sha256"], "Response mismatch")
-            if public:
-                row = public["rows"][offset]
+            if scores:
+                row = scores["rows"][offset]
                 value = json.loads(path.read_bytes())
                 value.pop("reason",None)
-                need(public["plan"] == r["plan_sha256"] and row["slot"] == r["slot"]
+                need(scores["plan"] == r["plan_sha256"] and row["slot"] == r["slot"]
                      and row["prompt_sha256"] == r["prompt_sha256"] and row["result"] == value,
-                     "Published score does not match receipt")
+                     "Projected score does not match receipt")
                 arms[r["slot"][-1]] += 1
             sessions.add(session)
             messages[response] += 1
@@ -200,4 +208,5 @@ def recent(records, projections):
 
 if __name__ == "__main__":
     rows, summary = inventory(Path(sys.argv[1]))
-    print(json.dumps(dict(prefix=summary,recent=recent(rows,Path(sys.argv[2]))),indent=2,sort_keys=True))
+    print(json.dumps(dict(prefix=summary,recent=recent(rows,Path(sys.argv[2]),Path(sys.argv[3]))),
+                     indent=2,sort_keys=True))
