@@ -141,6 +141,30 @@ private study directories containing `prepared-v1` and respectively
 matched run and verdict commitment, story and title bytes, and all published
 state transitions. It needs no human ratings or provider calls.
 
+## Did opposing answers cite the same passage?
+
+Of 84 matched questions, **four** switched between YES and NO across
+three stories, two in each direction. One conflict cited separate
+passages. Another cited passages with different boundaries but at least
+half their combined byte span in common. Neither had an exact shared
+span. The other two conflicts lacked a located artifact quote on at
+least one side. These are missing comparisons, not separate passages.
+The three remaining changes were NO to CANNOT_ASSESS twice and NO to
+NOT_APPLICABLE once. They do not count as opposing judgments.
+
+We replayed the editorial findings view with `--conflict-evidence` and
+source locations in both reading orders. The same four relations were
+reported in both directions and matched a separate byte-offset count.
+Only story quotes count here; titles are checked for ambiguous matches.
+This verifies the display on these records, not which reading is correct
+or whether editing improves the story.
+
+Run `python -B conflicts.py FIRST_STUDY REPEAT_STUDY REGISTRY BUNDLES`
+with the historical catalog and the same roots used for the passage
+analysis. The [reproducer](conflicts.py) rebuilds the compiled bundle,
+checks it against each run, and reports [aggregate counts](conflicts.json)
+without emitting passages, questions or individual results. No new grades.
+
 ## Would a repeat help decide which rankings to show?
 
 A post-hoc decision analysis displays a ranking only if both passes give the same strict order. On the 45 pairs whose reader means differ, the two-pass canonical, confidence-projection and direct gates respectively show **30 correct / 4 wrong / 11 withheld**, **39 / 5 / 1**, and **38 / 6 / 1**. Withheld rankings are not counted as correct.

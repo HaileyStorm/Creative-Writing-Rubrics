@@ -281,6 +281,11 @@ the passage labels below, regardless of reading order. In JSON,
 and `yes` and their `relation`. Later YES details appear under
 `conflict_yes_evidence`, later NO details under `repeat_no_evidence`.
 A shared passage may still support different interpretations.
+In [four recorded coherence conflicts](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/main/evaluation-results/hbq-cohesentia-repeatability-20261215#did-opposing-answers-cite-the-same-passage),
+one pair of readings cited separate passages and one cited overlapping
+passages. In the other two, at least one reading lacked a located quote.
+When the comparison is unavailable, read the notes and surrounding text
+before deciding whether the readings address the same issue.
 
 Add `--repeat-evidence` to inspect the passages behind later NO judgments
 alongside the primary evidence. This can expose additional private text.

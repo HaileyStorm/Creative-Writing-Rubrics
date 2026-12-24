@@ -1,0 +1,21 @@
+{
+  "affected": 3,
+  "conflicts": {
+    "disjoint": 1,
+    "overlap": 1,
+    "unavailable": 2
+  },
+  "orders_checked": 2,
+  "run_and_verdict_sha256": "321e869038f6a07f3db0108e7cc2ab11476a5459a6b90c184673f10055fdd237",
+  "stories": 12,
+  "transitions": {
+    "CANNOT_ASSESS->CANNOT_ASSESS": 2,
+    "NO->CANNOT_ASSESS": 2,
+    "NO->NO": 13,
+    "NO->NOT_APPLICABLE": 1,
+    "NO->YES": 2,
+    "NOT_APPLICABLE->NOT_APPLICABLE": 6,
+    "YES->NO": 2,
+    "YES->YES": 56
+  }
+}

@@ -1,0 +1,80 @@
+"""Check the conflict view on retained CoheSentia readings without publishing source text."""
+from collections import Counter
+from hashlib import sha256
+import json
+from pathlib import Path
+import sys
+
+from passages import PIN, index, read, overlap
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]/"src"))
+from hbqrs.core import compile_bundle, load_modules, load_bundles, resolve_bundle
+from hbqrs.editorial_findings import compare_readings, format_findings
+
+
+def classify(x, y):
+    left, right = ({s for s in spans if s[0] == 0} for spans in (x,y))
+    if not left or not right:
+        return "unavailable"
+    if left == right:
+        return "same_set"
+    if left & right:
+        return "same_span"
+    shared = overlap(left,right)
+    return "overlap" if shared >= .5 else "small_overlap" if shared else "disjoint"
+
+
+def analyze(first, repeat, registry, bundles):
+    modules = load_modules(registry)
+    bundle = resolve_bundle(load_bundles(bundles), "research.idest_comprehensibility_v1")
+    a = index(first, "live-cohesentia-v1")
+    b = index(repeat, "live-repeatability-v1")
+    digest = sha256()
+    counts, states = Counter(), Counter()
+    affected = 0
+    for story in sorted(b):
+        records = [a[story], b[story]]
+        original, later = [read(record, digest, Counter()) for record in records]
+        directory = records[0][0]
+        sources = {"artifact": (directory/"story.txt").read_bytes(),
+                   "context:1": (directory/"title.txt").read_bytes()}
+        runs = [(json.loads(raw), [json.loads(line) for line in path.read_bytes().splitlines()])
+                for _,raw,path in records]
+        contract = (directory/"contract.json").read_bytes()
+        if sha256(contract).hexdigest() != runs[0][0]["configuration"]["task_contract"]["sha256"]:
+            raise ValueError("Task contract changed")
+        compiled = compile_bundle(modules, bundle, task_contract=json.loads(contract))
+        expected = {}
+        for q,(x,left) in original.items():
+            y,right = later[q]
+            states[x+"->"+y] += 1
+            if {x,y} == {"YES","NO"}:
+                expected[q] = classify(left,right)
+        affected += bool(expected)
+        counts.update(expected.values())
+        for order in (runs, runs[::-1]):
+            report = compare_readings(compiled, order, conflict_evidence=True, source_bytes=sources)
+            text = format_findings(report)
+            observed = {}
+            for row in report["findings"]:
+                q = row["question_id"]
+                details = row.get("conflict_passage_comparisons", [])
+                if q not in expected:
+                    if details or "conflict_yes_evidence" in row or "repeat_no_evidence" in row:
+                        raise ValueError("Unrelated later evidence")
+                    continue
+                pair, = details
+                no = row["reading_states"].index("NO")+1
+                if (pair["first_no"],pair["yes"]) != (no,3-no):
+                    raise ValueError("Reading attribution differs")
+                observed[q] = pair["relation"]
+            if observed != expected or text.count("Artifact quotes for NO reading ") != len(expected):
+                raise ValueError("Conflict view differs from independent span count")
+    if digest.hexdigest() != PIN:
+        raise ValueError("Run or verdict history changed")
+    return dict(stories=len(b), affected=affected, transitions=states, conflicts=counts,
+                run_and_verdict_sha256=PIN, orders_checked=2)
+
+
+if __name__ == "__main__":
+    print(json.dumps(analyze(*map(Path,sys.argv[1:])),sort_keys=True,indent=2))
