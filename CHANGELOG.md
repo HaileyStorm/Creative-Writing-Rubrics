@@ -1,10 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.4.12 — 2026-12-23
 
 - Add `compare_repeat_orders` to distinguish stable correct rankings from stable mistakes, with ties, missing references, drift and endpoint counts.
-
 - Add `--conflict-evidence` to show both sides of YES/NO disagreements in repeated editorial findings. With `--artifact`, compare each YES citation set to the first NO's located passages.
+- Expand the source comparison to 86 repeatability rows, including 60 with net stable reader agreement. Report shared errors across judges, novel-excerpt coverage limits and failed transfer to caption object grounding. HBQ-RS 1.2.1 scoring is unchanged.
 
 ## 1.4.11 — 2026-12-23
 
