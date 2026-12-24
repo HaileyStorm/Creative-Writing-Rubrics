@@ -150,6 +150,44 @@ The same-strategy PDS advantage stays positive when omitting any one premise (+.
 
 Effect and mechanics are observed domain points divided by nominal points from the original full assessment. They omit overall penalties and can differ in applicability. Their separation suggests that an overall craft score can hide information relevant to readers' experience. Mechanics by itself is a poor proxy for psychological depth; this does not demonstrate that removing mechanics improves general writing assessment. The effect domain also trails length on the same-strategy subset. A future comparison should match strategy and account for length before interpreting a difference as psychological insight.
 
+## Matching strategy and length together
+
+Balanced looks more promising when the stories are close in length.
+On the **12 closest qualifying pairs** it beat word count by .2875
+[.0625, .5625]. Widening the window to 20% cut that lead to .1315
+[−.0407, .3241]. Neither window established an advantage over full CWR.
+Without a length restriction, balanced trailed words on the 47 same-strategy
+pairs (.5747 vs .6370). Which stories qualify matters.
+
+| Predictor | Within 10%: credit (tied slots / 60) | Within 20%: credit (tied slots / 110) |
+|---|---:|---:|
+| Balanced | .7250 (5) | .6352 (20) |
+| Full CWR | .5375 (0) | .5000 (0) |
+| Effect | .6125 (10) | .5796 (20) |
+| Adapted PDS | .5563 (20) | .5704 (30) |
+| Word count | .4375 (0) | .5037 (0) |
+| Other four readers | .7083 (1) | .6537 (3) |
+
+Balanced minus full CWR was +.1875 [−.0125, .4375] and +.1352
+[−.0389, .3111]. Omitting one premise at a time kept those differences
+positive (.1286–.2143 and .1021–.1604). That sensitivity does not
+capture variation across readers. The peer comparison uses the other
+four readers' mean composite, excluding the reader being predicted.
+
+We applied the [earlier length windows](../psychdepth-length-matched-20261217/README.md)
+within premise and strategy: the count difference divided by the longer
+count must be at most 10% or 20%. The smaller set spans 20 stories and
+8 premises; the larger includes it and spans 31 stories, 22 pairs and
+9 premises. Only one pair in each set also matches generator. The five
+readers tied on 2 and 6 slots respectively. Ties on either side earn half;
+average within premise, then equally across represented premises.
+
+Run `python -B matched.py VISUAL_ROOT` for the [aggregate](matched.json).
+The [analysis](matched.py) uses the crossed draws described below,
+holding the peer predictions fixed when resampling target readers.
+These are post-hoc subsets with overlapping stories, no matched repeat
+grades and no new labels. Keep balanced experimental.
+
 ## Scope and reproduction
 
 The [aggregate](strategy-v2.json) includes all comparator ties, paired intervals, leave-one-premise ranges and input commitments. The [analyzer](analyze.py) uses the 51-story current-runtime development subset (51/61 stories, 110/158 planned pairs, 550/790 reader slots). It checks source identities and original prediction and score hashes, decodes ratings only for the selected story IDs, and reproduces both original overall CWR and PDS composite credits. Word count uses Unicode word runs after case folding. No stories or individual ratings are distributed. From the folder containing the script, with Python and NumPy and an unused output path:

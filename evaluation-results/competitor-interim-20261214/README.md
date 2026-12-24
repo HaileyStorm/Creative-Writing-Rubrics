@@ -112,6 +112,11 @@ The [individual-reader extension](../hbq-poetry-confidence-reader-expansion-2026
 
 On [47 same-strategy PsychDepth pairs](../psychdepth-strategy-20261223/README.md), CWR scored .506 against five readers, versus .621 for adapted PDS and .637 for word count. These are retrospective comparisons on previously opened data; no scoring change follows.
 
+On [12 pairs also within 10% in length](../psychdepth-strategy-20261223/README.md#matching-strategy-and-length-together),
+balanced scored .725, full CWR .538 and words .438. At 20% (22 pairs),
+the scores were .635, .500 and .504. Both balanced-minus-CWR ranges
+included zero. These overlapping subsets lack matched repeat grades.
+
 On [51 stories with each premise held out in turn](../psychdepth-strategy-20261223/README.md#can-the-focused-scores-predict-the-reader-scale),
 pooling twelve answers reduced reader-scale MAE to .467 versus .535
 for full CWR, .522 for the training mean, .500 for words and .468 for
