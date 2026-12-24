@@ -1,0 +1,10 @@
+{
+  "coverage": {
+    "captions": 5000,
+    "matched": 56757,
+    "tokens": 61777
+  },
+  "images": 1000,
+  "norms": "445d363fb1f9f3e50b86d88e2f46cdc9a22b5dd8a713ce4e7be2a773d57f43c5",
+  "predictions": "86ff0cf89346cf39ca785374ffe7f0bba5497c8a1f9ec7f5eff507104343309b"
+}
