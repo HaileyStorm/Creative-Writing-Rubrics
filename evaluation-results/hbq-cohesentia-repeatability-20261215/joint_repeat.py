@@ -41,6 +41,12 @@ def analyze(repeat, plan, first, reference):
     pair_w = w[:,a]*w[:,b]
     totals = pair_w.sum(axis=1)
     ref_total = pair_w[:,strict].sum(axis=1)
+    ceiling = np.array([r["stratum"] == "ceiling" for r,_ in cases])
+    masks = {"ceiling": ceiling[a] & ceiling[b], "below": ~ceiling[a] & ~ceiling[b],
+             "across": ceiling[a] != ceiling[b]}
+    strata = {key: dict(pairs=int(mask.sum()), strict=int((mask & strict).sum()), methods={})
+              for key,mask in masks.items()}
+    draws_by_group = {key: {} for key in masks}
     observed = json.loads((HERE/"aggregate.json").read_bytes())
     out, estimates = {}, {}
     for name in ("canonical","projection","direct"):
@@ -55,6 +61,24 @@ def analyze(repeat, plan, first, reference):
                           "exact_ceiling":scores.count(100), "near_ceiling":sum(x>=90 for x in scores),
                           "ties":int(sum(directions==0)), "distinct":len(set(scores))}
         l,r = orders
+        margin = np.where(l == r, l*truth, 0)
+        for key, mask in masks.items():
+            use = mask & strict
+            weights = pair_w[:,use]
+            counts = weights.sum(axis=1)
+            keep = counts > 0
+            values = margin[use]
+            sample = (weights @ values)[keep]/counts[keep]
+            draws_by_group[key][name] = sample
+            strata[key]["methods"][name] = dict(
+                right=int(sum(values == 1)), wrong=int(sum(values == -1)),
+                reversed=int(sum((l*r < 0) & use)),
+                tied_once=int(sum(((l==0) != (r==0)) & use)),
+                tied_twice=int(sum((l==0) & (r==0) & use)),
+                first=float(.5+.5*(l[use]*truth[use]).mean()),
+                second=float(.5+.5*(r[use]*truth[use]).mean()),
+                net=float(values.mean()), undefined=int(sum(~keep)),
+                ci95=np.percentile(sample,[2.5,97.5]).tolist())
         categories = Counter("both_tied" if x==y==0 else "same_direction" if x==y else
                              "direction_to_tie" if y==0 else "tie_to_direction" if x==0 else "reversed"
                              for x,y in zip(l,r))
@@ -74,6 +98,7 @@ def analyze(repeat, plan, first, reference):
         metric("absolute_drift",drift,w,w.sum(axis=1))
         metric("same_strict_order",((l==r)&(l!=0)).astype(int),pair_w,totals)
         metric("reversal",(l*r<0).astype(int),pair_w,totals)
+        metric("net_stable",margin[strict],pair_w[:,strict],ref_total)
         for label, values in {
             "correct_both":(l==truth)&(r==truth), "wrong_both":(l==-truth)&(r==-truth),
             "first_credit":.5+.5*l*truth, "second_credit":.5+.5*r*truth,
@@ -87,7 +112,13 @@ def analyze(repeat, plan, first, reference):
             other, paired = estimates[y][k]
             differences[x+"_minus_"+y][k] = dict(point=point-other,
                                                   ci95=np.percentile(draws-paired,[2.5,97.5]).tolist())
-    return dict(stories=12,pairs=len(pairs),strict_reader_pairs=int(strict.sum()),methods=out,
+    for key, samples in draws_by_group.items():
+        methods = strata[key]["methods"]
+        strata[key]["net_differences"] = {
+            x+"_minus_"+y: dict(point=methods[x]["net"]-methods[y]["net"],
+                                ci95=np.percentile(samples[x]-samples[y],[2.5,97.5]).tolist())
+            for x,y in combinations(out,2)}
+    return dict(stories=12,pairs=len(pairs),strict_reader_pairs=int(strict.sum()),methods=out,strata=strata,
                 differences=differences,inputs=PINS,seed=20261223,draws=len(w),numpy=np.__version__)
 
 

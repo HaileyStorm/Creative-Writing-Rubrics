@@ -9,7 +9,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 PINS = {
     "literary-metaphor-context-v1/comparison.json": "dcf52d477b84a9e4350954445102c94bdc811913175049fd8ca79644c6290a03",
-    "hbq-cohesentia-repeatability-20261215/joint-repeat.json": "58dbfb59162b04736d8fe2be5796c8535e5e0e65dbbeccda56b80e1a4f2175e4",
+    "hbq-cohesentia-repeatability-20261215/joint-repeat.json": "ba4ebe563462dd182ccdf1d9fff12a7d75e8f4afd315fd85a1f5f3ac5b1dbd93",
     "hbq-multisample-human-direction-v1/rank-stability.json": "85a909e82e8c2feec68305adca294d8133fc7844e890876b12e4bd0419f49f1e",
     "hbq-multisample-human-direction-v1/two-pass.json": "306a9608c8f387ed1f4bad013bb8b8939c8885d004e82b1d9bb5e23a564bbbaf",
     "hbq-poetry-native-descriptive-20261101/matched-ranks.json": "e7236cda0d7dd18f8cb414cf4093da76d9ac71295a94fed7d1b614b4634f97b4",
@@ -52,7 +52,7 @@ def row(source,study,cohort,method,design,planned,n,count,floor,ceiling,trials,
         margin = (human["correct_both"]-human["wrong_both"])/human["strict_reader_rank_trials"]
         result["net_stable"] = margin
         if net is not None:
-            if not isclose(margin, net["point"], abs_tol=1e-12):
+            if not isclose(margin, net["point"] if "point" in net else net["mean"], abs_tol=1e-12):
                 raise ValueError("Stable reader margin differs: "+method)
             result.update(net_low=net["ci95"][0], net_high=net["ci95"][1],
                           net_undefined_draws=net["undefined"])
@@ -153,7 +153,8 @@ def rows():
                                         x["same_strict_order"]["ci95"],x["correct_both"]["ci95"]),
                   reader_trials=h,credit_first_or_mean=x["first_credit"]["mean"],
                   credit_repeat=x["second_credit"]["mean"],strict_reader_rank_trials=h,
-                  correct_both=round(h*x["correct_both"]["mean"]),wrong_both=round(h*x["wrong_both"]["mean"]))
+                  correct_both=round(h*x["correct_both"]["mean"]),wrong_both=round(h*x["wrong_both"]["mean"]),
+                  net=x["net_stable"])
     cohorts = load(single)["cohorts"]
     means = load(double)["cohorts"]
     focused = load(depth)["cohorts"]

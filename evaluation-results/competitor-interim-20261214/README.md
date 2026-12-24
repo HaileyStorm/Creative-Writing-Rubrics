@@ -289,7 +289,7 @@ metrics. Zero net can also mean equal numbers right and wrong.
   each reading. They reuse the original imagery grades. For cited word
   count, endpoint and percentage drift fields are blank because there is
   no common upper bound. Raw mean drift was 1.13 and .29 words respectively.
-- Net is available in 60 rows. For 21, `net_low` and `net_high` give
+- Net is available in 60 rows. For 24, `net_low` and `net_high` give
   paired bootstrap percentiles from the source, with undefined resamples
   counted in `net_undefined_draws`. We do not subtract marginal interval
   endpoints to invent missing net ranges.
@@ -317,6 +317,12 @@ CoheSentia stories, canonical CWR never reversed a pair, but tied 15 pairs
 twice and lost seven more strict orders. Direct coherence preserved 63 strict
 orders versus 44 for CWR. The confidence projection preserved 61 and matched
 readers on both passes for one more pair than direct. Its scores moved more.
+
+On the [nine strict pairs inside the first-pass ceiling group](../hbq-cohesentia-repeatability-20261215/README.md#where-did-the-stable-gain-come-from),
+confidence and direct agreed with each other twice on every pair, including
+one shared error. Below the ceiling confidence and canonical CWR made the
+same six correct and three incorrect choices twice. Overall confidence
+minus direct net stable was +.044 [−.146, .364].
 
 | CoheSentia method | Human credit, first → repeat | Correct both / 45 | Strict order retained / 66 | Reversed | Tied twice / became tied / broke tie | Mean absolute drift [95% range] | Exact / near ceiling, first → repeat |
 |---|---:|---:|---:|---:|---:|---:|---:|

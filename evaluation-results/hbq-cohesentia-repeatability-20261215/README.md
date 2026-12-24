@@ -67,6 +67,37 @@ Run `python -B joint_repeat.py FIRST_STUDY REPEAT_STUDY NEW_OUTPUT.json`
 with NumPy and the private study directories containing the four inputs
 identified by the alignment analysis above. No source prose is required.
 
+## Where did the stable gain come from?
+
+Seven of the eight extra net correct orders for confidence over CWR
+came from pairs of stories that **both scored 100 on the first CWR pass**.
+On the nine such pairs with different reader means, direct and confidence
+gave the same order both times, including one shared mistake. Below the
+ceiling, confidence reproduced all three persistent CWR mistakes. A
+separate enumeration of the ordered pairs confirmed the shared errors.
+
+| First CWR scores | Strict reader pairs / all | CWR right / wrong twice | Confidence | Direct | Confidence minus CWR net [95%] |
+|---|---:|---:|---:|---:|---:|
+| Both 100 | 9 / 15 | 0 / 0 | 8 / 1 | 8 / 1 | +.778 [.333, 1] |
+| Both below 100 | 9 / 15 | 6 / 3 | 6 / 3 | 6 / 2 | .000 [.000, .000] |
+| One of each | 27 / 36 | 24 / 1 | 25 / 1 | 24 / 3 | +.037 [.000, .214] |
+
+Net is (right twice − wrong twice) divided by all strict reader pairs
+in the row. CWR tied twice on all nine ceiling pairs and changed two
+wrong orders into ties across groups. Direct reversed one below-ceiling
+pair and confidence reversed one cross-group pair. Other reversals in
+the full table occurred on reader ties.
+
+Overall net was .578 [.222, 1] for CWR, .756 [.375, 1] for confidence
+and .711 [.273, 1] for direct. The paired confidence advantage was
++.178 [.000, .282] over CWR and +.044 [−.146, .364] over direct.
+These post-hoc results do not establish a general gain. Selection by
+first score forces CWR to tie initially inside the ceiling group.
+Of the 10,000 stratified story draws above, 845 lacked a strict reader
+pair inside the ceiling group and 882 lacked one below it. We excluded
+those draws only from the affected row. A zero-width range reflects
+identical outcomes on these pairs, not certainty about new stories.
+
 ## Do recurring criticisms point to the same passage?
 
 All 13 recurring NOs cited overlapping text, but only six repeated the

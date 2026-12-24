@@ -22,6 +22,13 @@
         ],
         "point": -0.09999999999999998
       },
+      "net_stable": {
+        "ci95": [
+          -0.36170212765957444,
+          0.1951219512195122
+        ],
+        "point": -0.13333333333333341
+      },
       "reversal": {
         "ci95": [
           -0.06666666666666667,
@@ -73,6 +80,13 @@
         ],
         "point": -0.09999999999999998
       },
+      "net_stable": {
+        "ci95": [
+          -0.28205128205128205,
+          0.0
+        ],
+        "point": -0.1777777777777778
+      },
       "reversal": {
         "ci95": [
           -0.1,
@@ -123,6 +137,13 @@
           0.18181818181818177
         ],
         "point": 0.0
+      },
+      "net_stable": {
+        "ci95": [
+          -0.14634146341463405,
+          0.36363636363636365
+        ],
+        "point": 0.0444444444444444
       },
       "reversal": {
         "ci95": [
@@ -188,6 +209,14 @@
         "undefined": 0
       },
       "maximum_drift": 14.5511,
+      "net_stable": {
+        "ci95": [
+          0.2222222222222222,
+          1.0
+        ],
+        "mean": 0.5777777777777777,
+        "undefined": 0
+      },
       "pair_orders": {
         "both_tied": 15,
         "direction_to_tie": 7,
@@ -270,6 +299,14 @@
         "undefined": 0
       },
       "maximum_drift": 5.0,
+      "net_stable": {
+        "ci95": [
+          0.2727272727272727,
+          1.0
+        ],
+        "mean": 0.7111111111111111,
+        "undefined": 0
+      },
       "pair_orders": {
         "direction_to_tie": 1,
         "reversed": 1,
@@ -353,6 +390,14 @@
         "undefined": 0
       },
       "maximum_drift": 10.659442724458204,
+      "net_stable": {
+        "ci95": [
+          0.3749107142857144,
+          1.0
+        ],
+        "mean": 0.7555555555555555,
+        "undefined": 0
+      },
       "pair_orders": {
         "both_tied": 3,
         "reversed": 2,
@@ -414,5 +459,229 @@
   "pairs": 66,
   "seed": 20261223,
   "stories": 12,
+  "strata": {
+    "across": {
+      "methods": {
+        "canonical": {
+          "ci95": [
+            0.375,
+            1.0
+          ],
+          "first": 0.8888888888888888,
+          "net": 0.8518518518518519,
+          "reversed": 0,
+          "right": 24,
+          "second": 0.9259259259259259,
+          "tied_once": 2,
+          "tied_twice": 0,
+          "undefined": 0,
+          "wrong": 1
+        },
+        "direct": {
+          "ci95": [
+            0.2727272727272727,
+            1.0
+          ],
+          "first": 0.8888888888888888,
+          "net": 0.7777777777777778,
+          "reversed": 0,
+          "right": 24,
+          "second": 0.8888888888888888,
+          "tied_once": 0,
+          "tied_twice": 0,
+          "undefined": 0,
+          "wrong": 3
+        },
+        "projection": {
+          "ci95": [
+            0.439714285714286,
+            1.0
+          ],
+          "first": 0.9259259259259259,
+          "net": 0.8888888888888888,
+          "reversed": 1,
+          "right": 25,
+          "second": 0.962962962962963,
+          "tied_once": 0,
+          "tied_twice": 0,
+          "undefined": 0,
+          "wrong": 1
+        }
+      },
+      "net_differences": {
+        "canonical_minus_direct": {
+          "ci95": [
+            -0.2857142857142857,
+            0.5185185185185186
+          ],
+          "point": 0.07407407407407407
+        },
+        "canonical_minus_projection": {
+          "ci95": [
+            -0.2142857142857143,
+            0.0
+          ],
+          "point": -0.03703703703703698
+        },
+        "projection_minus_direct": {
+          "ci95": [
+            -0.19999999999999996,
+            0.5833333333333333
+          ],
+          "point": 0.11111111111111105
+        }
+      },
+      "pairs": 36,
+      "strict": 27
+    },
+    "below": {
+      "methods": {
+        "canonical": {
+          "ci95": [
+            -1.0,
+            1.0
+          ],
+          "first": 0.6666666666666666,
+          "net": 0.3333333333333333,
+          "reversed": 0,
+          "right": 6,
+          "second": 0.6666666666666666,
+          "tied_once": 0,
+          "tied_twice": 0,
+          "undefined": 882,
+          "wrong": 3
+        },
+        "direct": {
+          "ci95": [
+            -0.8,
+            1.0
+          ],
+          "first": 0.7777777777777778,
+          "net": 0.4444444444444444,
+          "reversed": 1,
+          "right": 6,
+          "second": 0.6666666666666666,
+          "tied_once": 0,
+          "tied_twice": 0,
+          "undefined": 882,
+          "wrong": 2
+        },
+        "projection": {
+          "ci95": [
+            -1.0,
+            1.0
+          ],
+          "first": 0.6666666666666666,
+          "net": 0.3333333333333333,
+          "reversed": 0,
+          "right": 6,
+          "second": 0.6666666666666666,
+          "tied_once": 0,
+          "tied_twice": 0,
+          "undefined": 882,
+          "wrong": 3
+        }
+      },
+      "net_differences": {
+        "canonical_minus_direct": {
+          "ci95": [
+            -0.6,
+            0.0
+          ],
+          "point": -0.1111111111111111
+        },
+        "canonical_minus_projection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        },
+        "projection_minus_direct": {
+          "ci95": [
+            -0.6,
+            0.0
+          ],
+          "point": -0.1111111111111111
+        }
+      },
+      "pairs": 15,
+      "strict": 9
+    },
+    "ceiling": {
+      "methods": {
+        "canonical": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "first": 0.5,
+          "net": 0.0,
+          "reversed": 0,
+          "right": 0,
+          "second": 0.5,
+          "tied_once": 0,
+          "tied_twice": 9,
+          "undefined": 845,
+          "wrong": 0
+        },
+        "direct": {
+          "ci95": [
+            0.3333333333333333,
+            1.0
+          ],
+          "first": 0.8888888888888888,
+          "net": 0.7777777777777778,
+          "reversed": 0,
+          "right": 8,
+          "second": 0.8888888888888888,
+          "tied_once": 0,
+          "tied_twice": 0,
+          "undefined": 845,
+          "wrong": 1
+        },
+        "projection": {
+          "ci95": [
+            0.3333333333333333,
+            1.0
+          ],
+          "first": 0.8888888888888888,
+          "net": 0.7777777777777778,
+          "reversed": 0,
+          "right": 8,
+          "second": 0.8888888888888888,
+          "tied_once": 0,
+          "tied_twice": 0,
+          "undefined": 845,
+          "wrong": 1
+        }
+      },
+      "net_differences": {
+        "canonical_minus_direct": {
+          "ci95": [
+            -1.0,
+            -0.3333333333333333
+          ],
+          "point": -0.7777777777777778
+        },
+        "canonical_minus_projection": {
+          "ci95": [
+            -1.0,
+            -0.3333333333333333
+          ],
+          "point": -0.7777777777777778
+        },
+        "projection_minus_direct": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "pairs": 15,
+      "strict": 9
+    }
+  },
   "strict_reader_pairs": 45
 }
