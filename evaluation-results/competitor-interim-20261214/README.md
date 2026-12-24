@@ -198,6 +198,10 @@ In a [separate check with visible suggestions](../hbq-revision-targets-v1/README
 each feedback arm was the sole consistent improver twice on its own
 targets. On 13 of 31 targets neither edit consistently improved the
 original. On 12 targets both readings found the original already worked.
+On [seven poetry proposals](../hbq-revision-targets-v1/README.md#does-changing-the-quotation-predict-improvement)
+only the responding edit changed the exact quotation. None improved
+the issue in both display orders; four worsened it. Treat wording
+changes as evidence of editing, not of successful revision.
 
 The [harder 24-poem imagery test](../hbq-imagery-detail-cross-v1/README.md)
 passed four of six objects, below the five required. Clarity separated

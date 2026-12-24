@@ -1,0 +1,279 @@
+{
+  "exact": {
+    "clean": {
+      "cells": {
+        "both": {
+          "issues": 14,
+          "other_better": 9,
+          "other_changed": 2,
+          "other_level": 3,
+          "own_better": 9,
+          "own_changed": 2,
+          "own_level": 3
+        },
+        "neither": {
+          "issues": 6,
+          "other_better": 5,
+          "other_changed": 1,
+          "own_better": 6
+        },
+        "own": {
+          "gain_changed": 2,
+          "gain_neither": 9,
+          "issues": 11,
+          "other_changed": 1,
+          "other_level": 9,
+          "other_worse": 1,
+          "own_better": 2,
+          "own_changed": 2,
+          "own_level": 3,
+          "own_worse": 4
+        }
+      },
+      "discordant_roots": 5,
+      "gain_gap": 0.1,
+      "issues": 31,
+      "omit": [
+        0,
+        0.125
+      ]
+    },
+    "excerpt": {
+      "cells": {
+        "both": {
+          "issues": 4,
+          "other_better": 3,
+          "other_level": 1,
+          "own_better": 3,
+          "own_changed": 1
+        },
+        "neither": {
+          "issues": 7,
+          "other_better": 3,
+          "other_level": 4,
+          "own_better": 5,
+          "own_level": 2
+        },
+        "own": {
+          "gain_changed": 5,
+          "issues": 5,
+          "other_changed": 1,
+          "other_level": 4,
+          "own_better": 5
+        }
+      },
+      "discordant_roots": 3,
+      "gain_gap": 1,
+      "issues": 16,
+      "omit": [
+        1,
+        1
+      ]
+    },
+    "poem": {
+      "cells": {
+        "both": {
+          "issues": 8,
+          "other_better": 5,
+          "other_changed": 2,
+          "other_level": 1,
+          "own_better": 5,
+          "own_changed": 2,
+          "own_level": 1
+        },
+        "own": {
+          "gain_neither": 7,
+          "issues": 7,
+          "other_level": 7,
+          "own_changed": 1,
+          "own_level": 2,
+          "own_worse": 4
+        }
+      },
+      "discordant_roots": 4,
+      "gain_gap": 0,
+      "issues": 15,
+      "omit": [
+        0,
+        0
+      ]
+    },
+    "story": {
+      "cells": {
+        "both": {
+          "issues": 6,
+          "other_better": 4,
+          "other_level": 2,
+          "own_better": 4,
+          "own_level": 2
+        },
+        "neither": {
+          "issues": 6,
+          "other_better": 5,
+          "other_changed": 1,
+          "own_better": 6
+        },
+        "own": {
+          "gain_changed": 2,
+          "gain_neither": 2,
+          "issues": 4,
+          "other_changed": 1,
+          "other_level": 2,
+          "other_worse": 1,
+          "own_better": 2,
+          "own_changed": 1,
+          "own_level": 1
+        }
+      },
+      "discordant_roots": 1,
+      "gain_gap": 0.5,
+      "issues": 16,
+      "omit": null
+    }
+  },
+  "lexical": {
+    "clean": {
+      "cells": {
+        "both": {
+          "issues": 14,
+          "other_better": 9,
+          "other_changed": 2,
+          "other_level": 3,
+          "own_better": 9,
+          "own_changed": 2,
+          "own_level": 3
+        },
+        "neither": {
+          "issues": 7,
+          "other_better": 5,
+          "other_changed": 1,
+          "other_level": 1,
+          "own_better": 6,
+          "own_worse": 1
+        },
+        "own": {
+          "gain_changed": 2,
+          "gain_neither": 8,
+          "issues": 10,
+          "other_changed": 1,
+          "other_level": 8,
+          "other_worse": 1,
+          "own_better": 2,
+          "own_changed": 2,
+          "own_level": 3,
+          "own_worse": 3
+        }
+      },
+      "discordant_roots": 5,
+      "gain_gap": 0.1,
+      "issues": 31,
+      "omit": [
+        0,
+        0.125
+      ]
+    },
+    "excerpt": {
+      "cells": {
+        "both": {
+          "issues": 2,
+          "other_better": 2,
+          "own_better": 2
+        },
+        "neither": {
+          "issues": 7,
+          "other_better": 3,
+          "other_level": 4,
+          "own_better": 5,
+          "own_level": 2
+        },
+        "other": {
+          "gain_neither": 1,
+          "issues": 1,
+          "other_level": 1,
+          "own_changed": 1
+        },
+        "own": {
+          "gain_both": 1,
+          "gain_changed": 5,
+          "issues": 6,
+          "other_better": 1,
+          "other_changed": 1,
+          "other_level": 4,
+          "own_better": 6
+        }
+      },
+      "discordant_roots": 3,
+      "gain_gap": 0.7777777777777778,
+      "issues": 16,
+      "omit": [
+        0.6666666666666666,
+        1
+      ]
+    },
+    "poem": {
+      "cells": {
+        "both": {
+          "issues": 8,
+          "other_better": 5,
+          "other_changed": 2,
+          "other_level": 1,
+          "own_better": 5,
+          "own_changed": 2,
+          "own_level": 1
+        },
+        "neither": {
+          "issues": 1,
+          "other_level": 1,
+          "own_worse": 1
+        },
+        "own": {
+          "gain_neither": 6,
+          "issues": 6,
+          "other_level": 6,
+          "own_changed": 1,
+          "own_level": 2,
+          "own_worse": 3
+        }
+      },
+      "discordant_roots": 4,
+      "gain_gap": 0,
+      "issues": 15,
+      "omit": [
+        0,
+        0
+      ]
+    },
+    "story": {
+      "cells": {
+        "both": {
+          "issues": 6,
+          "other_better": 4,
+          "other_level": 2,
+          "own_better": 4,
+          "own_level": 2
+        },
+        "neither": {
+          "issues": 6,
+          "other_better": 5,
+          "other_changed": 1,
+          "own_better": 6
+        },
+        "own": {
+          "gain_changed": 2,
+          "gain_neither": 2,
+          "issues": 4,
+          "other_changed": 1,
+          "other_level": 2,
+          "other_worse": 1,
+          "own_better": 2,
+          "own_changed": 1,
+          "own_level": 1
+        }
+      },
+      "discordant_roots": 1,
+      "gain_gap": 0.5,
+      "issues": 16,
+      "omit": null
+    }
+  }
+}

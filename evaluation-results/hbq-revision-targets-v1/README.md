@@ -44,6 +44,46 @@ source directory to recount [the projected ratings](result.json).
 This is sensitivity to a swap across separate sessions, not an isolated
 position effect or a human assessment.
 
+## Does changing the quotation predict improvement?
+
+**Do not treat a rewritten quotation as proof that the editor fixed
+the issue.** Of 31 proposals on the eight clean drafts, both edits
+changed the exact quote on 14 and neither did on six. On the remaining
+11, only the edit responding to that critic changed the quotation.
+Those 11 let us compare changing and retaining the same wording on
+the same proposed issue. The rest of each edit could also differ.
+
+| Only one edit changed the wording | Issues | Changing edit: better / level / worse / mixed | Retaining edit: better / level / worse / mixed |
+|---|---:|---:|---:|
+| Stories (one draft) | 4 | 2 / 1 / 0 / 1 | 0 / 2 / 1 / 1 |
+| Poems (four drafts) | 7 | 0 / 2 / 4 / 1 | 0 / 7 / 0 / 0 |
+
+Better, level and worse require agreement in both display orders.
+Mixed means the rating changed with order. The difference in consistent
+gain rates was +.100 weighting the five contributing drafts equally,
+and 0 to +.125 omitting each in turn. Both gains came from one story.
+Conversely, where neither changed the quote, the responding edit still
+improved all six issues in both orders. An editor can address an issue
+elsewhere in the draft.
+
+For example, one edit replaced the period after “a window shines” with
+a comma and continued the sentence. Looking for the same consecutive
+case-folded words instead of the exact string moves that case to
+neither changed. The six remaining poetry cases had three consistent
+worsenings, two level judgments and one mixed result for the changing
+edit. All six retaining edits were level. This comparison cannot
+attribute harm to a punctuation mark or isolate the effect of editing
+one line. The judge saw each suggestion; the proposals and passages
+overlap. No human preference or fixed-order repeat is measured here.
+
+Run [quote_change.py](quote_change.py) with Python from this directory.
+It joins the [earlier wording check](../cwr-p5-quote-followthrough-20261216/README.md)
+to the order-swapped judgments by reconstructing the original prompts.
+The [counts](quote-change.json) use one row per issue, not per distinct
+string. A quote counts as changed if absent anywhere in the edit.
+The excerpt exception is separate. An independent recount from the
+published edits and both display positions verified the clean counts.
+
 ## Frozen question-specific diagnostic
 
 Unlike the [blind overall comparison](../hbq-revision-triples-v1/README.md),
