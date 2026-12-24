@@ -1,5 +1,33 @@
 # Does context make a literary metaphor more meaningful?
 
+## Development results
+
+Mean meaningfulness increased for **19 of 22** metaphors, stayed the
+same for one and fell for two. Average change was +0.897 points
+[+0.497, +1.146] on the 1–5 scale. Predicting no change had mean absolute
+error 0.945 [0.526, 1.219]. Neither condition had any exact or near
+endpoint means. The question for a context-aware judge is which
+expressions gain more, beyond simply predicting improvement everywhere.
+
+| Predictor of larger gain | Correct / tied / reversed | Credit [95% range] |
+|---|---:|---:|
+| More repetitions | 57 / 168 / 2 | .621 [.500, .709] |
+| Longer context | 119 / 5 / 103 | .535 [.352, .731] |
+| Shorter words | 107 / 3 / 117 | .478 [.321, .603] |
+| Constant | 0 / 227 / 0 | .500 [.500, .500] |
+
+Four of 231 pairs tied on human gain. **All repetition signal came from
+three passages by one author.** In a post-hoc check restricted to 43
+strict same-author pairs, recurrence got 15 right, tied 26 and reversed
+two. Remove that author and it ties every pair. Do not interpret .621
+as a transferable gain or recommend repeating words as a revision.
+These data cannot distinguish author, genre and passage effects reliably.
+
+Run `python -B analyze.py FILE.xlsx` with NumPy to regenerate the
+[development aggregate](development.json). The script checks the
+frozen manifest and selects development targets before converting the
+two score cells. No reserve scores were analyzed.
+
 ## Frozen development comparison
 
 [Bambini, Resta & Grimaldi (2014)](https://doi.org/10.1371/journal.pone.0105634)

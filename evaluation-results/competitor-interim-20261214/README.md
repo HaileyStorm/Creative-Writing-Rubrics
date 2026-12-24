@@ -28,6 +28,12 @@ preserved the intended contribution ranking on 3/4 fresh lines versus
 ceiling on 16/16 readings. The one extra distinction was about literal
 evidence; no human reference or general advantage follows.
 
+In [22 Italian literary metaphors](../literary-metaphor-context-v1/README.md),
+context increased reader-rated meaningfulness for 19. Repetition ranked
+the size of that change at .621 [.500, .709], but only three passages
+by one author contained repetitions. This is a deterministic control,
+not repeated grading or a measure of poetic effectiveness.
+
 With [the same object in each version](../hbq-imagery-feature-v1/README.md),
 the feature check favored the intended detail on both readings in 4/4
 contexts versus 1/4 for removal. Its role scores changed more often

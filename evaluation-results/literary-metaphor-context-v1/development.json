@@ -1,0 +1,100 @@
+{
+  "authors": 6,
+  "draws": 4000,
+  "human_ties": 4,
+  "inside": {
+    "ceiling": 0,
+    "floor": 0,
+    "near_ceiling": 0,
+    "near_floor": 0
+  },
+  "items": 22,
+  "mean_gain": {
+    "ci95": [
+      0.49727272727272726,
+      1.1464516129032258
+    ],
+    "point": 0.8972727272727273,
+    "undefined": 0
+  },
+  "methods": {
+    "brevity": {
+      "correct": 107,
+      "credit": {
+        "ci95": [
+          0.3214285714285714,
+          0.6032562695924774
+        ],
+        "point": 0.4779735682819383,
+        "undefined": 0
+      },
+      "reversed": 117,
+      "tied": 3
+    },
+    "constant": {
+      "correct": 0,
+      "credit": {
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "point": 0.5,
+        "undefined": 0
+      },
+      "reversed": 0,
+      "tied": 227
+    },
+    "length": {
+      "correct": 119,
+      "credit": {
+        "ci95": [
+          0.35185185185185186,
+          0.730593607305936
+        ],
+        "point": 0.5352422907488987,
+        "undefined": 0
+      },
+      "reversed": 103,
+      "tied": 5
+    },
+    "recurrence": {
+      "correct": 57,
+      "credit": {
+        "ci95": [
+          0.5,
+          0.7089639014231169
+        ],
+        "point": 0.6211453744493391,
+        "undefined": 0
+      },
+      "reversed": 2,
+      "tied": 168
+    }
+  },
+  "negative": 2,
+  "no_change_mae": {
+    "ci95": [
+      0.5256130952380953,
+      1.21875
+    ],
+    "point": 0.9454545454545454,
+    "undefined": 0
+  },
+  "outside": {
+    "ceiling": 0,
+    "floor": 0,
+    "near_ceiling": 0,
+    "near_floor": 0
+  },
+  "positive": 19,
+  "posthoc_recurrence": {
+    "nonzero_authors": 1,
+    "nonzero_items": 3,
+    "within_correct": 15,
+    "within_reversed": 2,
+    "within_tied": 26
+  },
+  "seed": 105634,
+  "strict": 227,
+  "unchanged": 1
+}
