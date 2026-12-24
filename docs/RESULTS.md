@@ -8,6 +8,21 @@ product test succeeded; `Negative` means a proposed claim or treatment failed;
 
 ## Recent reader and revision development evidence
 
+In [one six-chapter revision](../evaluation-results/hbq-chapter-sampling-v1/README.md),
+the rewrite gained 7.89 points globally but lost 2.22 on the chapter
+mean. Selecting three chapters independently in each draft reversed
+the chapter comparison in 69 of 400 combinations versus none of 20
+matched selections. These are recombinations of fixed judgments. The
+1.4.9 HTML scorecard shows how many eligible units a sample covers.
+
+Against [51 individual readers](../evaluation-results/hbq-graded-imagery-41-20261223/README.md#how-well-do-repeated-judgments-match-individual-readers)
+on 40 poems, direct vividness earned .574 and .581 on two readings;
+graded imagery earned .568 and .569. Other readers earned .6535 when
+predicting each reader's ordering. CWR's six questions never reversed
+an order, but tied twice on 22,004 of 26,014 strict reader comparisons.
+The [repeat index](../evaluation-results/competitor-interim-20261214/repeat-index.csv)
+now includes 69 rows. Compare methods within the same study and scope.
+
 The 1.4.8 source distribution includes the [second-source imagery test](../evaluation-results/hbq-chaudhuri-poetry-vividness-20261215/README.md#does-the-imagery-advantage-on-conflicting-rankings-transfer).
 On 84 poem pairs where reader imagery and appeal rankings opposed each
 other, confidence scored .679 versus .762 for direct vividness. It

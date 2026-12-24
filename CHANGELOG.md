@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.9 — 2026-12-23
+
+- Reject mismatched drafts, maps and chapter selections during report assembly. Only the opening unit can be excluded as front matter. The v4 verifier pins the updated producer; HBQ-RS 1.2.1 scoring is unchanged.
+- Show sampled versus eligible unit counts on every HTML scorecard with sampled results. Score bounds do not cover omitted chapters. Resume preserves verified earlier exports.
+- Expand the source distribution to 69 repeatability comparisons. Report how chapter selection changed a draft comparison and how repeated imagery judgments compared with 51 individual readers. Neither result supports changing scoring defaults.
+
 ## 1.4.8 — 2026-12-23
 
 - Label provisional chapters and show bounds for unobserved scores in local SVG charts. Resume recognizes an unchanged older chart without rewriting it.
