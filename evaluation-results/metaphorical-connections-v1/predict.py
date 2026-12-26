@@ -30,7 +30,7 @@ def development(path):
     return {str(i): r for i,r in enumerate(rows) if r["prompt"] in exposed.union(rest[:4])}
 
 
-def predict(path, folder):
+def scoring(folder):
     import numpy as np
     import onnxruntime as ort
     import tokenizers
@@ -59,6 +59,12 @@ def predict(path, folder):
     target_end = ids(".")
     if len(target_end) != 1:
         raise ValueError("Probe ending")
+    return score, dict(model=MODEL, tokenizer=TOKENIZER, threads=2, runtime=ort.__version__,
+                       tokenizers=tokenizers.__version__, numpy=np.__version__)
+
+
+def predict(path, folder):
+    score, metadata = scoring(folder)
     priors, out = {}, {}
     for i,r in development(path).items():
         body = r["poem"]
@@ -74,8 +80,7 @@ def predict(path, folder):
             result[key] = round(score(hidden,prompt,noun)-priors[noun], 6)
             result[key+"_visible"] = round(score(body,prompt,noun)-priors[noun], 6)
         out[i] = result
-    return dict(source=SOURCE, model=MODEL, tokenizer=TOKENIZER, threads=2, rows=out,
-                runtime=ort.__version__, tokenizers=tokenizers.__version__, numpy=np.__version__)
+    return dict(source=SOURCE, rows=out, **metadata)
 
 
 if __name__ == "__main__":
