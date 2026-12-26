@@ -471,7 +471,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 99 rows from seventeen public result files with Python 3.10+ in this directory:
+all 103 rows from eighteen public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
@@ -502,6 +502,12 @@ metrics. Zero net can also mean equal numbers right and wrong.
 - Synthetic imagery rows labeled “fixed context” compare two details
   for role (four contrasts) and each detail with the plain line for
   vividness (eight contrasts). Drift and endpoints cover all 12 poems.
+  The [sensory increment](../hbq-imagery-increment-v1/README.md) rows
+  compare two clues with two controls for role (eight contrasts) and
+  two detailed lines with a restatement for sensation (four contrasts).
+  The feature prompt measures precision; the increment prompt measures
+  what is newly sensed. Drift and endpoints cover all eight texts,
+  including the short clue not used in the sensory comparisons.
   Other synthetic imagery rows hold the image fixed across two contexts.
   Counts are per poem for drift and endpoints, per image for rank changes.
   Stable strict includes either direction. In the [ending swaps](../hbq-imagery-context-cross-v1/README.md)

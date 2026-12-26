@@ -25,6 +25,7 @@ PINS = {
     "hbq-cohesentia-repeatability-20261215/cap.json": "b161a6ebf2d14d7a890f6c85cc145a69ea4e9eb5863d43d2c04bc14832ac1ea3",
     "hbq-graded-imagery-41-20261223/anchor-strength.json": "afb6718f153f8b8061ae237cbf524aada6bdafe9f1c49b5916ad9cc853e87cc8",
     "hbq-control-imagery-transfer-v1/results.json": "93952daa93056729973a83f4474295d27c7587e6369a800e835b40d1ddf70fc6",
+    "hbq-imagery-increment-v1/results.json": "0a11749c859dce022a201283286a4d10ff2553dfea6303897916d1d30b15c3fb",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
@@ -142,9 +143,29 @@ def fixed_object(source):
             yield image_row(source, "fixed object", arm+" "+axis, "fixed context", values, orders, changes)
 
 
+def sensory_increment(source):
+    cells = {tuple(r["slot"]):r for r in load(source)["rows"]}
+    for arm in ("bridge", "increment"):
+        for axis in ("vivid", "role"):
+            pairs = {}
+            for b in range(2):
+                for i in range(4):
+                    x,y = [cells[t,b,i,arm] for t in (0,1)]
+                    if x["prompt_sha256"] != y["prompt_sha256"]:
+                        raise ValueError("Sensory increment prompt changed")
+                    pairs[b,i] = x["result"][axis], y["result"][axis]
+            # Both clues vs each control for role; both detailed lines vs restatement for vivid.
+            contrasts = ((0,1),(0,2),(3,1),(3,2)) if axis=="role" else ((0,1),(2,1))
+            orders = [tuple(x-y for x,y in zip(pairs[b,i],pairs[b,j]))
+                      for b in range(2) for i,j in contrasts]
+            yield image_row(source, "sensory increment", arm+" "+axis, "line substitutions",
+                            [v for pair in pairs.values() for v in pair], orders,
+                            [abs(x-y) for x,y in pairs.values()])
+
+
 def rows():
     (metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature,
-     spans,caps,anchors,controls) = PINS
+     spans,caps,anchors,controls,increment) = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -347,6 +368,9 @@ def rows():
                   reader_trials=h, credit_first_or_mean=report["first_credit"],
                   credit_repeat=report["repeat_credit"], strict_reader_rank_trials=h,
                   correct_both=outcomes["right_twice"], wrong_both=outcomes["wrong_twice"])
+
+
+    yield from sensory_increment(increment)
 
 
 if __name__=="__main__":
