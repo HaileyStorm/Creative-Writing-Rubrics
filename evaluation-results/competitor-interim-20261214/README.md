@@ -967,6 +967,11 @@ not reliably correct them. Confidence retained every repeated CWR
 success and error in both panels. Its additional distinctions need
 separate scrutiny.
 
+All 12 repeated imagery errors involved [one poem](../hbq-graded-imagery-41-20261223/README.md#how-many-poems-drive-the-repeated-mistakes).
+Omitting it also removed 27 repeated correct orders. The three alternatives
+shared 54 repeated errors, 23 involving a different single poem. Direct's
+net stable lead survived every single-poem omission on this fixed panel.
+
 These are descriptive counts on 45 strict reader pairs from 12 selected
 stories and 779 from 40 rated poems. Pairs share items. See the
 [story](../hbq-cohesentia-repeatability-20261215/README.md) and

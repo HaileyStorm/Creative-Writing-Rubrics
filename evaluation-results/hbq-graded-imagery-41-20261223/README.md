@@ -63,6 +63,49 @@ verified credits, rank partitions, drift means and both stable counts.
 See [aggregate estimates](repeat.json) and [length analysis](length_split.py)
 (the same four arguments as the [repeat analysis](REPEAT.md)).
 
+## How many poems drive the repeated mistakes?
+
+**All 12 repeated CWR errors involved one poem.** CWR ranked it below
+12 poems that readers rated lower on average. But CWR also correctly
+ordered it relative to 27 others twice. Omitting it removed 12 errors and 27
+successes, lowering net stable from .068 to .051. Both readings marked
+concrete imagery absent on that poem; only the first also flagged
+cliché. Neither an automatic score increase nor removing that question
+follows from this pattern.
+
+| Method | Right / wrong twice | Errors involving the most affected poem | Right / wrong twice without it | Net stable range omitting any one poem |
+|---|---:|---:|---:|---:|
+| CWR | 65 / 12 | 12 | 38 / 0 | .019 to .072 |
+| Direct | 386 / 152 | 27 | 378 / 125 | .284 to .342 |
+| Graded | 276 / 76 | 24 | 268 / 52 | .230 to .292 |
+| Confidence | 429 / 260 | 29 | 419 / 231 | .176 to .257 |
+
+The three alternatives most often missed on the **same other poem**.
+All three repeatedly reversed the reader order on 54 common pairs,
+23 involving that poem. Eight pairs were wrong twice for all four
+methods. Combining methods would not supply an independent correction
+on those pairs.
+
+For the 12 CWR errors, count only people who rated both poems.
+More sided against CWR than with it on 11 pairs; one split evenly.
+Of 612 reader–pair slots, 260 opposed CWR, 184 agreed, 142 tied and
+26 lacked a rating. These are repeated observations of 51 readers.
+On direct's 152 errors, the corresponding majority counts were 141
+against, 7 with and 4 tied; for graded, 68 / 5 / 3; for confidence,
+241 / 17 / 2. A majority of strict choices need not match a difference
+of means.
+
+For each of 40 omissions, keep the same remaining poems across methods
+and divide repeated correct minus repeated wrong by all remaining
+strict reader pairs. Direct led CWR by .212 to .273, graded by .019
+to .080 and confidence by .046 to .132. These are sensitivity ranges,
+not confidence intervals. They hold the readers fixed. The original
+paired uncertainty estimates still apply.
+
+Run [influence.py](influence.py) with the private study directory for
+[counts and ranges](influence.json). A separate matrix calculation
+verified majority counts, omission ranges and shared error counts.
+
 ## How well do repeated judgments match individual readers?
 
 Direct vividness had the highest credit of the model judgments on both
