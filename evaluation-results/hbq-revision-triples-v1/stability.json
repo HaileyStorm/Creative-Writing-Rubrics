@@ -1,0 +1,346 @@
+[
+  {
+    "arm": "cwr",
+    "axis": "fixed_order",
+    "counts": {
+      "same": 7,
+      "worse_to_level": 1
+    },
+    "field": "change",
+    "form": "excerpt"
+  },
+  {
+    "arm": "cwr",
+    "axis": "swapped_order",
+    "counts": {
+      "level_to_worse": 1,
+      "same": 7
+    },
+    "field": "change",
+    "form": "excerpt"
+  },
+  {
+    "arm": "cwr",
+    "axis": "fixed_order",
+    "counts": {
+      "same": 7,
+      "yes_to_no": 1
+    },
+    "field": "defect",
+    "form": "excerpt"
+  },
+  {
+    "arm": "cwr",
+    "axis": "swapped_order",
+    "counts": {
+      "no_to_yes": 1,
+      "same": 7
+    },
+    "field": "defect",
+    "form": "excerpt"
+  },
+  {
+    "arm": "cwr",
+    "axis": "fixed_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "voice",
+    "form": "excerpt"
+  },
+  {
+    "arm": "cwr",
+    "axis": "swapped_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "voice",
+    "form": "excerpt"
+  },
+  {
+    "arm": "generic",
+    "axis": "fixed_order",
+    "counts": {
+      "level_to_worse": 1,
+      "same": 7
+    },
+    "field": "change",
+    "form": "excerpt"
+  },
+  {
+    "arm": "generic",
+    "axis": "swapped_order",
+    "counts": {
+      "level_to_worse": 1,
+      "same": 7
+    },
+    "field": "change",
+    "form": "excerpt"
+  },
+  {
+    "arm": "generic",
+    "axis": "fixed_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "defect",
+    "form": "excerpt"
+  },
+  {
+    "arm": "generic",
+    "axis": "swapped_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "defect",
+    "form": "excerpt"
+  },
+  {
+    "arm": "generic",
+    "axis": "fixed_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "voice",
+    "form": "excerpt"
+  },
+  {
+    "arm": "generic",
+    "axis": "swapped_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "voice",
+    "form": "excerpt"
+  },
+  {
+    "arm": "cwr",
+    "axis": "fixed_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "change",
+    "form": "poem"
+  },
+  {
+    "arm": "cwr",
+    "axis": "swapped_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "change",
+    "form": "poem"
+  },
+  {
+    "arm": "cwr",
+    "axis": "fixed_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "defect",
+    "form": "poem"
+  },
+  {
+    "arm": "cwr",
+    "axis": "swapped_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "defect",
+    "form": "poem"
+  },
+  {
+    "arm": "cwr",
+    "axis": "fixed_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "voice",
+    "form": "poem"
+  },
+  {
+    "arm": "cwr",
+    "axis": "swapped_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "voice",
+    "form": "poem"
+  },
+  {
+    "arm": "generic",
+    "axis": "fixed_order",
+    "counts": {
+      "better_to_level": 1,
+      "same": 7
+    },
+    "field": "change",
+    "form": "poem"
+  },
+  {
+    "arm": "generic",
+    "axis": "swapped_order",
+    "counts": {
+      "better_to_level": 1,
+      "same": 7
+    },
+    "field": "change",
+    "form": "poem"
+  },
+  {
+    "arm": "generic",
+    "axis": "fixed_order",
+    "counts": {
+      "same": 7,
+      "yes_to_no": 1
+    },
+    "field": "defect",
+    "form": "poem"
+  },
+  {
+    "arm": "generic",
+    "axis": "swapped_order",
+    "counts": {
+      "same": 7,
+      "yes_to_no": 1
+    },
+    "field": "defect",
+    "form": "poem"
+  },
+  {
+    "arm": "generic",
+    "axis": "fixed_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "voice",
+    "form": "poem"
+  },
+  {
+    "arm": "generic",
+    "axis": "swapped_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "voice",
+    "form": "poem"
+  },
+  {
+    "arm": "cwr",
+    "axis": "fixed_order",
+    "counts": {
+      "same": 7,
+      "worse_to_level": 1
+    },
+    "field": "change",
+    "form": "story"
+  },
+  {
+    "arm": "cwr",
+    "axis": "swapped_order",
+    "counts": {
+      "same": 7,
+      "worse_to_level": 1
+    },
+    "field": "change",
+    "form": "story"
+  },
+  {
+    "arm": "cwr",
+    "axis": "fixed_order",
+    "counts": {
+      "same": 7,
+      "yes_to_no": 1
+    },
+    "field": "defect",
+    "form": "story"
+  },
+  {
+    "arm": "cwr",
+    "axis": "swapped_order",
+    "counts": {
+      "same": 7,
+      "yes_to_no": 1
+    },
+    "field": "defect",
+    "form": "story"
+  },
+  {
+    "arm": "cwr",
+    "axis": "fixed_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "voice",
+    "form": "story"
+  },
+  {
+    "arm": "cwr",
+    "axis": "swapped_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "voice",
+    "form": "story"
+  },
+  {
+    "arm": "generic",
+    "axis": "fixed_order",
+    "counts": {
+      "better_to_level": 1,
+      "better_to_worse": 1,
+      "same": 6
+    },
+    "field": "change",
+    "form": "story"
+  },
+  {
+    "arm": "generic",
+    "axis": "swapped_order",
+    "counts": {
+      "level_to_better": 1,
+      "same": 6,
+      "worse_to_better": 1
+    },
+    "field": "change",
+    "form": "story"
+  },
+  {
+    "arm": "generic",
+    "axis": "fixed_order",
+    "counts": {
+      "no_to_yes": 1,
+      "same": 7
+    },
+    "field": "defect",
+    "form": "story"
+  },
+  {
+    "arm": "generic",
+    "axis": "swapped_order",
+    "counts": {
+      "same": 7,
+      "yes_to_no": 1
+    },
+    "field": "defect",
+    "form": "story"
+  },
+  {
+    "arm": "generic",
+    "axis": "fixed_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "voice",
+    "form": "story"
+  },
+  {
+    "arm": "generic",
+    "axis": "swapped_order",
+    "counts": {
+      "same": 8
+    },
+    "field": "voice",
+    "form": "story"
+  }
+]

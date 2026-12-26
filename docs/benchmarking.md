@@ -1034,6 +1034,28 @@ neither met that standard, not necessarily that both were worse.
 It does not change historical analyses that used other reconciliation rules;
 select it explicitly in new studies and keep their results separate.
 
+### Did the assessment change on repeat or when the edits moved?
+
+Pass `explain_changes=True` to the revision helper above. For example,
+inspect `result["assessment_changes"]["ORIGINAL_B"]["change"]` for
+the second edit's comparisons with the unedited draft. Each of
+`change`, `voice` and `defect` reports two lists:
+
+- `fixed_order`: first reading to repeat, for the forward display
+  and then the reverse display.
+- `swapped_order`: first position to second position, for the first
+  reading and then the repeat. For ORIGINAL_B this means reading the
+  reverse display first, so both edits use the same direction.
+
+For example, `better_to_worse` means the same edit went from helping
+to hurting the draft. An unchanged definite answer gives `same`.
+Missing or ungrounded evidence gives `unavailable` for that edit;
+otherwise an unclear answer gives `unclear`, even with two unclear
+answers. A grounded assessment of the other edit remains inspectable.
+The option does not change the preference or improvement rules.
+The same four readings supply both lists, so a single unusual judgment
+can change both. These counts do not isolate a causal position effect.
+
 ## Summarize evidence repairs
 
 `python -m hbqrs.evidence_repair_summary RUN_DIR` reports the number of saved

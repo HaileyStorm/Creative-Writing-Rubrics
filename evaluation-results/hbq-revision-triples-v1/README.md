@@ -40,6 +40,34 @@ judge can prefer a less damaging edit even if neither helped. Repeated
 ratings are not additional drafts. This study measures one judge's
 choices, not human utility or independent confirmation.
 
+## Did the same edit help on every reading?
+
+The preference between poem edits never switched, but the judgment
+against the original changed for one generic poem edit. On r13 it was
+better three times and level once. On r16 the generic edit was worse
+all four times, yet only one reading identified a new defect.
+
+| Form and feedback | Change agrees, fixed / swapped | Defect agrees, fixed / swapped |
+|---|---:|---:|
+| Story, CWR | 7/8 / 7/8 | 7/8 / 7/8 |
+| Story, generic | 6/8 / 6/8 | 7/8 / 7/8 |
+| Poem, CWR | 8/8 / 8/8 | 8/8 / 8/8 |
+| Poem, generic | 7/8 / 7/8 | 7/8 / 7/8 |
+| Excerpt exception, CWR | 7/8 / 7/8 | 7/8 / 7/8 |
+| Excerpt exception, generic | 7/8 / 7/8 | 8/8 / 8/8 |
+
+Each cell compares four edits twice. Fixed compares readings without
+moving the edit; swapped compares positions within a reading. On r02
+the generic story edit went from better to worse on repeat in second
+position. Both first-position readings said worse. That single outlying
+judgment contributes to both columns, so the two discrepancies do not
+independently establish position bias. Voice always agreed because every
+reading said kept. No additional grading or human reference.
+
+Run [stability.py](stability.py) beside the published projection for
+[all transitions](stability.json). A separate count keyed by displayed
+position and reading reproduced every row of the [revision diagnostic](../../docs/benchmarking.md#did-the-assessment-change-on-repeat-or-when-the-edits-moved).
+
 Local replay verified 48 distinct sessions, schedule and response
 bindings. All 96 quotes matched the corresponding edit. Run
 `python -B analyze.py result.json` here in the source tree to reproduce

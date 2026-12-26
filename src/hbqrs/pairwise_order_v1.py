@@ -77,18 +77,46 @@ def reconcile_repeated_orders(
             "passes": passes, "fixed_order": repeats, "swapped_order": swaps}
 
 
+def _assessment_changes(readings):
+    """Compare the same edit twice in place and twice across positions."""
+    result = {}
+    for arm, slots in readings.items():
+        # Orient swaps first-position to second-position for either edit.
+        swaps = ((0, 1), (2, 3)) if arm == "ORIGINAL_A" else ((1, 0), (3, 2))
+        result[arm] = {}
+        for field in ("change", "voice", "defect"):
+            values = [item[field] if item is not None else None for item in slots]
+
+            def transition(i, j):
+                a, b = values[i], values[j]
+                if a is None or b is None:
+                    return "unavailable"
+                if "unclear" in (a, b):
+                    return "unclear"
+                return "same" if a == b else f"{a}_to_{b}"
+
+            result[arm][field] = {
+                "fixed_order": [transition(0, 2), transition(1, 3)],
+                "swapped_order": [transition(i, j) for i, j in swaps],
+            }
+    return result
+
+
 def reconcile_revision_orders(
     forward: Mapping | None, reverse: Mapping | None, *,
     forward_repeat: Mapping | None, reverse_repeat: Mapping | None,
+    explain_changes: bool = False,
 ) -> dict:
     """Separate a preference between edits from improvement over the unedited draft.
 
     A and B in each input are displayed positions, including on the reverse pass.
     Each position has an independent assessment against the unedited draft.
     Missing or ungrounded assessments cannot support a preference.
+    Set explain_changes to compare each edit's assessments across orders and repeats.
     """
     choices = []
     evidence = {"ORIGINAL_A": Counter(), "ORIGINAL_B": Counter()}
+    slots = {arm: [None]*4 for arm in evidence}
     for index, reading in enumerate((forward, reverse, forward_repeat, reverse_repeat)):
         if reading is None:
             choices.append(None)
@@ -118,6 +146,7 @@ def reconcile_revision_orders(
             counts["change_" + change] += 1
             counts["voice_" + voice] += 1
             counts["defect_" + defect] += 1
+            slots[original][index] = item
             if (change, voice, defect) == ("better", "kept", "no"):
                 counts["improved"] += 1
         choices.append(choice)
@@ -126,4 +155,5 @@ def reconcile_revision_orders(
     improving = [arm for arm, counts in evidence.items() if counts["improved"] == 4]
     return {"policy": "revision_orders_v1", "preference": preference,
             "against_draft": {k: dict(v) for k, v in evidence.items()},
-            "consistent_improvements": improving}
+            "consistent_improvements": improving,
+            **({"assessment_changes": _assessment_changes(slots)} if explain_changes else {})}

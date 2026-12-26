@@ -7,6 +7,21 @@ from hbqrs.pairwise_order_v1 import (
 
 
 class PairwiseOrderTests(unittest.TestCase):
+    def test_change_explanation_tracks_edits_not_display_slots(self):
+        good = dict(grounded=True, change="better", voice="kept", defect="no")
+        bad = dict(good, change="worse", voice="unclear", defect="yes")
+        first = dict(choice="A", A=good, B=bad)
+        second = dict(choice="A", A=good, B=good)
+        args = dict(forward_repeat=first, reverse_repeat=dict(second, B={"grounded": False}))
+        report = reconcile_revision_orders(first, second, explain_changes=True, **args)
+        changes = report.pop("assessment_changes")
+        self.assertEqual(report, reconcile_revision_orders(first, second, **args))
+        b = changes["ORIGINAL_B"]
+        self.assertEqual(b["change"]["fixed_order"], ["same", "same"])
+        self.assertEqual(b["change"]["swapped_order"], ["better_to_worse"]*2)
+        self.assertEqual(b["voice"]["fixed_order"], ["unclear", "same"])
+        self.assertEqual(changes["ORIGINAL_A"]["defect"]["swapped_order"], ["same", "unavailable"])
+
     def test_preferred_edit_can_still_fall_short_of_original(self):
         a = dict(grounded=True, change="level", voice="kept", defect="no")
         b = dict(a, change="worse", defect="yes")
