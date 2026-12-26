@@ -32,6 +32,7 @@ def join(freeze, grok, sol, collector, development):
                 or row["source_model"] == "Human" or matched.setdefault(key,row["item_id"]) != row["item_id"]):
             raise ValueError("Development match differs")
         item = by_id[key]
+        item["development_id"] = row["item_id"]
         mapping = [row["hbq_mapping"][k] for k in dims]
         item["mapped"] = tuple(1+4*F(str(x["score"])) for x in mapping)
         item["full"] = sum(x["coverage"] == 1 for x in mapping)

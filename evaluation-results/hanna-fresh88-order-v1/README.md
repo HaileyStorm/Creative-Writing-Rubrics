@@ -106,6 +106,52 @@ enumeration of all permutations within each prompt and reader-oriented
 pair recount verified both samples' point estimates. These are post-hoc
 controls following the original ordering analysis.
 
+## When two full-rubric judges agree, are they right?
+
+**Often not on this development panel.** Among 80 generated Fresh88
+stories, the historical Grok and Sol full scores gave the same strict
+order on 37 of 67 within-prompt pairs. Both matched the reader order
+on nine and opposed it on 28. They reversed each other on ten, tied
+on one side on 18 and tied on both sides on two. No reader means tied.
+These are overall story scores, not the six mapped dimensions above.
+
+Larger prompt groups contribute more pairs. Both right minus both
+wrong per pair was −.284. Giving each of the 24 comparable prompts
+equal weight instead gave −.088 [−.303, .142]. The estimate stayed
+negative after each single prompt omission (−.135 to −.048), but the
+bootstrap range includes positive values. These data do not justify
+reversing the scoring rule or using agreement as an acceptance test.
+
+| Scope / method | Grok credit | Sol credit | Both right / wrong | Opposite / one tie / two ties | Mean distance (% of range) |
+|---|---:|---:|---:|---:|---:|
+| Generated 80, full | .451 [.316, .590] | .495 [.330, .665] | 9 / 28 | 10 / 18 / 2 | 10.67 |
+| Matched 19, full | .464 | .560 | 1 / 6 | 4 / 6 / 0 | 9.00 |
+| Matched 19, direct parent | .464 | .690 | 7 / 2 | 5 / 3 / 0 | 7.08 |
+| Matched 19, direct child | .310 | .333 | 7 / 4 | 3 / 3 / 0 | 6.35 |
+
+On the matched 17 pairs, longer-first earned .714 and constant .500.
+The direct parent minus full difference was .000 [−.429, .357] on
+Grok and +.131 [−.476, .690] on Sol. On the 15 pairs with complete
+direct coverage, length alone matched all 15 reader orders. That
+subset covers just five comparable prompts. Do not reward length.
+
+Full scores hit zero on 47/80 Grok and 17/80 Sol stories and never
+hit 100. The 15 singleton prompts contribute to endpoints and distance
+only. Credit weights prompts equally and gives half for a predicted tie.
+The reference averages three ratings on each of six dimensions. For
+direct judgments average the six scores **before** comparing stories.
+Budgets, prompts and historical execution conditions differ. These
+are inter-judge comparisons, not same-judge repeats or a test of the
+current scoring system.
+
+[Design](JUDGES.md) · [Results including paired ranges](judges.json).
+Run [judges.py](judges.py) with the five matched.py arguments followed
+by the [paired projection directory](../hbq-human-alignment-supplemental-providers-fresh88-baseline-v1/README.md).
+The manifests bind both projections. Match by ID: 85 of 88 positions
+differ, but all 88 execution ordinals, group IDs and stored Sol scores
+agree after joining. A separate execution-ordinal join and reader-first
+enumeration verified the 67-pair partition. No raw sessions were rerun.
+
 ## Evidence and reproduction
 
 [Protocol](PROTOCOL.md) frozen after historical results were public.

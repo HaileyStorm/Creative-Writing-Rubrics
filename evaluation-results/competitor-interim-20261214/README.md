@@ -239,6 +239,13 @@ despite different item IDs. The historical HBQ mapping earned .400
 dimension credit versus .723 for length. Fixed 3 had lower MAE (.795)
 than either direct prompt or the mapping; it ties every pair.
 
+On [80 generated Fresh88 stories](../hanna-fresh88-order-v1/README.md#when-two-full-rubric-judges-agree-are-they-right),
+the historical full-rubric judges agreed strictly on 37/67 within-prompt
+pairs but were both right on only 9 and wrong on 28. Equal-prompt credit
+was .451 on Grok and .495 on Sol; 47/80 and 17/80 scores hit zero.
+Net joint agreement with readers was −.284 per pair versus −.088
+[−.303, .142] per prompt. This is inter-judge evidence only.
+
 ## At a glance
 
 ### Human alignment, repeatability and saturation
