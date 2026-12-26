@@ -77,7 +77,8 @@ def inputs(freeze, grok, sol, collector):
         target = tuple(F(str(cell["target"][k])).limit_denominator(3) for k in dims)
         if any(float(t)!=cell["target"][k] for t,k in zip(target,dims)):
             raise ValueError("Non-third reference")
-        item = groups[cell["prompt_group_id"]].setdefault(cell["item_id"], {"reader":target, "complete":True})
+        item = groups[cell["prompt_group_id"]].setdefault(
+            cell["item_id"], {"reader":target, "complete":True, "id":cell["item_id"]})
         name = METHODS[(BASE,CHILD).index(cell["candidate_id"])]
         if target != item["reader"] or ("sol",name) in item:
             raise ValueError("Mismatched pairing")

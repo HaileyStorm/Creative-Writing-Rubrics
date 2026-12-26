@@ -429,7 +429,9 @@ readouts. None authorize a rubric, model, or runtime promotion.
 - [V14 matched Grok-primary/Sol development results](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/b4ba4c5d2963040ffc6f26010de089e21331a0b4/evaluation-results/hbq-human-alignment-optimizer-v14-dspy-train-expansion-result-v1/README.md#what-this-says-about-development-judges) and the [separate DEV checkpoint](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/b4ba4c5d2963040ffc6f26010de089e21331a0b4/evaluation-results/hbq-human-alignment-optimizer-v14-dspy-train-pilot-v1/DEVELOPMENT.md): actual receipt-derived 88-cell-per-endpoint TRAIN and 26-cell-per-endpoint DEV comparisons. Payload bytes match within each panel, while coverage and rank differ across endpoints; this supports separate Grok-primary development and Sol validation, not interchangeability or speed claims. The [historical public-synthetic screen](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/b4ba4c5d2963040ffc6f26010de089e21331a0b4/evaluation-results/hbq-grok-sol-current-matched-v1) remains optional pre-execution context.
 - [Flash-Next planning](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/b4ba4c5d2963040ffc6f26010de089e21331a0b4/evaluation-results/hbq-supplemental-providers-flash-next-v1) and its [Linux portability diagnostic](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/b4ba4c5d2963040ffc6f26010de089e21331a0b4/evaluation-results/hbq-supplemental-providers-flash-next-linux-portability-v1): planning and self-integrity evidence only; native Linux execution, attestation, pairing, and promotion remain NO-GO.
 
-## HANNA prompt-development and held-out confirmation
+<a id="hanna-prompt-development-and-held-out-confirmation"></a>
+
+## HANNA prompt development and historical confirmation partition
 
 Lower MAE is better. Grok-primary development selection was frozen before Sol
 validation. Endpoint results were not pooled.
@@ -455,6 +457,13 @@ runtime or prompt promotion, or general literary validity. The Grok baseline has
 cells with incomplete dimension coverage; both descendant cells are complete.
 Native endpoint/contact cardinality remains unproven for both endpoints.
 DSPy/Optuna remain development-only and have no runtime selection authority.
+
+[Content-based overlap check](../evaluation-results/hanna-fresh88-order-v1/README.md#did-the-child-get-better-at-matching-scores-to-stories):
+all 19 items matched the Fresh88 development analysis on story bytes,
+prompt bytes and six reader means despite different IDs. Do not count
+these as independent corpora. A constant 3 scored .795 MAE, lower
+than either prompt on either endpoint. Most of the apparent error
+reduction persisted under random within-prompt score reassignment.
 
 [Fresh88 ordering follow-up](../evaluation-results/hanna-fresh88-order-v1/README.md):
 Sol had one incomplete cell per arm. On the 16 stories fully covered by

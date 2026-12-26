@@ -53,6 +53,59 @@ leave-one-prompt-out ranges. All intervals resample prompts 10,000
 times, conditioning on saved grades and reader means. The small number
 of prompts and retrospective analyses limit inference.
 
+## Did the child get better at matching scores to stories?
+
+**No clear improvement.** Even when each story gets a randomly
+assigned score vector from its own prompt, expected error falls by
+.325 on Grok and .171 on Sol, close to the observed reductions of
+.319 and .183. A fixed 3 had the lowest observed error but cannot
+distinguish any stories.
+
+| Predictor, 19 stories | MAE | MAE minus fixed 3 [95%] | Random assignment MAE | Dimension credit [95%] | Ties / 87 |
+|---|---:|---:|---:|---:|---:|
+| Fixed 3 | .795 | — | .795 | .500 | 87 |
+| Historical HBQ mapping | 1.206 | +.411 [.260, .542] | 1.176 | .400 [.286, .518] | 36 |
+| Longer story | — | — | — | .723 [.471, .963] | 0 |
+| Grok parent | 1.257 | +.462 [.142, .743] | 1.292 | .454 [.281, .592] | 35 |
+| Grok child | .938 | +.142 [−.083, .368] | .967 | .472 [.290, .598] | 46 |
+| Sol parent | 1.427 | +.632 [.358, .911] | 1.454 | .696 [.579, .796] | 8 |
+| Sol child | 1.244 | +.449 [.226, .689] | 1.282 | .601 [.490, .714] | 8 |
+
+For each prompt, average absolute error over every pairing of a
+prediction vector with a reference vector, including the correct
+pairing. This gives the exact expected error under uniform permutation.
+Subtract observed error to measure the benefit of matching the scores
+to their own stories. Child minus parent benefit was −.005 [−.041,
+.027] on Grok and +.011 [−.016, .050] on Sol. Singleton assignments
+cannot change. Even on the 16 stories with complete direct responses,
+the changes were −.010 [−.051, .025] and +.013 [−.018, .057].
+This controls for prompt and score distribution, not familiarity with
+the text or the reason the distribution changed.
+
+**Reference overlap.** None of the 19 schedule item IDs matched the
+[Fresh88 development analysis](../hbq-human-alignment-v3-fresh88-analysis-v1/README.md)
+IDs. But every scheduled story matched exactly one generated development
+record by SHA-256 of both UTF-8 story and prompt. All eight prompt groups
+and all 114 reader means matched too. Both candidate payloads were
+checked. Treat this as reuse of existing development material, not an
+independent corpus. This does not prove who saw which labels before
+candidate selection.
+
+Use the historical [diagnostic conversion](../hbq-human-alignment-v3-fresh88-analysis-v1/DEVELOPMENT_CALIBRATION.md)
+of each mapped fraction p to 1 + 4p. Only 83/114 mappings were fully
+covered, and only three stories had all six fully covered. Retain all
+finite scores; the direct-response coverage filter does not fix missing
+rubric coverage. The earlier rubric run differs in protocol and budget.
+Word count uses whitespace tokens. Its high credit depends on the
+prompt mix and does not justify rewarding length. No repeat grades.
+
+Run [matched.py](matched.py) with the four arguments below and the
+development analysis's pinned items.jsonl as a fifth argument.
+[Results](matched.json) include the restricted sample. A separate
+enumeration of all permutations within each prompt and reader-oriented
+pair recount verified both samples' point estimates. These are post-hoc
+controls following the original ordering analysis.
+
 ## Evidence and reproduction
 
 [Protocol](PROTOCOL.md) frozen after historical results were public.

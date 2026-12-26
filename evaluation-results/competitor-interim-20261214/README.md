@@ -233,7 +233,11 @@ fully covered stories it changed dimension ordering credit from .435
 to .440 on Grok and .734 to .581 on Sol. Across all 102 dimension
 comparisons, judge reversals fell from 15 to 4 but single ties rose
 from 44 to 60. No same-judge repeat. This compares historical prompts,
-not current full CWR.
+not current full CWR. [All 19 stories matched the earlier development
+archive](../hanna-fresh88-order-v1/README.md#did-the-child-get-better-at-matching-scores-to-stories)
+despite different item IDs. The historical HBQ mapping earned .400
+dimension credit versus .723 for length. Fixed 3 had lower MAE (.795)
+than either direct prompt or the mapping; it ties every pair.
 
 ## At a glance
 
