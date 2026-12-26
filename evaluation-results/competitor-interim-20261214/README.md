@@ -102,8 +102,14 @@ had lower mapped error. On the first reading graded
 scores tied 304/779 pairs versus CWR's 665. No grade separated vivid
 but inert imagery from active imagery at the two binary cutoffs.
 
+When [only the same readers count on both poems](../hbq-control-imagery-transfer-v1/README.md#does-reader-matching-matter-on-the-previously-opened-poems),
+23 of 780 reader orders reverse. Graded trails direct on both readings
+(.641 vs .647 and .645 vs .663); both difference intervals include zero.
+
 The [non-poetic control inventory](../hbq-control-imagery-transfer-v1/README.md)
-has 709 possible equal-length pairs across 68 texts. This could test
+has 709 possible equal-length pairs across 68 texts. Of 3,468 text–reader
+slots, 3,358 have matching identities and consistent unique block markers
+before checking any rating. This could test
 whether a clear but incidental detail is underrated. It shares the same
 reader study and supplies no independent poetry confirmation.
 
