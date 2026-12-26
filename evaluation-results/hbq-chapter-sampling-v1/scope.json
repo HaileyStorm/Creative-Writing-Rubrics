@@ -1,0 +1,660 @@
+{
+  "all": {
+    "changed_questions": 48,
+    "changes": {
+      "core.audience_and_purpose_fit.genre_signals": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 1
+      },
+      "core.audience_and_purpose_fit.tone": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 1,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "core.economy_and_relevance.detail_relevance": {
+        "chapters": {
+          "chapter_1": -1,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": -1,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "core.economy_and_relevance.digression": {
+        "chapters": {
+          "chapter_1": 1,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 1
+      },
+      "core.economy_and_relevance.earns_place": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": -1,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "core.economy_and_relevance.functional_repetition": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": -1,
+          "chapter_5": -1,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "core.economy_and_relevance.length_fit": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": -1,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "core.economy_and_relevance.no_restatement": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": -1,
+          "chapter_5": -1,
+          "chapter_6": -1
+        },
+        "whole": 0
+      },
+      "core.emotional_and_intellectual_effect.intended_effect": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": -1,
+          "chapter_5": 0,
+          "chapter_6": 1
+        },
+        "whole": 1
+      },
+      "core.freshness_and_non_genericness.no_default_metaphors": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": -1
+        },
+        "whole": 0
+      },
+      "core.freshness_and_non_genericness.no_emotion_summary": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": -1,
+          "chapter_3": 0,
+          "chapter_4": -1,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "core.freshness_and_non_genericness.no_llm_phrasing": {
+        "chapters": {
+          "chapter_1": 1,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "core.freshness_and_non_genericness.no_stock_beats": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": -1
+        },
+        "whole": 0
+      },
+      "core.language_craft.diction": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": -1,
+          "chapter_3": 0,
+          "chapter_4": -1,
+          "chapter_5": 0,
+          "chapter_6": 1
+        },
+        "whole": 0
+      },
+      "core.length_and_scope_fit.density": {
+        "chapters": {
+          "chapter_1": -1,
+          "chapter_2": -1,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "core.length_and_scope_fit.no_padding": {
+        "chapters": {
+          "chapter_1": -1,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "core.mechanics_and_presentation.cleanliness": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 1,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "core.mechanics_and_presentation.dialogue_mechanics": {
+        "chapters": {
+          "chapter_1": 1,
+          "chapter_2": -1,
+          "chapter_3": 1,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 1
+      },
+      "core.mechanics_and_presentation.typography": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": -1,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": -1,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "core.task_and_brief_fidelity.inclusions": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 1,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": -1
+      },
+      "core.voice_and_stylistic_identity.suitable": {
+        "chapters": {
+          "chapter_1": -1,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": -1
+        },
+        "whole": 1
+      },
+      "craft.narrative.characterization.canon": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 1,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": -1
+        },
+        "whole": 1
+      },
+      "craft.narrative.characterization.no_trait_labels": {
+        "chapters": {
+          "chapter_1": 1,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "craft.narrative.continuity_and_canon_integrity.characters": {
+        "chapters": {
+          "chapter_1": -1,
+          "chapter_2": 0,
+          "chapter_3": 1,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "craft.narrative.continuity_and_canon_integrity.facts": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": -1
+      },
+      "craft.narrative.continuity_and_canon_integrity.world": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": -1,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "craft.narrative.dialogue.no_exposition": {
+        "chapters": {
+          "chapter_1": 1,
+          "chapter_2": 0,
+          "chapter_3": -1,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": -1
+        },
+        "whole": 1
+      },
+      "craft.narrative.dialogue.voice_distinction": {
+        "chapters": {
+          "chapter_1": 1,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "craft.narrative.exposition_and_information_management.no_dump": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": -1
+        },
+        "whole": 0
+      },
+      "craft.narrative.exposition_and_information_management.no_redundancy": {
+        "chapters": {
+          "chapter_1": -1,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": -1
+        },
+        "whole": -1
+      },
+      "craft.narrative.exposition_and_information_management.priority": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": -1
+      },
+      "craft.narrative.pacing_and_narrative_time.acceleration": {
+        "chapters": {
+          "chapter_1": 1,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "craft.narrative.pacing_and_narrative_time.allocation": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": -1
+        },
+        "whole": 0
+      },
+      "craft.narrative.pacing_and_narrative_time.local_global": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 1
+      },
+      "craft.narrative.pacing_and_narrative_time.no_stall": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": -1
+        },
+        "whole": 0
+      },
+      "craft.narrative.pacing_and_narrative_time.scene_summary": {
+        "chapters": {
+          "chapter_1": 1,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "craft.narrative.transitions_and_connective_tissue.momentum": {
+        "chapters": {
+          "chapter_1": -1,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "craft.narrative.transitions_and_connective_tissue.no_bridge_filler": {
+        "chapters": {
+          "chapter_1": -1,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "craft.narrative.worldbuilding.consistency": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": -1,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "craft.narrative.worldbuilding.no_lore_dump": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": -1,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "form.prose.general_prose_fiction.proportion": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": -1,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "penalty.purple_prose.attention": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 1,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "penalty.purple_prose.tone": {
+        "chapters": {
+          "chapter_1": -1,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "penalty.repetition.beat": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": -1,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 1
+      },
+      "penalty.repetition.dialogue": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": -1,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 1
+      },
+      "penalty.repetition.explanation": {
+        "chapters": {
+          "chapter_1": 1,
+          "chapter_2": 0,
+          "chapter_3": 0,
+          "chapter_4": 0,
+          "chapter_5": -1,
+          "chapter_6": 0
+        },
+        "whole": 1
+      },
+      "penalty.repetition.lexical": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": -1,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 0
+      },
+      "penalty.repetition.semantic": {
+        "chapters": {
+          "chapter_1": 0,
+          "chapter_2": 0,
+          "chapter_3": -1,
+          "chapter_4": 0,
+          "chapter_5": 0,
+          "chapter_6": 0
+        },
+        "whole": 1
+      }
+    },
+    "chapters": [
+      "chapter_1",
+      "chapter_2",
+      "chapter_3",
+      "chapter_4",
+      "chapter_5",
+      "chapter_6"
+    ],
+    "distinct_questions": 255,
+    "fully_assessed": 182,
+    "joint_changed": {
+      "to_no_level": 2,
+      "to_no_more_no": 1,
+      "to_no_more_yes": 1,
+      "to_yes_level": 5,
+      "to_yes_more_no": 5,
+      "to_yes_more_yes": 2,
+      "unchanged_level": 1,
+      "unchanged_more_no": 23,
+      "unchanged_more_yes": 8
+    },
+    "local": {
+      "chapter_1": {
+        "net": 0,
+        "to_no": 9,
+        "to_yes": 9
+      },
+      "chapter_2": {
+        "net": -4,
+        "to_no": 7,
+        "to_yes": 3
+      },
+      "chapter_3": {
+        "net": -3,
+        "to_no": 6,
+        "to_yes": 3
+      },
+      "chapter_4": {
+        "net": -7,
+        "to_no": 8,
+        "to_yes": 1
+      },
+      "chapter_5": {
+        "net": -5,
+        "to_no": 5,
+        "to_yes": 0
+      },
+      "chapter_6": {
+        "net": -8,
+        "to_no": 10,
+        "to_yes": 2
+      }
+    },
+    "missing_from_some_bank": 43,
+    "policy": "matched_scope_verdict_changes_v1",
+    "shared_unassessed": 30,
+    "whole": {
+      "net": 8,
+      "to_no": 4,
+      "to_yes": 12
+    }
+  },
+  "core_craft": {
+    "changed_questions": 40,
+    "chapters": [
+      "chapter_1",
+      "chapter_2",
+      "chapter_3",
+      "chapter_4",
+      "chapter_5",
+      "chapter_6"
+    ],
+    "distinct_questions": 194,
+    "fully_assessed": 154,
+    "joint_changed": {
+      "to_no_level": 2,
+      "to_no_more_no": 1,
+      "to_no_more_yes": 1,
+      "to_yes_level": 4,
+      "to_yes_more_no": 2,
+      "to_yes_more_yes": 2,
+      "unchanged_level": 1,
+      "unchanged_more_no": 20,
+      "unchanged_more_yes": 7
+    },
+    "local": {
+      "chapter_1": {
+        "net": 0,
+        "to_no": 8,
+        "to_yes": 8
+      },
+      "chapter_2": {
+        "net": -4,
+        "to_no": 6,
+        "to_yes": 2
+      },
+      "chapter_3": {
+        "net": 1,
+        "to_no": 2,
+        "to_yes": 3
+      },
+      "chapter_4": {
+        "net": -7,
+        "to_no": 8,
+        "to_yes": 1
+      },
+      "chapter_5": {
+        "net": -4,
+        "to_no": 4,
+        "to_yes": 0
+      },
+      "chapter_6": {
+        "net": -8,
+        "to_no": 10,
+        "to_yes": 2
+      }
+    },
+    "missing_from_some_bank": 16,
+    "policy": "matched_scope_verdict_changes_v1",
+    "shared_unassessed": 24,
+    "whole": {
+      "net": 4,
+      "to_no": 4,
+      "to_yes": 8
+    }
+  }
+}

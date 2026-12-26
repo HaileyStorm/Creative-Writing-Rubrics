@@ -1,7 +1,19 @@
 import pytest
 
-from hbqrs.chapter_sensitivity import chapter_difference_bounds
+from hbqrs.chapter_sensitivity import chapter_difference_bounds, compare_scope_verdicts
 from hbqrs import HBQError
+
+
+def test_scope_changes_align_labels_and_do_not_count_abstentions_as_no():
+    a = dict(pace="NO", voice="CANNOT_ASSESS", task="YES")
+    b = dict(pace="YES", voice="YES", task="YES")
+    slow, fast = dict(pace="NO", voice="YES"), dict(pace="YES", voice="YES")
+    report = compare_scope_verdicts(a, b, original_chapters={"one": fast, "two": slow},
+                                    revision_chapters={"two": slow, "one": slow})
+    assert report["changes"] == {"pace": {"whole": 1, "chapters": {"one": -1, "two": 0}}}
+    assert report["missing_from_some_bank"] == report["shared_unassessed"] == 1
+    with pytest.raises(HBQError, match="rosters"):
+        compare_scope_verdicts(a, b, original_chapters={"one": fast}, revision_chapters={"two": slow})
 
 
 def test_omissions_keep_known_sides_and_distinguish_a_real_zero():

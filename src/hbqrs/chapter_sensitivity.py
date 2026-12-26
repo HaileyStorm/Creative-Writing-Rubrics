@@ -3,7 +3,7 @@ from collections.abc import Mapping
 from fractions import Fraction
 from typing import Any
 
-from .core import HBQError
+from .core import HBQError, VERDICTS
 from .longform import _validate_chart_result
 
 
@@ -67,4 +67,51 @@ def chapter_difference_bounds(
         "remaining_mean_to_tie": float(-paired[1]/remaining) if matched and remaining else None,
         "remaining_mean_bounds": [float(v/remaining) for v in other] if remaining else None,
         "full_mean_bounds": [float((paired[0]+other[0])/total), float((paired[2]+other[1])/total)],
+    }
+
+
+def compare_scope_verdicts(
+    original: Mapping[str, str], revision: Mapping[str, str], *,
+    original_chapters: Mapping[str, Mapping[str, str]],
+    revision_chapters: Mapping[str, Mapping[str, str]],
+) -> dict[str, Any]:
+    """Trace changes on questions assessed in both whole drafts and every supplied chapter.
+
+    Banks map question IDs to verdict strings. The caller establishes chapter
+    correspondence and compatible question meanings. Counts are not scores.
+    """
+    def valid_keys(bank):
+        return (isinstance(bank, Mapping) and bool(bank)
+                and all(isinstance(k, str) and k.strip() for k in bank))
+
+    if (not valid_keys(original_chapters) or not valid_keys(revision_chapters)
+            or original_chapters.keys() != revision_chapters.keys()):
+        raise HBQError("Expected matching nonempty chapter rosters")
+    chapters = {k: (bank, revision_chapters[k]) for k, bank in original_chapters.items()}
+    banks = [original, revision, *original_chapters.values(), *revision_chapters.values()]
+    for bank in banks:
+        if not valid_keys(bank) or any(not isinstance(v, str) or v not in VERDICTS
+                                       for v in bank.values()):
+            raise HBQError("Expected nonempty question-to-verdict mappings")
+    union = set.union(*(set(bank) for bank in banks))
+    shared = set.intersection(*(set(bank) for bank in banks))
+    complete = {q for q in shared if all(bank[q] in ("YES", "NO") for bank in banks)}
+
+    def change(before, after, key):
+        return (after[key] == "YES") - (before[key] == "YES")
+
+    changes = {}
+    for q in sorted(complete):
+        whole = change(original, revision, q)
+        local = {k: change(a, b, q) for k, (a, b) in chapters.items()}
+        if whole or any(local.values()):
+            changes[q] = {"whole": whole, "chapters": local}
+    return {
+        "policy": "matched_scope_verdict_changes_v1",
+        "chapters": list(chapters),
+        "distinct_questions": len(union),
+        "missing_from_some_bank": len(union - shared),
+        "shared_unassessed": len(shared - complete),
+        "fully_assessed": len(complete),
+        "changes": changes,
     }

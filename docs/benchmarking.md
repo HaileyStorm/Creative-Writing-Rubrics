@@ -1132,6 +1132,20 @@ omitted and show the whole-work score and local mean separately. In a
 [six-chapter comparison](../evaluation-results/hbq-chapter-sampling-v1/README.md),
 the blend favored the rewrite even though its mean chapter score fell.
 Bounds on the sampled scores do not cover the effect of omitting chapters.
+
+To find where the two views disagree, use
+`hbqrs.chapter_sensitivity.compare_scope_verdicts(original, revision,
+original_chapters=before, revision_chapters=after)`. The first two
+arguments map question IDs to whole-work verdict strings; the keyword
+arguments map matching chapter IDs to such dictionaries. Use comparable
+questions and declare corresponding chapters explicitly. Only questions
+with YES or NO everywhere enter the comparison. Missing IDs and shared
+but unassessed questions are counted separately. For each changed ID,
+`whole` and `chapters` give +1 for NO to YES, −1 for YES to NO and 0
+for no change. An empty change list with zero fully assessed questions
+means no comparison was possible. This diagnostic neither verifies the
+manuscripts nor substitutes counts for weighted scores.
+
 New HTML scorecards show the local sample size against all eligible units
 when sampled results are present. Resuming a verified older export preserves
 its original display, which may omit this count.

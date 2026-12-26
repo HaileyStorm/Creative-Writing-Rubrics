@@ -42,6 +42,45 @@ These are exhaustive, overlapping choices for one pair of drafts, not
 independent judgments. Nothing was regraded. This does not establish a
 minimum sample size, judge repeatability, reader preference or a better blend.
 
+## Does the disagreement survive matching the questions?
+
+**Yes, even when every question counts once.** The rewrite gained eight
+YES answers on the whole work but lost 27 across the six chapters on
+exactly the same 182 questions. These are net counts, not score points.
+The six chapter comparisons are different contexts, not repeat gradings.
+
+| Scope | NO → YES | YES → NO | Net YES | Net on core and craft only |
+|---|---:|---:|---:|---:|
+| Whole work | 12 | 4 | +8 | +4 |
+| Chapter 1 | 9 | 9 | 0 | 0 |
+| Chapter 2 | 3 | 7 | −4 | −4 |
+| Chapter 3 | 3 | 6 | −3 | +1 |
+| Chapter 4 | 1 | 8 | −7 | −7 |
+| Chapter 5 | 0 | 5 | −5 | −4 |
+| Chapter 6 | 2 | 10 | −8 | −8 |
+
+Of the 12 whole-work changes to YES, only two also gained more YES
+answers than they lost across chapters. Five broke even and five went
+the other way. Three of those five concern repetition (beats, dialogue,
+semantic repetition). All three switched to NO in chapter 3 but to YES
+for the whole draft. Voice suitability moved to YES overall and to NO
+in chapters 1 and 6. Those chapters are useful places to check the
+rewrite; the verdicts alone cannot identify the passages or prove an error.
+
+The [published verdicts](../gray-blood-ch1-6/README.md) contain 255
+distinct question IDs. Of these, 43 were absent from at least one of
+14 banks. A further 30 had an unassessed or inapplicable answer somewhere.
+Of the remaining 182, 48 changed in at least one scope. Restricting to
+154 fully assessed core and craft questions excludes penalties, scope and
+form questions; the direction still differs (+4 overall, −22 across
+chapters). Matching IDs cannot equalize the meaning of a question applied
+to different spans. Neither count is a recommended scoring rule.
+
+Run `python -B evaluation-results/hbq-chapter-sampling-v1/scope.py` from
+the source root to reproduce [all changes](scope.json). An independent
+set comparison verified all 1,274 transitions, including unchanged answers.
+No human draft preference or same-context repeat is available here.
+
 ## What could an editor tell before grading the rest?
 
 The opening two chapters favored the rewrite by 0.80 points.

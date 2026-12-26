@@ -1311,6 +1311,11 @@ When [omitted chapters could score anywhere from 0 to 100](../hbq-chapter-sampli
 all 922 incomplete combinations allowed either direction, and 140
 had no chapter in common.
 
+On [182 questions assessed in both drafts at both scales](../hbq-chapter-sampling-v1/README.md#does-the-disagreement-survive-matching-the-questions),
+the rewrite gained eight net YES answers overall but lost 27 across
+chapters. The directions still differed on core and craft alone. This
+is sensitivity to scope, not same-context repeatability or human preference.
+
 **Long-form context changes what can be assessed.** On [two novellas
 with six dependency cases](../hbq-longform-representation-supplement-v1/README.md#does-a-rating-mean-the-original-dependency-was-assessable),
 the holistic judge rated all six matched anchored maps and four of six
