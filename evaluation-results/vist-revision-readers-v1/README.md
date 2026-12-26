@@ -91,6 +91,56 @@ and reproduced both methods' decisions and agreement counts. Run
 [panels.py](panels.py) with the two original CSVs for [all results](panels.json).
 No additional cases or edit conditions were opened.
 
+## Should we adjust for generous and strict readers?
+
+**Keep ties visible.** The [calibration test](CALIBRATION.md) estimated
+how far each reader usually scored above or below peers on the same
+version of other stories. Subtracting those offsets eliminated 27 sharing
+ties on strict focal choices. It also selected 14 more edits the focal
+reader rated worse and one fewer they rated better. Craft failed the
+primary screen. These findings concern this adjustment, not calibration
+in general.
+
+| Pick edit when higher | Better / equal / worse selected | Better missed | Strict credit | Net per 100 [95% range] |
+|---|---:|---:|---:|---:|
+| Craft | 56 / 104 / 41 | 34 | .529 | 4.30 [−1.92, 10.61] |
+| Adjusted craft | 56 / 112 / 43 | 34 | .513 | 3.72 [−2.77, 10.35] |
+| Sharing | 51 / 86 / 25 | 39 | .570 | 7.45 [2.29, 12.63] |
+| Adjusted sharing | 50 / 95 / 39 | 40 | .497 | 3.15 [−2.99, 9.55] |
+| Always edit | 90 / 192 / 67 | 0 | .573 | 6.59 [−.27, 13.71] |
+| Always keep | 0 / 0 / 0 | 90 | .427 | 0 [0, 0] |
+
+Net counts better minus worse selected per 100 of 349 opportunities.
+Strict credit gives half for ties on 157 unequal focal ratings. Adjusted
+craft minus raw was −.57 [−3.21, 1.81] net per 100 (+1.92 AREL, −1.63
+GLAC), and −2.87 [−7.12, 1.14] against always editing. Adjusted sharing
+minus raw was −4.30 [−7.87, −.61]. In a follow-up count, breaking raw
+sharing ties in favor of editing added two gains, ten unchanged ratings
+and eleven losses. This accounts for nine of the fifteen net gains lost.
+
+| Disjoint two-reader panels | Same strict / opposite | One / two ties | Net stable [95% range] |
+|---|---:|---:|---:|
+| Craft | 144.5 / 117.9 | 79.6 / 7.0 | .020 [−.083, .115] |
+| Adjusted craft | 172.3 / 149.0 | 27.7 / 0 | −.010 [−.127, .101] |
+| Sharing | 103.4 / 98.6 | 130.8 / 16.2 | .005 [−.072, .086] |
+| Adjusted sharing | 128.4 / 179.6 | 41.1 / 0 | −.005 [−.092, .082] |
+
+Both agreement and disagreement rose as ties disappeared. These are
+expected counts over the balanced splits above, using shared historical
+data for calibration, not repeat grading. The focal reader and the entire
+current photo group were excluded from offset estimation. Of 1,564
+nonshared rating slots across comparisons, 29 lacked other observations
+and used zero adjustment. Shared readers' offsets cancel. Adjusted
+differences have no fixed rating endpoints. The paired photo-group
+ranges condition on estimated offsets and the observed readers.
+
+Run [calibration.py](calibration.py) with the same two CSVs, in AREL,
+GLAC order. It checks raw counts against the earlier panel analysis.
+A separate calculation applied fractional offsets to each individual
+score and enumerated reader subsets, matching all adjusted choices
+and split counts. [Full results](calibration.json). No reserved cases
+or other edit conditions entered the analysis.
+
 ## Frozen development comparison
 
 Use [Hsu et al.'s Visual Story Post-Editing study](https://aclanthology.org/P19-1658/)

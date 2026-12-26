@@ -1065,6 +1065,12 @@ detail scores earned .529 versus .570 for direct sharing scores and
 inflated it to .713. These are human ratings of existing edits,
 not repeated grades or evidence that CWR feedback caused improvement.
 
+[Adjusting for reader scoring tendencies](../vist-revision-readers-v1/README.md#should-we-adjust-for-generous-and-strict-readers)
+reduced net gains per 100 opportunities by .57 for craft [−3.21, 1.81]
+and 4.30 for sharing [−7.87, −.61] relative to raw scores. Sharing
+panel reversals rose from 98.6 to 179.6 of 349 in expectation, even
+as strict agreements rose. No new ratings or repeat grading.
+
 When [two disjoint reader panels](../vist-revision-readers-v1/README.md#should-two-panels-have-to-agree-before-keeping-an-edit)
 had to prefer the edit on craft, they avoided 19 losses but missed 26
 additional gains compared with pooling four readers. Net improvement
