@@ -117,6 +117,13 @@ controls stay outside this test. The [renderer](design.py) produces plan
 SHA-256 `6099308db611ef0336400c70d66de0c2e457aadd942dc73ae606971e8222092e`.
 This is a design commitment, not evidence of collection or eligibility.
 
+[Analysis](analyze.py) takes verified projections in matching text order:
+27 rows by 51 reader columns (zero means missing), assignment blocks,
+two dictionaries of rating vectors and the exact sensory lookup values.
+Differences are resolution minus comparator. The function score is only
+a diagnostic. The analysis does not authenticate receipts or open source
+files. Its inputs must first pass the protocol's collection and join checks.
+
 Compare two separate judgments of **perceptual resolution** and **literary
 function** with the existing combined scale and direct vividness. Resolution
 asks how specifically a reader can locate or sense an event without adding
