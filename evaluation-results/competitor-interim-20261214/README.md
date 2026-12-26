@@ -1,5 +1,12 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**TTCW expert rankings.** On [22 pairs sharing a plot](../hbq-ttcw-generator-lexical-20261216/README.md#can-a-generator-comparison-match-the-expert-ordering-without-the-story),
+CWR and vocabulary diversity each matched 20 expert orders. So did
+generator identity plus expert scores on other shared plots, without
+reading the target stories. Vocabulary diversity matched that baseline
+on every pair; CWR repaired two mistakes and introduced two. Only 28/36
+stories had all five judges and no matched repeat panel was available.
+
 **Expert and nonexpert excerpt preferences.** On [eight selected MFA
 pairs out of 145](../hbq-mfa-selected-preference-development-v1/README.md#did-cwr-beat-simple-text-baselines),
 equal-pair expert credit was .625 for CWR versus .417 for length and
