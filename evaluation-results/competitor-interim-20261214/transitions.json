@@ -1,0 +1,256 @@
+{
+  "imagery": {
+    "confidence": {
+      "became_tied": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 8,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 29
+      },
+      "reversed": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 0
+      },
+      "right_twice": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 65,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 0
+      },
+      "tie_broken": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 0
+      },
+      "tied_twice": {
+        "became_tied": 5,
+        "reversed": 82,
+        "right_twice": 356,
+        "tie_broken": 3,
+        "tied_twice": 0,
+        "wrong_twice": 219
+      },
+      "wrong_twice": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 12
+      }
+    },
+    "direct": {
+      "became_tied": {
+        "became_tied": 3,
+        "reversed": 0,
+        "right_twice": 8,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 26
+      },
+      "reversed": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 0
+      },
+      "right_twice": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 52,
+        "tie_broken": 3,
+        "tied_twice": 6,
+        "wrong_twice": 4
+      },
+      "tie_broken": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 0
+      },
+      "tied_twice": {
+        "became_tied": 25,
+        "reversed": 0,
+        "right_twice": 326,
+        "tie_broken": 28,
+        "tied_twice": 176,
+        "wrong_twice": 110
+      },
+      "wrong_twice": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 12
+      }
+    },
+    "graded": {
+      "became_tied": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 8,
+        "tie_broken": 1,
+        "tied_twice": 4,
+        "wrong_twice": 24
+      },
+      "reversed": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 0
+      },
+      "right_twice": {
+        "became_tied": 24,
+        "reversed": 0,
+        "right_twice": 32,
+        "tie_broken": 8,
+        "tied_twice": 1,
+        "wrong_twice": 0
+      },
+      "tie_broken": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 0
+      },
+      "tied_twice": {
+        "became_tied": 92,
+        "reversed": 7,
+        "right_twice": 236,
+        "tie_broken": 68,
+        "tied_twice": 218,
+        "wrong_twice": 44
+      },
+      "wrong_twice": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 4,
+        "wrong_twice": 8
+      }
+    }
+  },
+  "stories": {
+    "direct": {
+      "became_tied": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 2,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 0
+      },
+      "reversed": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 0
+      },
+      "right_twice": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 28,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 2
+      },
+      "tie_broken": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 0
+      },
+      "tied_twice": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 8,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 1
+      },
+      "wrong_twice": {
+        "became_tied": 0,
+        "reversed": 1,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 3
+      }
+    },
+    "projection": {
+      "became_tied": {
+        "became_tied": 0,
+        "reversed": 1,
+        "right_twice": 1,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 0
+      },
+      "reversed": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 0
+      },
+      "right_twice": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 30,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 0
+      },
+      "tie_broken": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 0
+      },
+      "tied_twice": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 8,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 1
+      },
+      "wrong_twice": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 0,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 4
+      }
+    }
+  }
+}

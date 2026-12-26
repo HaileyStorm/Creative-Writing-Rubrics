@@ -944,6 +944,40 @@ A subsequent [controlled repair sensitivity](../hbq-repair-preservation-sensitiv
 
 ## Repeatability and available unmatched controls
 
+### Which repeated mistakes did another method correct?
+
+**None consistently on these two panels.** CWR ranked four story
+pairs and twelve imagery pairs against the reader order twice. No
+alternative ranked any of those pairs correctly on both readings.
+The higher counts of repeated successes came mainly from breaking ties.
+
+| Panel / alternative | CWR wrong twice → right / wrong twice | CWR right twice → right / wrong twice | CWR tied twice → right / wrong twice |
+|---|---:|---:|---:|
+| CoheSentia confidence projection | 0 / 4 | 30 / 0 | 8 / 1 |
+| CoheSentia direct | 0 / 3 | 28 / 2 | 8 / 1 |
+| Imagery confidence | 0 / 12 | 65 / 0 | 356 / 219 |
+| Imagery direct | 0 / 12 | 52 / 4 | 326 / 110 |
+| Imagery graded | 0 / 8 | 32 / 0 | 236 / 44 |
+
+Read each cell as two counts, not a fraction. The starting groups
+contained 4, 30 and 9 story pairs and 12, 65 and 665 imagery pairs.
+Unlisted outcomes include reversals and ties on either reading. For
+example, graded imagery stopped repeating four CWR errors but did
+not reliably correct them. Confidence retained every repeated CWR
+success and error in both panels. Its additional distinctions need
+separate scrutiny.
+
+These are descriptive counts on 45 strict reader pairs from 12 selected
+stories and 779 from 40 rated poems. Pairs share items. See the
+[story](../hbq-cohesentia-repeatability-20261215/README.md) and
+[poetry](../hbq-graded-imagery-41-20261223/README.md) studies for
+uncertainty on overall comparisons. The [complete tables](transitions.json)
+include all six outcomes on both axes. Run [transitions.py](transitions.py)
+with the private first and repeat story directories and the imagery study
+directory. An independent enumeration verified every cell.
+
+### Other repeatability comparisons
+
 [LAMP professional preferences, historical Batch-3/5](../hbq-evidence-census-pass-c-v1/README.md#did-repeated-rankings-agree-with-professional-writers):
 on 11/12 common passages and 10/12 within-triplet pairs, R391 credit
 fell from .55 to .50 for Grok and .60 to .50 for Sol. Grok retained nine

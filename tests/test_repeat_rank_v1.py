@@ -36,6 +36,26 @@ def test_competitor_coverage_cannot_hide_errors_or_create_cross_group_pairs():
         compare_repeat_methods(scores, repeat, reference, **options)
 
 
+def test_paired_errors_distinguish_corrections_from_lost_orders():
+    reference = dict(a=1, b=2, c=3, d=4, e=5, f=6, g=7, h=7, i=None, j=8)
+    groups = {k: str(i // 2) for i, k in enumerate(reference)}
+    first = {"base": dict.fromkeys(reference, 0), "other": dict.fromkeys(reference, 0)}
+    first["base"].update(a=1, c=1, f=1)
+    first["other"].update(b=1, c=1, e=1)
+    repeat = deepcopy(first)
+    repeat["other"]["c"] = 0
+    repeat["other"]["j"] = None
+    opts = dict(score_bounds=dict.fromkeys(first, (0, 1)), groups=groups)
+    report = compare_repeat_methods(first, repeat, reference, baseline="base", **opts)
+    table = report["methods"]["other"]["common"].pop("transitions_from_baseline")
+    assert sum(sum(row.values()) for row in table.values()) == 3
+    assert table["wrong_twice"]["right_twice"] == 1
+    assert table["wrong_twice"]["became_tied"] == 1
+    assert table["right_twice"]["wrong_twice"] == 1
+    assert report.pop("baseline") == "base"
+    assert report == compare_repeat_methods(first, repeat, reference, **opts)
+
+
 def test_repeat_orders_keep_unrated_items_and_penalize_stable_errors():
     first = {"a": 1, "b": 3, "c": 3, "unrated": 0, "missing": 2}
     second = {"missing": None, "unrated": 1, "c": 3, "b": 3, "a": 1}

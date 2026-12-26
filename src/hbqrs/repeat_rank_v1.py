@@ -170,11 +170,25 @@ def _prepare(first, repeat, reference, score_bounds):
     return rows, missing, lo, hi
 
 
-def _report(items, missing, lo, hi, groups):
+def _rank_state(u, v):
+    if u == v:
+        return "stable_strict" if u else "tied_twice"
+    if u and v:
+        return "reversed"
+    return "became_tied" if u else "tie_broken"
+
+
+def _outcome(state, order, sign):
+    if state == "stable_strict":
+        return "right_twice" if order == sign else "wrong_twice"
+    return state
+
+
+def _report(items, missing, lo, hi, groups, baseline_rows=None):
     rows = items.values()
     pools = defaultdict(list)
-    for key, row in items.items():
-        pools[groups[key] if groups is not None else None].append(row)
+    for key in items:
+        pools[groups[key] if groups is not None else None].append(key)
 
     def direction(x, y):
         return (x > y) - (x < y)
@@ -182,16 +196,15 @@ def _report(items, missing, lo, hi, groups):
     ranks = dict(stable_strict=0, reversed=0, tied_twice=0, became_tied=0, tie_broken=0)
     outcomes = dict(right_twice=0, wrong_twice=0, reversed=0, tied_twice=0,
                     became_tied=0, tie_broken=0)
+    transitions = ({k: dict.fromkeys(outcomes, 0) for k in outcomes}
+                   if baseline_rows is not None else None)
     missing_ref = tied_ref = first_points = repeat_points = 0
     pairs = (pair for pool in pools.values() for pair in combinations(pool, 2))
-    for (a, b, h), (x, y, z) in pairs:
+    for left, right in pairs:
+        a, b, h = items[left]
+        x, y, z = items[right]
         u, v = direction(a, x), direction(b, y)
-        if u == v:
-            state = "stable_strict" if u else "tied_twice"
-        elif u and v:
-            state = "reversed"
-        else:
-            state = "became_tied" if u else "tie_broken"
+        state = _rank_state(u, v)
         ranks[state] += 1
         if h is None or z is None:
             missing_ref += 1
@@ -201,9 +214,14 @@ def _report(items, missing, lo, hi, groups):
             sign = direction(h, z)
             first_points += 1 + u*sign
             repeat_points += 1 + v*sign
-            if state == "stable_strict":
-                state = "right_twice" if u == sign else "wrong_twice"
+            state = _outcome(state, u, sign)
             outcomes[state] += 1
+            if baseline_rows is not None:
+                p, q, _ = baseline_rows[left]
+                r, s, _ = baseline_rows[right]
+                first, second = direction(p, r), direction(q, s)
+                prior = _outcome(_rank_state(first, second), first, sign)
+                transitions[prior][state] += 1
 
     n, strict = len(rows), sum(outcomes.values())
     drift = sum((abs(a - b) for a, b, _ in rows), Fraction())
@@ -219,6 +237,7 @@ def _report(items, missing, lo, hi, groups):
         "first_credit": first_points / (2 * strict) if strict else None,
         "repeat_credit": repeat_points / (2 * strict) if strict else None,
         "net_stable": (outcomes["right_twice"] - outcomes["wrong_twice"]) / strict if strict else None,
+        **({"transitions_from_baseline": transitions} if transitions is not None else {}),
     }
 
 
@@ -226,11 +245,13 @@ def compare_repeat_methods(
     first: Mapping[str, Mapping[str, Any]], repeat: Mapping[str, Mapping[str, Any]],
     reference: Mapping[str, Any], *, score_bounds: Mapping[str, tuple[Any, Any]],
     groups: Mapping[str, str] | None = None,
+    baseline: str | None = None,
 ) -> dict[str, Any]:
     """Report available and common two-pass results, comparing only within groups.
 
     First and repeat map method names to item scores. Explicit None denotes
     missing data. Report one count per eligible unordered pair, not per group.
+    A named baseline adds common-pair outcome tables for the other methods.
     """
     if (not all(isinstance(m, Mapping) for m in (first, repeat, reference, score_bounds))
             or len(first) < 2 or not all(isinstance(k, str) and k.strip() for k in first)
@@ -239,6 +260,8 @@ def compare_repeat_methods(
     if groups is not None and (not isinstance(groups, Mapping) or groups.keys() != reference.keys()
                                or not all(isinstance(g, str) and g.strip() for g in groups.values())):
         raise ValueError("Expected a nonblank group for every item")
+    if baseline is not None and (not isinstance(baseline, str) or baseline not in first):
+        raise ValueError("Expected a named baseline method")
     prepared = {k: _prepare(first[k], repeat[k], reference, score_bounds[k]) for k in first}
     common = set(reference)
     for rows, _, _, _ in prepared.values():
@@ -248,7 +271,9 @@ def compare_repeat_methods(
         selected = {k: row for k, row in rows.items() if k in common}
         results[name] = {
             "available": _report(rows, missing, lo, hi, groups),
-            "common": _report(selected, dict.fromkeys(missing, 0), lo, hi, groups),
+            "common": _report(selected, dict.fromkeys(missing, 0), lo, hi, groups,
+                              prepared[baseline][0] if baseline is not None and name != baseline else None),
         }
     return {"policy": "matched_repeat_methods_v1", "planned_items": len(reference),
-            "common_items": len(common), "within_groups": groups is not None, "methods": results}
+            "common_items": len(common), "within_groups": groups is not None, "methods": results,
+            **({"baseline": baseline} if baseline is not None else {})}

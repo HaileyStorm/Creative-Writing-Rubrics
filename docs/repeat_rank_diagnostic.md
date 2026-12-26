@@ -78,6 +78,26 @@ alignment is null. Omit groups only when all items are comparable.
 The helper expects a scalar reference per item; do not force cyclic
 preferences into this format.
 
+## Did another method repair the same mistakes?
+
+Add `baseline="full"` to the example above. Each other method now has
+a table at `report["methods"]["partial"]["common"]["transitions_from_baseline"]`
+(replace `partial` with its name). The example has one pair in
+`table["right_twice"]["right_twice"]`.
+
+Rows are baseline outcomes and columns are the other method's outcomes
+on exactly the same pairs. Read `table["wrong_twice"]["right_twice"]`
+for repeated errors consistently corrected. Check the reverse cell for
+lost correct orders. A move to `tied_twice` removes an error without
+showing which item is better. `became_tied` and `tie_broken` describe
+changes between readings **within** a method. A reversal means the
+two readings made opposite strict choices.
+
+Each table totals the common strict reference pairs, excluding missing
+and tied references and respecting groups. Row and column sums recover
+the corresponding common outcome counts. An empty comparison returns
+all zeros. Omit `baseline` for the original output without tables.
+
 ## How well does one reading track the others?
 
 `hbqrs.repeat_rank_v1.per_item_leave_one_repeat_out` is an opt-in pure function
