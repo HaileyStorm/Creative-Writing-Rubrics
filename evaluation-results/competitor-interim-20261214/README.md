@@ -56,6 +56,13 @@ the original visible score. The cue directions disagreed on 24/57.
 The new score got 15/19 right with at least one noun present but only
 13/38 with neither. Do not use it to judge implicit connections.
 
+**[Story coherence replay](../hbq-cohesentia-repeatability-20261215/README.md#could-unresolved-answers-close-the-gap-to-direct-ratings).**
+All 24 CWR scores and 24 direct ratings matched. Six readings left
+intentional difficulty unresolved. Across 324 distinct combinations of
+reported scores and bounds, net stable agreement ranged from .578 to
+.667 versus .711 for direct ratings on the same 45 strict reader pairs.
+This sensitivity check adds no grading trials.
+
 **[Poetry contract replay](../hbq-graded-imagery-41-20261223/README.md#do-the-original-readings-still-match-the-current-scoring-code).**
 The current scorer at be4aaf9 reproduced all 82 saved six-question
 reports, with matching prompts, schemas and 492 verdicts. All passed

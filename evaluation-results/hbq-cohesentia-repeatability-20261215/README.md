@@ -67,6 +67,54 @@ Run `python -B joint_repeat.py FIRST_STUDY REPEAT_STUDY NEW_OUTPUT.json`
 with NumPy and the private study directories containing the four inputs
 identified by the alignment analysis above. No source prose is required.
 
+## Could unresolved answers close the gap to direct ratings?
+
+**No, on these 12 stories.** All six unassessed answers concerned
+whether difficulty was intentional. Giving each affected reading its
+lower bound, reported score or upper bound changed the outcome on only
+7 of 45 strict reader pairs. Even the highest net agreement across
+these scenarios was .667, below the saved direct rating's .711 and
+confidence projection's .756. This holds the other methods fixed.
+
+| On 45 strict pairs | Reported | Range across scenarios |
+|---|---:|---:|
+| Right both times | 30 | 30–34 |
+| Wrong both times | 4 | 3–5 |
+| Reversal | 0 | 0–1 |
+| Tied twice | 9 | 4–10 |
+| Tied once | 2 | 1–8 |
+| Net stable | .578 | .578–.667 |
+
+Ranges are separate extrema, not confidence intervals. Three options
+at each of six readings give 729 assignments but 324 distinct score
+vectors: two observed scores already equaled their upper bound of 100.
+Each scenario assigns a score once per reading, not independently for
+each pair. A separate reconstruction from the question weights verified
+the endpoints, distinct vectors and net range. Of the other 18 readings,
+13 marked the question inapplicable, three answered no and two yes.
+Do not convert inapplicable answers to failures.
+
+### Compatibility with the current scorer
+
+Replaying the 24 CWR readings with the application code at 97f5389
+matched the rendered prompts including title and contract, schemas,
+168 normalized verdicts, saved scores and confidence projections.
+All passed the optional strict import v7 check. No evidence repairs
+were needed. All 24 were scored; 18 were fully assessed. The six
+others had .8947 coverage. Import checks structure, not completeness
+of assessment or correctness of literary interpretation.
+
+We also matched the original direct prompts and saved ratings, checked
+48 distinct recorded sessions and reproduced the joint reader analysis
+including resampling. This is a local compatibility check for one
+seven-question research bundle under the recorded conditions, not fresh
+grading, provider authentication or an independent human confirmation.
+
+Run [contract_replay.py](contract_replay.py) with the private original
+and repeat roots and the original research bundle, then
+[completion.py](completion.py) with the same two roots.
+[Replay counts](contract-replay.json) · [Sensitivity](completion.json)
+
 ## Where did the stable gain come from?
 
 Seven of the eight extra net correct orders for confidence over CWR

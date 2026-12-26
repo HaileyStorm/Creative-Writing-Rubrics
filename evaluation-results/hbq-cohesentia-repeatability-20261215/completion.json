@@ -1,0 +1,52 @@
+{
+  "fixed": {
+    "one_tie": 1,
+    "reversal": 0,
+    "right": 30,
+    "two_ties": 4,
+    "wrong": 3
+  },
+  "observed": {
+    "net": 0.5777777777777777,
+    "one_tie": 2,
+    "reversal": 0,
+    "right": 30,
+    "two_ties": 9,
+    "wrong": 4
+  },
+  "ranges": {
+    "net": [
+      0.5777777777777777,
+      0.6666666666666666
+    ],
+    "one_tie": [
+      1,
+      8
+    ],
+    "reversal": [
+      0,
+      1
+    ],
+    "right": [
+      30,
+      34
+    ],
+    "two_ties": [
+      4,
+      10
+    ],
+    "wrong": [
+      3,
+      5
+    ]
+  },
+  "scenarios": 324,
+  "states": {
+    "CANNOT_ASSESS": 6,
+    "NO": 3,
+    "NOT_APPLICABLE": 13,
+    "YES": 2
+  },
+  "strict": 45,
+  "variable": 7
+}

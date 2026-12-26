@@ -1,0 +1,13 @@
+{
+  "admission": "strict_import_v7",
+  "counts": {
+    "fully_assessed": 18,
+    "normalization_repairs": 0,
+    "readings": 24,
+    "verdicts": 168
+  },
+  "prompt_version": 2,
+  "selector": "exact_selector_unique_definitions_v4",
+  "sessions": 48,
+  "strict_pairs": 45
+}
