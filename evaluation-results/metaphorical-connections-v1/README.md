@@ -54,6 +54,54 @@ orders and preserved 233, with no ties. This is input sensitivity,
 not repeated grading. No direct judge or CWR verdict was collected.
 The assigned connection is not a measure of overall poetic quality.
 
+## Does one side of a metaphor help recover the other?
+
+**The [cue test](RELATION.md) failed, particularly on implicit images.**
+We gave the model the assigned image noun when recovering the theme,
+then reversed the roles. The interaction score averages how much the
+poem improves the usefulness of these clues relative to no poem.
+The primary comparison requires the two poems to use each assigned
+noun equally often. That leaves 57 of 304 strict pairs, from 59 poems
+across all six prompts. Another 193 matched pairs tied on the reference.
+
+| Matched on both counts | Right / tied / wrong | Equal-prompt credit [95% range] |
+|---|---:|---:|
+| Interaction | 28 / 0 / 29 | .468 [.353, .583] |
+| Mean gain with clues | 27 / 0 / 30 | .486 [.373, .605] |
+| Original visible minimum | 34 / 0 / 23 | .666 [.451, .863] |
+| Original hidden minimum | 28 / 0 / 29 | .528 [.333, .701] |
+| Word count | 31 / 1 / 25 | .515 [.276, .756] |
+| Distinct nouns or constant | 0 / 57 / 0 | .500 [.500, .500] |
+
+The paired gap to visible recovery was −.198 [−.465, .098]. The two
+directions of the clue disagreed on 24/57 pairs, agreed on 33 and
+never tied. These are different inputs, not independent readings.
+All 109 development poems had both predictions. Log probability
+differences have no fixed endpoints. The original missing and divided
+labels remain excluded.
+
+| Subset | Prompts | Poems in strict pairs | Interaction right / strict | Credit | Visible | Length |
+|---|---:|---:|---:|---:|---:|---:|
+| Neither noun appears | 5 | 35 | 13/38 | .308 | .579 | .646 |
+| At least one appears, counts matched | 5 | 24 | 15/19 | .806 | .739 | .400 |
+| Same nouns present, counts may differ | 6 | 74 | 43/78 | .543 | .700 | .502 |
+| All | 6 | 105 | 170/304 | .510 | .673 | .528 |
+
+The first two rows partition the primary set. On the 19 pairs with a
+named cue the lead over visible recovery was only .067 [−.233, .333].
+An exploratory check restricted to four prompts with both types of
+comparison found higher interaction credit for named cues in all four.
+The mean gap was .622. Omitting one poem gave .593–.685 for the 45/51
+omissions preserving all four prompts; the other six lost a comparison.
+Different poems occupy the two groups. These results do not show that
+adding a noun improves a poem or that the model understands the link.
+
+Run `python -B relation.py CSV MODEL_DIRECTORY NEW_PRIVATE_CUES_JSON`,
+then `python -B mentions.py CSV PRIVATE_PREDICTIONS_JSON PRIVATE_CUES_JSON`.
+The [analysis](mentions.py) pins both files. A separate ordered-pair
+recount verified interaction credits and direction reversals in all five
+sets. [All paired ranges](mentions.json). No reserved prompt was used.
+
 ## Reproduction
 
 Follow the [protocol](PROTOCOL.md), then run

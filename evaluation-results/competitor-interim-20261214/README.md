@@ -50,6 +50,12 @@ distinct prompt nouns. Removing the nouns reversed 71/304 orders.
 This is context sensitivity, not repeated grading. No CWR or direct
 judgment; four other prompts remain outside analysis.
 
+On [57 pairs with identical counts of both nouns](../metaphorical-connections-v1/README.md#does-one-side-of-a-metaphor-help-recover-the-other),
+supplying one noun to recover the other earned .468 versus .666 for
+the original visible score. The cue directions disagreed on 24/57.
+The new score got 15/19 right with at least one noun present but only
+13/38 with neither. Do not use it to judge implicit connections.
+
 **[Imagery resolution](../hbq-graded-imagery-41-20261223/README.md#which-reader-distinctions-are-missing-from-the-questions).**
 On 422 poem pairs with identical CWR verdicts within both readings,
 two disjoint groups of readers agreed on 322.4 pairs in expectation.
