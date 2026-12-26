@@ -24,6 +24,7 @@ PINS = {
     "hbq-graded-imagery-41-20261223/span-coverage.json": "a0aadc661d893b97b3b06f0175b0522f82c57ea17805f8be976b95b055eafbd3",
     "hbq-cohesentia-repeatability-20261215/cap.json": "b161a6ebf2d14d7a890f6c85cc145a69ea4e9eb5863d43d2c04bc14832ac1ea3",
     "hbq-graded-imagery-41-20261223/anchor-strength.json": "afb6718f153f8b8061ae237cbf524aada6bdafe9f1c49b5916ad9cc853e87cc8",
+    "hbq-control-imagery-transfer-v1/results.json": "93952daa93056729973a83f4474295d27c7587e6369a800e835b40d1ddf70fc6",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
@@ -142,7 +143,8 @@ def fixed_object(source):
 
 
 def rows():
-    metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature,spans,caps,anchors = PINS
+    (metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature,
+     spans,caps,anchors,controls) = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -324,6 +326,27 @@ def rows():
                           remaining_gain=x["remaining"]["point"],remaining_low=x["remaining"]["ci95"][0],
                           remaining_high=x["remaining"]["ci95"][1])
         yield result
+
+
+    data = load(controls)
+    shared = data["comparison"]["panels"]["shared"]
+    for name, report in data["repeats"].items():
+        ranks, outcomes = report["ranks"], report["outcomes"]
+        method = shared["methods"][name]
+        n = report["matched_items"]
+        h = report["strict_reference_pairs"]
+        if n != 27 or h != shared["strict"] or report["rank_trials"] != comb(n, 2):
+            raise ValueError("Control panel differs")
+        yield row(controls, "Non-poetic controls", "seven words", name,
+                  "two readings; shared readers per pair", report["planned_items"], n, 2*n,
+                  sum(report["floor"]), sum(report["ceiling"]), report["rank_trials"],
+                  ranks["stable_strict"], ranks["reversed"], ranks["tied_twice"],
+                  ranks["became_tied"] + ranks["tie_broken"], report["mean_absolute_drift_pct_points"],
+                  drift_pairs=n, net=method["net_stable"],
+                  bounds=("text and reader bootstrap 95%", ("", ""), ("", ""), ("", "")),
+                  reader_trials=h, credit_first_or_mean=report["first_credit"],
+                  credit_repeat=report["repeat_credit"], strict_reader_rank_trials=h,
+                  correct_both=outcomes["right_twice"], wrong_both=outcomes["wrong_twice"])
 
 
 if __name__=="__main__":

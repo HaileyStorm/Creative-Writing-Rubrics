@@ -1,0 +1,1412 @@
+{
+  "comparison": {
+    "decision": "fail",
+    "missing": 37,
+    "no_overlap": 0,
+    "panels": {
+      "same_block": {
+        "differences": {
+          "direct": {
+            "first": {
+              "ci95": [
+                -0.26745224252491695,
+                0.10526315789473678
+              ],
+              "point": -0.0714285714285714,
+              "undefined": 0
+            },
+            "net_stable": {
+              "ci95": [
+                -0.5652536231884059,
+                0.17503676470588247
+              ],
+              "point": -0.19047619047619047,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                -0.30000000000000004,
+                0.07694444444444458
+              ],
+              "point": -0.13095238095238093,
+              "undefined": 0
+            }
+          },
+          "function": {
+            "first": {
+              "ci95": [
+                -0.15626531862745097,
+                0.2833445945945946
+              ],
+              "point": 0.08333333333333337,
+              "undefined": 0
+            },
+            "net_stable": {
+              "ci95": [
+                -0.2592777777777778,
+                0.6285714285714286
+              ],
+              "point": 0.26190476190476186,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                -0.1489408361328854,
+                0.3444540229885058
+              ],
+              "point": 0.13095238095238093,
+              "undefined": 0
+            }
+          },
+          "graded": {
+            "first": {
+              "ci95": [
+                -0.1470860566448802,
+                0.18334183673469392
+              ],
+              "point": 0.0,
+              "undefined": 0
+            },
+            "net_stable": {
+              "ci95": [
+                -0.3043780193236715,
+                0.34486074270557043
+              ],
+              "point": -0.023809523809523836,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                -0.15557291666666667,
+                0.1555555555555555
+              ],
+              "point": -0.023809523809523836,
+              "undefined": 0
+            }
+          },
+          "sensory": {
+            "first": {
+              "ci95": [
+                -0.24444444444444446,
+                0.22826863354037272
+              ],
+              "point": 0.011904761904761973,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                -0.26319659442724463,
+                0.21155303030303038
+              ],
+              "point": -0.011904761904761862,
+              "undefined": 0
+            }
+          },
+          "words": {
+            "first": {
+              "ci95": [
+                -0.11363636363636365,
+                0.3484936575052855
+              ],
+              "point": 0.15476190476190477,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                -0.12122235872235872,
+                0.3200128205128206
+              ],
+              "point": 0.13095238095238093,
+              "undefined": 0
+            }
+          }
+        },
+        "methods": {
+          "direct": {
+            "counts": {
+              "became_tied": 1,
+              "correct_twice": 23,
+              "flips": 0,
+              "tie_broken": 4,
+              "tied_twice": 11,
+              "wrong_twice": 3
+            },
+            "credit": [
+              {
+                "ci95": [
+                  0.5,
+                  0.8867924528301887
+                ],
+                "point": 0.7261904761904762,
+                "undefined": 0
+              },
+              {
+                "ci95": [
+                  0.485703781512605,
+                  0.9100064102564102
+                ],
+                "point": 0.7619047619047619,
+                "undefined": 0
+              }
+            ],
+            "net_stable": {
+              "ci95": [
+                0.01547619047619061,
+                0.7941176470588235
+              ],
+              "point": 0.47619047619047616,
+              "undefined": 0
+            },
+            "ties": [
+              15,
+              12
+            ]
+          },
+          "function": {
+            "counts": {
+              "became_tied": 4,
+              "correct_twice": 3,
+              "flips": 1,
+              "tie_broken": 6,
+              "tied_twice": 26,
+              "wrong_twice": 2
+            },
+            "credit": [
+              {
+                "ci95": [
+                  0.42852787456445995,
+                  0.71875
+                ],
+                "point": 0.5714285714285714,
+                "undefined": 0
+              },
+              {
+                "ci95": [
+                  0.3529411764705882,
+                  0.6666666666666666
+                ],
+                "point": 0.5,
+                "undefined": 0
+              }
+            ],
+            "net_stable": {
+              "ci95": [
+                -0.1956521739130435,
+                0.27028434684684693
+              ],
+              "point": 0.023809523809523808,
+              "undefined": 0
+            },
+            "ties": [
+              32,
+              30
+            ]
+          },
+          "graded": {
+            "counts": {
+              "became_tied": 0,
+              "correct_twice": 16,
+              "flips": 0,
+              "tie_broken": 0,
+              "tied_twice": 23,
+              "wrong_twice": 3
+            },
+            "credit": [
+              {
+                "ci95": [
+                  0.4297932330827068,
+                  0.7788517441860465
+                ],
+                "point": 0.6547619047619048,
+                "undefined": 0
+              },
+              {
+                "ci95": [
+                  0.4297932330827068,
+                  0.7788517441860465
+                ],
+                "point": 0.6547619047619048,
+                "undefined": 0
+              }
+            ],
+            "net_stable": {
+              "ci95": [
+                -0.14041353383458643,
+                0.557703488372093
+              ],
+              "point": 0.30952380952380953,
+              "undefined": 0
+            },
+            "ties": [
+              23,
+              23
+            ]
+          },
+          "resolution": {
+            "counts": {
+              "became_tied": 1,
+              "correct_twice": 18,
+              "flips": 0,
+              "tie_broken": 1,
+              "tied_twice": 16,
+              "wrong_twice": 6
+            },
+            "credit": [
+              {
+                "ci95": [
+                  0.38636363636363635,
+                  0.8484936575052855
+                ],
+                "point": 0.6547619047619048,
+                "undefined": 0
+              },
+              {
+                "ci95": [
+                  0.3787776412776413,
+                  0.8200128205128207
+                ],
+                "point": 0.6309523809523809,
+                "undefined": 0
+              }
+            ],
+            "net_stable": {
+              "ci95": [
+                -0.23529411764705882,
+                0.6571616541353384
+              ],
+              "point": 0.2857142857142857,
+              "undefined": 0
+            },
+            "ties": [
+              17,
+              17
+            ]
+          },
+          "sensory": {
+            "credit": [
+              {
+                "ci95": [
+                  0.35714285714285715,
+                  0.9111111111111111
+                ],
+                "point": 0.6428571428571428,
+                "undefined": 0
+              }
+            ],
+            "ties": [
+              0
+            ]
+          },
+          "words": {
+            "credit": [
+              {
+                "ci95": [
+                  0.5,
+                  0.5
+                ],
+                "point": 0.5,
+                "undefined": 0
+              }
+            ],
+            "ties": [
+              42
+            ]
+          }
+        },
+        "strict": 42
+      },
+      "separate": {
+        "differences": {
+          "direct": {
+            "first": {
+              "ci95": [
+                -0.10447930800542737,
+                0.06490155521809701
+              ],
+              "point": -0.01571428571428568,
+              "undefined": 0
+            },
+            "net_stable": {
+              "ci95": [
+                -0.19939621337633223,
+                0.15615615615615613
+              ],
+              "point": -0.022857142857142854,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                -0.09969810668816609,
+                0.09495733336803935
+              ],
+              "point": -0.0071428571428571175,
+              "undefined": 0
+            }
+          },
+          "function": {
+            "first": {
+              "ci95": [
+                -0.016225388804524222,
+                0.19674674814980933
+              ],
+              "point": 0.0942857142857142,
+              "undefined": 0
+            },
+            "net_stable": {
+              "ci95": [
+                0.05635494179411092,
+                0.47463063023163116
+              ],
+              "point": 0.2742857142857143,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                0.04530036145878287,
+                0.2715165640639533
+              ],
+              "point": 0.1657142857142857,
+              "undefined": 0
+            }
+          },
+          "graded": {
+            "first": {
+              "ci95": [
+                -0.05752637848876795,
+                0.11711711711711714
+              ],
+              "point": 0.027142857142857135,
+              "undefined": 0
+            },
+            "net_stable": {
+              "ci95": [
+                -0.12426911095135396,
+                0.2222385141739981
+              ],
+              "point": 0.04285714285714287,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                -0.056213467383680105,
+                0.11144578313253006
+              ],
+              "point": 0.024285714285714355,
+              "undefined": 0
+            }
+          },
+          "sensory": {
+            "first": {
+              "ci95": [
+                -0.057193185062154574,
+                0.18098877726910462
+              ],
+              "point": 0.07428571428571429,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                -0.06102564618189618,
+                0.1823564321871182
+              ],
+              "point": 0.07142857142857151,
+              "undefined": 0
+            }
+          },
+          "words": {
+            "first": {
+              "ci95": [
+                0.107760443504682,
+                0.30539544057286033
+              ],
+              "point": 0.22857142857142854,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                0.1047044092076921,
+                0.3026716286511029
+              ],
+              "point": 0.22571428571428576,
+              "undefined": 0
+            }
+          }
+        },
+        "methods": {
+          "direct": {
+            "counts": {
+              "became_tied": 21,
+              "correct_twice": 196,
+              "flips": 0,
+              "tie_broken": 15,
+              "tied_twice": 86,
+              "wrong_twice": 32
+            },
+            "credit": [
+              {
+                "ci95": [
+                  0.6209159161124784,
+                  0.8353410781986323
+                ],
+                "point": 0.7442857142857142,
+                "undefined": 0
+              },
+              {
+                "ci95": [
+                  0.5857988165680473,
+                  0.8328359312902941
+                ],
+                "point": 0.7328571428571429,
+                "undefined": 0
+              }
+            ],
+            "net_stable": {
+              "ci95": [
+                0.2072072072072072,
+                0.6607156026127265
+              ],
+              "point": 0.4685714285714286,
+              "undefined": 0
+            },
+            "ties": [
+              101,
+              107
+            ]
+          },
+          "function": {
+            "counts": {
+              "became_tied": 44,
+              "correct_twice": 70,
+              "flips": 2,
+              "tie_broken": 28,
+              "tied_twice": 196,
+              "wrong_twice": 10
+            },
+            "credit": [
+              {
+                "ci95": [
+                  0.5326409495548962,
+                  0.7119448213478065
+                ],
+                "point": 0.6342857142857143,
+                "undefined": 0
+              },
+              {
+                "ci95": [
+                  0.45237022737022736,
+                  0.6531531531531531
+                ],
+                "point": 0.56,
+                "undefined": 0
+              }
+            ],
+            "net_stable": {
+              "ci95": [
+                0.0,
+                0.31437547753158374
+              ],
+              "point": 0.17142857142857143,
+              "undefined": 0
+            },
+            "ties": [
+              224,
+              240
+            ]
+          },
+          "graded": {
+            "counts": {
+              "became_tied": 0,
+              "correct_twice": 160,
+              "flips": 0,
+              "tie_broken": 0,
+              "tied_twice": 171,
+              "wrong_twice": 19
+            },
+            "credit": [
+              {
+                "ci95": [
+                  0.5848409753511794,
+                  0.7652499730196417
+                ],
+                "point": 0.7014285714285714,
+                "undefined": 0
+              },
+              {
+                "ci95": [
+                  0.5848409753511794,
+                  0.7652499730196417
+                ],
+                "point": 0.7014285714285714,
+                "undefined": 0
+              }
+            ],
+            "net_stable": {
+              "ci95": [
+                0.1696819507023589,
+                0.5304999460392835
+              ],
+              "point": 0.40285714285714286,
+              "undefined": 0
+            },
+            "ties": [
+              171,
+              171
+            ]
+          },
+          "resolution": {
+            "counts": {
+              "became_tied": 6,
+              "correct_twice": 190,
+              "flips": 0,
+              "tie_broken": 12,
+              "tied_twice": 108,
+              "wrong_twice": 34
+            },
+            "credit": [
+              {
+                "ci95": [
+                  0.607760443504682,
+                  0.8053954405728603
+                ],
+                "point": 0.7285714285714285,
+                "undefined": 0
+              },
+              {
+                "ci95": [
+                  0.6047044092076921,
+                  0.802671628651103
+                ],
+                "point": 0.7257142857142858,
+                "undefined": 0
+              }
+            ],
+            "net_stable": {
+              "ci95": [
+                0.2127295466058764,
+                0.5970149253731343
+              ],
+              "point": 0.44571428571428573,
+              "undefined": 0
+            },
+            "ties": [
+              120,
+              114
+            ]
+          },
+          "sensory": {
+            "credit": [
+              {
+                "ci95": [
+                  0.5089780732652343,
+                  0.7886904761904762
+                ],
+                "point": 0.6542857142857142,
+                "undefined": 0
+              }
+            ],
+            "ties": [
+              0
+            ]
+          },
+          "words": {
+            "credit": [
+              {
+                "ci95": [
+                  0.5,
+                  0.5
+                ],
+                "point": 0.5,
+                "undefined": 0
+              }
+            ],
+            "ties": [
+              350
+            ]
+          }
+        },
+        "strict": 350
+      },
+      "shared": {
+        "differences": {
+          "direct": {
+            "first": {
+              "ci95": [
+                -0.11045171867933065,
+                0.059349781971484356
+              ],
+              "point": -0.02442528735632188,
+              "undefined": 0
+            },
+            "net_stable": {
+              "ci95": [
+                -0.21537118247945167,
+                0.14328358208955222
+              ],
+              "point": -0.04022988505747127,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                -0.10876132930513593,
+                0.09062523602719029
+              ],
+              "point": -0.014367816091954033,
+              "undefined": 0
+            }
+          },
+          "function": {
+            "first": {
+              "ci95": [
+                -0.02402948402948415,
+                0.19175170745967213
+              ],
+              "point": 0.09051724137931028,
+              "undefined": 0
+            },
+            "net_stable": {
+              "ci95": [
+                0.04743409386987045,
+                0.46748094248094263
+              ],
+              "point": 0.2729885057471264,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                0.038690476190476164,
+                0.2720620866689871
+              ],
+              "point": 0.16666666666666663,
+              "undefined": 0
+            }
+          },
+          "graded": {
+            "first": {
+              "ci95": [
+                -0.06156664016958135,
+                0.11399986590380842
+              ],
+              "point": 0.025862068965517127,
+              "undefined": 0
+            },
+            "net_stable": {
+              "ci95": [
+                -0.12806612384986124,
+                0.21959194344142152
+              ],
+              "point": 0.04022988505747127,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                -0.05934718100890213,
+                0.11029411764705888
+              ],
+              "point": 0.024425287356321768,
+              "undefined": 0
+            }
+          },
+          "sensory": {
+            "first": {
+              "ci95": [
+                -0.06777583635512932,
+                0.1736806781573632
+              ],
+              "point": 0.06609195402298851,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                -0.07187738765791858,
+                0.17699818986323407
+              ],
+              "point": 0.06465517241379315,
+              "undefined": 0
+            }
+          },
+          "words": {
+            "first": {
+              "ci95": [
+                0.10263266096400013,
+                0.3042168674698795
+              ],
+              "point": 0.2298850574712643,
+              "undefined": 0
+            },
+            "repeat": {
+              "ci95": [
+                0.10060199722506205,
+                0.30059546288303846
+              ],
+              "point": 0.22844827586206895,
+              "undefined": 0
+            }
+          }
+        },
+        "methods": {
+          "direct": {
+            "counts": {
+              "became_tied": 21,
+              "correct_twice": 198,
+              "flips": 0,
+              "tie_broken": 15,
+              "tied_twice": 86,
+              "wrong_twice": 28
+            },
+            "credit": [
+              {
+                "ci95": [
+                  0.6216527224202413,
+                  0.8374326705375402
+                ],
+                "point": 0.7543103448275862,
+                "undefined": 0
+              },
+              {
+                "ci95": [
+                  0.5880569060236278,
+                  0.8353293413173652
+                ],
+                "point": 0.742816091954023,
+                "undefined": 0
+              }
+            ],
+            "net_stable": {
+              "ci95": [
+                0.2144961156668105,
+                0.6666666666666666
+              ],
+              "point": 0.4885057471264368,
+              "undefined": 0
+            },
+            "ties": [
+              101,
+              107
+            ]
+          },
+          "function": {
+            "counts": {
+              "became_tied": 44,
+              "correct_twice": 70,
+              "flips": 2,
+              "tie_broken": 28,
+              "tied_twice": 195,
+              "wrong_twice": 9
+            },
+            "credit": [
+              {
+                "ci95": [
+                  0.5343034825870646,
+                  0.7134146341463414
+                ],
+                "point": 0.639367816091954,
+                "undefined": 0
+              },
+              {
+                "ci95": [
+                  0.44893734643734645,
+                  0.6550178296773722
+                ],
+                "point": 0.5617816091954023,
+                "undefined": 0
+              }
+            ],
+            "net_stable": {
+              "ci95": [
+                0.0,
+                0.316735339418885
+              ],
+              "point": 0.1752873563218391,
+              "undefined": 0
+            },
+            "ties": [
+              223,
+              239
+            ]
+          },
+          "graded": {
+            "counts": {
+              "became_tied": 0,
+              "correct_twice": 160,
+              "flips": 0,
+              "tie_broken": 0,
+              "tied_twice": 170,
+              "wrong_twice": 18
+            },
+            "credit": [
+              {
+                "ci95": [
+                  0.581552680138213,
+                  0.7652462404608709
+                ],
+                "point": 0.7040229885057472,
+                "undefined": 0
+              },
+              {
+                "ci95": [
+                  0.581552680138213,
+                  0.7652462404608709
+                ],
+                "point": 0.7040229885057472,
+                "undefined": 0
+              }
+            ],
+            "net_stable": {
+              "ci95": [
+                0.16310536027642603,
+                0.5304924809217417
+              ],
+              "point": 0.40804597701149425,
+              "undefined": 0
+            },
+            "ties": [
+              170,
+              170
+            ]
+          },
+          "resolution": {
+            "counts": {
+              "became_tied": 6,
+              "correct_twice": 190,
+              "flips": 0,
+              "tie_broken": 11,
+              "tied_twice": 107,
+              "wrong_twice": 34
+            },
+            "credit": [
+              {
+                "ci95": [
+                  0.6026326609640001,
+                  0.8042168674698795
+                ],
+                "point": 0.7298850574712643,
+                "undefined": 0
+              },
+              {
+                "ci95": [
+                  0.600601997225062,
+                  0.8005954628830384
+                ],
+                "point": 0.728448275862069,
+                "undefined": 0
+              }
+            ],
+            "net_stable": {
+              "ci95": [
+                0.20307462686567163,
+                0.5932771622247026
+              ],
+              "point": 0.4482758620689655,
+              "undefined": 0
+            },
+            "ties": [
+              118,
+              113
+            ]
+          },
+          "sensory": {
+            "credit": [
+              {
+                "ci95": [
+                  0.5132836382870001,
+                  0.7914328885328867
+                ],
+                "point": 0.6637931034482758,
+                "undefined": 0
+              }
+            ],
+            "ties": [
+              0
+            ]
+          },
+          "words": {
+            "credit": [
+              {
+                "ci95": [
+                  0.5,
+                  0.5
+                ],
+                "point": 0.5,
+                "undefined": 0
+              }
+            ],
+            "ties": [
+              348
+            ]
+          }
+        },
+        "on_graded_ties": [
+          {
+            "flipped": 0,
+            "right": 64,
+            "tied": 82,
+            "wrong": 24
+          },
+          {
+            "flipped": 0,
+            "right": 59,
+            "tied": 86,
+            "wrong": 25
+          }
+        ],
+        "strict": 348
+      }
+    },
+    "reader_ties": 3,
+    "scores": {
+      "direct": {
+        "changed": 3,
+        "mean_abs_drift": 0.1111111111111111,
+        "passes": [
+          {
+            "ceiling": 0,
+            "distinct": 5,
+            "floor": 4,
+            "mae": 0.24277503935643077
+          },
+          {
+            "ceiling": 0,
+            "distinct": 4,
+            "floor": 3,
+            "mae": 0.23079246855033053
+          }
+        ]
+      },
+      "function": {
+        "changed": 3,
+        "mean_abs_drift": 0.1111111111111111,
+        "passes": [
+          {
+            "ceiling": 0,
+            "distinct": 2,
+            "floor": 21,
+            "mae": null
+          },
+          {
+            "ceiling": 0,
+            "distinct": 2,
+            "floor": 22,
+            "mae": null
+          }
+        ]
+      },
+      "graded": {
+        "changed": 0,
+        "mean_abs_drift": 0.0,
+        "passes": [
+          {
+            "ceiling": 0,
+            "distinct": 3,
+            "floor": 9,
+            "mae": 0.29560728336514536
+          },
+          {
+            "ceiling": 0,
+            "distinct": 3,
+            "floor": 9,
+            "mae": 0.29560728336514536
+          }
+        ]
+      },
+      "resolution": {
+        "changed": 1,
+        "mean_abs_drift": 0.037037037037037035,
+        "passes": [
+          {
+            "ceiling": 0,
+            "distinct": 3,
+            "floor": 6,
+            "mae": 0.2071595585962254
+          },
+          {
+            "ceiling": 0,
+            "distinct": 3,
+            "floor": 7,
+            "mae": 0.21641881785548467
+          }
+        ]
+      }
+    },
+    "valid_per_item": [
+      47,
+      47,
+      47,
+      48,
+      48,
+      48,
+      49,
+      49,
+      49,
+      49,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51,
+      51
+    ]
+  },
+  "repeats": {
+    "direct": {
+      "ceiling": [
+        0,
+        0
+      ],
+      "first_credit": 0.7543103448275862,
+      "floor": [
+        4,
+        3
+      ],
+      "matched_items": 27,
+      "mean_absolute_drift_pct_points": 1.8518518518518519,
+      "missing_reference_pairs": 0,
+      "missing_scores": {
+        "both": 0,
+        "first_only": 0,
+        "repeat_only": 0
+      },
+      "net_stable": 0.4885057471264368,
+      "outcomes": {
+        "became_tied": 21,
+        "reversed": 0,
+        "right_twice": 198,
+        "tie_broken": 15,
+        "tied_twice": 86,
+        "wrong_twice": 28
+      },
+      "planned_items": 27,
+      "policy": "matched_repeat_orders_v1",
+      "rank_trials": 351,
+      "ranks": {
+        "became_tied": 21,
+        "reversed": 0,
+        "stable_strict": 228,
+        "tie_broken": 15,
+        "tied_twice": 87
+      },
+      "repeat_credit": 0.742816091954023,
+      "shared_reader_pairs_by_count": {
+        "44": 9,
+        "46": 27,
+        "47": 60,
+        "48": 77,
+        "49": 57,
+        "50": 85,
+        "51": 36
+      },
+      "strict_reference_pairs": 348,
+      "tied_reference_pairs": 3,
+      "transitions_from_baseline": {
+        "became_tied": {
+          "became_tied": 0,
+          "reversed": 0,
+          "right_twice": 0,
+          "tie_broken": 0,
+          "tied_twice": 0,
+          "wrong_twice": 0
+        },
+        "reversed": {
+          "became_tied": 0,
+          "reversed": 0,
+          "right_twice": 0,
+          "tie_broken": 0,
+          "tied_twice": 0,
+          "wrong_twice": 0
+        },
+        "right_twice": {
+          "became_tied": 6,
+          "reversed": 0,
+          "right_twice": 123,
+          "tie_broken": 3,
+          "tied_twice": 28,
+          "wrong_twice": 0
+        },
+        "tie_broken": {
+          "became_tied": 0,
+          "reversed": 0,
+          "right_twice": 0,
+          "tie_broken": 0,
+          "tied_twice": 0,
+          "wrong_twice": 0
+        },
+        "tied_twice": {
+          "became_tied": 11,
+          "reversed": 0,
+          "right_twice": 75,
+          "tie_broken": 10,
+          "tied_twice": 51,
+          "wrong_twice": 23
+        },
+        "wrong_twice": {
+          "became_tied": 4,
+          "reversed": 0,
+          "right_twice": 0,
+          "tie_broken": 2,
+          "tied_twice": 7,
+          "wrong_twice": 5
+        }
+      }
+    },
+    "function": {
+      "ceiling": [
+        0,
+        0
+      ],
+      "first_credit": 0.639367816091954,
+      "floor": [
+        21,
+        22
+      ],
+      "matched_items": 27,
+      "mean_absolute_drift_pct_points": 2.7777777777777777,
+      "missing_reference_pairs": 0,
+      "missing_scores": {
+        "both": 0,
+        "first_only": 0,
+        "repeat_only": 0
+      },
+      "net_stable": 0.1752873563218391,
+      "outcomes": {
+        "became_tied": 44,
+        "reversed": 2,
+        "right_twice": 70,
+        "tie_broken": 28,
+        "tied_twice": 195,
+        "wrong_twice": 9
+      },
+      "planned_items": 27,
+      "policy": "matched_repeat_orders_v1",
+      "rank_trials": 351,
+      "ranks": {
+        "became_tied": 44,
+        "reversed": 2,
+        "stable_strict": 80,
+        "tie_broken": 28,
+        "tied_twice": 197
+      },
+      "repeat_credit": 0.5617816091954023,
+      "shared_reader_pairs_by_count": {
+        "44": 9,
+        "46": 27,
+        "47": 60,
+        "48": 77,
+        "49": 57,
+        "50": 85,
+        "51": 36
+      },
+      "strict_reference_pairs": 348,
+      "tied_reference_pairs": 3,
+      "transitions_from_baseline": {
+        "became_tied": {
+          "became_tied": 0,
+          "reversed": 0,
+          "right_twice": 0,
+          "tie_broken": 0,
+          "tied_twice": 0,
+          "wrong_twice": 0
+        },
+        "reversed": {
+          "became_tied": 0,
+          "reversed": 0,
+          "right_twice": 0,
+          "tie_broken": 0,
+          "tied_twice": 0,
+          "wrong_twice": 0
+        },
+        "right_twice": {
+          "became_tied": 28,
+          "reversed": 1,
+          "right_twice": 36,
+          "tie_broken": 4,
+          "tied_twice": 91,
+          "wrong_twice": 0
+        },
+        "tie_broken": {
+          "became_tied": 0,
+          "reversed": 0,
+          "right_twice": 0,
+          "tie_broken": 0,
+          "tied_twice": 0,
+          "wrong_twice": 0
+        },
+        "tied_twice": {
+          "became_tied": 15,
+          "reversed": 1,
+          "right_twice": 34,
+          "tie_broken": 15,
+          "tied_twice": 96,
+          "wrong_twice": 9
+        },
+        "wrong_twice": {
+          "became_tied": 1,
+          "reversed": 0,
+          "right_twice": 0,
+          "tie_broken": 9,
+          "tied_twice": 8,
+          "wrong_twice": 0
+        }
+      }
+    },
+    "graded": {
+      "ceiling": [
+        0,
+        0
+      ],
+      "first_credit": 0.7040229885057471,
+      "floor": [
+        9,
+        9
+      ],
+      "matched_items": 27,
+      "mean_absolute_drift_pct_points": 0.0,
+      "missing_reference_pairs": 0,
+      "missing_scores": {
+        "both": 0,
+        "first_only": 0,
+        "repeat_only": 0
+      },
+      "net_stable": 0.40804597701149425,
+      "outcomes": {
+        "became_tied": 0,
+        "reversed": 0,
+        "right_twice": 160,
+        "tie_broken": 0,
+        "tied_twice": 170,
+        "wrong_twice": 18
+      },
+      "planned_items": 27,
+      "policy": "matched_repeat_orders_v1",
+      "rank_trials": 351,
+      "ranks": {
+        "became_tied": 0,
+        "reversed": 0,
+        "stable_strict": 179,
+        "tie_broken": 0,
+        "tied_twice": 172
+      },
+      "repeat_credit": 0.7040229885057471,
+      "shared_reader_pairs_by_count": {
+        "44": 9,
+        "46": 27,
+        "47": 60,
+        "48": 77,
+        "49": 57,
+        "50": 85,
+        "51": 36
+      },
+      "strict_reference_pairs": 348,
+      "tied_reference_pairs": 3
+    },
+    "resolution": {
+      "ceiling": [
+        0,
+        0
+      ],
+      "first_credit": 0.7298850574712644,
+      "floor": [
+        6,
+        7
+      ],
+      "matched_items": 27,
+      "mean_absolute_drift_pct_points": 0.9259259259259259,
+      "missing_reference_pairs": 0,
+      "missing_scores": {
+        "both": 0,
+        "first_only": 0,
+        "repeat_only": 0
+      },
+      "net_stable": 0.4482758620689655,
+      "outcomes": {
+        "became_tied": 6,
+        "reversed": 0,
+        "right_twice": 190,
+        "tie_broken": 11,
+        "tied_twice": 107,
+        "wrong_twice": 34
+      },
+      "planned_items": 27,
+      "policy": "matched_repeat_orders_v1",
+      "rank_trials": 351,
+      "ranks": {
+        "became_tied": 6,
+        "reversed": 0,
+        "stable_strict": 224,
+        "tie_broken": 12,
+        "tied_twice": 109
+      },
+      "repeat_credit": 0.728448275862069,
+      "shared_reader_pairs_by_count": {
+        "44": 9,
+        "46": 27,
+        "47": 60,
+        "48": 77,
+        "49": 57,
+        "50": 85,
+        "51": 36
+      },
+      "strict_reference_pairs": 348,
+      "tied_reference_pairs": 3,
+      "transitions_from_baseline": {
+        "became_tied": {
+          "became_tied": 0,
+          "reversed": 0,
+          "right_twice": 0,
+          "tie_broken": 0,
+          "tied_twice": 0,
+          "wrong_twice": 0
+        },
+        "reversed": {
+          "became_tied": 0,
+          "reversed": 0,
+          "right_twice": 0,
+          "tie_broken": 0,
+          "tied_twice": 0,
+          "wrong_twice": 0
+        },
+        "right_twice": {
+          "became_tied": 0,
+          "reversed": 0,
+          "right_twice": 131,
+          "tie_broken": 7,
+          "tied_twice": 22,
+          "wrong_twice": 0
+        },
+        "tie_broken": {
+          "became_tied": 0,
+          "reversed": 0,
+          "right_twice": 0,
+          "tie_broken": 0,
+          "tied_twice": 0,
+          "wrong_twice": 0
+        },
+        "tied_twice": {
+          "became_tied": 6,
+          "reversed": 0,
+          "right_twice": 59,
+          "tie_broken": 2,
+          "tied_twice": 80,
+          "wrong_twice": 23
+        },
+        "wrong_twice": {
+          "became_tied": 0,
+          "reversed": 0,
+          "right_twice": 0,
+          "tie_broken": 2,
+          "tied_twice": 5,
+          "wrong_twice": 11
+        }
+      }
+    }
+  }
+}

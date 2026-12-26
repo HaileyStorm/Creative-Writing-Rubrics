@@ -1,5 +1,57 @@
 # Can a vivid image be inert? A transfer screen, not poetry confirmation
 
+**The split score missed the [frozen screen](PROTOCOL.md).** On 27
+seven-word texts, rating perceptual resolution separately from literary
+function improved ordering credit over the combined scale by 2.6 then
+2.4 percentage points. Both gains fell short of five points. Direct
+vividness ranked better on both passes. Leave the six-word follow-up
+closed. Resolution had the lowest mapped error on both readings; that
+does not rescue the primary ranking test.
+
+| Method | Credit first → repeat | Right / wrong twice | Tied twice / once | Flips | Net stable [95% interval] |
+|---|---:|---:|---:|---:|---:|
+| Resolution | .730 → .728 | 190 / 34 | 107 / 17 | 0 | .448 [.203, .593] |
+| Combined graded | .704 → .704 | 160 / 18 | 170 / 0 | 0 | .408 [.163, .530] |
+| Direct vividness | .754 → .743 | 198 / 28 | 86 / 36 | 0 | .489 [.214, .667] |
+| Function (diagnostic) | .639 → .562 | 70 / 9 | 195 / 72 | 2 | .175 [.000, .317] |
+| Lancaster lookup | .664 | — | — | — | — |
+| Word count | .500 | — | — | — | — |
+
+Each pair uses only readers who rated both texts. All 1,340 eligible
+ratings were valid (47–51 per text); 37 slots failed the block checks.
+All 351 pairs had overlap. Three reader ties leave 348 strict pairs.
+Credit gives half for a model tie. Net stable is (right twice − wrong
+twice) / 348. The two fixed baselines have no second judgment.
+
+| Resolution minus comparator | First [95% interval] | Repeat [95% interval] | Net stable difference [95% interval] |
+|---|---:|---:|---:|
+| Combined | +.026 [−.062, .114] | +.024 [−.059, .110] | +.040 [−.128, .220] |
+| Direct | −.024 [−.111, .059] | −.014 [−.109, .091] | −.040 [−.215, .143] |
+| Lancaster | +.066 [−.068, .174] | +.065 [−.072, .177] | — |
+
+Intervals resample texts and readers jointly, with 4,000 paired draws;
+none lacked support. On 42 strict same-block pairs, resolution scored
+.655 → .631 against direct .726 → .762. Using separate reader means
+gave 350 strict pairs, resolution .729 → .726 and direct .744 → .733.
+
+**What changed?** Of 170 combined ties, resolution was right on 64
+then 59, wrong on 24 then 25. It made 59 consistently correct and 23
+consistently wrong distinctions, with no reversals. But it retained
+only 131 of the 160 consistently correct combined rankings. Of the 18
+consistently wrong rankings, none became consistently correct. This
+improvement came from separating ties, not repairing persistent errors.
+
+| Method | Floor first → repeat | Changed / 27 | Mean absolute drift (raw) | Mapped MAE first → repeat |
+|---|---:|---:|---:|---:|
+| Resolution 0–4 | 6 → 7 | 1 | .037 | .207 → .216 |
+| Combined 0–4 | 9 → 9 | 0 | .000 | .296 → .296 |
+| Direct 1–7 | 4 → 3 | 3 | .111 | .243 → .231 |
+| Function 0–4 | 21 → 22 | 3 | .111 | — |
+
+No score reached its ceiling. Error compares item means and model
+scores after mapping each scale's endpoints to 0 and 1. Function and
+resolution share a response. Vividness ratings do not validate function.
+
 The [source study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12675506/)
 includes non-poetic three-line controls adapted from generated texts.
 The study deliberately minimized figurative language and emotional depth.
@@ -109,13 +161,32 @@ separates all 709 remaining pairs tied on length. No correctness or
 repeat-grading claim follows. The prediction commitment is
 `94eaed432e4339c84185af10e954b01625bf7eb64fc8650b689ec84e7b0cd75c`.
 
-## Prospective development question
+## Reproduction and scope
 
 The [seven-word screen](PROTOCOL.md) fixes the first comparison to the
 largest length group: 27 texts and 351 possible pairs. The remaining 41
 controls stay outside this test. The [renderer](design.py) produces plan
 SHA-256 `6099308db611ef0336400c70d66de0c2e457aadd942dc73ae606971e8222092e`.
-This is a design commitment, not evidence of collection or eligibility.
+The [design commit](https://github.com/HaileyStorm/Creative-Writing-Rubrics/commit/2726dc6fd24003d324ec87a296521a01d4e3864c)
+preceded grading. A metadata search found no matching identifiers or
+hashes in the checked records, but skipped sensitive and large files
+and could not certify unusedness. Two complete passes used 162 distinct
+recorded GPT-6.1 Sol high sessions, tools off, 81 prompts repeated once,
+no retries. Local replay checked all receipts before opening selected
+imagery values. See [reservation chain](../linked-completed-census-v1/README.md).
+
+From this directory in the source tree with NumPy installed, run
+`python -B compare.py PAYLOAD_ROOT LANCASTER_CSV FROZEN_PREDICTIONS READER_PROJECTION`
+to regenerate [the aggregate](results.json) from retained private inputs.
+[The comparison](compare.py) binds the plan and predictions and checks
+all four repeated outputs against the shared-reader diagnostic. A
+separate full-text join and pair enumeration matched all three panels,
+score changes, endpoint counts and mapped errors.
+
+| Private projection | SHA-256 |
+|---|---|
+| Verified scores | `4aced721846d716ac72511040d6e49850a8c991cc587836a0d44d3ce8e58e62d` |
+| Selected valid reader ratings | `80d7c98bffa52990f9f6f13104cbb6a80c70004c950f90d6449cce3262f0b2ba` |
 
 [Analysis](analyze.py) takes verified projections in matching text order:
 27 rows by 51 reader columns (zero means missing), assignment blocks,
@@ -124,23 +195,10 @@ Differences are resolution minus comparator. The function score is only
 a diagnostic. The analysis does not authenticate receipts or open source
 files. Its inputs must first pass the protocol's collection and join checks.
 
-Compare two separate judgments of **perceptual resolution** and **literary
-function** with the existing combined scale and direct vividness. Resolution
+The split response measures **perceptual resolution** and **literary
+function** separately. Resolution
 asks how specifically a reader can locate or sense an event without adding
 unstated details. Function asks what the writing loses if that detail is
-removed. Keep both outputs visible, but use resolution alone to predict
-reader imagery. Do not award resolution for thematic importance or require
-metaphor. A successful split should distinguish equally short literal texts
-that the combined scale ties, without merely trading ties for reversals.
-
-Before any collection, freeze exact prompts, scoring, repeats and source
-eligibility. Freeze verified predictions before projecting reader imagery.
-Use within-control equal-word pairs as primary, all control pairs and
-same-block equal-word pairs as sensitivities. Do not pool poems with
-controls: a method identifying text type could appear accurate without
-ranking either group well. Report matched first and repeat agreement,
-persistent errors, ties, reversals, floor/ceiling, coverage, mapped error
-and paired reader/text resampling. Word count earns half credit by
-construction on strict equal-length pairs. A lookup replay is not a second
-reading. A favorable result could motivate literary testing; it would not
-validate the function judgment or change a default.
+removed. Only resolution predicts reader imagery. The analysis keeps
+poems and controls separate: distinguishing text type would not show
+that a method could rank either group well.

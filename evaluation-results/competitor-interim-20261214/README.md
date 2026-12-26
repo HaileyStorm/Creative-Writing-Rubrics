@@ -106,12 +106,14 @@ When [only the same readers count on both poems](../hbq-control-imagery-transfer
 23 of 780 reader orders reverse. Graded trails direct on both readings
 (.641 vs .647 and .645 vs .663); both difference intervals include zero.
 
-The [non-poetic control inventory](../hbq-control-imagery-transfer-v1/README.md)
-has 709 possible equal-length pairs across 68 texts. Of 3,468 text–reader
-slots, 3,358 have matching identities and consistent unique block markers
-before checking any rating. This could test
-whether a clear but incidental detail is underrated. It shares the same
-reader study and supplies no independent poetry confirmation.
+On [27 seven-word controls](../hbq-control-imagery-transfer-v1/README.md),
+scoring sensory resolution separately earned .730 → .728 against shared
+readers, above the combined criterion (.704 twice) but below direct
+vividness (.754 → .743). Net stable was .448, .408 and .489 respectively.
+No method hit its ceiling; resolution hit the floor 13/54 times versus
+18/54 combined and 7/54 direct. Resolution had the lowest mapped error,
+but missed the frozen ranking screen. These non-poetic texts share the
+earlier study's reader pool; they do not independently confirm poetry results.
 
 Against [51 individual readers](../hbq-graded-imagery-41-20261223/README.md#how-well-do-repeated-judgments-match-individual-readers)
 on those same poems, direct vividness earned .574 → .581 versus graded
@@ -447,7 +449,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 95 rows from sixteen public result files with Python 3.10+ in this directory:
+all 99 rows from seventeen public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
