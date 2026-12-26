@@ -1,0 +1,250 @@
+{
+  "draws": 4000,
+  "methods": {
+    "direct": {
+      "actual": {
+        "reversed": 0,
+        "right_twice": 54,
+        "tied_once": 20,
+        "tied_twice": 91,
+        "wrong_twice": 64
+      },
+      "actual_minus_headroom": {
+        "credit0": {
+          "ci95": [
+            0.0,
+            0.11483253588516745
+          ],
+          "point": 0.03083700440528636,
+          "undefined": 0
+        },
+        "credit1": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0,
+          "undefined": 0
+        },
+        "drift": {
+          "ci95": [
+            0.0,
+            0.13636363636363635
+          ],
+          "point": 0.045454545454545456,
+          "undefined": 0
+        },
+        "mae": {
+          "ci95": [
+            -0.040909090909091006,
+            0.0
+          ],
+          "point": -0.013636363636363669,
+          "undefined": 0
+        },
+        "net": {
+          "ci95": [
+            0.0,
+            0.10256849315068495
+          ],
+          "point": 0.03083700440528634,
+          "undefined": 0
+        }
+      },
+      "altered_items": [
+        1,
+        0
+      ],
+      "altered_twice": 0,
+      "changes": [
+        {
+          "half_steps": 14,
+          "improved": 17,
+          "unchanged": 207,
+          "worsened": 3
+        },
+        {
+          "half_steps": 0,
+          "improved": 0,
+          "unchanged": 227,
+          "worsened": 0
+        }
+      ],
+      "headroom": {
+        "reversed": 0,
+        "right_twice": 56,
+        "tied_once": 0,
+        "tied_twice": 100,
+        "wrong_twice": 73
+      },
+      "headroom_rates": {
+        "credit0": {
+          "ci95": [
+            0.36175710594315247,
+            0.7234042553191489
+          ],
+          "point": 0.46255506607929514,
+          "undefined": 0
+        },
+        "credit1": {
+          "ci95": [
+            0.36175710594315247,
+            0.7234042553191489
+          ],
+          "point": 0.46255506607929514,
+          "undefined": 0
+        },
+        "drift": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0,
+          "undefined": 0
+        },
+        "mae": {
+          "ci95": [
+            0.3541666666666667,
+            1.1680645161290324
+          ],
+          "point": 0.8245454545454546,
+          "undefined": 0
+        },
+        "net": {
+          "ci95": [
+            -0.27648578811369506,
+            0.44680851063829785
+          ],
+          "point": -0.07488986784140969,
+          "undefined": 0
+        }
+      },
+      "improved_twice": 0,
+      "worsened_twice": 0
+    },
+    "link": {
+      "actual": {
+        "reversed": 0,
+        "right_twice": 3,
+        "tied_once": 40,
+        "tied_twice": 172,
+        "wrong_twice": 16
+      },
+      "actual_minus_headroom": {
+        "credit0": {
+          "ci95": [
+            -0.03947368421052633,
+            0.0
+          ],
+          "point": -0.03303964757709249,
+          "undefined": 0
+        },
+        "credit1": {
+          "ci95": [
+            -0.03875968992248069,
+            0.1132075471698113
+          ],
+          "point": -0.004405286343612258,
+          "undefined": 0
+        },
+        "drift": {
+          "ci95": [
+            0.0,
+            0.2
+          ],
+          "point": 0.045454545454545456,
+          "undefined": 0
+        },
+        "mae": {
+          "ci95": [
+            -0.04799999999999993,
+            0.09090909090909094
+          ],
+          "point": 0.03454545454545466,
+          "undefined": 0
+        },
+        "net": {
+          "ci95": [
+            -0.07627118644067797,
+            0.0
+          ],
+          "point": -0.05726872246696035,
+          "undefined": 0
+        }
+      },
+      "altered_items": [
+        1,
+        2
+      ],
+      "altered_twice": 1,
+      "changes": [
+        {
+          "half_steps": -15,
+          "improved": 3,
+          "unchanged": 206,
+          "worsened": 18
+        },
+        {
+          "half_steps": -2,
+          "improved": 19,
+          "unchanged": 187,
+          "worsened": 21
+        }
+      ],
+      "headroom": {
+        "reversed": 0,
+        "right_twice": 0,
+        "tied_once": 21,
+        "tied_twice": 210,
+        "wrong_twice": 0
+      },
+      "headroom_rates": {
+        "credit0": {
+          "ci95": [
+            0.5,
+            0.5
+          ],
+          "point": 0.5,
+          "undefined": 0
+        },
+        "credit1": {
+          "ci95": [
+            0.5,
+            0.6621621621621622
+          ],
+          "point": 0.5374449339207048,
+          "undefined": 0
+        },
+        "drift": {
+          "ci95": [
+            0.0,
+            0.23076923076923078
+          ],
+          "point": 0.045454545454545456,
+          "undefined": 0
+        },
+        "mae": {
+          "ci95": [
+            0.4252380952380953,
+            0.7239130434782609
+          ],
+          "point": 0.589090909090909,
+          "undefined": 0
+        },
+        "net": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0,
+          "undefined": 0
+        }
+      },
+      "improved_twice": 3,
+      "worsened_twice": 17
+    }
+  },
+  "projection_sha256": "62a83e7d4e11fe08a6a3f5ea7b9cc2c7d233122f5b5e785899875b127b471cba",
+  "seed": 105634,
+  "strict": 227
+}

@@ -84,6 +84,41 @@ Two exploratory checks explain why lower error is insufficient:
   reweighting can split those change ties. On the 167, direct was right
   twice on 30, wrong twice on 58, and tied at least once on 79.
 
+## Did reading the passage help predict gains?
+
+**No repeatable advantage here.** For each method and pass, keep the
+isolated judgment and pretend the contextual rating is always five.
+This predicts a gain of five minus the isolated score without reading
+the passage. Compare that with the actual two-judgment gain. The
+direct judge departed from five on just one item on the first pass
+and none on the second. The checklist departed on one, then two.
+
+| Method / pass | Credit assuming five | Actual credit | Change [95% range] | Pairs improved / worse / unchanged |
+|---|---:|---:|---:|---:|
+| Direct 1 | .463 | .493 | +.031 [.000, .115] | 17 / 3 / 207 |
+| Direct 2 | .463 | .463 | .000 [.000, .000] | 0 / 0 / 227 |
+| Four checks 1 | .500 | .467 | −.033 [−.039, .000] | 3 / 18 / 206 |
+| Four checks 2 | .537 | .533 | −.004 [−.039, .113] | 19 / 21 / 187 |
+
+Across 227 strict reader pairs, the contextual checklist judgment
+improved credit twice on **3 pairs and worsened it twice on 17**.
+These are changes relative to the control, including moves into or
+out of a tie. They differ from counting correct or incorrect strict
+orders twice. Direct improved no pair twice. Mean absolute gain error
+changed by −.014 [−.041, .000] for direct and +.035 [−.048, .091]
+for the checklist. Neither method justifies an extra contextual
+judgment for this prediction on these data.
+
+This exploratory control was chosen after observing saturation. It
+reuses each isolated reading, so its repeatability comes entirely from
+that reading. The same 4,000 paired author resamples keep both passes
+together; a zero interval on pass two reflects identical predictions.
+The result concerns the judges' use of context, not whether context
+helps human readers. Keep the 43 reserved expressions closed.
+Run [headroom.py](headroom.py) with the workbook and private projection
+as below, omitting the digest argument (pinned in code). A separate
+pair enumeration verified the [aggregate](headroom.json) changes.
+
 ## Reproducing the comparison
 
 The [analysis](compare.py) requires a complete verified projection.

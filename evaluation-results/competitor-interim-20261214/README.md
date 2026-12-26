@@ -94,6 +94,9 @@ versus direct .493 → .463. They kept 3 correct and 16 wrong orders,
 versus direct's 54 and 64. In context, 41/44 checklist scores and
 43/44 direct scores hit ceiling. Three checks never varied. The lexical
 repetition control (.621) relied on three passages by one author.
+Compared with [assuming a maximum contextual rating](../literary-metaphor-context-v1/README.md#did-reading-the-passage-help-predict-gains),
+reading the passage improved checklist credit twice on 3/227 pairs
+and worsened it twice on 17. Direct improved none twice.
 Do not advance the checklist. This target is meaning, not poetic quality.
 
 With [the same object in each version](../hbq-imagery-feature-v1/README.md),
