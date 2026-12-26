@@ -21,6 +21,48 @@ within 10% of the range, inclusive; counts use the same 40 poems.
 Mean absolute error linearly maps both predictions and the reader means
 to 0–1. This assumes equal spacing, a sensitivity check for ordinal grades.
 
+## Could any weighting of the verdicts match direct vividness?
+
+**No on these 40 rated poems, even with hindsight.** The six questions
+produced only six distinct answer patterns across both readings. We
+checked all 4,683 ways to rank those patterns, including ties. We even
+allowed rules that reward a NO or use inapplicability as a quality cue.
+Each cell below gives the best result possible for that statistic
+separately. The winning rules need not agree.
+
+| Information available | First credit | Repeat credit | Net stable |
+|---|---:|---:|---:|
+| Concrete imagery and image relation verdicts, best possible | .506 | .508 | .015 |
+| All six verdicts, best possible | .564 | .576 | .118 |
+| Actual CWR score | .521 | .534 | .068 |
+| Actual direct vividness | .644 | .661 | .300 |
+
+The imagery questions alone forced ties on 704 then 741 of 780 pairs.
+All six forced 480 then 463. Even letting a rule see **both readings
+at once** left 422 ties and capped credit at .588. That consumes both
+passes, so there is no repeat estimate for this combined rule. First-pass
+direct still led it by .056, or .039 to .089 after dropping any one
+poem and recomputing the bound. Restricting each comparison to readers
+who rated both poems gave .584 at best versus .647 for first-pass direct
+on 771 strict pairs. Omission ranges describe sensitivity, not confidence.
+
+This separates what aggregation lost from what the answers never
+recorded. Changing weights alone cannot close this gap. Confidence,
+evidence spans and new judgments contain information outside the bound.
+For example, [the same two questions with confidence](#does-image-interaction-help-the-same-rankings-twice)
+reached .280 net stable. That comparison does not establish an advantage
+over direct or measure how effectively imagery serves a poem.
+
+[Reproduce](verdict_bound.py) with `python -B verdict_bound.py STUDY`
+using the same pinned files as the split-reader analysis.
+[Aggregate bounds](verdict-bound.json) use a fixed scalar per pattern,
+identical across readings for net stable. Credit gives half for a tie;
+net stable counts right twice minus wrong twice, with flips and ties
+worth zero. Both divide by 779 strict reader-mean pairs unless noted.
+One poem lacked ratings. A separate enumeration of contiguous integer
+ranks matched all maxima. This post-hoc calculation uses the answers
+and references together; it supplies no fitted rule or new validation.
+
 ## Which reader distinctions are missing from the questions?
 
 On **422 of 780 pairs** the two poems got identical six-question verdicts

@@ -70,6 +70,13 @@ reported scores and bounds, net stable agreement ranged from .578 to
 .667 versus .711 for direct ratings on the same 45 strict reader pairs.
 This sensitivity check adds no grading trials.
 
+**[Can reweighting fix imagery?](../hbq-graded-imagery-41-20261223/README.md#could-any-weighting-of-the-verdicts-match-direct-vividness)**
+On 779 reader comparisons even the best of all 4,683 rankings of the
+six answer patterns reached only .564 → .576 credit and .118 net stable,
+versus .644 → .661 and .300 for direct vividness. Combining both sets
+of verdicts capped credit at .588. These are separate hindsight bounds,
+not candidate results. They exclude confidence and the evidence text.
+
 **[Poetry contract replay](../hbq-graded-imagery-41-20261223/README.md#do-the-original-readings-still-match-the-current-scoring-code).**
 The current scorer at be4aaf9 reproduced all 82 saved six-question
 reports, with matching prompts, schemas and 492 verdicts. All passed
