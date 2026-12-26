@@ -43,6 +43,54 @@ rating distributions and intervals. Run `python -B analyze.py AREL.csv GLAC.csv`
 to regenerate it. A separate photo grouping and panel subtraction check
 reproduced the pooled directions. No CWR feedback was used for these edits.
 
+## Should two panels have to agree before keeping an edit?
+
+**No advantage demonstrated.** Requiring two two-reader panels to
+prefer the edit on craft avoided 19 losses but gave up 26 improvements
+relative to pooling all four readers. The difference was −2.00 net
+improvements per 100 opportunities [−5.79, +1.53]. It was +2.03 for
+AREL and −3.71 for GLAC. The [frozen screen](PANELS.md) failed.
+
+| Choose edit when… | Selected | Better / equal / worse for the excluded reader | Missed gains | Net per 100 [95%] |
+|---|---:|---:|---:|---:|
+| Both panels prefer its craft | 97.8 | 30.0 / 45.8 / 22.0 | 60.0 | +2.30 [−1.50, 6.23] |
+| Four readers prefer its craft on average | 201 | 56 / 104 / 41 | 34 | +4.30 [−1.92, 10.61] |
+| Both panels prefer sharing it | 66.3 | 22.2 / 31.5 / 12.6 | 67.8 | +2.73 [−.62, 6.13] |
+| Four readers prefer sharing it on average | 162 | 51 / 86 / 25 | 39 | +7.45 [2.29, 12.63] |
+| Always | 349 | 90 / 192 / 67 | 0 | +6.59 [−.27, 13.71] |
+| Never | 0 | 0 / 0 / 0 | 90 | 0 [0, 0] |
+
+Keep the original otherwise. Net counts better minus worse across
+all 349 opportunities, including ties. Requiring craft agreement
+also trailed sharing agreement by .43 per 100 [−3.69, +2.98 for
+craft minus sharing] and always editing by 4.29 [−9.58, +.72].
+The best point estimate, pooled sharing, beat always editing by
+only .86 [−3.93, +5.25] in an exploratory comparison.
+
+### How often did the panels agree?
+
+| Signal | Same strict choice / opposite / one tie / two ties | Right / wrong together | Net stable [95%] | Mean score drift | Floor / ceiling |
+|---|---:|---:|---:|---:|---:|
+| Craft | 144.5 / 117.9 / 79.6 / 7.0 | 37.2 / 34.1 | .020 [−.083, .115] | 15.0% | 0 / 1.0% |
+| Sharing | 103.4 / 98.6 / 130.8 / 16.2 | 25.9 / 25.2 | .005 [−.072, .086] | 21.4% | .3% / 11.7% |
+
+For each focal reader and case, exclude that reader from both versions,
+then enumerate all balanced splits of the remaining ratings, keeping
+shared IDs on one side. Each slot has 6, 10, 18 or 36 ordered splits;
+average within slot first. Fractional counts are expectations, not extra
+readers. Drift is the absolute difference between panel averages as a
+percentage of scale range, across both versions. Endpoint rates count
+panel means. Only the 157 strict focal choices contribute to joint
+correctness and net stable (right minus wrong together divided by 157).
+Mean individual panel credit was .510 for craft and .518 for sharing.
+
+These are different readers within a split, not repeated judgments by
+one person. The 4,000 photo-group resamples condition on the recorded
+readers. A second enumeration assigned IDs directly to unlabeled panels
+and reproduced both methods' decisions and agreement counts. Run
+[panels.py](panels.py) with the two original CSVs for [all results](panels.json).
+No additional cases or edit conditions were opened.
+
 ## Frozen development comparison
 
 Use [Hsu et al.'s Visual Story Post-Editing study](https://aclanthology.org/P19-1658/)

@@ -927,6 +927,14 @@ detail scores earned .529 versus .570 for direct sharing scores and
 inflated it to .713. These are human ratings of existing edits,
 not repeated grades or evidence that CWR feedback caused improvement.
 
+When [two disjoint reader panels](../vist-revision-readers-v1/README.md#should-two-panels-have-to-agree-before-keeping-an-edit)
+had to prefer the edit on craft, they avoided 19 losses but missed 26
+additional gains compared with pooling four readers. Net improvement
+fell by 2.00 per 100 opportunities (difference −5.79 to +1.53, 95%).
+On 157 strict choices the panels were right together 37.2 times and
+wrong together 34.1 times on average over splits. This is agreement
+between readers, not repeat grading.
+
 The [held-back four-story revision study](../cwr-guided-revision-gain-v6-heldout-result-v1/README.md) compares one CWR-guided revision with a revision made from the same generic instruction **without feedback** for each source. The historical generator produced both arms; blinded Sol and Grok judges scored the source and both descendants using separate non-CWR holistic and compact instruments. The 60 replayed receipts comprise four CWR feedbacks, eight revisions and 48 endpoint judgments.
 
 | Blinded judge | Guided minus generic, holistic (1–7) | Guided minus generic, compact (1–5) |
