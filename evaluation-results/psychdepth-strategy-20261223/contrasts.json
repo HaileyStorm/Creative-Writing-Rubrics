@@ -1,0 +1,196 @@
+{
+  "all_contrasts": {
+    "methods": {
+      "adapted_pds": {
+        "both_tied": 1037,
+        "correct": 690,
+        "credit": {
+          "ci95": [
+            0.477365,
+            0.5324666666666666
+          ],
+          "point": 0.5040333333333333
+        },
+        "prediction_tie": 3550,
+        "reader_tie": 1601,
+        "wrong": 696
+      },
+      "gpt35": {
+        "both_tied": 455,
+        "correct": 1490,
+        "credit": {
+          "ci95": [
+            0.48793250000000005,
+            0.5395666666666666
+          ],
+          "point": 0.5148666666666667
+        },
+        "prediction_tie": 1570,
+        "reader_tie": 1601,
+        "wrong": 1294
+      },
+      "gpt4": {
+        "both_tied": 236,
+        "correct": 1747,
+        "credit": {
+          "ci95": [
+            0.4628649999999999,
+            0.5473341666666667
+          ],
+          "point": 0.5058666666666667
+        },
+        "prediction_tie": 790,
+        "reader_tie": 1601,
+        "wrong": 1598
+      },
+      "peers": {
+        "both_tied": 245,
+        "correct": 1797,
+        "credit": {
+          "ci95": [
+            0.4523991666666667,
+            0.5585341666666667
+          ],
+          "point": 0.5051666666666665
+        },
+        "prediction_tie": 707,
+        "reader_tie": 1601,
+        "wrong": 1640
+      }
+    },
+    "panel_pairs": {
+      "both_tied": 588,
+      "correct": 2237,
+      "net": 0.0364195947678892,
+      "one_tie": 5238,
+      "reversed": 5061,
+      "stable": 5613,
+      "strict": 11697,
+      "wrong": 1811
+    }
+  },
+  "draws": 10000,
+  "primary": {
+    "methods": {
+      "adapted_pds": {
+        "both_tied": 121,
+        "correct": 77,
+        "credit": {
+          "ci95": [
+            0.4599916666666667,
+            0.5753333333333334
+          ],
+          "point": 0.5203333333333333
+        },
+        "prediction_tie": 345,
+        "reader_tie": 190,
+        "wrong": 59
+      },
+      "gpt35": {
+        "both_tied": 68,
+        "correct": 121,
+        "credit": {
+          "ci95": [
+            0.43833333333333335,
+            0.581
+          ],
+          "point": 0.5133333333333333
+        },
+        "prediction_tie": 210,
+        "reader_tie": 190,
+        "wrong": 97
+      },
+      "gpt4": {
+        "both_tied": 57,
+        "correct": 132,
+        "credit": {
+          "ci95": [
+            0.38432499999999997,
+            0.5823333333333334
+          ],
+          "point": 0.479
+        },
+        "prediction_tie": 155,
+        "reader_tie": 190,
+        "wrong": 130
+      },
+      "peers": {
+        "both_tied": 50,
+        "correct": 123,
+        "credit": {
+          "ci95": [
+            0.3546666666666667,
+            0.5283333333333333
+          ],
+          "point": 0.44066666666666665
+        },
+        "prediction_tie": 103,
+        "reader_tie": 190,
+        "wrong": 184
+      },
+      "proxy": {
+        "both_tied": 0,
+        "correct": 167,
+        "credit": {
+          "ci95": [
+            0.3880000000000001,
+            0.5603416666666665
+          ],
+          "point": 0.48266666666666663
+        },
+        "prediction_tie": 5,
+        "reader_tie": 190,
+        "wrong": 188
+      }
+    },
+    "panel_pairs": {
+      "both_tied": 105,
+      "correct": 92,
+      "net": -0.05,
+      "one_tie": 621,
+      "reversed": 531,
+      "stable": 393,
+      "strict": 1080,
+      "wrong": 146
+    },
+    "passed": false,
+    "proxy_minus": {
+      "adapted_pds": {
+        "ci95": [
+          -0.144,
+          0.05499999999999998
+        ],
+        "point": -0.03766666666666666
+      },
+      "constant": {
+        "ci95": [
+          -0.11199999999999999,
+          0.06034166666666656
+        ],
+        "point": -0.01733333333333334
+      },
+      "gpt35": {
+        "ci95": [
+          -0.14100833333333332,
+          0.072
+        ],
+        "point": -0.03066666666666667
+      },
+      "gpt4": {
+        "ci95": [
+          -0.13466666666666666,
+          0.128
+        ],
+        "point": 0.0036666666666666627
+      },
+      "peers": {
+        "ci95": [
+          -0.07566666666666666,
+          0.15933333333333333
+        ],
+        "point": 0.042
+      }
+    }
+  },
+  "seed": 20261223
+}

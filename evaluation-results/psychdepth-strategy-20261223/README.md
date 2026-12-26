@@ -2,6 +2,53 @@
 
 On the 47 pairs of stories written using the same strategy, CWR ranked stories near chance against readers' psychological-depth ratings. Adapted PDS and even word count did better. The gap was smaller when the two stories used different strategies. This is an exploratory split of existing judgments, and the uncertainty in the difference is substantial.
 
+## Can a score identify a relative strength?
+
+**The character-versus-effect proxy failed.** Suppose a reader rates
+story A two points above B for empathy but only one point above B for
+emotion provoked. A has a relative strength in empathy. Can a judge
+identify that distinction without getting credit simply for liking A
+more on both dimensions?
+
+On 110 within-premise pairs × five readers, the CWR character and
+effect scores earned .483, a difference of −.017 [−.112, .060] from
+always tying and −.038 [−.144, .055] from adapted PDS. Neither gap
+establishes a deficit, but neither supports the [proposed use](CONTRASTS.md).
+
+| Empathy relative to emotion | Correct / wrong | Prediction ties / also reader ties | Credit [95% range] |
+|---|---:|---:|---:|
+| CWR character vs effect | 167 / 188 | 5 / 0 | .483 [.388, .560] |
+| Adapted PDS | 77 / 59 | 345 / 121 | .520 [.460, .575] |
+| Historical GPT-4 | 132 / 130 | 155 / 57 | .479 [.384, .582] |
+| Historical GPT-3.5 | 121 / 97 | 210 / 68 | .513 [.438, .581] |
+| Other four readers | 123 / 184 | 103 / 50 | .441 [.355, .528] |
+
+Readers tied on 190 of 550 comparisons. Correct and wrong require
+two strict directions. Count half for a tie on either side, then
+weight premises equally, so raw counts do not determine credit.
+Each comparison subtracts the difference on emotion from the
+difference on empathy. This assumes equal scale intervals. CWR uses
+fractions of domain points, not literal empathy and emotion ratings.
+
+**Different readers also struggled to agree.** Split the other four
+readers into two pairs in all three ways. Across 1,650 overlapping
+comparisons, panels agreed strictly 393 times, reversed 531 times,
+tied on one side 621 times and tied on both 105 times. Against 1,080
+strict focal choices, both panels were right 92 times and wrong 146
+times (net −.050). These are different judges, not repeat grades.
+
+Across all ten dimension contrasts the other readers earned .505
+[.452, .559], adapted PDS .504 [.477, .532], historical GPT-4 .506
+[.463, .547] and GPT-3.5 .515 [.488, .540]. This weak signal limits
+what the panel can establish about specific strengths. It does not
+show that the craft distinctions lack editorial value.
+
+Run [contrasts.py](contrasts.py) with the same private root as
+specificity.py for the [aggregate](contrasts.json). The same 10,000
+premise and focal-reader resamples condition on peer scores. A separate
+exact calculation formed within-story differences first and checked
+all nine credits, tie and direction counts and both panel partitions.
+
 ## Do the dimension labels matter?
 
 **Matching the labels barely changed agreement, even among readers.**
