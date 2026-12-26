@@ -1056,6 +1056,13 @@ The [poetry vividness pilot](../hbq-poetry-vividness-pilot-20261214/README.md) i
 
 ## Revision utility versus generic instruction
 
+**[Critique specificity](../storyfeedback-anchors-v1/README.md).**
+Shared words distinctive to the story earned .800 versus .600 for length
+on 18 strict pairs across 15 seeds, below the required 20 seeds. On
+14 pairs strict on all three outcomes, distinctive words tied length
+on correctness (.667) and error detection (.750). These are fixed
+lexical predictions, not repeat judgments or evidence of a better edit.
+
 **Human revision reference.** On [149 VIST-Edit development cases](../vist-revision-readers-v1/README.md),
 192 of 349 matched reader comparisons tied on willingness to share.
 For the 157 strict comparisons, other readers' focus, coherence and
