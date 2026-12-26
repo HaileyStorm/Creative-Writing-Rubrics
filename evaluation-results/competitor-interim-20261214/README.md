@@ -1,5 +1,13 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**[Scripts and creative nonfiction](../hbq-script-nonfiction-v1/README.md).**
+On synthetic script edits all three methods passed 8/8 pairs twice.
+On nonfiction the extra audit instruction passed 3/8 versus 4/8 for
+registry and direct. It repeated all target answers but scored 12/16
+texts at the floor. Several unchanged passages made unsupported claims,
+so whole-text rejection could be justified. Neither form supports
+advancing the instruction. No human or performed-audio evaluation.
+
 **TTCW expert rankings.** On [22 pairs sharing a plot](../hbq-ttcw-generator-lexical-20261216/README.md#can-a-generator-comparison-match-the-expert-ordering-without-the-story),
 CWR and vocabulary diversity each matched 20 expert orders. So did
 generator identity plus expert scores on other shared plots, without
@@ -471,7 +479,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 103 rows from eighteen public result files with Python 3.10+ in this directory:
+all 131 rows from nineteen public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
@@ -499,6 +507,11 @@ metrics. Zero net can also mean equal numbers right and wrong.
   takes precedence over an intermittent tie. The synthetic poetry rows use only
   within-form pairs and include changes of recorded settings. HANNA uses
   every pair of grades or every disjoint pair of two-grade means.
+- Synthetic edit rows separate four losses from four preservations per
+  form for ranks. The same drift and endpoint counts for **all 16 texts**
+  appear on both rows; do not add them. Strict order can favor either
+  version. A tie on a preservation can be desirable; use the linked
+  report to distinguish two passes from two failures.
 - Synthetic imagery rows labeled “fixed context” compare two details
   for role (four contrasts) and each detail with the plain line for
   vividness (eight contrasts). Drift and endpoints cover all 12 poems.

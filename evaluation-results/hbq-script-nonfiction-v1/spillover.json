@@ -1,0 +1,466 @@
+{
+  "nonfiction": {
+    "core.coherence_and_comprehensibility.local_sequence": {
+      "across": 0,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 0,
+        "registry": 0
+      }
+    },
+    "core.coherence_and_comprehensibility.no_drift": {
+      "across": 0,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 0,
+        "registry": 0
+      }
+    },
+    "core.coherence_and_comprehensibility.referents": {
+      "across": 0,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 0,
+        "registry": 0
+      }
+    },
+    "core.voice_and_stylistic_identity.distinctive": {
+      "across": 0,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 0,
+        "registry": 0
+      }
+    },
+    "core.voice_and_stylistic_identity.sustained": {
+      "across": 0,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 0,
+        "registry": 0
+      }
+    },
+    "form.hybrid.creative_nonfiction.fairness": {
+      "across": 2,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 1,
+        "registry": 0
+      }
+    },
+    "form.hybrid.creative_nonfiction.literary_craft": {
+      "across": 10,
+      "cells": 16,
+      "excess": {
+        "mean": 0.125,
+        "n": 8,
+        "omit_one": [
+          0.07142857142857142,
+          0.14285714285714285
+        ]
+      },
+      "stable_switches": {
+        "YES->NO": 2
+      },
+      "within": {
+        "audit": 0,
+        "registry": 1
+      }
+    },
+    "form.hybrid.creative_nonfiction.no_fact_shaping": {
+      "across": 12,
+      "cells": 16,
+      "excess": {
+        "mean": 0.125,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.14285714285714285
+        ]
+      },
+      "stable_switches": {
+        "YES->NO": 2
+      },
+      "within": {
+        "audit": 2,
+        "registry": 0
+      }
+    },
+    "form.hybrid.creative_nonfiction.reconstruction": {
+      "across": 6,
+      "cells": 16,
+      "excess": {
+        "mean": 0.03125,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.03571428571428571
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 1,
+        "registry": 1
+      }
+    },
+    "form.hybrid.creative_nonfiction.source_transparency": {
+      "across": 4,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0625,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.07142857142857142
+        ]
+      },
+      "stable_switches": {
+        "YES->NO": 1
+      },
+      "within": {
+        "audit": 0,
+        "registry": 0
+      }
+    },
+    "form.hybrid.creative_nonfiction.uncertainty": {
+      "across": 8,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0625,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.07142857142857142
+        ]
+      },
+      "stable_switches": {
+        "YES->NO": 1
+      },
+      "within": {
+        "audit": 1,
+        "registry": 1
+      }
+    },
+    "other": {
+      "across": 42,
+      "cells": 176,
+      "excess": {
+        "mean": 0.036931818181818184,
+        "n": 8,
+        "omit_one": [
+          0.00974025974025974,
+          0.04220779220779221
+        ]
+      },
+      "stable_switches": {
+        "YES->NO": 6
+      },
+      "within": {
+        "audit": 5,
+        "registry": 3
+      }
+    },
+    "target": {
+      "across": 10,
+      "cells": 16,
+      "excess": {
+        "mean": 0.125,
+        "n": 8,
+        "omit_one": [
+          0.07142857142857142,
+          0.14285714285714285
+        ]
+      },
+      "stable_switches": {
+        "YES->NO": 2
+      },
+      "within": {
+        "audit": 0,
+        "registry": 1
+      }
+    }
+  },
+  "script": {
+    "craft.narrative.dialogue.naturalness": {
+      "across": 0,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 0,
+        "registry": 0
+      }
+    },
+    "craft.narrative.dialogue.voice_distinction": {
+      "across": 8,
+      "cells": 16,
+      "excess": {
+        "mean": -0.03125,
+        "n": 8,
+        "omit_one": [
+          -0.03571428571428571,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 2,
+        "registry": 3
+      }
+    },
+    "craft.narrative.scene_construction.progression": {
+      "across": 0,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 0,
+        "registry": 0
+      }
+    },
+    "craft.narrative.scene_construction.turn": {
+      "across": 0,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 0,
+        "registry": 0
+      }
+    },
+    "form.drama.audio_drama.exposition": {
+      "across": 4,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0625,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.07142857142857142
+        ]
+      },
+      "stable_switches": {
+        "NO->YES": 1
+      },
+      "within": {
+        "audit": 0,
+        "registry": 0
+      }
+    },
+    "form.drama.audio_drama.no_as_you_know": {
+      "across": 2,
+      "cells": 16,
+      "excess": {
+        "mean": -0.03125,
+        "n": 8,
+        "omit_one": [
+          -0.03571428571428571,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 1,
+        "registry": 1
+      }
+    },
+    "form.drama.audio_drama.pacing": {
+      "across": 0,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 0,
+        "registry": 0
+      }
+    },
+    "form.drama.audio_drama.production": {
+      "across": 4,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0625,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.07142857142857142
+        ]
+      },
+      "stable_switches": {
+        "NO->YES": 1
+      },
+      "within": {
+        "audit": 0,
+        "registry": 0
+      }
+    },
+    "form.drama.audio_drama.silence": {
+      "across": 6,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 2,
+        "registry": 1
+      }
+    },
+    "form.drama.audio_drama.sound_action": {
+      "across": 0,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 0,
+        "registry": 0
+      }
+    },
+    "form.drama.audio_drama.speaker_distinction": {
+      "across": 2,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 0,
+        "registry": 1
+      }
+    },
+    "other": {
+      "across": 26,
+      "cells": 176,
+      "excess": {
+        "mean": 0.005681818181818182,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.012987012987012988
+        ]
+      },
+      "stable_switches": {
+        "NO->YES": 2
+      },
+      "within": {
+        "audit": 5,
+        "registry": 6
+      }
+    },
+    "target": {
+      "across": 0,
+      "cells": 16,
+      "excess": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "stable_switches": {},
+      "within": {
+        "audit": 0,
+        "registry": 0
+      }
+    }
+  }
+}

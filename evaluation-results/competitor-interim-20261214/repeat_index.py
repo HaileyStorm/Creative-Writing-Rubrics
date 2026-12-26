@@ -1,4 +1,5 @@
 """Stream matched repeatability rows from public aggregates. No private inputs."""
+from collections import Counter
 import csv
 from hashlib import sha256
 import json
@@ -26,6 +27,7 @@ PINS = {
     "hbq-graded-imagery-41-20261223/anchor-strength.json": "afb6718f153f8b8061ae237cbf524aada6bdafe9f1c49b5916ad9cc853e87cc8",
     "hbq-control-imagery-transfer-v1/results.json": "93952daa93056729973a83f4474295d27c7587e6369a800e835b40d1ddf70fc6",
     "hbq-imagery-increment-v1/results.json": "0a11749c859dce022a201283286a4d10ff2553dfea6303897916d1d30b15c3fb",
+    "hbq-script-nonfiction-v1/aggregate.json": "c64c3257479e1ab246a9b5096a86cd45094c9667c327a11927b2e7a2f3aa36c3",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
@@ -163,9 +165,31 @@ def sensory_increment(source):
                             [abs(x-y) for x,y in pairs.values()])
 
 
+def script_nonfiction(source):
+    for form, panel in load(source).items():
+        for arm, report in panel["methods"].items():
+            for mode, profile in report["profiles"].items():
+                endpoints = profile["endpoints"]
+                n = profile["repeat_pairs"]
+                name = arm if mode == "direct" else arm+" "+mode
+                drift = profile["mean_abs_drift"]
+                for kind in ("loss", "preserve"):
+                    counts = Counter(profile[kind]["transitions"])
+                    if sum(counts.values()) != 4:
+                        raise ValueError("Expected four edit pairs per intent")
+                    yield row(source, "Synthetic edits", form, name,
+                              "two readings; "+kind+" ranks; all texts for drift and endpoints",
+                              16, n, sum(x["assessed"] for x in endpoints),
+                              sum(x["floor"] for x in endpoints), sum(x["ceiling"] for x in endpoints),
+                              4-counts["missing"], counts["base_twice"]+counts["edit_twice"],
+                              counts["flip"], counts["tied_twice"],
+                              counts["tie_broken"]+counts["became_tied"],
+                              100*drift/(6 if mode=="direct" else 1) if n else None, drift_pairs=n)
+
+
 def rows():
     (metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature,
-     spans,caps,anchors,controls,increment) = PINS
+     spans,caps,anchors,controls,increment,forms) = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -371,6 +395,7 @@ def rows():
 
 
     yield from sensory_increment(increment)
+    yield from script_nonfiction(forms)
 
 
 if __name__=="__main__":

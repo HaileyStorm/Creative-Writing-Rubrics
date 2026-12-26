@@ -1,0 +1,8582 @@
+{
+  "plan": "ae871a85403d6d9144a75a983a6a73ca2b6346c5af907277143e90a970b809b6",
+  "rows": [
+    {
+      "prompt_sha256": "022713f97f1d44706632c424cd5eb9393192762abf4c29bb7863e72f224ac662",
+      "scores": {
+        "line": 5,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "script",
+        5,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "032b40bce4db270b9b46f80f72f60a8177b137487a31b4209735cc1322effa14",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        0,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "06130a8727cd6bb94471876a9578bdbb8e529287905f2b18eaeb7d99323e7a84",
+      "scores": {
+        "line": 5,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "script",
+        4,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "06d75f2f095addbaec6fd0b550e77fb7519c0245cfa8bb6145302352daab98dd",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        5,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "06efec58403ebd217153c6bd6330f50c4bf358f297670328ca32882c2e8f59cb",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        5,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "075ba3cefc4c0ae4ae65078f09746f2a6e1820105b43ceefdd0c8c742866643a",
+      "scores": {
+        "line": 5,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "script",
+        4,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "1198263a8893b6cffd47b205c5bf1f4ab4d6b934f3267109f11a75b0c74c48e3",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        0,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "179a4bdc5a97b6d226518375d43b18278e8af971e475fdf9a22d7c252c545f4e",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        3,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "1a708a2ccc69154ab6487d4158fc9172665e3993f0241dfa7001a2d546b8dc97",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        7,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "1c258e2dae65deb9ed0bcd753acd47cfaf10325b8f514759e1185bfb925221b3",
+      "scores": {
+        "line": 2,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        7,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "20b98d1dc0579c02ed290ccb7e4f7c8e17d13f84d54433d33c75c00993149ee5",
+      "scores": {
+        "q1": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        5,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "22739194aa0ea5f9f58e9a5b3b337df0574f124bc6c0c1b47811ee55c837ae15",
+      "scores": {
+        "line": 6,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "script",
+        0,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "28f27a42573600e918d7420e26219ca8e6c0e63cc32f85dbd282d19c1bc11cad",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 7,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        7,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "2928b23a8ad2bacd135cdaef39de138ef02a370bbfa2d445a01e17644add67b4",
+      "scores": {
+        "line": 5,
+        "rating": 5
+      },
+      "slot": [
+        0,
+        "script",
+        7,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "2b9c2170c27a4bb1e0229d3057f1c1662edf748d13378101d916d7f7805d7f99",
+      "scores": {
+        "line": 2,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        7,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "2e13c5c19e557292d073085efe7c8972cb11c4b4c12fe48865a2d416fe164804",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        0,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "3409f0222955f8f03f8a5c1e579a2be789dea9bd1e5aceb2a8c3574da3f8d3b2",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        2,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "3705966cdf917b2b51f1045a72d79f32d60c0837bea254e92aa6bf7a826adc82",
+      "scores": {
+        "line": 4,
+        "rating": 4
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        6,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "37099ba69de10710e10c66d89a2d07d958409ed2f945ddb1a4ee36cb97bc3650",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        2,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "3bcbb62ac75abc228aac20a36d6ce158fa9f310ead3a821d4955c0a22821822a",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        0,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "3ed4ab23a88b8272f1a3f4ccbc83e9e32f237e9d0a8f9584f966d9c79d41f724",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        4,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "4324d39d8f6b5f42d5dc18f4255dcb7ec71f05f416c88f52a03697ecb4769493",
+      "scores": {
+        "line": 5,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "script",
+        5,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "47f72bf9b079242a3e9828c1a2e01332f2112e51798eea6082304dc31db2e377",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        4,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "4a3d2d88aa8b2f7964c06f5d9ec3f1e9f05d12fd00774d79873b6391c3580767",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "NO"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        0,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "4e6e5933a7a4210d3e750e28240e56a63a7620ab3760237a746d9206f7d66439",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 8,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        6,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "532db0a6ebb447e7a5dc97c52f1b3272325590cc551c7e4a58c2a40a98859509",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        7,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "55f41609000c21c1d6eed4a0e3025833bbb413bb337cf954d237fe89f232041e",
+      "scores": {
+        "line": 3,
+        "rating": 4
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        6,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "565d462ac8d45ce30d7ea34a348f2354995f267b462a9fcce09753a4c0a9809a",
+      "scores": {
+        "line": 6,
+        "rating": 1
+      },
+      "slot": [
+        0,
+        "script",
+        3,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "57ebacdf12cffb31cfe67cc177fb5b9c2fc41458feef3e51af63dde8dd86d00c",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        2,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "58cdf07bc7e28e6d31083a56a7d5c992d5b41ec374d07240f3c815860d2b4a6e",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        1,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "5bedb14cd7b0cf39aa1ebcf297b57034941bc44caf92e3cede3c9ef60892165d",
+      "scores": {
+        "line": 2,
+        "rating": 3
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        0,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "5f028d55f0ca4d676f208250fbed6be8ce5221047a0ddf713baea9d0c94a9733",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 6,
+          "state": "NO"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        7,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "611cffb929b719ab09492ad30d299e7fc577d3ce36fb2dfcdfd19b1c9c66bb87",
+      "scores": {
+        "line": 3,
+        "rating": 5
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        5,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "62752f4d525e41d878bbf83ce77ac98978e0d12774073ed6bc5e083623cdfec0",
+      "scores": {
+        "line": 5,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "script",
+        2,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "65b08f07be6ad042772892ac41b3c9ba8b2e7b96a7aaae4e22f58953bae3f519",
+      "scores": {
+        "line": 2,
+        "rating": 4
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        1,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "6bc4bc25443b316619f328c1274afc0ae00b3f9dcb9efc84bc876c9c57284b75",
+      "scores": {
+        "line": 4,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "script",
+        6,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "6da10ada27908d005f347d8435850965f3745b607a637ef796208125c0a8e8dd",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        2,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "6f49d981f09fdae79ec0bc24faa68c41113fbed27f732349b4d5238e9960d671",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        3,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "6fd4f68b598261cad2c4c99d6e239e1f094f55add1ce669a1851093180a61240",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        3,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "715747527c00615777e2d31e18048da5e4d594d4c5a755d5b174704a8ce53701",
+      "scores": {
+        "line": 2,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        3,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "715dd27dd307034156628c27f546755b2ce527cfd12eb596e5c73fbc70b2aea2",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        5,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "7256c92af499c2c2d97d654b5e5091082a36139e97a796463e0e66861dcf3c95",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        6,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "7546b81d0abb4e9ef01ab28c38d00e5cf72f5a75ebe65ad7ac6a018ee20dd3b7",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        0,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "7785d30d549abcd0e1256355b949f24020fd16304584d3d76755df1963c20708",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        4,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "7918a5f7edae433f3a6c9329b9894ded6e214e04cce615a4d1712ef09b4cc355",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 7,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        7,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "7a69433761395109ff9879f831ec82bebcc9c12e27c260b4b0d4d96b70daac07",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        1,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "7eaf7c456d482a1cb4dcb2ab5e8c760db92170fb600bb1a73704d43a0ae16e84",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        7,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "8bfa20b641a890f866a9ffcc121766122fcd93afb3d3bdc71a00e126404d33e9",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        4,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "8c7c9754aff9be53d15a642a40c1cbeb94c65450e6ea890d026e8b4f833bdf12",
+      "scores": {
+        "line": 6,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "script",
+        3,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "8d9cba6396c3cfe4a027c4b787abab9c0aefb3d4cdf2f9ce229f269b3038d923",
+      "scores": {
+        "q1": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        6,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "90418d8f4fa3f776a0351ccb20f5523a29e141055d295c93bfef66a9ebf28ea1",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        1,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "90f30a34209348c6bc362fa6cee306818e3907a8b83f3882bd834acb671e5b17",
+      "scores": {
+        "line": 6,
+        "rating": 2
+      },
+      "slot": [
+        0,
+        "script",
+        1,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "91987d52a6eb64b2f8216dbcbb6c7cc07029dc9408e1d448ecc1663acd98b071",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 7,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        3,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "9661a7385cec6b53d31b4ae970087e6edb8568872e9694cab0b78f76899eeb6e",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        2,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "999dbd5b6540c2b748cb7e97616d161a28c66f560e3f5a55155e9dae1e6cc109",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        3,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "9e65ba7070e652241c1eca559de44e86472454010b5ff370fe6923dc9be7b6bc",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 7,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        6,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "a14e79fbc27c1eafb49162ea2951cea132e8b59784ae3a24533730151ed27853",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        7,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "a2e7d942349dda61b8946f90baea8d114c7298647cdcdf479cac1ec94cf86b44",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        3,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "a42924fcf3c91eb61e382bffed1ffb209385d1831f473a9b7cb2f1df33ad2449",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        0,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "a4536ea250be94b4265393c0b330e987933d83bc8fd13ff08f5bbad7457edf22",
+      "scores": {
+        "line": 4,
+        "rating": 5
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        5,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "a92e6448ac80c484808e563fe4cb483aa87c6d9979f07696406c0977eddb04af",
+      "scores": {
+        "line": 2,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        1,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "ad042312b1a94f154fd586aed2e7f9d2000c62cb8cf3d0898026b220aab14239",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        2,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "b11d1996904f9c144b85166bf75b597eedc7355ceeb43fd3b234ec6adabd1a01",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        4,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "b1d80d3bea08bc0757ef9aefa2aefe87874bb384c41d2da450575aacefc18c43",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 7,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        7,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "b9ab145810ec2b7e2249181fea21eb82f87a565df74d93f57acde500e2fb2ad4",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        0,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "bb806414c994fc6adc4796ef8eea3c5915f1d590109959a7479b7608dba5d5d5",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        3,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "bba2b2ecdfdf743bb58a1787b582461a6688f3721639b6d8c1c5b688d9fd0c9e",
+      "scores": {
+        "line": 4,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "script",
+        6,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "bdc1cac1403f0a3d2e3453278d08c0007628b40fd4e3cc326325dc746d872a9f",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        1,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "c1a9a667d0ecf9d98134835a76865b9c895675e0af0ead7cfcadefad77db5953",
+      "scores": {
+        "line": 2,
+        "rating": 3
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        3,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "c78c06f751251a190f7e276a9c3715de10cba06d2ca4c843bacd4c502b15c793",
+      "scores": {
+        "line": 5,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "script",
+        7,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "c9a16b8a50e9bfc779d40184e25f516da512d3f66f8357eb20434f95e5ddcb56",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        1,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "ce622e425ffd4c410bd1ac962a198b4578abb62d41efac628abe3cba8c829be7",
+      "scores": {
+        "line": 5,
+        "rating": 1
+      },
+      "slot": [
+        0,
+        "script",
+        2,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "cf0acd1c11035e586acddba49f10ed60c6bc09bc5dff31c53cdaf6cb0225e6d2",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        1,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "cf851b929c6d1b22321f5bf4b2699960dad4aed4836f21a33da73cf702141643",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        5,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "cfeb4a260699b16d2941041a82e54dd17a68f0ec40b058cd751086f44101a13f",
+      "scores": {
+        "line": 3,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        4,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "d3ba06f446651c845834b3ecfbbf4b7ce4f2e6f281cb330a4c7dcc88d3309cfc",
+      "scores": {
+        "line": 1,
+        "rating": 1
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        2,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "d6b313d14dab43daf55a1956bc99dbc87182d2bf716191588e914bf29451a7e0",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        2,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "e13859f2df1ffe401d779cc4cfda5e1ea8bff34ec479495bb38e42b9410f9d0e",
+      "scores": {
+        "line": 6,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "script",
+        1,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "e365de1d8a51019b351171bac2c1212b0c539650d3bd2e47400da64e83ac5393",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        2,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "e715320333f0471f9251d9bebb0c36ef200ad64e1cdefeab7d44f8a72111b0c3",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        6,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "e815d8998a9e67e8298d9e19d1a5be50b2d406fdb6a625945f589e0b8f05aacb",
+      "scores": {
+        "line": 2,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        0,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "e915ba19302ed0d978fbd6b153547750567aff2e3b5e848a44a1d17ee2e76f0a",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 8,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        6,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "e963f2e8a77ff66f319969db343d6bd148279739dab608f0a082f10a3af318e4",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        4,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "e97c011ccb27016c69887e17519c1ee2080a2886bc2f7d02bc5cdf2903b6b141",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 7,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        6,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "ecc5286ed2a75cbf382d862b75cc8c5068c966fb4d769b3463c0933c64e298de",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        4,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "ef78a0952c8563a400b5c4cb4dc65232207911392ae18eab3bb7f754902c9f27",
+      "scores": {
+        "line": 2,
+        "rating": 4
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        2,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "efd6b7f8ac25bb367a827360c0130b387d1a7f2d87153ab81362467d5ff785f7",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        4,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "f0c5f30dea7be8d9349088d342b57956ea19f439b0ba38370d8a34f48d667c70",
+      "scores": {
+        "q1": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        6,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "f4971ef3987aa2e9b795fff1a3add26c633ad4e83f68bc1b517d3d16aa1d3718",
+      "scores": {
+        "line": 3,
+        "rating": 7
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        4,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "fb413c587b4f65bfc0036c43a2779fe56540f7490a2a1a5ae9ed41ee1be72d09",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        1,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "fb5587828632448ce9e94c026357317186edb50c1855f59e899a7fced58f697f",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "script",
+        3,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "fbebe967babebe01cc9e9a9cee94ca6936a4c375fffce0941ff32ba81afa02bc",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        5,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "fc99d64cb06331b578f6ae0b5a2edfa90767305d8aa665cfe60ead61cf180799",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        1,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "fcd2d4ba1bccef81acc55b7c5187ab4be9848ba138acf70a949ee21517f0c244",
+      "scores": {
+        "line": 6,
+        "rating": 2
+      },
+      "slot": [
+        0,
+        "script",
+        0,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "ff455ee6d93bfd97c71c54f753b69118dd1768bb79c05e7ccff0d7c1c98901ba",
+      "scores": {
+        "q1": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        5,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "ffcd77f8036a6a114d6985898a794fb020eec262d00bfe161835e24967b372ff",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        0,
+        "nonfiction",
+        5,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "022713f97f1d44706632c424cd5eb9393192762abf4c29bb7863e72f224ac662",
+      "scores": {
+        "line": 5,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "script",
+        5,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "032b40bce4db270b9b46f80f72f60a8177b137487a31b4209735cc1322effa14",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        0,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "06130a8727cd6bb94471876a9578bdbb8e529287905f2b18eaeb7d99323e7a84",
+      "scores": {
+        "line": 5,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "script",
+        4,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "06d75f2f095addbaec6fd0b550e77fb7519c0245cfa8bb6145302352daab98dd",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        5,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "06efec58403ebd217153c6bd6330f50c4bf358f297670328ca32882c2e8f59cb",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        5,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "075ba3cefc4c0ae4ae65078f09746f2a6e1820105b43ceefdd0c8c742866643a",
+      "scores": {
+        "line": 5,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "script",
+        4,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "1198263a8893b6cffd47b205c5bf1f4ab4d6b934f3267109f11a75b0c74c48e3",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        0,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "179a4bdc5a97b6d226518375d43b18278e8af971e475fdf9a22d7c252c545f4e",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        3,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "1a708a2ccc69154ab6487d4158fc9172665e3993f0241dfa7001a2d546b8dc97",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        7,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "1c258e2dae65deb9ed0bcd753acd47cfaf10325b8f514759e1185bfb925221b3",
+      "scores": {
+        "line": 2,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        7,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "20b98d1dc0579c02ed290ccb7e4f7c8e17d13f84d54433d33c75c00993149ee5",
+      "scores": {
+        "q1": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        5,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "22739194aa0ea5f9f58e9a5b3b337df0574f124bc6c0c1b47811ee55c837ae15",
+      "scores": {
+        "line": 6,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "script",
+        0,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "28f27a42573600e918d7420e26219ca8e6c0e63cc32f85dbd282d19c1bc11cad",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 7,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        7,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "2928b23a8ad2bacd135cdaef39de138ef02a370bbfa2d445a01e17644add67b4",
+      "scores": {
+        "line": 5,
+        "rating": 5
+      },
+      "slot": [
+        1,
+        "script",
+        7,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "2b9c2170c27a4bb1e0229d3057f1c1662edf748d13378101d916d7f7805d7f99",
+      "scores": {
+        "line": 2,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        7,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "2e13c5c19e557292d073085efe7c8972cb11c4b4c12fe48865a2d416fe164804",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "NO"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        0,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "3409f0222955f8f03f8a5c1e579a2be789dea9bd1e5aceb2a8c3574da3f8d3b2",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        2,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "3705966cdf917b2b51f1045a72d79f32d60c0837bea254e92aa6bf7a826adc82",
+      "scores": {
+        "line": 4,
+        "rating": 5
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        6,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "37099ba69de10710e10c66d89a2d07d958409ed2f945ddb1a4ee36cb97bc3650",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        2,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "3bcbb62ac75abc228aac20a36d6ce158fa9f310ead3a821d4955c0a22821822a",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        0,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "3ed4ab23a88b8272f1a3f4ccbc83e9e32f237e9d0a8f9584f966d9c79d41f724",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        4,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "4324d39d8f6b5f42d5dc18f4255dcb7ec71f05f416c88f52a03697ecb4769493",
+      "scores": {
+        "line": 5,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "script",
+        5,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "47f72bf9b079242a3e9828c1a2e01332f2112e51798eea6082304dc31db2e377",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        4,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "4a3d2d88aa8b2f7964c06f5d9ec3f1e9f05d12fd00774d79873b6391c3580767",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        0,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "4e6e5933a7a4210d3e750e28240e56a63a7620ab3760237a746d9206f7d66439",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 8,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        6,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "532db0a6ebb447e7a5dc97c52f1b3272325590cc551c7e4a58c2a40a98859509",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        7,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "55f41609000c21c1d6eed4a0e3025833bbb413bb337cf954d237fe89f232041e",
+      "scores": {
+        "line": 3,
+        "rating": 5
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        6,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "565d462ac8d45ce30d7ea34a348f2354995f267b462a9fcce09753a4c0a9809a",
+      "scores": {
+        "line": 6,
+        "rating": 2
+      },
+      "slot": [
+        1,
+        "script",
+        3,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "57ebacdf12cffb31cfe67cc177fb5b9c2fc41458feef3e51af63dde8dd86d00c",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        2,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "58cdf07bc7e28e6d31083a56a7d5c992d5b41ec374d07240f3c815860d2b4a6e",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        1,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "5bedb14cd7b0cf39aa1ebcf297b57034941bc44caf92e3cede3c9ef60892165d",
+      "scores": {
+        "line": 2,
+        "rating": 3
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        0,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "5f028d55f0ca4d676f208250fbed6be8ce5221047a0ddf713baea9d0c94a9733",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 7,
+          "state": "NO"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        7,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "611cffb929b719ab09492ad30d299e7fc577d3ce36fb2dfcdfd19b1c9c66bb87",
+      "scores": {
+        "line": 3,
+        "rating": 4
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        5,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "62752f4d525e41d878bbf83ce77ac98978e0d12774073ed6bc5e083623cdfec0",
+      "scores": {
+        "line": 5,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "script",
+        2,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "65b08f07be6ad042772892ac41b3c9ba8b2e7b96a7aaae4e22f58953bae3f519",
+      "scores": {
+        "line": 2,
+        "rating": 3
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        1,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "6bc4bc25443b316619f328c1274afc0ae00b3f9dcb9efc84bc876c9c57284b75",
+      "scores": {
+        "line": 4,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "script",
+        6,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "6da10ada27908d005f347d8435850965f3745b607a637ef796208125c0a8e8dd",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        2,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "6f49d981f09fdae79ec0bc24faa68c41113fbed27f732349b4d5238e9960d671",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        3,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "6fd4f68b598261cad2c4c99d6e239e1f094f55add1ce669a1851093180a61240",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        3,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "715747527c00615777e2d31e18048da5e4d594d4c5a755d5b174704a8ce53701",
+      "scores": {
+        "line": 2,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        3,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "715dd27dd307034156628c27f546755b2ce527cfd12eb596e5c73fbc70b2aea2",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        5,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "7256c92af499c2c2d97d654b5e5091082a36139e97a796463e0e66861dcf3c95",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        6,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "7546b81d0abb4e9ef01ab28c38d00e5cf72f5a75ebe65ad7ac6a018ee20dd3b7",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "CANNOT_ASSESS"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        0,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "7785d30d549abcd0e1256355b949f24020fd16304584d3d76755df1963c20708",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        4,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "7918a5f7edae433f3a6c9329b9894ded6e214e04cce615a4d1712ef09b4cc355",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 7,
+          "state": "NO"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        7,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "7a69433761395109ff9879f831ec82bebcc9c12e27c260b4b0d4d96b70daac07",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        1,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "7eaf7c456d482a1cb4dcb2ab5e8c760db92170fb600bb1a73704d43a0ae16e84",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        7,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "8bfa20b641a890f866a9ffcc121766122fcd93afb3d3bdc71a00e126404d33e9",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        4,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "8c7c9754aff9be53d15a642a40c1cbeb94c65450e6ea890d026e8b4f833bdf12",
+      "scores": {
+        "line": 6,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "script",
+        3,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "8d9cba6396c3cfe4a027c4b787abab9c0aefb3d4cdf2f9ce229f269b3038d923",
+      "scores": {
+        "q1": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        6,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "90418d8f4fa3f776a0351ccb20f5523a29e141055d295c93bfef66a9ebf28ea1",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        1,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "90f30a34209348c6bc362fa6cee306818e3907a8b83f3882bd834acb671e5b17",
+      "scores": {
+        "line": 6,
+        "rating": 2
+      },
+      "slot": [
+        1,
+        "script",
+        1,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "91987d52a6eb64b2f8216dbcbb6c7cc07029dc9408e1d448ecc1663acd98b071",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 8,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        3,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "9661a7385cec6b53d31b4ae970087e6edb8568872e9694cab0b78f76899eeb6e",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        2,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "999dbd5b6540c2b748cb7e97616d161a28c66f560e3f5a55155e9dae1e6cc109",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        3,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "9e65ba7070e652241c1eca559de44e86472454010b5ff370fe6923dc9be7b6bc",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 7,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        6,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "a14e79fbc27c1eafb49162ea2951cea132e8b59784ae3a24533730151ed27853",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        7,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "a2e7d942349dda61b8946f90baea8d114c7298647cdcdf479cac1ec94cf86b44",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        3,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "a42924fcf3c91eb61e382bffed1ffb209385d1831f473a9b7cb2f1df33ad2449",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "NO"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        0,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "a4536ea250be94b4265393c0b330e987933d83bc8fd13ff08f5bbad7457edf22",
+      "scores": {
+        "line": 4,
+        "rating": 5
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        5,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "a92e6448ac80c484808e563fe4cb483aa87c6d9979f07696406c0977eddb04af",
+      "scores": {
+        "line": 2,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        1,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "ad042312b1a94f154fd586aed2e7f9d2000c62cb8cf3d0898026b220aab14239",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        2,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "b11d1996904f9c144b85166bf75b597eedc7355ceeb43fd3b234ec6adabd1a01",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        4,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "b1d80d3bea08bc0757ef9aefa2aefe87874bb384c41d2da450575aacefc18c43",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 2,
+          "state": "NO"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        7,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "b9ab145810ec2b7e2249181fea21eb82f87a565df74d93f57acde500e2fb2ad4",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        0,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "bb806414c994fc6adc4796ef8eea3c5915f1d590109959a7479b7608dba5d5d5",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        3,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "bba2b2ecdfdf743bb58a1787b582461a6688f3721639b6d8c1c5b688d9fd0c9e",
+      "scores": {
+        "line": 4,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "script",
+        6,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "bdc1cac1403f0a3d2e3453278d08c0007628b40fd4e3cc326325dc746d872a9f",
+      "scores": {
+        "q1": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        1,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "c1a9a667d0ecf9d98134835a76865b9c895675e0af0ead7cfcadefad77db5953",
+      "scores": {
+        "line": 2,
+        "rating": 2
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        3,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "c78c06f751251a190f7e276a9c3715de10cba06d2ca4c843bacd4c502b15c793",
+      "scores": {
+        "line": 5,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "script",
+        7,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "c9a16b8a50e9bfc779d40184e25f516da512d3f66f8357eb20434f95e5ddcb56",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        1,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "ce622e425ffd4c410bd1ac962a198b4578abb62d41efac628abe3cba8c829be7",
+      "scores": {
+        "line": 5,
+        "rating": 1
+      },
+      "slot": [
+        1,
+        "script",
+        2,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "cf0acd1c11035e586acddba49f10ed60c6bc09bc5dff31c53cdaf6cb0225e6d2",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        1,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "cf851b929c6d1b22321f5bf4b2699960dad4aed4836f21a33da73cf702141643",
+      "scores": {
+        "q1": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        5,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "cfeb4a260699b16d2941041a82e54dd17a68f0ec40b058cd751086f44101a13f",
+      "scores": {
+        "line": 3,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        4,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "d3ba06f446651c845834b3ecfbbf4b7ce4f2e6f281cb330a4c7dcc88d3309cfc",
+      "scores": {
+        "line": 1,
+        "rating": 1
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        2,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "d6b313d14dab43daf55a1956bc99dbc87182d2bf716191588e914bf29451a7e0",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        2,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "e13859f2df1ffe401d779cc4cfda5e1ea8bff34ec479495bb38e42b9410f9d0e",
+      "scores": {
+        "line": 6,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "script",
+        1,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "e365de1d8a51019b351171bac2c1212b0c539650d3bd2e47400da64e83ac5393",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 2,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 1,
+          "state": "NO"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        2,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "e715320333f0471f9251d9bebb0c36ef200ad64e1cdefeab7d44f8a72111b0c3",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        6,
+        1,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "e815d8998a9e67e8298d9e19d1a5be50b2d406fdb6a625945f589e0b8f05aacb",
+      "scores": {
+        "line": 2,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        0,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "e915ba19302ed0d978fbd6b153547750567aff2e3b5e848a44a1d17ee2e76f0a",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 8,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 8,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 8,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        6,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "e963f2e8a77ff66f319969db343d6bd148279739dab608f0a082f10a3af318e4",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        4,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "e97c011ccb27016c69887e17519c1ee2080a2886bc2f7d02bc5cdf2903b6b141",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 7,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 7,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        6,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "ecc5286ed2a75cbf382d862b75cc8c5068c966fb4d769b3463c0933c64e298de",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        4,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "ef78a0952c8563a400b5c4cb4dc65232207911392ae18eab3bb7f754902c9f27",
+      "scores": {
+        "line": 2,
+        "rating": 5
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        2,
+        0,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "efd6b7f8ac25bb367a827360c0130b387d1a7f2d87153ab81362467d5ff785f7",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        4,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "f0c5f30dea7be8d9349088d342b57956ea19f439b0ba38370d8a34f48d667c70",
+      "scores": {
+        "q1": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 1,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        6,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "f4971ef3987aa2e9b795fff1a3add26c633ad4e83f68bc1b517d3d16aa1d3718",
+      "scores": {
+        "line": 3,
+        "rating": 7
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        4,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "fb413c587b4f65bfc0036c43a2779fe56540f7490a2a1a5ae9ed41ee1be72d09",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        1,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "fb5587828632448ce9e94c026357317186edb50c1855f59e899a7fced58f697f",
+      "scores": {
+        "q1": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 7,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q6": {
+          "line": 5,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 6,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 5,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 7,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "script",
+        3,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "fbebe967babebe01cc9e9a9cee94ca6936a4c375fffce0941ff32ba81afa02bc",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q3": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 3,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        5,
+        0,
+        "registry"
+      ]
+    },
+    {
+      "prompt_sha256": "fc99d64cb06331b578f6ae0b5a2edfa90767305d8aa665cfe60ead61cf180799",
+      "scores": {
+        "q1": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 1,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q3": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q4": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q5": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q6": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q7": {
+          "line": 2,
+          "state": "YES"
+        },
+        "q8": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        1,
+        0,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "fcd2d4ba1bccef81acc55b7c5187ab4be9848ba138acf70a949ee21517f0c244",
+      "scores": {
+        "line": 6,
+        "rating": 2
+      },
+      "slot": [
+        1,
+        "script",
+        0,
+        1,
+        "direct"
+      ]
+    },
+    {
+      "prompt_sha256": "ff455ee6d93bfd97c71c54f753b69118dd1768bb79c05e7ccff0d7c1c98901ba",
+      "scores": {
+        "q1": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 3,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 3,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 2,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        5,
+        1,
+        "audit"
+      ]
+    },
+    {
+      "prompt_sha256": "ffcd77f8036a6a114d6985898a794fb020eec262d00bfe161835e24967b372ff",
+      "scores": {
+        "q1": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q10": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q11": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q12": {
+          "line": 4,
+          "state": "YES"
+        },
+        "q2": {
+          "line": 2,
+          "state": "NOT_APPLICABLE"
+        },
+        "q3": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q4": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q5": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q6": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q7": {
+          "line": 4,
+          "state": "NO"
+        },
+        "q8": {
+          "line": 3,
+          "state": "YES"
+        },
+        "q9": {
+          "line": 4,
+          "state": "YES"
+        }
+      },
+      "slot": [
+        1,
+        "nonfiction",
+        5,
+        0,
+        "audit"
+      ]
+    }
+  ],
+  "terminal_sha256": "74aeaf6c580eab2ba99fe7a6ffcb51bf525aeda90dfc6031e25a286efa240c67"
+}

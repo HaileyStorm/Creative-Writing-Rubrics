@@ -1,32 +1,32 @@
 {
   "prefix": {
-    "directories": 102,
+    "directories": 103,
     "first": 35,
     "historical_not_adjudicated": 4881,
     "hold_snapshot": "3dc6dfd6b56648520722df679dacdfa90e08ad628fbf061c2a90648c2ae62d85",
     "holds": 21,
     "holds_with_latest_link": 18,
     "holds_without_latest_link": 3,
-    "last": 5907,
+    "last": 6099,
     "links": {
       "prior": 49,
       "prior_commit_sha256": 10,
       "prior_position_sha256": 1,
-      "prior_sha256": 5812
+      "prior_sha256": 6004
     },
     "predecessor_position": 34,
     "predecessor_state": "COMMITTED_NO_PROVIDER",
-    "reservations": 5873,
-    "snapshot": "514ebeb3c55f0222b2d815b0389f7bbc295f02696066fb17e1b703378524c441"
+    "reservations": 6065,
+    "snapshot": "fbae388701168d41a21a9f4507e7bfb8df4c6e88df5a5060ecd627ab3618b1af"
   },
   "recent": {
-    "completed": 992,
-    "distinct_messages": 762,
-    "distinct_prompts": 520,
-    "distinct_sessions": 992,
+    "completed": 1184,
+    "distinct_messages": 890,
+    "distinct_prompts": 616,
+    "distinct_sessions": 1184,
     "prompt_multiplicity": {
       "1": 48,
-      "2": 472
+      "2": 568
     },
     "studies": {
       "context_cross": {
@@ -192,6 +192,19 @@
         "first": 5330,
         "last": 5377,
         "terminal": "47f48f55f9b37cda0619348a91d4b542549528d768b85a8fc5ebf7f4457a68eb"
+      },
+      "script_nonfiction": {
+        "arms": {
+          "audit": 64,
+          "direct": 64,
+          "registry": 64
+        },
+        "binary_states": {},
+        "completed": 192,
+        "distinct_prompts": 96,
+        "first": 5908,
+        "last": 6099,
+        "terminal": "74aeaf6c580eab2ba99fe7a6ffcb51bf525aeda90dfc6031e25a286efa240c67"
       }
     }
   }

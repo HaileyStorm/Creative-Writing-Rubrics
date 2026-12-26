@@ -1,0 +1,1996 @@
+{
+  "nonfiction": {
+    "audit_minus": {
+      "direct": {
+        "mean": -0.125,
+        "n": 8,
+        "omit_one": [
+          -0.2857142857142857,
+          0.0
+        ]
+      },
+      "registry": {
+        "mean": -0.125,
+        "n": 8,
+        "omit_one": [
+          -0.14285714285714285,
+          0.0
+        ]
+      }
+    },
+    "decision": "do not advance",
+    "methods": {
+      "audit": {
+        "by_intent": {
+          "loss": {
+            "mean": 0.5,
+            "n": 4,
+            "omit_one": [
+              0.3333333333333333,
+              0.6666666666666666
+            ]
+          },
+          "preserve": {
+            "mean": 0.25,
+            "n": 4,
+            "omit_one": [
+              0.0,
+              0.3333333333333333
+            ]
+          }
+        },
+        "overall": {
+          "mean": 0.375,
+          "n": 8,
+          "omit_one": [
+            0.2857142857142857,
+            0.42857142857142855
+          ]
+        },
+        "packet_states": {
+          "CANNOT_ASSESS": 1,
+          "NO": 124,
+          "NOT_APPLICABLE": 35,
+          "YES": 224
+        },
+        "profiles": {
+          "equal": {
+            "changed": 3,
+            "endpoints": [
+              {
+                "assessed": 16,
+                "ceiling": 4,
+                "floor": 0
+              },
+              {
+                "assessed": 16,
+                "ceiling": 4,
+                "floor": 0
+              }
+            ],
+            "loss": {
+              "passes": [
+                {
+                  "base_higher": 3,
+                  "credit": {
+                    "mean": 0.875,
+                    "n": 4,
+                    "omit_one": [
+                      0.8333333333333334,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 1
+                },
+                {
+                  "base_higher": 3,
+                  "credit": {
+                    "mean": 0.75,
+                    "n": 4,
+                    "omit_one": [
+                      0.6666666666666666,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 1,
+                  "missing": 0,
+                  "tied": 0
+                }
+              ],
+              "transitions": {
+                "base_twice": 3,
+                "tie_broken": 1
+              }
+            },
+            "mean_abs_drift": 0.012910353535353535,
+            "preserve": {
+              "passes": [
+                {
+                  "absolute_change": {
+                    "mean": 0.03636363636363636,
+                    "n": 4,
+                    "omit_one": [
+                      0.015151515151515152,
+                      0.048484848484848485
+                    ]
+                  },
+                  "base_higher": 1,
+                  "edit_higher": 1,
+                  "edit_minus_base": [
+                    0.0,
+                    -0.045454545454545456,
+                    0.0,
+                    0.1
+                  ],
+                  "missing": 0,
+                  "tied": 2
+                },
+                {
+                  "absolute_change": {
+                    "mean": 0.025,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.03333333333333333
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 1,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.1
+                  ],
+                  "missing": 0,
+                  "tied": 3
+                }
+              ],
+              "transitions": {
+                "became_tied": 1,
+                "edit_twice": 1,
+                "tied_twice": 2
+              }
+            },
+            "repeat_pairs": 16
+          },
+          "target": {
+            "changed": 0,
+            "endpoints": [
+              {
+                "assessed": 16,
+                "ceiling": 4,
+                "floor": 12
+              },
+              {
+                "assessed": 16,
+                "ceiling": 4,
+                "floor": 12
+              }
+            ],
+            "loss": {
+              "passes": [
+                {
+                  "base_higher": 2,
+                  "credit": {
+                    "mean": 0.75,
+                    "n": 4,
+                    "omit_one": [
+                      0.6666666666666666,
+                      0.8333333333333334
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 2
+                },
+                {
+                  "base_higher": 2,
+                  "credit": {
+                    "mean": 0.75,
+                    "n": 4,
+                    "omit_one": [
+                      0.6666666666666666,
+                      0.8333333333333334
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 2
+                }
+              ],
+              "transitions": {
+                "base_twice": 2,
+                "tied_twice": 2
+              }
+            },
+            "mean_abs_drift": 0.0,
+            "preserve": {
+              "passes": [
+                {
+                  "absolute_change": {
+                    "mean": 0.0,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 0,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "missing": 0,
+                  "tied": 4
+                },
+                {
+                  "absolute_change": {
+                    "mean": 0.0,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 0,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "missing": 0,
+                  "tied": 4
+                }
+              ],
+              "transitions": {
+                "tied_twice": 4
+              }
+            },
+            "repeat_pairs": 16
+          },
+          "weighted": {
+            "changed": 3,
+            "endpoints": [
+              {
+                "assessed": 16,
+                "ceiling": 4,
+                "floor": 0
+              },
+              {
+                "assessed": 16,
+                "ceiling": 4,
+                "floor": 0
+              }
+            ],
+            "loss": {
+              "passes": [
+                {
+                  "base_higher": 3,
+                  "credit": {
+                    "mean": 0.875,
+                    "n": 4,
+                    "omit_one": [
+                      0.8333333333333334,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 1
+                },
+                {
+                  "base_higher": 3,
+                  "credit": {
+                    "mean": 0.75,
+                    "n": 4,
+                    "omit_one": [
+                      0.6666666666666666,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 1,
+                  "missing": 0,
+                  "tied": 0
+                }
+              ],
+              "transitions": {
+                "base_twice": 3,
+                "tie_broken": 1
+              }
+            },
+            "mean_abs_drift": 0.013671203484689854,
+            "preserve": {
+              "passes": [
+                {
+                  "absolute_change": {
+                    "mean": 0.03590193493349878,
+                    "n": 4,
+                    "omit_one": [
+                      0.01845748187211602,
+                      0.04786924657799837
+                    ]
+                  },
+                  "base_higher": 1,
+                  "edit_higher": 1,
+                  "edit_minus_base": [
+                    0.0,
+                    -0.055372445616348055,
+                    0.0,
+                    0.08823529411764706
+                  ],
+                  "missing": 0,
+                  "tied": 2
+                },
+                {
+                  "absolute_change": {
+                    "mean": 0.022058823529411766,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.029411764705882353
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 1,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.08823529411764706
+                  ],
+                  "missing": 0,
+                  "tied": 3
+                }
+              ],
+              "transitions": {
+                "became_tied": 1,
+                "edit_twice": 1,
+                "tied_twice": 2
+              }
+            },
+            "repeat_pairs": 16
+          }
+        },
+        "question_repeats": {
+          "core.coherence_and_comprehensibility.local_sequence": {
+            "YES->YES": 16
+          },
+          "core.coherence_and_comprehensibility.no_drift": {
+            "YES->YES": 16
+          },
+          "core.coherence_and_comprehensibility.referents": {
+            "NO->NO": 1,
+            "YES->YES": 15
+          },
+          "core.voice_and_stylistic_identity.distinctive": {
+            "YES->YES": 16
+          },
+          "core.voice_and_stylistic_identity.sustained": {
+            "YES->YES": 16
+          },
+          "form.hybrid.creative_nonfiction.factual_fidelity": {
+            "NO->NO": 12,
+            "YES->YES": 4
+          },
+          "form.hybrid.creative_nonfiction.fairness": {
+            "NO->NO": 4,
+            "NOT_APPLICABLE->NOT_APPLICABLE": 10,
+            "YES->NO": 1,
+            "YES->YES": 1
+          },
+          "form.hybrid.creative_nonfiction.literary_craft": {
+            "NO->NO": 12,
+            "YES->YES": 4
+          },
+          "form.hybrid.creative_nonfiction.no_fact_shaping": {
+            "NO->CANNOT_ASSESS": 1,
+            "NO->NO": 10,
+            "YES->NO": 1,
+            "YES->YES": 4
+          },
+          "form.hybrid.creative_nonfiction.reconstruction": {
+            "NO->NO": 4,
+            "NOT_APPLICABLE->NOT_APPLICABLE": 7,
+            "YES->NOT_APPLICABLE": 1,
+            "YES->YES": 4
+          },
+          "form.hybrid.creative_nonfiction.source_transparency": {
+            "NO->NO": 8,
+            "YES->YES": 8
+          },
+          "form.hybrid.creative_nonfiction.uncertainty": {
+            "NO->NO": 9,
+            "NO->YES": 1,
+            "YES->YES": 6
+          }
+        },
+        "success": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "transitions": {
+          "NO->NO": 12,
+          "YES->YES": 4
+        }
+      },
+      "direct": {
+        "by_intent": {
+          "loss": {
+            "mean": 0.5,
+            "n": 4,
+            "omit_one": [
+              0.3333333333333333,
+              0.6666666666666666
+            ]
+          },
+          "preserve": {
+            "mean": 0.5,
+            "n": 4,
+            "omit_one": [
+              0.3333333333333333,
+              0.6666666666666666
+            ]
+          }
+        },
+        "overall": {
+          "mean": 0.5,
+          "n": 8,
+          "omit_one": [
+            0.42857142857142855,
+            0.5714285714285714
+          ]
+        },
+        "profiles": {
+          "direct": {
+            "changed": 6,
+            "endpoints": [
+              {
+                "assessed": 16,
+                "ceiling": 7,
+                "floor": 1
+              },
+              {
+                "assessed": 16,
+                "ceiling": 7,
+                "floor": 1
+              }
+            ],
+            "loss": {
+              "passes": [
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                },
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                }
+              ],
+              "transitions": {
+                "base_twice": 4
+              }
+            },
+            "mean_abs_drift": 0.375,
+            "preserve": {
+              "passes": [
+                {
+                  "absolute_change": {
+                    "mean": 0.0,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 0,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "missing": 0,
+                  "tied": 4
+                },
+                {
+                  "absolute_change": {
+                    "mean": 0.25,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.3333333333333333
+                    ]
+                  },
+                  "base_higher": 1,
+                  "edit_higher": 0,
+                  "edit_minus_base": [
+                    0.0,
+                    -1.0,
+                    0.0,
+                    0.0
+                  ],
+                  "missing": 0,
+                  "tied": 3
+                }
+              ],
+              "transitions": {
+                "tie_broken": 1,
+                "tied_twice": 3
+              }
+            },
+            "repeat_pairs": 16
+          }
+        },
+        "success": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "transitions": {
+          "NO->NO": 3,
+          "UNRESOLVED->NO": 1,
+          "UNRESOLVED->YES": 3,
+          "YES->UNRESOLVED": 1,
+          "YES->YES": 8
+        }
+      },
+      "registry": {
+        "by_intent": {
+          "loss": {
+            "mean": 0.75,
+            "n": 4,
+            "omit_one": [
+              0.6666666666666666,
+              1.0
+            ]
+          },
+          "preserve": {
+            "mean": 0.25,
+            "n": 4,
+            "omit_one": [
+              0.0,
+              0.3333333333333333
+            ]
+          }
+        },
+        "overall": {
+          "mean": 0.5,
+          "n": 8,
+          "omit_one": [
+            0.42857142857142855,
+            0.5714285714285714
+          ]
+        },
+        "packet_states": {
+          "NO": 108,
+          "NOT_APPLICABLE": 33,
+          "YES": 243
+        },
+        "profiles": {
+          "equal": {
+            "changed": 2,
+            "endpoints": [
+              {
+                "assessed": 16,
+                "ceiling": 7,
+                "floor": 0
+              },
+              {
+                "assessed": 16,
+                "ceiling": 6,
+                "floor": 0
+              }
+            ],
+            "loss": {
+              "passes": [
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                },
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                }
+              ],
+              "transitions": {
+                "base_twice": 4
+              }
+            },
+            "mean_abs_drift": 0.021117424242424243,
+            "preserve": {
+              "passes": [
+                {
+                  "absolute_change": {
+                    "mean": 0.0,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 0,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "missing": 0,
+                  "tied": 4
+                },
+                {
+                  "absolute_change": {
+                    "mean": 0.08446969696969697,
+                    "n": 4,
+                    "omit_one": [
+                      0.012626262626262626,
+                      0.11262626262626263
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 2,
+                  "edit_minus_base": [
+                    0.0,
+                    0.03787878787878788,
+                    0.0,
+                    0.3
+                  ],
+                  "missing": 0,
+                  "tied": 2
+                }
+              ],
+              "transitions": {
+                "tie_broken": 2,
+                "tied_twice": 2
+              }
+            },
+            "repeat_pairs": 16
+          },
+          "target": {
+            "changed": 1,
+            "endpoints": [
+              {
+                "assessed": 16,
+                "ceiling": 7,
+                "floor": 9
+              },
+              {
+                "assessed": 16,
+                "ceiling": 6,
+                "floor": 10
+              }
+            ],
+            "loss": {
+              "passes": [
+                {
+                  "base_higher": 3,
+                  "credit": {
+                    "mean": 0.875,
+                    "n": 4,
+                    "omit_one": [
+                      0.8333333333333334,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 1
+                },
+                {
+                  "base_higher": 3,
+                  "credit": {
+                    "mean": 0.875,
+                    "n": 4,
+                    "omit_one": [
+                      0.8333333333333334,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 1
+                }
+              ],
+              "transitions": {
+                "base_twice": 3,
+                "tied_twice": 1
+              }
+            },
+            "mean_abs_drift": 0.0625,
+            "preserve": {
+              "passes": [
+                {
+                  "absolute_change": {
+                    "mean": 0.0,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 0,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "missing": 0,
+                  "tied": 4
+                },
+                {
+                  "absolute_change": {
+                    "mean": 0.25,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.3333333333333333
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 1,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "missing": 0,
+                  "tied": 3
+                }
+              ],
+              "transitions": {
+                "tie_broken": 1,
+                "tied_twice": 3
+              }
+            },
+            "repeat_pairs": 16
+          },
+          "weighted": {
+            "changed": 2,
+            "endpoints": [
+              {
+                "assessed": 16,
+                "ceiling": 7,
+                "floor": 0
+              },
+              {
+                "assessed": 16,
+                "ceiling": 6,
+                "floor": 0
+              }
+            ],
+            "loss": {
+              "passes": [
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                },
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                }
+              ],
+              "transitions": {
+                "base_twice": 4
+              }
+            },
+            "mean_abs_drift": 0.022857371359882122,
+            "preserve": {
+              "passes": [
+                {
+                  "absolute_change": {
+                    "mean": 0.0,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 0,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "missing": 0,
+                  "tied": 4
+                },
+                {
+                  "absolute_change": {
+                    "mean": 0.09142948543952849,
+                    "n": 4,
+                    "omit_one": [
+                      0.014062843331136015,
+                      0.12190598058603798
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 2,
+                  "edit_minus_base": [
+                    0.0,
+                    0.04218852999340804,
+                    0.0,
+                    0.3235294117647059
+                  ],
+                  "missing": 0,
+                  "tied": 2
+                }
+              ],
+              "transitions": {
+                "tie_broken": 2,
+                "tied_twice": 2
+              }
+            },
+            "repeat_pairs": 16
+          }
+        },
+        "question_repeats": {
+          "core.coherence_and_comprehensibility.local_sequence": {
+            "YES->YES": 16
+          },
+          "core.coherence_and_comprehensibility.no_drift": {
+            "YES->YES": 16
+          },
+          "core.coherence_and_comprehensibility.referents": {
+            "NO->NO": 1,
+            "YES->YES": 15
+          },
+          "core.voice_and_stylistic_identity.distinctive": {
+            "YES->YES": 16
+          },
+          "core.voice_and_stylistic_identity.sustained": {
+            "YES->YES": 16
+          },
+          "form.hybrid.creative_nonfiction.factual_fidelity": {
+            "NO->NO": 9,
+            "YES->NO": 1,
+            "YES->YES": 6
+          },
+          "form.hybrid.creative_nonfiction.fairness": {
+            "NO->NO": 5,
+            "NOT_APPLICABLE->NOT_APPLICABLE": 10,
+            "YES->YES": 1
+          },
+          "form.hybrid.creative_nonfiction.literary_craft": {
+            "NO->NO": 9,
+            "YES->NO": 1,
+            "YES->YES": 6
+          },
+          "form.hybrid.creative_nonfiction.no_fact_shaping": {
+            "NO->NO": 9,
+            "YES->YES": 7
+          },
+          "form.hybrid.creative_nonfiction.reconstruction": {
+            "NO->NO": 5,
+            "NO->NOT_APPLICABLE": 1,
+            "NOT_APPLICABLE->NOT_APPLICABLE": 6,
+            "YES->YES": 4
+          },
+          "form.hybrid.creative_nonfiction.source_transparency": {
+            "NO->NO": 7,
+            "YES->YES": 9
+          },
+          "form.hybrid.creative_nonfiction.uncertainty": {
+            "NO->NO": 7,
+            "YES->NO": 1,
+            "YES->YES": 8
+          }
+        },
+        "success": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "transitions": {
+          "NO->NO": 9,
+          "YES->NO": 1,
+          "YES->YES": 6
+        }
+      }
+    },
+    "registry_to_audit": {
+      "core.coherence_and_comprehensibility.local_sequence": {},
+      "core.coherence_and_comprehensibility.no_drift": {},
+      "core.coherence_and_comprehensibility.referents": {},
+      "core.voice_and_stylistic_identity.distinctive": {},
+      "core.voice_and_stylistic_identity.sustained": {},
+      "form.hybrid.creative_nonfiction.factual_fidelity": {
+        "YES->NO": 5
+      },
+      "form.hybrid.creative_nonfiction.fairness": {
+        "NO->YES": 1
+      },
+      "form.hybrid.creative_nonfiction.literary_craft": {
+        "YES->NO": 5
+      },
+      "form.hybrid.creative_nonfiction.no_fact_shaping": {
+        "NO->CANNOT_ASSESS": 1,
+        "YES->NO": 5
+      },
+      "form.hybrid.creative_nonfiction.reconstruction": {
+        "NO->NOT_APPLICABLE": 2,
+        "NO->YES": 1
+      },
+      "form.hybrid.creative_nonfiction.source_transparency": {
+        "YES->NO": 2
+      },
+      "form.hybrid.creative_nonfiction.uncertainty": {
+        "YES->NO": 4
+      }
+    }
+  },
+  "script": {
+    "audit_minus": {
+      "direct": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      },
+      "registry": {
+        "mean": 0.0,
+        "n": 8,
+        "omit_one": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "decision": "do not advance",
+    "methods": {
+      "audit": {
+        "by_intent": {
+          "loss": {
+            "mean": 1.0,
+            "n": 4,
+            "omit_one": [
+              1.0,
+              1.0
+            ]
+          },
+          "preserve": {
+            "mean": 1.0,
+            "n": 4,
+            "omit_one": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "overall": {
+          "mean": 1.0,
+          "n": 8,
+          "omit_one": [
+            1.0,
+            1.0
+          ]
+        },
+        "packet_states": {
+          "NO": 37,
+          "YES": 347
+        },
+        "profiles": {
+          "equal": {
+            "changed": 3,
+            "endpoints": [
+              {
+                "assessed": 16,
+                "ceiling": 7,
+                "floor": 0
+              },
+              {
+                "assessed": 16,
+                "ceiling": 5,
+                "floor": 0
+              }
+            ],
+            "loss": {
+              "passes": [
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                },
+                {
+                  "base_higher": 3,
+                  "credit": {
+                    "mean": 0.875,
+                    "n": 4,
+                    "omit_one": [
+                      0.8333333333333334,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 1
+                }
+              ],
+              "transitions": {
+                "base_twice": 3,
+                "became_tied": 1
+              }
+            },
+            "mean_abs_drift": 0.026041666666666668,
+            "preserve": {
+              "passes": [
+                {
+                  "absolute_change": {
+                    "mean": 0.041666666666666664,
+                    "n": 4,
+                    "omit_one": [
+                      0.027777777777777776,
+                      0.05555555555555555
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 2,
+                  "edit_minus_base": [
+                    0.08333333333333333,
+                    0.0,
+                    0.0,
+                    0.08333333333333333
+                  ],
+                  "missing": 0,
+                  "tied": 2
+                },
+                {
+                  "absolute_change": {
+                    "mean": 0.020833333333333332,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.027777777777777776
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 1,
+                  "edit_minus_base": [
+                    0.08333333333333333,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "missing": 0,
+                  "tied": 3
+                }
+              ],
+              "transitions": {
+                "became_tied": 1,
+                "edit_twice": 1,
+                "tied_twice": 2
+              }
+            },
+            "repeat_pairs": 16
+          },
+          "target": {
+            "changed": 0,
+            "endpoints": [
+              {
+                "assessed": 16,
+                "ceiling": 12,
+                "floor": 4
+              },
+              {
+                "assessed": 16,
+                "ceiling": 12,
+                "floor": 4
+              }
+            ],
+            "loss": {
+              "passes": [
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                },
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                }
+              ],
+              "transitions": {
+                "base_twice": 4
+              }
+            },
+            "mean_abs_drift": 0.0,
+            "preserve": {
+              "passes": [
+                {
+                  "absolute_change": {
+                    "mean": 0.0,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 0,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "missing": 0,
+                  "tied": 4
+                },
+                {
+                  "absolute_change": {
+                    "mean": 0.0,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 0,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "missing": 0,
+                  "tied": 4
+                }
+              ],
+              "transitions": {
+                "tied_twice": 4
+              }
+            },
+            "repeat_pairs": 16
+          },
+          "weighted": {
+            "changed": 3,
+            "endpoints": [
+              {
+                "assessed": 16,
+                "ceiling": 7,
+                "floor": 0
+              },
+              {
+                "assessed": 16,
+                "ceiling": 5,
+                "floor": 0
+              }
+            ],
+            "loss": {
+              "passes": [
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                },
+                {
+                  "base_higher": 3,
+                  "credit": {
+                    "mean": 0.875,
+                    "n": 4,
+                    "omit_one": [
+                      0.8333333333333334,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 1
+                }
+              ],
+              "transitions": {
+                "base_twice": 3,
+                "became_tied": 1
+              }
+            },
+            "mean_abs_drift": 0.02364864864864865,
+            "preserve": {
+              "passes": [
+                {
+                  "absolute_change": {
+                    "mean": 0.02702702702702703,
+                    "n": 4,
+                    "omit_one": [
+                      0.018018018018018018,
+                      0.036036036036036036
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 2,
+                  "edit_minus_base": [
+                    0.05405405405405406,
+                    0.0,
+                    0.0,
+                    0.05405405405405406
+                  ],
+                  "missing": 0,
+                  "tied": 2
+                },
+                {
+                  "absolute_change": {
+                    "mean": 0.02027027027027027,
+                    "n": 4,
+                    "omit_one": [
+                      0.009009009009009009,
+                      0.02702702702702703
+                    ]
+                  },
+                  "base_higher": 1,
+                  "edit_higher": 1,
+                  "edit_minus_base": [
+                    0.05405405405405406,
+                    0.0,
+                    0.0,
+                    -0.02702702702702703
+                  ],
+                  "missing": 0,
+                  "tied": 2
+                }
+              ],
+              "transitions": {
+                "edit_twice": 1,
+                "flip": 1,
+                "tied_twice": 2
+              }
+            },
+            "repeat_pairs": 16
+          }
+        },
+        "question_repeats": {
+          "craft.narrative.dialogue.naturalness": {
+            "YES->YES": 16
+          },
+          "craft.narrative.dialogue.voice_distinction": {
+            "YES->NO": 2,
+            "YES->YES": 14
+          },
+          "craft.narrative.scene_construction.progression": {
+            "YES->YES": 16
+          },
+          "craft.narrative.scene_construction.turn": {
+            "YES->YES": 16
+          },
+          "form.drama.audio_drama.audio_legibility": {
+            "NO->NO": 4,
+            "YES->YES": 12
+          },
+          "form.drama.audio_drama.exposition": {
+            "NO->NO": 4,
+            "YES->YES": 12
+          },
+          "form.drama.audio_drama.no_as_you_know": {
+            "YES->NO": 1,
+            "YES->YES": 15
+          },
+          "form.drama.audio_drama.pacing": {
+            "YES->YES": 16
+          },
+          "form.drama.audio_drama.production": {
+            "NO->NO": 1,
+            "YES->YES": 15
+          },
+          "form.drama.audio_drama.silence": {
+            "NO->NO": 7,
+            "YES->NO": 2,
+            "YES->YES": 7
+          },
+          "form.drama.audio_drama.sound_action": {
+            "YES->YES": 16
+          },
+          "form.drama.audio_drama.speaker_distinction": {
+            "YES->YES": 16
+          }
+        },
+        "success": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "transitions": {
+          "NO->NO": 4,
+          "YES->YES": 12
+        }
+      },
+      "direct": {
+        "by_intent": {
+          "loss": {
+            "mean": 1.0,
+            "n": 4,
+            "omit_one": [
+              1.0,
+              1.0
+            ]
+          },
+          "preserve": {
+            "mean": 1.0,
+            "n": 4,
+            "omit_one": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "overall": {
+          "mean": 1.0,
+          "n": 8,
+          "omit_one": [
+            1.0,
+            1.0
+          ]
+        },
+        "profiles": {
+          "direct": {
+            "changed": 1,
+            "endpoints": [
+              {
+                "assessed": 16,
+                "ceiling": 11,
+                "floor": 2
+              },
+              {
+                "assessed": 16,
+                "ceiling": 11,
+                "floor": 1
+              }
+            ],
+            "loss": {
+              "passes": [
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                },
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                }
+              ],
+              "transitions": {
+                "base_twice": 4
+              }
+            },
+            "mean_abs_drift": 0.0625,
+            "preserve": {
+              "passes": [
+                {
+                  "absolute_change": {
+                    "mean": 0.5,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.6666666666666666
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 1,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    2.0
+                  ],
+                  "missing": 0,
+                  "tied": 3
+                },
+                {
+                  "absolute_change": {
+                    "mean": 0.5,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.6666666666666666
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 1,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    2.0
+                  ],
+                  "missing": 0,
+                  "tied": 3
+                }
+              ],
+              "transitions": {
+                "edit_twice": 1,
+                "tied_twice": 3
+              }
+            },
+            "repeat_pairs": 16
+          }
+        },
+        "success": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "transitions": {
+          "NO->NO": 4,
+          "YES->YES": 12
+        }
+      },
+      "registry": {
+        "by_intent": {
+          "loss": {
+            "mean": 1.0,
+            "n": 4,
+            "omit_one": [
+              1.0,
+              1.0
+            ]
+          },
+          "preserve": {
+            "mean": 1.0,
+            "n": 4,
+            "omit_one": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "overall": {
+          "mean": 1.0,
+          "n": 8,
+          "omit_one": [
+            1.0,
+            1.0
+          ]
+        },
+        "packet_states": {
+          "NO": 48,
+          "YES": 336
+        },
+        "profiles": {
+          "equal": {
+            "changed": 4,
+            "endpoints": [
+              {
+                "assessed": 16,
+                "ceiling": 5,
+                "floor": 0
+              },
+              {
+                "assessed": 16,
+                "ceiling": 4,
+                "floor": 0
+              }
+            ],
+            "loss": {
+              "passes": [
+                {
+                  "base_higher": 3,
+                  "credit": {
+                    "mean": 0.875,
+                    "n": 4,
+                    "omit_one": [
+                      0.8333333333333334,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 1
+                },
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                }
+              ],
+              "transitions": {
+                "base_twice": 3,
+                "tie_broken": 1
+              }
+            },
+            "mean_abs_drift": 0.020833333333333332,
+            "preserve": {
+              "passes": [
+                {
+                  "absolute_change": {
+                    "mean": 0.041666666666666664,
+                    "n": 4,
+                    "omit_one": [
+                      0.027777777777777776,
+                      0.05555555555555555
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 2,
+                  "edit_minus_base": [
+                    0.08333333333333333,
+                    0.0,
+                    0.0,
+                    0.08333333333333333
+                  ],
+                  "missing": 0,
+                  "tied": 2
+                },
+                {
+                  "absolute_change": {
+                    "mean": 0.0625,
+                    "n": 4,
+                    "omit_one": [
+                      0.027777777777777776,
+                      0.08333333333333333
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 2,
+                  "edit_minus_base": [
+                    0.08333333333333333,
+                    0.0,
+                    0.0,
+                    0.16666666666666666
+                  ],
+                  "missing": 0,
+                  "tied": 2
+                }
+              ],
+              "transitions": {
+                "edit_twice": 2,
+                "tied_twice": 2
+              }
+            },
+            "repeat_pairs": 16
+          },
+          "target": {
+            "changed": 0,
+            "endpoints": [
+              {
+                "assessed": 16,
+                "ceiling": 12,
+                "floor": 4
+              },
+              {
+                "assessed": 16,
+                "ceiling": 12,
+                "floor": 4
+              }
+            ],
+            "loss": {
+              "passes": [
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                },
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                }
+              ],
+              "transitions": {
+                "base_twice": 4
+              }
+            },
+            "mean_abs_drift": 0.0,
+            "preserve": {
+              "passes": [
+                {
+                  "absolute_change": {
+                    "mean": 0.0,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 0,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "missing": 0,
+                  "tied": 4
+                },
+                {
+                  "absolute_change": {
+                    "mean": 0.0,
+                    "n": 4,
+                    "omit_one": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 0,
+                  "edit_minus_base": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "missing": 0,
+                  "tied": 4
+                }
+              ],
+              "transitions": {
+                "tied_twice": 4
+              }
+            },
+            "repeat_pairs": 16
+          },
+          "weighted": {
+            "changed": 4,
+            "endpoints": [
+              {
+                "assessed": 16,
+                "ceiling": 5,
+                "floor": 0
+              },
+              {
+                "assessed": 16,
+                "ceiling": 4,
+                "floor": 0
+              }
+            ],
+            "loss": {
+              "passes": [
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                },
+                {
+                  "base_higher": 4,
+                  "credit": {
+                    "mean": 1.0,
+                    "n": 4,
+                    "omit_one": [
+                      1.0,
+                      1.0
+                    ]
+                  },
+                  "edit_higher": 0,
+                  "missing": 0,
+                  "tied": 0
+                }
+              ],
+              "transitions": {
+                "base_twice": 4
+              }
+            },
+            "mean_abs_drift": 0.016891891891891893,
+            "preserve": {
+              "passes": [
+                {
+                  "absolute_change": {
+                    "mean": 0.02702702702702703,
+                    "n": 4,
+                    "omit_one": [
+                      0.018018018018018018,
+                      0.036036036036036036
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 2,
+                  "edit_minus_base": [
+                    0.05405405405405406,
+                    0.0,
+                    0.0,
+                    0.05405405405405406
+                  ],
+                  "missing": 0,
+                  "tied": 2
+                },
+                {
+                  "absolute_change": {
+                    "mean": 0.0472972972972973,
+                    "n": 4,
+                    "omit_one": [
+                      0.018018018018018018,
+                      0.06306306306306306
+                    ]
+                  },
+                  "base_higher": 0,
+                  "edit_higher": 2,
+                  "edit_minus_base": [
+                    0.05405405405405406,
+                    0.0,
+                    0.0,
+                    0.13513513513513514
+                  ],
+                  "missing": 0,
+                  "tied": 2
+                }
+              ],
+              "transitions": {
+                "edit_twice": 2,
+                "tied_twice": 2
+              }
+            },
+            "repeat_pairs": 16
+          }
+        },
+        "question_repeats": {
+          "craft.narrative.dialogue.naturalness": {
+            "YES->YES": 16
+          },
+          "craft.narrative.dialogue.voice_distinction": {
+            "NO->NO": 1,
+            "NO->YES": 1,
+            "YES->NO": 2,
+            "YES->YES": 12
+          },
+          "craft.narrative.scene_construction.progression": {
+            "YES->YES": 16
+          },
+          "craft.narrative.scene_construction.turn": {
+            "YES->YES": 16
+          },
+          "form.drama.audio_drama.audio_legibility": {
+            "NO->NO": 4,
+            "YES->YES": 12
+          },
+          "form.drama.audio_drama.exposition": {
+            "NO->NO": 5,
+            "YES->YES": 11
+          },
+          "form.drama.audio_drama.no_as_you_know": {
+            "YES->NO": 1,
+            "YES->YES": 15
+          },
+          "form.drama.audio_drama.pacing": {
+            "YES->YES": 16
+          },
+          "form.drama.audio_drama.production": {
+            "NO->NO": 2,
+            "YES->YES": 14
+          },
+          "form.drama.audio_drama.silence": {
+            "NO->NO": 9,
+            "YES->NO": 1,
+            "YES->YES": 6
+          },
+          "form.drama.audio_drama.sound_action": {
+            "YES->YES": 16
+          },
+          "form.drama.audio_drama.speaker_distinction": {
+            "NO->YES": 1,
+            "YES->YES": 15
+          }
+        },
+        "success": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "transitions": {
+          "NO->NO": 4,
+          "YES->YES": 12
+        }
+      }
+    },
+    "registry_to_audit": {
+      "craft.narrative.dialogue.naturalness": {},
+      "craft.narrative.dialogue.voice_distinction": {
+        "NO->YES": 4,
+        "YES->NO": 1
+      },
+      "craft.narrative.scene_construction.progression": {},
+      "craft.narrative.scene_construction.turn": {},
+      "form.drama.audio_drama.audio_legibility": {},
+      "form.drama.audio_drama.exposition": {
+        "NO->YES": 2
+      },
+      "form.drama.audio_drama.no_as_you_know": {},
+      "form.drama.audio_drama.pacing": {},
+      "form.drama.audio_drama.production": {
+        "NO->YES": 2
+      },
+      "form.drama.audio_drama.silence": {
+        "NO->YES": 3
+      },
+      "form.drama.audio_drama.sound_action": {},
+      "form.drama.audio_drama.speaker_distinction": {
+        "NO->YES": 1
+      }
+    }
+  }
+}
