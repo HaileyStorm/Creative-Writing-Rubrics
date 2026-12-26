@@ -57,6 +57,41 @@ test uncommon but fitting comparisons. This split does not justify
 rewarding unfamiliar wording or treating contextual predictability
 as a measure of literary quality.
 
+## Does the advantage survive a change of readers?
+
+**It shrank from 10.8 to 2.6 percentage points and sometimes reversed.**
+In each of 4,000 splits, 12 readers selected pairs where they found
+the less familiar expression more apt. The other 13 judged those pairs.
+On average they agreed on 1,237, reversed 1,042 and tied 104. When
+readers disagreed, we scored against the second panel, even if the
+more familiar expression now won.
+
+| Pair selection by 12 readers | Mean pairs | Lift | Sentence | Isolated | Replay 12 readers | Lift minus sentence [central 95% of splits] |
+|---|---:|---:|---:|---:|---:|---:|
+| Less familiar fits better | 2,383 | .548 | .522 | .486 | .550 | +.026 [−.025, .067] |
+| More familiar fits better | 7,374 | .575 | .628 | .576 | .861 | −.053 [−.067, −.033] |
+| All pairs | 10,153 | .568 | .600 | .553 | .775 | −.033 [−.050, −.014] |
+
+The first two rows exclude ties in familiarity or selection. Counts
+precede removal of test-panel ties. Credits average split rates, with
+half credit for prediction ties. Replay uses the 12 readers' mean
+ordering as a predictor. On the less-familiar subset, length scored
+.529, human concreteness .557 and human familiarity .450. All splits
+had support. The earlier result describes a subset selected using the
+answers. It overstates the advantage we observed with separate readers.
+Panel size also changed. Do not advance this rule.
+
+The [split design](SPLIT.md) followed inspection of the full-panel
+results. These overlapping splits reuse 25 readers and 143 items,
+holding familiarity fixed. Their ranges describe sensitivity to the
+split, not population confidence intervals or independent model repeats.
+All 3,575 contextual ratings reproduced the 143 published means. A
+separate recount ordered pairs by familiarity and verified all four
+mean transition counts, both primary credits and the paired range for
+the less-familiar subset across all splits. Run [reader_split.py](reader_split.py)
+with the same arguments as analyze.py plus [df_apt.csv](https://osf.io/download/hwk8g/)
+for [all results](reader-split.json).
+
 ## Reproduction
 
 Run the following from this directory with the [pinned inputs](PROTOCOL.md):

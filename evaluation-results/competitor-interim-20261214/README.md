@@ -92,8 +92,10 @@ On [143 English two-word metaphors](../two-word-aptness-v1/README.md),
 human familiarity ranked contextual aptness at .771 and concreteness
 at .520 across 10,004 strict pairs. Masked word predictability earned
 .606 in the sentence and .557 alone. The difference between those
-predictors earned .573, missing its .600 screen. It helped where the
-less familiar expression fit better, an exploratory subset. No repeat
+predictors earned .573, missing its .600 screen. On pairs favoring less
+familiar expressions, its advantage over sentence prediction fell from
+.108 to .026 [−.025, .067 across splits] when [different readers selected
+and judged pairs](../two-word-aptness-v1/README.md#does-the-advantage-survive-a-change-of-readers). No repeat
 grades or CWR comparison. Keep the remaining 157 expressions closed.
 
 On [22 Italian literary metaphors](../literary-metaphor-context-v1/README.md),
