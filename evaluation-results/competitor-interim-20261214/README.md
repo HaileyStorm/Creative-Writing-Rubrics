@@ -270,6 +270,14 @@ The [individual-reader extension](../hbq-poetry-confidence-reader-expansion-2026
 
 On [47 same-strategy PsychDepth pairs](../psychdepth-strategy-20261223/README.md), CWR scored .506 against five readers, versus .621 for adapted PDS and .637 for word count. Across all 110 pairs, [matching the five dimension names](../psychdepth-strategy-20261223/README.md#do-the-dimension-labels-matter) added less than .003 credit for each PDS method versus mismatched labels. Even the other four readers showed no clear matching advantage. Composite agreement alone cannot validate separate diagnostics. These are retrospective comparisons on previously opened data; no scoring change follows.
 
+When [four readers unanimously favored the shorter story](../psychdepth-strategy-20261223/README.md#when-four-readers-favor-the-shorter-story),
+CWR agreed with the fifth reader at .260 versus adapted PDS .558
+(31 slots from 15 pairs, equal represented premises). PDS minus CWR
+was +.298 [.039, .583], but the interval crossed zero when retaining
+the original slot weights. Across all pairs CWR picked the longer
+story only 57/110 times. This is a selected failure pattern, not
+evidence for a blanket length penalty.
+
 For [relative empathy versus emotional impact](../psychdepth-strategy-20261223/README.md#can-a-score-identify-a-relative-strength),
 CWR character versus effect earned .483 [.388, .560], adapted PDS
 .520 and four other readers .441. Two disjoint reader panels reversed

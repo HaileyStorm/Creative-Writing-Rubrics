@@ -2,6 +2,64 @@
 
 On the 47 pairs of stories written using the same strategy, CWR ranked stories near chance against readers' psychological-depth ratings. Adapted PDS and even word count did better. The gap was smaller when the two stories used different strategies. This is an exploratory split of existing judgments, and the uncertainty in the difference is substantial.
 
+## When four readers favor the shorter story
+
+**Full CWR often missed these particular distinctions.** When four readers
+all rated the shorter story higher, CWR selected the longer one in 20 of
+31 reader–pair slots. Adapted PDS selected it in three and tied seven.
+The effect domain selected it in seven and tied two. But across all 110
+distinct pairs, CWR favored the longer story just 57 times. A blanket
+length penalty would address a different problem.
+
+For each of the five readers in turn, use only the **other four** to
+select pairs. Require all four composite differences to be strictly
+positive or all strictly negative. Then measure agreement with the
+excluded fifth reader, **not** the direction used to select the pair.
+The peer comparator uses the other four readers' mean. A tie on either
+side earns half. The 51 stories, five recurring readers, ten premises,
+score definitions and source limitations are the same as below.
+
+| Other four readers | Premises / pairs / slots | Fifth-reader ties | CWR | Balanced | Effect | Mechanics | Adapted PDS | Words | Peers |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| All slots | 10 / 110 / 550 | 29 | .546 | .584 | .624 | .380 | .603 | .594 | .654 |
+| Unanimous | 10 / 58 / 134 | 8 | .583 | .610 | .618 | .339 | .614 | .555 | .645 |
+| Favor longer unanimously | 10 / 43 / 103 | 6 | .705 | .714 | .713 | .404 | .565 | .583 | .583 |
+| Favor shorter unanimously | 8 / 15 / 31 | 2 | .260 | .376 | .449 | .476 | .558 | .484 | .516 |
+| Not unanimous | 10 / 91 / 416 | 21 | .524 | .550 | .596 | .409 | .589 | .567 | .627 |
+
+Each row averages eligible slots within premise, then gives each
+represented premise equal weight. The rows overlap. Nineteen pairs
+with all five readers in agreement contributed five unanimous slots
+each. Thirty-one 4–1 splits and eight four-plus-tie pairs contributed
+one each. The remaining slots from each split or tied pair are in
+the nonunanimous row. This selection cannot be made from model scores
+alone and the selected slots are not independent.
+
+**How much does weighting matter?** On the shorter subset, two premises
+contributed just one slot each. The PDS advantage changes size under
+three ways of summarizing these same 31 slots:
+
+| Weights | CWR | Adapted PDS | PDS − CWR [95% range] | Peers |
+|---|---:|---:|---:|---:|
+| Equal represented premises after selection | .260 | .558 | +.298 [.039, .583] | .516 |
+| Equal selected slots | .323 | .661 | +.339 | .677 |
+| Original slot weights, conditioned on selection | .279 | .698 | +.419 [−.014, .768] | .709 |
+
+The last row weights a selected slot inversely to its premise's **original**
+slot count, then renormalizes over all selected slots. Under these weights,
+the shorter subset accounts for only 5.7% of the original comparison.
+On all unanimous slots PDS minus CWR was +.046 [−.343, .390] under
+the same rule. The shorter subset does not establish a general advantage.
+
+This is a post-hoc diagnosis. Ranges are paired percentile intervals from
+10,000 draws of represented premises with replacement (seed 20261226),
+holding readers and selection fixed. They do not cover reader sampling or
+subgroup search. No fresh grades, matched repeats or independent confirmation.
+Run `python -B consensus.py PRIVATE_VISUAL_ROOT` for the [aggregate](consensus.json),
+including same-strategy splits, ties and premise omissions. An independent
+recount oriented every pair toward the longer story and reproduced all
+49 method-by-subset credits under each of the three weighting rules.
+
 ## Can a score identify a relative strength?
 
 **The character-versus-effect proxy failed.** Suppose a reader rates
