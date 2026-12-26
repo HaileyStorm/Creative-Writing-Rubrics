@@ -262,6 +262,44 @@ fraction-based calculation verified order counts, mapped errors and
 rank reversals. [Aggregate](combined.json) · [Analysis](combine.py)
 (run with the first three arguments of the repeat analysis).
 
+## Could better ordering alone fix the rating errors?
+
+**No for CWR and confidence on these poems.** Even assigning their
+existing scores to poems in perfect reader order left more error than
+direct vividness actually made, on both readings. CWR averaged about
+30 points too high on a 100-point scale. Confidence distinguished many
+more poems but still averaged about 25 points too high. Changing which
+poems receive which scores cannot fix that difference in levels.
+
+| Method | Observed MAE | Lowest possible MAE with those scores | Mean score minus reader mean | Lowest MAE minus observed direct [95%], first; second |
+|---|---:|---:|---:|---|
+| CWR | .3075 → .3133 | .3031 → .3133 | +.3015 → +.3116 | +.175 [.100, .233]; +.193 [.132, .240] |
+| Confidence | .2464 → .2495 | .2437 → .2495 | +.2437 → +.2495 | +.115 [.041, .172]; +.129 [.064, .179] |
+| Graded | .1883 → .1821 | .1619 → .1517 | +.0420 → +.0357 | +.033 [−.018, .080]; +.031 [−.017, .074] |
+| Direct | .1285 → .1202 | .0879 → .0830 | −.0163 → −.0163 | −.041 [−.066, −.018]; −.037 [−.063, −.016] |
+
+Graded has a different problem. Even after the best reassignment, its
+error exceeds the absolute mean difference by .120 and .116. A small
+average offset hides mismatches in both directions. Its disadvantage
+against observed direct after reassignment is uncertain. Future tests
+should distinguish a rubric grade from a predicted reader rating;
+these data do not validate a conversion or a change in defaults.
+
+For each pass on 40 rated poems, sort the mapped scores and reader
+means separately and pair them from lowest to highest. Uncrossing any
+two assignments cannot increase absolute error, so this gives a lower
+bound with every score and tie count preserved. It uses the answers,
+not a deployable predictor. A zero improvement can occur when all
+predictions exceed all targets; it does not prove correct ordering.
+These exploratory comparisons assume equal scale intervals, including
+for confidence, which is not itself a vividness rating.
+
+Resample 40 rated poems and 51 readers jointly 4,000 times, recomputing
+means, sorted assignments and paired differences. An independent exact
+calculation integrated the absolute gap between cumulative distributions
+to verify all eight minima. Run [scale_gap.py](scale_gap.py) with the
+private study directory for [results](scale-gap.json).
+
 ## Work per score
 
 On the 40 rated poems, direct + graded used **11.24 seconds** of summed

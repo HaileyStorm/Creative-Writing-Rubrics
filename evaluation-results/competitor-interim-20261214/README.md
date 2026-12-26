@@ -130,6 +130,11 @@ was −.044 [−.221, .120]. Graded also trailed on repeat credit (.640 vs
 .661). Do not prioritize it over direct. CWR hit the ceiling on 39/41
 repeats versus graded 8 and direct 0. Only graded hit the floor (once).
 
+Even [optimally reassigning the scores](../hbq-graded-imagery-41-20261223/README.md#could-better-ordering-alone-fix-the-rating-errors)
+to match reader order left CWR with mapped absolute error .303 → .313
+and confidence .244 → .250 versus observed direct .129 → .120.
+Better ranking alone cannot repair the level mismatch on these poems.
+
 At two calls per score, [direct + graded](../hbq-graded-imagery-41-20261223/README.md#work-per-score)
 took 11.24 summed turn seconds versus 7.74 for two direct ratings on
 40 rated poems. The extra 3.50 s [2.99, 4.03] bought no clear reader
