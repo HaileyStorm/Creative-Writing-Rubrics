@@ -230,6 +230,53 @@ restricting pairs; all copies of the focal reader are excluded. A direct
 enumeration verified both single-peer estimates. These are exploratory
 comparisons on the existing data, not independent validation.
 
+## Does image interaction help the same rankings twice?
+
+**Keep both questions for diagnosis, without changing the score.**
+Averaging confidence in concrete detail and image interaction raised
+net stable agreement by .101 [−.074, .243] over concrete detail alone.
+It trailed direct vividness by .021 [−.191, .251 for direct minus both]
+and fell below word count (.639) on the second pass. It failed the
+[development screen](COMPONENTS.md).
+
+| Signal | Credit first → repeat | Right / wrong twice | Net stable | Reversed / tied twice | Drift % | Near ceiling |
+|---|---:|---:|---:|---:|---:|---:|
+| Concrete | .612 → .585 | 301 / 162 | .178 | 26 / 134 | 2.05 | 37 → 37 |
+| Interaction | .633 → .621 | 393 / 208 | .237 | 54 / 21 | 1.20 | 36 → 37 |
+| Both imagery | .659 → .632 | 433 / 215 | .280 | 57 / 20 | 1.50 | 37 → 37 |
+| Other language | .586 → .571 | 381 / 256 | .160 | 98 / 1 | 1.41 | 34 → 34 |
+| Imagery minus other language | .510 → .513 | 346 / 332 | .018 | 74 / 2 | .93 | 0 → 0 |
+| All six confidence | .621 → .600 | 429 / 260 | .217 | 91 / 0 | 1.35 | 36 → 35 |
+| Direct vividness | .644 → .661 | 386 / 152 | .300 | 0 / 193 | 1.63 | 0 → 0 |
+
+**Where did the gain come from?** Of 162 orders concrete detail got
+wrong twice, adding interaction corrected 11 and left 133 wrong twice.
+It also turned nine repeated successes into repeated errors. Among the
+316 orders that had reversed or tied at least once, the combination got
+149 right twice and 73 wrong twice. That accounts for 76 of the 79
+additional net correct orders. Extra discrimination came with 31 more
+reversals across all 820 pairs.
+
+Other language averages diction, compression and cliché avoidance.
+Subtracting this control nearly eliminated net agreement. It could
+remove real shared qualities as well as general confidence tendencies.
+The imagery mean's net lead over that control was .119 [−.057, .279],
+and over all six .063 [−.112, .212]. Neither establishes a distinct
+imagery advantage. The reader question does not measure literary function.
+
+All five component answers were assessed on all 41 poems in each pass.
+Use confidence for YES and its complement for NO. None of the five new
+signals reached either endpoint or the bottom tenth; near ceiling means
+the top tenth of 0–1 (−1 to 1 for the difference). Drift is mean absolute
+change as a percentage of range. Order counts use all pairs; credit and
+net stable use the 779 strict reader comparisons as above. Ranges jointly
+resample poems and readers 4,000 times. These projections share the
+same two sets of judgments. No extra calls or fresh validation.
+
+Run [components.py](components.py) with the private study directory for
+[full results](components.json). An independent decimal recount matched
+all five sets of repeated correct and incorrect orders.
+
 ## Do the two imagery questions find different evidence?
 
 **Keep the distinction for diagnosis.** On the 24 poems with usable

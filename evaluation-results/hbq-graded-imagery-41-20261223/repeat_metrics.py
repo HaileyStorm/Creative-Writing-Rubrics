@@ -42,7 +42,7 @@ def interval(x):
                 ci95=np.percentile(valid, [2.5, 97.5]).tolist() if len(valid) else None)
 
 
-def measure(first, second, votes):
+def measure(first, second, votes, *, scales=SCALES, baseline="graded"):
     n = len(first)
     rng = np.random.default_rng(SEED)
 
@@ -67,7 +67,7 @@ def measure(first, second, votes):
     def count(mask):
         return int(mask.sum())
 
-    for key in (*SCALES, "words"):
+    for key in (*scales, "words"):
         x,y = [[row[key] for row in panel] for panel in (first,second)]
         a,b = direction(x),direction(y)
         if key == "words":
@@ -89,7 +89,7 @@ def measure(first, second, votes):
         data = dict(correct_twice=count(shared*truth[0] == 1),
                     wrong_twice=count(shared*truth[0] == -1),
                     ties_on_strict=[count((z==0)&strict) for z in (a,b)])
-        lo,hi = SCALES[key]
+        lo,hi = scales[key]
         delta = [float(abs(l-r)) for l,r in zip(x,y)]
         metrics["drift_pct"] = (poems @ np.array(delta))*100/(n*(hi-lo))
         with np.errstate(invalid="ignore", divide="ignore"):
@@ -98,10 +98,10 @@ def measure(first, second, votes):
                     mean_drift=sum(delta)/n, endpoints=[support(z,lo,hi) for z in (x,y)])
         estimates[key] = metrics
         results[key] = dict(data, estimates={k:interval(v) for k,v in metrics.items()})
-    gaps = {k:{m:interval(estimates["graded"][m]-v) for m,v in row.items()}
-            for k,row in estimates.items() if k != "graded"}
+    gaps = {k:{m:interval(estimates[baseline][m]-v) for m,v in row.items()}
+            for k,row in estimates.items() if k != baseline}
     return dict(poems=n, unlabelled=count(seen[0]==0), pairs=len(i), strict=count(strict),
-                methods=results, graded_minus=gaps, draws=DRAWS, seed=SEED)
+                methods=results, draws=DRAWS, seed=SEED, **{baseline+"_minus":gaps})
 
 
 def matched_inputs(original, repeat, reference, repeat_pin):

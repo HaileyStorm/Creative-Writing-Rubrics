@@ -56,6 +56,13 @@ the original visible score. The cue directions disagreed on 24/57.
 The new score got 15/19 right with at least one noun present but only
 13/38 with neither. Do not use it to judge implicit connections.
 
+**[What adding image interaction changed](../hbq-graded-imagery-41-20261223/README.md#does-image-interaction-help-the-same-rankings-twice).**
+Combining both imagery confidences earned .280 net stable agreement,
+versus .178 concrete alone, .217 all six and .300 direct. Of 79 extra
+net correct orders over concrete alone, 76 came from pairs that had
+tied or reversed. Reversals rose from 26 to 57 across 820 pairs; 37/41
+scores were near ceiling on each pass. No clear paired advantage.
+
 **[Imagery resolution](../hbq-graded-imagery-41-20261223/README.md#which-reader-distinctions-are-missing-from-the-questions).**
 On 422 poem pairs with identical CWR verdicts within both readings,
 two disjoint groups of readers agreed on 322.4 pairs in expectation.
