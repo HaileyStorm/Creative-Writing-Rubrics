@@ -70,6 +70,21 @@ def test_repeat_orders_keep_unrated_items_and_penalize_stable_errors():
         compare_repeat_orders(first, second, {"a": 5}, score_bounds=(0, 3))
 
 
+def test_mixing_readings_can_undo_a_repeated_order_or_break_two_ties():
+    a = dict(a=2, b=1, c=1, d=2, e=1, f=1, g=2, h=2, i=1, j=3)
+    b = dict(a=4, b=3, c=2, d=3, e=3, f=3, g=2, h=2, i=2, j=4)
+    refs = dict(a=2, b=1, c=2, d=1, e=1, f=2, g=1, h=None, i=1, j=2)
+    groups = {k: str(n//2) for n, k in enumerate(a)}
+    report = compare_repeat_methods({"full": a, "partial": a}, {"full": b, "partial": dict(b, j=None)},
+                                    refs, groups=groups, score_bounds=dict.fromkeys(("full", "partial"), (1, 4)),
+                                    cross_readings=True)["methods"]["full"]
+    available = report["available"]["cross_readings"]
+    assert available["all_pairs"] == dict(separated=1, can_tie=1, can_reverse=2, always_tied=1)
+    assert available["wrong_twice"]["can_tie"] == available["tied_twice"]["can_reverse"] == 1
+    assert available["right_twice"]["separated"] == available["right_twice"]["can_reverse"] == 1
+    assert report["common"]["cross_readings"]["right_twice"]["separated"] == 0
+
+
 def test_constant_scores_do_not_earn_strict_stability():
     scores = {"a": 10, "b": 10}
     report = compare_repeat_orders(scores, scores, {"a": 1, "b": 2}, score_bounds=(0, 10))

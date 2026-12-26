@@ -132,15 +132,16 @@ def per_item_leave_one_repeat_out(values: Sequence[Sequence[Any]]) -> dict[str, 
 
 def compare_repeat_orders(
     first: Mapping[str, Any], repeat: Mapping[str, Any], reference: Mapping[str, Any],
-    *, score_bounds: tuple[Any, Any],
+    *, score_bounds: tuple[Any, Any], cross_readings: bool = False,
 ) -> dict[str, Any]:
     """Compare two higher-is-better readings within one comparable item set.
 
     Use the same item IDs in all three mappings and None for unavailable
-    observations. All pairs have equal weight. No individual data is returned.
+    observations. Set cross_readings to check all four choices of one score
+    per item. All pairs have equal weight. No individual data is returned.
     """
     rows, missing, lo, hi = _prepare(first, repeat, reference, score_bounds)
-    return _report(rows, missing, lo, hi, None)
+    return _report(rows, missing, lo, hi, None, cross_readings=cross_readings)
 
 
 def _prepare(first, repeat, reference, score_bounds):
@@ -184,7 +185,17 @@ def _outcome(state, order, sign):
     return state
 
 
-def _report(items, missing, lo, hi, groups, baseline_rows=None):
+def _cross_state(a, b, x, y):
+    # Extremes of all four possible differences, including mixed readings.
+    low, high = min(a, b) - max(x, y), max(a, b) - min(x, y)
+    if low > 0 or high < 0:
+        return "separated"
+    if low < 0 < high:
+        return "can_reverse"
+    return "always_tied" if low == high else "can_tie"
+
+
+def _report(items, missing, lo, hi, groups, baseline_rows=None, *, cross_readings=False):
     rows = items.values()
     pools = defaultdict(list)
     for key in items:
@@ -198,6 +209,9 @@ def _report(items, missing, lo, hi, groups, baseline_rows=None):
                     became_tied=0, tie_broken=0)
     transitions = ({k: dict.fromkeys(outcomes, 0) for k in outcomes}
                    if baseline_rows is not None else None)
+    if cross_readings:
+        columns = ("separated", "can_tie", "can_reverse", "always_tied")
+        mixed = {k: dict.fromkeys(columns, 0) for k in ("all_pairs", *outcomes)}
     missing_ref = tied_ref = first_points = repeat_points = 0
     pairs = (pair for pool in pools.values() for pair in combinations(pool, 2))
     for left, right in pairs:
@@ -206,6 +220,9 @@ def _report(items, missing, lo, hi, groups, baseline_rows=None):
         u, v = direction(a, x), direction(b, y)
         state = _rank_state(u, v)
         ranks[state] += 1
+        if cross_readings:
+            cross = _cross_state(a, b, x, y)
+            mixed["all_pairs"][cross] += 1
         if h is None or z is None:
             missing_ref += 1
         elif h == z:
@@ -216,6 +233,8 @@ def _report(items, missing, lo, hi, groups, baseline_rows=None):
             repeat_points += 1 + v*sign
             state = _outcome(state, u, sign)
             outcomes[state] += 1
+            if cross_readings:
+                mixed[state][cross] += 1
             if baseline_rows is not None:
                 p, q, _ = baseline_rows[left]
                 r, s, _ = baseline_rows[right]
@@ -238,6 +257,7 @@ def _report(items, missing, lo, hi, groups, baseline_rows=None):
         "repeat_credit": repeat_points / (2 * strict) if strict else None,
         "net_stable": (outcomes["right_twice"] - outcomes["wrong_twice"]) / strict if strict else None,
         **({"transitions_from_baseline": transitions} if transitions is not None else {}),
+        **({"cross_readings": mixed} if cross_readings else {}),
     }
 
 
@@ -246,12 +266,14 @@ def compare_repeat_methods(
     reference: Mapping[str, Any], *, score_bounds: Mapping[str, tuple[Any, Any]],
     groups: Mapping[str, str] | None = None,
     baseline: str | None = None,
+    cross_readings: bool = False,
 ) -> dict[str, Any]:
     """Report available and common two-pass results, comparing only within groups.
 
     First and repeat map method names to item scores. Explicit None denotes
     missing data. Report one count per eligible unordered pair, not per group.
     A named baseline adds common-pair outcome tables for the other methods.
+    Set cross_readings to check mixed scores in both available and common sets.
     """
     if (not all(isinstance(m, Mapping) for m in (first, repeat, reference, score_bounds))
             or len(first) < 2 or not all(isinstance(k, str) and k.strip() for k in first)
@@ -270,9 +292,10 @@ def compare_repeat_methods(
     for name, (rows, missing, lo, hi) in prepared.items():
         selected = {k: row for k, row in rows.items() if k in common}
         results[name] = {
-            "available": _report(rows, missing, lo, hi, groups),
+            "available": _report(rows, missing, lo, hi, groups, cross_readings=cross_readings),
             "common": _report(selected, dict.fromkeys(missing, 0), lo, hi, groups,
-                              prepared[baseline][0] if baseline is not None and name != baseline else None),
+                              prepared[baseline][0] if baseline is not None and name != baseline else None,
+                              cross_readings=cross_readings),
         }
     return {"policy": "matched_repeat_methods_v1", "planned_items": len(reference),
             "common_items": len(common), "within_groups": groups is not None, "methods": results,

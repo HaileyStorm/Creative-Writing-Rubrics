@@ -15,6 +15,33 @@ when omitting a target author. Counting the focal expert's own vote
 in the majority inflated agreement from .583 to .792. These are
 between-voter comparisons, not repeat grades.
 
+**[Comparing drafts across readings](../../docs/repeat_rank_diagnostic.md#what-if-the-drafts-were-graded-on-different-passes).**
+On imagery, 18 confidence rankings that agreed on both passes could
+reverse when comparing one poem's first score with another's repeat.
+Eleven had agreed with readers and seven had disagreed. Another wrong
+order could become a tie. For graded imagery, seven reader-ranked pairs
+tied on each pass but either poem could win when mixing passes.
+
+| Panel and method | Right / wrong twice | Right / wrong with all four score choices | Either can win | Can tie only against one direction | Always tied |
+|---|---:|---:|---:|---:|---:|
+| Imagery CWR | 65 / 12 | 65 / 12 | 0 | 38 | 703 |
+| Imagery confidence | 429 / 260 | 418 / 252 | 117 | 5 | 0 |
+| Graded imagery | 276 / 76 | 274 / 76 | 21 | 222 | 220 |
+| Direct vividness | 386 / 152 | 386 / 152 | 0 | 61 | 193 |
+| Story coherence CWR | 30 / 4 | 30 / 3 | 1 | 7 | 15 |
+| Story confidence | 39 / 5 | 38 / 5 | 3 | 0 | 3 |
+| Direct coherence | 38 / 6 | 38 / 6 | 1 | 3 | 0 |
+
+The first two columns after method use 779 strict reader pairs in
+[imagery](../hbq-graded-imagery-41-20261223/README.md) and 45 in
+[coherence](../hbq-cohesentia-repeatability-20261215/README.md).
+The last three include **all** 820 and 66 pairs respectively and omit
+strictly separated scores. Never reversing is weak evidence when 703
+pairs always tie. These are exact descriptive counts for two saved
+readings, not new grades or independent estimates of future risk.
+Run [cross_readings.py](cross_readings.py) with the same three roots
+as [transitions.py](transitions.py). [All outcomes](cross-readings.json).
+
 **[Imagery resolution](../hbq-graded-imagery-41-20261223/README.md#which-reader-distinctions-are-missing-from-the-questions).**
 On 422 poem pairs with identical CWR verdicts within both readings,
 two disjoint groups of readers agreed on 322.4 pairs in expectation.

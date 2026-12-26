@@ -78,6 +78,35 @@ alignment is null. Omit groups only when all items are comparable.
 The helper expects a scalar reference per item; do not force cyclic
 preferences into this format.
 
+## What if the drafts were graded on different passes?
+
+Suppose a writer saves A's first score and compares it with B's latest
+score. A wins on both matched passes (2 vs 1, then 4 vs 3), but loses
+that comparison (2 vs 3). To check this, use `cross_readings=True`
+with either function. Use it only when scores share a scale across passes.
+
+```python
+mixed = compare_repeat_orders(
+    {"A": 2, "B": 1}, {"A": 4, "B": 3}, {"A": 5, "B": 3},
+    score_bounds=(1, 5), cross_readings=True,
+)["cross_readings"]
+assert mixed["right_twice"]["can_reverse"] == 1
+```
+
+Each pair contributes once to `all_pairs` and, if the reference is
+strict, once to its original outcome row. For multiple methods, see
+`cross_readings` inside each available and common report. Across the
+four ways to choose one recorded score per draft:
+
+- `separated`: the same draft always scores strictly higher.
+- `can_tie`: a tie and just one strict direction are possible.
+- `can_reverse`: either draft can win, even if a tie is also possible.
+- `always_tied`: all four combinations tie.
+
+These are observed possibilities, not four independent trials or a
+forecast of future grades. Even separated scores can consistently favor
+the draft readers like less. Omit the option for the original report.
+
 ## Did another method repair the same mistakes?
 
 Add `baseline="full"` to the example above. Each other method now has

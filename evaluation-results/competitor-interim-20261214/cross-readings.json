@@ -1,0 +1,314 @@
+{
+  "imagery": {
+    "confidence": {
+      "all_pairs": {
+        "always_tied": 0,
+        "can_reverse": 117,
+        "can_tie": 5,
+        "separated": 698
+      },
+      "became_tied": {
+        "always_tied": 0,
+        "can_reverse": 2,
+        "can_tie": 3,
+        "separated": 0
+      },
+      "reversed": {
+        "always_tied": 0,
+        "can_reverse": 82,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "right_twice": {
+        "always_tied": 0,
+        "can_reverse": 11,
+        "can_tie": 0,
+        "separated": 418
+      },
+      "tie_broken": {
+        "always_tied": 0,
+        "can_reverse": 2,
+        "can_tie": 1,
+        "separated": 0
+      },
+      "tied_twice": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "wrong_twice": {
+        "always_tied": 0,
+        "can_reverse": 7,
+        "can_tie": 1,
+        "separated": 252
+      }
+    },
+    "cwr": {
+      "all_pairs": {
+        "always_tied": 703,
+        "can_reverse": 0,
+        "can_tie": 38,
+        "separated": 79
+      },
+      "became_tied": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 37,
+        "separated": 0
+      },
+      "reversed": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "right_twice": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 65
+      },
+      "tie_broken": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "tied_twice": {
+        "always_tied": 665,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "wrong_twice": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 12
+      }
+    },
+    "direct": {
+      "all_pairs": {
+        "always_tied": 193,
+        "can_reverse": 0,
+        "can_tie": 61,
+        "separated": 566
+      },
+      "became_tied": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 28,
+        "separated": 0
+      },
+      "reversed": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "right_twice": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 386
+      },
+      "tie_broken": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 31,
+        "separated": 0
+      },
+      "tied_twice": {
+        "always_tied": 182,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "wrong_twice": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 152
+      }
+    },
+    "graded": {
+      "all_pairs": {
+        "always_tied": 220,
+        "can_reverse": 21,
+        "can_tie": 222,
+        "separated": 357
+      },
+      "became_tied": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 116,
+        "separated": 0
+      },
+      "reversed": {
+        "always_tied": 0,
+        "can_reverse": 7,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "right_twice": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 2,
+        "separated": 274
+      },
+      "tie_broken": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 77,
+        "separated": 0
+      },
+      "tied_twice": {
+        "always_tied": 220,
+        "can_reverse": 7,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "wrong_twice": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 76
+      }
+    }
+  },
+  "stories": {
+    "canonical": {
+      "all_pairs": {
+        "always_tied": 15,
+        "can_reverse": 1,
+        "can_tie": 7,
+        "separated": 43
+      },
+      "became_tied": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 2,
+        "separated": 0
+      },
+      "reversed": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "right_twice": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 30
+      },
+      "tie_broken": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "tied_twice": {
+        "always_tied": 9,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "wrong_twice": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 1,
+        "separated": 3
+      }
+    },
+    "direct": {
+      "all_pairs": {
+        "always_tied": 0,
+        "can_reverse": 1,
+        "can_tie": 3,
+        "separated": 62
+      },
+      "became_tied": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "reversed": {
+        "always_tied": 0,
+        "can_reverse": 1,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "right_twice": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 38
+      },
+      "tie_broken": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "tied_twice": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "wrong_twice": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 6
+      }
+    },
+    "projection": {
+      "all_pairs": {
+        "always_tied": 3,
+        "can_reverse": 3,
+        "can_tie": 0,
+        "separated": 60
+      },
+      "became_tied": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "reversed": {
+        "always_tied": 0,
+        "can_reverse": 1,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "right_twice": {
+        "always_tied": 0,
+        "can_reverse": 1,
+        "can_tie": 0,
+        "separated": 38
+      },
+      "tie_broken": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "tied_twice": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 0
+      },
+      "wrong_twice": {
+        "always_tied": 0,
+        "can_reverse": 0,
+        "can_tie": 0,
+        "separated": 5
+      }
+    }
+  }
+}
