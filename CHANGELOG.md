@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.17 — 2026-12-26
+
+- Check whether a ranking can reverse when comparing drafts graded on different passes. Set `cross_readings=True` in either repeat comparison helper.
+- Trace changes in improvement, voice and defect judgments across repeated and swapped readings with `reconcile_revision_orders(..., explain_changes=True)`.
+- Publish matched imagery, metaphor, critique and revision comparisons. The new sensory and calibration candidates did not pass their screens. HBQ-RS 1.2.1 scoring is unchanged.
+
 ## 1.4.16 — 2026-12-26
 
 - Explain how deductions affected a saved score with `--explain-deductions`. Distinguish scores clipped to zero from unobserved scores and zeros that could be due to rounding.
