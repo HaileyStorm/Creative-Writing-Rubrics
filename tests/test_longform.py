@@ -1072,6 +1072,19 @@ def test_comparison_svg_shows_each_draft_without_computing_an_average():
     assert "Chapter 1" in svg
 
 
+def test_standalone_chart_rejects_misleading_scores_and_bounds():
+    score = {"lower": 0, "observed": 70, "upper": 100}
+    for invalid in (
+        {"score": dict(score, observed=True)}, {"score": "75"},
+        {"score": None, "unobserved_bounds": {"lower": 90, "upper": 20}},
+        {"score": score, "unobserved_bounds": {"lower": 0, "upper": 100}},
+        {"score": score, "control_state": "VALID", "score_status": "UNRESOLVED"},
+        {"score": None, "score_status": "SCORED"},
+    ):
+        with pytest.raises(HBQError):
+            render_chapter_comparison_svg([{"name": "A", "results": [{"label": "I", **invalid}]}])
+
+
 def test_chapter_comparison_distinguishes_zero_unobserved_and_absent():
     drafts = [
         {"name": "A", "results": [{"label": k, **_result(80)} for k in ("I", "II", "III")]},

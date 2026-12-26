@@ -1004,12 +1004,16 @@ def _report_with_score_details(
     return enriched
 
 
-def _validate_score_status(control: str, status: Any, score: Mapping[str, Any] | None) -> None:
+_SCORE_STATUSES = {
+    "VALID": {"SCORED", "PROVISIONAL"}, "INVALID": {"INELIGIBLE"},
+    "UNRESOLVED": {"UNRESOLVED"}, "INELIGIBLE": {"INELIGIBLE"}, "PROVISIONAL": {"PROVISIONAL"},
+}
+
+
+def _validate_score_status(control: str | None, status: Any, score: Mapping[str, Any] | None) -> None:
     """Check recorded scorer claims without inferring eligibility from rounded coverage."""
-    allowed = {"VALID": {"SCORED", "PROVISIONAL"}, "INVALID": {"INELIGIBLE"},
-               "UNRESOLVED": {"UNRESOLVED"}, "INELIGIBLE": {"INELIGIBLE"},
-               "PROVISIONAL": {"PROVISIONAL"}}
-    if not isinstance(status, str) or status not in allowed.get(control, set()):
+    allowed = set.union(*_SCORE_STATUSES.values()) if control is None else _SCORE_STATUSES.get(control, set())
+    if not isinstance(status, str) or status not in allowed:
         raise HBQError("Saved scorer status conflicts with its control gate")
     if status == "SCORED" and score is None:
         raise HBQError("SCORED requires an observed score")
@@ -1893,6 +1897,24 @@ def render_workflow_markdown(
     return "\n".join(lines).rstrip() + "\n"
 
 
+def _validate_chart_result(result: Mapping[str, Any]) -> None:
+    """Standalone chart rows may lack the full workflow envelope."""
+    score = result.get("score")
+    if score is not None and _interval(score) is None:
+        raise HBQError("Chart score requires numeric lower, observed and upper values")
+    if "unobserved_bounds" in result:
+        bounds = result["unobserved_bounds"]
+        if (score is not None or not isinstance(bounds, Mapping)
+                or set(bounds) != {"lower", "upper"}
+                or _bounds_without_observation(dict(bounds, observed=None)) is None):
+            raise HBQError("Chart unobserved bounds require an absent score and ordered bounds within 0..100")
+    control = result.get("control_state")
+    if "control_state" in result and (not isinstance(control, str) or control not in _SCORE_STATUSES):
+        raise HBQError("Unknown chart control state")
+    if "score_status" in result:
+        _validate_score_status(control, result["score_status"], score)
+
+
 def render_chapter_comparison_svg(
     series: Sequence[Mapping[str, Any]], *, title: str = "Chapter-by-chapter comparison", width: int = 960,
     _legacy_unqualified: bool = False,
@@ -1922,6 +1944,7 @@ def render_chapter_comparison_svg(
                 raise HBQError("Chapter comparison needs nonblank labels")
             if label in indexed:
                 raise HBQError(f"Chart series {name!r} repeats label {label!r}")
+            _validate_chart_result(result)
             indexed[label] = result
             if label not in labels:
                 labels.append(label)
@@ -2011,8 +2034,6 @@ def render_chapter_comparison_svg(
             observed = float(score["observed"])
             lower = float(score["lower"])
             upper = float(score["upper"])
-            if not 0 <= lower <= observed <= upper <= 100:
-                raise HBQError("Chart score intervals must satisfy 0 <= lower <= observed <= upper <= 100")
             bar_width = chart_width * observed / 100
             lower_x = left + chart_width * lower / 100
             upper_x = left + chart_width * upper / 100

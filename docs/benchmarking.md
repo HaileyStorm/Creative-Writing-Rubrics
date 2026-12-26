@@ -1108,6 +1108,13 @@ many have observed scores in every draft, including provisional scores.
 the result has no score. Neither is a zero. Check the underlying scope
 and status before interpreting differences.
 
+Standalone chart rows use numeric `lower`, `observed` and `upper` values
+in ascending order from 0 to 100. For a supplied chapter without an
+observation, use `score: null` and optionally provide `unobserved_bounds`
+with just `lower` and `upper`. The renderer rejects Boolean or text scores,
+contradictory bounds and incompatible control and score statuses. A
+`SCORED` status requires an observation.
+
 When creating a composite-score profile with `init-score-profile`, pass the same
 `--segmentation-version` intended for the long-form run (default 6). The
 profile records unit IDs, not the segmentation version itself. Creation uses
