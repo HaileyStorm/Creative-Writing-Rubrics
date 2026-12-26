@@ -104,6 +104,12 @@ preserved the intended contribution ranking on 3/4 fresh lines versus
 ceiling on 16/16 readings. The one extra distinction was about literal
 evidence; no human reference or general advantage follows.
 
+On [Reeve's labeled literary passages](../reeve-description-v1/README.md),
+three visual words earned .522 on 1,102 equal-length pairs versus .510
+for peak visual and .530 for general perceptual strength. Unrestricted
+credit was .690 versus .693 for length. This passage-selection test
+failed; it does not test word localization or repeated grading.
+
 On [eight previously unscored Oz chapters](../vdl-visual-anchor-v1/README.md),
 the highest visual-strength word located human-marked descriptions at
 .719 versus .668 for general sensory strength, .602 for center position,

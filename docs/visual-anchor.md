@@ -47,3 +47,9 @@ For [pictured objects in captions](https://github.com/HaileyStorm/Creative-Writi
 general sensory strength outperformed the visual lookup. Use the lookup
 for close reading, not to identify objects in an image. It does not
 alter HBQ-RS scoring or require a model call.
+
+For [literary passages in a separate collection](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/main/evaluation-results/reeve-description-v1),
+the highest visual word ranked the descriptive passage above an equally
+long non-description with .510 credit. Using the three strongest words
+gave .522. Choose a passage before running the lookup; a high-scoring
+word alone is not a reliable way to find one.
