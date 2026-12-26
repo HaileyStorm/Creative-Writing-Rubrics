@@ -152,6 +152,50 @@ differ, but all 88 execution ordinals, group IDs and stored Sol scores
 agree after joining. A separate execution-ordinal join and reader-first
 enumeration verified the 67-pair partition. No raw sessions were rerun.
 
+## Why did 64 scores hit zero?
+
+**All 64 had positive base scores.** Deductions exceeded the earned
+points, and the floor clipped every negative result to zero. The
+recorded upper bound still exceeded zero in one Grok and nine Sol
+reports. A zero does not mean the judge found no strengths.
+
+The [proportional alternative](FLOOR.md) treated a deduction of eight
+points as 8% of earned points, for example. It removed every zero.
+It also raised the number of pairs both judges got wrong from 28 to
+37, exactly offsetting nine additional pairs both got right.
+
+| Stage | Grok / Sol credit | Grok / Sol nonpositive | Both right / wrong | Opposite / tied at least once |
+|---|---:|---:|---:|---:|
+| Base before deductions | .485 / .511 | 0 / 0 | 18 / 35 | 14 / 0 |
+| Deduct points before floor | .453 / .469 | 47 / 17 | 17 / 35 | 15 / 0 |
+| Recorded final | .451 / .495 | 47 / 17 | 9 / 28 | 10 / 20 |
+| Proportional | .467 / .511 | 0 / 0 | 18 / 37 | 12 / 0 |
+| Omit incomplete-work deduction, exploratory | .472 / .469 | 9 / 7 | 18 / 35 | 13 / 1 |
+
+Credits weight 24 comparable prompts equally. Pair counts pool 67
+reader orders. On Grok the floor hid 11 correct and seven wrong orders;
+on Sol it hid one correct and three wrong. Proportional minus recorded
+credit was +.015 [−.091, .128] and +.016 [−.063, .120], respectively.
+Neither passed the screen. Excluding four provisional Sol reports on
+both sides left 76 stories and 55 pairs; gains were +.035 [−.076, .146]
+and +.021 [−.059, .125]. No new grades or weight changes.
+
+**Which deduction mattered most?** The historical unflagged-incomplete
+penalty applied to 79/80 Grok and 78/80 Sol stories. Removing just that
+deduction would lift 38 and 10 scores above zero, respectively. Removing
+only repetition would lift 13 and six, and removing only purple prose
+would lift two and seven. These sets can overlap. The incomplete-work
+check was added after seeing the floor results. Omitting that deduction
+changed credit by +.020 [−.099, .133] on Grok and −.026 [−.072, .002]
+on Sol. The counts alone cannot establish whether a story was unfinished.
+
+Run [floor.py](floor.py) with the primary items.jsonl, paired projection
+directory, Grok development run directory and Sol runs directory.
+[Results](floor.json) include paired intervals and transitions. All
+160 score files matched the historical projections. A separate decimal
+calculation reproduced all stage credits and shared correct and wrong
+counts with and without provisional reports.
+
 ## Evidence and reproduction
 
 [Protocol](PROTOCOL.md) frozen after historical results were public.

@@ -1,0 +1,1026 @@
+{
+  "all_rows": {
+    "cross": {
+      "base": {
+        "became_tied": 0,
+        "ceiling": [
+          0,
+          0
+        ],
+        "equal_prompt_net": {
+          "ci95": [
+            -0.33055555555555555,
+            0.33197916666666616
+          ],
+          "omit": [
+            -0.047826086956521754,
+            0.039130434782608685
+          ],
+          "point": -0.00416666666666668
+        },
+        "floor": [
+          0,
+          0
+        ],
+        "gap_pct": 15.16057625,
+        "net": -0.2537313432835821,
+        "reversed": 14,
+        "right_twice": 18,
+        "stable_strict": 53,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 35
+      },
+      "full": {
+        "became_tied": 2,
+        "ceiling": [
+          0,
+          0
+        ],
+        "equal_prompt_net": {
+          "ci95": [
+            -0.30277777777777776,
+            0.14166666666666666
+          ],
+          "omit": [
+            -0.13478260869565217,
+            -0.04782608695652174
+          ],
+          "point": -0.08750000000000001
+        },
+        "floor": [
+          47,
+          17
+        ],
+        "gap_pct": 10.67259375,
+        "net": -0.2835820895522388,
+        "reversed": 10,
+        "right_twice": 9,
+        "stable_strict": 37,
+        "tie_broken": 16,
+        "tied_twice": 2,
+        "wrong_twice": 28
+      },
+      "net": {
+        "became_tied": 0,
+        "ceiling": [
+          0,
+          0
+        ],
+        "equal_prompt_net": {
+          "ci95": [
+            -0.34861111111111104,
+            0.20138888888888892
+          ],
+          "omit": [
+            -0.12463768115942027,
+            -0.03768115942028984
+          ],
+          "point": -0.07777777777777777
+        },
+        "floor": [
+          0,
+          0
+        ],
+        "gap_pct": 11.158869703389831,
+        "net": -0.26865671641791045,
+        "reversed": 15,
+        "right_twice": 17,
+        "stable_strict": 52,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 35
+      },
+      "proportional": {
+        "became_tied": 0,
+        "ceiling": [
+          0,
+          0
+        ],
+        "equal_prompt_net": {
+          "ci95": [
+            -0.3430555555555556,
+            0.31250000000000006
+          ],
+          "omit": [
+            -0.06666666666666667,
+            0.020289855072463774
+          ],
+          "point": -0.022222222222222216
+        },
+        "floor": [
+          0,
+          0
+        ],
+        "gap_pct": 12.89711307300875,
+        "net": -0.2835820895522388,
+        "reversed": 12,
+        "right_twice": 18,
+        "stable_strict": 55,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 37
+      },
+      "without_incomplete": {
+        "became_tied": 0,
+        "ceiling": [
+          0,
+          0
+        ],
+        "equal_prompt_net": {
+          "ci95": [
+            -0.3333333333333333,
+            0.22222222222222224
+          ],
+          "omit": [
+            -0.10724637681159421,
+            -0.020289855072463774
+          ],
+          "point": -0.061111111111111116
+        },
+        "floor": [
+          9,
+          7
+        ],
+        "gap_pct": 13.0011525,
+        "net": -0.2537313432835821,
+        "reversed": 13,
+        "right_twice": 18,
+        "stable_strict": 53,
+        "tie_broken": 1,
+        "tied_twice": 0,
+        "wrong_twice": 35
+      }
+    },
+    "eligible_groups": 24,
+    "grok": {
+      "base": {
+        "credit": {
+          "ci95": [
+            0.3055555555555556,
+            0.6722222222222222
+          ],
+          "omit": [
+            0.4623188405797101,
+            0.5057971014492754
+          ],
+          "point": 0.4847222222222222
+        },
+        "minus_full": {
+          "ci95": [
+            -0.07777777777777778,
+            0.14930555555555555
+          ],
+          "omit": [
+            0.013043478260869568,
+            0.05652173913043478
+          ],
+          "point": 0.03333333333333333
+        }
+      },
+      "changes": {
+        "base_net:right_right": 19,
+        "base_net:right_wrong": 4,
+        "base_net:wrong_right": 4,
+        "base_net:wrong_wrong": 40,
+        "full_proportional:right_right": 12,
+        "full_proportional:tie_right": 9,
+        "full_proportional:tie_wrong": 9,
+        "full_proportional:wrong_wrong": 37,
+        "full_without_incomplete:right_right": 12,
+        "full_without_incomplete:tie_right": 9,
+        "full_without_incomplete:tie_tie": 1,
+        "full_without_incomplete:tie_wrong": 8,
+        "full_without_incomplete:wrong_right": 3,
+        "full_without_incomplete:wrong_wrong": 34,
+        "net_full:right_right": 12,
+        "net_full:right_tie": 11,
+        "net_full:wrong_tie": 7,
+        "net_full:wrong_wrong": 37
+      },
+      "full": {
+        "credit": {
+          "ci95": [
+            0.31597222222222227,
+            0.5902777777777778
+          ],
+          "omit": [
+            0.4275362318840579,
+            0.4710144927536231
+          ],
+          "point": 0.45138888888888884
+        },
+        "minus_full": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "omit": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "modules": {
+        "penalty.purple_prose": {
+          "above_zero_without": 2,
+          "applied": 20,
+          "at_zero": 15
+        },
+        "penalty.repetition": {
+          "above_zero_without": 13,
+          "applied": 77,
+          "at_zero": 46
+        },
+        "penalty.unflagged_incomplete": {
+          "above_zero_without": 38,
+          "applied": 79,
+          "at_zero": 47
+        }
+      },
+      "net": {
+        "credit": {
+          "ci95": [
+            0.28611111111111115,
+            0.625
+          ],
+          "omit": [
+            0.42898550724637685,
+            0.47246376811594204
+          ],
+          "point": 0.4527777777777778
+        },
+        "minus_full": {
+          "ci95": [
+            -0.11319444444444444,
+            0.11111111111111112
+          ],
+          "omit": [
+            -0.020289855072463767,
+            0.023188405797101453
+          ],
+          "point": 0.001388888888888891
+        }
+      },
+      "proportional": {
+        "credit": {
+          "ci95": [
+            0.29305555555555557,
+            0.6472222222222223
+          ],
+          "omit": [
+            0.4434782608695652,
+            0.4869565217391304
+          ],
+          "point": 0.4666666666666666
+        },
+        "minus_full": {
+          "ci95": [
+            -0.09097222222222223,
+            0.1284722222222222
+          ],
+          "omit": [
+            -0.005797101449275363,
+            0.03768115942028986
+          ],
+          "point": 0.015277777777777777
+        }
+      },
+      "proportional_minus_base": {
+        "ci95": [
+          -0.049999999999999996,
+          0.0
+        ],
+        "omit": [
+          -0.01884057971014493,
+          -0.0043478260869565235
+        ],
+        "point": -0.018055555555555557
+      },
+      "without_incomplete": {
+        "credit": {
+          "ci95": [
+            0.3034722222222222,
+            0.6458333333333334
+          ],
+          "omit": [
+            0.44855072463768114,
+            0.4920289855072464
+          ],
+          "point": 0.47152777777777777
+        },
+        "minus_full": {
+          "ci95": [
+            -0.09861111111111111,
+            0.1333506944444442
+          ],
+          "omit": [
+            -0.0007246376811594226,
+            0.042753623188405795
+          ],
+          "point": 0.020138888888888887
+        }
+      },
+      "zeros": {
+        "count": 47,
+        "negative_net": 47,
+        "positive_base": 47,
+        "positive_upper": 1
+      }
+    },
+    "groups": 39,
+    "items": 80,
+    "pairs": 67,
+    "sol": {
+      "base": {
+        "credit": {
+          "ci95": [
+            0.34166666666666673,
+            0.6847222222222221
+          ],
+          "omit": [
+            0.4898550724637681,
+            0.5333333333333333
+          ],
+          "point": 0.5111111111111111
+        },
+        "minus_full": {
+          "ci95": [
+            -0.06250000000000001,
+            0.12013888888888889
+          ],
+          "omit": [
+            -0.026811594202898553,
+            0.03840579710144927
+          ],
+          "point": 0.01597222222222222
+        }
+      },
+      "changes": {
+        "base_net:right_right": 25,
+        "base_net:right_wrong": 2,
+        "base_net:wrong_right": 1,
+        "base_net:wrong_wrong": 39,
+        "full_proportional:right_right": 24,
+        "full_proportional:right_wrong": 1,
+        "full_proportional:tie_right": 1,
+        "full_proportional:tie_wrong": 3,
+        "full_proportional:wrong_right": 2,
+        "full_proportional:wrong_wrong": 36,
+        "full_without_incomplete:right_right": 25,
+        "full_without_incomplete:tie_right": 1,
+        "full_without_incomplete:tie_wrong": 3,
+        "full_without_incomplete:wrong_wrong": 38,
+        "net_full:right_right": 25,
+        "net_full:right_tie": 1,
+        "net_full:wrong_tie": 3,
+        "net_full:wrong_wrong": 38
+      },
+      "full": {
+        "credit": {
+          "ci95": [
+            0.3298611111111111,
+            0.6652777777777777
+          ],
+          "omit": [
+            0.4731884057971014,
+            0.5166666666666666
+          ],
+          "point": 0.49513888888888885
+        },
+        "minus_full": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "omit": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "modules": {
+        "penalty.purple_prose": {
+          "above_zero_without": 7,
+          "applied": 65,
+          "at_zero": 17
+        },
+        "penalty.repetition": {
+          "above_zero_without": 6,
+          "applied": 79,
+          "at_zero": 17
+        },
+        "penalty.unflagged_incomplete": {
+          "above_zero_without": 10,
+          "applied": 78,
+          "at_zero": 17
+        }
+      },
+      "net": {
+        "credit": {
+          "ci95": [
+            0.30277777777777776,
+            0.6458333333333333
+          ],
+          "omit": [
+            0.44637681159420284,
+            0.4898550724637681
+          ],
+          "point": 0.4694444444444444
+        },
+        "minus_full": {
+          "ci95": [
+            -0.07222222222222223,
+            0.0020833333333333333
+          ],
+          "omit": [
+            -0.028985507246376815,
+            -0.005072463768115943
+          ],
+          "point": -0.025694444444444447
+        }
+      },
+      "proportional": {
+        "credit": {
+          "ci95": [
+            0.34166666666666673,
+            0.6847222222222221
+          ],
+          "omit": [
+            0.4898550724637681,
+            0.5333333333333333
+          ],
+          "point": 0.5111111111111111
+        },
+        "minus_full": {
+          "ci95": [
+            -0.06250000000000001,
+            0.12013888888888889
+          ],
+          "omit": [
+            -0.026811594202898553,
+            0.03840579710144927
+          ],
+          "point": 0.01597222222222222
+        }
+      },
+      "proportional_minus_base": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "omit": [
+          0.0,
+          0.0
+        ],
+        "point": 0.0
+      },
+      "without_incomplete": {
+        "credit": {
+          "ci95": [
+            0.30277777777777776,
+            0.6458333333333333
+          ],
+          "omit": [
+            0.44637681159420284,
+            0.4898550724637681
+          ],
+          "point": 0.4694444444444444
+        },
+        "minus_full": {
+          "ci95": [
+            -0.07222222222222223,
+            0.0020833333333333333
+          ],
+          "omit": [
+            -0.028985507246376815,
+            -0.005072463768115943
+          ],
+          "point": -0.025694444444444447
+        }
+      },
+      "zeros": {
+        "count": 17,
+        "negative_net": 17,
+        "positive_base": 17,
+        "positive_upper": 9
+      }
+    },
+    "strict": 67
+  },
+  "passed": false,
+  "score_pin": "a12006a933057c7e98a0c7c9f88456b160fd79004ecdad9e1f44879596a1ca9e",
+  "scored": {
+    "cross": {
+      "base": {
+        "became_tied": 0,
+        "ceiling": [
+          0,
+          0
+        ],
+        "equal_prompt_net": {
+          "ci95": [
+            -0.32638888888888884,
+            0.3333333333333333
+          ],
+          "omit": [
+            -0.04347826086956524,
+            0.0434782608695652
+          ],
+          "point": -1.3877787807814457e-17
+        },
+        "floor": [
+          0,
+          0
+        ],
+        "gap_pct": 15.241653947368421,
+        "net": -0.18181818181818182,
+        "reversed": 11,
+        "right_twice": 17,
+        "stable_strict": 44,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 27
+      },
+      "full": {
+        "became_tied": 2,
+        "ceiling": [
+          0,
+          0
+        ],
+        "equal_prompt_net": {
+          "ci95": [
+            -0.34027777777777773,
+            0.12500000000000003
+          ],
+          "omit": [
+            -0.15942028985507245,
+            -0.072463768115942
+          ],
+          "point": -0.11111111111111109
+        },
+        "floor": [
+          44,
+          16
+        ],
+        "gap_pct": 10.79652105263158,
+        "net": -0.23636363636363636,
+        "reversed": 9,
+        "right_twice": 9,
+        "stable_strict": 31,
+        "tie_broken": 11,
+        "tied_twice": 2,
+        "wrong_twice": 22
+      },
+      "net": {
+        "became_tied": 0,
+        "ceiling": [
+          0,
+          0
+        ],
+        "equal_prompt_net": {
+          "ci95": [
+            -0.36111111111111116,
+            0.19444444444444445
+          ],
+          "omit": [
+            -0.13768115942028986,
+            -0.05072463768115942
+          ],
+          "point": -0.09027777777777778
+        },
+        "floor": [
+          0,
+          0
+        ],
+        "gap_pct": 11.213314005352364,
+        "net": -0.21818181818181817,
+        "reversed": 13,
+        "right_twice": 15,
+        "stable_strict": 42,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 27
+      },
+      "proportional": {
+        "became_tied": 0,
+        "ceiling": [
+          0,
+          0
+        ],
+        "equal_prompt_net": {
+          "ci95": [
+            -0.3333333333333333,
+            0.3194444444444445
+          ],
+          "omit": [
+            -0.05797101449275363,
+            0.0289855072463768
+          ],
+          "point": -0.0138888888888889
+        },
+        "floor": [
+          0,
+          0
+        ],
+        "gap_pct": 12.968733688425,
+        "net": -0.2,
+        "reversed": 10,
+        "right_twice": 17,
+        "stable_strict": 45,
+        "tie_broken": 0,
+        "tied_twice": 0,
+        "wrong_twice": 28
+      },
+      "without_incomplete": {
+        "became_tied": 0,
+        "ceiling": [
+          0,
+          0
+        ],
+        "equal_prompt_net": {
+          "ci95": [
+            -0.36111111111111116,
+            0.20138888888888892
+          ],
+          "omit": [
+            -0.13043478260869568,
+            -0.04347826086956524
+          ],
+          "point": -0.08333333333333336
+        },
+        "floor": [
+          8,
+          7
+        ],
+        "gap_pct": 13.081159210526316,
+        "net": -0.2,
+        "reversed": 11,
+        "right_twice": 16,
+        "stable_strict": 43,
+        "tie_broken": 1,
+        "tied_twice": 0,
+        "wrong_twice": 27
+      }
+    },
+    "eligible_groups": 24,
+    "grok": {
+      "base": {
+        "credit": {
+          "ci95": [
+            0.3055555555555556,
+            0.673611111111111
+          ],
+          "omit": [
+            0.46376811594202894,
+            0.5072463768115941
+          ],
+          "point": 0.4861111111111111
+        },
+        "minus_full": {
+          "ci95": [
+            -0.06250000000000001,
+            0.16319444444444445
+          ],
+          "omit": [
+            0.028985507246376805,
+            0.07246376811594202
+          ],
+          "point": 0.048611111111111105
+        }
+      },
+      "changes": {
+        "base_net:right_right": 17,
+        "base_net:right_wrong": 3,
+        "base_net:wrong_right": 2,
+        "base_net:wrong_wrong": 33,
+        "full_proportional:right_right": 11,
+        "full_proportional:tie_right": 8,
+        "full_proportional:tie_wrong": 5,
+        "full_proportional:wrong_wrong": 31,
+        "full_without_incomplete:right_right": 11,
+        "full_without_incomplete:tie_right": 6,
+        "full_without_incomplete:tie_tie": 1,
+        "full_without_incomplete:tie_wrong": 6,
+        "full_without_incomplete:wrong_right": 3,
+        "full_without_incomplete:wrong_wrong": 28,
+        "net_full:right_right": 11,
+        "net_full:right_tie": 8,
+        "net_full:wrong_tie": 5,
+        "net_full:wrong_wrong": 31
+      },
+      "full": {
+        "credit": {
+          "ci95": [
+            0.2986111111111111,
+            0.5798611111111112
+          ],
+          "omit": [
+            0.41304347826086957,
+            0.45652173913043476
+          ],
+          "point": 0.4375
+        },
+        "minus_full": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "omit": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "modules": {
+        "penalty.purple_prose": {
+          "above_zero_without": 2,
+          "applied": 19,
+          "at_zero": 14
+        },
+        "penalty.repetition": {
+          "above_zero_without": 12,
+          "applied": 74,
+          "at_zero": 43
+        },
+        "penalty.unflagged_incomplete": {
+          "above_zero_without": 36,
+          "applied": 75,
+          "at_zero": 44
+        }
+      },
+      "net": {
+        "credit": {
+          "ci95": [
+            0.2708333333333333,
+            0.611111111111111
+          ],
+          "omit": [
+            0.41304347826086957,
+            0.45652173913043476
+          ],
+          "point": 0.4375
+        },
+        "minus_full": {
+          "ci95": [
+            -0.11458333333333333,
+            0.1111111111111111
+          ],
+          "omit": [
+            -0.021739130434782608,
+            0.021739130434782605
+          ],
+          "point": -2.3129646346357427e-18
+        }
+      },
+      "proportional": {
+        "credit": {
+          "ci95": [
+            0.2986111111111111,
+            0.6527777777777778
+          ],
+          "omit": [
+            0.4492753623188405,
+            0.49275362318840576
+          ],
+          "point": 0.47222222222222215
+        },
+        "minus_full": {
+          "ci95": [
+            -0.07638888888888888,
+            0.14583333333333334
+          ],
+          "omit": [
+            0.014492753623188403,
+            0.05797101449275362
+          ],
+          "point": 0.03472222222222222
+        }
+      },
+      "proportional_minus_base": {
+        "ci95": [
+          -0.041666666666666664,
+          0.0
+        ],
+        "omit": [
+          -0.014492753623188404,
+          0.0
+        ],
+        "point": -0.013888888888888888
+      },
+      "without_incomplete": {
+        "credit": {
+          "ci95": [
+            0.27777777777777773,
+            0.6250000000000001
+          ],
+          "omit": [
+            0.4275362318840579,
+            0.4710144927536231
+          ],
+          "point": 0.45138888888888884
+        },
+        "minus_full": {
+          "ci95": [
+            -0.10069444444444446,
+            0.125
+          ],
+          "omit": [
+            -0.007246376811594201,
+            0.036231884057971016
+          ],
+          "point": 0.01388888888888889
+        }
+      },
+      "zeros": {
+        "count": 44,
+        "negative_net": 44,
+        "positive_base": 44,
+        "positive_upper": 1
+      }
+    },
+    "groups": 39,
+    "items": 76,
+    "pairs": 55,
+    "sol": {
+      "base": {
+        "credit": {
+          "ci95": [
+            0.34722222222222215,
+            0.6805555555555557
+          ],
+          "omit": [
+            0.49275362318840576,
+            0.536231884057971
+          ],
+          "point": 0.5138888888888888
+        },
+        "minus_full": {
+          "ci95": [
+            -0.05902777777777779,
+            0.125
+          ],
+          "omit": [
+            -0.021739130434782615,
+            0.04347826086956521
+          ],
+          "point": 0.02083333333333333
+        }
+      },
+      "changes": {
+        "base_net:right_right": 23,
+        "base_net:right_wrong": 2,
+        "base_net:wrong_right": 1,
+        "base_net:wrong_wrong": 29,
+        "full_proportional:right_right": 22,
+        "full_proportional:right_wrong": 1,
+        "full_proportional:tie_right": 1,
+        "full_proportional:tie_wrong": 3,
+        "full_proportional:wrong_right": 2,
+        "full_proportional:wrong_wrong": 26,
+        "full_without_incomplete:right_right": 23,
+        "full_without_incomplete:tie_right": 1,
+        "full_without_incomplete:tie_wrong": 3,
+        "full_without_incomplete:wrong_wrong": 28,
+        "net_full:right_right": 23,
+        "net_full:right_tie": 1,
+        "net_full:wrong_tie": 3,
+        "net_full:wrong_wrong": 28
+      },
+      "full": {
+        "credit": {
+          "ci95": [
+            0.3298611111111111,
+            0.6597222222222222
+          ],
+          "omit": [
+            0.4710144927536231,
+            0.5144927536231884
+          ],
+          "point": 0.4930555555555555
+        },
+        "minus_full": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "omit": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0
+        }
+      },
+      "modules": {
+        "penalty.purple_prose": {
+          "above_zero_without": 6,
+          "applied": 62,
+          "at_zero": 16
+        },
+        "penalty.repetition": {
+          "above_zero_without": 5,
+          "applied": 76,
+          "at_zero": 16
+        },
+        "penalty.unflagged_incomplete": {
+          "above_zero_without": 9,
+          "applied": 74,
+          "at_zero": 16
+        }
+      },
+      "net": {
+        "credit": {
+          "ci95": [
+            0.3055555555555555,
+            0.6458333333333333
+          ],
+          "omit": [
+            0.4492753623188405,
+            0.49275362318840576
+          ],
+          "point": 0.47222222222222215
+        },
+        "minus_full": {
+          "ci95": [
+            -0.06944444444444446,
+            0.013888888888888888
+          ],
+          "omit": [
+            -0.028985507246376815,
+            -4.827056628805028e-18
+          ],
+          "point": -0.02083333333333334
+        }
+      },
+      "proportional": {
+        "credit": {
+          "ci95": [
+            0.34722222222222215,
+            0.6805555555555557
+          ],
+          "omit": [
+            0.49275362318840576,
+            0.536231884057971
+          ],
+          "point": 0.5138888888888888
+        },
+        "minus_full": {
+          "ci95": [
+            -0.05902777777777779,
+            0.125
+          ],
+          "omit": [
+            -0.021739130434782615,
+            0.04347826086956521
+          ],
+          "point": 0.02083333333333333
+        }
+      },
+      "proportional_minus_base": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "omit": [
+          0.0,
+          0.0
+        ],
+        "point": 0.0
+      },
+      "without_incomplete": {
+        "credit": {
+          "ci95": [
+            0.3055555555555555,
+            0.6458333333333333
+          ],
+          "omit": [
+            0.4492753623188405,
+            0.49275362318840576
+          ],
+          "point": 0.47222222222222215
+        },
+        "minus_full": {
+          "ci95": [
+            -0.06944444444444446,
+            0.013888888888888888
+          ],
+          "omit": [
+            -0.028985507246376815,
+            -4.827056628805028e-18
+          ],
+          "point": -0.02083333333333334
+        }
+      },
+      "zeros": {
+        "count": 16,
+        "negative_net": 16,
+        "positive_base": 16,
+        "positive_upper": 8
+      }
+    },
+    "strict": 55
+  }
+}

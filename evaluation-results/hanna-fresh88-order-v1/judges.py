@@ -23,8 +23,7 @@ def checked(path, digest):
     return raw
 
 
-def panels(freeze, grok, sol, collector, development, paired):
-    subset = join(freeze, grok, sol, collector, development)
+def historical(development, paired):
     manifest = json.loads(checked(paired/"manifest.json", PAIRED))
     primary = manifest["parents"]["fresh88_primary"]
     checked(development.parent/"manifest.json", primary["manifest"]["sha256"])
@@ -52,6 +51,12 @@ def panels(freeze, grok, sol, collector, development, paired):
         index[row["item_id"]] = item
     if paired_rows or len(index)!=80 or len(groups)!=39:
         raise ValueError("Historical sample differs")
+    return groups, index
+
+
+def panels(freeze, grok, sol, collector, development, paired):
+    subset = join(freeze, grok, sol, collector, development)
+    groups, index = historical(development, paired)
     for g in subset:
         for r in g:
             original = index[r["development_id"]]
@@ -64,7 +69,7 @@ def panels(freeze, grok, sol, collector, development, paired):
             r["constant"] = [3]*2
     return list(groups.values()), subset
 
-def report(groups, methods):
+def report(groups, methods, *, bounds=None):
     items = [r for g in groups for r in g]
     pairs = [[(a,b) if a["target"]>b["target"] else (b,a) for a,b in combinations(g,2)
               if a["target"]!=b["target"]] for g in groups]
@@ -86,7 +91,7 @@ def report(groups, methods):
     for name in methods:
         if name in ("length","constant"):
             continue
-        hi = 100 if name=="full" else 5
+        lo, hi = bounds[name] if bounds else (0, 100 if name=="full" else 5)
         scores = [[r[name][j] for r in items] for j in range(2)]
         counts = defaultdict(int)
         net_by_group = []
@@ -94,18 +99,18 @@ def report(groups, methods):
             if len(g)<2:
                 continue
             panel = compare_repeat_orders(*[{str(i):r[name][j] for i,r in enumerate(g)} for j in range(2)],
-                {str(i):r["target"] for i,r in enumerate(g)}, score_bounds=(0,hi))
+                {str(i):r["target"] for i,r in enumerate(g)}, score_bounds=(lo,hi))
             for k,v in panel["ranks"].items():
                 counts[k] += v
             for k in ("right_twice","wrong_twice"):
                 counts[k] += panel["outcomes"][k]
             if panel["net_stable"] is not None:
                 net_by_group.append(panel["net_stable"])
-        if any(not 0<=x<=hi for values in scores for x in values):
+        if any(not lo<=x<=hi for values in scores for x in values):
             raise ValueError("Score outside range")
         cross[name] = dict(counts, equal_prompt_net=estimate(net_by_group),
-            floor=[s.count(0) for s in scores], ceiling=[s.count(hi) for s in scores],
-            gap_pct=float(sum(abs(x-y) for x,y in zip(*scores))*100/(hi*len(items))),
+            floor=[s.count(lo) for s in scores], ceiling=[s.count(hi) for s in scores],
+            gap_pct=float(sum(abs(x-y) for x,y in zip(*scores))*100/((hi-lo)*len(items))),
             net=(counts["right_twice"]-counts["wrong_twice"])/sum(map(len,pairs)))
     return dict(items=len(items), groups=len(groups), eligible_groups=len(pairs),
                 pairs=sum(len(g)*(len(g)-1)//2 for g in groups), strict=sum(map(len,pairs)),

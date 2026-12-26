@@ -243,7 +243,10 @@ On [80 generated Fresh88 stories](../hanna-fresh88-order-v1/README.md#when-two-f
 the historical full-rubric judges agreed strictly on 37/67 within-prompt
 pairs but were both right on only 9 and wrong on 28. Equal-prompt credit
 was .451 on Grok and .495 on Sol; 47/80 and 17/80 scores hit zero.
-Net joint agreement with readers was −.284 per pair versus −.088
+All 64 zeros followed [deductions larger than positive base scores](../hanna-fresh88-order-v1/README.md#why-did-64-scores-hit-zero).
+Proportional deductions removed every zero but raised both shared
+successes and shared mistakes by nine. Net joint agreement on the
+recorded scores was −.284 per pair versus −.088
 [−.303, .142] per prompt. This is inter-judge evidence only.
 
 ## At a glance
