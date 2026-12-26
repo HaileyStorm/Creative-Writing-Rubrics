@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.19 — 2026-12-26
+
+- Pass `shared_readers=True` to either repeat comparison helper to compare each pair using only its shared readers. The report counts pairs by overlap and distinguishes missing references from ties.
+- Use `compare_scope_verdicts` to trace whole-draft and chapter changes on questions assessed everywhere. HBQ-RS 1.2.1 scoring and default comparison behavior are unchanged.
+- Expand the repeatability index to 99 rows. On 27 seven-word controls, separate sensory resolution reduced rating error but failed the ranking screen. The PsychDepth shorter-story comparison was sensitive to premise weighting. Neither study changes defaults.
+
 ## 1.4.18 — 2026-12-26
 
 - Reject contradictory hard-gate summaries in both readiness checks. A saved `VALID` summary can no longer hide a failed or unresolved listed requirement and allow a draft to win an interval comparison. HBQ-RS 1.2.1 scoring is unchanged.

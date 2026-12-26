@@ -1133,6 +1133,8 @@ omitted and show the whole-work score and local mean separately. In a
 the blend favored the rewrite even though its mean chapter score fell.
 Bounds on the sampled scores do not cover the effect of omitting chapters.
 
+### Where do chapter and whole-work verdicts disagree?
+
 To find where the two views disagree, use
 `hbqrs.chapter_sensitivity.compare_scope_verdicts(original, revision,
 original_chapters=before, revision_chapters=after)`. The first two
@@ -1145,6 +1147,8 @@ but unassessed questions are counted separately. For each changed ID,
 for no change. An empty change list with zero fully assessed questions
 means no comparison was possible. This diagnostic neither verifies the
 manuscripts nor substitutes counts for weighted scores.
+
+### How do the scorecards show chapter coverage?
 
 New HTML scorecards show the local sample size against all eligible units
 when sampled results are present. Resuming a verified older export preserves
