@@ -227,6 +227,14 @@ HAUSER Quality earned .542 within-source credit versus BERTScore large
 method tied. This new comparator panel has no CWR scores or independent
 repeat grades. A separate 75 candidates remain reserved.
 
+On [HANNA Fresh88](../hanna-fresh88-order-v1/README.md), historical
+descendant 13 reduced mean absolute error on both judges. On the 16/19
+fully covered stories it changed dimension ordering credit from .435
+to .440 on Grok and .734 to .581 on Sol. Across all 102 dimension
+comparisons, judge reversals fell from 15 to 4 but single ties rose
+from 44 to 60. No same-judge repeat. This compares historical prompts,
+not current full CWR.
+
 ## At a glance
 
 ### Human alignment, repeatability and saturation

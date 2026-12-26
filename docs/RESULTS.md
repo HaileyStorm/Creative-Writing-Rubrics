@@ -456,6 +456,12 @@ cells with incomplete dimension coverage; both descendant cells are complete.
 Native endpoint/contact cardinality remains unproven for both endpoints.
 DSPy/Optuna remain development-only and have no runtime selection authority.
 
+[Fresh88 ordering follow-up](../evaluation-results/hanna-fresh88-order-v1/README.md):
+Sol had one incomplete cell per arm. On the 16 stories fully covered by
+both endpoints and prompts, dimension ordering credit changed by +.005
+[−.141, .140] on Grok and −.153 [−.275, −.041] on Sol. Lower absolute
+error did not establish a better way to select stories.
+
 ### Fresh96 confirmation: the retained smaller edit holds on Sol
 
 The [frozen Fresh96 panel](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/b4ba4c5d2963040ffc6f26010de089e21331a0b4/evaluation-results/hbq-human-alignment-optimizer-v10-fresh96-confirmation-candidates-v1)
