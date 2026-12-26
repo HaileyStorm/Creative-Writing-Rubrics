@@ -75,6 +75,51 @@ the [projected judgments](result.json). An independent recount matched
 the choices, repeat and swap dispositions, and edit outcomes. No local
 check authenticates the backend.
 
+## Would a second display order improve edit selection?
+
+**No net improvement here.** Choosing the winner in just one order
+produced 19 favorable assessments in the other round, whichever edit
+appeared first. Requiring agreement across orders reduced that to 15.
+It avoided two adverse assessments compared with showing CWR first,
+but none compared with showing generic first.
+
+This post-hoc analysis uses eight clean drafts. Select on round 1 and
+check the chosen edit against the original in both orders of round 2,
+then reverse rounds. A disagreement under the agreement rule keeps the
+original. A gain requirement means both selection readings judged the
+edit better, voice kept and no new defect. The single-arm gain rules
+still use judgments made with both edits visible.
+
+| Rule | CWR / generic / keep original (16 decisions) | Decision changed across rounds (of 8) | Better / level / adverse on selected edits | Net per assessment slot |
+|---|---:|---:|---:|---:|
+| Always CWR | 16 / 0 / 0 | 0 | 8 / 19 / 5 | .094 |
+| Always generic | 0 / 16 / 0 | 0 | 17 / 4 / 11 | .188 |
+| Winner, CWR shown first | 9 / 7 / 0 | 1 | 19 / 11 / 2 | .531 |
+| Winner, generic shown first | 8 / 8 / 0 | 0 | 19 / 13 / 0 | .594 |
+| Agreed winner | 7 / 6 / 3 | 1 | 15 / 11 / 0 | .469 |
+| Agreed winner plus gain | 2 / 5 / 9 | 1 | 13 / 1 / 0 | .406 |
+| CWR only with gain | 4 / 0 / 12 | 0 | 8 / 0 / 0 | .250 |
+| Generic only with gain | 0 / 7 / 9 | 1 | 13 / 1 / 0 | .406 |
+
+Net is (better minus adverse) / 32. Worse, voice loss or a new defect
+counts once as adverse. Keeping the original scores zero by definition;
+it is not an observed tie. The two fixed rules cannot switch. Averaging
+the two single orders equally gives .5625, versus .46875 with agreement.
+Dropping one draft at a time, agreement minus CWR-first ranged from
+−.143 to +.071 and agreement minus generic-first from −.143 to 0.
+All three decisions to keep the draft under agreement were stories
+(r02 and r03). On poems, the two CWR winners (r14 and r16) were rated
+level in all eight checks. The two generic winners had seven better
+and one level. The four excerpt exceptions separately gave 16/16
+better checks for the agreed winner.
+
+Run `python -B selection.py` here for all strata and paired omission
+ranges. Each round serves both roles in different comparisons. This
+checks consistency with the same model's other sessions on already
+examined drafts. The 32 slots are not independent cases; the ranges
+are sensitivity checks, not confidence intervals. These results do not
+justify a preferred order, automatic editing or a human benefit claim.
+
 ## Frozen development comparison
 
 A separate follow-up to the [original study](../cwr-ai-revision-utility-p5-v1/README.md)

@@ -357,6 +357,10 @@ CWR feedback won all four judgments on three drafts, generic feedback
 on three, with two mixed. Against the original, two CWR edits and three
 generic edits consistently improved without a voice loss or new defect.
 All 64 clean edit assessments said voice was kept. No human labels.
+[Selecting on one round and checking on the other](../hbq-revision-triples-v1/README.md#would-a-second-display-order-improve-edit-selection),
+requiring both orders to agree kept the original 3/16 times. It yielded
+15 better and zero adverse assessments, versus 19 better and zero or
+two adverse for a single order. Agreement cost gains on these drafts.
 In a [separate check with visible suggestions](../hbq-revision-targets-v1/README.md),
 each feedback arm was the sole consistent improver twice on its own
 targets. On 13 of 31 targets neither edit consistently improved the
