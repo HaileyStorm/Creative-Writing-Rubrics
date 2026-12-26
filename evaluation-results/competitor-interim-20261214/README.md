@@ -122,6 +122,12 @@ contexts versus 1/4 for removal. Its role scores changed more often
 (2/12 vs 1/12), and both arms gave all detailed lines maximum vividness.
 The gain is limited to two constructed blocks with no reader reference.
 
+On [two new poems](../hbq-imagery-increment-v1/README.md), the feature
+prompt preserved all 12 intended distinctions twice. Asking only what
+the line added reduced role ceilings from 4/8 on each pass to 1/8 then
+0/8 but preserved 10/12. Both misses involved one ambiguous image.
+Word count tied eight and missed four. No human reference or promotion.
+
 **[Imagery evidence coverage](../hbq-graded-imagery-41-20261223/README.md#does-broader-evidence-predict-stronger-imagery).**
 The two questions together cited every word on 26/38 poems then 25/38.
 Ranking by cited share gave net stable agreement −.020 versus direct

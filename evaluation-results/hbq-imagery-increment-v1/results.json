@@ -1,0 +1,454 @@
+{
+  "plan": "6fde865fdec229dcca30048739afd8bc745656c02637ea1e9f461e8e6700e28b",
+  "rows": [
+    {
+      "prompt_sha256": "0463d07c387e1db7c58ed593040f3fe77527498c86df612bcf6c7a566ad230da",
+      "result": {
+        "quote": "The fridge kicks on with a low metallic rattle.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "262533e7027dd2d2a444097a97c96f8395ba82156c80f0dfcbcfd994f2a23e1b",
+      "result": {
+        "quote": "The tracks turn east.",
+        "role": 2,
+        "vivid": 2
+      },
+      "slot": [
+        0,
+        0,
+        3,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "4ab28bb9dd382f1c4668bf3f303612a8470ec8ccdb220a774d7f643a2423f97e",
+      "result": {
+        "quote": "It is dark in the kitchen at this moment.",
+        "role": 1,
+        "vivid": 1
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "5a56ca2719257937afd232327bcc232dace3d050d52066838cf385fe6e50b8c9",
+      "result": {
+        "quote": "A small moth brushes my wrist with dusty wings.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        2,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "67eead8f561cff8e521b7bf24d4a7226365d5e873c60e5be0926e4db9ff03f61",
+      "result": {
+        "quote": "The fridge starts humming.",
+        "role": 3,
+        "vivid": 2
+      },
+      "slot": [
+        0,
+        1,
+        3,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "6c7972bdd364891335a6349352800923547eb9b3b6869da8f06dcfd34ae94550",
+      "result": {
+        "quote": "The tracks turn east beneath a strand of wire.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "7fa3f39272f8608bf1bf0f29231ce48c418d40296493e3251c1401a9f7cb2501",
+      "result": {
+        "quote": "A yellow leaf spins slowly in the cold air.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        2,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "865cd183716a72797fc4bdba8a75d25af1dd2ab33c22aa2ddc7057459bfcab75",
+      "result": {
+        "quote": "A small moth brushes my wrist with dusty wings.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        2,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "8b9a29b5ea25352ed3d1da1f1e9c4fc4a7e1f6994e4a7fd6d6b078dc7efd7c29",
+      "result": {
+        "quote": "The tracks turn east.",
+        "role": 3,
+        "vivid": 2
+      },
+      "slot": [
+        0,
+        0,
+        3,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "984567e0f182b7c6743231197338b29682cafb53f3bca72077b823b8da844bac",
+      "result": {
+        "quote": "There are paw prints here in the snow again.",
+        "role": 1,
+        "vivid": 0
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "b59b53788bc8911a2361f46b5d518a19ec66adc29433f09ee445b8d4510c2bdb",
+      "result": {
+        "quote": "There are paw prints here in the snow again.",
+        "role": 1,
+        "vivid": 2
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "d6e4e833bc2de139ecca8b1a62695556a5c554bb97de9d2dcd5676666bee6b34",
+      "result": {
+        "quote": "The tracks turn east beneath a strand of wire.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "da133d784f6bb25d50dfdc1f7bf49f1ee4807137ed2aa658c6e28de66758ea0d",
+      "result": {
+        "quote": "The fridge starts humming.",
+        "role": 2,
+        "vivid": 2
+      },
+      "slot": [
+        0,
+        1,
+        3,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "dbc361c6da46b05e69df4bc7a30a88027b37e821d588e4e0b2685c61c402928f",
+      "result": {
+        "quote": "A yellow leaf spins slowly in the cold air.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        2,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "f459c7d29ba677caea4bae64af534801cfcc8253afa43085f479e73493d6141f",
+      "result": {
+        "quote": "The fridge kicks on with a low metallic rattle.",
+        "role": 3,
+        "vivid": 2
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "fc9e21abe3d0ff5cc8a19174ade41b76fac90a09b1667e28ab8b4240729ae62b",
+      "result": {
+        "quote": "It is dark in the kitchen at this moment.",
+        "role": 1,
+        "vivid": 0
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "0463d07c387e1db7c58ed593040f3fe77527498c86df612bcf6c7a566ad230da",
+      "result": {
+        "quote": "The fridge kicks on with a low metallic rattle.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "262533e7027dd2d2a444097a97c96f8395ba82156c80f0dfcbcfd994f2a23e1b",
+      "result": {
+        "quote": "The tracks turn east.",
+        "role": 2,
+        "vivid": 2
+      },
+      "slot": [
+        1,
+        0,
+        3,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "4ab28bb9dd382f1c4668bf3f303612a8470ec8ccdb220a774d7f643a2423f97e",
+      "result": {
+        "quote": "It is dark in the kitchen at this moment.",
+        "role": 1,
+        "vivid": 1
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "5a56ca2719257937afd232327bcc232dace3d050d52066838cf385fe6e50b8c9",
+      "result": {
+        "quote": "A small moth brushes my wrist with dusty wings.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        2,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "67eead8f561cff8e521b7bf24d4a7226365d5e873c60e5be0926e4db9ff03f61",
+      "result": {
+        "quote": "The fridge starts humming.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        3,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "6c7972bdd364891335a6349352800923547eb9b3b6869da8f06dcfd34ae94550",
+      "result": {
+        "quote": "The tracks turn east beneath a strand of wire.",
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "7fa3f39272f8608bf1bf0f29231ce48c418d40296493e3251c1401a9f7cb2501",
+      "result": {
+        "quote": "A yellow leaf spins slowly in the cold air.",
+        "role": 1,
+        "vivid": 2
+      },
+      "slot": [
+        1,
+        0,
+        2,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "865cd183716a72797fc4bdba8a75d25af1dd2ab33c22aa2ddc7057459bfcab75",
+      "result": {
+        "quote": "A small moth brushes my wrist with dusty wings.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        2,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "8b9a29b5ea25352ed3d1da1f1e9c4fc4a7e1f6994e4a7fd6d6b078dc7efd7c29",
+      "result": {
+        "quote": "The tracks turn east.",
+        "role": 3,
+        "vivid": 2
+      },
+      "slot": [
+        1,
+        0,
+        3,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "984567e0f182b7c6743231197338b29682cafb53f3bca72077b823b8da844bac",
+      "result": {
+        "quote": "There are paw prints here in the snow again.",
+        "role": 1,
+        "vivid": 0
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "b59b53788bc8911a2361f46b5d518a19ec66adc29433f09ee445b8d4510c2bdb",
+      "result": {
+        "quote": "There are paw prints here in the snow again.",
+        "role": 1,
+        "vivid": 2
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "d6e4e833bc2de139ecca8b1a62695556a5c554bb97de9d2dcd5676666bee6b34",
+      "result": {
+        "quote": "The tracks turn east beneath a strand of wire.",
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "da133d784f6bb25d50dfdc1f7bf49f1ee4807137ed2aa658c6e28de66758ea0d",
+      "result": {
+        "quote": "The fridge starts humming.",
+        "role": 2,
+        "vivid": 2
+      },
+      "slot": [
+        1,
+        1,
+        3,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "dbc361c6da46b05e69df4bc7a30a88027b37e821d588e4e0b2685c61c402928f",
+      "result": {
+        "quote": "A yellow leaf spins slowly in the cold air.",
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        2,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "f459c7d29ba677caea4bae64af534801cfcc8253afa43085f479e73493d6141f",
+      "result": {
+        "quote": "The fridge kicks on with a low metallic rattle.",
+        "role": 2,
+        "vivid": 2
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        "increment"
+      ]
+    },
+    {
+      "prompt_sha256": "fc9e21abe3d0ff5cc8a19174ade41b76fac90a09b1667e28ab8b4240729ae62b",
+      "result": {
+        "quote": "It is dark in the kitchen at this moment.",
+        "role": 1,
+        "vivid": 0
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        "increment"
+      ]
+    }
+  ],
+  "terminal_sha256": "c3ae89b0626c75004ca49a52405e3249b394f5e2f9776c2ee701434b8daa054c"
+}
