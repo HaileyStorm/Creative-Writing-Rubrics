@@ -11,6 +11,7 @@ import argparse
 import hashlib
 import json
 import math
+from decimal import Decimal
 from pathlib import Path
 import re
 import sys
@@ -79,7 +80,56 @@ def _assessment(groups: Sequence[Mapping[str, Any]], name: str) -> dict[str, Any
     }
 
 
-def decision_readiness(report: Mapping[str, Any], *, threshold: float | None = None) -> dict[str, Any]:
+def _deduction_trace(report: Mapping[str, Any]) -> dict[str, Any]:
+    """Explain the observed score using saved four-place values, not leaf rescoring."""
+    def points(block, name, *, nullable=False, high=None):
+        if not isinstance(block, Mapping) or "observed" not in block:
+            raise HBQError(f"Deduction trace requires {name}.observed")
+        value = block["observed"]
+        if nullable and value is None:
+            return None
+        _number(value, name, high=high)
+        if round(value, 4) != value:
+            raise HBQError(f"{name} requires four-decimal scorer values")
+        return Decimal(str(value))
+
+    base = points(report.get("base_score"), "base_score", nullable=True, high=100)
+    total = points(report.get("penalty_deduction"), "penalty_deduction")
+    final = points(report["final_score"], "final_score", nullable=True, high=100)
+    modules = []
+    subtotal = Decimal(0)
+    for group in report["penalties"]:
+        amount = points(group.get("deduction"), "penalty deduction")
+        subtotal += amount
+        modules.append({
+            "module_id": group.get("module_id"), "deduction": float(amount),
+            "no_questions": [q.get("question_id") for q in group["questions"] if q["verdict"] == "NO"],
+        })
+    # Every module and the total are independently rounded to four places.
+    unit = Decimal("0.00005")
+    if abs(subtotal-total) > (len(modules)+1)*unit:
+        raise HBQError("Module deductions disagree with the recorded total")
+    if (base is None) != (final is None):
+        raise HBQError("Base and final observation availability differs")
+    net = None if base is None else base-total
+    if net is None:
+        state = "UNOBSERVED"
+    elif abs(max(0, net)-final) > 3*unit:
+        raise HBQError("Recorded final score conflicts with base and deductions")
+    elif final > 0:
+        state = "ABOVE_FLOOR"
+    elif net < -2*unit:
+        state = "CLIPPED"
+    else:
+        state = "ZERO_WITHIN_ROUNDING"
+    return {"base": None if base is None else float(base), "deduction": float(total),
+            "difference_before_floor": None if net is None else float(net),
+            "final": None if final is None else float(final), "floor_state": state,
+            "modules": modules}
+
+
+def decision_readiness(report: Mapping[str, Any], *, threshold: float | None = None,
+                       explain_deductions: bool = False) -> dict[str, Any]:
     """Describe completeness and an inclusive ``score >= threshold`` relation.
 
     Inputs are trusted local v1/v2 score reports. This checks only fields needed
@@ -137,6 +187,7 @@ def decision_readiness(report: Mapping[str, Any], *, threshold: float | None = N
         "artifact_id": report["artifact_id"],
         "bundle_id": report["bundle_id"],
         "reported_status": report["status"],
+        **({"deduction_trace": _deduction_trace(report)} if explain_deductions else {}),
         "hard_gate_status": gate,
         "eligible": eligible,
         "positive": positive,
@@ -490,6 +541,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("report", type=Path)
     parser.add_argument("--compare", type=Path)
+    parser.add_argument("--explain-deductions", action="store_true",
+                        help="Show saved base, deductions, implicated NOs and zero-floor effect for each report")
     parser.add_argument("--explain", action="store_true", help="Describe differing report-visible fields with --compare")
     parser.add_argument("--explain-questions", action="store_true", help="List report-visible question differences with --compare")
     parser.add_argument("--explain-support", action="store_true", help="Describe differing assessed support with --compare")
@@ -506,7 +559,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         report = json.loads(report_bytes)
         output = {
             "report_sha256": hashlib.sha256(report_bytes).hexdigest(),
-            "readiness": decision_readiness(report, threshold=args.threshold),
+            "readiness": decision_readiness(report, threshold=args.threshold,
+                                             explain_deductions=args.explain_deductions),
         }
         if args.rounding_aware:
             output["rounding_aware_readiness"] = rounding_aware_readiness(report, threshold=args.threshold)
@@ -514,7 +568,8 @@ def main(argv: Sequence[str] | None = None) -> int:
             other_bytes = args.compare.read_bytes()
             other = json.loads(other_bytes)
             output["comparison_report_sha256"] = hashlib.sha256(other_bytes).hexdigest()
-            output["comparison_readiness"] = decision_readiness(other, threshold=args.threshold)
+            output["comparison_readiness"] = decision_readiness(
+                other, threshold=args.threshold, explain_deductions=args.explain_deductions)
             output["comparison"] = interval_comparison(
                 report, other, comparison_context_sha256=args.comparison_context_sha256,
                 require_matching_coverage_policy=args.require_matching_coverage_policy,

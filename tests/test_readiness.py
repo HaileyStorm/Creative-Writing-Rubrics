@@ -45,6 +45,30 @@ def test_weight_audit_distinguishes_penalties_hidden_by_display_rounding(
     assert interval_comparison(reports[0], other, require_matching_weight_audit=True)["reason"] == "weight_audit_unavailable"
 
 
+def test_deduction_trace_distinguishes_clipping_from_display_zero_and_missing(tmp_path, capsys):
+    report = dict(bundle_id="b", artifact_id="a", status="PROVISIONAL", hard_gate_status="VALID",
+                  coverage=0.5, domains=[], base_score={"observed": 2},
+                  penalties=[dict(module_id="p", deduction={"observed": 3},
+                                  questions=[dict(question_id="p.q", verdict="NO", weight=1)])],
+                  penalty_deduction={"observed": 3}, final_score=dict(observed=0, lower=0, upper=1))
+    left, right = tmp_path/"left.json", tmp_path/"right.json"
+    left.write_text(json.dumps(report), encoding="utf-8")
+    report["base_score"]["observed"] = 2.9999
+    right.write_text(json.dumps(report), encoding="utf-8")
+    readiness_main([str(left), "--compare", str(right), "--explain-deductions"])
+    output = json.loads(capsys.readouterr().out)
+    trace = output["readiness"]["deduction_trace"]
+    assert trace["floor_state"] == "CLIPPED" and trace["difference_before_floor"] == -1
+    assert trace["modules"][0]["no_questions"] == ["p.q"]
+    assert output["comparison_readiness"]["deduction_trace"]["floor_state"] == "ZERO_WITHIN_ROUNDING"
+    report["base_score"]["observed"] = report["final_score"]["observed"] = None
+    missing = decision_readiness(report, explain_deductions=True)["deduction_trace"]
+    assert missing["floor_state"] == "UNOBSERVED" and missing["difference_before_floor"] is None
+    report["penalty_deduction"]["observed"] = 4
+    with pytest.raises(HBQError, match="deductions disagree"):
+        decision_readiness(report, explain_deductions=True)
+
+
 def test_threshold_rejects_contradictory_point_but_preserves_bounds_without_observation():
     report = {"bundle_id": "b", "artifact_id": "a", "status": "SCORED",
               "hard_gate_status": "VALID", "coverage": 1,

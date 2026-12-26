@@ -246,6 +246,7 @@ Run the optional readiness tool on an existing local v1 or v2 score report:
 
 ```bash
 python -m hbqrs.decision_readiness score.json --threshold 50
+python -m hbqrs.decision_readiness score.json --explain-deductions
 python -m hbqrs.decision_readiness left.json --compare right.json
 python -m hbqrs.decision_readiness left.json --compare right.json --require-matching-coverage-policy
 ```
@@ -259,6 +260,22 @@ positive and penalty assessment, `SCORED` status, and an observed score equal
 to both bounds. When an observation and bounds are present, the observation
 must lie inside the interval. A report with bounds but no observation can
 still describe threshold uncertainty.
+
+Use `--explain-deductions` on one report or with `--compare` to see the
+base, total deduction, difference before the zero floor, final observation,
+and each penalty module's deduction and NO question IDs. For example,
+a base of 6 with 8 deducted gives a difference of −2 and a final zero.
+The negative difference explains the display; it is not a new score.
+Inspect those questions and their evidence before revising. A NO need
+not have positive weight, and shared evidence need not mean separate defects.
+
+The optional `deduction_trace.floor_state` distinguishes `CLIPPED`
+(deductions exceed the base even allowing for four-place rounding),
+`ZERO_WITHIN_ROUNDING` (the printed zero alone cannot establish clipping),
+`ABOVE_FLOOR` and `UNOBSERVED`. It checks the recorded arithmetic,
+not the judgments or eligibility. Missing observations stay null.
+The option requires saved base, penalty total and module observations.
+It leaves readiness and comparison decisions unchanged.
 
 Each assessment section also lists `unassessed_items`: the saved question ID,
 module ID and saved assessment weight for each `CANNOT_ASSESS` criterion, in report
