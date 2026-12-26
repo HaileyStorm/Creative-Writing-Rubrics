@@ -130,6 +130,12 @@ was −.044 [−.221, .120]. Graded also trailed on repeat credit (.640 vs
 .661). Do not prioritize it over direct. CWR hit the ceiling on 39/41
 repeats versus graded 8 and direct 0. Only graded hit the floor (once).
 
+At two calls per score, [direct + graded](../hbq-graded-imagery-41-20261223/README.md#work-per-score)
+took 11.24 summed turn seconds versus 7.74 for two direct ratings on
+40 rated poems. The extra 3.50 s [2.99, 4.03] bought no clear reader
+gain (+.0167 [−.0242, .0641]). Two direct ratings leave no independent
+second average to compare repeatability.
+
 On [480 reader pairs with identical CWR verdicts](../hbq-graded-imagery-41-20261223/README.md#which-new-rankings-survived-a-second-reading),
 confidence got 261 right twice but 150 wrong twice and flipped 62.
 Direct vividness got 235 right twice, 84 wrong twice and flipped none.

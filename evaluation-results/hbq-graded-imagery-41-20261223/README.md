@@ -262,6 +262,36 @@ fraction-based calculation verified order counts, mapped errors and
 rank reversals. [Aggregate](combined.json) · [Analysis](combine.py)
 (run with the first three arguments of the repeat analysis).
 
+## Work per score
+
+On the 40 rated poems, direct + graded used **11.24 seconds** of summed
+turn time per score versus **7.74 seconds** for two direct ratings.
+That is +3.50 s [2.99, 4.03] for an uncertain .0167 gain in reader
+credit. Mean total tokens rose from 28,827 to 29,304 (+477 [456, 499]),
+including 149 more output tokens [128, 171]. The mixed recipe averages
+the two passes' workloads. Two direct ratings use both passes once.
+
+| Single judgment, all 41 poems × 2 passes | Total tokens across 82 turns | Mean tokens/turn | Mean seconds | Median seconds | 90th percentile seconds |
+|---|---:|---:|---:|---:|---:|
+| Direct vividness | 1,181,977 | 14,414 | 3.89 | 3.79 | 4.87 |
+| Graded imagery | 1,221,018 | 14,890 | 7.38 | 7.01 | 10.05 |
+| CWR six questions | 1,389,626 | 16,947 | 25.30 | 25.26 | 29.75 |
+
+On rated poems CWR took 21.44 s more per turn [20.46, 22.57] than
+direct and used 2,533 more tokens [2,488, 2,586]. It also returns
+diagnostic evidence; the comparison measures no revision benefit.
+Intervals resample poems 4,000 times, keeping both passes and methods
+together. Reader sampling does not change recorded work.
+
+These are native turn durations and input plus output counts, including
+session overhead. Cached input and reasoning are subsets. Fixed order,
+cache state and service conditions limit generalization. Summed time
+does not measure parallel throughput, and counts do not establish price.
+All 246 distinct single-turn receipts matched the saved events and logs.
+Reproduce [usage.json](usage.json) with [usage.py](usage.py):
+`python -B usage.py STUDY FIRST_LIVE SECOND_LIVE` using the private
+study directory and the two corresponding run directories in order.
+
 ## Which distinctions mattered?
 
 On 665 pairs tied by CWR, the graded question recovered 286 correct

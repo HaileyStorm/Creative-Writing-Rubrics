@@ -1,0 +1,716 @@
+{
+  "draws": 4000,
+  "methods": {
+    "cwr": {
+      "all": {
+        "cache_write_input_tokens": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "total": 0
+        },
+        "cached_input_tokens": {
+          "mean": 6387.512195121952,
+          "median": 8448.0,
+          "p90": 8448.0,
+          "total": 523776
+        },
+        "duration_ms": {
+          "mean": 25301.451219512193,
+          "median": 25256.5,
+          "p90": 29746.7,
+          "total": 2074719
+        },
+        "first_token_ms": {
+          "mean": 12345.926829268292,
+          "median": 10940.0,
+          "p90": 17581.8,
+          "total": 1012366
+        },
+        "input_tokens": {
+          "mean": 15807.658536585366,
+          "median": 15808.0,
+          "p90": 15811.0,
+          "total": 1296228
+        },
+        "output_tokens": {
+          "mean": 1139.0,
+          "median": 1150.5,
+          "p90": 1340.1000000000001,
+          "total": 93398
+        },
+        "reasoning_output_tokens": {
+          "mean": 392.8048780487805,
+          "median": 345.0,
+          "p90": 585.3000000000004,
+          "total": 32210
+        },
+        "total_tokens": {
+          "mean": 16946.658536585364,
+          "median": 16958.0,
+          "p90": 17149.2,
+          "total": 1389626
+        }
+      },
+      "first": {
+        "cache_write_input_tokens": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "total": 0
+        },
+        "cached_input_tokens": {
+          "mean": 5151.219512195122,
+          "median": 8448.0,
+          "p90": 8448.0,
+          "total": 211200
+        },
+        "duration_ms": {
+          "mean": 26259.731707317074,
+          "median": 25749.0,
+          "p90": 29420.0,
+          "total": 1076649
+        },
+        "first_token_ms": {
+          "mean": 12921.0,
+          "median": 11667.0,
+          "p90": 19619.0,
+          "total": 529761
+        },
+        "input_tokens": {
+          "mean": 15808.658536585366,
+          "median": 15809.0,
+          "p90": 15812.0,
+          "total": 648155
+        },
+        "output_tokens": {
+          "mean": 1180.5121951219512,
+          "median": 1169.0,
+          "p90": 1360.0,
+          "total": 48401
+        },
+        "reasoning_output_tokens": {
+          "mean": 399.8536585365854,
+          "median": 365.0,
+          "p90": 516.0,
+          "total": 16394
+        },
+        "total_tokens": {
+          "mean": 16989.170731707316,
+          "median": 16982.0,
+          "p90": 17172.0,
+          "total": 696556
+        }
+      },
+      "rated": {
+        "cache_write_input_tokens": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "total": 0
+        },
+        "cached_input_tokens": {
+          "mean": 6336.0,
+          "median": 8448.0,
+          "p90": 8448.0,
+          "total": 506880
+        },
+        "duration_ms": {
+          "mean": 25313.0625,
+          "median": 25256.5,
+          "p90": 29796.0,
+          "total": 2025045
+        },
+        "first_token_ms": {
+          "mean": 12368.05,
+          "median": 10940.0,
+          "p90": 17674.000000000007,
+          "total": 989444
+        },
+        "input_tokens": {
+          "mean": 15807.625,
+          "median": 15808.0,
+          "p90": 15811.0,
+          "total": 1264610
+        },
+        "output_tokens": {
+          "mean": 1139.4,
+          "median": 1150.5,
+          "p90": 1343.8000000000002,
+          "total": 91152
+        },
+        "reasoning_output_tokens": {
+          "mean": 393.725,
+          "median": 345.0,
+          "p90": 595.2000000000002,
+          "total": 31498
+        },
+        "total_tokens": {
+          "mean": 16947.025,
+          "median": 16958.0,
+          "p90": 17153.1,
+          "total": 1355762
+        }
+      },
+      "rated_minus_direct": {
+        "duration_ms": {
+          "ci95": [
+            20464.4384375,
+            22566.155312500003
+          ],
+          "point": 21440.775,
+          "undefined": 0
+        },
+        "first_token_ms": {
+          "ci95": [
+            7467.603125,
+            10011.915937500002
+          ],
+          "point": 8632.125,
+          "undefined": 0
+        },
+        "output_tokens": {
+          "ci95": [
+            1021.399375,
+            1119.8890625000001
+          ],
+          "point": 1066.975,
+          "undefined": 0
+        },
+        "total_tokens": {
+          "ci95": [
+            2487.8621875000003,
+            2586.1665625000005
+          ],
+          "point": 2533.3750000000005,
+          "undefined": 0
+        }
+      },
+      "second": {
+        "cache_write_input_tokens": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "total": 0
+        },
+        "cached_input_tokens": {
+          "mean": 7623.804878048781,
+          "median": 8448.0,
+          "p90": 8448.0,
+          "total": 312576
+        },
+        "duration_ms": {
+          "mean": 24343.170731707316,
+          "median": 24200.0,
+          "p90": 29783.0,
+          "total": 998070
+        },
+        "first_token_ms": {
+          "mean": 11770.853658536585,
+          "median": 10446.0,
+          "p90": 16533.0,
+          "total": 482605
+        },
+        "input_tokens": {
+          "mean": 15806.658536585366,
+          "median": 15807.0,
+          "p90": 15810.0,
+          "total": 648073
+        },
+        "output_tokens": {
+          "mean": 1097.4878048780488,
+          "median": 1098.0,
+          "p90": 1311.0,
+          "total": 44997
+        },
+        "reasoning_output_tokens": {
+          "mean": 385.7560975609756,
+          "median": 344.0,
+          "p90": 593.0,
+          "total": 15816
+        },
+        "total_tokens": {
+          "mean": 16904.146341463416,
+          "median": 16904.0,
+          "p90": 17118.0,
+          "total": 693070
+        }
+      }
+    },
+    "direct": {
+      "all": {
+        "cache_write_input_tokens": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "total": 0
+        },
+        "cached_input_tokens": {
+          "mean": 6493.658536585366,
+          "median": 8320.0,
+          "p90": 8320.0,
+          "total": 532480
+        },
+        "duration_ms": {
+          "mean": 3885.3658536585367,
+          "median": 3787.5,
+          "p90": 4869.1,
+          "total": 318600
+        },
+        "first_token_ms": {
+          "mean": 3749.9756097560976,
+          "median": 3692.5,
+          "p90": 4717.500000000001,
+          "total": 307498
+        },
+        "input_tokens": {
+          "mean": 14341.268292682927,
+          "median": 14341.0,
+          "p90": 14345.0,
+          "total": 1175984
+        },
+        "output_tokens": {
+          "mean": 73.08536585365853,
+          "median": 71.0,
+          "p90": 99.9,
+          "total": 5993
+        },
+        "reasoning_output_tokens": {
+          "mean": 54.08536585365854,
+          "median": 52.0,
+          "p90": 80.9,
+          "total": 4435
+        },
+        "total_tokens": {
+          "mean": 14414.353658536585,
+          "median": 14412.0,
+          "p90": 14440.9,
+          "total": 1181977
+        }
+      },
+      "first": {
+        "cache_write_input_tokens": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "total": 0
+        },
+        "cached_input_tokens": {
+          "mean": 5479.024390243902,
+          "median": 8320.0,
+          "p90": 8320.0,
+          "total": 224640
+        },
+        "duration_ms": {
+          "mean": 3935.682926829268,
+          "median": 3796.0,
+          "p90": 5026.0,
+          "total": 161363
+        },
+        "first_token_ms": {
+          "mean": 3806.048780487805,
+          "median": 3694.0,
+          "p90": 4813.0,
+          "total": 156048
+        },
+        "input_tokens": {
+          "mean": 14342.268292682927,
+          "median": 14342.0,
+          "p90": 14346.0,
+          "total": 588033
+        },
+        "output_tokens": {
+          "mean": 74.14634146341463,
+          "median": 71.0,
+          "p90": 99.0,
+          "total": 3040
+        },
+        "reasoning_output_tokens": {
+          "mean": 55.146341463414636,
+          "median": 52.0,
+          "p90": 80.0,
+          "total": 2261
+        },
+        "total_tokens": {
+          "mean": 14416.414634146342,
+          "median": 14412.0,
+          "p90": 14441.0,
+          "total": 591073
+        }
+      },
+      "rated": {
+        "cache_write_input_tokens": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "total": 0
+        },
+        "cached_input_tokens": {
+          "mean": 6552.0,
+          "median": 8320.0,
+          "p90": 8320.0,
+          "total": 524160
+        },
+        "duration_ms": {
+          "mean": 3872.2875,
+          "median": 3776.5,
+          "p90": 4760.600000000001,
+          "total": 309783
+        },
+        "first_token_ms": {
+          "mean": 3735.925,
+          "median": 3676.5,
+          "p90": 4649.500000000001,
+          "total": 298874
+        },
+        "input_tokens": {
+          "mean": 14341.225,
+          "median": 14341.0,
+          "p90": 14345.0,
+          "total": 1147298
+        },
+        "output_tokens": {
+          "mean": 72.425,
+          "median": 71.0,
+          "p90": 99.10000000000001,
+          "total": 5794
+        },
+        "reasoning_output_tokens": {
+          "mean": 53.425,
+          "median": 52.0,
+          "p90": 80.10000000000001,
+          "total": 4274
+        },
+        "total_tokens": {
+          "mean": 14413.65,
+          "median": 14412.0,
+          "p90": 14440.1,
+          "total": 1153092
+        }
+      },
+      "rated_minus_direct": {
+        "duration_ms": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0,
+          "undefined": 0
+        },
+        "first_token_ms": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0,
+          "undefined": 0
+        },
+        "output_tokens": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0,
+          "undefined": 0
+        },
+        "total_tokens": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0,
+          "undefined": 0
+        }
+      },
+      "second": {
+        "cache_write_input_tokens": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "total": 0
+        },
+        "cached_input_tokens": {
+          "mean": 7508.292682926829,
+          "median": 8320.0,
+          "p90": 8320.0,
+          "total": 307840
+        },
+        "duration_ms": {
+          "mean": 3835.048780487805,
+          "median": 3779.0,
+          "p90": 4744.0,
+          "total": 157237
+        },
+        "first_token_ms": {
+          "mean": 3693.9024390243903,
+          "median": 3691.0,
+          "p90": 4641.0,
+          "total": 151450
+        },
+        "input_tokens": {
+          "mean": 14340.268292682927,
+          "median": 14340.0,
+          "p90": 14344.0,
+          "total": 587951
+        },
+        "output_tokens": {
+          "mean": 72.02439024390245,
+          "median": 71.0,
+          "p90": 100.0,
+          "total": 2953
+        },
+        "reasoning_output_tokens": {
+          "mean": 53.02439024390244,
+          "median": 52.0,
+          "p90": 81.0,
+          "total": 2174
+        },
+        "total_tokens": {
+          "mean": 14412.292682926829,
+          "median": 14410.0,
+          "p90": 14440.0,
+          "total": 590904
+        }
+      }
+    },
+    "graded": {
+      "all": {
+        "cache_write_input_tokens": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "total": 0
+        },
+        "cached_input_tokens": {
+          "mean": 6189.268292682927,
+          "median": 8320.0,
+          "p90": 8320.0,
+          "total": 507520
+        },
+        "duration_ms": {
+          "mean": 7381.109756097561,
+          "median": 7014.5,
+          "p90": 10047.400000000001,
+          "total": 605251
+        },
+        "first_token_ms": {
+          "mean": 7164.609756097561,
+          "median": 6703.5,
+          "p90": 9881.300000000003,
+          "total": 587498
+        },
+        "input_tokens": {
+          "mean": 14669.268292682927,
+          "median": 14669.0,
+          "p90": 14673.0,
+          "total": 1202880
+        },
+        "output_tokens": {
+          "mean": 221.1951219512195,
+          "median": 208.5,
+          "p90": 321.70000000000005,
+          "total": 18138
+        },
+        "reasoning_output_tokens": {
+          "mean": 191.2560975609756,
+          "median": 178.0,
+          "p90": 285.9,
+          "total": 15683
+        },
+        "total_tokens": {
+          "mean": 14890.463414634147,
+          "median": 14875.5,
+          "p90": 14993.5,
+          "total": 1221018
+        }
+      },
+      "first": {
+        "cache_write_input_tokens": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "total": 0
+        },
+        "cached_input_tokens": {
+          "mean": 5073.170731707317,
+          "median": 8320.0,
+          "p90": 8320.0,
+          "total": 208000
+        },
+        "duration_ms": {
+          "mean": 7639.707317073171,
+          "median": 7234.0,
+          "p90": 11058.0,
+          "total": 313228
+        },
+        "first_token_ms": {
+          "mean": 7448.804878048781,
+          "median": 7142.0,
+          "p90": 10889.0,
+          "total": 305401
+        },
+        "input_tokens": {
+          "mean": 14670.268292682927,
+          "median": 14670.0,
+          "p90": 14674.0,
+          "total": 601481
+        },
+        "output_tokens": {
+          "mean": 228.0731707317073,
+          "median": 217.0,
+          "p90": 322.0,
+          "total": 9351
+        },
+        "reasoning_output_tokens": {
+          "mean": 198.3658536585366,
+          "median": 181.0,
+          "p90": 286.0,
+          "total": 8133
+        },
+        "total_tokens": {
+          "mean": 14898.341463414634,
+          "median": 14889.0,
+          "p90": 14994.0,
+          "total": 610832
+        }
+      },
+      "rated": {
+        "cache_write_input_tokens": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "total": 0
+        },
+        "cached_input_tokens": {
+          "mean": 6136.0,
+          "median": 8320.0,
+          "p90": 8320.0,
+          "total": 490880
+        },
+        "duration_ms": {
+          "mean": 7370.8375,
+          "median": 6820.0,
+          "p90": 10083.0,
+          "total": 589667
+        },
+        "first_token_ms": {
+          "mean": 7163.375,
+          "median": 6592.5,
+          "p90": 9928.300000000001,
+          "total": 573070
+        },
+        "input_tokens": {
+          "mean": 14669.225,
+          "median": 14669.0,
+          "p90": 14673.0,
+          "total": 1173538
+        },
+        "output_tokens": {
+          "mean": 221.275,
+          "median": 200.5,
+          "p90": 322.80000000000007,
+          "total": 17702
+        },
+        "reasoning_output_tokens": {
+          "mean": 191.4875,
+          "median": 175.0,
+          "p90": 287.60000000000014,
+          "total": 15319
+        },
+        "total_tokens": {
+          "mean": 14890.5,
+          "median": 14870.0,
+          "p90": 14994.4,
+          "total": 1191240
+        }
+      },
+      "rated_minus_direct": {
+        "duration_ms": {
+          "ci95": [
+            2992.0671875,
+            4027.0756250000004
+          ],
+          "point": 3498.55,
+          "undefined": 0
+        },
+        "first_token_ms": {
+          "ci95": [
+            2927.3484375,
+            3955.3084375000003
+          ],
+          "point": 3427.4500000000003,
+          "undefined": 0
+        },
+        "output_tokens": {
+          "ci95": [
+            128.4940625,
+            170.5509375
+          ],
+          "point": 148.85000000000002,
+          "undefined": 0
+        },
+        "total_tokens": {
+          "ci95": [
+            456.4940625,
+            498.5509375000001
+          ],
+          "point": 476.85,
+          "undefined": 0
+        }
+      },
+      "second": {
+        "cache_write_input_tokens": {
+          "mean": 0.0,
+          "median": 0.0,
+          "p90": 0.0,
+          "total": 0
+        },
+        "cached_input_tokens": {
+          "mean": 7305.365853658536,
+          "median": 8320.0,
+          "p90": 8320.0,
+          "total": 299520
+        },
+        "duration_ms": {
+          "mean": 7122.512195121952,
+          "median": 6742.0,
+          "p90": 9670.0,
+          "total": 292023
+        },
+        "first_token_ms": {
+          "mean": 6880.414634146341,
+          "median": 6544.0,
+          "p90": 9417.0,
+          "total": 282097
+        },
+        "input_tokens": {
+          "mean": 14668.268292682927,
+          "median": 14668.0,
+          "p90": 14672.0,
+          "total": 601399
+        },
+        "output_tokens": {
+          "mean": 214.3170731707317,
+          "median": 191.0,
+          "p90": 312.0,
+          "total": 8787
+        },
+        "reasoning_output_tokens": {
+          "mean": 184.14634146341464,
+          "median": 168.0,
+          "p90": 279.0,
+          "total": 7550
+        },
+        "total_tokens": {
+          "mean": 14882.585365853658,
+          "median": 14858.0,
+          "p90": 14984.0,
+          "total": 610186
+        }
+      }
+    }
+  },
+  "rated": 40,
+  "seed": 20261224,
+  "turns": 246
+}
