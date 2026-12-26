@@ -42,6 +42,14 @@ readings, not new grades or independent estimates of future risk.
 Run [cross_readings.py](cross_readings.py) with the same three roots
 as [transitions.py](transitions.py). [All outcomes](cross-readings.json).
 
+**[Communicating a metaphor](../metaphorical-connections-v1/README.md).**
+On 109 poems under six prompts, 105 had an unambiguous success or
+failure label. Recovering both prompt nouns from the remaining language
+earned .545 versus .673 with nouns visible and .690 for simply counting
+distinct prompt nouns. Removing the nouns reversed 71/304 orders.
+This is context sensitivity, not repeated grading. No CWR or direct
+judgment; four other prompts remain outside analysis.
+
 **[Imagery resolution](../hbq-graded-imagery-41-20261223/README.md#which-reader-distinctions-are-missing-from-the-questions).**
 On 422 poem pairs with identical CWR verdicts within both readings,
 two disjoint groups of readers agreed on 322.4 pairs in expectation.
