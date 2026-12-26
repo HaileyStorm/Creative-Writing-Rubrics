@@ -111,6 +111,12 @@ repeat-grading claim follows. The prediction commitment is
 
 ## Prospective development question
 
+The [seven-word screen](PROTOCOL.md) fixes the first comparison to the
+largest length group: 27 texts and 351 possible pairs. The remaining 41
+controls stay outside this test. The [renderer](design.py) produces plan
+SHA-256 `6099308db611ef0336400c70d66de0c2e457aadd942dc73ae606971e8222092e`.
+This is a design commitment, not evidence of collection or eligibility.
+
 Compare two separate judgments of **perceptual resolution** and **literary
 function** with the existing combined scale and direct vividness. Resolution
 asks how specifically a reader can locate or sense an event without adding
