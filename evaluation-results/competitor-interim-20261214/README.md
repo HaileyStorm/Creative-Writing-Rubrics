@@ -102,6 +102,11 @@ had lower mapped error. On the first reading graded
 scores tied 304/779 pairs versus CWR's 665. No grade separated vivid
 but inert imagery from active imagery at the two binary cutoffs.
 
+The [non-poetic control inventory](../hbq-control-imagery-transfer-v1/README.md)
+has 709 possible equal-length pairs across 68 texts. This could test
+whether a clear but incidental detail is underrated. It shares the same
+reader study and supplies no independent poetry confirmation.
+
 Against [51 individual readers](../hbq-graded-imagery-41-20261223/README.md#how-well-do-repeated-judgments-match-individual-readers)
 on those same poems, direct vividness earned .574 → .581 versus graded
 .568 → .569, CWR .514 → .519, confidence .559 → .549, words .560 and
