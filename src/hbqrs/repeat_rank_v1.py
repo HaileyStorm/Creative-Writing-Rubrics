@@ -132,19 +132,34 @@ def per_item_leave_one_repeat_out(values: Sequence[Sequence[Any]]) -> dict[str, 
 
 def compare_repeat_orders(
     first: Mapping[str, Any], repeat: Mapping[str, Any], reference: Mapping[str, Any],
-    *, score_bounds: tuple[Any, Any], cross_readings: bool = False,
+    *, score_bounds: tuple[Any, Any], cross_readings: bool = False, shared_readers: bool = False,
 ) -> dict[str, Any]:
     """Compare two higher-is-better readings within one comparable item set.
 
     Use the same item IDs in all three mappings and None for unavailable
     observations. Set cross_readings to check all four choices of one score
-    per item. All pairs have equal weight. No individual data is returned.
+    per item. With shared_readers, each reference maps reader IDs to scores;
+    only readers of both items determine the pair's direction. All pairs have
+    equal weight. No individual data is returned.
     """
-    rows, missing, lo, hi = _prepare(first, repeat, reference, score_bounds)
-    return _report(rows, missing, lo, hi, None, cross_readings=cross_readings)
+    rows, missing, lo, hi = _prepare(first, repeat, reference, score_bounds, shared_readers)
+    return _report(rows, missing, lo, hi, None, cross_readings=cross_readings,
+                   shared_readers=shared_readers)
 
 
-def _prepare(first, repeat, reference, score_bounds):
+def _reference(value, shared_readers):
+    if not shared_readers:
+        return None if value is None else _scalar(value)
+    if value is None:
+        return {}
+    if not isinstance(value, Mapping) or not all(isinstance(k, str) and k.strip() for k in value):
+        raise ValueError("Expected a mapping from nonblank reader IDs to scores")
+    return {k: _scalar(v) for k, v in value.items() if v is not None}
+
+
+def _prepare(first, repeat, reference, score_bounds, shared_readers):
+    if type(shared_readers) is not bool:
+        raise ValueError("shared_readers must be a boolean")
     if not all(isinstance(m, Mapping) for m in (first, repeat, reference)):
         raise ValueError("Expected three item-to-score mappings")
     if len(first) < 2 or not all(isinstance(k, str) and k.strip() for k in first):
@@ -160,7 +175,8 @@ def _prepare(first, repeat, reference, score_bounds):
     rows = {}
     missing = {"first_only": 0, "repeat_only": 0, "both": 0}
     for key in first:
-        a, b, h = (None if m[key] is None else _scalar(m[key]) for m in (first, repeat, reference))
+        a, b = (None if m[key] is None else _scalar(m[key]) for m in (first, repeat))
+        h = _reference(reference[key], shared_readers)
         if any(x is not None and not lo <= x <= hi for x in (a, b)):
             raise ValueError("Score outside declared bounds")
         if a is None or b is None:
@@ -195,7 +211,8 @@ def _cross_state(a, b, x, y):
     return "always_tied" if low == high else "can_tie"
 
 
-def _report(items, missing, lo, hi, groups, baseline_rows=None, *, cross_readings=False):
+def _report(items, missing, lo, hi, groups, baseline_rows=None, *, cross_readings=False,
+            shared_readers=False):
     rows = items.values()
     pools = defaultdict(list)
     for key in items:
@@ -213,6 +230,7 @@ def _report(items, missing, lo, hi, groups, baseline_rows=None, *, cross_reading
         columns = ("separated", "can_tie", "can_reverse", "always_tied")
         mixed = {k: dict.fromkeys(columns, 0) for k in ("all_pairs", *outcomes)}
     missing_ref = tied_ref = first_points = repeat_points = 0
+    overlap = defaultdict(int)
     pairs = (pair for pool in pools.values() for pair in combinations(pool, 2))
     for left, right in pairs:
         a, b, h = items[left]
@@ -223,6 +241,12 @@ def _report(items, missing, lo, hi, groups, baseline_rows=None, *, cross_reading
         if cross_readings:
             cross = _cross_state(a, b, x, y)
             mixed["all_pairs"][cross] += 1
+        if shared_readers:
+            readers = h.keys() & z.keys()
+            overlap[len(readers)] += 1
+            # Compare exact sums on the same denominator, never two item means.
+            h, z = ((sum(h[r] for r in readers), sum(z[r] for r in readers))
+                    if readers else (None, None))
         if h is None or z is None:
             missing_ref += 1
         elif h == z:
@@ -246,6 +270,7 @@ def _report(items, missing, lo, hi, groups, baseline_rows=None, *, cross_reading
     drift = sum((abs(a - b) for a, b, _ in rows), Fraction())
     return {
         "policy": "matched_repeat_orders_v1",
+        **({"shared_reader_pairs_by_count": dict(sorted(overlap.items()))} if shared_readers else {}),
         "planned_items": n + sum(missing.values()), "matched_items": n, "missing_scores": missing,
         "floor": [sum(row[i] == lo for row in rows) for i in (0, 1)],
         "ceiling": [sum(row[i] == hi for row in rows) for i in (0, 1)],
@@ -267,6 +292,7 @@ def compare_repeat_methods(
     groups: Mapping[str, str] | None = None,
     baseline: str | None = None,
     cross_readings: bool = False,
+    shared_readers: bool = False,
 ) -> dict[str, Any]:
     """Report available and common two-pass results, comparing only within groups.
 
@@ -274,6 +300,7 @@ def compare_repeat_methods(
     missing data. Report one count per eligible unordered pair, not per group.
     A named baseline adds common-pair outcome tables for the other methods.
     Set cross_readings to check mixed scores in both available and common sets.
+    Set shared_readers for item-to-reader score maps as in compare_repeat_orders.
     """
     if (not all(isinstance(m, Mapping) for m in (first, repeat, reference, score_bounds))
             or len(first) < 2 or not all(isinstance(k, str) and k.strip() for k in first)
@@ -284,7 +311,8 @@ def compare_repeat_methods(
         raise ValueError("Expected a nonblank group for every item")
     if baseline is not None and (not isinstance(baseline, str) or baseline not in first):
         raise ValueError("Expected a named baseline method")
-    prepared = {k: _prepare(first[k], repeat[k], reference, score_bounds[k]) for k in first}
+    prepared = {k: _prepare(first[k], repeat[k], reference, score_bounds[k], shared_readers)
+                for k in first}
     common = set(reference)
     for rows, _, _, _ in prepared.values():
         common.intersection_update(rows)
@@ -292,10 +320,11 @@ def compare_repeat_methods(
     for name, (rows, missing, lo, hi) in prepared.items():
         selected = {k: row for k, row in rows.items() if k in common}
         results[name] = {
-            "available": _report(rows, missing, lo, hi, groups, cross_readings=cross_readings),
+            "available": _report(rows, missing, lo, hi, groups, cross_readings=cross_readings,
+                                 shared_readers=shared_readers),
             "common": _report(selected, dict.fromkeys(missing, 0), lo, hi, groups,
                               prepared[baseline][0] if baseline is not None and name != baseline else None,
-                              cross_readings=cross_readings),
+                              cross_readings=cross_readings, shared_readers=shared_readers),
         }
     return {"policy": "matched_repeat_methods_v1", "planned_items": len(reference),
             "common_items": len(common), "within_groups": groups is not None, "methods": results,

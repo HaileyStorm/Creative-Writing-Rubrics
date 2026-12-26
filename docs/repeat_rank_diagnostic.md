@@ -75,8 +75,40 @@ compare only within prompts or triplets. Each eligible pair counts
 once; larger groups contribute more pairs. Singleton items still count
 toward score distributions and drift. If no shared pair survives,
 alignment is null. Omit groups only when all items are comparable.
-The helper expects a scalar reference per item; do not force cyclic
-preferences into this format.
+
+## Did the same readers rate both texts?
+
+By default each reference is one number. With uneven reader coverage,
+different panel means can give the opposite answer from the people
+who rated both texts. Pass `shared_readers=True` to either helper:
+
+```python
+scores = {"A": 3, "B": 2, "C": 1}
+ratings = {"A": {"r1": 4, "r2": 1}, "B": {"r1": 3}, "C": {"r3": 5}}
+report = compare_repeat_orders(
+    scores, scores, ratings, score_bounds=(1, 3), shared_readers=True,
+)
+assert report["shared_reader_pairs_by_count"] == {0: 2, 1: 1}
+assert report["outcomes"]["right_twice"] == 1
+```
+
+The overall mean for A is 2.5, below B's 3. The only reader of both
+preferred A. C has no shared readers, so both its pairs are missing
+for alignment but still count for model stability. The example reuses
+scores to illustrate the calculation; it is not repeat evidence.
+
+Use consistent nonblank reader IDs and comparable rating scales.
+An absent reader or a `None` score means unavailable; zero is a score.
+Use `None` or an empty mapping for an unrated item. The histogram counts
+pairs by number of shared ratings before excluding reference ties.
+The direction compares means over those readers, not majority votes.
+Different pairs can have different readers and even form a cycle.
+Do not interpret the result as a single overall reader ranking.
+
+On the [matched-reader imagery check](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/ed3f4c2009a1f17ca44dd91004fd2c5fd87b24c5/evaluation-results/hbq-control-imagery-transfer-v1#does-reader-matching-matter-on-the-previously-opened-poems),
+the helper reproduced both credits and net stable for all four methods
+on 771 strict pairs and on 86 strict pairs of equal word count. Of 820
+pairs overall, 40 lacked overlap and nine tied on the shared ratings.
 
 ## What if the drafts were graded on different passes?
 

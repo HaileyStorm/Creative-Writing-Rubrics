@@ -85,6 +85,31 @@ def test_mixing_readings_can_undo_a_repeated_order_or_break_two_ties():
     assert report["common"]["cross_readings"]["right_twice"]["separated"] == 0
 
 
+def test_shared_readers_can_reverse_panel_means_and_have_cyclic_preferences():
+    # A beats B, B beats C, C beats A. D has no shared reader.
+    refs = {"a": {"ab": 2, "ca": 1}, "b": {"ab": 1, "bc": 7},
+            "c": {"bc": 6, "ca": 2}, "d": {"ab": None, "d": 7}}
+    scores = {"base": dict(a=3, b=2, c=1, d=0), "other": dict(a=2, b=3, c=1, d=None)}
+    reports = compare_repeat_methods(scores, scores, refs, baseline="base", shared_readers=True,
+                                     score_bounds=dict.fromkeys(scores, (0, 3)))["methods"]
+    base = reports["base"]["available"]
+    assert base["shared_reader_pairs_by_count"] == {0: 3, 1: 3}
+    assert base["missing_reference_pairs"] == 3 and base["ranks"]["stable_strict"] == 6
+    assert base["first_credit"] == 2/3 and base["net_stable"] == 1/3
+    other = reports["other"]["common"]
+    assert other["transitions_from_baseline"]["right_twice"]["wrong_twice"] == 1
+    assert other["shared_reader_pairs_by_count"] == {1: 3}
+
+
+def test_shared_readers_use_mean_difference_not_majority_or_unpaired_ratings():
+    scores = dict(a=2, b=1)
+    refs = dict(a=dict(x=2, y=2, z=1, extra=7), b=dict(x=1, y=1, z=3))
+    result = compare_repeat_orders(scores, scores, refs, score_bounds=(1, 2), shared_readers=True)
+    assert result["tied_reference_pairs"] == 1 and result["net_stable"] is None
+    with pytest.raises(ValueError, match="reader IDs"):
+        compare_repeat_orders(scores, scores, scores, score_bounds=(1, 2), shared_readers=True)
+
+
 def test_constant_scores_do_not_earn_strict_stability():
     scores = {"a": 10, "b": 10}
     report = compare_repeat_orders(scores, scores, {"a": 1, "b": 2}, score_bounds=(0, 10))
