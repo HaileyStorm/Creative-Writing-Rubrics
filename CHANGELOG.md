@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.18 — 2026-12-26
+
+- Reject contradictory hard-gate summaries in both readiness checks. A saved `VALID` summary can no longer hide a failed or unresolved listed requirement and allow a draft to win an interval comparison. HBQ-RS 1.2.1 scoring is unchanged.
+- Add replay checks for 82 poetry and 24 story readings. The repeated image-interaction projection fell short of direct vividness on the 41 poems.
+- Separate yes/no reversals from assessment changes in the batching study. On eight revision drafts, requiring the same winner in both display orders missed gains compared with either single order. These are development findings, not new defaults.
+
 ## 1.4.17 — 2026-12-26
 
 - Check whether a ranking can reverse when comparing drafts graded on different passes. Set `cross_readings=True` in either repeat comparison helper.
