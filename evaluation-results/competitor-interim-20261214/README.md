@@ -88,6 +88,14 @@ It trailed length after every clip deletion. Four-word context earned
 context sensitivity against listener judgments after audio presentation.
 Independent repeat grades are unavailable. No second-story evaluation.
 
+On [143 English two-word metaphors](../two-word-aptness-v1/README.md),
+human familiarity ranked contextual aptness at .771 and concreteness
+at .520 across 10,004 strict pairs. Masked word predictability earned
+.606 in the sentence and .557 alone. The difference between those
+predictors earned .573, missing its .600 screen. It helped where the
+less familiar expression fit better, an exploratory subset. No repeat
+grades or CWR comparison. Keep the remaining 157 expressions closed.
+
 On [22 Italian literary metaphors](../literary-metaphor-context-v1/README.md),
 four checks ranked reader-rated meaningfulness gains at .467 → .533
 versus direct .493 → .463. They kept 3 correct and 16 wrong orders,
