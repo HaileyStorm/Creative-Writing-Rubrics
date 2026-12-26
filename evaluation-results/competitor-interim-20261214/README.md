@@ -668,6 +668,12 @@ Different readers, personas, judges, order swaps, and batch changes test
 different questions. Recomputing scores from a saved response is deterministic
 replay. None counts as another grading. See [partial repeats and order controls](#repeatability-and-available-unmatched-controls).
 
+**Batch context on one story:** [five readings per condition](../hbq-batch-stable-disagreement-v1/README.md#what-moved-the-observed-score)
+gave a 1.824-point advantage for 24 leaves over one batch, including 1.564
+points from YES/NO reversals. Mean absolute repeat differences within
+conditions were larger (2.504 and 1.978). This cannot establish a better
+batch size for human alignment or ranking.
+
 ### Other matched human comparisons
 
 [Imagery calibration transfer](../hbq-poetry-image-components-20261223/README.md#does-calibration-transfer-between-the-two-on006648-panels):

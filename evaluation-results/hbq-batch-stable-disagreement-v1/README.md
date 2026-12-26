@@ -6,6 +6,45 @@ Of the 178 criteria, 143 returned the same state in all five runs **within each 
 
 The original run notes in both arms say that no established project voice or comparison was supplied. The two labels have different scoring semantics: the current scorer removes `NOT_APPLICABLE` from the applicable weight and retains `CANNOT_ASSESS` as unassessed weight. This is a concrete example of stable judgments leaving an applicability decision unresolved; it does not by itself identify the correct historical label or establish its historical score effect. The criterion's current text is conditional on an established voice being supplied, but this recount does not prove identical historical prompt instructions or that batch size alone caused the difference.
 
+## What moved the observed score?
+
+The 24-leaf runs averaged **89.599** versus **87.775** for one batch.
+The smaller batches scored higher in 20 of 25 cross-run comparisons.
+But the mean absolute difference between two readings *at the same size*
+was 2.504 points for 24 leaves and 1.978 for one batch (ten pairs each).
+Either exceeds the 1.824-point difference in means. A single comparison
+could easily give a different impression of the size or direction.
+
+| Source of difference, 24 leaves minus single | Mean points | Range dropping one run from each arm |
+|---|---:|---:|
+| YES versus NO | +1.564 | +0.467 to +2.939 |
+| Assessed versus excluded from observed score | +0.260 | +0.203 to +0.365 |
+| Total | +1.824 | +0.714 to +3.168 |
+
+About 86% of the net gap came from opposite answers to questions both
+readings assessed. Resolving applicability alone would miss most of the
+disagreement. Smaller deductions for repetition contributed +0.601 points,
+the freshness domain +0.478 and holistic success +0.400; emotional and
+intellectual effect offset them by 0.324. Individual changes also cancel:
+the purple-prose fatigue question contributed +0.500, but the whole
+purple-prose penalty contributed only +0.167. A useful follow-up would
+hold presentation fixed and compare what the judge cited as redundant
+versus purposeful repetition. These data cannot tell which reading is better.
+
+Run `python evaluation-results/hbq-batch-stable-disagreement-v1/attribution.py`
+from the repository root. For each scored domain or penalty, let A be assessed
+weight, F failed weight and r = F/A. With all 100 base points assessed at
+the domain level and no clipping, the score is 100 minus the sum of each
+domain or penalty cap times r. For each pair, allocate the change in r
+as (change in F minus mean r times change in A) divided by mean A,
+using each question's changes and the two endpoint means. This symmetric
+accounting identity reconciles each pair before rounding. Both unassessed
+states have zero assessed and failed weight. Supplemental answers carry
+no points. The script checks reconstruction against all ten saved scores.
+The ranges recompute means for every 4-by-4 subset, not confidence intervals.
+The allocation describes these reports, not causal effects of changing
+individual questions or independent replication across stories.
+
 ## Scoring sensitivity
 
 A separate current-scorer replay reproduced the saved final-score bounds, weighted coverage, status and hard-gate status for all ten runs. Changing only this criterion from its saved state to the other state left the observed score and `SCORED` status unchanged in all ten hypothetical replays. For the 24-leaf runs, replacing `NOT_APPLICABLE` with `CANNOT_ASSESS` lowered reported coverage by 0.0096 and the lower score bound by approximately 0.955 points. For the single-batch runs, the reverse change raised coverage by 0.0095–0.0096 and the lower bound by 0.895–0.955 points. Upper bounds remained unchanged in nine runs and fell by 0.0606 in one. These are differences in rounded report values; bounds are not confidence intervals.
