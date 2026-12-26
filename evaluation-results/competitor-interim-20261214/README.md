@@ -223,6 +223,12 @@ could cover every mismatch in at most 21 pairs including the original
 match. All 51 reports recorded identity weight profiles; requiring
 matching weight adjustments changed no decision.
 
+On [127 two-word metaphors](../two-word-aptness-v1/README.md#does-sensory-detail-predict-aptness),
+mean sensory strength ranked aptness at .483 and added sensory detail
+at .492 versus sentence prediction at .598. Both paired gaps excluded
+zero in favor of sentence prediction. Visual strength earned .608 on
+concreteness but only .474 on aptness. No repeated judgments.
+
 On [62 matched simile pairs](../hauser-simile-quality-v1/README.md#do-good-comparisons-evoke-the-same-senses-as-the-source),
 matching the literal sentence's sensory profile earned .412, behind
 mean sensory strength of new words (.650) and HAUSER Quality (.602).

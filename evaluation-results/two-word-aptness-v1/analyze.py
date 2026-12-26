@@ -18,7 +18,7 @@ def interval(x):
                 ci95=np.percentile(valid, [2.5, 97.5]).tolist())
 
 
-def analyze(source, predictions):
+def inputs(source, predictions):
     groups, rows = partition(source)
     raw = Path(predictions).read_bytes()
     if sha256(raw).hexdigest() != PIN:
@@ -28,8 +28,6 @@ def analyze(source, predictions):
     if set(pred) != set(map(str, ids)):
         raise ValueError("Mismatched predictions")
     group = np.repeat(np.arange(len(groups)), list(map(len, groups)))
-    rng = np.random.default_rng(20261226)
-    weights = np.vstack([np.ones(74), rng.multinomial(74, [1/74]*74, 4000)])
 
     def field(key):
         return np.array([Decimal(rows[i][key]) for i in ids])
@@ -39,8 +37,14 @@ def analyze(source, predictions):
                    isolated=np.round(alone, 6), words=np.array([len(rows[i]["context"].split()) for i in ids]),
                    concrete=field("CON"), familiar=field("FAMc"), constant=np.zeros(len(ids)))
     targets = dict(aptness=field("APTc"), change=field("APTc")-field("APTi"))
+    return ids, rows, group, methods, targets
+
+
+def compare(group, methods, targets, contrasts, split_familiarity=False):
+    rng = np.random.default_rng(20261226)
+    weights = np.vstack([np.ones(74), rng.multinomial(74, [1/74]*74, 4000)])
     results = {}
-    i, j = np.triu_indices(len(ids), 1)
+    i, j = np.triu_indices(len(group), 1)
 
     def order(x):
         return (x[i] > x[j]).astype(int) - (x[i] < x[j]).astype(int)
@@ -48,7 +52,7 @@ def analyze(source, predictions):
     for name, target in targets.items():
         truth = order(target)
         scopes = {"all": np.ones(len(i), dtype=bool), "within": group[i] == group[j]}
-        if name == "aptness":
+        if name == "aptness" and split_familiarity:
             # Exploratory partition after the primary comparison.
             alignment = order(methods["familiar"])*truth
             scopes.update(less_familiar=alignment < 0, more_familiar=alignment > 0)
@@ -63,18 +67,28 @@ def analyze(source, predictions):
 
             denom = total(1)
             for key, x in methods.items():
+                if name == key:
+                    continue
                 signed = (order(x)*truth)[keep]
                 with np.errstate(invalid="ignore"):
                     rates[key] = .5 + .5*total(signed)/denom
                 stats[key] = dict(correct=int(sum(signed > 0)), tied=int(sum(signed == 0)),
-                                  wrong=int(sum(signed < 0)), credit=interval(rates[key]),
-                                  lift_minus=interval(rates["lift"]-rates[key]))
+                                  wrong=int(sum(signed < 0)), credit=interval(rates[key]))
+            for key, rate in rates.items():
+                for contrast in contrasts:
+                    stats[key][contrast+"_minus"] = interval(rates[contrast]-rate)
             results[name+"_"+scope] = dict(strict=int(sum(keep)), ties=int(sum(mask & ~keep)), methods=stats)
+    return results
+
+
+def analyze(source, predictions):
+    ids, _, group, methods, targets = inputs(source, predictions)
+    results = compare(group, methods, targets, ["lift"], split_familiarity=True)
     main = results["aptness_all"]["methods"]
     passed = (main["lift"]["credit"]["point"] >= .60
               and all(main[k]["lift_minus"]["point"] >= .03 for k in ("sentence","isolated","words","constant"))
               and main["isolated"]["lift_minus"]["ci95"][0] > 0)
-    return dict(items=len(ids), groups=len(groups), results=results, passed=passed,
+    return dict(items=len(ids), groups=len(set(group)), results=results, passed=passed,
                 distinct={k:len(set(x)) for k,x in (methods | targets).items()},
                 seed=20261226, draws=4000)
 

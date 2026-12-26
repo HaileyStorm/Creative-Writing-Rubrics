@@ -40,6 +40,47 @@ For the change in aptness from isolation to context, lift earned .549
 [.497, .595] on 10,081 strict pairs (72 ties), compared with sentence
 .539, isolated .501 and concreteness .597. Change compares group means.
 
+## Does sensory detail predict aptness?
+
+**Neither sensory measure passed the [transfer screen](TRANSFER.md).**
+Mean sensory strength looked promising for [similes competing to rewrite
+the same sentence](../hauser-simile-quality-v1/README.md). Here, two-word
+metaphors appear in different sentences. Neither strength nor the largest
+sensory gain over surrounding words matched the sentence model. This is
+a different comparison and a different human question.
+
+| Predictor | Right / tied / wrong on aptness | Credit [95% range] |
+|---|---:|---:|
+| Mean across six senses | 3,813 / 0 / 4,075 | .483 [.420, .546] |
+| Largest gain over context | 3,882 / 0 / 4,006 | .492 [.432, .551] |
+| Strongest sense alone | 3,739 / 3 / 4,146 | .474 [.399, .548] |
+| Visual alone | 3,741 / 2 / 4,145 | .474 [.391, .556] |
+| Sentence predictability | 4,716 / 0 / 3,172 | .598 [.534, .652] |
+| Context lift | 4,498 / 0 / 3,390 | .570 [.511, .626] |
+| Sentence length | 3,946 / 873 / 3,069 | .556 [.509, .606] |
+| Human familiarity | 6,091 / 79 / 1,718 | .777 [.740, .816] |
+
+Against sentence predictability the paired gaps were −.114 [−.196, −.026]
+for mean strength and −.106 [−.196, −.013] for gain. On 169 strict pairs
+within connected word groups they earned .538 and .503 versus .657.
+For change in aptness with context they earned .445 and .478 on 7,944
+strict pairs. Visual strength ranked **concreteness** at .608 [.543, .669]
+on 7,896 strict pairs. That secondary finding does not support using
+visual strength to reward apt comparisons.
+
+The [Lancaster norms](https://osf.io/48wsc/) covered both words and
+some context for 127/143 expressions in 68/74 development groups. All
+methods omit the same 16 incomplete phrases. Of 8,001 remaining pairs,
+113 tied on aptness. Neither main sensory measure tied or reached 0 or
+5. Ranges resample the original 74 groups together 4,000 times. These
+fixed lookups supply no repeat judgments. The 157 reserved expressions
+remain outside analysis.
+
+Run `python -B transfer.py NORMS_CSV PREDICTIONS_JSON LANCASTER_CSV`
+using the original development inputs. A separate decimal calculation
+matched the strength, gain and visual counts for all three outcomes.
+[Code](transfer.py) · [All matched comparisons](transfer.json)
+
 ## When familiarity points the wrong way
 
 After seeing the primary result we separated pairs by whether the more
