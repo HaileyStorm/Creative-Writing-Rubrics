@@ -42,6 +42,35 @@ These are exhaustive, overlapping choices for one pair of drafts, not
 independent judgments. Nothing was regraded. This does not establish a
 minimum sample size, judge repeatability, reader preference or a better blend.
 
+## What could an editor tell before grading the rest?
+
+The opening two chapters favored the rewrite by 0.80 points.
+**A loss of just 0.40 points per remaining chapter would erase that
+lead.** After five chapters, the rewrite trailed by 1.89 points and
+needed a 9.45-point gain in the last chapter to tie.
+
+| Opening chapters scored | Rewrite minus original | Remaining mean difference needed to tie | Full mean bounds allowing omitted scores |
+|---:|---:|---:|---:|
+| 1 | +1.12 | −0.22 | −83.44 to +83.61 |
+| 2 | +0.80 | −0.40 | −66.75 to +67.02 |
+| 3 | −0.83 | +0.83 | −50.77 to +49.68 |
+| 4 | −1.50 | +3.00 | −34.74 to +32.43 |
+| 5 | −1.89 | +9.45 | −18.66 to +15.28 |
+| 6 | −2.22 | — | −2.64 to −1.98 |
+
+The threshold holds observed points fixed. The last column also lets
+each observed score move within its printed bounds and each missing
+score range from 0 to 100. It uses no scores from hidden chapters.
+All 922 incomplete combinations allowed either direction, even though
+the actual matched samples of three or more always favored the original.
+There were 140 combinations with no shared chapter at all.
+
+Run `python evaluation-results/hbq-chapter-sampling-v1/omission.py`
+for the [results](omission.json), using the [chapter sensitivity helper](../../docs/benchmarking.md#how-much-could-omitted-chapters-change-the-comparison).
+All 923 combinations contained the complete reports' interval.
+A separate calculation summed each draft's exact fractional endpoints
+before subtracting and checked the bounds and applicable tie thresholds.
+
 Run `python evaluation-results/hbq-chapter-sampling-v1/analyze.py` from
 the repository root to regenerate [aggregate.json](aggregate.json).
 Inputs are pinned after LF normalization. Calculations use the printed

@@ -1098,6 +1098,9 @@ in 69/400 independently chosen three-chapter combinations versus 0/20
 matched selections. The 70/30 blend always favored the rewrite despite the
 opposite full chapter result. This measures sampling sensitivity with fixed
 judgments; independent repeat grading and reader preference are unavailable here.
+When [omitted chapters could score anywhere from 0 to 100](../hbq-chapter-sampling-v1/README.md#what-could-an-editor-tell-before-grading-the-rest),
+all 922 incomplete combinations allowed either direction, and 140
+had no chapter in common.
 
 **Long-form context changes what can be assessed.** On [two novellas
 with six dependency cases](../hbq-longform-representation-supplement-v1/README.md#does-a-rating-mean-the-original-dependency-was-assessable),

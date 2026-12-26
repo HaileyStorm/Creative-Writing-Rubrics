@@ -1115,6 +1115,40 @@ with just `lower` and `upper`. The renderer rejects Boolean or text scores,
 contradictory bounds and incompatible control and score statuses. A
 `SCORED` status requires an observation.
 
+### How much could omitted chapters change the comparison?
+
+Use `chapter_difference_bounds` for an equal-weight sensitivity check.
+Give both drafts the same complete set of correspondence keys, including
+chapters missing on both sides. Values are local result mappings or
+`None` for an omitted chapter. For example:
+
+```python
+from hbqrs.chapter_sensitivity import chapter_difference_bounds
+
+original = {"opening": {"score": {"lower": 68, "observed": 70, "upper": 72}},
+            "ending": None}
+revision = {"opening": {"score": {"lower": 77, "observed": 78, "upper": 79}},
+            "ending": None}
+check = chapter_difference_bounds(original, revision)
+assert check["remaining_mean_to_tie"] == -8
+assert check["full_mean_bounds"] == [-47.5, 55.5]
+```
+
+The revision gained eight points on the opening. Losing eight on the
+ending would erase that gain at the observed scores. The wider range
+also allows for the opening's recorded bounds. Positive differences
+favor the revision. Compare the tie threshold with `remaining_mean_bounds`
+to see whether it is feasible at the paired point estimates.
+
+The helper uses 0–100 for omitted scores, retains known scores on the
+other side and uses any supplied `unobserved_bounds` for null scores.
+It reports no paired estimate without joint observations, and no tie
+threshold without both paired and remaining chapters. Restricted numeric
+scores are rejected. Check status, scoring conditions and correspondence
+yourself: keys cannot establish that texts align or that the roster is
+complete. These are arithmetic limits conditional on supplied intervals,
+not confidence limits, a whole-work score or a readiness decision.
+
 When creating a composite-score profile with `init-score-profile`, pass the same
 `--segmentation-version` intended for the long-form run (default 6). The
 profile records unit IDs, not the segmentation version itself. Creation uses

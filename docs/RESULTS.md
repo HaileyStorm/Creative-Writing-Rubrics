@@ -72,6 +72,9 @@ mean. Selecting three chapters independently in each draft reversed
 the chapter comparison in 69 of 400 combinations versus none of 20
 matched selections. These are recombinations of fixed judgments. The
 1.4.9 HTML scorecard shows how many eligible units a sample covers.
+Using just the first two chapters, a loss of 0.40 points per remaining
+chapter would have erased the rewrite's lead. The [omission analysis](../evaluation-results/hbq-chapter-sampling-v1/README.md#what-could-an-editor-tell-before-grading-the-rest)
+distinguishes this threshold from uncertainty in observed scores.
 
 Against [51 individual readers](../evaluation-results/hbq-graded-imagery-41-20261223/README.md#how-well-do-repeated-judgments-match-individual-readers)
 on 40 poems, direct vividness earned .574 and .581 on two readings;
