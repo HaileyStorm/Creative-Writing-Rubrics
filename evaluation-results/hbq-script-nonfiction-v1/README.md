@@ -33,6 +33,8 @@ not human quality judgments.
   changes on repeat under the same instructions. A changed answer in a
   different session need not be caused by the extra guidance. A line
   locator in range does not establish that the evidence supports the answer.
+  A [position-only check](LOCALIZATION.md) finds the edited passage in
+  all 16 nonfiction texts without consulting any source facts.
 
 The [frozen schedule](https://github.com/HaileyStorm/Creative-Writing-Rubrics/commit/db26061c37868484eb6f23a78c9abebc0cf8100b)
 has SHA-256 `ae871a85403d6d9144a75a983a6a73ca2b6346c5af907277143e90a970b809b6`.
