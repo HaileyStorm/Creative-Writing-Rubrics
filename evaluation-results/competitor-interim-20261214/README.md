@@ -772,6 +772,51 @@ Run `python -B fresh96_rank.py SCHEDULE SOL_COLLECTOR GROK_RECONCILED_COLLECTOR`
 with the three retained files. The script verifies hashes, matches frozen
 payloads and reproduces all four historical MAEs. A separate join on
 payload hashes reproduced the four rank partitions and reversal counts.
+
+### Do story differences help beyond a transferred rating level?
+
+**Neither prompt passed.** For each dimension, predicting the same
+Fresh88 reader average for every Fresh96 story gave .456 MAE
+[.405, .511], versus .750 for fixed 3. The paired difference was
+−.294 [−.385, −.199]. The transferred average ties every comparison.
+It estimates the general rating level without identifying a better story.
+
+For each pair, shift the judge's two scores together until their
+midpoint equals that earlier average, then clip to the reader scale
+of 1–5. This reduced error in every row without changing any of 96
+orders per row. But adding the judge's differences to the transferred
+averages increased point error in every row.
+
+| Judge / prompt | Raw MAE | Centered | Centered minus average [95%] | Centered minus swapped [95%] | Orders changed / scores clipped |
+|---|---:|---:|---:|---:|---:|
+| Grok parent | 1.045 | .481 | +.025 [−.016, .066] | −.063 [−.146, .010] | 0 / 0 |
+| Grok child20 | .746 | .482 | +.025 [−.040, .086] | −.118 [−.232, −.022] | 0 / 1 |
+| Sol parent | 1.350 | .524 | +.067 [−.007, .159] | −.068 [−.169, .026] | 0 / 2 |
+| Sol child20 | 1.108 | .555 | +.099 [.006, .205] | −.073 [−.235, .073] | 0 / 4 |
+
+Swapping exchanges the centered vectors within each prompt. Grok
+child20 beat that control but did not beat the constant vector.
+Mean absolute distance between judges fell from .507 to .295 for the
+parent and .676 to .404 for child20. Centering forces the same midpoint;
+this is not improved repeatability. A score now depends on the other
+story in the pair. Do not use this as a standalone score.
+
+Removing the entire prompt containing the uncovered Sol assessment
+left 15 pairs, 77 strict reader orders and .465 MAE for the constant
+vector versus .497–.577 for centered judgments. The [aggregate](fresh96-transfer.json)
+includes both panels, endpoint counts, prompt omission ranges and
+4,000 paired prompt resamples conditional on the earlier average.
+
+The [design](FRESH96_TRANSFER.md) was fixed after the original results
+were known. Neither candidate's payloads shared exact UTF-8 story or
+prompt hashes with any of the 88 development records. Average only
+the 80 generated stories, first within and then across 39 prompts.
+This does not rule out related material or earlier exposure. Run
+[fresh96_transfer.py](fresh96_transfer.py) with the three arguments
+above plus the [Fresh88 development](../hbq-human-alignment-v3-fresh88-analysis-v1/README.md)
+items.jsonl. A separate decimal calculation using payload hashes
+reproduced the original, centered, swapped and constant errors.
+
 This analysis adds no votes and does not establish native contact counts.
 
 ### How much does TTCW coverage change the comparison?

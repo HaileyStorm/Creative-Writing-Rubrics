@@ -507,6 +507,13 @@ evidence that the two judges are interchangeable. They validate this prompt
 comparison within Fresh96, not the original full-rubric HANNA correlation or
 general literary quality. No runtime promotion follows automatically.
 
+A [cross-prompt transfer check](../evaluation-results/competitor-interim-20261214/README.md#do-story-differences-help-beyond-a-transferred-rating-level)
+found no exact story or prompt overlaps between these 32 items and the
+88 earlier development records. Predicting the earlier generated stories'
+reader average by dimension gave .456 MAE. Preserving each judge's pair
+differences around those averages gave .481–.555 MAE. The constant
+vector cannot rank stories. Neither centered prompt passed the screen.
+
 A later deterministic calibration check is post-hoc context, not a tuned or
 preregistered comparator. A fixed, non-fitted constant-3 predictor has MAE
 `0.750000`: child20 is only `0.004340278` lower on Grok (`0.745659722`) and is
