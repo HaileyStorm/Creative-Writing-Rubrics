@@ -1,0 +1,553 @@
+{
+  "catalog": "3a1c71e49d36dcadbbc8bbf87e30b0a2175c5f5c15a85e07e6787d5e5e4fd167",
+  "contrasts": {
+    "compatibility_vs_originality": {
+      "by_reading": {
+        "grok_main": {
+          "NO/NO": 5,
+          "YES/NO": 6
+        },
+        "grok_repeat": {
+          "NO/NO": 6,
+          "YES/NO": 5
+        },
+        "sol_main": {
+          "NO/NO": 2,
+          "YES/NO": 9
+        },
+        "sol_repeat": {
+          "NO/NO": 4,
+          "YES/NO": 6,
+          "YES/YES": 1
+        }
+      },
+      "fixed_both": {
+        "NO/NO": 1,
+        "YES/NO": 4
+      },
+      "omit_group_opposed_range": [
+        0.125,
+        0.5
+      ]
+    },
+    "compatibility_vs_proportion": {
+      "by_reading": {
+        "grok_main": {
+          "NO/NO": 3,
+          "NO/YES": 2,
+          "YES/NO": 1,
+          "YES/YES": 5
+        },
+        "grok_repeat": {
+          "NO/NO": 3,
+          "NO/YES": 3,
+          "YES/NO": 2,
+          "YES/YES": 3
+        },
+        "sol_main": {
+          "NO/NO": 2,
+          "YES/NO": 6,
+          "YES/YES": 3
+        },
+        "sol_repeat": {
+          "NO/NO": 3,
+          "NO/YES": 1,
+          "YES/NO": 4,
+          "YES/YES": 3
+        }
+      },
+      "fixed_both": {
+        "NO/NO": 1,
+        "YES/NO": 1,
+        "YES/YES": 2
+      },
+      "omit_group_opposed_range": [
+        0.0,
+        0.125
+      ]
+    },
+    "originality_vs_proportion": {
+      "by_reading": {
+        "grok_main": {
+          "NO/NO": 4,
+          "NO/YES": 7
+        },
+        "grok_repeat": {
+          "NO/NO": 5,
+          "NO/YES": 6
+        },
+        "sol_main": {
+          "NO/NO": 8,
+          "NO/YES": 3
+        },
+        "sol_repeat": {
+          "NO/NO": 7,
+          "NO/YES": 3,
+          "YES/YES": 1
+        }
+      },
+      "fixed_both": {
+        "NO/NO": 4,
+        "NO/YES": 2
+      },
+      "omit_group_opposed_range": [
+        0.125,
+        0.25
+      ]
+    }
+  },
+  "groups": 4,
+  "join": "081268b5804c4039e9ccc34b128a1a39b97e448c0394f13e1944585b55edda64",
+  "preference": {
+    "compatibility": {
+      "grok": {
+        "credit": {
+          "correct_both": 0.1,
+          "main": 0.55,
+          "repeat": 0.45,
+          "wrong_both": 0.1
+        },
+        "omit_group_range": {
+          "correct_both": [
+            0,
+            0.14285714285714285
+          ],
+          "main": [
+            0.5,
+            0.5714285714285714
+          ],
+          "repeat": [
+            0.3888888888888889,
+            0.5714285714285714
+          ],
+          "wrong_both": [
+            0,
+            0.14285714285714285
+          ]
+        },
+        "outcomes": {
+          "both_tied": 6,
+          "correct_both": 1,
+          "one_tied": 2,
+          "wrong_both": 1
+        },
+        "pairs": 10
+      },
+      "sol": {
+        "credit": {
+          "correct_both": 0.1,
+          "main": 0.5,
+          "repeat": 0.55,
+          "wrong_both": 0.2
+        },
+        "omit_group_range": {
+          "correct_both": [
+            0,
+            0.14285714285714285
+          ],
+          "main": [
+            0.35714285714285715,
+            0.6428571428571429
+          ],
+          "repeat": [
+            0.42857142857142855,
+            0.7142857142857143
+          ],
+          "wrong_both": [
+            0,
+            0.2857142857142857
+          ]
+        },
+        "outcomes": {
+          "both_tied": 4,
+          "correct_both": 1,
+          "one_tied": 3,
+          "wrong_both": 2
+        },
+        "pairs": 10
+      }
+    },
+    "originality": {
+      "grok": {
+        "credit": {
+          "correct_both": 0,
+          "main": 0.5,
+          "repeat": 0.5,
+          "wrong_both": 0
+        },
+        "omit_group_range": {
+          "correct_both": [
+            0,
+            0
+          ],
+          "main": [
+            0.5,
+            0.5
+          ],
+          "repeat": [
+            0.5,
+            0.5
+          ],
+          "wrong_both": [
+            0,
+            0
+          ]
+        },
+        "outcomes": {
+          "both_tied": 10
+        },
+        "pairs": 10
+      },
+      "sol": {
+        "credit": {
+          "correct_both": 0,
+          "main": 0.5,
+          "repeat": 0.4,
+          "wrong_both": 0
+        },
+        "omit_group_range": {
+          "correct_both": [
+            0,
+            0
+          ],
+          "main": [
+            0.5,
+            0.5
+          ],
+          "repeat": [
+            0.35714285714285715,
+            0.5
+          ],
+          "wrong_both": [
+            0,
+            0
+          ]
+        },
+        "outcomes": {
+          "both_tied": 8,
+          "one_tied": 2
+        },
+        "pairs": 10
+      }
+    },
+    "proportion": {
+      "grok": {
+        "credit": {
+          "correct_both": 0.2,
+          "main": 0.45,
+          "repeat": 0.35,
+          "wrong_both": 0.3
+        },
+        "omit_group_range": {
+          "correct_both": [
+            0.14285714285714285,
+            0.2857142857142857
+          ],
+          "main": [
+            0.42857142857142855,
+            0.5
+          ],
+          "repeat": [
+            0.2857142857142857,
+            0.42857142857142855
+          ],
+          "wrong_both": [
+            0.2222222222222222,
+            0.42857142857142855
+          ]
+        },
+        "outcomes": {
+          "both_tied": 3,
+          "correct_both": 2,
+          "one_tied": 2,
+          "wrong_both": 3
+        },
+        "pairs": 10
+      },
+      "sol": {
+        "credit": {
+          "correct_both": 0.1,
+          "main": 0.3,
+          "repeat": 0.3,
+          "wrong_both": 0.4
+        },
+        "omit_group_range": {
+          "correct_both": [
+            0,
+            0.14285714285714285
+          ],
+          "main": [
+            0.21428571428571427,
+            0.35714285714285715
+          ],
+          "repeat": [
+            0.21428571428571427,
+            0.35714285714285715
+          ],
+          "wrong_both": [
+            0.2857142857142857,
+            0.4444444444444444
+          ]
+        },
+        "outcomes": {
+          "both_tied": 3,
+          "correct_both": 1,
+          "one_tied": 2,
+          "wrong_both": 4
+        },
+        "pairs": 10
+      }
+    }
+  },
+  "preference_inputs": {
+    "batch35-repeatability-plan-r356/plan.json": "46b0e7a7882141fd0aee927d68886faa5b117920207f6537125b72cafb16574c",
+    "batch35-repeatability-readout-r363.json": "622651eb9f9035fd149002e4a4da75c9dfecdc109d9d7e78eb4768df6af730e0",
+    "batch35-scene-alignment-r350.json": "ebf983b14b653b63efe90755c6be0e0e069f02578db95ac86fe138001467c7be",
+    "batch35-scene-predictions-r347.json": "3e1b1ba688b9ea32e9dbb5a8bc5f70365c780528a570add12a7b7730cf629638",
+    "opened-joint-profile-repeatability-r393.json": "85ff4e7d195b81293fb133efd6861386a7f23c4725a58c9443c3d93328dbee3a"
+  },
+  "questions": {
+    "compatibility": {
+      "available": 12,
+      "comparisons": {
+        "grok_main_vs_grok_repeat": {
+          "both_binary": 11,
+          "both_no": 5,
+          "exact": 10,
+          "kappa": 0.819672131147541,
+          "left_no": 5,
+          "n": 11,
+          "opposed": 1,
+          "right_no": 6,
+          "transitions": {
+            "NO->NO": 5,
+            "YES->NO": 1,
+            "YES->YES": 5
+          }
+        },
+        "grok_main_vs_sol_main": {
+          "both_binary": 11,
+          "both_no": 1,
+          "exact": 6,
+          "kappa": 0.03508771929824561,
+          "left_no": 5,
+          "n": 11,
+          "opposed": 5,
+          "right_no": 2,
+          "transitions": {
+            "NO->NO": 1,
+            "NO->YES": 4,
+            "YES->NO": 1,
+            "YES->YES": 5
+          }
+        },
+        "grok_repeat_vs_sol_repeat": {
+          "both_binary": 11,
+          "both_no": 4,
+          "exact": 9,
+          "kappa": 0.6451612903225806,
+          "left_no": 6,
+          "n": 11,
+          "opposed": 2,
+          "right_no": 4,
+          "transitions": {
+            "NO->NO": 4,
+            "NO->YES": 2,
+            "YES->YES": 5
+          }
+        },
+        "sol_main_vs_sol_repeat": {
+          "both_binary": 11,
+          "both_no": 2,
+          "exact": 9,
+          "kappa": 0.56,
+          "left_no": 2,
+          "n": 11,
+          "opposed": 2,
+          "right_no": 4,
+          "transitions": {
+            "NO->NO": 2,
+            "YES->NO": 2,
+            "YES->YES": 7
+          }
+        }
+      },
+      "readings": {
+        "grok_main": {
+          "NO": 5,
+          "YES": 6
+        },
+        "grok_repeat": {
+          "NO": 6,
+          "YES": 5
+        },
+        "sol_main": {
+          "NO": 2,
+          "YES": 9
+        },
+        "sol_repeat": {
+          "NO": 4,
+          "YES": 7
+        }
+      }
+    },
+    "originality": {
+      "available": 11,
+      "comparisons": {
+        "grok_main_vs_grok_repeat": {
+          "both_binary": 11,
+          "both_no": 11,
+          "exact": 11,
+          "kappa": null,
+          "left_no": 11,
+          "n": 11,
+          "opposed": 0,
+          "right_no": 11,
+          "transitions": {
+            "NO->NO": 11
+          }
+        },
+        "grok_main_vs_sol_main": {
+          "both_binary": 11,
+          "both_no": 11,
+          "exact": 11,
+          "kappa": null,
+          "left_no": 11,
+          "n": 11,
+          "opposed": 0,
+          "right_no": 11,
+          "transitions": {
+            "NO->NO": 11
+          }
+        },
+        "grok_repeat_vs_sol_repeat": {
+          "both_binary": 11,
+          "both_no": 10,
+          "exact": 10,
+          "kappa": 0.0,
+          "left_no": 11,
+          "n": 11,
+          "opposed": 1,
+          "right_no": 10,
+          "transitions": {
+            "NO->NO": 10,
+            "NO->YES": 1
+          }
+        },
+        "sol_main_vs_sol_repeat": {
+          "both_binary": 11,
+          "both_no": 10,
+          "exact": 10,
+          "kappa": 0.0,
+          "left_no": 11,
+          "n": 11,
+          "opposed": 1,
+          "right_no": 10,
+          "transitions": {
+            "NO->NO": 10,
+            "NO->YES": 1
+          }
+        }
+      },
+      "readings": {
+        "grok_main": {
+          "NO": 11
+        },
+        "grok_repeat": {
+          "NO": 11
+        },
+        "sol_main": {
+          "NO": 11
+        },
+        "sol_repeat": {
+          "NO": 10,
+          "YES": 1
+        }
+      }
+    },
+    "proportion": {
+      "available": 12,
+      "comparisons": {
+        "grok_main_vs_grok_repeat": {
+          "both_binary": 11,
+          "both_no": 4,
+          "exact": 10,
+          "kappa": 0.8135593220338984,
+          "left_no": 4,
+          "n": 11,
+          "opposed": 1,
+          "right_no": 5,
+          "transitions": {
+            "NO->NO": 4,
+            "YES->NO": 1,
+            "YES->YES": 6
+          }
+        },
+        "grok_main_vs_sol_main": {
+          "both_binary": 11,
+          "both_no": 4,
+          "exact": 7,
+          "kappa": 0.35294117647058826,
+          "left_no": 4,
+          "n": 11,
+          "opposed": 4,
+          "right_no": 8,
+          "transitions": {
+            "NO->NO": 4,
+            "YES->NO": 4,
+            "YES->YES": 3
+          }
+        },
+        "grok_repeat_vs_sol_repeat": {
+          "both_binary": 11,
+          "both_no": 5,
+          "exact": 9,
+          "kappa": 0.6451612903225806,
+          "left_no": 5,
+          "n": 11,
+          "opposed": 2,
+          "right_no": 7,
+          "transitions": {
+            "NO->NO": 5,
+            "YES->NO": 2,
+            "YES->YES": 4
+          }
+        },
+        "sol_main_vs_sol_repeat": {
+          "both_binary": 11,
+          "both_no": 7,
+          "exact": 10,
+          "kappa": 0.7924528301886793,
+          "left_no": 8,
+          "n": 11,
+          "opposed": 1,
+          "right_no": 7,
+          "transitions": {
+            "NO->NO": 7,
+            "NO->YES": 1,
+            "YES->YES": 3
+          }
+        }
+      },
+      "readings": {
+        "grok_main": {
+          "NO": 4,
+          "YES": 7
+        },
+        "grok_repeat": {
+          "NO": 5,
+          "YES": 6
+        },
+        "sol_main": {
+          "NO": 8,
+          "YES": 3
+        },
+        "sol_repeat": {
+          "NO": 7,
+          "YES": 4
+        }
+      }
+    }
+  },
+  "shared": 11
+}

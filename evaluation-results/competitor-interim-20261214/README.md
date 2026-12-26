@@ -563,6 +563,14 @@ metrics. Zero net can also mean equal numbers right and wrong.
   zero uncertainty. Two-grade means are recombinations of existing grades,
   not additional model calls. See each source report for provenance and limits.
 
+**[Compatible images can still be clichés](../hbq-evidence-census-pass-c-v1/README.md#can-compatible-images-still-be-clichés).**
+Both saved judges passed compatibility but flagged default metaphors
+twice on 4/11 LAMP passages. Grok's default-metaphor answers were all
+NO on both readings. Compatibility gave .55 → .45 credit for Grok
+and .50 → .55 for Sol on ten professional passage comparisons, with
+six and four persistent ties respectively. These are whole-passage
+preferences, not human ratings of the metaphors.
+
 **Strict rankings can be consistently wrong.** On [LAMP Batch-3/5](../hbq-evidence-census-pass-c-v1/README.md),
 the historical R391 rule kept nine of ten Grok orders, but four opposed
 the professional majority both times. For Sol it kept seven, down from

@@ -127,6 +127,54 @@ any omission. The ranges are sensitivity to four groups, not confidence
 intervals. See the `agreement` section in the [same aggregate](profile-comparison.json)
 and use the profile reconstruction command above. No new grading.
 
+## Can compatible images still be clichés?
+
+**Yes in the saved judgments.** On four of 11 passages both judges
+twice passed image compatibility while failing the check for default
+metaphors. On one passage both judges twice passed compatibility but
+flagged excessive ornament. These are different questions. Agreement
+on either does not show that the judgments were correct.
+
+The [earlier synthetic check](../hbq-figurative-hinge-control-first-confirmation-v1-public-result-v1/README.md)
+matched its expected state on all 18 attempts across six cases. Its
+instruction asks whether the text connects apparently opposing images.
+The LAMP question also asks whether the images cooperate rather than
+compete. On these passages the judges agreed on compatibility on only
+6/11 first readings and 9/11 repeats. The historical exercises differ
+in texts, question context and grading conditions.
+
+| Question / judge | YES first → repeat / 11 | Same answer / 11 | Professional credit first → repeat | Right / wrong / tied twice / tied once |
+|---|---:|---:|---:|---:|
+| Compatibility / Grok | 6 → 5 | 10 | .55 → .45 | 1 / 1 / 6 / 2 |
+| Compatibility / Sol | 9 → 7 | 9 | .50 → .55 | 1 / 2 / 4 / 3 |
+| Avoids default metaphors / Grok | 0 → 0 | 11 | .50 → .50 | 0 / 0 / 10 / 0 |
+| Avoids default metaphors / Sol | 0 → 1 | 10 | .50 → .40 | 0 / 0 / 8 / 2 |
+| Proportion / Grok | 7 → 6 | 10 | .45 → .35 | 2 / 3 / 3 / 2 |
+| Proportion / Sol | 3 → 4 | 10 | .30 → .30 | 1 / 4 / 3 / 2 |
+
+All matched states were binary; NO counts are 11 minus YES. Rank YES
+above NO on ten within-group pairs, giving ties half credit. No strict
+order reversed. Grok repeated the same default-metaphor verdict on every
+passage and distinguished none. Sol's proportion check repeatedly
+favored the professionally preferred passage once and its rival four
+times. Omitting one group left its credit between .214 and .357 on
+either pass. Professionals rated overall passage quality, not metaphor
+use. Do not invert a criterion on this evidence.
+
+This post-hoc analysis uses the same four groups as the score comparison.
+Compatibility and proportion had four readings on all 12 passages;
+the default-metaphor check lacked one Sol repeat. Restrict all three to
+the common 11. Omitting one group put the fraction consistently passing
+compatibility but failing default metaphors at .125–.500. These are
+sensitivity ranges. The [38-bank inventory](../hbq-lamp-applicability-development-20261020/README.md)
+provides the exact question text checked in the saved prompts, not
+another set of repeated judgments.
+
+Run [figurative.py](figurative.py) with `PRIVATE_SLOTS_JSON LAMP_ROOT`
+for the [aggregate](figurative.json), including transition tables and
+omission ranges. A separate reconstruction of the historical banks
+matched pass counts, pair credit and repeated strict outcomes.
+
 ## When both judges repeat themselves but disagree
 
 Both judges kept their own answers while giving **opposite YES/NO
