@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.15 — 2026-12-26
+
+- With `--shared-passages --artifact FILE`, group distinct NO judgments citing identical byte spans within a reading. Text and JSON show which questions share evidence. HBQ-RS 1.2.1 scoring is unchanged.
+- Expand the source comparison to 95 repeatability rows. Separate repeated judgments from deterministic tie resolution, and compare imagery rating errors and recorded workload with direct vividness.
+- Report that capping repeated negative citations left story rankings unchanged and that reading the surrounding passage gave no consistent advantage for predicting metaphor gains.
+
 ## 1.4.14 — 2026-12-23
 
 - Add `--shared-passages` to editorial findings with `--artifact`. Link criticism to overlapping YES citations on other questions in the same reading. Use links to inspect tradeoffs, not to veto edits.
