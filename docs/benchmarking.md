@@ -34,6 +34,14 @@ Use the stack as a *structured* judge, not as a single scalar disguised as truth
 
 - **Canonical score:** the deterministic result for the artifact at the scope actually judged. A manuscript score is not reconstructed from chapter or scene scores; those remain diagnostic children unless a separately saved composite profile is explicitly reported.
 - **Controls:** `hard_gate_status` reports objective eligibility separately from quality. `VALID` means no hard gate is `NO` or `CANNOT_ASSESS`; it also occurs when there are no hard gates or all are `NOT_APPLICABLE`. Inspect `hard_gates` to see whether any were assessed: `VALID` alone does not establish that a gate was tested. Author preferences and weighted goals can affect score but not this status.
+
+When a saved score supplies `hard_gates`, decision readiness and workflow
+readiness check the recorded verdicts before reporting eligibility. A
+`NO` requires `INVALID`, even alongside `CANNOT_ASSESS`. Otherwise any
+`CANNOT_ASSESS` requires `UNRESOLVED`. An unsupported verdict or a
+contradictory summary stops the read. This check cannot establish that
+all expected gates were supplied. Older summaries without the list can
+still be read for readiness; comparing report structures requires the list.
 - **Coverage:** the weighted share of applicable point-bearing criteria resolved `YES` or `NO`. `NOT_APPLICABLE` leaves are excluded; `CANNOT_ASSESS` leaves reduce coverage rather than counting as failures.
 - **Observed score:** the deterministic score from assessed applicable criteria after capped penalties. Report it with coverage and controls, never alone.
 - **Bounds:** `lower` and `upper` describe the scorer's sensitivity to unresolved `CANNOT_ASSESS` criteria. They are not confidence intervals or error bars. In the historical scorer, a lower unassessed ladder threshold can suppress a higher `YES` before bounds are computed; resolving the lower threshold may restore that `YES` and produce a score above the reported upper bound. Do not treat these historical bounds as a guaranteed envelope of all resolved scores.

@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any, Mapping
 
 from .core import HBQError
+from .decision_readiness import validate_saved_hard_gates
 from .longform import (
     _report_score_result, _schema, _validate_schema, _validate_score_status,
     _validate_workflow_score_details, normalize_score_result,
@@ -93,6 +94,7 @@ def workflow_scorer_readiness(output_dir: str | Path, *, input_policy: str = "hi
                 raise HBQError(f"Cannot inspect saved score: {source}") from exc
             score_sha256, score = _read_json(source, input_policy=input_policy)
             _validate_schema(score, _schema("hbq_score_report.schema.json"), "Saved score report")
+            validate_saved_hard_gates(score)
             if score.get("artifact_id") != expected_artifact or score.get("bundle_id") != expected_bundle:
                 raise HBQError(f"Saved score identity differs from workflow report: {source}")
             # Normalize raw scoring fields, never the shortcut for a mapping

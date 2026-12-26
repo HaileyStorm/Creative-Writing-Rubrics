@@ -13,6 +13,23 @@ from hbqrs.weights import materialize_weight_profile
 from test_html_report import _report
 
 
+def test_gate_summary_cannot_hide_failed_or_unresolved_verdicts():
+    def report(value, state):
+        return dict(bundle_id="b", standard="HBQ", bundle_version="1", artifact_id=str(value),
+                    status="SCORED", coverage=1, domains=[], penalties=[], hard_gate_status="VALID",
+                    hard_gates=[dict(question_id="required", verdict=state)],
+                    final_score=dict(observed=value, lower=value, upper=value))
+
+    other = report(10, "YES")
+    for state in ("NO", "CANNOT_ASSESS", "unknown", None):
+        with pytest.raises(HBQError, match="hard_gate"):
+            interval_comparison(report(90, state), other)
+    failed = report(90, "CANNOT_ASSESS")
+    failed["hard_gates"].append(dict(question_id="second", verdict="NO"))
+    failed.update(hard_gate_status="INVALID", status="INELIGIBLE")
+    assert interval_comparison(failed, other)["relation"] == "INELIGIBLE"
+
+
 def test_weight_audit_distinguishes_penalties_hidden_by_display_rounding(
         modules, bundle_by_id, tmp_path, capsys):
     bundle = bundle_by_id["prose.short_story"]
@@ -145,6 +162,10 @@ def test_saved_scorer_readiness_is_distinct_from_gate_and_preserves_report(tmp_p
         assert view["scopes"][0]["scorer_status"] == expected
         assert view["scopes"][1]["reason"] == "source_score_missing"
         assert (report_path.read_bytes(), source.read_bytes()) == before
+        source.write_text(json.dumps(dict(score, hard_gates=[{"verdict": "NO"}])), encoding="utf-8")
+        with pytest.raises(HBQError, match="hard_gate_status"):
+            workflow_scorer_readiness(directory)
+        source.write_bytes(before[1])
         if not sparse:
             assert main(["workflow-readiness", str(directory), "--input-policy", "unique_keys_finite_v1"]) == 0
             strict_view = json.loads(capsys.readouterr().out)

@@ -47,6 +47,21 @@ def _rows(value: Any, name: str) -> list[Mapping[str, Any]]:
     return value
 
 
+def validate_saved_hard_gates(report: Mapping[str, Any]) -> None:
+    """Check recorded effective gate verdicts against the scorer's summary."""
+    if "hard_gates" not in report:
+        return  # Older score parents can contain only the summary.
+    states = set()
+    for item in _rows(report["hard_gates"], "hard_gates"):
+        state = item.get("verdict")
+        if not isinstance(state, str) or state not in _STATES:
+            raise HBQError("hard_gates.verdict is unsupported")
+        states.add(state)
+    expected = "INVALID" if "NO" in states else "UNRESOLVED" if "CANNOT_ASSESS" in states else "VALID"
+    if report.get("hard_gate_status") != expected:
+        raise HBQError(f"hard_gate_status conflicts with saved gate verdicts: expected {expected}")
+
+
 def _assessment(groups: Sequence[Mapping[str, Any]], name: str) -> dict[str, Any]:
     applicable = assessed = 0.0
     unassessed_count = 0
@@ -143,6 +158,7 @@ def decision_readiness(report: Mapping[str, Any], *, threshold: float | None = N
     gate = report.get("hard_gate_status")
     if not isinstance(gate, str) or gate not in {"VALID", "INVALID", "UNRESOLVED"}:
         raise HBQError("score report requires a supported hard_gate_status")
+    validate_saved_hard_gates(report)
     coverage = _number(report.get("coverage"), "coverage", high=1)
     domains = _rows(report.get("domains"), "domains")
     penalties = _rows(report.get("penalties"), "penalties")
