@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.16 — 2026-12-26
+
+- Explain how deductions affected a saved score with `--explain-deductions`. Distinguish scores clipped to zero from unobserved scores and zeros that could be due to rounding.
+- Add `chapter_difference_bounds` for an explicit roster of corresponding chapters. Reject misleading scores, bounds and status labels in standalone chapter charts.
+- Add an optional `baseline` to `compare_repeat_methods` to track repeated errors corrected, retained or turned into ties.
+- Report matched HANNA, imagery, PsychDepth and revision comparisons. On 80 generated HANNA stories, proportional deductions removed all 64 zeros but added nine shared correct rankings and nine shared mistakes. HBQ-RS 1.2.1 scoring is unchanged.
+
 ## 1.4.15 — 2026-12-26
 
 - With `--shared-passages --artifact FILE`, group distinct NO judgments citing identical byte spans within a reading. Text and JSON show which questions share evidence. HBQ-RS 1.2.1 scoring is unchanged.
