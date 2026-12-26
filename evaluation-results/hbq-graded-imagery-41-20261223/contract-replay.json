@@ -1,0 +1,17 @@
+{
+  "admission": "strict_import_v7",
+  "counts": {
+    "fully_assessed": 82,
+    "repairs": 0,
+    "score_matches": 82,
+    "strict_import": 82,
+    "verdicts": 492
+  },
+  "coverage": "historical_float_v1",
+  "json_policy": "unique_keys_finite_v2",
+  "normalization": "invalid_exact_quote_to_summary_v1",
+  "prompt_version": 2,
+  "rejected": 0,
+  "selector": "exact_selector_unique_definitions_v4",
+  "sessions": 82
+}

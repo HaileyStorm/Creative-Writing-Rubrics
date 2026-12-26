@@ -109,6 +109,34 @@ verified credits, rank partitions, drift means and both stable counts.
 See [aggregate estimates](repeat.json) and [length analysis](length_split.py)
 (the same four arguments as the [repeat analysis](REPEAT.md)).
 
+## Do the original readings still match the current scoring code?
+
+**Yes for this six-question research bundle.** With the application
+code at [be4aaf9](https://github.com/HaileyStorm/Creative-Writing-Rubrics/commit/be4aaf9873bad8447603a72c2c0454307ae0b816),
+we rebuilt the single six-question batch for each of 41 poems. The
+prompt bytes and response schemas matched both readings. All 82
+original responses reproduced their normalized verdicts and complete
+score reports. The reader analysis used the same scores, 492 verdicts
+and per-question confidences. Every batch also passed the current
+optional strict import check, with zero omitted questions. No evidence
+repairs were recorded or needed on replay.
+
+The registry bytes matched. We used the original bundle with an empty
+profile, the same artifact IDs and context, prompt version 2, batch
+limit 12, no temperature override, selector v4 and historical floating
+coverage policy. The new strict import check does not mean the original
+collection used that option. Reproduction checks the saved outputs and
+recorded sessions, not the current provider, model behavior, native
+instructions or a full poetry score. The two original readings remain
+the only trials. Order was fixed; the effect of changing it is unknown.
+
+This distinction matters: despite matching the current scoring path,
+the six questions still yielded 703 persistent ties across 820 pairs.
+Code compatibility cannot turn these ties into useful discrimination.
+Run [contract_replay.py](contract_replay.py) from this checkout with
+the private study directory and the two live output directories in
+reading order. [Aggregate and policy identifiers](contract-replay.json).
+
 ## How many poems drive the repeated mistakes?
 
 **All 12 repeated CWR errors involved one poem.** CWR ranked it below

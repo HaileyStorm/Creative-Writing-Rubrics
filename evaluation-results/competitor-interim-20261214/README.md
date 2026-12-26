@@ -56,6 +56,13 @@ the original visible score. The cue directions disagreed on 24/57.
 The new score got 15/19 right with at least one noun present but only
 13/38 with neither. Do not use it to judge implicit connections.
 
+**[Poetry contract replay](../hbq-graded-imagery-41-20261223/README.md#do-the-original-readings-still-match-the-current-scoring-code).**
+The current scorer at be4aaf9 reproduced all 82 saved six-question
+reports, with matching prompts, schemas and 492 verdicts. All passed
+strict import. The original two readings gave .068 net stable agreement
+with readers versus .300 for direct vividness. The 703 persistent CWR
+ties in 820 pairs remain a limitation. Replay adds no grading trials.
+
 **[What adding image interaction changed](../hbq-graded-imagery-41-20261223/README.md#does-image-interaction-help-the-same-rankings-twice).**
 Combining both imagery confidences earned .280 net stable agreement,
 versus .178 concrete alone, .217 all six and .300 direct. Of 79 extra
