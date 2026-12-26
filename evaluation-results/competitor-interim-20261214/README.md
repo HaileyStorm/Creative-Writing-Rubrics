@@ -245,7 +245,11 @@ pairs but were both right on only 9 and wrong on 28. Equal-prompt credit
 was .451 on Grok and .495 on Sol; 47/80 and 17/80 scores hit zero.
 All 64 zeros followed [deductions larger than positive base scores](../hanna-fresh88-order-v1/README.md#why-did-64-scores-hit-zero).
 Proportional deductions removed every zero but raised both shared
-successes and shared mistakes by nine. Net joint agreement on the
+successes and shared mistakes by nine. Both judges marked 77/80 stories
+short of closure. [The historical penalty prompts](../hanna-fresh88-order-v1/README.md#did-the-judges-receive-the-completion-declaration)
+lacked the structured completion field now supplied on fresh task-contract
+runs. Removing the disclosure question alone erased no deductions.
+Net joint agreement on the
 recorded scores was −.284 per pair versus −.088
 [−.303, .142] per prompt. This is inter-judge evidence only.
 

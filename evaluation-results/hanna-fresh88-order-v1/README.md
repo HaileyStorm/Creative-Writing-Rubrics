@@ -196,6 +196,48 @@ directory, Grok development run directory and Sol runs directory.
 calculation reproduced all stage credits and shared correct and wrong
 counts with and without provisional reports.
 
+## Did the judges receive the completion declaration?
+
+**The task files declared all 80 pieces complete short stories, but
+the saved penalty prompts did not carry that declaration in its
+structured form.** Neither the field name `completion_status` nor
+the exact scope phrase “complete short story” appeared in the 320
+accepted prompts covering these questions, including nine second
+attempts. This does not exclude other clues in the supplied text.
+
+| Historical incomplete-work check | Grok NO / 80 | Sol NO / 80 | Both NO / 80 |
+|---|---:|---:|---:|
+| Disclosure of partial status | 70 | 69 | 67 |
+| Closure of the requested unit | 79 | 77 | 77 |
+| Absence of accidental truncation | 63 | 64 | 59 |
+
+All three failed together in 62 Grok and 61 Sol readings, including
+42 of 47 and 14 of 17 zero scores. Disclosure was never the only
+failure. Holding the other verdicts fixed and excluding disclosure
+from the assessed denominator removed **none** of the 157 nonzero
+incomplete-work deductions. It reduced eight Grok deductions and
+increased one because that question had passed. Sol deductions did
+not change. This arithmetic cannot predict how judgments would change
+if the declaration were supplied explicitly.
+
+For comparison, the [current runner](../../src/hbqrs/runner.py) includes
+declared scope and completion status in fresh task-contract prompts.
+Rendering the three questions locally with each of the 80 contracts
+included both fields. Legacy resumes preserve their prior format.
+The [long-form instructions](../../src/hbqrs/longform_runner.py) mark
+completion-only checks inapplicable for excerpts and works in progress.
+Accidental truncation is distinct from missing future closure under
+the [standard](../../docs/HBQ_RS_STANDARD.md). This is a check of
+instructions, not evidence that today's judges follow them or that
+the historical stories were actually unfinished.
+
+Run [completion.py](completion.py) with the four floor.py arguments
+and the historical development input directory containing one task
+contract per item. [Aggregate](completion.json) keys use status,
+unit, truncation order and Grok then Sol. The script verifies contract
+and prompt hashes and checks accepted answers against all 160 scores.
+A separate count from verdict files reproduced both distributions.
+
 ## Evidence and reproduction
 
 [Protocol](PROTOCOL.md) frozen after historical results were public.
