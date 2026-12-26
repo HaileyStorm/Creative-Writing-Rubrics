@@ -28,6 +28,7 @@ PINS = {
     "hbq-control-imagery-transfer-v1/results.json": "93952daa93056729973a83f4474295d27c7587e6369a800e835b40d1ddf70fc6",
     "hbq-imagery-increment-v1/results.json": "0a11749c859dce022a201283286a4d10ff2553dfea6303897916d1d30b15c3fb",
     "hbq-script-nonfiction-v1/aggregate.json": "c64c3257479e1ab246a9b5096a86cd45094c9667c327a11927b2e7a2f3aa36c3",
+    "hbq-imagery-two-links-v1/aggregate.json": "0ca1213b2ae6b6d4828dbabf4f59cfa293f72965603ae51c5528130a73aa0ff9",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
@@ -189,7 +190,7 @@ def script_nonfiction(source):
 
 def rows():
     (metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature,
-     spans,caps,anchors,controls,increment,forms) = PINS
+     spans,caps,anchors,controls,increment,forms,links) = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -396,6 +397,17 @@ def rows():
 
     yield from sensory_increment(increment)
     yield from script_nonfiction(forms)
+    data = load(links)
+    for arm in ("bridge", "two"):
+        r = data[arm]
+        for name, counts in {"role":r["contrasts"], **r.get("separate",{})}.items():
+            score = r["scores"][name]
+            c = Counter(counts)
+            design = "single link vs neither" if name=="role" else "other end fixed"
+            yield row(links, "Synthetic imagery", "two links", arm+" "+name,
+                      "two readings; "+design, 16, 16, 32, sum(score["floor"]), sum(score["ceiling"]),
+                      8, c["win"]+c["loss"], c["flip"], c["tied_twice"], c["tied_once"],
+                      100*score["mean_absolute_drift"]/3, drift_pairs=16)
 
 
 if __name__=="__main__":

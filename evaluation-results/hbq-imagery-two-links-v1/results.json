@@ -1,0 +1,998 @@
+{
+  "plan": "6811bd2d855fe23c87bacefe8fe59ec18a20cd9b22f587dc123fb3117c9fa070",
+  "rows": [
+    {
+      "prompt_sha256": "029f4a1d538e1725f4aee72ed4dcf633700ee690ae40a75a73d8cd736fbd05b2",
+      "scores": {
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "07fd994d2e3c39c8ed2cef0fbf318ff492d821529ef1076851a6aeee635f8275",
+      "scores": {
+        "action": 0,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "0c2440d2a1c232bf6b5f7b7f888056e2817f7941135ad26b481e7692f7424b4e",
+      "scores": {
+        "action": 2,
+        "answer": 0,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "0dd0152d94f7f346af0735539099c2a700bdf4a1e3ba384bb463dc49d4182f02",
+      "scores": {
+        "action": 3,
+        "answer": 0,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "1a27e6f80395d5610a8429f4a49c0af1bbece161beffb5c4e45648b57d750e83",
+      "scores": {
+        "action": 2,
+        "answer": 1,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "216bb554bbab10cd3a46ca3b4b505a28aafd59d2639d54b452d8fec815d7c652",
+      "scores": {
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "240a5bbfc23be1172bb738f7d745ee9bf7586a057e6aebc30a4925eb2b3f115d",
+      "scores": {
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "266813af6188e6d039bc9a2e55458d7902bc6e07f94a63c623c8cf5f2dc779b2",
+      "scores": {
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "2f03a302095a8e6a635f24f12e9f05007031d76f728b7c9839d9adcc01f735d7",
+      "scores": {
+        "action": 0,
+        "answer": 0,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "3f2ee88df4172b66877e6acc592dd93d1f610f7f04908be3ebe3c48bd8f6a34d",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "4d53c85e765c4a6be72465fef93d99548d1184b3041f42dc0eb0131bf48591a4",
+      "scores": {
+        "action": 2,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "541254b8acde54bfff5f6d53450a1706d3cbe1e1d688dfa26376568a1479c9f1",
+      "scores": {
+        "action": 3,
+        "answer": 0,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "563aaa48305a70234270b21167aa0b4797d49071cc5aec3e25527ea731a3d057",
+      "scores": {
+        "action": 3,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "5953331f0944d344f8a357f6f78746d7b2f7460998806a803fc6a8efb9af7de9",
+      "scores": {
+        "action": 1,
+        "answer": 0,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "60f893391235899b116561329052e0514e9b2e7d948cb692601512d08d4cc676",
+      "scores": {
+        "action": 3,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "61121a818402c3c69d132018778c2105e5ae2eb2fb2ebb0878555e2cd3700fb7",
+      "scores": {
+        "action": 2,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "640999adee3dbaf71a00cb1fb120a857c299fe19fd59ff095938faa82ccdbfd8",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "651765197c2dcdc2ef236510a773a033c10c3bc46b60a85cc140b02c5fc1856a",
+      "scores": {
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "6734f5ef615bef113137e822d68f70f427fdcdc01c54d1abc4ea0dc1023ffa9c",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "759c2113b9a7a65e08c8cd0b667e7f9f52bc0da11ccbe0da46f7d07da0296837",
+      "scores": {
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "78552f695024ad570d7355f6a05dd6e6df763e5774035dc764b9672c1f903f0f",
+      "scores": {
+        "action": 0,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "8c57ab08ca786f1feed1926b38da778cc95df8237606db07892f3871001265b0",
+      "scores": {
+        "action": 1,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "8ccebfb8f789a5e66d9f743ed6e84a1d1a5fef9fee3158781b5745dd7f863f6c",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "9032e4994058dac99e2ba1429e808f92c05060462fe1d7d6c3636cc239cd2eeb",
+      "scores": {
+        "action": 0,
+        "answer": 1,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "93ff9c5bac7094aa09a9634f4a025ef7314b3b1041ffcb7fb29ad81ef6671e43",
+      "scores": {
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "9a658845ecd3e4ee4651176f62c06539676b97b036fda765dd7b06047bb354cb",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "9f4e4709e2731fb615100d5f3928be810e335007464eaaf079e573d6a8bb32a7",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "a1663d435c94e70418bc4b86b6d795e8430831f6b3d65cca0b298d4e88e3261a",
+      "scores": {
+        "action": 0,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "a5bc20bbf1a18052572783c4f0e7cab52141f314364abf6e305f2f46c063e961",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "ba3478a93fe9d75d85217db189ad8b7e82b27c5b173071aee0008269bb384db4",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "e7d0a282f42e7b13f6cd72e508eb6e529ab20d09cab28a69b3159c68494a1672",
+      "scores": {
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "f4dc37f9fb66209f77fa591b07a8126aecad4ebdb21d0e5bf5fb8ad46d5433bb",
+      "scores": {
+        "action": 0,
+        "answer": 0,
+        "vivid": 3
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "029f4a1d538e1725f4aee72ed4dcf633700ee690ae40a75a73d8cd736fbd05b2",
+      "scores": {
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "07fd994d2e3c39c8ed2cef0fbf318ff492d821529ef1076851a6aeee635f8275",
+      "scores": {
+        "action": 0,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "0c2440d2a1c232bf6b5f7b7f888056e2817f7941135ad26b481e7692f7424b4e",
+      "scores": {
+        "action": 2,
+        "answer": 0,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "0dd0152d94f7f346af0735539099c2a700bdf4a1e3ba384bb463dc49d4182f02",
+      "scores": {
+        "action": 3,
+        "answer": 0,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "1a27e6f80395d5610a8429f4a49c0af1bbece161beffb5c4e45648b57d750e83",
+      "scores": {
+        "action": 3,
+        "answer": 0,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "216bb554bbab10cd3a46ca3b4b505a28aafd59d2639d54b452d8fec815d7c652",
+      "scores": {
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "240a5bbfc23be1172bb738f7d745ee9bf7586a057e6aebc30a4925eb2b3f115d",
+      "scores": {
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "266813af6188e6d039bc9a2e55458d7902bc6e07f94a63c623c8cf5f2dc779b2",
+      "scores": {
+        "role": 1,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "2f03a302095a8e6a635f24f12e9f05007031d76f728b7c9839d9adcc01f735d7",
+      "scores": {
+        "action": 1,
+        "answer": 0,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "3f2ee88df4172b66877e6acc592dd93d1f610f7f04908be3ebe3c48bd8f6a34d",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "4d53c85e765c4a6be72465fef93d99548d1184b3041f42dc0eb0131bf48591a4",
+      "scores": {
+        "action": 2,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "541254b8acde54bfff5f6d53450a1706d3cbe1e1d688dfa26376568a1479c9f1",
+      "scores": {
+        "action": 3,
+        "answer": 0,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "563aaa48305a70234270b21167aa0b4797d49071cc5aec3e25527ea731a3d057",
+      "scores": {
+        "action": 3,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "5953331f0944d344f8a357f6f78746d7b2f7460998806a803fc6a8efb9af7de9",
+      "scores": {
+        "action": 1,
+        "answer": 0,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "60f893391235899b116561329052e0514e9b2e7d948cb692601512d08d4cc676",
+      "scores": {
+        "action": 3,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "61121a818402c3c69d132018778c2105e5ae2eb2fb2ebb0878555e2cd3700fb7",
+      "scores": {
+        "action": 3,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "640999adee3dbaf71a00cb1fb120a857c299fe19fd59ff095938faa82ccdbfd8",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "651765197c2dcdc2ef236510a773a033c10c3bc46b60a85cc140b02c5fc1856a",
+      "scores": {
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "6734f5ef615bef113137e822d68f70f427fdcdc01c54d1abc4ea0dc1023ffa9c",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "759c2113b9a7a65e08c8cd0b667e7f9f52bc0da11ccbe0da46f7d07da0296837",
+      "scores": {
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "78552f695024ad570d7355f6a05dd6e6df763e5774035dc764b9672c1f903f0f",
+      "scores": {
+        "action": 0,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "8c57ab08ca786f1feed1926b38da778cc95df8237606db07892f3871001265b0",
+      "scores": {
+        "action": 1,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "8ccebfb8f789a5e66d9f743ed6e84a1d1a5fef9fee3158781b5745dd7f863f6c",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "9032e4994058dac99e2ba1429e808f92c05060462fe1d7d6c3636cc239cd2eeb",
+      "scores": {
+        "action": 1,
+        "answer": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "93ff9c5bac7094aa09a9634f4a025ef7314b3b1041ffcb7fb29ad81ef6671e43",
+      "scores": {
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "9a658845ecd3e4ee4651176f62c06539676b97b036fda765dd7b06047bb354cb",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "9f4e4709e2731fb615100d5f3928be810e335007464eaaf079e573d6a8bb32a7",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "a1663d435c94e70418bc4b86b6d795e8430831f6b3d65cca0b298d4e88e3261a",
+      "scores": {
+        "action": 0,
+        "answer": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        "two"
+      ]
+    },
+    {
+      "prompt_sha256": "a5bc20bbf1a18052572783c4f0e7cab52141f314364abf6e305f2f46c063e961",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "ba3478a93fe9d75d85217db189ad8b7e82b27c5b173071aee0008269bb384db4",
+      "scores": {
+        "role": 3,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "e7d0a282f42e7b13f6cd72e508eb6e529ab20d09cab28a69b3159c68494a1672",
+      "scores": {
+        "role": 2,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        "bridge"
+      ]
+    },
+    {
+      "prompt_sha256": "f4dc37f9fb66209f77fa591b07a8126aecad4ebdb21d0e5bf5fb8ad46d5433bb",
+      "scores": {
+        "action": 0,
+        "answer": 0,
+        "vivid": 3
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        "two"
+      ]
+    }
+  ],
+  "terminal_sha256": "810ffc99a05c7115e57bc7de45b1f0f563f48a989ffd7d2394cb495d34356ff7"
+}

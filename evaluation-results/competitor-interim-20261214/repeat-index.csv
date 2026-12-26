@@ -130,3 +130,7 @@ Synthetic edits,script,registry target,two readings; loss ranks; all texts for d
 Synthetic edits,script,registry target,two readings; preserve ranks; all texts for drift and endpoints,16,16,32,8,24,4,0,0,4,0,0.0,,,,,,,16,,,,,,,,hbq-script-nonfiction-v1/aggregate.json,0.0,,,,,,,,,
 Synthetic edits,script,registry weighted,two readings; loss ranks; all texts for drift and endpoints,16,16,32,0,9,4,4,0,0,0,1.6891891891891893,,,,,,,16,,,,,,,,hbq-script-nonfiction-v1/aggregate.json,1.0,,,,,,,,,
 Synthetic edits,script,registry weighted,two readings; preserve ranks; all texts for drift and endpoints,16,16,32,0,9,4,2,0,2,0,1.6891891891891893,,,,,,,16,,,,,,,,hbq-script-nonfiction-v1/aggregate.json,0.5,,,,,,,,,
+Synthetic imagery,two links,bridge role,two readings; single link vs neither,16,16,32,0,16,8,7,0,1,0,0.0,,,,,,,16,,,,,,,,hbq-imagery-two-links-v1/aggregate.json,0.875,,,,,,,,,
+Synthetic imagery,two links,two role,two readings; single link vs neither,16,16,32,3,21,8,8,0,0,0,6.25,,,,,,,16,,,,,,,,hbq-imagery-two-links-v1/aggregate.json,1.0,,,,,,,,,
+Synthetic imagery,two links,two action,two readings; other end fixed,16,16,32,10,10,8,8,0,0,0,8.333333333333334,,,,,,,16,,,,,,,,hbq-imagery-two-links-v1/aggregate.json,1.0,,,,,,,,,
+Synthetic imagery,two links,two answer,two readings; other end fixed,16,16,32,13,16,8,8,0,0,0,4.166666666666667,,,,,,,16,,,,,,,,hbq-imagery-two-links-v1/aggregate.json,1.0,,,,,,,,,

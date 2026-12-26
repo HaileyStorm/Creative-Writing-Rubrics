@@ -479,7 +479,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 131 rows from nineteen public result files with Python 3.10+ in this directory:
+all 135 rows from twenty public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
@@ -521,6 +521,12 @@ metrics. Zero net can also mean equal numbers right and wrong.
   The feature prompt measures precision; the increment prompt measures
   what is newly sensed. Drift and endpoints cover all eight texts,
   including the short clue not used in the sensory comparisons.
+  The [two-link test](../hbq-imagery-two-links-v1/README.md) compares
+  single-link contexts against neither for role, and varies one end
+  at a time for answer and action (eight contrasts each). The split
+  prompt kept all eight role rankings twice versus seven for the feature
+  prompt. Both passed only three of four complete image tests. Both
+  always gave maximum vividness; no vividness ranking was planned.
   Other synthetic imagery rows hold the image fixed across two contexts.
   Counts are per poem for drift and endpoints, per image for rank changes.
   Stable strict includes either direction. In the [ending swaps](../hbq-imagery-context-cross-v1/README.md)

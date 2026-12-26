@@ -1,0 +1,167 @@
+{
+  "bridge": {
+    "contrasts": {
+      "tied_twice": 1,
+      "win": 7
+    },
+    "images": [
+      {
+        "image": 0,
+        "overall": false,
+        "rejects_neither": false,
+        "setting": 0
+      },
+      {
+        "image": 1,
+        "overall": true,
+        "rejects_neither": true,
+        "setting": 0
+      },
+      {
+        "image": 0,
+        "overall": true,
+        "rejects_neither": true,
+        "setting": 1
+      },
+      {
+        "image": 1,
+        "overall": true,
+        "rejects_neither": true,
+        "setting": 1
+      }
+    ],
+    "overall": 3,
+    "scores": {
+      "role": {
+        "ceiling": [
+          8,
+          8
+        ],
+        "floor": [
+          0,
+          0
+        ],
+        "mean_absolute_drift": 0.0,
+        "unchanged": 16
+      },
+      "vivid": {
+        "ceiling": [
+          16,
+          16
+        ],
+        "floor": [
+          0,
+          0
+        ],
+        "mean_absolute_drift": 0.0,
+        "unchanged": 16
+      }
+    }
+  },
+  "decision": "do not advance",
+  "omit_one_gain_counts": [
+    -1,
+    1,
+    0,
+    0
+  ],
+  "two": {
+    "attribution": 3,
+    "contrasts": {
+      "win": 8
+    },
+    "images": [
+      {
+        "attribution": true,
+        "image": 0,
+        "overall": true,
+        "rejects_neither": true,
+        "setting": 0
+      },
+      {
+        "attribution": false,
+        "image": 1,
+        "overall": false,
+        "rejects_neither": false,
+        "setting": 0
+      },
+      {
+        "attribution": true,
+        "image": 0,
+        "overall": true,
+        "rejects_neither": true,
+        "setting": 1
+      },
+      {
+        "attribution": true,
+        "image": 1,
+        "overall": true,
+        "rejects_neither": true,
+        "setting": 1
+      }
+    ],
+    "overall": 3,
+    "scores": {
+      "action": {
+        "ceiling": [
+          4,
+          6
+        ],
+        "floor": [
+          6,
+          4
+        ],
+        "mean_absolute_drift": 0.25,
+        "unchanged": 12
+      },
+      "answer": {
+        "ceiling": [
+          8,
+          8
+        ],
+        "floor": [
+          6,
+          7
+        ],
+        "mean_absolute_drift": 0.125,
+        "unchanged": 14
+      },
+      "role": {
+        "ceiling": [
+          10,
+          11
+        ],
+        "floor": [
+          2,
+          1
+        ],
+        "mean_absolute_drift": 0.1875,
+        "unchanged": 13
+      },
+      "vivid": {
+        "ceiling": [
+          16,
+          16
+        ],
+        "floor": [
+          0,
+          0
+        ],
+        "mean_absolute_drift": 0.0,
+        "unchanged": 16
+      }
+    },
+    "separate": {
+      "action": {
+        "win": 8
+      },
+      "answer": {
+        "win": 8
+      }
+    },
+    "unrelated_threshold_changes": {
+      "action": 0,
+      "answer": 1
+    }
+  }
+}
