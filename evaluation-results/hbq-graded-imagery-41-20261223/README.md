@@ -21,6 +21,52 @@ within 10% of the range, inclusive; counts use the same 40 poems.
 Mean absolute error linearly maps both predictions and the reader means
 to 0–1. This assumes equal spacing, a sensitivity check for ordinal grades.
 
+## Which reader distinctions are missing from the questions?
+
+On **422 of 780 pairs** the two poems got identical six-question verdicts
+within each reading. Even a different weighting of the verdicts cannot
+distinguish these poems. In a random division of 51 readers into groups
+of 25 and 26, expect **322.4 of those 422** to have a strict majority in
+the same direction in both groups, 63.6 to have opposing majorities and
+36.0 to have at least one tied group. The missing distinctions are not
+confined to pairs where readers disagree.
+
+| Pairs | Count | Expected agreement | CWR | Confidence | Graded | Direct | Longer |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| All rated | 780 | 584.5 | .083 | .275 | .296 | .359 | .326 |
+| Same verdicts in both readings | 422 | 322.4 | .000 | .267 | .330 | .370 | .564 |
+| Different verdicts but tied scores twice | 244 | 175.0 | .000 | .240 | .328 | .408 | .178 |
+| Strict score on at least one reading | 114 | 87.1 | .559 | .373 | .107 | .222 | −.260 |
+| Same verdicts, same H/S category | 204 | 155.9 | .000 | .248 | .274 | .324 | .580 |
+| Same verdicts, different categories | 218 | 166.5 | .000 | .284 | .382 | .414 | .550 |
+| Same verdicts, equal word count | 48 | 32.9 | .000 | .203 | .201 | .176 | .000 |
+
+Entries after agreement are expected right twice minus expected wrong
+twice, divided by expected agreement. A flip or any model tie earns zero.
+Longer is a fixed control. The last three rows are subsets of the 422;
+equal length overlaps both categories. On the 422, direct was right twice
+on 165.1 expected pairs and wrong twice on 45.7. Confidence resolved more
+correctly (182.3) but also missed more (96.3) and flipped on 40.3.
+Omitting each poem in turn gave .333–.424 for direct and .532–.639 for
+length. These are sensitivity ranges, not confidence intervals.
+
+**Implication:** test whether extra words contribute distinct, connected
+sensory details. Simply rewarding length would fail on the 114 pairs
+where CWR made a distinction at least once. Only 48 identical-verdict
+pairs control length exactly, too few to select among these alternatives.
+The reader target is imagery, not literary effectiveness.
+
+This post-hoc check includes the reader-mean tie and excludes the
+unrated poem. Count only readers who rated both poems unequally as
+directional votes; others still occupy a group slot. For each pair,
+[consensus.py](consensus.py) weights every possible count of votes for,
+against and neutral in the smaller group by the product of the three
+binomial coefficients. Summing probabilities gives expected counts
+without assuming independent pairs. A separate reader-by-reader count
+verified all 341 vote patterns. These are overlapping splits of one
+panel, not new readers or new grades. Run `python -B consensus.py STUDY`
+with the same private projections as below. [Counts and reversals](consensus.json).
+
 ## Second reading
 
 **Do not prioritize graded imagery over direct vividness.** Graded

@@ -15,6 +15,13 @@ when omitting a target author. Counting the focal expert's own vote
 in the majority inflated agreement from .583 to .792. These are
 between-voter comparisons, not repeat grades.
 
+**[Imagery resolution](../hbq-graded-imagery-41-20261223/README.md#which-reader-distinctions-are-missing-from-the-questions).**
+On 422 poem pairs with identical CWR verdicts within both readings,
+two disjoint groups of readers agreed on 322.4 pairs in expectation.
+Net repeated alignment there was .370 direct, .330 graded, .267 confidence
+and zero CWR. Length scored .564 there but −.260 where CWR distinguished
+the poems at least once. These are exploratory splits of the same 51 readers.
+
 **Sensory tie-breaking failed.** On [40 reader-rated poems](../hbq-graded-imagery-41-20261223/README.md#can-sensory-strength-break-ties-reliably),
 ordering tied imagery grades by sensory strength removed every tie but
 raised reversals from 7 to 89 of 779. Credit changed by +.019 then −.006.
