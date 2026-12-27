@@ -1384,6 +1384,12 @@ the rewrite gained eight net YES answers overall but lost 27 across
 chapters. The directions still differed on core and craft alone. This
 is sensitivity to scope, not same-context repeatability or human preference.
 
+**[Event notes and retrieval](../hbq-longform-representation-supplement-v1/README.md#did-separate-searches-help-or-did-the-notes-supply-the-answer).**
+At the same 600-word budget, pooling existing event descriptions located
+4/5 links, versus 3/5 searching separately and 0/5 splitting the
+question alone. These notes already describe the events. The result
+supports tracing a proposed interpretation, not independent discovery.
+
 **[Retrieval from two novellas](../hbq-longform-representation-supplement-v1/README.md#can-600-words-capture-a-distant-connection).**
 At 600 words per question, lexical selection recovered 10/26 clues
 versus 1.5 expected using the other questions from the same book.

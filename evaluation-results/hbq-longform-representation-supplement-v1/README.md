@@ -1,5 +1,46 @@
 # Long-form representation access: retained descriptive comparisons
 
+## Did separate searches help, or did the notes supply the answer?
+
+**The notes helped locate passages. Searching separately did not beat
+pooling them.** Using the existing event descriptions together recovered
+both ends of four of five proposed links in 600 words per question.
+Reserving a block for each description recovered three. Neither method
+found a complete link from the question alone. Do not advance separate
+searches under the [frozen rule](EVENTS.md).
+
+| Query material | Pooled | Separate | Separate in reverse order | Pooled, shifted | Separate, shifted | Reverse, shifted |
+|---|---:|---:|---:|---:|---:|---:|
+| Question only | 10 / 0 | 9 / 0 | 9 / 0 | 9 / 0 | 9 / 0 | 9 / 0 |
+| Event notes | 17 / 4 | 17 / 3 | 18 / 4 | 16 / 3 | 17 / 3 | 18 / 4 |
+| Notes without matching phrases | 16 / 3 | 13 / 2 | 15 / 4 | 16 / 3 | 14 / 3 | 15 / 4 |
+
+Cells show **individual clues / complete links**, out of 26 and five.
+The two primary note rankings each recovered 17 clues and all clues in
+two of six cases. Counting clues alone concealed the lost connection.
+Separate minus pooled link coverage was −20 percentage points (−25 to
+0 omitting one separated case), both with and without the phrase mask.
+On the grid shifted by 75 words, both gaps were zero. Reversing the
+order of notes could change the result; it was not the primary rule.
+
+The mask removed 68 of 303 words across 21 assertions because they
+occurred in matching three-word sequences. On the primary grid, substituting
+other cases' notes from the same book recovered 1.5 clues on average
+across the six cases and no links for either unmasked rule. This
+control changes which events the notes describe. It does not eliminate
+the advantage of knowing the events in advance.
+
+The notes were prepared with access to the works. They can help a
+reviewer trace a proposed account to the text, but using them to test
+whether a judge independently discovered that account would give the
+judge part of the answer. No new grading or human references. These
+two exposed books do not establish performance on unseen manuscripts.
+
+Run [events.py](events.py) with the retained `judging-frozen-001`
+directory for the [full counts and controls](events.json). A second
+implementation reproduced all 36 method and control rows across both
+grids. The question-only pooled selections matched the earlier blocks.
+
 ## Can 600 words capture a distant connection?
 
 **No tested ranking recovered both ends of even one of five links.**

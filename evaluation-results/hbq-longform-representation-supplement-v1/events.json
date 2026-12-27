@@ -1,0 +1,294 @@
+{
+  "decision": "do not advance",
+  "handoff": "a2fc9099f4e23b9138189fc5d5c97057db01e3c44e8dd58f218caa4f21c7b8e9",
+  "primary": {
+    "mask": {
+      "assertions": 21,
+      "removed": 68,
+      "words": 303
+    },
+    "masked": {
+      "pooled": {
+        "anchors": 16,
+        "both": 3,
+        "complete": 2
+      },
+      "pooled_other": {
+        "anchors": 2.5,
+        "both": 0,
+        "complete": 0
+      },
+      "reverse": {
+        "anchors": 15,
+        "both": 4,
+        "complete": 2
+      },
+      "reverse_minus_pooled": {
+        "omit": [
+          0,
+          0.25
+        ],
+        "rate": 0.2
+      },
+      "reverse_other": {
+        "anchors": 1.5,
+        "both": 0,
+        "complete": 0
+      },
+      "separate": {
+        "anchors": 13,
+        "both": 2,
+        "complete": 2
+      },
+      "separate_minus_pooled": {
+        "omit": [
+          -0.25,
+          0
+        ],
+        "rate": -0.2
+      },
+      "separate_other": {
+        "anchors": 1.5,
+        "both": 0,
+        "complete": 0
+      }
+    },
+    "notes": {
+      "pooled": {
+        "anchors": 17,
+        "both": 4,
+        "complete": 2
+      },
+      "pooled_other": {
+        "anchors": 1.5,
+        "both": 0,
+        "complete": 0
+      },
+      "reverse": {
+        "anchors": 18,
+        "both": 4,
+        "complete": 2
+      },
+      "reverse_minus_pooled": {
+        "omit": [
+          0,
+          0
+        ],
+        "rate": 0
+      },
+      "reverse_other": {
+        "anchors": 1.5,
+        "both": 0,
+        "complete": 0
+      },
+      "separate": {
+        "anchors": 17,
+        "both": 3,
+        "complete": 2
+      },
+      "separate_minus_pooled": {
+        "omit": [
+          -0.25,
+          0
+        ],
+        "rate": -0.2
+      },
+      "separate_other": {
+        "anchors": 1.5,
+        "both": 0,
+        "complete": 0
+      }
+    },
+    "question": {
+      "pooled": {
+        "anchors": 10,
+        "both": 0,
+        "complete": 0
+      },
+      "pooled_other": {
+        "anchors": 1.5,
+        "both": 0,
+        "complete": 0
+      },
+      "reverse": {
+        "anchors": 9,
+        "both": 0,
+        "complete": 0
+      },
+      "reverse_minus_pooled": {
+        "omit": [
+          0,
+          0
+        ],
+        "rate": 0
+      },
+      "reverse_other": {
+        "anchors": 1,
+        "both": 0,
+        "complete": 0
+      },
+      "separate": {
+        "anchors": 9,
+        "both": 0,
+        "complete": 0
+      },
+      "separate_minus_pooled": {
+        "omit": [
+          0,
+          0
+        ],
+        "rate": 0
+      },
+      "separate_other": {
+        "anchors": 1,
+        "both": 0,
+        "complete": 0
+      }
+    }
+  },
+  "shifted": {
+    "mask": {
+      "assertions": 21,
+      "removed": 68,
+      "words": 303
+    },
+    "masked": {
+      "pooled": {
+        "anchors": 16,
+        "both": 3,
+        "complete": 2
+      },
+      "pooled_other": {
+        "anchors": 2,
+        "both": 0,
+        "complete": 0
+      },
+      "reverse": {
+        "anchors": 15,
+        "both": 4,
+        "complete": 2
+      },
+      "reverse_minus_pooled": {
+        "omit": [
+          0,
+          0.25
+        ],
+        "rate": 0.2
+      },
+      "reverse_other": {
+        "anchors": 1,
+        "both": 0,
+        "complete": 0
+      },
+      "separate": {
+        "anchors": 14,
+        "both": 3,
+        "complete": 2
+      },
+      "separate_minus_pooled": {
+        "omit": [
+          0,
+          0
+        ],
+        "rate": 0
+      },
+      "separate_other": {
+        "anchors": 2.5,
+        "both": 0,
+        "complete": 0
+      }
+    },
+    "notes": {
+      "pooled": {
+        "anchors": 16,
+        "both": 3,
+        "complete": 2
+      },
+      "pooled_other": {
+        "anchors": 2.5,
+        "both": 0.5,
+        "complete": 0.5
+      },
+      "reverse": {
+        "anchors": 18,
+        "both": 4,
+        "complete": 3
+      },
+      "reverse_minus_pooled": {
+        "omit": [
+          0,
+          0.25
+        ],
+        "rate": 0.2
+      },
+      "reverse_other": {
+        "anchors": 0.5,
+        "both": 0,
+        "complete": 0
+      },
+      "separate": {
+        "anchors": 17,
+        "both": 3,
+        "complete": 3
+      },
+      "separate_minus_pooled": {
+        "omit": [
+          0,
+          0
+        ],
+        "rate": 0
+      },
+      "separate_other": {
+        "anchors": 1.5,
+        "both": 0,
+        "complete": 0
+      }
+    },
+    "question": {
+      "pooled": {
+        "anchors": 9,
+        "both": 0,
+        "complete": 0
+      },
+      "pooled_other": {
+        "anchors": 0.5,
+        "both": 0,
+        "complete": 0
+      },
+      "reverse": {
+        "anchors": 9,
+        "both": 0,
+        "complete": 0
+      },
+      "reverse_minus_pooled": {
+        "omit": [
+          0,
+          0
+        ],
+        "rate": 0
+      },
+      "reverse_other": {
+        "anchors": 1.0,
+        "both": 0,
+        "complete": 0
+      },
+      "separate": {
+        "anchors": 9,
+        "both": 0,
+        "complete": 0
+      },
+      "separate_minus_pooled": {
+        "omit": [
+          0,
+          0
+        ],
+        "rate": 0
+      },
+      "separate_other": {
+        "anchors": 1.0,
+        "both": 0,
+        "complete": 0
+      }
+    }
+  }
+}
