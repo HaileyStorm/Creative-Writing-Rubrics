@@ -363,6 +363,12 @@ failed its development screen: .467 [.312, .627], with 15/74 orders
 reversing when the comparison sentence changed. No repeat grades or
 reserve evaluation.
 
+On [70 simile pairs with added words](../hauser-simile-quality-v1/README.md#can-one-word-carry-the-comparison),
+taking the strongest source-supported word instead of averaging earned
+.505 versus .464. It corrected five orders and broke six; the positive
+source-weighted gap was uncertain. Mean surprise led at .660 (direction
+selected post hoc). No independent repeats or reserve use.
+
 On [73 generated similes from 21 source sentences](../hauser-simile-quality-v1/README.md),
 HAUSER Quality earned .542 within-source credit versus BERTScore large
 .538 and word count .498. Quality minus BERTScore was +.004 [−.179,

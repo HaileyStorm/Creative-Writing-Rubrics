@@ -7,6 +7,38 @@ two methods agreed with the raters together 28 times and both missed
 18 times. Of the remaining 28, Quality got 15 right and BERTScore 13.
 This offers little basis for preferring one over the other.
 
+## Can one word carry the comparison?
+
+**Do not advance the [single-word rule](PIVOT.md).** Find the added
+word whose predictability improved most with the actual source, requiring
+the improvement to hold against both unrelated sentences. Compared with
+mean fit, this corrected five pair decisions but lost six. Both rules got
+22 right and 37 wrong with no ties. Giving each source equal weight
+instead of each pair slightly favored the single word, with an uncertain
+gain. Simply favoring less predictable words without showing the source
+did better. That direction was chosen after seeing the earlier result.
+
+| Comparison | Sources | Strict pairs | Single word | Mean fit | Mean surprise |
+|---|---:|---:|---:|---:|---:|
+| Both have additions | 19 | 70 | .505 | .464 | .660 |
+| Both add at least two words | 13 | 34 | .667 | .590 | .731 |
+| Same positive number added | 13 | 26 | .559 | .533 | .597 |
+
+The first row covers 70/73 rewrites, excluding 26 tied human pairs.
+Single-word credit was .505 [.347, .671], paired gain over mean fit
++.041 [−.070, +.175] and gap to surprise −.155 [−.288, −.018]
+(10,000 source resamples). HAUSER Quality earned .599 and BERTScore
+large .594 on this support. The single word trailed surprise on every
+individual rating column (.572/.494/.367 versus .654/.673/.440).
+These are unbounded prediction contrasts without scale endpoints or
+independent repeat judgments. Surprise alone need not make an image apt.
+
+Run `python -B pivot.py CSV PRIVATE_PREDICTIONS` on the saved
+[fit inputs](FIT.md) for the [aggregate and all controls](pivot.json).
+A separate decimal recount matched the 18 main, subset and column
+credits for the three methods above and all four transitions.
+No reserve outcomes, new grading or scoring changes.
+
 The [HAUSER paper](https://aclanthology.org/2023.acl-long.702/)
 studies generated similes. Its raters assessed quality relative to
 the literal sentence. The authors describe removing difficult and
