@@ -1,0 +1,74 @@
+[
+  {
+    "form": "story",
+    "pattern": "Fronted time phrases versus time held to the end.",
+    "originals": [
+      "At six I unbolted the shop. By eight I had sold a single nail. At noon I sat on the step with my dinner. By dark I had bought the nail back.",
+      "I unbolted the shop at six. I had sold a single nail by eight. I sat on the step with my dinner at noon. I had bought the nail back by dark."
+    ],
+    "edits": [
+      "Before breakfast I opened the store. By midmorning I had sold one nail. At midday I ate my stew on the steps. By dusk I had paid to get it back.",
+      "I opened the store before breakfast. I had sold one nail by midmorning. I ate my stew on the steps at midday. I had paid to get it back by dusk."
+    ]
+  },
+  {
+    "form": "story",
+    "pattern": "Questions attached to assurances versus questions that invite an answer.",
+    "originals": [
+      "The roof will hold. Will it? The boys will be home before the snow. Will they? I can keep this stove going all night. Can I?",
+      "Will the roof hold? It will. Will the boys be home before the snow? They will. Can I keep this stove going all night? I can."
+    ],
+    "edits": [
+      "The beams will last. Will they? My sons will get here before the storm. Will they? I can feed the fire till morning. Can I?",
+      "Will the beams last? They will. Will my sons get here before the storm? They will. Can I feed the fire till morning? I can."
+    ]
+  },
+  {
+    "form": "excerpt",
+    "pattern": "Address before the instruction versus address delayed until after it.",
+    "originals": [
+      "Madam, take your hand off the glass. Sir, step away from the bell. Ladies and gentlemen, kindly remember that the dead can hear you.",
+      "Take your hand off the glass, madam. Step away from the bell, sir. Kindly remember that the dead can hear you, ladies and gentlemen."
+    ],
+    "edits": [
+      "Miss, please leave the window alone. Mister, stand clear of the chimes. Friends, do bear in mind that those below can hear every word.",
+      "Please leave the window alone, miss. Stand clear of the chimes, mister. Do bear in mind that those below can hear every word, friends."
+    ]
+  },
+  {
+    "form": "excerpt",
+    "pattern": "A clipped first beat followed by an expanding sentence versus a long setup and clipped afterthought.",
+    "originals": [
+      "Red. The curtains were red and so was the little square of light on her dress. Green. The carpet was green and so was the ticket in my hand.",
+      "The curtains were red and so was the little square of light on her dress. Red. The carpet was green and so was the ticket in my hand. Green."
+    ],
+    "edits": [
+      "Scarlet. The drapes were scarlet and so was the patch of sun on her skirt. Moss. The rug was moss and so was the stub between my fingers.",
+      "The drapes were scarlet and so was the patch of sun on her skirt. Scarlet. The rug was moss and so was the stub between my fingers. Moss."
+    ]
+  },
+  {
+    "form": "poem",
+    "pattern": "Short first line of each couplet versus a suspended last word.",
+    "originals": [
+      "each night\nthe river takes another stair\neach dawn\nthe house comes down to drink",
+      "each night the river takes another\nstair\neach dawn the house comes down to\ndrink"
+    ],
+    "edits": [
+      "at dusk\nthe current steals another step\nat sunrise\nthe building stoops to sip",
+      "at dusk the current steals another\nstep\nat sunrise the building stoops to\nsip"
+    ]
+  },
+  {
+    "form": "poem",
+    "pattern": "Anaphora versus refrain at the end of each line.",
+    "originals": [
+      "not yet the last bus\nnot yet the locked door\nnot yet the sheet drawn over the mirror\nnot yet the silence",
+      "the last bus not yet\nthe locked door not yet\nthe sheet drawn over the mirror not yet\nthe silence not yet"
+    ],
+    "edits": [
+      "not now the empty station\nnot now the turned key\nnot now the cloth across the looking glass\nnot now the hush",
+      "the empty station not now\nthe turned key not now\nthe cloth across the looking glass not now\nthe hush not now"
+    ]
+  }
+]
