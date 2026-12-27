@@ -1,5 +1,11 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**[Voice preservation](../hbq-voice-preservation-v1/README.md).**
+Both prompts ranked 10/12 synthetic contrasts as intended twice. General
+repeated 24/24 verdicts but only 16/24 cue choices. Contrast repeated
+23 and 18 respectively. Both missed the sink poem. Closest length alone
+got 11 right with one tie. Do not advance the detailed instruction.
+
 **[Similar style across novel excerpts](../literary-style-reader-agreement-v1/README.md#can-cadence-distinguish-the-closer-style).**
 On 1,680 triplets, cadence matched individual choices at .541 versus
 .531 for trigrams and .531 for first position. Removing line breaks
@@ -557,7 +563,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 151 rows from 24 public result files with Python 3.10+ in this directory:
+all 153 rows from 25 public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv

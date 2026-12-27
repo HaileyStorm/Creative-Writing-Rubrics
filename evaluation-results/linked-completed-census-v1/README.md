@@ -1,10 +1,10 @@
 # Partial census of completed study records
 
-## Reservation chain and twenty recent runs
+## Reservation chain and twenty-one recent runs
 
-The [new snapshot](capacity-prefix.json) covers **6,513 reservation
-records**, positions 35–6547 across 108 study directories. These are not
-6,513 completed judgments. Every consecutive predecessor hash matches.
+The [new snapshot](capacity-prefix.json) covers **6,609 reservation
+records**, positions 35–6643 across 109 study directories. These are not
+6,609 completed judgments. Every consecutive predecessor hash matches.
 Position 35 also links to the separate position 34 commit and its intent.
 That commit says `COMMITTED_NO_PROVIDER`; it does not establish what
 happened after allocation. Positions 1–33 are outside this check.
@@ -31,10 +31,11 @@ happened after allocation. Positions 1–33 are outside this check.
 | [Character knowledge](../hbq-knowledge-order-v1/README.md) | 6260–6355 | 96 | 48 |
 | [Competing witnesses](../hbq-knowledge-transfer-v1/README.md) | 6356–6451 | 96 | 48 |
 | [Distant events](../hbq-knowledge-distance-v1/README.md) | 6452–6547 | 96 | 48 |
+| [Voice preservation](../hbq-voice-preservation-v1/README.md) | 6548–6643 | 96 | 48 |
 
-The 1,632 locally completed positions have 1,632 distinct recorded sessions
-but only 1,037 distinct response byte strings and 840 distinct prompt hashes.
-792 prompts occurred twice; 48 occurred once. The two 123-call runs share
+The 1,728 locally completed positions have 1,728 distinct recorded sessions
+but only 1,044 distinct response byte strings and 888 distinct prompt hashes.
+840 prompts occurred twice; 48 occurred once. The two 123-call runs share
 their prompts. Content deduplication would discard planned observations.
 The two 123-call runs include 82 six-question CWR requests with 466 YES,
 10 NO and 16 not applicable answers. These 492 answers are not 492 calls.
@@ -70,6 +71,7 @@ For 6164–6259 it matches all 96 nonfiction judgments to the public
 slots, prompt hashes, scores and any line pointers.
 For 6260–6547 it checks all 288 verdicts and citation pairs against
 the saved responses, slots and prompts.
+For 6548–6643 it matches all 96 voice decisions and main cues.
 A separate traversal of saved response files matched session, byte,
 prompt-frequency and verdict totals. This relies on prior study-specific
 replays; it does not reauthenticate providers, establish current scoring

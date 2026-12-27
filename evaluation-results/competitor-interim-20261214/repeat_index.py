@@ -33,6 +33,7 @@ PINS = {
     "hbq-knowledge-order-v1/aggregate.json": "30e9c6f484271931419a134446f4c6f11246af144234dd3b0f1e896ee4d61879",
     "hbq-knowledge-transfer-v1/aggregate.json": "68f56db4697123767d2edc5687e8ad41b7c17b34dc9def25d8b69284cd716a22",
     "hbq-knowledge-distance-v1/aggregate.json": "af6cf0c8658e329fa41e0c10e0c249981d1fe66c8edb733ccfba350689a9f7a9",
+    "hbq-voice-preservation-v1/aggregate.json": "c14089e5f92e948f157bb45c9ae404657912a0617f00208e7def8dfd467d96fd",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
@@ -194,7 +195,7 @@ def script_nonfiction(source):
 
 def rows():
     (metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature,
-     spans,caps,anchors,controls,increment,forms,links,repair,knowledge,transfer,distance) = PINS
+     spans,caps,anchors,controls,increment,forms,links,repair,knowledge,transfer,distance,voice) = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -430,28 +431,40 @@ def rows():
     yield from timing_rows(knowledge, "Synthetic knowledge")
     yield from timing_rows(transfer, "Synthetic knowledge transfer")
     yield from timing_rows(distance, "Synthetic distant knowledge")
+    data = load(voice)
+    for arm in ("general","contrast"):
+        score = data[arm]
+        ends = score["endpoints"]
+        yield binary_row(voice, "Synthetic voice", "fixed anchor status", arm,
+                         "two readings; retained vs changed voice", score, 24,
+                         sum(x.get("lost",0) for x in ends), sum(x.get("kept",0) for x in ends),
+                         score["drift"])
 
 
 def timing_rows(study, label):
     data = load(study)
     for arm in ("general","linked"):
         score = data[arm]
-        c = Counter()
-        for transition,n in score["rank_transitions"].items():
-            a,b = transition.split("->")
-            if "missing" in (a,b):
-                c["missing"] += n
-            elif a==b:
-                c["tied" if a=="tie" else "stable"] += n
-            else:
-                c["partial" if "tie" in (a,b) else "reversed"] += n
         ends = score["endpoints"]
-        yield row(study, label, "known timing", arm,
-                  "two readings; consistent vs contradictory within display order",
-                  16, score["matched"], 32-sum(x["missing"] for x in ends),
-                  sum(x["floor"] for x in ends), sum(x["ceiling"] for x in ends),
-                  8-c["missing"], c["stable"], c["reversed"], c["tied"], c["partial"],
-                  100*score["mean_drift"] if score["matched"] else None, drift_pairs=score["matched"])
+        yield binary_row(study, label, "known timing", arm,
+                         "two readings; consistent vs contradictory within display order",
+                         score, 16, sum(x["floor"] for x in ends), sum(x["ceiling"] for x in ends),
+                         score["mean_drift"])
+
+
+def binary_row(study, label, cohort, arm, design, score, planned, floor, ceiling, drift):
+    c = Counter()
+    for transition,n in score["rank_transitions"].items():
+        a,b = transition.split("->")
+        if "missing" in (a,b):
+            c["missing"] += n
+        elif a==b:
+            c["tied" if a=="tie" else "stable"] += n
+        else:
+            c["partial" if "tie" in (a,b) else "reversed"] += n
+    return row(study,label,cohort,arm,design,planned,score["matched"],floor+ceiling,
+               floor,ceiling,planned//2-c["missing"],c["stable"],c["reversed"],c["tied"],
+               c["partial"],100*drift if score["matched"] else None,drift_pairs=score["matched"])
 
 
 if __name__=="__main__":

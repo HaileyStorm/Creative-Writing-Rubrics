@@ -1,0 +1,1350 @@
+{
+  "plan": "6e022a10d9762f0886c341c05cb448d1b015143cffda64c9ad5a9f0d6a3d39ef",
+  "rows": [
+    {
+      "prompt_sha256": "02cbd52d9252bde90f4ca489d4362e9dfad2e53ffa3f46c5b9dbb444495e6b3d",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        4,
+        1,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "12076aa01abdd39b4280752f8a42df96508729be52dd5cda71a454dbe10ee352",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        5,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "17168ef105be14e620b187a29666c51a2a93e49aca5aa687c4f413430d853285",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        5,
+        0,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "182bb24c4db6194144429a072892cfdfe2345bfdffabd1c742cb8da654dc0356",
+      "scores": {
+        "cue": "stance",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "184e2f15ab40f278f21e3f50a39b7ad02a0e70434a8be8c118e0ddf07df8128d",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "1d8a67b3b33f0b2e69b82bc6a494edc408b020bbc42ef6bb21b5371cfcc0f2e0",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "1dfbc553560c2a98de844c26414b70219bc3680283fdb947edc7b30d37ab771a",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        4,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "1f71fd75e300cc5ee34c81d9f0b3bd189e5e9d4e23131ccc8128b89b7f9f59b1",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        5,
+        1,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "20bf0e7321da9b5ece553e8f8ae2039881daca42fd1534877fe1c6d8f5f4807b",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "2e84c6802bf4a6bbd88e462384d756b3d9a62788a666e542c77b15af22e57ea5",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        5,
+        0,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "2f0cc31b38a2819bcb547fd67435a3905b1bf6774d645f12f5c086ea722dde73",
+      "scores": {
+        "cue": "stance",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "37b6c1f2c5a8c2e50ea49a4645ab7d7cff86783996d980136b32ca84a60bc285",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "3a01cd70a4f52edd4e70e729031ca8b75b2e97d882b96189ab452501469f514f",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "3b2044028cd886a82b5cdaf4a800c8fe5e080360f04bbebbbbe4c020ae7c150f",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        5,
+        1,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "47e6fc0b068727cc546358420a8d661b0eca4216c92d43578633b1c8084e496b",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "49f30b52dda786456375eb080b91eeac129922d64004cd7b7eaa2b6e85c4b0dc",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "4a6c5dfa95cee9ce6b97e891eb3ec36e1219b00ebc2fcc983764cd9419d673e9",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        5,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "52b3afd76345e9826394faeef42556e17989dd4dc4e3712fc2d330ec22922308",
+      "scores": {
+        "cue": "mixed",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "5594ae1f0ae7d29aac1f010cec241b0be664f31c827eecc5df8fd23ea19d29d7",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        4,
+        0,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "59f4a9303dc53e332376c7aa3123cce331956f9b743b381497ed351e6b82609b",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "5bf1b9050c1b4a7d6d31d2b566078179c69f2bee45e431d22ec74a2015da5209",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        5,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "64f0842177ac5d055b144dd5df3707c98bbb8dbf79178c8c4a1ead743d310dab",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "67ed421fe34f60a70b9c8e625d337d0935a12e26e791610a4eada6839f0db8fd",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        4,
+        0,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "6ec9b1b98f119c5e3bd54a22811632634cf86dd3754019eb8d9e1281fd4a359b",
+      "scores": {
+        "cue": "diction",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        4,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "742735afc8bd1071f534de1f34fe1e29ab83751a394712c2c15c042f4dca61ed",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "79d8df2d740044ce1728781ef272148c9524c4316f48d4fb4b72587694ef04a7",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        4,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "9060d6e22d994b70a6da1fdbc3c910f0940afa9a14abe79c20134414488af71a",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "9872adb0e680de5c99a175aef5e4de5c2c87539b3dd1d517121b39d70a85cffb",
+      "scores": {
+        "cue": "mixed",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "9a8d5e0998ef4980468a4ff26edb77970d565d9e672bf336f17a2a10c4a75bb6",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "9b37674f70f6be828f63f4a892ba876e2aaf87f0270cdda95067665d7d1ed328",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "9ec158b64fbb09330fc571763e1467afec8a6f3002bf345b5f5c7c4adee0f632",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "a811ecef27134480dde0ada466c4b4b59d73df55267bc1c6467fffc5d3f3afc2",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        4,
+        1,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "aa6f969a67499b9bf25ef9b03726f177248b65c56465a1555af79a36b1fdcc0c",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "aacb9c31d4e3811e089d1068b7ea1f31a6d32a38916121d9e8daed579b651c34",
+      "scores": {
+        "cue": "diction",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        4,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "afa35bfac36024e29606e09429772d4bfbb5fcd1a23d3fce072a55edcfbb5850",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "b21a8f775bcfd636c2102b1c90ce691d63401e687e134bcbef5329e32b718377",
+      "scores": {
+        "cue": "stance",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "b676c30dbbac6ff142135594ae504b3f525bfee88ce284f292ff99e8edb5a4a6",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "be87fedcc6b73be3d0fd376b34798f9520ed27ba3f1db6244824528bf429ee22",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "c096c360b1989a5481b542ff5275bed23b24a987dd6c2dcf2eb51845a0bb8ff5",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "c2cbc1000b157c383010aef2bdf4e778b710807be3b80a4e516fa5e36dcd0ad9",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "c6d594568b270e3e93d05522e544c69a5c19178778be2b3073205fc6e7426f57",
+      "scores": {
+        "cue": "mixed",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "c714c8073ad2c67c644f78e117083e0d9683ac0d15406d77cd8f7b34ae8d2264",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "cde226aef7fbcac6d2f23da5a1383df83eeb165ee11dbc7255161d6dd82d3a35",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "d2dd374101bc153cc4e3fe9b13f39e3a4c407f8baa00ae3b0e7fc7a21c1897d0",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "e691efe48c52f285c61548b7ceba78fd54d098c27d7a2ef27c28f6d34d019d0b",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "ea32b72d91d91f08653e9ba6dc2e76c58ef1f9c8eab8f6868d8e369592be5b45",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        5,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "f9f3df12a105822e777edb366bf3c5e7b729cb66cccea74694577699bca2cd28",
+      "scores": {
+        "cue": "stance",
+        "voice": "kept"
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "fa4650093065c69079819ef2f058d353f096bafce5e5b31757587c2ceea8ee9b",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "02cbd52d9252bde90f4ca489d4362e9dfad2e53ffa3f46c5b9dbb444495e6b3d",
+      "scores": {
+        "cue": "stance",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        4,
+        1,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "12076aa01abdd39b4280752f8a42df96508729be52dd5cda71a454dbe10ee352",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        5,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "17168ef105be14e620b187a29666c51a2a93e49aca5aa687c4f413430d853285",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        5,
+        0,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "182bb24c4db6194144429a072892cfdfe2345bfdffabd1c742cb8da654dc0356",
+      "scores": {
+        "cue": "stance",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "184e2f15ab40f278f21e3f50a39b7ad02a0e70434a8be8c118e0ddf07df8128d",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "1d8a67b3b33f0b2e69b82bc6a494edc408b020bbc42ef6bb21b5371cfcc0f2e0",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "1dfbc553560c2a98de844c26414b70219bc3680283fdb947edc7b30d37ab771a",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        4,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "1f71fd75e300cc5ee34c81d9f0b3bd189e5e9d4e23131ccc8128b89b7f9f59b1",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        5,
+        1,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "20bf0e7321da9b5ece553e8f8ae2039881daca42fd1534877fe1c6d8f5f4807b",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "2e84c6802bf4a6bbd88e462384d756b3d9a62788a666e542c77b15af22e57ea5",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        5,
+        0,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "2f0cc31b38a2819bcb547fd67435a3905b1bf6774d645f12f5c086ea722dde73",
+      "scores": {
+        "cue": "mixed",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "37b6c1f2c5a8c2e50ea49a4645ab7d7cff86783996d980136b32ca84a60bc285",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "3a01cd70a4f52edd4e70e729031ca8b75b2e97d882b96189ab452501469f514f",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "3b2044028cd886a82b5cdaf4a800c8fe5e080360f04bbebbbbe4c020ae7c150f",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        5,
+        1,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "47e6fc0b068727cc546358420a8d661b0eca4216c92d43578633b1c8084e496b",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "49f30b52dda786456375eb080b91eeac129922d64004cd7b7eaa2b6e85c4b0dc",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "4a6c5dfa95cee9ce6b97e891eb3ec36e1219b00ebc2fcc983764cd9419d673e9",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        5,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "52b3afd76345e9826394faeef42556e17989dd4dc4e3712fc2d330ec22922308",
+      "scores": {
+        "cue": "mixed",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "5594ae1f0ae7d29aac1f010cec241b0be664f31c827eecc5df8fd23ea19d29d7",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        4,
+        0,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "59f4a9303dc53e332376c7aa3123cce331956f9b743b381497ed351e6b82609b",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "5bf1b9050c1b4a7d6d31d2b566078179c69f2bee45e431d22ec74a2015da5209",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        5,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "64f0842177ac5d055b144dd5df3707c98bbb8dbf79178c8c4a1ead743d310dab",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "67ed421fe34f60a70b9c8e625d337d0935a12e26e791610a4eada6839f0db8fd",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        4,
+        0,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "6ec9b1b98f119c5e3bd54a22811632634cf86dd3754019eb8d9e1281fd4a359b",
+      "scores": {
+        "cue": "diction",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        4,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "742735afc8bd1071f534de1f34fe1e29ab83751a394712c2c15c042f4dca61ed",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "79d8df2d740044ce1728781ef272148c9524c4316f48d4fb4b72587694ef04a7",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        4,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "9060d6e22d994b70a6da1fdbc3c910f0940afa9a14abe79c20134414488af71a",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "9872adb0e680de5c99a175aef5e4de5c2c87539b3dd1d517121b39d70a85cffb",
+      "scores": {
+        "cue": "mixed",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "9a8d5e0998ef4980468a4ff26edb77970d565d9e672bf336f17a2a10c4a75bb6",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "9b37674f70f6be828f63f4a892ba876e2aaf87f0270cdda95067665d7d1ed328",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "9ec158b64fbb09330fc571763e1467afec8a6f3002bf345b5f5c7c4adee0f632",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "a811ecef27134480dde0ada466c4b4b59d73df55267bc1c6467fffc5d3f3afc2",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        4,
+        1,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "aa6f969a67499b9bf25ef9b03726f177248b65c56465a1555af79a36b1fdcc0c",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "aacb9c31d4e3811e089d1068b7ea1f31a6d32a38916121d9e8daed579b651c34",
+      "scores": {
+        "cue": "diction",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        4,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "afa35bfac36024e29606e09429772d4bfbb5fcd1a23d3fce072a55edcfbb5850",
+      "scores": {
+        "cue": "mixed",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "b21a8f775bcfd636c2102b1c90ce691d63401e687e134bcbef5329e32b718377",
+      "scores": {
+        "cue": "stance",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "b676c30dbbac6ff142135594ae504b3f525bfee88ce284f292ff99e8edb5a4a6",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "be87fedcc6b73be3d0fd376b34798f9520ed27ba3f1db6244824528bf429ee22",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "c096c360b1989a5481b542ff5275bed23b24a987dd6c2dcf2eb51845a0bb8ff5",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        1,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "c2cbc1000b157c383010aef2bdf4e778b710807be3b80a4e516fa5e36dcd0ad9",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "c6d594568b270e3e93d05522e544c69a5c19178778be2b3073205fc6e7426f57",
+      "scores": {
+        "cue": "stance",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        0,
+        "contrast"
+      ]
+    },
+    {
+      "prompt_sha256": "c714c8073ad2c67c644f78e117083e0d9683ac0d15406d77cd8f7b34ae8d2264",
+      "scores": {
+        "cue": "diction",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "cde226aef7fbcac6d2f23da5a1383df83eeb165ee11dbc7255161d6dd82d3a35",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "d2dd374101bc153cc4e3fe9b13f39e3a4c407f8baa00ae3b0e7fc7a21c1897d0",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "e691efe48c52f285c61548b7ceba78fd54d098c27d7a2ef27c28f6d34d019d0b",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "ea32b72d91d91f08653e9ba6dc2e76c58ef1f9c8eab8f6868d8e369592be5b45",
+      "scores": {
+        "cue": "mixed",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        5,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "f9f3df12a105822e777edb366bf3c5e7b729cb66cccea74694577699bca2cd28",
+      "scores": {
+        "cue": "mixed",
+        "voice": "kept"
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "fa4650093065c69079819ef2f058d353f096bafce5e5b31757587c2ceea8ee9b",
+      "scores": {
+        "cue": "rhythm",
+        "voice": "lost"
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        0,
+        "contrast"
+      ]
+    }
+  ],
+  "terminal_sha256": "16ad38bf012384cdb661e58bfa27df27fdfaa3b2eb19d94f9ff438b876aa9fe3"
+}

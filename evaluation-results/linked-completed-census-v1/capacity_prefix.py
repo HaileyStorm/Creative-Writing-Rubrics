@@ -33,6 +33,7 @@ STUDIES = {
     6260: ("knowledge_order", 96, "7639a2b65fbd454c66f71dab3921142d356755291076e22ed15f6efc2558debb"),
     6356: ("knowledge_transfer", 96, "499cc5aa7714d1d1bcf80467d68be1b3f36e381c0c22d8929177ca983f7a7deb"),
     6452: ("knowledge_distance", 96, "496aa2f6a3d409bf4a9aa58cf5c9d5fd54fd5772ebf0fb45a48ffbd5f8489cb7"),
+    6548: ("voice_preservation", 96, "16ad38bf012384cdb661e58bfa27df27fdfaa3b2eb19d94f9ff438b876aa9fe3"),
 }
 LAST = max(first+n-1 for first, (_,n,_) in STUDIES.items())
 
@@ -108,7 +109,10 @@ def inventory(root):
     need(digest("".join(lines[:6451-35+1]).encode()) ==
          "961a195fd7815a8063261b44f150df725aa1c0b1d9b597cce26837968083e5d1",
          "Knowledge transfer reservation snapshot changed")
-    need(snapshot == "638335647fe61636b3d49505d0385522ced41ff262d27587b06919aedd1ee497",
+    need(digest("".join(lines[:6547-35+1]).encode()) ==
+         "638335647fe61636b3d49505d0385522ced41ff262d27587b06919aedd1ee497",
+         "Distant knowledge reservation snapshot changed")
+    need(snapshot == "0eb9ae8c755744bb269a9fd39c63733f755eafeb3b2750d182518f42f4a55b38",
          "Extended reservation snapshot changed")
     anchor = root/"psychdepth-after-two-stops-20261204/cases005-061-v1/capacity34/allocation"
     commit = read(anchor/"commit.json", records[35][3]["prior_commit_sha256"])
@@ -184,7 +188,8 @@ def recent(records, projections, metaphor_path, controls_path):
             scores = read(metaphor_path, "62a83e7d4e11fe08a6a3f5ea7b9cc2c7d233122f5b5e785899875b127b471cba")
             need(scores["terminal_sha256"] == pin and len(scores["rows"]) == n, "Different metaphor replay")
         else:
-            scores = public_scores(name,pin,n) if first in (5402, 5418, 5458, 5682, 5714, 5908, 6100, 6164, 6260, 6356, 6452) else None
+            public = (5402, 5418, 5458, 5682, 5714, 5908, 6100, 6164, 6260, 6356, 6452, 6548)
+            scores = public_scores(name,pin,n) if first in public else None
         if is_image:
             file, commitment = IMAGES[first]
             projection = read(projections/file,commitment)

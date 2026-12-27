@@ -1,0 +1,233 @@
+{
+  "contrast": {
+    "anchor": {
+      "kept->kept": 10,
+      "kept->lost": 1,
+      "lost->lost": 13
+    },
+    "anchor_changes": 1,
+    "correct_by_anchor": [
+      5,
+      5
+    ],
+    "correct_by_overlap": {
+      "right": 6,
+      "wrong": 4
+    },
+    "cue_repeat": {
+      "changed": 6,
+      "same": 18
+    },
+    "decisions": [
+      {
+        "right": 22,
+        "wrong": 2
+      },
+      {
+        "right": 21,
+        "wrong": 3
+      }
+    ],
+    "drift": 0.041666666666666664,
+    "endpoints": [
+      {
+        "kept": 10,
+        "lost": 14
+      },
+      {
+        "kept": 11,
+        "lost": 13
+      }
+    ],
+    "matched": 24,
+    "rank_transitions": {
+      "right->right": 10,
+      "tie->tie": 1,
+      "tie->wrong": 1
+    },
+    "repeat": {
+      "kept->kept": 10,
+      "lost->kept": 1,
+      "lost->lost": 13
+    },
+    "rows": [
+      {
+        "all_correct": true,
+        "family": 0,
+        "form": "story",
+        "right_twice": [
+          true,
+          true
+        ]
+      },
+      {
+        "all_correct": true,
+        "family": 1,
+        "form": "story",
+        "right_twice": [
+          true,
+          true
+        ]
+      },
+      {
+        "all_correct": true,
+        "family": 2,
+        "form": "excerpt",
+        "right_twice": [
+          true,
+          true
+        ]
+      },
+      {
+        "all_correct": true,
+        "family": 3,
+        "form": "excerpt",
+        "right_twice": [
+          true,
+          true
+        ]
+      },
+      {
+        "all_correct": false,
+        "family": 4,
+        "form": "poem",
+        "right_twice": [
+          false,
+          false
+        ]
+      },
+      {
+        "all_correct": true,
+        "family": 5,
+        "form": "poem",
+        "right_twice": [
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  "controls": {
+    "anchor": {
+      "tie": 12
+    },
+    "constant": {
+      "tie": 12
+    },
+    "jaccard": {
+      "right": 6,
+      "wrong": 6
+    }
+  },
+  "decision": "do not advance",
+  "gap": 0.0,
+  "general": {
+    "anchor": {
+      "kept->kept": 12,
+      "lost->lost": 12
+    },
+    "anchor_changes": 0,
+    "correct_by_anchor": [
+      5,
+      5
+    ],
+    "correct_by_overlap": {
+      "right": 6,
+      "wrong": 4
+    },
+    "cue_repeat": {
+      "changed": 8,
+      "same": 16
+    },
+    "decisions": [
+      {
+        "right": 20,
+        "wrong": 4
+      },
+      {
+        "right": 20,
+        "wrong": 4
+      }
+    ],
+    "drift": 0.0,
+    "endpoints": [
+      {
+        "kept": 12,
+        "lost": 12
+      },
+      {
+        "kept": 12,
+        "lost": 12
+      }
+    ],
+    "matched": 24,
+    "rank_transitions": {
+      "right->right": 10,
+      "wrong->wrong": 2
+    },
+    "repeat": {
+      "kept->kept": 12,
+      "lost->lost": 12
+    },
+    "rows": [
+      {
+        "all_correct": true,
+        "family": 0,
+        "form": "story",
+        "right_twice": [
+          true,
+          true
+        ]
+      },
+      {
+        "all_correct": true,
+        "family": 1,
+        "form": "story",
+        "right_twice": [
+          true,
+          true
+        ]
+      },
+      {
+        "all_correct": true,
+        "family": 2,
+        "form": "excerpt",
+        "right_twice": [
+          true,
+          true
+        ]
+      },
+      {
+        "all_correct": true,
+        "family": 3,
+        "form": "excerpt",
+        "right_twice": [
+          true,
+          true
+        ]
+      },
+      {
+        "all_correct": false,
+        "family": 4,
+        "form": "poem",
+        "right_twice": [
+          false,
+          false
+        ]
+      },
+      {
+        "all_correct": true,
+        "family": 5,
+        "form": "poem",
+        "right_twice": [
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  "omit_one": [
+    0.0,
+    0.0
+  ]
+}

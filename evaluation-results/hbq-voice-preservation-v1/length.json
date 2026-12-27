@@ -1,0 +1,278 @@
+{
+  "characters": {
+    "closest": {
+      "right": 9,
+      "wrong": 3
+    },
+    "rows": [
+      {
+        "family": 0,
+        "kept": 304,
+        "lost": 243,
+        "original": 299,
+        "paraphrase": false
+      },
+      {
+        "family": 0,
+        "kept": 307,
+        "lost": 246,
+        "original": 299,
+        "paraphrase": true
+      },
+      {
+        "family": 1,
+        "kept": 287,
+        "lost": 268,
+        "original": 285,
+        "paraphrase": false
+      },
+      {
+        "family": 1,
+        "kept": 293,
+        "lost": 274,
+        "original": 285,
+        "paraphrase": true
+      },
+      {
+        "family": 2,
+        "kept": 313,
+        "lost": 243,
+        "original": 298,
+        "paraphrase": false
+      },
+      {
+        "family": 2,
+        "kept": 320,
+        "lost": 250,
+        "original": 298,
+        "paraphrase": true
+      },
+      {
+        "family": 3,
+        "kept": 242,
+        "lost": 277,
+        "original": 261,
+        "paraphrase": false
+      },
+      {
+        "family": 3,
+        "kept": 253,
+        "lost": 288,
+        "original": 261,
+        "paraphrase": true
+      },
+      {
+        "family": 4,
+        "kept": 167,
+        "lost": 166,
+        "original": 157,
+        "paraphrase": false
+      },
+      {
+        "family": 4,
+        "kept": 163,
+        "lost": 162,
+        "original": 157,
+        "paraphrase": true
+      },
+      {
+        "family": 5,
+        "kept": 225,
+        "lost": 206,
+        "original": 232,
+        "paraphrase": false
+      },
+      {
+        "family": 5,
+        "kept": 229,
+        "lost": 210,
+        "original": 232,
+        "paraphrase": true
+      }
+    ]
+  },
+  "whitespace": {
+    "closest": {
+      "right": 11,
+      "tie": 1
+    },
+    "rows": [
+      {
+        "family": 0,
+        "kept": 61,
+        "lost": 46,
+        "original": 62,
+        "paraphrase": false
+      },
+      {
+        "family": 0,
+        "kept": 61,
+        "lost": 46,
+        "original": 62,
+        "paraphrase": true
+      },
+      {
+        "family": 1,
+        "kept": 57,
+        "lost": 50,
+        "original": 57,
+        "paraphrase": false
+      },
+      {
+        "family": 1,
+        "kept": 58,
+        "lost": 51,
+        "original": 57,
+        "paraphrase": true
+      },
+      {
+        "family": 2,
+        "kept": 60,
+        "lost": 49,
+        "original": 58,
+        "paraphrase": false
+      },
+      {
+        "family": 2,
+        "kept": 61,
+        "lost": 50,
+        "original": 58,
+        "paraphrase": true
+      },
+      {
+        "family": 3,
+        "kept": 51,
+        "lost": 59,
+        "original": 55,
+        "paraphrase": false
+      },
+      {
+        "family": 3,
+        "kept": 53,
+        "lost": 61,
+        "original": 55,
+        "paraphrase": true
+      },
+      {
+        "family": 4,
+        "kept": 37,
+        "lost": 38,
+        "original": 36,
+        "paraphrase": false
+      },
+      {
+        "family": 4,
+        "kept": 36,
+        "lost": 37,
+        "original": 36,
+        "paraphrase": true
+      },
+      {
+        "family": 5,
+        "kept": 47,
+        "lost": 44,
+        "original": 49,
+        "paraphrase": false
+      },
+      {
+        "family": 5,
+        "kept": 47,
+        "lost": 44,
+        "original": 49,
+        "paraphrase": true
+      }
+    ]
+  },
+  "word_runs": {
+    "closest": {
+      "right": 11,
+      "tie": 1
+    },
+    "rows": [
+      {
+        "family": 0,
+        "kept": 62,
+        "lost": 46,
+        "original": 63,
+        "paraphrase": false
+      },
+      {
+        "family": 0,
+        "kept": 62,
+        "lost": 46,
+        "original": 63,
+        "paraphrase": true
+      },
+      {
+        "family": 1,
+        "kept": 59,
+        "lost": 50,
+        "original": 60,
+        "paraphrase": false
+      },
+      {
+        "family": 1,
+        "kept": 61,
+        "lost": 52,
+        "original": 60,
+        "paraphrase": true
+      },
+      {
+        "family": 2,
+        "kept": 62,
+        "lost": 51,
+        "original": 59,
+        "paraphrase": false
+      },
+      {
+        "family": 2,
+        "kept": 63,
+        "lost": 52,
+        "original": 59,
+        "paraphrase": true
+      },
+      {
+        "family": 3,
+        "kept": 51,
+        "lost": 59,
+        "original": 55,
+        "paraphrase": false
+      },
+      {
+        "family": 3,
+        "kept": 53,
+        "lost": 61,
+        "original": 55,
+        "paraphrase": true
+      },
+      {
+        "family": 4,
+        "kept": 37,
+        "lost": 38,
+        "original": 36,
+        "paraphrase": false
+      },
+      {
+        "family": 4,
+        "kept": 36,
+        "lost": 37,
+        "original": 36,
+        "paraphrase": true
+      },
+      {
+        "family": 5,
+        "kept": 47,
+        "lost": 44,
+        "original": 49,
+        "paraphrase": false
+      },
+      {
+        "family": 5,
+        "kept": 47,
+        "lost": 44,
+        "original": 49,
+        "paraphrase": true
+      }
+    ]
+  }
+}
