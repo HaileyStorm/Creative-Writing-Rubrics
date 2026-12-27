@@ -1,5 +1,14 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**[Japanese haiku: beauty](../haiku-beauty-v1/README.md).**
+Across 90 within-block pairs on 20 development poems, novice means
+earned .811 against expert means versus .444 for ink count and .600
+for ink width. Splitting the experts into disjoint halves preserved
+70 strict orders, reversed ten and tied on one side ten times. Novice
+halves preserved 68, reversed 16 and tied on one side six times.
+No full-panel mean hit either endpoint. This is inter-reader agreement,
+not CWR grading, repeated judgments or imagery vividness.
+
 **[Voice under a changed original](../hbq-voice-crossover-v1/README.md).**
 Voice followed both originals in 6/6 constructed families versus 4/6
 for character trigrams and 2/6 for overall editing. Both length and word

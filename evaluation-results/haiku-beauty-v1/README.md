@@ -1,6 +1,57 @@
 # Japanese haiku: can novice ratings predict expert beauty rankings?
 
-**Stimulus and design audit, no outcomes.** The [expert–novice study](https://doi.org/10.1016/j.poetic.2024.101944)
+**The novice mean passed the frozen development screen.** On 20
+haiku, the two panels agreed on 72 of 90 orders. Novices tied two
+and reversed 16. With half credit for ties this gives .811, ahead of
+ink count by .367 [.210, .456] and constant tie by .311 [.167, .371].
+These are two human panels, not a model result. The 20 reserve items
+remain closed.
+
+| Predictor | High ambiguity right / tied / wrong | Low ambiguity right / tied / wrong | Equal-block credit [95% range] |
+|---|---:|---:|---:|
+| Novice beauty mean | 39 / 2 / 4 | 33 / 0 / 12 | .811 [.667, .871] |
+| Ink count | 23 / 0 / 22 | 17 / 0 / 28 | .444 [.351, .506] |
+| Ink height | 20 / 0 / 25 | 16 / 3 / 26 | .417 [.371, .501] |
+| Ink width | 24 / 10 / 11 | 20 / 10 / 15 | .600 [.524, .653] |
+| Always tie | 0 / 45 / 0 | 0 / 45 / 0 | .500 [.500, .500] |
+
+Expert means had no ties or unavailable pairs. Novice credit fell
+from .889 on high ambiguity to .733 on low. All 4,000 reader resamples
+were defined. Ranges condition on these poems; they do not establish
+transfer to new authors or estimate variation over poems.
+
+## How stable were the human rankings?
+
+| Panel and ambiguity | Same strict / reversed / one tie / two ties | Mean absolute drift (1–7) | Individual floor / ceiling of 200 |
+|---|---:|---:|---:|
+| Expert, high | 37 / 7 / 1 / 0 | .33 | 2 / 3 |
+| Expert, low | 33 / 3 / 9 / 0 | .21 | 6 / 3 |
+| Novice, high | 37 / 5 / 3 / 0 | .40 | 10 / 2 |
+| Novice, low | 31 / 11 / 3 / 0 | .37 | 6 / 5 |
+
+The two halves contain ten different readers each. No full-panel
+item mean hit 1 or 7. Against individual experts, the other 19 experts'
+means earned .746 on high ambiguity (446 right, 12 ties, 148 wrong;
+294 focal ties excluded) and .666 on low (397, 23, 193; 287 excluded).
+Individual agreement and panel-mean agreement have different targets;
+neither measures repeated grading by the same judge.
+
+All 20 novice rows qualified. Of 27 expert rows, six missed the
+progress cutoff and one was excluded by the authors' rule. The 40
+retained IDs were distinct and all 800 development beauty ratings
+present. An independent pair loop reproduced all ten method partitions.
+Separate row loading and within-reader differences reproduced the
+half-panel comparisons, drift and expert exclusions from peer means.
+
+Run `python -B benchmark.py inventory.json haiku_expert.R novice_cw20.csv expert_cw20.csv`
+with NumPy and the [inventory below](#reproduce-the-metadata-check).
+The [aggregate](benchmark.json) includes counts by rating and item
+mean bins (nearest integer, half up), plus paired differences.
+[Original design](https://github.com/HaileyStorm/Creative-Writing-Rubrics/tree/7b74eba30fded23071aac8773b710b92fbe43fa2/evaluation-results/haiku-beauty-v1).
+
+## Stimulus audit
+
+The [expert–novice study](https://doi.org/10.1016/j.poetic.2024.101944)
 links to [OSF 8gxsu](https://osf.io/8gxsu/). Both exports point to the
 same 40 graphic URLs for all six questions. All 40 returned distinct
 PNG files and distinct nonblank grayscale rasters, each 302 × 756.
@@ -29,8 +80,7 @@ OCR or use of filenames as predictors. Include a constant tie.
 | High ambiguity | 45 | 0 | 0 | 10 | 21 |
 | Low ambiguity | 45 | 3 | 0 | 10 | 18 |
 
-Thus the two size measures are not interchangeable. Neither has been
-compared with any human outcome. No reserve rankings were computed.
+The two size measures are not interchangeable. No reserve rankings were computed.
 
 ## Human benchmark before model comparison
 

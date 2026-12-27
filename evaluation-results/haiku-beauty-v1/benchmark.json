@@ -1,0 +1,397 @@
+{
+  "blocks": {
+    "high": {
+      "expert_leave_one_out": {
+        "prediction_ties": 12,
+        "reference_ties": 294,
+        "right": 446,
+        "wrong": 148
+      },
+      "methods": {
+        "constant": {
+          "credit": {
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "point": 0.5,
+            "undefined": 0
+          },
+          "prediction_ties": 45,
+          "reference_ties": 0,
+          "right": 0,
+          "wrong": 0
+        },
+        "ink_height": {
+          "credit": {
+            "ci95": [
+              0.38636363636363635,
+              0.5581395348837209
+            ],
+            "point": 0.4444444444444444,
+            "undefined": 0
+          },
+          "prediction_ties": 0,
+          "reference_ties": 0,
+          "right": 20,
+          "wrong": 25
+        },
+        "ink_pixels": {
+          "credit": {
+            "ci95": [
+              0.4,
+              0.5454545454545454
+            ],
+            "point": 0.5111111111111111,
+            "undefined": 0
+          },
+          "prediction_ties": 0,
+          "reference_ties": 0,
+          "right": 23,
+          "wrong": 22
+        },
+        "ink_width": {
+          "credit": {
+            "ci95": [
+              0.5348837209302325,
+              0.7111111111111111
+            ],
+            "point": 0.6444444444444444,
+            "undefined": 0
+          },
+          "prediction_ties": 10,
+          "reference_ties": 0,
+          "right": 24,
+          "wrong": 11
+        },
+        "novice": {
+          "credit": {
+            "ci95": [
+              0.6931818181818181,
+              0.9302325581395349
+            ],
+            "point": 0.8888888888888888,
+            "undefined": 0
+          },
+          "prediction_ties": 2,
+          "reference_ties": 0,
+          "right": 39,
+          "wrong": 4
+        }
+      },
+      "panels": {
+        "expert": {
+          "ceiling": 0,
+          "drift": 0.32999999999999996,
+          "floor": 0,
+          "halves": {
+            "one_tie": 1,
+            "opposite": 7,
+            "same": 37,
+            "two_ties": 0
+          },
+          "mean_bins": [
+            0,
+            0,
+            1,
+            4,
+            5,
+            0,
+            0
+          ],
+          "mean_range": [
+            3.1,
+            5.1
+          ],
+          "ratings": [
+            2,
+            11,
+            37,
+            51,
+            73,
+            23,
+            3
+          ]
+        },
+        "novice": {
+          "ceiling": 0,
+          "drift": 0.4000000000000001,
+          "floor": 0,
+          "halves": {
+            "one_tie": 3,
+            "opposite": 5,
+            "same": 37,
+            "two_ties": 0
+          },
+          "mean_bins": [
+            0,
+            1,
+            2,
+            6,
+            1,
+            0,
+            0
+          ],
+          "mean_range": [
+            2.4,
+            4.55
+          ],
+          "ratings": [
+            10,
+            39,
+            48,
+            39,
+            46,
+            16,
+            2
+          ]
+        }
+      },
+      "unavailable": 0
+    },
+    "low": {
+      "expert_leave_one_out": {
+        "prediction_ties": 23,
+        "reference_ties": 287,
+        "right": 397,
+        "wrong": 193
+      },
+      "methods": {
+        "constant": {
+          "credit": {
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "point": 0.5,
+            "undefined": 0
+          },
+          "prediction_ties": 45,
+          "reference_ties": 0,
+          "right": 0,
+          "wrong": 0
+        },
+        "ink_height": {
+          "credit": {
+            "ci95": [
+              0.3,
+              0.5
+            ],
+            "point": 0.3888888888888889,
+            "undefined": 0
+          },
+          "prediction_ties": 3,
+          "reference_ties": 0,
+          "right": 16,
+          "wrong": 26
+        },
+        "ink_pixels": {
+          "credit": {
+            "ci95": [
+              0.2142857142857143,
+              0.52404761904762
+            ],
+            "point": 0.37777777777777777,
+            "undefined": 0
+          },
+          "prediction_ties": 0,
+          "reference_ties": 0,
+          "right": 17,
+          "wrong": 28
+        },
+        "ink_width": {
+          "credit": {
+            "ci95": [
+              0.45454545454545453,
+              0.6363636363636364
+            ],
+            "point": 0.5555555555555556,
+            "undefined": 0
+          },
+          "prediction_ties": 10,
+          "reference_ties": 0,
+          "right": 20,
+          "wrong": 15
+        },
+        "novice": {
+          "credit": {
+            "ci95": [
+              0.5454545454545454,
+              0.8888888888888888
+            ],
+            "point": 0.7333333333333334,
+            "undefined": 0
+          },
+          "prediction_ties": 0,
+          "reference_ties": 0,
+          "right": 33,
+          "wrong": 12
+        }
+      },
+      "panels": {
+        "expert": {
+          "ceiling": 0,
+          "drift": 0.21000000000000002,
+          "floor": 0,
+          "halves": {
+            "one_tie": 9,
+            "opposite": 3,
+            "same": 33,
+            "two_ties": 0
+          },
+          "mean_bins": [
+            0,
+            0,
+            0,
+            7,
+            3,
+            0,
+            0
+          ],
+          "mean_range": [
+            3.7,
+            5.25
+          ],
+          "ratings": [
+            6,
+            16,
+            26,
+            43,
+            74,
+            32,
+            3
+          ]
+        },
+        "novice": {
+          "ceiling": 0,
+          "drift": 0.3700000000000001,
+          "floor": 0,
+          "halves": {
+            "one_tie": 3,
+            "opposite": 11,
+            "same": 31,
+            "two_ties": 0
+          },
+          "mean_bins": [
+            0,
+            0,
+            3,
+            6,
+            1,
+            0,
+            0
+          ],
+          "mean_range": [
+            3.3,
+            5.35
+          ],
+          "ratings": [
+            6,
+            28,
+            47,
+            29,
+            51,
+            34,
+            5
+          ]
+        }
+      },
+      "unavailable": 0
+    }
+  },
+  "eligibility": {
+    "expert": {
+      "author_excluded": 1,
+      "incomplete": 0,
+      "missing": 0,
+      "progress_excluded": 6,
+      "retained": 20,
+      "rows": 27
+    },
+    "novice": {
+      "author_excluded": 0,
+      "incomplete": 0,
+      "missing": 0,
+      "progress_excluded": 0,
+      "retained": 20,
+      "rows": 20
+    }
+  },
+  "novice_minus": {
+    "constant": {
+      "ci95": [
+        0.16744142001409437,
+        0.3710957792207792
+      ],
+      "point": 0.3111111111111111,
+      "undefined": 0
+    },
+    "ink_height": {
+      "ci95": [
+        0.22428887085137095,
+        0.4555555555555556
+      ],
+      "point": 0.3944444444444445,
+      "undefined": 0
+    },
+    "ink_pixels": {
+      "ci95": [
+        0.2102272727272727,
+        0.4556881313131314
+      ],
+      "point": 0.3666666666666667,
+      "undefined": 0
+    },
+    "ink_width": {
+      "ci95": [
+        0.07386363636363646,
+        0.28409090909090906
+      ],
+      "point": 0.21111111111111114,
+      "undefined": 0
+    }
+  },
+  "pooled": {
+    "constant": {
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "point": 0.5,
+      "undefined": 0
+    },
+    "ink_height": {
+      "ci95": [
+        0.3709173126614987,
+        0.5007584566596194
+      ],
+      "point": 0.41666666666666663,
+      "undefined": 0
+    },
+    "ink_pixels": {
+      "ci95": [
+        0.35063615809255344,
+        0.5058139534883721
+      ],
+      "point": 0.4444444444444444,
+      "undefined": 0
+    },
+    "ink_width": {
+      "ci95": [
+        0.5235199377495888,
+        0.6525252525252525
+      ],
+      "point": 0.6,
+      "undefined": 0
+    },
+    "novice": {
+      "ci95": [
+        0.6674414200140943,
+        0.8710957792207792
+      ],
+      "point": 0.8111111111111111,
+      "undefined": 0
+    }
+  },
+  "screen": true
+}
