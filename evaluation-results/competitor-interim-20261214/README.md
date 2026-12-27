@@ -1384,6 +1384,12 @@ the rewrite gained eight net YES answers overall but lost 27 across
 chapters. The directions still differed on core and craft alone. This
 is sensitivity to scope, not same-context repeatability or human preference.
 
+**[Retrieval from two novellas](../hbq-longform-representation-supplement-v1/README.md#can-600-words-capture-a-distant-connection).**
+At 600 words per question, lexical selection recovered 10/26 clues
+versus 1.5 expected using the other questions from the same book.
+Neither it nor discounting repeated terms (9/26) reached both ends
+of any of five separated links. This tests retrieval, not grading.
+
 **[Do citations connect both passages?](../hbq-longform-representation-supplement-v1/README.md#did-full-text-citations-reach-both-ends-of-the-dependency)**
 On five first readings under exploratory CRLF admission, three pooled
 rubric answers cited clues at both ends in 2/5 cases versus 4/5 for

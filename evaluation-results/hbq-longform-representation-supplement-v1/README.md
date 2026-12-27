@@ -1,5 +1,52 @@
 # Long-form representation access: retained descriptive comparisons
 
+## Can 600 words capture a distant connection?
+
+**No tested ranking recovered both ends of even one of five links.**
+All five were reachable within four 150-word blocks. Selecting blocks
+by the question recovered ten individual clues, far more than using
+another question from the same book. But the hits clustered on one
+side. Discounting repeated terms lost a clue and failed the
+[frozen screen](RETRIEVAL.md). Do not use it as a substitute for
+full-text review.
+
+| Selection rule | Clues / 26 | Clues with grid shifted 75 words / 26 |
+|---|---:|---:|
+| Opening 600 words of the grid | 0 | 0 |
+| Four evenly spaced blocks | 1 | 2 |
+| Uniform draw, expected | 0.444 | 0.469 |
+| Question terms, weighted by rarity | 10 | 9 |
+| Same ranking using other questions | 1.5 | 0.5 |
+| Discount terms in previously chosen blocks | 9 | 8 |
+| Same discount using other questions | 1.5 | 1 |
+
+Each case received four blocks. Wrong-question counts average the two
+other queries per book. Every deterministic selector missed at least
+one clue in every case. All two-region rate differences remained zero
+on every omission. A uniform draw was expected to cover both ends in
+0.004 of five cases on either grid. The six-case clue count also
+includes one continuous exchange. Two clues straddled block boundaries
+on the primary grid and one on the shifted grid. The grid or four-block
+limit made full recovery impossible for three cases, then one.
+
+**After seeing the misses**, we looked further down the plain lexical
+ranking. The five smallest prefixes reaching both ends had 15, 19, 33,
+37 and 62 blocks (2,250–9,300 words). Even favorable tie-breaking
+required at least 15. On the shifted grid the counts were 17, 21, 30,
+33 and 38. These lists are sorted separately. A second exploratory
+check exempted capitalized query terms after the first from the discount.
+It recovered the lost clue on each grid, matching plain lexical coverage
+without finding a complete link. A next test should search separately
+for each event rather than treating the question as one list of words.
+
+Run [retrieval.py](retrieval.py) with the retained `judging-frozen-001`
+directory for [aggregate results](retrieval.json). The selector used
+the narrative and case question only. A separate tokenization and
+ranking check reproduced all lexical selections; enumerating subsets
+of clue-bearing blocks reproduced the uniform expectations. This
+post-exposure test of proposed source locations measures neither human
+alignment nor the quality of an answer. No new grading or reader data.
+
 The retained two-novella pilot includes matched comparisons of raw full text,
 anchored maps and summaries. In the observed HBQ pairs, raw-context YES/NO answers
 became CANNOT_ASSESS with either restricted representation. This measures access

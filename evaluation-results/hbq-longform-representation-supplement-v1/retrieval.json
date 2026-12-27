@@ -1,0 +1,216 @@
+{
+  "decision": "do not advance",
+  "handoff": "a2fc9099f4e23b9138189fc5d5c97057db01e3c44e8dd58f218caa4f21c7b8e9",
+  "primary": {
+    "blocks": [
+      170,
+      281
+    ],
+    "exploratory_lexical_depth": [
+      {
+        "earliest": 15,
+        "latest": 15,
+        "observed": 15
+      },
+      {
+        "earliest": 19,
+        "latest": 19,
+        "observed": 19
+      },
+      {
+        "earliest": 32,
+        "latest": 34,
+        "observed": 33
+      },
+      {
+        "earliest": 37,
+        "latest": 37,
+        "observed": 37
+      },
+      {
+        "earliest": 62,
+        "latest": 63,
+        "observed": 62
+      }
+    ],
+    "exploratory_recovered": 1,
+    "gaps": {
+      "diversified_minus_diversified_other": {
+        "omit": [
+          0.0,
+          0.0
+        ],
+        "rate": 0.0
+      },
+      "diversified_minus_lexical": {
+        "omit": [
+          0.0,
+          0.0
+        ],
+        "rate": 0.0
+      },
+      "lexical_minus_lexical_other": {
+        "omit": [
+          0.0,
+          0.0
+        ],
+        "rate": 0.0
+      }
+    },
+    "impossible": {
+      "all": 3,
+      "both": 0
+    },
+    "methods": {
+      "diversified": {
+        "anchors": 9.0,
+        "both": 0.0,
+        "complete": 0.0
+      },
+      "diversified_other": {
+        "anchors": 1.5,
+        "both": 0.0,
+        "complete": 0.0
+      },
+      "exploratory_names": {
+        "anchors": 10.0,
+        "both": 0.0,
+        "complete": 0.0
+      },
+      "lead": {
+        "anchors": 0.0,
+        "both": 0.0,
+        "complete": 0.0
+      },
+      "lexical": {
+        "anchors": 10.0,
+        "both": 0.0,
+        "complete": 0.0
+      },
+      "lexical_other": {
+        "anchors": 1.5,
+        "both": 0.0,
+        "complete": 0.0
+      },
+      "spread": {
+        "anchors": 1.0,
+        "both": 0.0,
+        "complete": 0.0
+      },
+      "uniform": {
+        "anchors": 0.44387691019468284,
+        "both": 0.004055065483306342,
+        "complete": 0.0004198684824574699
+      }
+    },
+    "missed": {
+      "boundary": 2
+    }
+  },
+  "shifted": {
+    "blocks": [
+      169,
+      281
+    ],
+    "exploratory_lexical_depth": [
+      {
+        "earliest": 17,
+        "latest": 17,
+        "observed": 17
+      },
+      {
+        "earliest": 21,
+        "latest": 21,
+        "observed": 21
+      },
+      {
+        "earliest": 29,
+        "latest": 30,
+        "observed": 30
+      },
+      {
+        "earliest": 32,
+        "latest": 33,
+        "observed": 33
+      },
+      {
+        "earliest": 38,
+        "latest": 38,
+        "observed": 38
+      }
+    ],
+    "exploratory_recovered": 1,
+    "gaps": {
+      "diversified_minus_diversified_other": {
+        "omit": [
+          0.0,
+          0.0
+        ],
+        "rate": 0.0
+      },
+      "diversified_minus_lexical": {
+        "omit": [
+          0.0,
+          0.0
+        ],
+        "rate": 0.0
+      },
+      "lexical_minus_lexical_other": {
+        "omit": [
+          0.0,
+          0.0
+        ],
+        "rate": 0.0
+      }
+    },
+    "impossible": {
+      "all": 1,
+      "both": 0
+    },
+    "methods": {
+      "diversified": {
+        "anchors": 8.0,
+        "both": 0.0,
+        "complete": 0.0
+      },
+      "diversified_other": {
+        "anchors": 1.0,
+        "both": 0.0,
+        "complete": 0.0
+      },
+      "exploratory_names": {
+        "anchors": 9.0,
+        "both": 0.0,
+        "complete": 0.0
+      },
+      "lead": {
+        "anchors": 0.0,
+        "both": 0.0,
+        "complete": 0.0
+      },
+      "lexical": {
+        "anchors": 9.0,
+        "both": 0.0,
+        "complete": 0.0
+      },
+      "lexical_other": {
+        "anchors": 0.5,
+        "both": 0.0,
+        "complete": 0.0
+      },
+      "spread": {
+        "anchors": 2.0,
+        "both": 0.0,
+        "complete": 0.0
+      },
+      "uniform": {
+        "anchors": 0.4690770494219714,
+        "both": 0.003991097281672108,
+        "complete": 0.0005813563199434227
+      }
+    },
+    "missed": {
+      "boundary": 1
+    }
+  }
+}
