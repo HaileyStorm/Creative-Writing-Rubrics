@@ -60,6 +60,30 @@ mean two failures. No script question was unassessed. Of 384 nonfiction
 answers per packet, 33 registry and 35 audit answers were inapplicable;
 one more audit answer could not be assessed.
 
+## Which checks changed twice?
+
+The orchard edit substituted a total and a ratio for two counts.
+Both audit readings changed **source transparency** from NO to YES
+while **factual fidelity** stayed NO. The registry readings disagreed
+on whether fidelity changed at all. In the station-clock edit, both
+packets passed audio legibility throughout and changed the silence
+criterion from NO to YES twice. Both gave inconsistent answers about
+voice distinction. A repeated change in one question cannot establish
+that the passage improved overall.
+
+| Target verdict, base → edit | YES → NO | NO → NO | YES → YES | Disputed |
+|---|---:|---:|---:|---:|
+| Scripts, registry | 4 | 0 | 4 | 0 |
+| Scripts, audit | 4 | 0 | 4 | 0 |
+| Nonfiction, registry | 3 | 3 | 1 | 1 |
+| Nonfiction, audit | 2 | 5 | 1 | 0 |
+
+No target changed from NO to YES twice or lacked a binary judgment.
+Run [revision.py](revision.py) from this source checkout to regenerate
+the [breakdown by intent and question](revision.json). This retrospective
+analysis applies the [revision helper](../../docs/benchmarking.md#which-checks-improved-twice-and-which-still-fail)
+to existing readings. The direct scale has no 12-question bank.
+
 ## Evidence and other questions
 
 On scripts, the audit cited the changed block twice on 16/16 texts,

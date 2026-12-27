@@ -1,0 +1,439 @@
+{
+  "nonfiction": {
+    "audit": {
+      "loss": {
+        "changes": [
+          [
+            0,
+            "form.hybrid.creative_nonfiction.uncertainty",
+            "disputed"
+          ],
+          [
+            1,
+            "form.hybrid.creative_nonfiction.factual_fidelity",
+            "new_failure"
+          ],
+          [
+            1,
+            "form.hybrid.creative_nonfiction.literary_craft",
+            "new_failure"
+          ],
+          [
+            1,
+            "form.hybrid.creative_nonfiction.no_fact_shaping",
+            "new_failure"
+          ],
+          [
+            2,
+            "core.coherence_and_comprehensibility.referents",
+            "new_failure"
+          ],
+          [
+            2,
+            "form.hybrid.creative_nonfiction.fairness",
+            "disputed"
+          ],
+          [
+            3,
+            "form.hybrid.creative_nonfiction.factual_fidelity",
+            "new_failure"
+          ],
+          [
+            3,
+            "form.hybrid.creative_nonfiction.fairness",
+            "new_failure"
+          ],
+          [
+            3,
+            "form.hybrid.creative_nonfiction.literary_craft",
+            "new_failure"
+          ],
+          [
+            3,
+            "form.hybrid.creative_nonfiction.no_fact_shaping",
+            "new_failure"
+          ],
+          [
+            3,
+            "form.hybrid.creative_nonfiction.source_transparency",
+            "new_failure"
+          ],
+          [
+            3,
+            "form.hybrid.creative_nonfiction.uncertainty",
+            "new_failure"
+          ]
+        ],
+        "other": {
+          "disputed": 2,
+          "new_failure": 8,
+          "still_fails": 6,
+          "still_passes": 23,
+          "unassessed": 5
+        },
+        "target": {
+          "new_failure": 2,
+          "still_fails": 2
+        }
+      },
+      "preserve": {
+        "changes": [
+          [
+            7,
+            "form.hybrid.creative_nonfiction.source_transparency",
+            "repaired"
+          ]
+        ],
+        "other": {
+          "repaired": 1,
+          "still_fails": 13,
+          "still_passes": 25,
+          "unassessed": 5
+        },
+        "target": {
+          "still_fails": 3,
+          "still_passes": 1
+        }
+      }
+    },
+    "registry": {
+      "loss": {
+        "changes": [
+          [
+            0,
+            "form.hybrid.creative_nonfiction.factual_fidelity",
+            "new_failure"
+          ],
+          [
+            0,
+            "form.hybrid.creative_nonfiction.literary_craft",
+            "new_failure"
+          ],
+          [
+            0,
+            "form.hybrid.creative_nonfiction.no_fact_shaping",
+            "new_failure"
+          ],
+          [
+            1,
+            "form.hybrid.creative_nonfiction.factual_fidelity",
+            "new_failure"
+          ],
+          [
+            1,
+            "form.hybrid.creative_nonfiction.literary_craft",
+            "new_failure"
+          ],
+          [
+            1,
+            "form.hybrid.creative_nonfiction.no_fact_shaping",
+            "new_failure"
+          ],
+          [
+            2,
+            "core.coherence_and_comprehensibility.referents",
+            "new_failure"
+          ],
+          [
+            3,
+            "form.hybrid.creative_nonfiction.factual_fidelity",
+            "new_failure"
+          ],
+          [
+            3,
+            "form.hybrid.creative_nonfiction.fairness",
+            "new_failure"
+          ],
+          [
+            3,
+            "form.hybrid.creative_nonfiction.literary_craft",
+            "new_failure"
+          ],
+          [
+            3,
+            "form.hybrid.creative_nonfiction.no_fact_shaping",
+            "new_failure"
+          ],
+          [
+            3,
+            "form.hybrid.creative_nonfiction.source_transparency",
+            "new_failure"
+          ],
+          [
+            3,
+            "form.hybrid.creative_nonfiction.uncertainty",
+            "new_failure"
+          ]
+        ],
+        "other": {
+          "new_failure": 10,
+          "still_fails": 6,
+          "still_passes": 24,
+          "unassessed": 4
+        },
+        "target": {
+          "new_failure": 3,
+          "still_fails": 1
+        }
+      },
+      "preserve": {
+        "changes": [
+          [
+            7,
+            "form.hybrid.creative_nonfiction.factual_fidelity",
+            "disputed"
+          ],
+          [
+            7,
+            "form.hybrid.creative_nonfiction.literary_craft",
+            "disputed"
+          ],
+          [
+            7,
+            "form.hybrid.creative_nonfiction.uncertainty",
+            "disputed"
+          ]
+        ],
+        "other": {
+          "disputed": 2,
+          "still_fails": 10,
+          "still_passes": 27,
+          "unassessed": 5
+        },
+        "target": {
+          "disputed": 1,
+          "still_fails": 2,
+          "still_passes": 1
+        }
+      }
+    }
+  },
+  "script": {
+    "audit": {
+      "loss": {
+        "changes": [
+          [
+            0,
+            "form.drama.audio_drama.audio_legibility",
+            "new_failure"
+          ],
+          [
+            0,
+            "form.drama.audio_drama.exposition",
+            "new_failure"
+          ],
+          [
+            0,
+            "craft.narrative.dialogue.voice_distinction",
+            "disputed"
+          ],
+          [
+            0,
+            "form.drama.audio_drama.no_as_you_know",
+            "disputed"
+          ],
+          [
+            0,
+            "form.drama.audio_drama.silence",
+            "disputed"
+          ],
+          [
+            1,
+            "form.drama.audio_drama.audio_legibility",
+            "new_failure"
+          ],
+          [
+            1,
+            "form.drama.audio_drama.exposition",
+            "new_failure"
+          ],
+          [
+            2,
+            "form.drama.audio_drama.audio_legibility",
+            "new_failure"
+          ],
+          [
+            2,
+            "form.drama.audio_drama.exposition",
+            "new_failure"
+          ],
+          [
+            2,
+            "form.drama.audio_drama.production",
+            "new_failure"
+          ],
+          [
+            2,
+            "form.drama.audio_drama.silence",
+            "new_failure"
+          ],
+          [
+            3,
+            "form.drama.audio_drama.audio_legibility",
+            "new_failure"
+          ],
+          [
+            3,
+            "form.drama.audio_drama.exposition",
+            "new_failure"
+          ]
+        ],
+        "other": {
+          "disputed": 3,
+          "new_failure": 6,
+          "still_fails": 1,
+          "still_passes": 34
+        },
+        "target": {
+          "new_failure": 4
+        }
+      },
+      "preserve": {
+        "changes": [
+          [
+            4,
+            "form.drama.audio_drama.silence",
+            "repaired"
+          ],
+          [
+            7,
+            "form.drama.audio_drama.silence",
+            "repaired"
+          ],
+          [
+            7,
+            "craft.narrative.dialogue.voice_distinction",
+            "disputed"
+          ]
+        ],
+        "other": {
+          "disputed": 1,
+          "repaired": 2,
+          "still_fails": 1,
+          "still_passes": 40
+        },
+        "target": {
+          "still_passes": 4
+        }
+      }
+    },
+    "registry": {
+      "loss": {
+        "changes": [
+          [
+            0,
+            "form.drama.audio_drama.audio_legibility",
+            "new_failure"
+          ],
+          [
+            0,
+            "form.drama.audio_drama.exposition",
+            "new_failure"
+          ],
+          [
+            0,
+            "craft.narrative.dialogue.voice_distinction",
+            "disputed"
+          ],
+          [
+            0,
+            "form.drama.audio_drama.no_as_you_know",
+            "disputed"
+          ],
+          [
+            0,
+            "form.drama.audio_drama.speaker_distinction",
+            "disputed"
+          ],
+          [
+            1,
+            "form.drama.audio_drama.audio_legibility",
+            "new_failure"
+          ],
+          [
+            1,
+            "form.drama.audio_drama.exposition",
+            "new_failure"
+          ],
+          [
+            1,
+            "form.drama.audio_drama.production",
+            "new_failure"
+          ],
+          [
+            2,
+            "form.drama.audio_drama.audio_legibility",
+            "new_failure"
+          ],
+          [
+            2,
+            "form.drama.audio_drama.exposition",
+            "new_failure"
+          ],
+          [
+            2,
+            "form.drama.audio_drama.production",
+            "new_failure"
+          ],
+          [
+            2,
+            "form.drama.audio_drama.silence",
+            "disputed"
+          ],
+          [
+            3,
+            "form.drama.audio_drama.audio_legibility",
+            "new_failure"
+          ],
+          [
+            3,
+            "form.drama.audio_drama.exposition",
+            "new_failure"
+          ]
+        ],
+        "other": {
+          "disputed": 4,
+          "new_failure": 6,
+          "still_fails": 2,
+          "still_passes": 32
+        },
+        "target": {
+          "new_failure": 4
+        }
+      },
+      "preserve": {
+        "changes": [
+          [
+            4,
+            "form.drama.audio_drama.silence",
+            "repaired"
+          ],
+          [
+            7,
+            "form.drama.audio_drama.exposition",
+            "repaired"
+          ],
+          [
+            7,
+            "form.drama.audio_drama.silence",
+            "repaired"
+          ],
+          [
+            7,
+            "craft.narrative.dialogue.voice_distinction",
+            "disputed"
+          ]
+        ],
+        "other": {
+          "disputed": 1,
+          "repaired": 3,
+          "still_fails": 1,
+          "still_passes": 39
+        },
+        "target": {
+          "still_passes": 4
+        }
+      }
+    }
+  }
+}

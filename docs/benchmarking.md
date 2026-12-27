@@ -1042,6 +1042,42 @@ neither met that standard, not necessarily that both were worse.
 It does not change historical analyses that used other reconciliation rules;
 select it explicitly in new studies and keep their results separate.
 
+### Which checks improved twice, and which still fail?
+
+For two independently graded versions with a repeat of each, compare
+the same checks by ID. A tied total can hide both a repair and a new
+failure. Here the date improved, the speaker attribution regressed and
+the setting still failed:
+
+```python
+from hbqrs.revision_verdicts import compare_revision_verdicts
+
+before = dict(date="NO", speaker="YES", setting="NO")
+after = dict(date="YES", speaker="NO", setting="NO")
+# Illustrative identical repeats. In use, supply fresh judgments.
+report = compare_revision_verdicts(
+    before, after, original_repeat=before, revision_repeat=after)
+assert report["repaired"] == ["date"]
+assert report["new_failure"] == ["speaker"]
+assert report["still_fails"] == ["setting"]
+```
+
+Use a common nonempty roster of nonblank IDs. Include absent readings
+as explicit `None`. The lists partition the planned checks:
+
+- Any missing verdict puts the check in `missing`. Otherwise a
+  NOT_APPLICABLE or CANNOT_ASSESS puts it in `unassessed`.
+- Any remaining disagreement between readings of the same version
+  goes in `disputed`, even if both before/after differences are zero.
+- Repeated NO → YES and YES → NO changes give the two directions above.
+  Repeated NO → NO and YES → YES yield `still_fails` and `still_passes`.
+
+These are verdicts, not proof of a cause or a score change. Check the
+source spans: the same question may fail for two different reasons.
+Verify that IDs still address corresponding material after a rewrite;
+matching line numbers alone is not sufficient. See the
+[script and nonfiction comparison](../evaluation-results/hbq-script-nonfiction-v1/README.md#which-checks-changed-twice).
+
 ### Did the assessment change on repeat or when the edits moved?
 
 Pass `explain_changes=True` to the revision helper above. For example,
