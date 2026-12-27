@@ -1,0 +1,439 @@
+{
+  "atlas": {
+    "groups": [
+      {
+        "leaf_ids": [
+          "core.holistic_artistic_success.threshold_1_functional",
+          "core.holistic_artistic_success.threshold_2_effective",
+          "core.holistic_artistic_success.threshold_3_keepworthy",
+          "core.holistic_artistic_success.threshold_4_exceptional"
+        ],
+        "module_id": "core.holistic_artistic_success"
+      },
+      {
+        "leaf_ids": [
+          "core.voice_and_stylistic_identity.distinctive",
+          "core.voice_and_stylistic_identity.sustained",
+          "core.voice_and_stylistic_identity.suitable",
+          "core.voice_and_stylistic_identity.project_fidelity",
+          "core.voice_and_stylistic_identity.shift_control",
+          "core.voice_and_stylistic_identity.ownership"
+        ],
+        "module_id": "core.voice_and_stylistic_identity"
+      },
+      {
+        "leaf_ids": [
+          "craft.narrative.characterization.dimensionality",
+          "craft.narrative.characterization.behavior",
+          "craft.narrative.characterization.motives",
+          "craft.narrative.characterization.contradiction",
+          "craft.narrative.characterization.agency",
+          "craft.narrative.characterization.distinction",
+          "craft.narrative.characterization.development",
+          "craft.narrative.characterization.canon",
+          "craft.narrative.characterization.no_trait_labels"
+        ],
+        "module_id": "craft.narrative.characterization"
+      },
+      {
+        "leaf_ids": [
+          "craft.narrative.plot_and_causality.causal_chain",
+          "craft.narrative.plot_and_causality.setup",
+          "craft.narrative.plot_and_causality.decision",
+          "craft.narrative.plot_and_causality.consequence",
+          "craft.narrative.plot_and_causality.escalation",
+          "craft.narrative.plot_and_causality.complication",
+          "craft.narrative.plot_and_causality.reversal",
+          "craft.narrative.plot_and_causality.no_convenience"
+        ],
+        "module_id": "craft.narrative.plot_and_causality"
+      },
+      {
+        "leaf_ids": [
+          "core.emotional_and_intellectual_effect.intended_effect",
+          "core.emotional_and_intellectual_effect.earned_emotion",
+          "core.emotional_and_intellectual_effect.conceptual_interest",
+          "core.emotional_and_intellectual_effect.modulation",
+          "core.emotional_and_intellectual_effect.restraint",
+          "core.emotional_and_intellectual_effect.aftermath"
+        ],
+        "module_id": "core.emotional_and_intellectual_effect"
+      },
+      {
+        "leaf_ids": [
+          "core.economy_and_relevance.earns_place",
+          "core.economy_and_relevance.no_restatement",
+          "core.economy_and_relevance.functional_repetition",
+          "core.economy_and_relevance.detail_relevance",
+          "core.economy_and_relevance.digression",
+          "core.economy_and_relevance.length_fit",
+          "core.economy_and_relevance.no_flattening"
+        ],
+        "module_id": "core.economy_and_relevance"
+      }
+    ]
+  },
+  "bindery": {
+    "groups": [
+      {
+        "leaf_ids": [
+          "core.holistic_artistic_success.threshold_1_functional",
+          "core.holistic_artistic_success.threshold_2_effective",
+          "core.holistic_artistic_success.threshold_3_keepworthy",
+          "core.holistic_artistic_success.threshold_4_exceptional"
+        ],
+        "module_id": "core.holistic_artistic_success"
+      },
+      {
+        "leaf_ids": [
+          "core.voice_and_stylistic_identity.distinctive",
+          "core.voice_and_stylistic_identity.sustained",
+          "core.voice_and_stylistic_identity.suitable",
+          "core.voice_and_stylistic_identity.project_fidelity",
+          "core.voice_and_stylistic_identity.shift_control",
+          "core.voice_and_stylistic_identity.ownership"
+        ],
+        "module_id": "core.voice_and_stylistic_identity"
+      },
+      {
+        "leaf_ids": [
+          "craft.narrative.characterization.dimensionality",
+          "craft.narrative.characterization.behavior",
+          "craft.narrative.characterization.motives",
+          "craft.narrative.characterization.contradiction",
+          "craft.narrative.characterization.agency",
+          "craft.narrative.characterization.distinction",
+          "craft.narrative.characterization.development",
+          "craft.narrative.characterization.canon",
+          "craft.narrative.characterization.no_trait_labels"
+        ],
+        "module_id": "craft.narrative.characterization"
+      },
+      {
+        "leaf_ids": [
+          "craft.narrative.plot_and_causality.causal_chain",
+          "craft.narrative.plot_and_causality.setup",
+          "craft.narrative.plot_and_causality.decision",
+          "craft.narrative.plot_and_causality.consequence",
+          "craft.narrative.plot_and_causality.escalation",
+          "craft.narrative.plot_and_causality.complication",
+          "craft.narrative.plot_and_causality.reversal",
+          "craft.narrative.plot_and_causality.no_convenience"
+        ],
+        "module_id": "craft.narrative.plot_and_causality"
+      },
+      {
+        "leaf_ids": [
+          "core.emotional_and_intellectual_effect.intended_effect",
+          "core.emotional_and_intellectual_effect.earned_emotion",
+          "core.emotional_and_intellectual_effect.conceptual_interest",
+          "core.emotional_and_intellectual_effect.modulation",
+          "core.emotional_and_intellectual_effect.restraint",
+          "core.emotional_and_intellectual_effect.aftermath"
+        ],
+        "module_id": "core.emotional_and_intellectual_effect"
+      },
+      {
+        "leaf_ids": [
+          "core.economy_and_relevance.earns_place",
+          "core.economy_and_relevance.no_restatement",
+          "core.economy_and_relevance.functional_repetition",
+          "core.economy_and_relevance.detail_relevance",
+          "core.economy_and_relevance.digression",
+          "core.economy_and_relevance.length_fit",
+          "core.economy_and_relevance.no_flattening"
+        ],
+        "module_id": "core.economy_and_relevance"
+      }
+    ]
+  },
+  "contrastlab": {
+    "poetry.general": {
+      "groups": [
+        {
+          "effective_weights": [
+            2.0,
+            1.0,
+            1.5
+          ],
+          "leaf_ids": [
+            "core.task_and_brief_fidelity.intervention",
+            "core.task_and_brief_fidelity.completion_flag",
+            "core.task_and_brief_fidelity.no_meta_substitution"
+          ],
+          "module_id": "core.task_and_brief_fidelity"
+        },
+        {
+          "effective_weights": [
+            2.25,
+            2.25,
+            2.25,
+            2.25,
+            2.25,
+            3.0,
+            1.5,
+            1.5,
+            1.5,
+            1.0,
+            1.5,
+            1.5,
+            1.5,
+            1.5,
+            1.0,
+            2.0,
+            1.5,
+            3.0,
+            2.25,
+            2.25,
+            2.25,
+            2.25,
+            2.25
+          ],
+          "leaf_ids": [
+            "form.poetry.general_poetry.image_concrete",
+            "form.poetry.general_poetry.image_relation",
+            "form.poetry.general_poetry.diction",
+            "form.poetry.general_poetry.figurative",
+            "form.poetry.general_poetry.compression",
+            "form.poetry.general_poetry.no_cliche",
+            "form.poetry.general_poetry.rhythm",
+            "form.poetry.general_poetry.sound",
+            "form.poetry.general_poetry.syntax",
+            "form.poetry.general_poetry.variation",
+            "form.poetry.general_poetry.oral_test",
+            "form.poetry.general_poetry.form_intent",
+            "form.poetry.general_poetry.lineation",
+            "form.poetry.general_poetry.stanzas",
+            "form.poetry.general_poetry.whitespace",
+            "form.poetry.general_poetry.constraint_expression",
+            "form.poetry.general_poetry.speaker_situation",
+            "form.poetry.general_poetry.movement",
+            "form.poetry.general_poetry.turn",
+            "form.poetry.general_poetry.emotion",
+            "form.poetry.general_poetry.thought",
+            "form.poetry.general_poetry.ending",
+            "form.poetry.general_poetry.resonance"
+          ],
+          "module_id": "form.poetry.general_poetry"
+        },
+        {
+          "effective_weights": [
+            2.0,
+            1.5,
+            1.5,
+            1.0,
+            1.5,
+            1.0
+          ],
+          "leaf_ids": [
+            "core.emotional_and_intellectual_effect.intended_effect",
+            "core.emotional_and_intellectual_effect.earned_emotion",
+            "core.emotional_and_intellectual_effect.conceptual_interest",
+            "core.emotional_and_intellectual_effect.modulation",
+            "core.emotional_and_intellectual_effect.restraint",
+            "core.emotional_and_intellectual_effect.aftermath"
+          ],
+          "module_id": "core.emotional_and_intellectual_effect"
+        },
+        {
+          "effective_weights": [
+            2.0,
+            1.5,
+            2.0,
+            1.5,
+            1.5,
+            2.0,
+            1.0,
+            1.0
+          ],
+          "leaf_ids": [
+            "core.freshness_and_non_genericness.no_cliche",
+            "core.freshness_and_non_genericness.no_stock_beats",
+            "core.freshness_and_non_genericness.no_llm_phrasing",
+            "core.freshness_and_non_genericness.no_default_metaphors",
+            "core.freshness_and_non_genericness.no_emotion_summary",
+            "core.freshness_and_non_genericness.unpredictable_specificity",
+            "core.freshness_and_non_genericness.no_forced_novelty",
+            "core.freshness_and_non_genericness.no_rare_word_chasing"
+          ],
+          "module_id": "core.freshness_and_non_genericness"
+        },
+        {
+          "effective_weights": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "leaf_ids": [
+            "core.holistic_artistic_success.threshold_1_functional",
+            "core.holistic_artistic_success.threshold_2_effective",
+            "core.holistic_artistic_success.threshold_3_keepworthy",
+            "core.holistic_artistic_success.threshold_4_exceptional"
+          ],
+          "module_id": "core.holistic_artistic_success"
+        }
+      ]
+    },
+    "prose.short_form": {
+      "groups": [
+        {
+          "effective_weights": [
+            2.0,
+            1.0,
+            1.5
+          ],
+          "leaf_ids": [
+            "core.task_and_brief_fidelity.intervention",
+            "core.task_and_brief_fidelity.completion_flag",
+            "core.task_and_brief_fidelity.no_meta_substitution"
+          ],
+          "module_id": "core.task_and_brief_fidelity"
+        },
+        {
+          "effective_weights": [
+            1.5,
+            1.5,
+            1.5,
+            1.0,
+            1.5,
+            1.5,
+            1.0,
+            1.5,
+            1.0
+          ],
+          "leaf_ids": [
+            "craft.narrative.characterization.dimensionality",
+            "craft.narrative.characterization.behavior",
+            "craft.narrative.characterization.motives",
+            "craft.narrative.characterization.contradiction",
+            "craft.narrative.characterization.agency",
+            "craft.narrative.characterization.distinction",
+            "craft.narrative.characterization.development",
+            "craft.narrative.characterization.canon",
+            "craft.narrative.characterization.no_trait_labels"
+          ],
+          "module_id": "craft.narrative.characterization"
+        },
+        {
+          "effective_weights": [
+            1.5,
+            1.0,
+            1.5,
+            1.5,
+            1.5,
+            1.0,
+            1.0,
+            2.0
+          ],
+          "leaf_ids": [
+            "craft.narrative.plot_and_causality.causal_chain",
+            "craft.narrative.plot_and_causality.setup",
+            "craft.narrative.plot_and_causality.decision",
+            "craft.narrative.plot_and_causality.consequence",
+            "craft.narrative.plot_and_causality.escalation",
+            "craft.narrative.plot_and_causality.complication",
+            "craft.narrative.plot_and_causality.reversal",
+            "craft.narrative.plot_and_causality.no_convenience"
+          ],
+          "module_id": "craft.narrative.plot_and_causality"
+        },
+        {
+          "effective_weights": [
+            1.5,
+            1.5,
+            1.5,
+            1.0,
+            1.0,
+            1.5,
+            1.0,
+            1.0,
+            1.5
+          ],
+          "leaf_ids": [
+            "core.language_craft.diction",
+            "core.language_craft.syntax",
+            "core.language_craft.cadence",
+            "core.language_craft.variation",
+            "core.language_craft.paragraph_movement",
+            "core.language_craft.images",
+            "core.language_craft.sound",
+            "core.language_craft.emphasis",
+            "core.language_craft.no_awkwardness"
+          ],
+          "module_id": "core.language_craft"
+        },
+        {
+          "effective_weights": [
+            2.0,
+            1.5,
+            1.5,
+            2.0,
+            1.5,
+            2.0
+          ],
+          "leaf_ids": [
+            "core.voice_and_stylistic_identity.distinctive",
+            "core.voice_and_stylistic_identity.sustained",
+            "core.voice_and_stylistic_identity.suitable",
+            "core.voice_and_stylistic_identity.project_fidelity",
+            "core.voice_and_stylistic_identity.shift_control",
+            "core.voice_and_stylistic_identity.ownership"
+          ],
+          "module_id": "core.voice_and_stylistic_identity"
+        },
+        {
+          "effective_weights": [
+            2.0,
+            1.5,
+            2.0,
+            1.5,
+            1.5,
+            2.0,
+            1.0,
+            1.0
+          ],
+          "leaf_ids": [
+            "core.freshness_and_non_genericness.no_cliche",
+            "core.freshness_and_non_genericness.no_stock_beats",
+            "core.freshness_and_non_genericness.no_llm_phrasing",
+            "core.freshness_and_non_genericness.no_default_metaphors",
+            "core.freshness_and_non_genericness.no_emotion_summary",
+            "core.freshness_and_non_genericness.unpredictable_specificity",
+            "core.freshness_and_non_genericness.no_forced_novelty",
+            "core.freshness_and_non_genericness.no_rare_word_chasing"
+          ],
+          "module_id": "core.freshness_and_non_genericness"
+        },
+        {
+          "effective_weights": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "leaf_ids": [
+            "core.holistic_artistic_success.threshold_1_functional",
+            "core.holistic_artistic_success.threshold_2_effective",
+            "core.holistic_artistic_success.threshold_3_keepworthy",
+            "core.holistic_artistic_success.threshold_4_exceptional"
+          ],
+          "module_id": "core.holistic_artistic_success"
+        }
+      ]
+    }
+  },
+  "thread": {
+    "guidance_only_leaf_ids": [
+      "form.prose.short_story.ending",
+      "craft.narrative.characterization.agency",
+      "craft.narrative.plot_and_causality.causal_chain",
+      "craft.narrative.narrative_momentum.investment",
+      "core.language_craft.cadence",
+      "core.voice_and_stylistic_identity.distinctive",
+      "core.emotional_and_intellectual_effect.earned_emotion",
+      "core.economy_and_relevance.no_restatement"
+    ],
+    "note": "Not individual criterion responses."
+  }
+}
