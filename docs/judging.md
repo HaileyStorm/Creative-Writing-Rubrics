@@ -312,7 +312,23 @@ was cited. The JSON field `no_passage_comparisons` records `first_no`,
 | `disjoint` | The located passages are separate. Read both before editing. |
 | `unavailable` | At least one reading has no located artifact quote. |
 
-Use both flags for conflict evidence plus all later NO evidence.
+To check whether repeated praise points to the same writing, add
+`--strength-passages` with `--repeat` and `--artifact`. Supply all
+recorded contexts as usual. The command includes YES observations in
+the text view. For questions marked YES in **every** reading, it compares
+each later reading to the primary using the same relation table above.
+For example, `disjoint` means the judge agreed on the verdict but cited
+different parts of the writing. Review both before deciding what to keep.
+
+JSON adds `yes_passage_comparisons` to those questions only. Each entry
+has `later_yes` (one-based reading number), `relation` and
+`later_spans_bytes` (distinct located artifact ranges, end excluded).
+This option adds no later quotes or notes. Primary claims cannot resolve
+ambiguous repeats. A matching set includes only located passages; it
+does not imply all evidence was located or the judgments are correct.
+
+Use `--conflict-evidence` and `--repeat-evidence` together for conflict
+evidence plus all later NO evidence.
 These labels compare source locations, not the reasoning behind a judgment.
 Unlocated evidence remains visible. On [13 recurring CoheSentia NOs](https://github.com/HaileyStorm/Creative-Writing-Rubrics/blob/3972df50c4b232f16c2417ad2890bf01f20b282d/evaluation-results/hbq-cohesentia-repeatability-20261215/README.md#do-recurring-criticisms-point-to-the-same-passage),
 nine shared an exact span but only six repeated the complete set.

@@ -322,6 +322,24 @@ def _link_passages(findings):
             for span, questions in sorted(criticisms.items()) if len(questions) > 1]
 
 
+def _passage_relation(first, other):
+    if not first or not other:
+        return "unavailable"
+    if first == other:
+        return "same_set"
+    if first & other:
+        return "same_span"
+    best = "disjoint"
+    for a, b in first:
+        for c, d in other:
+            shared = min(b, d) - max(a, c)
+            if shared > 0:
+                if 2 * shared >= max(b, d) - min(a, c):
+                    return "overlap"
+                best = "small_overlap"
+    return best
+
+
 def _compare_no_passages(row: Mapping[str, Any], *, conflicts: bool = False) -> list[dict[str, Any]]:
     """Compare later NOs or opposing YESs to the first NO, using artifact bytes only."""
     readings = list(row.get("repeat_no_evidence", []))
@@ -335,35 +353,20 @@ def _compare_no_passages(row: Mapping[str, Any], *, conflicts: bool = False) -> 
     if len(readings) < 2:
         return []
 
-    def relation(first, other):
-        if not first or not other:
-            return "unavailable"
-        if first == other:
-            return "same_set"
-        if first & other:
-            return "same_span"
-        best = "disjoint"
-        for a, b in first:
-            for c, d in other:
-                shared = min(b, d) - max(a, c)
-                if shared > 0:
-                    if 2 * shared >= max(b, d) - min(a, c):
-                        return "overlap"
-                    best = "small_overlap"
-        return best
-
     first = _artifact_spans(readings[0])
     other_key = "yes" if conflicts else "later_no"
     return [{"first_no": readings[0]["reading"], other_key: reading["reading"],
-             "relation": relation(first, _artifact_spans(reading))} for reading in readings[1:]]
+             "relation": _passage_relation(first, _artifact_spans(reading))} for reading in readings[1:]]
 
 
 def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mapping[str, Any], Any]],
                      *, repeat_evidence: bool = False, conflict_evidence: bool = False,
-                     **options: Any) -> dict[str, Any]:
+                     strength_passages: bool = False, **options: Any) -> dict[str, Any]:
     """Compare matched readings, optionally including additional private evidence."""
     if len(readings) < 2:
         raise ValueError("Repeat comparison requires at least two readings")
+    if strength_passages and options.get("source_bytes") is None:
+        raise ValueError("Strength comparison requires run-bound sources")
     runs = {}
     for manifest, verdicts in readings:
         if not isinstance(manifest, Mapping):
@@ -373,7 +376,7 @@ def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mappi
             raise ValueError("Repeat comparison requires distinct, nonempty run IDs")
         # Caller byte-span claims identify only the primary reading.
         inputs = options if not runs else {}
-        if runs and (repeat_evidence or conflict_evidence or options.get("shared_passages")):
+        if runs and (repeat_evidence or conflict_evidence or strength_passages or options.get("shared_passages")):
             inputs = {k:v for k,v in options.items() if k != "evidence_claims"}
         reading = make_findings(compiled, manifest, verdicts, **inputs)
         config = manifest["configuration"]
@@ -392,6 +395,12 @@ def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mappi
                 dict(group, reading=len(runs)) for group in reading["no_passage_groups"])
         for row, other in zip(primary["findings"], reading["findings"], strict=True):
             row.setdefault("reading_states", []).append(other["verdict"])
+            if strength_passages and len(runs) > 1 and row["verdict"] == other["verdict"] == "YES":
+                spans = _artifact_spans(other)
+                row.setdefault("yes_passage_comparisons", []).append({
+                    "later_yes": len(runs), "relation": _passage_relation(_artifact_spans(row), spans),
+                    "later_spans_bytes": [list(pair) for pair in sorted(spans)],
+                })
             if len(runs) > 1 and other.get("shared_passages"):
                 row.setdefault("shared_passages", []).extend(
                     dict(link, reading=len(runs)) for link in other["shared_passages"])
@@ -406,6 +415,8 @@ def compare_readings(compiled: Mapping[str, Any], readings: Sequence[tuple[Mappi
                     "reading": len(runs), "evidence": other["evidence"], "note": other["note"],
                 })
     for row in primary["findings"]:
+        if strength_passages and _repeat_section(row["reading_states"]) != "YES":
+            row.pop("yes_passage_comparisons", None)
         conflict = conflict_evidence and _repeat_section(row["reading_states"]) == "CONFLICT"
         if not conflict:
             row.pop("conflict_yes_evidence", None)
@@ -527,6 +538,11 @@ def format_findings(result: Mapping[str, Any], *, include_yes: bool = False) -> 
                 states = row["reading_states"]
                 label = f"NO in {states.count('NO')}/{len(states)} readings" if "NO" in states else "Readings"
                 lines.append(f"  {label}: " + " / ".join(states))
+                for pair in row.get("yes_passage_comparisons", []):
+                    spans = ", ".join(f"[{a}, {b})" for a,b in pair["later_spans_bytes"])
+                    lines.append(f"  Artifact quotes for YES readings 1 and {pair['later_yes']}: "
+                                 + _PASSAGE_LABELS[pair["relation"]]
+                                 + (f" Later artifact bytes: {spans}." if spans else ""))
                 for pair in row.get("no_passage_comparisons", []):
                     lines.append(f"  Artifact quotes for NO readings {pair['first_no']} and {pair['later_no']}: "
                                  + _PASSAGE_LABELS[pair["relation"]])
@@ -578,6 +594,8 @@ def main() -> None:
     parser.add_argument("--shared-passages", action="store_true",
                         help="group NOs citing the same passage and link overlapping YES citations; requires --artifact")
     parser.add_argument("--include-yes", action="store_true", help="include YES observations in the text view")
+    parser.add_argument("--strength-passages", action="store_true",
+                        help="compare artifact locations for unanimous YESs; implies --include-yes")
     parser.add_argument("--json", action="store_true", help="output all selected observations as JSON")
     parser.add_argument("--artifact", type=Path, help="locate evidence against this run-bound artifact")
     parser.add_argument("--locate-crlf", action="store_true",
@@ -585,6 +603,8 @@ def main() -> None:
     parser.add_argument("--context", type=Path, action="append", default=[], help="run-bound context in recorded order; repeat as needed")
     parser.add_argument("--evidence-claims", type=Path, help="verify explicit caller source and byte-span claims from JSON")
     args = parser.parse_args()
+    if args.strength_passages and (not args.repeat or args.artifact is None):
+        parser.error("--strength-passages requires --repeat and --artifact")
     if args.shared_passages and args.artifact is None:
         parser.error("--shared-passages requires --artifact")
     if args.repeat_evidence and not args.repeat:
@@ -618,6 +638,7 @@ def main() -> None:
                 readings.append((other, records))
             result = compare_readings(compiled, readings, repeat_evidence=args.repeat_evidence,
                                       conflict_evidence=args.conflict_evidence,
+                                      strength_passages=args.strength_passages,
                                       shared_passages=args.shared_passages,
                                       source_bytes=source_bytes, evidence_claims=claims, locate_crlf=args.locate_crlf)
         else:
@@ -625,7 +646,7 @@ def main() -> None:
                                    evidence_claims=claims, locate_crlf=args.locate_crlf,
                                    shared_passages=args.shared_passages)
         output = (json.dumps(result, ensure_ascii=True, indent=2, allow_nan=False) + "\n"
-                  if args.json else format_findings(result, include_yes=args.include_yes))
+                  if args.json else format_findings(result, include_yes=args.include_yes or args.strength_passages))
         sys.stdout.buffer.write(output.encode("utf-8"))
     except (HBQError, OSError, ValueError, KeyError, TypeError) as exc:
         parser.exit(2, f"error: {exc}\n")

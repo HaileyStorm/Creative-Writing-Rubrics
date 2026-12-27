@@ -184,6 +184,34 @@ Run [contract_replay.py](contract_replay.py) from this checkout with
 the private study directory and the two live output directories in
 reading order. [Aggregate and policy identifiers](contract-replay.json).
 
+## Does repeated praise cite the same writing?
+
+Across 41 poems and six CWR questions, 231 of 246 judgments were YES
+on both readings. Only 114 of those 231 repeated the complete set of
+located passages. A further 26 shared an exact span, 21 had at least
+half overlap for the best pair, 16 had smaller overlap and none were
+disjoint. In 54, at least one reading lacked a located artifact quote.
+
+| Question | Both YES | Same set | Some exact, sets differ | Overlap ≥ half / smaller | Unavailable |
+|---|---:|---:|---:|---:|---:|
+| Concrete image | 39 | 25 | 7 | 3 / 3 | 1 |
+| Image relation | 41 | 19 | 1 | 1 / 4 | 16 |
+| Compression | 41 | 24 | 0 | 0 / 1 | 16 |
+| Diction | 40 | 13 | 14 | 8 / 5 | 0 |
+| Figurative | 31 | 15 | 2 | 3 / 1 | 10 |
+| No cliché | 39 | 18 | 2 | 6 / 2 | 11 |
+
+The [editorial report](../../docs/judging.md) now supports
+`--strength-passages`. This replay uses unique literal quotes only,
+compares UTF-8 byte ranges and excludes context locations. Missing
+locations are not disagreements. Matching locations do not prove
+matching reasons or alignment with readers. This covers all 41 inputs,
+including the poem without a reader mean.
+
+Run [strengths.py](strengths.py) with the three contract replay paths
+above. A separate search for overlapping occurrences and comparison
+of byte sets reproduced all six [aggregate partitions](strengths.json).
+
 ## How many poems drive the repeated mistakes?
 
 **All 12 repeated CWR errors involved one poem.** CWR ranked it below

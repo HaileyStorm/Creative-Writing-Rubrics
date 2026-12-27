@@ -111,6 +111,17 @@ def test_shared_passages_stay_within_one_reading_and_exclude_context():
     text = format_findings(result)
     assert 'Reading 2: also cited for YES on "strength"' in text and '"rain"' not in text
     assert 'Reading 2, artifact bytes [0, 8): "problem", "second"' in text
+    assert "yes_passage_comparisons" not in plain["findings"][1]
+    strengths = compare_readings(bundle, readings, strength_passages=True, **options)
+    assert strengths["findings"][1]["yes_passage_comparisons"] == [
+        {"later_yes": 2, "relation": "disjoint", "later_spans_bytes": [[0, 4]]}]
+    assert strengths["findings"][2]["yes_passage_comparisons"][0]["relation"] == "unavailable"
+    assert "Later artifact bytes: [0, 4)." in format_findings(strengths, include_yes=True)
+    manifest, records = readings[1]
+    third = (dict(manifest, run_id="three"),
+             [dict(r, run_id="three", verdict="NO") for r in records if r["question_id"] != "title"])
+    mixed = compare_readings(bundle, [*readings, third], strength_passages=True, **options)
+    assert not any("yes_passage_comparisons" in row for row in mixed["findings"])
 
 
 def test_repeat_gaps_are_visible_without_turning_them_into_disagreements():

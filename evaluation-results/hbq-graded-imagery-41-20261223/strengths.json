@@ -1,0 +1,55 @@
+{
+  "all": {
+    "not_both_yes": 15,
+    "overlap": 21,
+    "same_set": 114,
+    "same_span": 26,
+    "small_overlap": 16,
+    "unavailable": 54
+  },
+  "questions": {
+    "compression": {
+      "same_set": 24,
+      "small_overlap": 1,
+      "unavailable": 16
+    },
+    "diction": {
+      "not_both_yes": 1,
+      "overlap": 8,
+      "same_set": 13,
+      "same_span": 14,
+      "small_overlap": 5
+    },
+    "figurative": {
+      "not_both_yes": 10,
+      "overlap": 3,
+      "same_set": 15,
+      "same_span": 2,
+      "small_overlap": 1,
+      "unavailable": 10
+    },
+    "image_concrete": {
+      "not_both_yes": 2,
+      "overlap": 3,
+      "same_set": 25,
+      "same_span": 7,
+      "small_overlap": 3,
+      "unavailable": 1
+    },
+    "image_relation": {
+      "overlap": 1,
+      "same_set": 19,
+      "same_span": 1,
+      "small_overlap": 4,
+      "unavailable": 16
+    },
+    "no_cliche": {
+      "not_both_yes": 2,
+      "overlap": 6,
+      "same_set": 18,
+      "same_span": 2,
+      "small_overlap": 2,
+      "unavailable": 11
+    }
+  }
+}
