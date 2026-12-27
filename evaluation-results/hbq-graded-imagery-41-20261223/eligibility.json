@@ -1,0 +1,58 @@
+{
+  "mehl": {
+    "across": {
+      "maximum": 0,
+      "minimum": 0,
+      "no_overlap": 1776,
+      "pairs": 1776,
+      "shared_reader_slots": 0,
+      "under_20": 1776
+    },
+    "duplicates": 0,
+    "genres": {
+      "Haiku": {
+        "distinct_keys": 10920,
+        "items": 111,
+        "readers": 273,
+        "within": {
+          "maximum": 273,
+          "minimum": 13,
+          "no_overlap": 0,
+          "pairs": 6105,
+          "shared_reader_slots": 212940,
+          "under_20": 87
+        }
+      },
+      "Sonnet": {
+        "distinct_keys": 1440,
+        "items": 16,
+        "readers": 90,
+        "within": {
+          "maximum": 90,
+          "minimum": 90,
+          "no_overlap": 0,
+          "pairs": 120,
+          "shared_reader_slots": 10800,
+          "under_20": 0
+        }
+      }
+    },
+    "longest_key": 8,
+    "reader_sizes": {
+      "16": 90,
+      "40": 273
+    },
+    "readers": 363,
+    "rows": 12360,
+    "sha256": "404c1c82489a0e7b538d13149997557f69f1639df3c11264fa46c7bda7bee8c1"
+  },
+  "poemetric": {
+    "alphabetic_content": 151,
+    "nonempty": 151,
+    "numeric": 0,
+    "rows": 163,
+    "sha256": "96dce2be83cabc5f2d5171b9546ae38badbf7516d09b71ac54ad3322d97fe7af",
+    "unique_links": 160,
+    "unique_texts": 163
+  }
+}

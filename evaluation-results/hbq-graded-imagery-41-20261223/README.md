@@ -8,6 +8,11 @@ pairs. Direct vividness estimated the rating level more accurately. Keep
 the graded criterion for further testing; this does not justify a default
 change or establish a reliable advantage over direct judgment or length.
 
+The [independent source check](SOURCES.md) found 6,225 within-genre
+pairs with shared readers in a separate study, but no verified mapping
+to exact stimuli. POEMetric's public imagery column did not supply a
+matched expert score table. Neither adds a confirmation result.
+
 | Method | Correct / tied / reversed | Credit [95% range] | Graded minus method [95% range] | Exact / near ceiling | Mapped MAE |
 |---|---:|---:|---:|---:|---:|
 | Graded imagery (0–4) | 350 / 304 / 125 | .6444 [.527, .729] | — | 10 / 10 | .1883 |

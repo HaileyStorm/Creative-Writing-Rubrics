@@ -1,5 +1,10 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**[Independent imagery evidence](../hbq-graded-imagery-41-20261223/SOURCES.md).**
+Mehl and colleagues' workbook supports shared-reader comparisons within
+genres but lacks verified stimulus links here. POEMetric's released poems
+do not establish item-level expert ratings. Neither is counted as a new panel.
+
 **[Unexpected wording and reader imagery](../hbq-graded-imagery-41-20261223/README.md#does-unexpected-wording-help-readers-picture-a-poem).**
 Breaking graded ties by word surprise lowered credit from .644 → .640
 to .615 → .626 over two readings. It forced all 779 strict reader pairs
