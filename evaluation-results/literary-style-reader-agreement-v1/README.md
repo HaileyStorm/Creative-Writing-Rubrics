@@ -16,6 +16,48 @@ On these same 1,680 triplets, a simple untrained baseline casefolds each passage
 
 This is a fixed descriptive baseline on prior-exposed development data, not an evaluation of CWR or a trained reproduction of the paper's model. Shared vocabulary and subject matter can affect character overlap, and workers and excerpts recur. The reader-to-reader pair agreement above has a different denominator and should not be directly interpreted as a model accuracy ceiling. Neither statistic is chance-corrected or establishes population performance. After generating the source-join and reader-agreement outputs as above, run `python corpus3_char_trigram_baseline_v1.py` to reproduce the aggregate baseline; source text and individual choices stay local.
 
+## Can cadence distinguish the closer style?
+
+**Do not advance the [cadence profile](CADENCE.md).** It earned .541
+against individual choices, below the .55 screen. It did not reliably
+beat character trigrams, word overlap or always picking the first
+candidate. Counting boundary types alone did slightly better.
+
+| Method | Equal-triplet credit | Cadence minus method [anchor range] | Majority credit | Prediction ties |
+|---|---:|---:|---:|---:|
+| Boundary type × preceding word count bin | .541 | — | .580 | 0 |
+| Boundary type only | .546 | −.005 [−.017, .007] | .587 | 0 |
+| Word count bins only | .532 | +.009 [−.002, .021] | .565 | 0 |
+| Cadence without line breaks | .515 | +.026 [.014, .038] | .529 | 0 |
+| Character trigrams | .531 | +.011 [−.009, .029] | .540 | 0 |
+| Word-set Jaccard | .524 | +.017 [−.002, .036] | .539 | 2 |
+| Closest word count | .487 | +.055 [.036, .074] | .480 | 82 |
+| First candidate | .531 | +.011 [−.007, .029] | .555 | 0 |
+| Second candidate | .469 | +.072 [.053, .092] | .445 | 0 |
+| Always tie | .500 | +.041 [.026, .056] | .500 | 1,680 |
+
+All methods covered 1,680 triplets. Majority credit excludes 124 reader
+ties; prediction ties earn half. Where cadence opposed word overlap
+(849 triplets), its credit was .517. Removing line breaks reversed 256
+decisions, retaining 1,424. This may capture layout or dialogue as well
+as rhythm. It is input sensitivity, not repeat grading. These are fixed
+comparisons, without a bounded quality scale or repeated model judgments.
+The ranges resample 56 reference excerpts 10,000 times and do not model
+reuse of workers or candidate texts.
+
+On the [invented revisions](../hbq-voice-preservation-v1/PROTOCOL.md)
+cadence got 10/12 intended orders right, word overlap 6/12 and trigrams
+5/12. **Closest length got 11 right and tied once** despite performing
+below chance on the novel panel. The synthetic edits were balanced on
+word overlap, not length. Success there cannot isolate sensitivity to
+voice. No live judgment data entered this analysis. Neither panel
+measures whether a revision helped a writer.
+
+Run [cadence.py](cadence.py) with a directory containing the two pinned
+files above. A separate segmentation and normalized-vector recount
+matched both cadence estimates and all 256 reversals. The [aggregate](cadence.json)
+includes pooled credit, position counts and all controls.
+
 ## Anchor reuse sensitivity
 
 All 1,680 triplets use 56 anchor excerpts, with 30 triplets per anchor. As a post-hoc descriptive sensitivity check, we resampled those 56 anchors with replacement 10,000 times (seed 20261210), retaining all judgments for each selected anchor. The middle 95% of resampled values ranged from **0.5166 to 0.5449** for baseline agreement with individual choices and **0.5506 to 0.5690** for reader-pair agreement. These have different denominators and are not directly comparable. They are not confidence intervals: the excerpts are a selected finite set, and the resampling does not model candidate reuse, repeated workers, books, filtering or population sampling.

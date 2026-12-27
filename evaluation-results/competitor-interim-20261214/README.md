@@ -1,5 +1,12 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**[Similar style across novel excerpts](../literary-style-reader-agreement-v1/README.md#can-cadence-distinguish-the-closer-style).**
+On 1,680 triplets, cadence matched individual choices at .541 versus
+.531 for trigrams and .531 for first position. Removing line breaks
+reversed 256 decisions. Closest length earned .487 but got 11 of 12
+invented voice contrasts right and tied once. No repeat judgments or
+human revision preferences in this comparison.
+
 **[PsychDepth and Dryad: does applicability improve ranking?](../psychdepth-strategy-20261223/DECISION.md)**
 Dividing the same YES counts by assessed questions instead of twelve
 changed agreement by −.008 on PsychDepth, +.007 on Dryad writing and
