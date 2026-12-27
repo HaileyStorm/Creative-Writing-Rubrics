@@ -1373,6 +1373,13 @@ the rewrite gained eight net YES answers overall but lost 27 across
 chapters. The directions still differed on core and craft alone. This
 is sensitivity to scope, not same-context repeatability or human preference.
 
+**[Do citations connect both passages?](../hbq-longform-representation-supplement-v1/README.md#did-full-text-citations-reach-both-ends-of-the-dependency)**
+On five first readings under exploratory CRLF admission, three pooled
+rubric answers cited clues at both ends in 2/5 cases versus 4/5 for
+holistic ratings. With just two citations drawn from each response
+pool the common four cases gave 8.9% versus 10.0%; the gap could reverse
+on omission. No strict matched comparison or human quality inference.
+
 **Long-form context changes what can be assessed.** On [two novellas
 with six dependency cases](../hbq-longform-representation-supplement-v1/README.md#does-a-rating-mean-the-original-dependency-was-assessable),
 the holistic judge rated all six matched anchored maps and four of six

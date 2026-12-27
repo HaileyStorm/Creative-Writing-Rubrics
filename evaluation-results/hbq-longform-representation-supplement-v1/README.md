@@ -242,6 +242,53 @@ The other two YES answers had no original quote. There were no strict
 full-text holistic comparisons. The larger counts are sensitive to
 admission and do not replace this result.
 
+### Did full-text citations reach both ends of the dependency?
+
+**Only one of 15 individual rubric answers cited proposed clues in
+both separated passages.** For seven of the 15 answers every cited
+span was available in the excerpts, but only one of those seven
+reached both ends. Thus retaining every quotation is a weak test of
+whether a shorter context can support a long-range judgment.
+
+Use only the first reading on each case, not the partial repeat.
+All 26 proposed anchors across the six cases were present in their
+source windows. Merge touching windows. Five cases then have two
+separated regions. Exclude the single continuous exchange about Quint.
+For example, the earlier will and its later replacement occupy
+different regions. A hit requires at least half of the shorter span
+to overlap in source characters, using the same threshold for an
+anchor or a region. These are proposed locations, not an exhaustive
+set of acceptable evidence.
+
+| Full-text evidence | Three rubric answers pooled | Holistic rating |
+|---|---:|---:|
+| Distinct cited spans across five cases | 26 | 25 |
+| Both regions reached | 2/5 | 4/5 |
+| Anchors in both regions reached | 2/5 | 4/5 |
+| Both anchor groups reached on the common four cases | 2/4 | 3/4 |
+| Two-quote coverage of regions, common four | 9.8% | 12.5% |
+| Two-quote coverage of anchors, common four | 8.9% | 10.0% |
+
+The last rows average within-case probabilities of reaching both
+ends when drawing two distinct cited positions without replacement.
+Enumerate every pair, then give each case equal weight. One rubric
+packet cited only one distinct span; keep it in the five-case results.
+On the common four, the anchor gap (rubric minus holistic) was −1.1
+percentage points, ranging from −4.3 to +1.9 when omitting one case.
+These are dependent cases from two works. Subsampling citations does
+not simulate a new grading instruction or show which judgment is right.
+
+All these comparisons use the exploratory CRLF policy. Strict admission
+retained just the one-span rubric packet and no holistic ratings, so
+no strict matched contrast was possible. For future work ask for a
+specific earlier clue, later consequence and their relation, allowing
+an explicit missing link. More quotes alone need not supply that link.
+
+Run [bridge.py](bridge.py) with the same prefix argument as below for
+the [aggregate](bridge.json). A separate direct search for each quote
+and a count of cross-region combinations verified the two-quote gaps
+and the one-of-seven result.
+
 ### How access was measured
 
 Match work, dependency case, cycle and arm; each contrast planned

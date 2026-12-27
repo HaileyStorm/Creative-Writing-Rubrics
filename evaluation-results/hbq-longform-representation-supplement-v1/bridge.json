@@ -1,0 +1,156 @@
+{
+  "anchor_count": 26,
+  "anchors": {
+    "hbq": {
+      "common": {
+        "both": 2,
+        "cases": 4,
+        "covering_pairs": 8,
+        "distinct_spans": 25,
+        "eligible": 4,
+        "equal_case_two_quote_rate": 0.08928571428571429,
+        "groups": 12,
+        "individual": 1,
+        "pairs": 69
+      },
+      "projected": {
+        "both": 2,
+        "cases": 5,
+        "covering_pairs": 8,
+        "distinct_spans": 26,
+        "eligible": 4,
+        "equal_case_two_quote_rate": 0.08928571428571429,
+        "groups": 15,
+        "individual": 1,
+        "pairs": 69
+      },
+      "strict": {
+        "both": 0,
+        "cases": 1,
+        "covering_pairs": 0,
+        "distinct_spans": 1,
+        "eligible": 0,
+        "equal_case_two_quote_rate": null,
+        "groups": 3,
+        "individual": 0,
+        "pairs": 0
+      }
+    },
+    "holistic": {
+      "common": {
+        "both": 3,
+        "cases": 4,
+        "covering_pairs": 4,
+        "distinct_spans": 20,
+        "eligible": 4,
+        "equal_case_two_quote_rate": 0.1,
+        "groups": 4,
+        "individual": 3,
+        "pairs": 40
+      },
+      "projected": {
+        "both": 4,
+        "cases": 5,
+        "covering_pairs": 8,
+        "distinct_spans": 25,
+        "eligible": 5,
+        "equal_case_two_quote_rate": 0.16,
+        "groups": 5,
+        "individual": 4,
+        "pairs": 50
+      },
+      "strict": {
+        "cases": 0,
+        "eligible": 0,
+        "equal_case_two_quote_rate": null
+      }
+    },
+    "two_quote_hbq_minus_holistic": {
+      "mean": -0.010714285714285714,
+      "omit_case": [
+        -0.04285714285714286,
+        0.01904761904761905
+      ]
+    }
+  },
+  "fully_retained_hbq": {
+    "answers": 7,
+    "both": 1
+  },
+  "handoff": "a2fc9099f4e23b9138189fc5d5c97057db01e3c44e8dd58f218caa4f21c7b8e9",
+  "profile": "a781feea1f5ccf80c8dfad63fe78ca0b5187c81b632eaa924588110d130130e5",
+  "regions": {
+    "hbq": {
+      "common": {
+        "both": 2,
+        "cases": 4,
+        "covering_pairs": 9,
+        "distinct_spans": 25,
+        "eligible": 4,
+        "equal_case_two_quote_rate": 0.09821428571428571,
+        "groups": 12,
+        "individual": 1,
+        "pairs": 69
+      },
+      "projected": {
+        "both": 2,
+        "cases": 5,
+        "covering_pairs": 9,
+        "distinct_spans": 26,
+        "eligible": 4,
+        "equal_case_two_quote_rate": 0.09821428571428571,
+        "groups": 15,
+        "individual": 1,
+        "pairs": 69
+      },
+      "strict": {
+        "both": 0,
+        "cases": 1,
+        "covering_pairs": 0,
+        "distinct_spans": 1,
+        "eligible": 0,
+        "equal_case_two_quote_rate": null,
+        "groups": 3,
+        "individual": 0,
+        "pairs": 0
+      }
+    },
+    "holistic": {
+      "common": {
+        "both": 3,
+        "cases": 4,
+        "covering_pairs": 5,
+        "distinct_spans": 20,
+        "eligible": 4,
+        "equal_case_two_quote_rate": 0.125,
+        "groups": 4,
+        "individual": 3,
+        "pairs": 40
+      },
+      "projected": {
+        "both": 4,
+        "cases": 5,
+        "covering_pairs": 9,
+        "distinct_spans": 25,
+        "eligible": 5,
+        "equal_case_two_quote_rate": 0.18,
+        "groups": 5,
+        "individual": 4,
+        "pairs": 50
+      },
+      "strict": {
+        "cases": 0,
+        "eligible": 0,
+        "equal_case_two_quote_rate": null
+      }
+    },
+    "two_quote_hbq_minus_holistic": {
+      "mean": -0.026785714285714284,
+      "omit_case": [
+        -0.0380952380952381,
+        -0.002380952380952381
+      ]
+    }
+  },
+  "single_region": 1
+}
