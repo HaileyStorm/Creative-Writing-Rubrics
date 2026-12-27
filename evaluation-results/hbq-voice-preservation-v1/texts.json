@@ -1,0 +1,50 @@
+[
+  {
+    "form": "story",
+    "original": "First I counted the cups. Then I counted the saucers. Then, for the benefit of the lady from the bank, I counted the cups again. @ Nobody counted the spoons. Nobody so much as looked at a spoon. I put the kettle on, as one does when one's assets are all laid out on a towel.",
+    "kept": "First I counted the cups. Then I counted the saucers. Then, since the lady from the bank was watching, I counted the cups again. @ Nobody counted the spoons. Nobody so much as glanced at a spoon. I put the kettle on, as one does when one's entire estate is spread out on a towel.",
+    "lost": "I made an inventory of the cups and saucers, repeating the cup tally for the benefit of the bank representative. @ The spoons went unexamined and uncounted. I set some water to boil while my possessions lay on a towel.",
+    "line": "One cup had a crack in it.",
+    "rewrite": "There was a crack in one cup."
+  },
+  {
+    "form": "story",
+    "original": "You take the lane past the dog that isn't there any more. You don't want the nice gate. Nice gate'll bring you out behind the school, miles from where you meant to be. @ Give it a shove with your good shoulder. There you are. What did I tell you about the view?",
+    "kept": "You go by the place where that dog used to be. You leave the pretty gate alone. Pretty gate'll land you round the back of the school, a fair old walk from where you're bound. @ Lean on it, mind, with the shoulder that works. There now. Was I wrong about the view?",
+    "lost": "You take the lane past the former location of the dog and avoid the nice gate, which will bring you out behind the school, miles from your intended destination. @ You push it with your good shoulder. On arrival you can see the view I described.",
+    "line": "The second gate is green.",
+    "rewrite": "It's the green gate after that."
+  },
+  {
+    "form": "excerpt",
+    "original": "I submit, for the record, that the goat arrived already in possession of the sash. I submit further that no member of my staff is competent to tie a bow of that complexity. @ As to the matter of the mayor's roses, I should be glad to refer the committee to the goat.",
+    "kept": "I wish it entered in the minutes that the sash was on the animal upon arrival. I wish it noted also that a bow so intricate exceeds the abilities of every person in my employ. @ On the question of the damage to the mayor's roses, may I direct the committee's inquiries to the goat.",
+    "lost": "Look, the goat had the sash when it got here. That bow? Nobody on my staff could tie a bow like that. @ And the mayor's roses, well, if the committee wants to know about the roses why don't they go ask the goat?",
+    "line": "The photograph was taken at noon.",
+    "rewrite": "The camera recorded the scene at midday."
+  },
+  {
+    "form": "excerpt",
+    "original": "Could be the sea. Could be the blood in my ear. I put the shell down and there it is still, that long low shush like a roomful of people wanting a baby to sleep. @ I go out in my socks. Gravel, wet grass, gravel again. There it is still.",
+    "kept": "Might be the tide. Might be my own pulse. I let go of the shell and it goes on, that soft drawn hush of a whole ward trying to settle one child. @ Out I go in stocking feet. Stones, damp lawn, stones again. It goes on.",
+    "lost": "I think the sound could be the sea or the blood in my ear. When I put the shell down I still hear a long low shush like a roomful of people wanting a baby to sleep. @ I go out in my socks over gravel, wet grass and gravel again, and the sound continues.",
+    "line": "The kitchen door is open.",
+    "rewrite": "The door to the kitchen stands open."
+  },
+  {
+    "form": "poem",
+    "original": "at the sink i say your name\nto the knife\nto the little blunt rain\nof the tap\n@\ni say it to the space\nin the rack\nwhere your blue plate went",
+    "kept": "by the basin i speak your name\nto the blade\nto the small dull weather\nof the faucet\n@\ni speak it to the gap\non the stand\nthat held your plate of blue",
+    "lost": "at the sink i say\nyour name to the knife and to\nthe little blunt rain of\nthe tap\n@\nthen i say it to the space in\nthe rack where your\nblue plate went",
+    "line": "the water runs cold",
+    "rewrite": "cold water runs"
+  },
+  {
+    "form": "poem",
+    "original": "Let the hens have the orchard, let the wind have the pears,\nlet the boy from the village take the ladder for repairs.\n@\nWhat shall I do with the key, with the key?\nHang it on a ribbon where my heart used to be.",
+    "kept": "Let the hens have the orchard, let the wind take the pears,\nlet the lad from the village take the ladder for repairs.\n@\nWhere shall I carry the key, the key?\nOn a strip of silk where my heart used to be.",
+    "lost": "The hens can have the orchard and the wind\ncan take the pears. A village boy will see\nto fixing up the ladder.\n@\nI plan to wear the key on a ribbon\nin the place my heart once occupied.",
+    "line": "The house is empty now.",
+    "rewrite": "Now the house stands empty."
+  }
+]
