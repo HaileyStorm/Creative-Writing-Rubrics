@@ -1,5 +1,12 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**[Can saved judgments recover the imagery grade?](../hbq-poetry-image-components-20261223/README.md#can-direct-vividness-and-two-verdicts-recover-the-graded-reading)**
+Direct vividness plus concrete and interaction verdicts could reproduce
+at most 54/82 actual grades. Limiting rounded vividness on negative
+verdicts changed 0/172 scores. The shortcut had no endpoint hits but
+tied 377 reader pairs twice versus 227 for actual grades. Its stable
+reader margin was .244 versus .257, an uncertain difference.
+
 **[Independent imagery evidence](../hbq-graded-imagery-41-20261223/SOURCES.md).**
 Mehl and colleagues' workbook supports shared-reader comparisons within
 genres but lacks verified stimulus links here. POEMetric's released poems

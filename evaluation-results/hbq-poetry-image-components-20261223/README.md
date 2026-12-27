@@ -243,6 +243,51 @@ predictions reproduce the existing 90-poem commitments.
 With the same roots as below and the [norms CSV](https://osf.io/48wsc/), run
 `python -B highlight_strength.py --live LIVE --studies STUDIES --norms NORMS.csv --output NEW.json`.
 
+## Can direct vividness and two verdicts recover the graded reading?
+
+**No.** On 41 poems read twice, even perfect hindsight could reproduce
+at most **54 of 82** separate imagery grades from the direct 1–7 score
+and the concrete-detail and image-interaction verdicts. Those three
+inputs took just five distinct combinations. For each combination any
+deterministic rule can match at most the count of its most frequent
+grade. Summing those counts gives 26/41 on the first pass and 28/41
+on repeat, or 54/82 under one common rule. No mapping was fitted.
+
+The [specified shortcut](CAP.md) matched 21 then 24 grades. It rounded
+vividness to five levels and limited the result to 1 if concrete detail
+failed or 2 if interaction failed. Neither cap changed a single score
+in 90 earlier readings or 82 repeated-panel readings. All 117 observations
+with vividness ≥5 had two YES answers. The results below therefore
+measure rounding alone; they do not test what would happen if a judge
+actually identified vivid but inert imagery.
+
+| Earlier panel | Strict pairs | Direct → shortcut credit | Ties before → after | Change [95% range] |
+|---|---:|---:|---:|---:|
+| Chaudhuri | 299 | .742 → .707 | 60 → 125 | −.035 [−.096, .026] |
+| Porter–Machery | 45 | .367 → .333 | 7 → 12 | −.033 [−.115, .027] |
+| on006648 sensory | 351 | .610 → .561 | 104 → 216 | −.048 [−.130, .034] |
+| on006648 expansion | 377 | .565 → .516 | 104 → 205 | −.049 [−.126, .028] |
+
+Each range uses 4,000 paired poem draws conditional on reader means.
+No second grades or actual 0–4 readings were available on these panels.
+Do not treat the shortcut as cross-source confirmation.
+
+On the repeated panel, 111 pairs on the first reading and 95 on repeat
+had identical inputs but different grades. These distinctions are not
+necessarily useful: **nine of 37 poems with unchanged inputs changed
+grade**. On the 779 strict reader pairs, the shortcut earned .618 then
+.624 versus .644 then .640 for actual grades and .644 then .661 for
+direct. It had no floor or ceiling hits, yet tied 377 pairs twice,
+versus 227 for actual grades. It reversed none versus seven. Its stable
+right-minus-wrong margin was .244 versus .257 for actual grades, a
+difference of −.013 [−.141, .142] over 4,000 joint reader and poem draws.
+The [aggregate](cap.json) also reports all 820 repeat pairs including
+unrated and reader-tied comparisons, separate from reader credit.
+
+Run [cap.py](cap.py) with the private live root and retained study root.
+An independent recount enumerated every possible output grade per cell
+and reproduced the agreement bounds and strict-pair transitions.
+
 ## Reproduction and limits
 
 The [analyzer](image_components.py) verifies the pinned private predictions and references, then the saved score and verdict bytes. It checks the six verdicts against scored questions before extracting confidences and quotation sets. It does not send requests or replay the native sessions. The [aggregate](image-components-v1.json) includes source hashes, coverage, pair partitions, uncertainty, and the both-YES sensitivity. No text, quote, participant identifier or individual score is included.
