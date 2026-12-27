@@ -6,7 +6,7 @@ from importlib import import_module
 from typing import Any
 
 
-__version__ = "1.4.21"
+__version__ = "1.4.22"
 
 _EXPORTS = {
     "VisualAnchorLookup": (".visual_anchor", "VisualAnchorLookup"),

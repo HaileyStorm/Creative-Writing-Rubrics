@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Collet
     given-names: Hailey
-version: 1.4.21
+version: 1.4.22
 date-released: "2026-12-27"
 abstract: >
   Creative-Writing-Rubrics application release, distributing the unchanged

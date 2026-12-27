@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.22 — 2026-12-27
+
+- Compare the passages behind unanimous YES judgments with `--strength-passages` in the editorial report. Later locations appear without copying later notes or quotes. HBQ-RS 1.2.1 scoring is unchanged.
+- On 41 poems, 114 of 231 repeated YES judgments shared the same set of located passages. In 54 comparisons at least one reading lacked a usable location.
+- Expand the repeat comparison to 155 rows. The voice prompt followed the original in all six equal-word edit families. This synthetic result warrants further testing; it does not establish reader preference.
+
 ## 1.4.21 — 2026-12-27
 
 - Set `missing_bounds=True` on either repeat comparison helper to bound the stable margin over all strict reference pairs, including those with missing grades. Complete-pair results and HBQ-RS 1.2.1 scoring stay unchanged.

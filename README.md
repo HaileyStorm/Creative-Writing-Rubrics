@@ -1,6 +1,6 @@
 # Creative-Writing-Rubrics
 
-**CWR 1.4.21 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
+**CWR 1.4.22 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
 brief into small, inspectable questions about creative work, then aggregating
 the answers deterministically. It supports draft review, critique, model and
 dataset evaluation, benchmarking, and synthetic-data workflows without hiding
@@ -44,7 +44,9 @@ as well as which edit wins. The
 conflicting judgments and gaps in assessment. Use `--conflict-evidence`
 to see the passages behind opposing judgments. With `--repeat-evidence`
 and `--artifact`, it shows whether repeated criticisms cite the same
-passages. When comparing drafts, [match the chapters](docs/benchmarking.md)
+passages. Add `--strength-passages` with `--repeat` and `--artifact` to
+see whether unanimous praise points to the same writing.
+When comparing drafts, [match the chapters](docs/benchmarking.md)
 and check the local results alongside the whole-work score. HTML scorecards
 show how many eligible units a sample covers. CWR checks that the route
 and work map match the segmented draft when assembling a report and
@@ -211,7 +213,7 @@ The live release-facing work is narrower than the historical experiment log:
 
 ## Install and try it
 
-From the root of the 1.4.21 source distribution or checkout:
+From the root of the 1.4.22 source distribution or checkout:
 
 ```bash
 python -m pip install .
