@@ -1,0 +1,22 @@
+{
+  "snapshot": "2026-06-03",
+  "whole_dataset_pages": 19438,
+  "eligible_metadata_candidates": 1391,
+  "vote_count_total": 302283,
+  "median_vote_count": 158,
+  "min_vote_count": 100,
+  "raw_markup_words": 3891025,
+  "explicit_credit_candidates": 226,
+  "explicit_credit_votes": 42290,
+  "distinct_credited_authors": 196,
+  "vote_floor_200": 461,
+  "vote_floor_500": 74,
+  "positive_fraction_min": 0.1885245901639344,
+  "positive_fraction_median": 0.9728813559322034,
+  "positive_fraction_max": 1.0,
+  "all_fit_eligibility_pending": true,
+  "source_url": "https://huggingface.co/datasets/ozefe/secure-contain-protect/tree/2fd8af7d7112554eff46d7cd673a31be8b6867e1",
+  "pages_sha256": "6acac2916bf8efdbee7dd46bbeb141e528e2ebccd9c91a7cdfcd41a66898f85e",
+  "tags_sha256": "7c80354154054a9a4117aad7075509ae6118cde0df7c66b29c02e4ab9f7338bf",
+  "license": "CC BY-SA 3.0; individual author attribution and page-specific licenses/third party content must be checked; keep separately licensed. No images, raw story, voter identities, or private data in the export."
+}
