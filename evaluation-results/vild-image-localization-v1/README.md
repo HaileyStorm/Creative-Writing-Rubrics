@@ -37,6 +37,46 @@ The [aggregate](result.json) includes all paired ranges. A separate
 decimal recount verified window credit, pooled directions, reversals and
 visual top hits. [Analysis](analyze.py) uses the frozen split below.
 
+## Does a visual anchor find the rest of the image?
+
+**It finds a useful starting word, but gives little evidence about
+boundaries.** A five-word quote around the highest visual score
+recovered .380 of marked words on average. Its F1 exceeded a random
+anchor by .194 [.073, .321], but the difference from a five-word
+sensory average was uncertain: +.113 [−.057, .286].
+
+| Anchor | Anchor hit | Quote precision | Other four precision | Recall | F1 | Poetry F1 |
+|---|---:|---:|---:|---:|---:|---:|
+| Highest visual rating | .700 | .620 | .600 | .380 | .450 | .508 |
+| Highest perceptual strength | .400 | .380 | .375 | .229 | .269 | .312 |
+| Highest five-word sensory average | .525 | .490 | .481 | .283 | .337 | .361 |
+| Longest word | .400 | .405 | .406 | .242 | .283 | .279 |
+| Closest to center | .475 | .390 | .369 | .198 | .245 | .220 |
+| Random matched word | .369 | .386 | .391 | .212 | .256 | .263 |
+| Random given visual hit or miss | .700 | .638 | .623 | .385 | .456 | .523 |
+
+The last row uses the reference marks for diagnosis only. For each
+visual peak, replace it uniformly with another draw from all matched
+positions of the same status (inside or outside, including itself).
+Visual minus this control on the **other four** words was −.023
+[−.106, .048], and −.044 [−.149, .050] in poetry. Contiguous marks
+can explain the surrounding overlap once the anchor lands inside.
+This does not establish that the selected quote is sufficient evidence.
+
+This follow-up uses all 22 development contexts (20 authors), including
+16 poems (14 authors). A quote can contain unmatched words, so the
+previously excluded poem with no matched marked words now counts.
+Center five tokens on each highest-scoring matched word; shift inward
+at the edges. Average over tied maxima (two visual ties), then contexts
+within author, then authors. Score against the union of marked tokens;
+F1 is twice overlap divided by five plus the marked count, computed
+before averaging. Ranges use 4,000 paired author resamples, seed 39707.
+No repeat judgments, reserve scoring or whole-poem validation.
+
+Run `python -B quotes.py VILD.html lancaster-39707.csv` for the
+[aggregate](quotes.json). A separate decimal calculation reproduced
+all five visual and random-control means on both panels.
+
 ## Frozen development design
 
 The [Verbal Images in Literature Database](https://ideas-block.com/projects/verbal-images/)

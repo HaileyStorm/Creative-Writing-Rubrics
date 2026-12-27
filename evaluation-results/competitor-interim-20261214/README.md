@@ -280,6 +280,11 @@ word lookup placed its top hit in a marked passage at .725 versus .371
 for random selection. This secondary result does not measure literary
 effectiveness. No model repeats or reserve evaluation.
 
+[Five-word quotes around a visual peak](../vild-image-localization-v1/README.md#does-a-visual-anchor-find-the-rest-of-the-image)
+recovered .380 of marked words across all 22 development contexts.
+Precision on the other four words was .600 versus .623 for random
+anchors matched on hit or miss. The latter requires reference marks.
+
 In [one Dutch story](../dutch-style-localization-v1/README.md), mean word
 length ranked stylistically noteworthy spans at .633 across 818 strict
 within-clip pairs and .726 on 287 where style and emotional intensity
