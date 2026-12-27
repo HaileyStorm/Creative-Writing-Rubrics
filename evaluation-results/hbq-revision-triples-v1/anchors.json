@@ -1,0 +1,234 @@
+{
+  "clean": {
+    "anchors": 30,
+    "by_edit": {
+      "changed": {
+        "defect": 0,
+        "edits": 0,
+        "useful": 0,
+        "voice": 0
+      },
+      "intact": {
+        "defect": 4,
+        "edits": 16,
+        "useful": 5,
+        "voice": 16
+      }
+    },
+    "cwr": {
+      "adjusted": 0.14539004309052792,
+      "control": 0.8546099569094721,
+      "kept": 30,
+      "literal": 30,
+      "raw": 1.0
+    },
+    "differences": {
+      "adjusted": {
+        "omit_one": [
+          -0.02165887431281964,
+          0.010592716933722896
+        ],
+        "point": -0.0027370089304532934
+      },
+      "control": {
+        "omit_one": [
+          -0.010592716933722896,
+          0.02165887431281964
+        ],
+        "point": 0.0027370089304532934
+      },
+      "raw": {
+        "omit_one": [
+          0.0,
+          0.0
+        ],
+        "point": 0.0
+      }
+    },
+    "drafts": 8,
+    "generic": {
+      "adjusted": 0.1481270520209812,
+      "control": 0.8518729479790188,
+      "kept": 30,
+      "literal": 30,
+      "raw": 1.0
+    },
+    "pairs": {
+      "both": 30
+    }
+  },
+  "exception": {
+    "anchors": 14,
+    "by_edit": {
+      "changed": {
+        "defect": 0,
+        "edits": 0,
+        "useful": 0,
+        "voice": 0
+      },
+      "intact": {
+        "defect": 2,
+        "edits": 8,
+        "useful": 5,
+        "voice": 8
+      }
+    },
+    "cwr": {
+      "adjusted": 0.09032389443438071,
+      "control": 0.9096761055656193,
+      "kept": 14,
+      "literal": 14,
+      "raw": 1.0
+    },
+    "differences": {
+      "adjusted": {
+        "omit_one": [
+          -0.01577119693142502,
+          0.014780979774804014
+        ],
+        "point": 0.0031464252725777356
+      },
+      "control": {
+        "omit_one": [
+          -0.014780979774804014,
+          0.01577119693142502
+        ],
+        "point": -0.0031464252725777356
+      },
+      "raw": {
+        "omit_one": [
+          0.0,
+          0.0
+        ],
+        "point": 0.0
+      }
+    },
+    "drafts": 4,
+    "generic": {
+      "adjusted": 0.08717746916180297,
+      "control": 0.912822530838197,
+      "kept": 14,
+      "literal": 14,
+      "raw": 1.0
+    },
+    "pairs": {
+      "both": 14
+    }
+  },
+  "poem": {
+    "anchors": 15,
+    "by_edit": {
+      "changed": {
+        "defect": 0,
+        "edits": 0,
+        "useful": 0,
+        "voice": 0
+      },
+      "intact": {
+        "defect": 2,
+        "edits": 8,
+        "useful": 1,
+        "voice": 8
+      }
+    },
+    "cwr": {
+      "adjusted": 0.20206959878500286,
+      "control": 0.7979304012149971,
+      "kept": 15,
+      "literal": 15,
+      "raw": 1.0
+    },
+    "differences": {
+      "adjusted": {
+        "omit_one": [
+          -0.07069632330089527,
+          0.004557389607703985
+        ],
+        "point": -0.020593230289143668
+      },
+      "control": {
+        "omit_one": [
+          -0.004557389607703985,
+          0.07069632330089527
+        ],
+        "point": 0.020593230289143668
+      },
+      "raw": {
+        "omit_one": [
+          0.0,
+          0.0
+        ],
+        "point": 0.0
+      }
+    },
+    "drafts": 4,
+    "generic": {
+      "adjusted": 0.22266282907414653,
+      "control": 0.7773371709258535,
+      "kept": 15,
+      "literal": 15,
+      "raw": 1.0
+    },
+    "pairs": {
+      "both": 15
+    }
+  },
+  "story": {
+    "anchors": 15,
+    "by_edit": {
+      "changed": {
+        "defect": 0,
+        "edits": 0,
+        "useful": 0,
+        "voice": 0
+      },
+      "intact": {
+        "defect": 2,
+        "edits": 8,
+        "useful": 4,
+        "voice": 8
+      }
+    },
+    "cwr": {
+      "adjusted": 0.08871048739605294,
+      "control": 0.9112895126039471,
+      "kept": 15,
+      "literal": 15,
+      "raw": 1.0
+    },
+    "differences": {
+      "adjusted": {
+        "omit_one": [
+          0.001157464277478311,
+          0.02956473243064443
+        ],
+        "point": 0.01511921242823708
+      },
+      "control": {
+        "omit_one": [
+          -0.02956473243064443,
+          -0.001157464277478311
+        ],
+        "point": -0.01511921242823708
+      },
+      "raw": {
+        "omit_one": [
+          0.0,
+          0.0
+        ],
+        "point": 0.0
+      }
+    },
+    "drafts": 4,
+    "generic": {
+      "adjusted": 0.07359127496781587,
+      "control": 0.9264087250321841,
+      "kept": 15,
+      "literal": 15,
+      "raw": 1.0
+    },
+    "pairs": {
+      "both": 15
+    }
+  }
+}

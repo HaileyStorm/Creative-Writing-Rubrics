@@ -460,6 +460,11 @@ four harms **and 11 gains**. Do not automatically discard advice on that
 basis. In three of six unanimous edit choices the preferred version
 did not consistently improve the original.
 
+Both edits [kept every proposed passage](../hbq-revision-triples-v1/README.md#did-both-edits-keep-the-same-parts-of-the-original)
+on the eight clean drafts, versus about 85% of other same-length wording.
+Four of 16 edits still drew at least one new-defect flag. The unanimous
+voice verdicts had no changed-anchor comparison.
+
 Across [eight clean AI revision families](../hbq-revision-triples-v1/README.md),
 the same edit won 15/16 fixed-order repeats but only 13/16 swaps.
 CWR feedback won all four judgments on three drafts, generic feedback

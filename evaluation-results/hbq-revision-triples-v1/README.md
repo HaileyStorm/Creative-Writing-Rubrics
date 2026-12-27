@@ -120,6 +120,42 @@ examined drafts. The 32 slots are not independent cases; the ranges
 are sensitivity checks, not confidence intervals. These results do not
 justify a preferred order, automatic editing or a human benefit claim.
 
+## Did both edits keep the same parts of the original?
+
+**Every proposed passage survived verbatim in both edits.** The
+[original generator](../cwr-ai-revision-utility-p5-v1/README.md)
+identified passages worth keeping before feedback. Both critics saw
+those proposals, had 180 words and could flag at most three issues.
+Editors received the same original, context and revision limits, one
+revision per arm. Equal hidden compute is unverified. The blind judges
+did not receive the preservation notes.
+
+| Drafts | Passages kept by both | Other wording kept, CWR / generic | CWR minus generic retention advantage [omit one draft] |
+|---|---:|---:|---:|
+| Stories | 15/15 | 91.1% / 92.6% | +1.5 pp [+0.1, +3.0] |
+| Poems | 15/15 | 79.8% / 77.7% | −2.1 pp [−7.1, +0.5] |
+| Clean | 30/30 | 85.5% / 85.2% | −0.3 pp [−2.2, +1.1] |
+| Excerpts, execution exception | 14/14 | 91.0% / 91.3% | +0.3 pp [−1.6, +1.5] |
+
+For each anchor we measured how often other word sequences of the same
+length survived anywhere in the edit, excluding windows touching any
+anchor. Subtract this control rate from anchor retention and weight
+drafts equally. Because both arms preserved every anchor, differences
+in this advantage reflect only changes elsewhere. The overlapping windows
+are not independent examples, and the generator chose the anchors.
+
+On the eight clean drafts, **four of 16 edits drew a new-defect flag**
+at least once despite keeping every passage. Only five improved on the
+original without a voice or defect concern on all four readings. The
+excerpt pairs separately had two flagged edits and five consistent gains
+out of eight. No changed-anchor group exists. These data cannot show
+whether the judge would notice a loss of voice or whether keeping a
+passage caused an improvement. The six held-back drafts remain closed.
+
+Run `python -B anchors.py` here for the [aggregate](anchors.json).
+A separate character-offset recount matched all eight control rates,
+literal retention and clean outcome counts. [Analysis plan](ANCHORS.md).
+
 ## Frozen development comparison
 
 A separate follow-up to the [original study](../cwr-ai-revision-utility-p5-v1/README.md)
