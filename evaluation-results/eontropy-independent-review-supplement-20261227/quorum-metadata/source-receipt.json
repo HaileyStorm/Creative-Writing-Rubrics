@@ -1,0 +1,16 @@
+{
+  "roles": {
+    "train": 39,
+    "withheld_test": 18
+  },
+  "source_sha256": {
+    "judgments.json": "c837ea79bf3038a21c6a520e8e2c2453b1f19e374c46dad52fd9ee201e19674a",
+    "panel.json": "51fbed96e1723ce6b24c897bdf5e564541a8bedf6cf95dbac0dc26b6d7a11a5d",
+    "guide.json": "78c3c228fba73430c8ad5fd40107db6f952f3dd0cc778fdb947cdeabdb1be846",
+    "rubric.json": "d70175dce247ad7f00aa8bedec0cfced6bcdf4c39e010d2da25e794bbab925a6",
+    "SOURCES.md": "2192de5c7343257fee7a55644cfc120530ba270f7cfb02ef0be90a2d5b4c2d3f",
+    "TASK.md": "3dd323fb8c78fbc6c89653c0529afddf074ec8bfb9d38214b713d5bd43e6d203",
+    "review0.jsonl": "2535a72b62e3a91aca96b472c4ccaba6c1a36189ffc903377772bb9053359425",
+    "review1.jsonl": "121519e48aaebe0a3eb1d6c56cd2565f462b4aba6fe13fe8d47d98d01884b44d"
+  }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "module_id": "core.holistic_artistic_success",
+    "leaf_ids": [
+      "core.holistic_artistic_success.threshold_1_functional",
+      "core.holistic_artistic_success.threshold_2_effective",
+      "core.holistic_artistic_success.threshold_3_keepworthy",
+      "core.holistic_artistic_success.threshold_4_exceptional"
+    ]
+  },
+  {
+    "module_id": "core.voice_and_stylistic_identity",
+    "leaf_ids": [
+      "core.voice_and_stylistic_identity.distinctive",
+      "core.voice_and_stylistic_identity.sustained",
+      "core.voice_and_stylistic_identity.suitable",
+      "core.voice_and_stylistic_identity.project_fidelity",
+      "core.voice_and_stylistic_identity.shift_control",
+      "core.voice_and_stylistic_identity.ownership"
+    ]
+  },
+  {
+    "module_id": "craft.narrative.characterization",
+    "leaf_ids": [
+      "craft.narrative.characterization.dimensionality",
+      "craft.narrative.characterization.behavior",
+      "craft.narrative.characterization.motives",
+      "craft.narrative.characterization.contradiction",
+      "craft.narrative.characterization.agency",
+      "craft.narrative.characterization.distinction",
+      "craft.narrative.characterization.development",
+      "craft.narrative.characterization.canon",
+      "craft.narrative.characterization.no_trait_labels"
+    ]
+  },
+  {
+    "module_id": "craft.narrative.plot_and_causality",
+    "leaf_ids": [
+      "craft.narrative.plot_and_causality.causal_chain",
+      "craft.narrative.plot_and_causality.setup",
+      "craft.narrative.plot_and_causality.decision",
+      "craft.narrative.plot_and_causality.consequence",
+      "craft.narrative.plot_and_causality.escalation",
+      "craft.narrative.plot_and_causality.complication",
+      "craft.narrative.plot_and_causality.reversal",
+      "craft.narrative.plot_and_causality.no_convenience"
+    ]
+  },
+  {
+    "module_id": "core.emotional_and_intellectual_effect",
+    "leaf_ids": [
+      "core.emotional_and_intellectual_effect.intended_effect",
+      "core.emotional_and_intellectual_effect.earned_emotion",
+      "core.emotional_and_intellectual_effect.conceptual_interest",
+      "core.emotional_and_intellectual_effect.modulation",
+      "core.emotional_and_intellectual_effect.restraint",
+      "core.emotional_and_intellectual_effect.aftermath"
+    ]
+  },
+  {
+    "module_id": "core.economy_and_relevance",
+    "leaf_ids": [
+      "core.economy_and_relevance.earns_place",
+      "core.economy_and_relevance.no_restatement",
+      "core.economy_and_relevance.functional_repetition",
+      "core.economy_and_relevance.detail_relevance",
+      "core.economy_and_relevance.digression",
+      "core.economy_and_relevance.length_fit",
+      "core.economy_and_relevance.no_flattening"
+    ]
+  }
+]
