@@ -640,6 +640,43 @@ for the [aggregate](anchor-strength.json). A separate decimal recount
 verified both sets of pair outcomes. Ranges use 4,000 joint reader
 and poem draws.
 
+## Does unexpected wording help readers picture a poem?
+
+**Do not break ties with word surprise.** The [frozen rule](SURPRISE.md)
+resolved every tie but reduced agreement with reader imagery scores on
+both readings. Alone it matched 332/779 strict pairs (.426 [.322, .551]).
+Less predictable additions had done well on development similes; here
+we scored the entire poem and the human question was different.
+
+| Method | Credit first → repeat | Stable right / wrong | Reversals | Tied once / twice |
+|---|---:|---:|---:|---:|
+| Graded | .644 → .640 | 276 / 76 | 7 | 193 / 227 |
+| Graded then surprise | .615 → .626 | 427 / 239 | 113 | 0 / 0 |
+| Graded then length | .702 → .685 | 475 / 175 | 83 | 23 / 23 |
+| Direct | .644 → .661 | 386 / 152 | 0 | 59 / 182 |
+| Direct then surprise | .609 → .623 | 466 / 286 | 27 | 0 / 0 |
+| Direct then length | .702 → .723 | 531 / 200 | 20 | 9 / 19 |
+
+Graded credit changed by −.030 [−.083, .028] and −.013 [−.080, .057].
+On the 227 persistent ties, surprise was right 101 times and wrong 126.
+Removing those fixed decisions from the change in stable right minus
+wrong per pair leaves +.017 [−.039, .077]. The same calculation for
+direct gives +.010 [−.017, .037]. Neither demonstrates a repeatability
+gain. The extra reversals reflect forced choices on previously tied
+pairs; the original scores, endpoints and drift are unchanged.
+
+On 86 strict equal-length pairs, graded with surprise scored .605 → .570
+versus .581 → .576 without; direct scored .570 → .581 versus .523 → .552.
+This sensitivity does not rescue the overall screen.
+
+Run [surprise_predict.py](surprise_predict.py) with the private study
+directory, pinned [local model](../hauser-simile-quality-v1/README.md)
+directory and new private output path. Run [surprise.py](surprise.py)
+with the study directory and that output for the [aggregate](surprise.json).
+All 348 word predictions preceded the reader join. A separate fractional
+recount matched 16 credits, stable outcomes and reversals. Ranges use
+4,000 crossed poem and reader draws on the exposed panel.
+
 ## Is a second reading worth it for choosing rankings to show?
 
 **No clear gain over selecting the largest first-pass gaps.** Keep an

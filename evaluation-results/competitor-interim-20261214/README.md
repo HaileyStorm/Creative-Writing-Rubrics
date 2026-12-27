@@ -1,5 +1,11 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**[Unexpected wording and reader imagery](../hbq-graded-imagery-41-20261223/README.md#does-unexpected-wording-help-readers-picture-a-poem).**
+Breaking graded ties by word surprise lowered credit from .644 → .640
+to .615 → .626 over two readings. It forced all 779 strict reader pairs
+apart and raised reversals from 7 to 113. Length earned .702 → .685.
+Both tie-breakers reuse fixed scores; neither supplies a new judgment.
+
 **[Competing witnesses and missing evidence](../hbq-knowledge-transfer-v1/README.md).**
 Linked passed 12/12 synthetic conditions versus 9/12 for general.
 Both correctly abstained on all missing scenes. Accepting an extra
