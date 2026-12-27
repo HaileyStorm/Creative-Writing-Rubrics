@@ -1,0 +1,16 @@
+{
+  "works": 155,
+  "pg_author_families": 80,
+  "raw_bytes": 96539247,
+  "body_words_before_editorial_cleanup": 16214204,
+  "reported_work_ratings": 25659808,
+  "minimum_per_work": 11642,
+  "median_per_work": 51979,
+  "bookrank_candidate_overlap": 79,
+  "known_prior_work_or_author_overlap": 81,
+  "no_known_overlap_in_limited_screen": 74,
+  "same_author_pairs": 171,
+  "same_author_pairs_0_15_star_gap": 71,
+  "all_training_eligibility_pending": true,
+  "license": "Goodbooks-10k CC BY-SA 4.0 published license; source rights caveat, rating aggregates only; Gutenberg public domain in USA at exact verified URLs. No unique-reader claim."
+}
