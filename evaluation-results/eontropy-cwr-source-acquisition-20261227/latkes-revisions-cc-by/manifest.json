@@ -1,0 +1,107 @@
+{
+  "runs": [
+    {
+      "run": "no-note",
+      "dataset": "latkes/story-writing-feedback-full-validation-qwen3.8-27b",
+      "revision": "1c192552bedfd59e8feef30ab2e3f155156592b2",
+      "files": {
+        "README.upstream.md": {
+          "bytes": 6768,
+          "sha256": "7e9f82e749d6f6abb15ba99e54371b84c5edaaa53f7f5d93841a971f171b2944",
+          "url": "https://huggingface.co/datasets/latkes/story-writing-feedback-full-validation-qwen3.8-27b/resolve/1c192552bedfd59e8feef30ab2e3f155156592b2/README.md"
+        },
+        "raw.parquet": {
+          "bytes": 5114712,
+          "sha256": "2c6f53c838fe123c5ef54370cc4214422cb41ee93cd0860850b42b0825360180",
+          "url": "https://huggingface.co/datasets/latkes/story-writing-feedback-full-validation-qwen3.8-27b/resolve/1c192552bedfd59e8feef30ab2e3f155156592b2/data/train-00000-of-00001.parquet"
+        }
+      },
+      "total_rows": 780,
+      "family_count": 52,
+      "family_splits": [
+        "validation"
+      ],
+      "stages": {
+        "('P0', 'ok')": 52,
+        "('P1', 'ok')": 52,
+        "('E_craft', 'ok')": 52,
+        "('E_creativity', 'ok')": 52,
+        "('E_hermeneutic', 'ok')": 52,
+        "('E_author_note', 'ok')": 52,
+        "('R1', 'ok')": 52,
+        "('R2', 'ok')": 52,
+        "('R2x', 'ok')": 52,
+        "('R3', 'ok')": 52,
+        "('R3x', 'ok')": 52,
+        "('R4', 'ok')": 52,
+        "('R4x', 'ok')": 52,
+        "('R5', 'ok')": 52,
+        "('R5x', 'ok')": 52
+      },
+      "candidate_rows": 520,
+      "unique_candidate_hashes": 375,
+      "word_counts": {
+        "min": 159,
+        "median": 849.0,
+        "max": 2231
+      },
+      "draft_revision_pairs_within_10pct": 345,
+      "license": "CC-BY-4.0",
+      "split_policy": "Entire source family held only; no training or teacher calibration. No preference labels, no scores inferred."
+    },
+    {
+      "run": "note",
+      "dataset": "latkes/story-writing-feedback-full-validation-note-qwen3.8-27b",
+      "revision": "47b3c0d3d0df61b2006f7ae73ca260debe3af5bc",
+      "files": {
+        "README.upstream.md": {
+          "bytes": 7669,
+          "sha256": "e9aeb41d9c22d62c9d2522d936e667af9165cd5fdd24b6e2d3c90e208b6221cd",
+          "url": "https://huggingface.co/datasets/latkes/story-writing-feedback-full-validation-note-qwen3.8-27b/resolve/47b3c0d3d0df61b2006f7ae73ca260debe3af5bc/README.md"
+        },
+        "raw.parquet": {
+          "bytes": 5723953,
+          "sha256": "cc9350e76afdc0ef38d2502c09e2be34651b9f23cfbf7fb5d27f72bb49fd3fae",
+          "url": "https://huggingface.co/datasets/latkes/story-writing-feedback-full-validation-note-qwen3.8-27b/resolve/47b3c0d3d0df61b2006f7ae73ca260debe3af5bc/data/train-00000-of-00001.parquet"
+        }
+      },
+      "total_rows": 780,
+      "family_count": 52,
+      "family_splits": [
+        "validation"
+      ],
+      "stages": {
+        "('P0', 'ok')": 52,
+        "('P1', 'ok')": 52,
+        "('E_author_note', 'ok')": 52,
+        "('R1', 'ok')": 52,
+        "('R5', 'ok')": 52,
+        "('R5x', 'ok')": 52,
+        "('E_craft+note', 'ok')": 52,
+        "('E_creativity+note', 'ok')": 52,
+        "('E_hermeneutic+note', 'ok')": 52,
+        "('R2+note', 'ok')": 52,
+        "('R2x+note', 'ok')": 52,
+        "('R3+note', 'ok')": 52,
+        "('R3x+note', 'ok')": 52,
+        "('R4+note', 'ok')": 52,
+        "('R4x+note', 'ok')": 52
+      },
+      "candidate_rows": 520,
+      "unique_candidate_hashes": 368,
+      "word_counts": {
+        "min": 217,
+        "median": 852.0,
+        "max": 2097
+      },
+      "draft_revision_pairs_within_10pct": 329,
+      "license": "CC-BY-4.0",
+      "split_policy": "Entire source family held only; no training or teacher calibration. No preference labels, no scores inferred."
+    }
+  ],
+  "union_families": 52,
+  "union_candidate_hashes": 578,
+  "license": "CC-BY-4.0",
+  "model": "Qwen/Qwen3.8-27B@37561816e66b5b9153b1b64c10968c18c1e6f4a0 Apache-2.0; local vLLM",
+  "policy": "All candidates are held-only; no training or calibration, synthetic alternatives not preferences. Source prompts/continuations from Tell Me A Story validation; dedupe using text hashes and source family keys."
+}

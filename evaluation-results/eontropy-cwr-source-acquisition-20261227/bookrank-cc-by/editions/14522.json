@@ -1,0 +1,100 @@
+{
+  "bookrank": {
+    "bookrank_id": "obr:work:the-canterville-ghost",
+    "title": "The Canterville Ghost",
+    "author": "Oscar Wilde",
+    "year": "1887",
+    "score": "7.61",
+    "ratings": "236",
+    "confidence": "0.616",
+    "popularity_percentile": "87",
+    "category": "classics",
+    "wikidata": "Q288020",
+    "openlibrary": "OL14877871W",
+    "pg_ids": [
+      "14522"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  "gutenberg_id": "14522",
+  "book_page": "https://www.gutenberg.org/ebooks/14522",
+  "raw_url": "https://www.gutenberg.org/cache/epub/14522/pg14522.txt",
+  "retrieved_utc": "2026-12-27T21:16:01.317508+00:00",
+  "rights": "US public domain, exact official Project Gutenberg book page; BookRank reader reception CC BY4",
+  "official_metadata": {
+    "Author": [
+      "Wilde, Oscar, 1854-1900"
+    ],
+    "Illustrator": [
+      "Goldsmith, Wallace, 1873-1945"
+    ],
+    "Title": [
+      "The Canterville Ghost"
+    ],
+    "Original Publication": [
+      "1906 John W. Luce and Company Boston and London"
+    ],
+    "Note": [
+      "Wikipedia page about this book: en.wikipedia.org/wiki/The_Canterville_Ghost"
+    ],
+    "Credits": [
+      "E-text prepared by Robert Cicconetti, Karina Aleksandrova, and the Project Gutenberg Online Distributed Proofreading Team"
+    ],
+    "Reading Level": [
+      "Reading ease score: 72.0 (7th grade). Fairly easy to read."
+    ],
+    "Language": [
+      "English"
+    ],
+    "LoC Class": [
+      "PR: Language and Literatures: English literature"
+    ],
+    "Subject": [
+      "England -- Fiction",
+      "Ghosts -- Fiction"
+    ],
+    "Category": [
+      "Text"
+    ],
+    "eBook-No.": [
+      "14522"
+    ],
+    "ISBN (HTML)": [
+      "979-8-238-14522-8"
+    ],
+    "Release Date": [
+      "Dec 30, 2004"
+    ],
+    "Last Update": [
+      "Oct 28, 2024"
+    ],
+    "Copyright": [
+      "Public domain in the USA."
+    ],
+    "Downloads": [
+      "5430 downloads in the last 30 days."
+    ]
+  },
+  "edition_year": "1906",
+  "edition_evidence": "PG Original Publication John W. Luce 1906; imprint date 1906",
+  "source_sha256": "e5e1e64fce9bb1c3b089314900d5e51753462154d23c268ce52b670190b07175",
+  "clean_sha256": "7534d60325d2a44ccd47abb42c02b814aa50b4fa89392334d890a2f3cbef6afa",
+  "raw_bytes": 86902,
+  "clean_words": 11304,
+  "clean_bytes": 63234,
+  "clean_transform": {
+    "start_end_body_lines_zero_based": [
+      77,
+      1205
+    ],
+    "start_marker": "I",
+    "end_marker_exclusive": "PG end marker after author prose",
+    "removed_illustration_and_picture_captions": true,
+    "collapsed_3plus_newlines": true
+  },
+  "split": "weak_train_candidate",
+  "supervision": "Reader population aggregate only. No CWR, module, expert or within-prompt preference label; no fitting or grading yet. Historical content retained."
+}

@@ -1,0 +1,102 @@
+{
+  "bookrank": {
+    "bookrank_id": "obr:work:cranford",
+    "title": "Cranford",
+    "author": "Elizabeth Cleghorn Gaskell",
+    "year": "1853",
+    "score": "7.73",
+    "ratings": "79",
+    "confidence": "0.35",
+    "popularity_percentile": "73",
+    "category": "classics",
+    "wikidata": "",
+    "openlibrary": "OL1103093W",
+    "pg_ids": [
+      "394",
+      "57539"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  "gutenberg_id": "394",
+  "book_page": "https://www.gutenberg.org/ebooks/394",
+  "raw_url": "https://www.gutenberg.org/cache/epub/394/pg394.txt",
+  "retrieved_utc": "2026-12-27T21:16:01.179980+00:00",
+  "rights": "US public domain, exact official Project Gutenberg book page; BookRank reader reception CC BY4",
+  "official_metadata": {
+    "Author": [
+      "Gaskell, Elizabeth Cleghorn, 1810-1865"
+    ],
+    "Illustrator": [
+      "Brock, C. E. (Charles Edmund), 1870-1938"
+    ],
+    "Title": [
+      "Cranford"
+    ],
+    "Note": [
+      "Wikipedia page about this book: en.wikipedia.org/wiki/Cranford_(novel)"
+    ],
+    "Credits": [
+      "David Price, Margaret Price and Richard Tonsing"
+    ],
+    "Reading Level": [
+      "Reading ease score: 69.5 (8th & 9th grade). Neither easy nor difficult to read."
+    ],
+    "Language": [
+      "English"
+    ],
+    "LoC Class": [
+      "PR: Language and Literatures: English literature"
+    ],
+    "Subject": [
+      "England -- Fiction",
+      "Sisters -- Fiction",
+      "Pastoral fiction",
+      "Villages -- Fiction",
+      "Older women -- Fiction",
+      "Female friendship -- Fiction"
+    ],
+    "Category": [
+      "Text"
+    ],
+    "eBook-No.": [
+      "394"
+    ],
+    "ISBN (HTML)": [
+      "979-8-238-00394-8"
+    ],
+    "Release Date": [
+      "Jan 1, 1996"
+    ],
+    "Last Update": [
+      "Dec 23, 2025"
+    ],
+    "Copyright": [
+      "Public domain in the USA."
+    ],
+    "Downloads": [
+      "33737 downloads in the last 30 days."
+    ]
+  },
+  "edition_year": "1904",
+  "edition_evidence": "J. M. Dent & Co. title page 1904; illustrations excluded",
+  "source_sha256": "3bb263075a97afd4058933534549f6176d881f7a9f74bb62eb52be26670e3cb0",
+  "clean_sha256": "4ab166a31b5b19b38c3e41be7b06a2f0347e88b07702966026dbd600922d5e2e",
+  "raw_bytes": 421578,
+  "clean_words": 70487,
+  "clean_bytes": 391454,
+  "clean_transform": {
+    "start_end_body_lines_zero_based": [
+      84,
+      6687
+    ],
+    "start_marker": "CHAPTER I.",
+    "end_marker_exclusive": "* * * * *",
+    "removed_illustration_and_picture_captions": true,
+    "collapsed_3plus_newlines": true
+  },
+  "split": "weak_train_candidate",
+  "supervision": "Reader population aggregate only. No CWR, module, expert or within-prompt preference label; no fitting or grading yet. Historical content retained."
+}

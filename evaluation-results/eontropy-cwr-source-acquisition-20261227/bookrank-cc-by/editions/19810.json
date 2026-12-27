@@ -1,0 +1,104 @@
+{
+  "bookrank": {
+    "bookrank_id": "obr:work:my-antonia",
+    "title": "My Ántonia",
+    "author": "Willa Cather",
+    "year": "1918",
+    "score": "7.63",
+    "ratings": "171",
+    "confidence": "0.538",
+    "popularity_percentile": "84",
+    "category": "classics",
+    "wikidata": "",
+    "openlibrary": "OL12791W",
+    "pg_ids": [
+      "242",
+      "19810"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  "gutenberg_id": "19810",
+  "book_page": "https://www.gutenberg.org/ebooks/19810",
+  "raw_url": "https://www.gutenberg.org/cache/epub/19810/pg19810.txt",
+  "retrieved_utc": "2026-12-27T21:16:01.197098+00:00",
+  "rights": "US public domain, exact official Project Gutenberg book page; BookRank reader reception CC BY4",
+  "official_metadata": {
+    "Author": [
+      "Cather, Willa, 1873-1947"
+    ],
+    "Title": [
+      "My Ántonia"
+    ],
+    "Note": [
+      "Wikipedia page about this book: en.wikipedia.org/wiki/My_%C3%81ntonia"
+    ],
+    "Credits": [
+      "Jon Noring, Lori Watrous-de Versterre, José Menéndez and Joshua Hutchinson"
+    ],
+    "Reading Level": [
+      "Reading ease score: 80.2 (6th grade). Easy to read."
+    ],
+    "Language": [
+      "English"
+    ],
+    "LoC Class": [
+      "PS: Language and Literatures: American and Canadian literature"
+    ],
+    "Subject": [
+      "Nebraska -- Fiction",
+      "Frontier and pioneer life -- Nebraska -- Fiction",
+      "Western stories",
+      "Domestic fiction",
+      "Friendship -- Fiction",
+      "Married women -- Fiction",
+      "Farm life -- Fiction",
+      "Women pioneers -- Fiction",
+      "Women immigrants -- Fiction",
+      "Farmers' spouses -- Fiction",
+      "Czech Americans -- Fiction"
+    ],
+    "Category": [
+      "Text"
+    ],
+    "eBook-No.": [
+      "19810"
+    ],
+    "ISBN (HTML)": [
+      "979-8-238-19810-1"
+    ],
+    "Release Date": [
+      "Nov 14, 2006"
+    ],
+    "Last Update": [
+      "Mar 11, 2025"
+    ],
+    "Copyright": [
+      "Public domain in the USA."
+    ],
+    "Downloads": [
+      "1661 downloads in the last 30 days."
+    ]
+  },
+  "edition_year": "1918",
+  "edition_evidence": "Houghton Mifflin title page 1918; author narrative introduction included",
+  "source_sha256": "1d0e8fc74be8e4f47a5c938bc03e1f0548a85afee9e81acd4151ee11d8312d38",
+  "clean_sha256": "5bbe4bf89b04cfdbe9af509556d2860767b5588e7c227c2d330550f4369d5b28",
+  "raw_bytes": 477306,
+  "clean_words": 81533,
+  "clean_bytes": 446993,
+  "clean_transform": {
+    "start_end_body_lines_zero_based": [
+      108,
+      8041
+    ],
+    "start_marker": "INTRODUCTION",
+    "end_marker_exclusive": "THE END",
+    "removed_illustration_and_picture_captions": true,
+    "collapsed_3plus_newlines": true
+  },
+  "split": "weak_train_candidate",
+  "supervision": "Reader population aggregate only. No CWR, module, expert or within-prompt preference label; no fitting or grading yet. Historical content retained."
+}

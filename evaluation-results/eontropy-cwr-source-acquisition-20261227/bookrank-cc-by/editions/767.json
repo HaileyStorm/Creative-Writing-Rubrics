@@ -1,0 +1,97 @@
+{
+  "bookrank": {
+    "bookrank_id": "obr:work:agnes-grey",
+    "title": "Agnes Grey",
+    "author": "Anne Brontë",
+    "year": "1847",
+    "score": "7.69",
+    "ratings": "121",
+    "confidence": "0.451",
+    "popularity_percentile": "80",
+    "category": "classics",
+    "wikidata": "",
+    "openlibrary": "OL2462427W",
+    "pg_ids": [
+      "767"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  "gutenberg_id": "767",
+  "book_page": "https://www.gutenberg.org/ebooks/767",
+  "raw_url": "https://www.gutenberg.org/cache/epub/767/pg767.txt",
+  "retrieved_utc": "2026-12-27T21:16:01.175072+00:00",
+  "rights": "US public domain, exact official Project Gutenberg book page; BookRank reader reception CC BY4",
+  "official_metadata": {
+    "Author": [
+      "Brontë, Anne, 1820-1849"
+    ],
+    "Title": [
+      "Agnes Grey"
+    ],
+    "Note": [
+      "Wikipedia page about this book: en.wikipedia.org/wiki/Agnes_Grey"
+    ],
+    "Credits": [
+      "David Price"
+    ],
+    "Reading Level": [
+      "Reading ease score: 69.3 (8th & 9th grade). Neither easy nor difficult to read."
+    ],
+    "Language": [
+      "English"
+    ],
+    "LoC Class": [
+      "PR: Language and Literatures: English literature"
+    ],
+    "Subject": [
+      "Autobiographical fiction",
+      "England -- Fiction",
+      "Single women -- Fiction",
+      "Governesses -- Fiction",
+      "Feminist fiction"
+    ],
+    "Category": [
+      "Text"
+    ],
+    "eBook-No.": [
+      "767"
+    ],
+    "ISBN (HTML)": [
+      "979-8-238-00767-0"
+    ],
+    "Release Date": [
+      "Dec 1, 1996"
+    ],
+    "Last Update": [
+      "Dec 23, 2025"
+    ],
+    "Copyright": [
+      "Public domain in the USA."
+    ],
+    "Downloads": [
+      "3106 downloads in the last 30 days."
+    ]
+  },
+  "edition_year": "1847",
+  "edition_evidence": "Thomas Cautley Newby title page 1847; author pen name Acton Bell",
+  "source_sha256": "c4069c6f61522720405a538168a599c0b314c9cfe685f1cd25c4f9809b77ee81",
+  "clean_sha256": "8ad329911ef386e6da1089aedc280ec03fe4ba60baeb772172e589930ce9a57a",
+  "raw_bytes": 408069,
+  "clean_words": 67711,
+  "clean_bytes": 380456,
+  "clean_transform": {
+    "start_end_body_lines_zero_based": [
+      47,
+      6985
+    ],
+    "start_marker": "CHAPTER I.",
+    "end_marker_exclusive": "_Spottiswode & Co. Ltd._, _Printers_, _London_. _Colchester and Eton_.",
+    "removed_illustration_and_picture_captions": true,
+    "collapsed_3plus_newlines": true
+  },
+  "split": "held_reader_reception",
+  "supervision": "Reader population aggregate only. No CWR, module, expert or within-prompt preference label; no fitting or grading yet. Historical content retained."
+}

@@ -1,0 +1,2207 @@
+[
+  {
+    "bookrank_id": "obr:work:a-christmas-carol",
+    "title": "A Christmas Carol",
+    "author": "Charles Dickens",
+    "year": "1843",
+    "score": "8.09",
+    "ratings": "1402",
+    "confidence": "0.905",
+    "popularity_percentile": "98",
+    "category": "middle-grade",
+    "wikidata": "Q62879",
+    "openlibrary": "OL32466W",
+    "pg_ids": [
+      "19337",
+      "24022"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/charles-dickens_a-christmas-carol.json",
+      "thread/METHODS.md"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:a-connecticut-yankee-in-king-arthurs-court",
+    "title": "A Connecticut Yankee in King Arthur's Court",
+    "author": "Mark Twain",
+    "year": "1889",
+    "score": "7.63",
+    "ratings": "217",
+    "confidence": "0.596",
+    "popularity_percentile": "86",
+    "category": "classics",
+    "wikidata": "Q848612",
+    "openlibrary": "OL54031W",
+    "pg_ids": [
+      "86"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "attest/works/mark-twain_the-adventures-of-tom-sawyer.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:a-farewell-to-arms",
+    "title": "A Farewell to Arms",
+    "author": "Ernest Hemingway",
+    "year": "1929",
+    "score": "7.51",
+    "ratings": "664",
+    "confidence": "0.819",
+    "popularity_percentile": "95",
+    "category": "classics",
+    "wikidata": "Q235795",
+    "openlibrary": "OL63072W",
+    "pg_ids": [
+      "75201"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "bindery/SOURCES.md",
+      "bindery/editions/ernest-hemingway_short-fiction.json",
+      "canon/panel.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:a-journey-to-the-centre-of-the-earth",
+    "title": "A Journey to the Centre of the Earth",
+    "author": "Jules Verne",
+    "year": "1864",
+    "score": "7.92",
+    "ratings": "91",
+    "confidence": "0.382",
+    "popularity_percentile": "76",
+    "category": "adventure",
+    "wikidata": "Q219457",
+    "openlibrary": "OL1099513W",
+    "pg_ids": [
+      "18857"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:a-portrait-of-the-artist-as-a-young-man",
+    "title": "A Portrait of the Artist as a Young Man",
+    "author": "James Joyce",
+    "year": "1918",
+    "score": "7.33",
+    "ratings": "371",
+    "confidence": "0.716",
+    "popularity_percentile": "91",
+    "category": "classics",
+    "wikidata": "Q465360",
+    "openlibrary": "OL86343W",
+    "pg_ids": [
+      "4217"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "bindery/README.md",
+      "bindery/SOURCES.md",
+      "bindery/editions/james-joyce_dubliners.json",
+      "canon/panel.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:a-princess-of-mars",
+    "title": "A Princess of Mars",
+    "author": "Edgar Rice Burroughs",
+    "year": "1917",
+    "score": "7.43",
+    "ratings": "301",
+    "confidence": "0.672",
+    "popularity_percentile": "89",
+    "category": "classics",
+    "wikidata": "Q475589",
+    "openlibrary": "OL1418187W",
+    "pg_ids": [
+      "62"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "attest/works/edgar-rice-burroughs_a-princess-of-mars.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:a-strange-manuscript-found-in-a-copper-cylinder",
+    "title": "A Strange Manuscript Found in a Copper Cylinder",
+    "author": "James De Mille",
+    "year": "1888",
+    "score": "7.96",
+    "ratings": "51",
+    "confidence": "0.258",
+    "popularity_percentile": "67",
+    "category": "science-fiction",
+    "wikidata": "Q4659834",
+    "openlibrary": "OL96167W",
+    "pg_ids": [
+      "6709"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:a-study-in-scarlet",
+    "title": "A Study in Scarlet",
+    "author": "Arthur Conan Doyle",
+    "year": "1887",
+    "score": "7.96",
+    "ratings": "1431",
+    "confidence": "0.907",
+    "popularity_percentile": "98",
+    "category": "crime",
+    "wikidata": "Q223131",
+    "openlibrary": "OL262496W",
+    "pg_ids": [
+      "244"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/arthur-conan-doyle_the-adventures-of-sherlock-holmes.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:a-tale-of-two-cities",
+    "title": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "year": "1859",
+    "score": "7.44",
+    "ratings": "1344",
+    "confidence": "0.901",
+    "popularity_percentile": "98",
+    "category": "historical-fiction",
+    "wikidata": "Q308918",
+    "openlibrary": "OL8193465W",
+    "pg_ids": [
+      "98"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/charles-dickens_a-christmas-carol.json",
+      "thread/METHODS.md"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:adventures-of-huckleberry-finn",
+    "title": "Adventures of Huckleberry Finn",
+    "author": "Mark Twain",
+    "year": "1884",
+    "score": "7.88",
+    "ratings": "246",
+    "confidence": "0.626",
+    "popularity_percentile": "88",
+    "category": "humor",
+    "wikidata": "Q215410",
+    "openlibrary": "OL53908W",
+    "pg_ids": [
+      "76"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "attest/works/mark-twain_the-adventures-of-tom-sawyer.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:agnes-grey",
+    "title": "Agnes Grey",
+    "author": "Anne Brontë",
+    "year": "1847",
+    "score": "7.69",
+    "ratings": "121",
+    "confidence": "0.451",
+    "popularity_percentile": "80",
+    "category": "classics",
+    "wikidata": "",
+    "openlibrary": "OL2462427W",
+    "pg_ids": [
+      "767"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:alices-adventures-in-wonderland",
+    "title": "Alice's Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "year": "1865",
+    "score": "7.82",
+    "ratings": "1795",
+    "confidence": "0.924",
+    "popularity_percentile": "99",
+    "category": "fairy-tales",
+    "wikidata": "Q92640",
+    "openlibrary": "OL138052W",
+    "pg_ids": [
+      "11",
+      "19033"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "serial/works/lewis-carroll_alices-adventures-in-wonderland.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:an-occurrence-at-owl-creek-bridge",
+    "title": "An Occurrence at Owl Creek Bridge",
+    "author": "Ambrose Bierce",
+    "year": "1890",
+    "score": "7.83",
+    "ratings": "85",
+    "confidence": "0.366",
+    "popularity_percentile": "74",
+    "category": "short-stories",
+    "wikidata": "Q2943621",
+    "openlibrary": "OL14863196W",
+    "pg_ids": [
+      "375"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "bindery/editions/ambrose-bierce_the-devils-dictionary.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:anna-karenina",
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "year": "1877",
+    "score": "7.99",
+    "ratings": "1018",
+    "confidence": "0.874",
+    "popularity_percentile": "97",
+    "category": "romance",
+    "wikidata": "Q147787",
+    "openlibrary": "OL267096W",
+    "pg_ids": [
+      "1399"
+    ],
+    "translation_metadata_marker": true,
+    "status": "hold_translation_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:around-the-world-in-eighty-days",
+    "title": "Around the World in Eighty Days",
+    "author": "Jules Verne",
+    "year": "1872",
+    "score": "7.8",
+    "ratings": "96",
+    "confidence": "0.395",
+    "popularity_percentile": "76",
+    "category": "adventure",
+    "wikidata": "Q1219561",
+    "openlibrary": "OL1100007W",
+    "pg_ids": [
+      "103"
+    ],
+    "translation_metadata_marker": true,
+    "status": "hold_translation_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:black-beauty",
+    "title": "Black Beauty",
+    "author": "Anna Sewell",
+    "year": "1877",
+    "score": "7.61",
+    "ratings": "337",
+    "confidence": "0.696",
+    "popularity_percentile": "90",
+    "category": "classics",
+    "wikidata": "Q880092",
+    "openlibrary": "OL15854658W",
+    "pg_ids": [
+      "271"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "attest/works/anna-sewell_black-beauty.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:bleak-house",
+    "title": "Bleak House",
+    "author": "Charles Dickens",
+    "year": "1853",
+    "score": "7.85",
+    "ratings": "157",
+    "confidence": "0.516",
+    "popularity_percentile": "83",
+    "category": "classics",
+    "wikidata": "Q883305",
+    "openlibrary": "OL14868510W",
+    "pg_ids": [
+      "1023"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/charles-dickens_a-christmas-carol.json",
+      "thread/METHODS.md"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:captain-blood",
+    "title": "Captain Blood",
+    "author": "Rafael Sabatini",
+    "year": "1922",
+    "score": "7.85",
+    "ratings": "59",
+    "confidence": "0.286",
+    "popularity_percentile": "69",
+    "category": "adventure",
+    "wikidata": "Q2621164",
+    "openlibrary": "OL8070950W",
+    "pg_ids": [
+      "1965"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:cranford",
+    "title": "Cranford",
+    "author": "Elizabeth Cleghorn Gaskell",
+    "year": "1853",
+    "score": "7.73",
+    "ratings": "79",
+    "confidence": "0.35",
+    "popularity_percentile": "73",
+    "category": "classics",
+    "wikidata": "",
+    "openlibrary": "OL1103093W",
+    "pg_ids": [
+      "394",
+      "57539"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:crime-and-punishment",
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoyevsky",
+    "year": "1866",
+    "score": "8.46",
+    "ratings": "1928",
+    "confidence": "0.929",
+    "popularity_percentile": "99",
+    "category": "crime",
+    "wikidata": "Q165318",
+    "openlibrary": "OL166894W",
+    "pg_ids": [
+      "2554"
+    ],
+    "translation_metadata_marker": true,
+    "status": "hold_translation_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:daddy-long-legs",
+    "title": "Daddy-Long-Legs",
+    "author": "Jean Webster",
+    "year": "1912",
+    "score": "7.83",
+    "ratings": "73",
+    "confidence": "0.332",
+    "popularity_percentile": "72",
+    "category": "young-adult",
+    "wikidata": "Q1156969",
+    "openlibrary": "OL4322177W",
+    "pg_ids": [
+      "157",
+      "40426",
+      "75857"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:david-copperfield",
+    "title": "David Copperfield",
+    "author": "Charles Dickens",
+    "year": "1850",
+    "score": "7.85",
+    "ratings": "378",
+    "confidence": "0.72",
+    "popularity_percentile": "91",
+    "category": "classics",
+    "wikidata": "",
+    "openlibrary": "OL8662242W",
+    "pg_ids": [
+      "766"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/charles-dickens_a-christmas-carol.json",
+      "thread/METHODS.md"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:demian",
+    "title": "Demian",
+    "author": "Hermann Hesse",
+    "year": "1919",
+    "score": "7.99",
+    "ratings": "379",
+    "confidence": "0.721",
+    "popularity_percentile": "91",
+    "category": "classics",
+    "wikidata": "Q860577",
+    "openlibrary": "OL30457295W",
+    "pg_ids": [
+      "74222"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:der-steppenwolf",
+    "title": "Steppenwolf",
+    "author": "Hermann Hesse",
+    "year": "1927",
+    "score": "8.1",
+    "ratings": "64",
+    "confidence": "0.303",
+    "popularity_percentile": "70",
+    "category": "literary-fiction",
+    "wikidata": "Q217073",
+    "openlibrary": "OL872773W",
+    "pg_ids": [
+      "75756"
+    ],
+    "translation_metadata_marker": true,
+    "status": "hold_translation_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:don-quijote-de-la-mancha",
+    "title": "Don Quixote",
+    "author": "Miguel de Cervantes Saavedra",
+    "year": "1615",
+    "score": "7.77",
+    "ratings": "102",
+    "confidence": "0.41",
+    "popularity_percentile": "77",
+    "category": "adventure",
+    "wikidata": "Q128807217",
+    "openlibrary": "OL503666W",
+    "pg_ids": [
+      "996"
+    ],
+    "translation_metadata_marker": true,
+    "status": "hold_translation_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:dracula",
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "year": "1897",
+    "score": "7.77",
+    "ratings": "2673",
+    "confidence": "0.948",
+    "popularity_percentile": "99",
+    "category": "horror",
+    "wikidata": "Q41542",
+    "openlibrary": "OL85892W",
+    "pg_ids": [
+      "345",
+      "45839"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "scenes/works/bram-stoker_dracula.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:dubliners",
+    "title": "Dubliners",
+    "author": "James Joyce",
+    "year": "1914",
+    "score": "7.8",
+    "ratings": "466",
+    "confidence": "0.76",
+    "popularity_percentile": "93",
+    "category": "short-stories",
+    "wikidata": "Q459592",
+    "openlibrary": "OL86320W",
+    "pg_ids": [
+      "2814"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "bindery/README.md",
+      "bindery/SOURCES.md",
+      "bindery/editions/james-joyce_dubliners.json",
+      "canon/panel.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:germinal",
+    "title": "Germinal",
+    "author": "Émile Zola",
+    "year": "1885",
+    "score": "7.89",
+    "ratings": "117",
+    "confidence": "0.443",
+    "popularity_percentile": "79",
+    "category": "classics",
+    "wikidata": "Q137869",
+    "openlibrary": "OL118986W",
+    "pg_ids": [
+      "56528"
+    ],
+    "translation_metadata_marker": true,
+    "status": "hold_translation_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:great-expectations",
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "year": "1861",
+    "score": "7.24",
+    "ratings": "1122",
+    "confidence": "0.884",
+    "popularity_percentile": "97",
+    "category": "classics",
+    "wikidata": "Q219552",
+    "openlibrary": "OL8721462W",
+    "pg_ids": [
+      "1400"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/charles-dickens_a-christmas-carol.json",
+      "thread/METHODS.md"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:gullivers-travels",
+    "title": "Gulliver's Travels",
+    "author": "Jonathan Swift",
+    "year": "1726",
+    "score": "7.17",
+    "ratings": "568",
+    "confidence": "0.794",
+    "popularity_percentile": "94",
+    "category": "humor",
+    "wikidata": "Q181488",
+    "openlibrary": "OL20600W",
+    "pg_ids": [
+      "65473"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:heart-of-darkness",
+    "title": "Heart of Darkness",
+    "author": "Joseph Conrad",
+    "year": "1899",
+    "score": "6.84",
+    "ratings": "1321",
+    "confidence": "0.9",
+    "popularity_percentile": "98",
+    "category": "classics",
+    "wikidata": "Q129778",
+    "openlibrary": "OL38663W",
+    "pg_ids": [
+      "219",
+      "526"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "shelf/SOURCES.md",
+      "shelf/public/joseph-conrad.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:heidi",
+    "title": "Heidi",
+    "author": "Johanna Spyri",
+    "year": "1880",
+    "score": "7.84",
+    "ratings": "267",
+    "confidence": "0.645",
+    "popularity_percentile": "88",
+    "category": "children",
+    "wikidata": "Q271697",
+    "openlibrary": "OL1455042W",
+    "pg_ids": [
+      "1448",
+      "46409"
+    ],
+    "translation_metadata_marker": true,
+    "status": "hold_translation_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:herland",
+    "title": "Herland",
+    "author": "Charlotte Perkins Gilman",
+    "year": "1915",
+    "score": "7.48",
+    "ratings": "57",
+    "confidence": "0.279",
+    "popularity_percentile": "69",
+    "category": "classics",
+    "wikidata": "Q5739278",
+    "openlibrary": "OL2771987W",
+    "pg_ids": [
+      "32"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:his-last-bow",
+    "title": "His Last Bow",
+    "author": "Arthur Conan Doyle",
+    "year": "1917",
+    "score": "7.89",
+    "ratings": "151",
+    "confidence": "0.507",
+    "popularity_percentile": "82",
+    "category": "crime",
+    "wikidata": "Q2573817",
+    "openlibrary": "OL45781635W",
+    "pg_ids": [
+      "2350"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/arthur-conan-doyle_the-adventures-of-sherlock-holmes.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:im-westen-nichts-neues",
+    "title": "All Quiet on the Western Front",
+    "author": "Erich Maria Remarque",
+    "year": "1928",
+    "score": "8.15",
+    "ratings": "93",
+    "confidence": "0.388",
+    "popularity_percentile": "76",
+    "category": "historical-fiction",
+    "wikidata": "Q207332",
+    "openlibrary": "OL1209288W",
+    "pg_ids": [
+      "75011"
+    ],
+    "translation_metadata_marker": true,
+    "status": "hold_translation_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:in-our-time",
+    "title": "In Our Time",
+    "author": "Ernest Hemingway",
+    "year": "1925",
+    "score": "7.66",
+    "ratings": "51",
+    "confidence": "0.258",
+    "popularity_percentile": "67",
+    "category": "short-stories",
+    "wikidata": "Q1164998",
+    "openlibrary": "OL63068W",
+    "pg_ids": [
+      "61085"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "bindery/SOURCES.md",
+      "bindery/editions/ernest-hemingway_short-fiction.json",
+      "canon/panel.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:jos-boys",
+    "title": "Jo's Boys",
+    "author": "Louisa May Alcott",
+    "year": "1886",
+    "score": "7.56",
+    "ratings": "62",
+    "confidence": "0.297",
+    "popularity_percentile": "70",
+    "category": "classics",
+    "wikidata": "Q1436824",
+    "openlibrary": "OL26668762W",
+    "pg_ids": [
+      "3499"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "attest/works/louisa-may-alcott_little-women.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:just-so-stories",
+    "title": "Just So Stories",
+    "author": "Rudyard Kipling",
+    "year": "1902",
+    "score": "7.72",
+    "ratings": "81",
+    "confidence": "0.355",
+    "popularity_percentile": "74",
+    "category": "short-stories",
+    "wikidata": "Q1247723",
+    "openlibrary": "OL19899W",
+    "pg_ids": [
+      "2781",
+      "32488"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "serial/works/rudyard-kipling_the-jungle-book.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:kidnapped",
+    "title": "Kidnapped",
+    "author": "Robert Louis Stevenson",
+    "year": "1886",
+    "score": "7.79",
+    "ratings": "53",
+    "confidence": "0.265",
+    "popularity_percentile": "68",
+    "category": "adventure",
+    "wikidata": "Q2349094",
+    "openlibrary": "OL24166W",
+    "pg_ids": [
+      "421"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "serial/works/robert-louis-stevenson_treasure-island.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:kim",
+    "title": "Kim",
+    "author": "Rudyard Kipling",
+    "year": "1901",
+    "score": "7.47",
+    "ratings": "83",
+    "confidence": "0.361",
+    "popularity_percentile": "74",
+    "category": "adventure",
+    "wikidata": "Q589868",
+    "openlibrary": "OL19908W",
+    "pg_ids": [
+      "2226",
+      "35555"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "serial/works/rudyard-kipling_the-jungle-book.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:last-and-first-men",
+    "title": "Last and First Men",
+    "author": "Olaf Stapledon",
+    "year": "1930",
+    "score": "7.51",
+    "ratings": "52",
+    "confidence": "0.261",
+    "popularity_percentile": "67",
+    "category": "science-fiction",
+    "wikidata": "Q2707204",
+    "openlibrary": "OL3290731W",
+    "pg_ids": [
+      "79003"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:les-miserables",
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "year": "1862",
+    "score": "8.36",
+    "ratings": "854",
+    "confidence": "0.853",
+    "popularity_percentile": "96",
+    "category": "historical-fiction",
+    "wikidata": "Q180736",
+    "openlibrary": "OL1063588W",
+    "pg_ids": [
+      "135"
+    ],
+    "translation_metadata_marker": true,
+    "status": "hold_translation_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:little-lord-fauntleroy",
+    "title": "Little Lord Fauntleroy",
+    "author": "Frances Hodgson Burnett",
+    "year": "1885",
+    "score": "7.9",
+    "ratings": "54",
+    "confidence": "0.269",
+    "popularity_percentile": "68",
+    "category": "middle-grade",
+    "wikidata": "Q387480",
+    "openlibrary": "OL69625W",
+    "pg_ids": [
+      "479"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "serial/works/frances-hodgson-burnett_the-secret-garden.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:little-women",
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "year": "1868",
+    "score": "7.91",
+    "ratings": "1729",
+    "confidence": "0.922",
+    "popularity_percentile": "99",
+    "category": "classics",
+    "wikidata": "Q523076",
+    "openlibrary": "OL29983W",
+    "pg_ids": [
+      "514"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "attest/works/louisa-may-alcott_little-women.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:lord-jim",
+    "title": "Lord Jim",
+    "author": "Joseph Conrad",
+    "year": "1900",
+    "score": "7.56",
+    "ratings": "67",
+    "confidence": "0.313",
+    "popularity_percentile": "71",
+    "category": "classics",
+    "wikidata": "Q727408",
+    "openlibrary": "OL38684W",
+    "pg_ids": [
+      "5658"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "shelf/SOURCES.md",
+      "shelf/public/joseph-conrad.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:madame-bovary",
+    "title": "Madame Bovary",
+    "author": "Gustave Flaubert",
+    "year": "1857",
+    "score": "7.28",
+    "ratings": "543",
+    "confidence": "0.787",
+    "popularity_percentile": "94",
+    "category": "classics",
+    "wikidata": "Q193417",
+    "openlibrary": "OL893707W",
+    "pg_ids": [
+      "2413"
+    ],
+    "translation_metadata_marker": true,
+    "status": "hold_translation_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:middlemarch",
+    "title": "Middlemarch",
+    "author": "George Eliot",
+    "year": "1871",
+    "score": "8.15",
+    "ratings": "268",
+    "confidence": "0.646",
+    "popularity_percentile": "88",
+    "category": "classics",
+    "wikidata": "Q313129",
+    "openlibrary": "OL20867W",
+    "pg_ids": [
+      "145"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "scenes/works/george-eliot_silas-marner.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:my-antonia",
+    "title": "My Ántonia",
+    "author": "Willa Cather",
+    "year": "1918",
+    "score": "7.63",
+    "ratings": "171",
+    "confidence": "0.538",
+    "popularity_percentile": "84",
+    "category": "classics",
+    "wikidata": "",
+    "openlibrary": "OL12791W",
+    "pg_ids": [
+      "242",
+      "19810"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:o-pioneers",
+    "title": "O Pioneers!",
+    "author": "Willa Cather",
+    "year": "1913",
+    "score": "7.8",
+    "ratings": "99",
+    "confidence": "0.402",
+    "popularity_percentile": "77",
+    "category": "historical-fiction",
+    "wikidata": "Q2008343",
+    "openlibrary": "OL12795W",
+    "pg_ids": [
+      "24"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:oliver-twist",
+    "title": "Oliver Twist",
+    "author": "Charles Dickens",
+    "year": "1839",
+    "score": "7.52",
+    "ratings": "606",
+    "confidence": "0.805",
+    "popularity_percentile": "95",
+    "category": "classics",
+    "wikidata": "Q164974",
+    "openlibrary": "OL8193478W",
+    "pg_ids": [
+      "730"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/charles-dickens_a-christmas-carol.json",
+      "thread/METHODS.md"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:robinson-crusoe",
+    "title": "Robinson Crusoe",
+    "author": "Daniel Defoe",
+    "year": "1719",
+    "score": "7.17",
+    "ratings": "595",
+    "confidence": "0.802",
+    "popularity_percentile": "95",
+    "category": "classics",
+    "wikidata": "",
+    "openlibrary": "OL45089W",
+    "pg_ids": [
+      "70841"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:siddhartha",
+    "title": "Siddhartha",
+    "author": "Hermann Hesse",
+    "year": "1922",
+    "score": "7.99",
+    "ratings": "1678",
+    "confidence": "0.919",
+    "popularity_percentile": "99",
+    "category": "classics",
+    "wikidata": "Q457289",
+    "openlibrary": "OL872932W",
+    "pg_ids": [
+      "2500"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:silas-marner",
+    "title": "Silas Marner",
+    "author": "George Eliot",
+    "year": "1861",
+    "score": "7.42",
+    "ratings": "116",
+    "confidence": "0.441",
+    "popularity_percentile": "79",
+    "category": "classics",
+    "wikidata": "Q638327",
+    "openlibrary": "OL20874W",
+    "pg_ids": [
+      "550"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "scenes/works/george-eliot_silas-marner.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:tarzan-of-the-apes",
+    "title": "Tarzan of the Apes",
+    "author": "Edgar Rice Burroughs",
+    "year": "1912",
+    "score": "7.58",
+    "ratings": "108",
+    "confidence": "0.424",
+    "popularity_percentile": "78",
+    "category": "adventure",
+    "wikidata": "Q655296",
+    "openlibrary": "OL1418251W",
+    "pg_ids": [
+      "78"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "attest/works/edgar-rice-burroughs_a-princess-of-mars.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-bridge-of-san-luis-rey",
+    "title": "The Bridge of San Luis Rey",
+    "author": "Thornton Wilder",
+    "year": "1927",
+    "score": "7.87",
+    "ratings": "90",
+    "confidence": "0.38",
+    "popularity_percentile": "75",
+    "category": "historical-fiction",
+    "wikidata": "Q941462",
+    "openlibrary": "OL482894W",
+    "pg_ids": [
+      "69768"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:the-brothers-karamazov",
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoyevsky",
+    "year": "1880",
+    "score": "8.24",
+    "ratings": "65",
+    "confidence": "0.307",
+    "popularity_percentile": "71",
+    "category": "literary-fiction",
+    "wikidata": "Q183157",
+    "openlibrary": "OL10432709W",
+    "pg_ids": [
+      "28054"
+    ],
+    "translation_metadata_marker": true,
+    "status": "hold_translation_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:the-canterville-ghost",
+    "title": "The Canterville Ghost",
+    "author": "Oscar Wilde",
+    "year": "1887",
+    "score": "7.61",
+    "ratings": "236",
+    "confidence": "0.616",
+    "popularity_percentile": "87",
+    "category": "classics",
+    "wikidata": "Q288020",
+    "openlibrary": "OL14877871W",
+    "pg_ids": [
+      "14522"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:the-case-book-of-sherlock-holmes",
+    "title": "The Case-Book of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "year": "1927",
+    "score": "7.92",
+    "ratings": "165",
+    "confidence": "0.529",
+    "popularity_percentile": "83",
+    "category": "crime",
+    "wikidata": "Q1129378",
+    "openlibrary": "OL262426W",
+    "pg_ids": [
+      "69700"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/arthur-conan-doyle_the-adventures-of-sherlock-holmes.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-count-of-monte-cristo",
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "year": "1844",
+    "score": "8.72",
+    "ratings": "1615",
+    "confidence": "0.917",
+    "popularity_percentile": "99",
+    "category": "classics",
+    "wikidata": "",
+    "openlibrary": "OL20201553W",
+    "pg_ids": [
+      "1184"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:the-fall-of-the-house-of-usher",
+    "title": "The Fall of the House of Usher",
+    "author": "Edgar Allan Poe",
+    "year": "1839",
+    "score": "7.55",
+    "ratings": "360",
+    "confidence": "0.71",
+    "popularity_percentile": "91",
+    "category": "short-stories",
+    "wikidata": "Q1197735",
+    "openlibrary": "OL41078W",
+    "pg_ids": [
+      "932"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "shelf/SOURCES.md",
+      "shelf/plan.md",
+      "shelf/public/edgar-allan-poe.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-gods-of-mars",
+    "title": "The Gods of Mars",
+    "author": "Edgar Rice Burroughs",
+    "year": "1918",
+    "score": "7.79",
+    "ratings": "86",
+    "confidence": "0.369",
+    "popularity_percentile": "75",
+    "category": "classics",
+    "wikidata": "Q673493",
+    "openlibrary": "OL1417942W",
+    "pg_ids": [
+      "64",
+      "29405"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "attest/works/edgar-rice-burroughs_a-princess-of-mars.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-good-soldier",
+    "title": "The Good Soldier",
+    "author": "Ford Madox Ford",
+    "year": "1915",
+    "score": "7.5",
+    "ratings": "55",
+    "confidence": "0.272",
+    "popularity_percentile": "68",
+    "category": "classics",
+    "wikidata": "Q767802",
+    "openlibrary": "OL509889W",
+    "pg_ids": [
+      "2775"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:the-great-god-pan",
+    "title": "The Great God Pan",
+    "author": "Arthur Machen",
+    "year": "1894",
+    "score": "7.33",
+    "ratings": "121",
+    "confidence": "0.451",
+    "popularity_percentile": "80",
+    "category": "horror",
+    "wikidata": "Q1394704",
+    "openlibrary": "OL3388961W",
+    "pg_ids": [
+      "389"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "bindery/README.md",
+      "bindery/SOURCES.md",
+      "bindery/editions/arthur-machen_short-fiction.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-happy-prince-and-other-tales",
+    "title": "The Happy Prince and other tales",
+    "author": "Oscar Wilde",
+    "year": "1888",
+    "score": "7.83",
+    "ratings": "57",
+    "confidence": "0.279",
+    "popularity_percentile": "69",
+    "category": "classics",
+    "wikidata": "",
+    "openlibrary": "OL8269770W",
+    "pg_ids": [
+      "902",
+      "30120"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:the-hound-of-the-baskervilles",
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "year": "1902",
+    "score": "8.16",
+    "ratings": "990",
+    "confidence": "0.871",
+    "popularity_percentile": "97",
+    "category": "crime",
+    "wikidata": "Q45192",
+    "openlibrary": "OL262454W",
+    "pg_ids": [
+      "2852",
+      "3070"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/arthur-conan-doyle_the-adventures-of-sherlock-holmes.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-jungle-book",
+    "title": "The Jungle Book",
+    "author": "Rudyard Kipling",
+    "year": "1894",
+    "score": "7.74",
+    "ratings": "553",
+    "confidence": "0.79",
+    "popularity_percentile": "94",
+    "category": "classics",
+    "wikidata": "Q138515573",
+    "openlibrary": "OL19870W",
+    "pg_ids": [
+      "236",
+      "35997"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "serial/works/rudyard-kipling_the-jungle-book.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-jungle",
+    "title": "The Jungle",
+    "author": "Upton Sinclair",
+    "year": "1906",
+    "score": "7.74",
+    "ratings": "332",
+    "confidence": "0.693",
+    "popularity_percentile": "90",
+    "category": "classics",
+    "wikidata": "Q260205",
+    "openlibrary": "OL114967W",
+    "pg_ids": [
+      "140"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:the-legend-of-sleepy-hollow",
+    "title": "The Legend of Sleepy Hollow",
+    "author": "Washington Irving",
+    "year": "1820",
+    "score": "7.33",
+    "ratings": "227",
+    "confidence": "0.607",
+    "popularity_percentile": "87",
+    "category": "short-stories",
+    "wikidata": "Q72309",
+    "openlibrary": "OL63985W",
+    "pg_ids": [
+      "41"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:the-life-and-adventures-of-nicholas-nickleby",
+    "title": "Nicholas Nickleby",
+    "author": "Charles Dickens",
+    "year": "1839",
+    "score": "7.67",
+    "ratings": "57",
+    "confidence": "0.279",
+    "popularity_percentile": "69",
+    "category": "classics",
+    "wikidata": "Q847642",
+    "openlibrary": "OL13114895W",
+    "pg_ids": [
+      "967"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/charles-dickens_a-christmas-carol.json",
+      "thread/METHODS.md"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-lost-world",
+    "title": "The Lost World",
+    "author": "Arthur Conan Doyle",
+    "year": "1912",
+    "score": "7.66",
+    "ratings": "237",
+    "confidence": "0.617",
+    "popularity_percentile": "87",
+    "category": "adventure",
+    "wikidata": "Q785255",
+    "openlibrary": "OL262460W",
+    "pg_ids": [
+      "139"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/arthur-conan-doyle_the-adventures-of-sherlock-holmes.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-maltese-falcon",
+    "title": "The Maltese Falcon",
+    "author": "Dashiell Hammett",
+    "year": "1930",
+    "score": "7.58",
+    "ratings": "302",
+    "confidence": "0.673",
+    "popularity_percentile": "89",
+    "category": "classics",
+    "wikidata": "Q870551",
+    "openlibrary": "OL47266W",
+    "pg_ids": [
+      "77600"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:the-memoirs-of-sherlock-holmes",
+    "title": "The Memoirs of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "year": "1894",
+    "score": "8.18",
+    "ratings": "366",
+    "confidence": "0.713",
+    "popularity_percentile": "91",
+    "category": "short-stories",
+    "wikidata": "Q860831",
+    "openlibrary": "OL262463W",
+    "pg_ids": [
+      "834"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/arthur-conan-doyle_the-adventures-of-sherlock-holmes.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-mill-on-the-floss",
+    "title": "The Mill on the Floss",
+    "author": "George Eliot",
+    "year": "1860",
+    "score": "7.71",
+    "ratings": "72",
+    "confidence": "0.329",
+    "popularity_percentile": "72",
+    "category": "classics",
+    "wikidata": "Q1215018",
+    "openlibrary": "OL20938W",
+    "pg_ids": [
+      "6688"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "scenes/works/george-eliot_silas-marner.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-moonstone",
+    "title": "The Moonstone",
+    "author": "Wilkie Collins",
+    "year": "1868",
+    "score": "7.69",
+    "ratings": "170",
+    "confidence": "0.536",
+    "popularity_percentile": "84",
+    "category": "romance",
+    "wikidata": "Q2362563",
+    "openlibrary": "OL176092W",
+    "pg_ids": [
+      "155"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "scenes/works/wilkie-collins_the-moonstone.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-pickwick-papers",
+    "title": "The Pickwick Papers",
+    "author": "Charles Dickens",
+    "year": "1836",
+    "score": "7.48",
+    "ratings": "63",
+    "confidence": "0.3",
+    "popularity_percentile": "70",
+    "category": "adventure",
+    "wikidata": "Q460583",
+    "openlibrary": "OL8763776W",
+    "pg_ids": [
+      "580"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/charles-dickens_a-christmas-carol.json",
+      "thread/METHODS.md"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-picture-of-dorian-gray",
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "year": "1891",
+    "score": "8.06",
+    "ratings": "3215",
+    "confidence": "0.956",
+    "popularity_percentile": "100",
+    "category": "classics",
+    "wikidata": "Q82464",
+    "openlibrary": "OL8193416W",
+    "pg_ids": [
+      "174",
+      "4078",
+      "26740"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:the-prince-and-the-pauper",
+    "title": "The Prince and the Pauper",
+    "author": "Mark Twain",
+    "year": "1881",
+    "score": "7.58",
+    "ratings": "186",
+    "confidence": "0.559",
+    "popularity_percentile": "85",
+    "category": "historical-fiction",
+    "wikidata": "Q869725",
+    "openlibrary": "OL53994W",
+    "pg_ids": [
+      "1837"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "attest/works/mark-twain_the-adventures-of-tom-sawyer.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-princess-and-the-goblin",
+    "title": "The Princess and the Goblin",
+    "author": "George MacDonald",
+    "year": "1872",
+    "score": "7.86",
+    "ratings": "103",
+    "confidence": "0.412",
+    "popularity_percentile": "77",
+    "category": "children",
+    "wikidata": "Q466505",
+    "openlibrary": "OL15449W",
+    "pg_ids": [
+      "708",
+      "34339"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "attest/works/george-macdonald_the-princess-and-the-goblin.json",
+      "bindery/editions/george-macdonald_short-fiction.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-return-of-sherlock-holmes",
+    "title": "The Return of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "year": "1905",
+    "score": "8.07",
+    "ratings": "280",
+    "confidence": "0.656",
+    "popularity_percentile": "89",
+    "category": "crime",
+    "wikidata": "Q725752",
+    "openlibrary": "OL262477W",
+    "pg_ids": [
+      "108",
+      "221"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/arthur-conan-doyle_the-adventures-of-sherlock-holmes.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-secret-garden",
+    "title": "The Secret Garden",
+    "author": "Frances Hodgson Burnett",
+    "year": "1912",
+    "score": "7.97",
+    "ratings": "1189",
+    "confidence": "0.89",
+    "popularity_percentile": "98",
+    "category": "middle-grade",
+    "wikidata": "Q472194",
+    "openlibrary": "OL69612W",
+    "pg_ids": [
+      "113",
+      "17396"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "serial/works/frances-hodgson-burnett_the-secret-garden.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-sound-and-the-fury",
+    "title": "The Sound and the Fury",
+    "author": "William Faulkner",
+    "year": "1929",
+    "score": "7.61",
+    "ratings": "348",
+    "confidence": "0.703",
+    "popularity_percentile": "91",
+    "category": "classics",
+    "wikidata": "Q135515",
+    "openlibrary": "OL82870W",
+    "pg_ids": [
+      "75170"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:the-story-of-doctor-dolittle",
+    "title": "The Story of Doctor Dolittle",
+    "author": "Hugh Lofting",
+    "year": "1920",
+    "score": "7.56",
+    "ratings": "75",
+    "confidence": "0.338",
+    "popularity_percentile": "73",
+    "category": "children",
+    "wikidata": "Q251604",
+    "openlibrary": "OL1449046W",
+    "pg_ids": [
+      "501"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:the-sun-also-rises",
+    "title": "The Sun Also Rises",
+    "author": "Ernest Hemingway",
+    "year": "1926",
+    "score": "7.34",
+    "ratings": "800",
+    "confidence": "0.845",
+    "popularity_percentile": "96",
+    "category": "classics",
+    "wikidata": "Q501351",
+    "openlibrary": "OL62979W",
+    "pg_ids": [
+      "67138"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "bindery/SOURCES.md",
+      "bindery/editions/ernest-hemingway_short-fiction.json",
+      "canon/panel.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-tale-of-mrs-tittlemouse",
+    "title": "The Tale of Mrs. Tittlemouse",
+    "author": "Beatrix Potter",
+    "year": "1910",
+    "score": "7.86",
+    "ratings": "234",
+    "confidence": "0.614",
+    "popularity_percentile": "87",
+    "category": "children",
+    "wikidata": "Q3275331",
+    "openlibrary": "OL108767W",
+    "pg_ids": [
+      "17089"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "attest/works/beatrix-potter_short-fiction.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-tale-of-peter-rabbit",
+    "title": "The Tale of Peter Rabbit",
+    "author": "Beatrix Potter",
+    "year": "1902",
+    "score": "7.97",
+    "ratings": "213",
+    "confidence": "0.592",
+    "popularity_percentile": "86",
+    "category": "children",
+    "wikidata": "Q580463",
+    "openlibrary": "OL108735W",
+    "pg_ids": [
+      "14304",
+      "14838"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "attest/works/beatrix-potter_short-fiction.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-thirty-nine-steps",
+    "title": "The Thirty-Nine Steps",
+    "author": "John Buchan",
+    "year": "1915",
+    "score": "7.34",
+    "ratings": "61",
+    "confidence": "0.293",
+    "popularity_percentile": "70",
+    "category": "spy-fiction",
+    "wikidata": "Q2609365",
+    "openlibrary": "OL76524W",
+    "pg_ids": [
+      "558"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "bindery/SOURCES.md",
+      "bindery/editions/john-buchan_short-fiction.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-trial",
+    "title": "The Trial",
+    "author": "Franz Kafka",
+    "year": "1925",
+    "score": "7.7",
+    "ratings": "916",
+    "confidence": "0.862",
+    "popularity_percentile": "97",
+    "category": "classics",
+    "wikidata": "Q36097",
+    "openlibrary": "OL43043884W",
+    "pg_ids": [
+      "7849"
+    ],
+    "translation_metadata_marker": true,
+    "status": "hold_translation_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:the-valley-of-fear",
+    "title": "The Valley of Fear",
+    "author": "Arthur Conan Doyle",
+    "year": "1915",
+    "score": "7.77",
+    "ratings": "233",
+    "confidence": "0.613",
+    "popularity_percentile": "87",
+    "category": "crime",
+    "wikidata": "Q863438",
+    "openlibrary": "OL262505W",
+    "pg_ids": [
+      "3289",
+      "3776"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "atlas/books.json",
+      "serial/works/arthur-conan-doyle_the-adventures-of-sherlock-holmes.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-warlord-of-mars",
+    "title": "The Warlord of Mars",
+    "author": "Edgar Rice Burroughs",
+    "year": "1913",
+    "score": "7.76",
+    "ratings": "67",
+    "confidence": "0.313",
+    "popularity_percentile": "71",
+    "category": "classics",
+    "wikidata": "Q2499056",
+    "openlibrary": "OL34561841W",
+    "pg_ids": [
+      "68"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "attest/works/edgar-rice-burroughs_a-princess-of-mars.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-wind-in-the-willows",
+    "title": "The Wind in the Willows",
+    "author": "Kenneth Grahame",
+    "year": "1908",
+    "score": "7.86",
+    "ratings": "413",
+    "confidence": "0.738",
+    "popularity_percentile": "92",
+    "category": "middle-grade",
+    "wikidata": "Q936276",
+    "openlibrary": "OL28570037W",
+    "pg_ids": [
+      "289",
+      "27805"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "serial/works/kenneth-grahame_the-wind-in-the-willows.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-woman-in-white",
+    "title": "The Woman in White",
+    "author": "Wilkie Collins",
+    "year": "1860",
+    "score": "7.83",
+    "ratings": "218",
+    "confidence": "0.597",
+    "popularity_percentile": "86",
+    "category": "crime",
+    "wikidata": "Q1212672",
+    "openlibrary": "OL176045W",
+    "pg_ids": [
+      "583"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "scenes/works/wilkie-collins_the-moonstone.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:the-yellow-wallpaper",
+    "title": "The Yellow Wallpaper",
+    "author": "Charlotte Perkins Gilman",
+    "year": "1892",
+    "score": "8.01",
+    "ratings": "865",
+    "confidence": "0.855",
+    "popularity_percentile": "96",
+    "category": "short-stories",
+    "wikidata": "Q462373",
+    "openlibrary": "OL2772007W",
+    "pg_ids": [
+      "1952"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:through-the-looking-glass",
+    "title": "Through the Looking-Glass",
+    "author": "Lewis Carroll",
+    "year": "1871",
+    "score": "7.83",
+    "ratings": "424",
+    "confidence": "0.743",
+    "popularity_percentile": "92",
+    "category": "middle-grade",
+    "wikidata": "Q220331",
+    "openlibrary": "OL151406W",
+    "pg_ids": [
+      "12"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "serial/works/lewis-carroll_alices-adventures-in-wonderland.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:treasure-island",
+    "title": "Treasure Island",
+    "author": "Robert Louis Stevenson",
+    "year": "1883",
+    "score": "7.55",
+    "ratings": "1165",
+    "confidence": "0.888",
+    "popularity_percentile": "98",
+    "category": "adventure",
+    "wikidata": "Q185118",
+    "openlibrary": "OL24034W",
+    "pg_ids": [
+      "120",
+      "27780"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "serial/works/robert-louis-stevenson_treasure-island.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:twenty-thousand-leagues-under-the-sea",
+    "title": "Twenty Thousand Leagues Under the Sea",
+    "author": "Jules Verne",
+    "year": "1869",
+    "score": "7.87",
+    "ratings": "68",
+    "confidence": "0.316",
+    "popularity_percentile": "71",
+    "category": "adventure",
+    "wikidata": "Q183565",
+    "openlibrary": "OL1099280W",
+    "pg_ids": [
+      "164"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:twenty-years-after",
+    "title": "Twenty Years After",
+    "author": "Alexandre Dumas",
+    "year": "1845",
+    "score": "7.69",
+    "ratings": "81",
+    "confidence": "0.355",
+    "popularity_percentile": "74",
+    "category": "classics",
+    "wikidata": "Q1639633",
+    "openlibrary": "OL40314753W",
+    "pg_ids": [
+      "1259"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:ulysses",
+    "title": "Ulysses",
+    "author": "James Joyce",
+    "year": "1922",
+    "score": "7.77",
+    "ratings": "308",
+    "confidence": "0.677",
+    "popularity_percentile": "90",
+    "category": "literary-fiction",
+    "wikidata": "Q6511",
+    "openlibrary": "OL86318W",
+    "pg_ids": [
+      "4300"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [
+      "bindery/README.md",
+      "bindery/SOURCES.md",
+      "bindery/editions/james-joyce_dubliners.json",
+      "canon/panel.json"
+    ],
+    "prior_author_screen_pass": false
+  },
+  {
+    "bookrank_id": "obr:work:uncle-toms-cabin",
+    "title": "Uncle Tom's Cabin",
+    "author": "Harriet Beecher Stowe",
+    "year": "1852",
+    "score": "7.39",
+    "ratings": "241",
+    "confidence": "0.621",
+    "popularity_percentile": "87",
+    "category": "classics",
+    "wikidata": "Q2222",
+    "openlibrary": "OL152161W",
+    "pg_ids": [
+      "203"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:vanity-fair",
+    "title": "Vanity Fair",
+    "author": "William Makepeace Thackeray",
+    "year": "1848",
+    "score": "7.57",
+    "ratings": "131",
+    "confidence": "0.471",
+    "popularity_percentile": "81",
+    "category": "humor",
+    "wikidata": "Q612836",
+    "openlibrary": "OL16313W",
+    "pg_ids": [
+      "599"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:war-and-peace",
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "year": "1869",
+    "score": "8.19",
+    "ratings": "570",
+    "confidence": "0.795",
+    "popularity_percentile": "94",
+    "category": "classics",
+    "wikidata": "Q161531",
+    "openlibrary": "OL267171W",
+    "pg_ids": [
+      "2600"
+    ],
+    "translation_metadata_marker": true,
+    "status": "hold_translation_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  {
+    "bookrank_id": "obr:work:wuthering-heights",
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "year": "1847",
+    "score": "7.44",
+    "ratings": "2529",
+    "confidence": "0.945",
+    "popularity_percentile": "99",
+    "category": "romance",
+    "wikidata": "Q202975",
+    "openlibrary": "OL21177W",
+    "pg_ids": [
+      "768"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  }
+]

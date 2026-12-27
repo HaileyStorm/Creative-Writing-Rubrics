@@ -1,0 +1,108 @@
+{
+  "bookrank": {
+    "bookrank_id": "obr:work:the-bridge-of-san-luis-rey",
+    "title": "The Bridge of San Luis Rey",
+    "author": "Thornton Wilder",
+    "year": "1927",
+    "score": "7.87",
+    "ratings": "90",
+    "confidence": "0.38",
+    "popularity_percentile": "75",
+    "category": "historical-fiction",
+    "wikidata": "Q941462",
+    "openlibrary": "OL482894W",
+    "pg_ids": [
+      "69768"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  "gutenberg_id": "69768",
+  "book_page": "https://www.gutenberg.org/ebooks/69768",
+  "raw_url": "https://www.gutenberg.org/cache/epub/69768/pg69768.txt",
+  "retrieved_utc": "2026-12-27T21:16:01.329972+00:00",
+  "rights": "US public domain, exact official Project Gutenberg book page; BookRank reader reception CC BY4",
+  "official_metadata": {
+    "Author": [
+      "Wilder, Thornton, 1897-1975"
+    ],
+    "Illustrator": [
+      "Drevenstedt, Amy, 1886-"
+    ],
+    "LoC No.": [
+      "27023452"
+    ],
+    "Title": [
+      "The bridge of San Luis Rey"
+    ],
+    "Original Publication": [
+      "United States: A. & C. Boni,1927."
+    ],
+    "Note": [
+      "Wikipedia page about this book: en.wikipedia.org/wiki/The_Bridge_of_San_Luis_Rey"
+    ],
+    "Contents": [
+      "Perhaps an accident -- The Marquesa de Montemayor -- Esteban -- Uncle Pio -- Perhaps an intention."
+    ],
+    "Credits": [
+      "Laura Natal Rodrigues (Images generously made available by Hathi Trust Digital Library.)"
+    ],
+    "Reading Level": [
+      "Reading ease score: 71.5 (7th grade). Fairly easy to read."
+    ],
+    "Language": [
+      "English"
+    ],
+    "LoC Class": [
+      "PS: Language and Literatures: American and Canadian literature"
+    ],
+    "Subject": [
+      "Historical fiction",
+      "Peru -- Fiction",
+      "Accident victims -- Fiction",
+      "Bridges -- Accidents -- Peru -- Fiction"
+    ],
+    "Category": [
+      "Text"
+    ],
+    "eBook-No.": [
+      "69768"
+    ],
+    "ISBN (HTML)": [
+      "979-8-238-69768-0"
+    ],
+    "Release Date": [
+      "Jan 11, 2023"
+    ],
+    "Last Update": [
+      "Oct 19, 2024"
+    ],
+    "Copyright": [
+      "Public domain in the USA."
+    ],
+    "Downloads": [
+      "879 downloads in the last 30 days."
+    ]
+  },
+  "edition_year": "1927",
+  "edition_evidence": "PG Original Publication A. & C. Boni 1927; book title/copyright 1927",
+  "source_sha256": "e61d740239c5aa4bfcf13eabfdc964c16e287161e82b331a30ea66b8a3231f88",
+  "clean_sha256": "cf8a6e7cfa22b47d98746a18163d162c59b4fc0bd24b12b5d80e2a58b50fd2df",
+  "raw_bytes": 202976,
+  "clean_words": 32302,
+  "clean_bytes": 178640,
+  "clean_transform": {
+    "start_end_body_lines_zero_based": [
+      73,
+      3270
+    ],
+    "start_marker": "PART ONE: PERHAPS AN ACCIDENT",
+    "end_marker_exclusive": "THE END",
+    "removed_illustration_and_picture_captions": true,
+    "collapsed_3plus_newlines": true
+  },
+  "split": "weak_train_candidate",
+  "supervision": "Reader population aggregate only. No CWR, module, expert or within-prompt preference label; no fitting or grading yet. Historical content retained."
+}

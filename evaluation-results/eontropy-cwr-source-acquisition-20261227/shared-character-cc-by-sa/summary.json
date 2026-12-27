@@ -1,0 +1,1537 @@
+{
+  "source_revision": "0ade6bfe9f97ec9b9a96852b50b9392f640cf64f",
+  "data_license": "CC-BY-SA-4.0",
+  "role": "new independent short-fiction acquisition candidate; no training or CWR conversion",
+  "rating_scale": "raw 1\u20135 means, preserve provenance; do not label CWR directly",
+  "full_original_stories": 759,
+  "ratings": 623,
+  "matched_story_ids": 100,
+  "records": [
+    {
+      "evaluation_id": "07c0c014-7782-44e2-9f83-04c5373e03ca",
+      "original_story_id": "07c0c014-7782-44e2-9f83-04c5373e03ca",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.857142857142857,
+        "consistency": 4.428571428571429,
+        "fluency": 4.285714285714286,
+        "meaning": 3.5714285714285716,
+        "rating": 3.4285714285714284,
+        "storyness": 3.7142857142857144
+      },
+      "story_sha256": "950463849c0aa20730bbff8a9fa24643cd6b0ec86f07ed6bc5428955551dc0b1"
+    },
+    {
+      "evaluation_id": "a634c911-c902-4c7b-bb5d-f28067c25853",
+      "original_story_id": "a634c911-c902-4c7b-bb5d-f28067c25853",
+      "type": "Human",
+      "n_raters": 5,
+      "means": {
+        "clearness": 4.2,
+        "consistency": 4,
+        "fluency": 4.4,
+        "meaning": 3.8,
+        "rating": 4.2,
+        "storyness": 4.2
+      },
+      "story_sha256": "5271170e7cd249075e9443fd49ed0ecd1047dc268f07a71a23a6181dd7d4d3c5"
+    },
+    {
+      "evaluation_id": "2169bfbb-4793-4c65-a91c-79aab66f5f10",
+      "original_story_id": "2169bfbb-4793-4c65-a91c-79aab66f5f10",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.857142857142857,
+        "consistency": 4.285714285714286,
+        "fluency": 4.285714285714286,
+        "meaning": 4.142857142857143,
+        "rating": 4.142857142857143,
+        "storyness": 4.142857142857143
+      },
+      "story_sha256": "ae463a22995656140141e030df3d8a230cdf6f0e112d7b706ca4effd38a04314"
+    },
+    {
+      "evaluation_id": "b05f1267-49d7-4f2c-ac10-61035bd9f65d",
+      "original_story_id": "b05f1267-49d7-4f2c-ac10-61035bd9f65d",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.8333333333333335,
+        "consistency": 4.166666666666667,
+        "fluency": 3.8333333333333335,
+        "meaning": 4,
+        "rating": 4.166666666666667,
+        "storyness": 3.6666666666666665
+      },
+      "story_sha256": "a4297f60ab9de0deb9e486eb7b39b066226f2d17e4b80d1abafbe7bf93549031"
+    },
+    {
+      "evaluation_id": "9f563361-8f4a-4663-81b3-ce8079d00451",
+      "original_story_id": "9f563361-8f4a-4663-81b3-ce8079d00451",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.166666666666667,
+        "consistency": 4.333333333333333,
+        "fluency": 4.5,
+        "meaning": 4.333333333333333,
+        "rating": 4.166666666666667,
+        "storyness": 4.166666666666667
+      },
+      "story_sha256": "6bbce0ad3f5f712cc2506e11f4754f8fb962a786b62206140c5790347b10a839"
+    },
+    {
+      "evaluation_id": "eab2f772-5a26-4df4-a9a5-9f5a36cff04e",
+      "original_story_id": "eab2f772-5a26-4df4-a9a5-9f5a36cff04e",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4,
+        "consistency": 3.3333333333333335,
+        "fluency": 3.1666666666666665,
+        "meaning": 3.5,
+        "rating": 4,
+        "storyness": 3.5
+      },
+      "story_sha256": "f353947275d7d19625ebef57789b4ff00d43798e7d0a7892e0cb04301ad5f318"
+    },
+    {
+      "evaluation_id": "18afe540-fb9f-4e97-8ded-ee53ca42f199",
+      "original_story_id": "18afe540-fb9f-4e97-8ded-ee53ca42f199",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.166666666666667,
+        "consistency": 4.333333333333333,
+        "fluency": 4.666666666666667,
+        "meaning": 4.666666666666667,
+        "rating": 4.666666666666667,
+        "storyness": 4.5
+      },
+      "story_sha256": "8a23067c2d4b642e37aea58713d6c1eb61804ecfd477e16bc75e65d517220d35"
+    },
+    {
+      "evaluation_id": "1f0d74a8-501c-4b65-9d17-76d9d27be95f",
+      "original_story_id": "1f0d74a8-501c-4b65-9d17-76d9d27be95f",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4,
+        "consistency": 4,
+        "fluency": 3.8333333333333335,
+        "meaning": 3.8333333333333335,
+        "rating": 4,
+        "storyness": 4.166666666666667
+      },
+      "story_sha256": "97f37ab0ade017d7116459e9810fae8a6388790873a591eb505757e03b5e0c57"
+    },
+    {
+      "evaluation_id": "0a595c3f-370f-4f98-a2cc-0f32330cc4cd",
+      "original_story_id": "0a595c3f-370f-4f98-a2cc-0f32330cc4cd",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.5,
+        "consistency": 4,
+        "fluency": 4.166666666666667,
+        "meaning": 2.8333333333333335,
+        "rating": 2.5,
+        "storyness": 3.5
+      },
+      "story_sha256": "36770ad697016967ab30dc566190df46b8384ee0fd115aab4eb93fb98bf1a734"
+    },
+    {
+      "evaluation_id": "9b40215a-4062-4bea-8820-33dc41bd28d0",
+      "original_story_id": "9b40215a-4062-4bea-8820-33dc41bd28d0",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.857142857142857,
+        "consistency": 3.857142857142857,
+        "fluency": 3.7142857142857144,
+        "meaning": 3.857142857142857,
+        "rating": 3.5714285714285716,
+        "storyness": 3.4285714285714284
+      },
+      "story_sha256": "518b73971b1b376f52280aec508a338cfb87a5d5138d1143a882f618963a2f8a"
+    },
+    {
+      "evaluation_id": "385b53e8-d9d6-44c2-9582-03fdc3fb0e91",
+      "original_story_id": "385b53e8-d9d6-44c2-9582-03fdc3fb0e91",
+      "type": "Human",
+      "n_raters": 5,
+      "means": {
+        "clearness": 4.6,
+        "consistency": 4.4,
+        "fluency": 4.4,
+        "meaning": 4.2,
+        "rating": 4,
+        "storyness": 4.4
+      },
+      "story_sha256": "30041ef7ee425ea870fdcf83ac830d8fbddc16a811199f4506c128269d24031c"
+    },
+    {
+      "evaluation_id": "4bc1d7ea-4f14-4cfd-8d42-ef273ed4b648",
+      "original_story_id": "4bc1d7ea-4f14-4cfd-8d42-ef273ed4b648",
+      "type": "Human",
+      "n_raters": 5,
+      "means": {
+        "clearness": 3.8,
+        "consistency": 3.8,
+        "fluency": 4,
+        "meaning": 4,
+        "rating": 4.2,
+        "storyness": 4.2
+      },
+      "story_sha256": "e0fa181853b6285b2a21eadabc3a742b89fa4a3c66da8d0cee5258a653fc2925"
+    },
+    {
+      "evaluation_id": "6310034d-38c8-4e03-8133-258126798e20",
+      "original_story_id": "6310034d-38c8-4e03-8133-258126798e20",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.8333333333333335,
+        "consistency": 3.5,
+        "fluency": 4.166666666666667,
+        "meaning": 3,
+        "rating": 2.8333333333333335,
+        "storyness": 3
+      },
+      "story_sha256": "ad678347214dea74f38902454098554b07fc44f96ffdc82ab8301ddc2ee55440"
+    },
+    {
+      "evaluation_id": "4c6053a3-7d38-42db-b863-21fbd2e0f9fa",
+      "original_story_id": "4c6053a3-7d38-42db-b863-21fbd2e0f9fa",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 2.8333333333333335,
+        "consistency": 3,
+        "fluency": 2.1666666666666665,
+        "meaning": 2.6666666666666665,
+        "rating": 2.6666666666666665,
+        "storyness": 2.6666666666666665
+      },
+      "story_sha256": "f84e52dcda11bdf08a2409c9f858198dde807150202785db65af55f82e330829"
+    },
+    {
+      "evaluation_id": "a52acc77-f1b9-41ab-b452-9cdf3d671f52",
+      "original_story_id": "a52acc77-f1b9-41ab-b452-9cdf3d671f52",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.8333333333333335,
+        "consistency": 3.6666666666666665,
+        "fluency": 3.5,
+        "meaning": 3.1666666666666665,
+        "rating": 3.3333333333333335,
+        "storyness": 4
+      },
+      "story_sha256": "11443038f7afc98b6cfd61e94e6758351eee73eee385e6de7f6d4a4dea871443"
+    },
+    {
+      "evaluation_id": "ce46943d-d3da-4f4b-a580-911b88c354c4",
+      "original_story_id": "ce46943d-d3da-4f4b-a580-911b88c354c4",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4,
+        "consistency": 3.857142857142857,
+        "fluency": 4,
+        "meaning": 3.857142857142857,
+        "rating": 4,
+        "storyness": 4.428571428571429
+      },
+      "story_sha256": "0262029edddd2ab8d33a9da7afd01283781755ae17e95958f5c476ddca378782"
+    },
+    {
+      "evaluation_id": "cefaec7b-e207-4faa-a3b6-5e1ffc26f738",
+      "original_story_id": "cefaec7b-e207-4faa-a3b6-5e1ffc26f738",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.333333333333333,
+        "consistency": 4.166666666666667,
+        "fluency": 4.666666666666667,
+        "meaning": 4.333333333333333,
+        "rating": 4.333333333333333,
+        "storyness": 4
+      },
+      "story_sha256": "49e1ceed80a10e9277f63f2965998394a681c1b4d40b4ccd35eb557a5030c6ee"
+    },
+    {
+      "evaluation_id": "074bb6d0-8fc5-4995-946d-b73253bdf082",
+      "original_story_id": "074bb6d0-8fc5-4995-946d-b73253bdf082",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.333333333333333,
+        "consistency": 4.333333333333333,
+        "fluency": 4.5,
+        "meaning": 4.5,
+        "rating": 4.333333333333333,
+        "storyness": 4.166666666666667
+      },
+      "story_sha256": "dac58992331a2201a9afbc03e01d9faab1f93ce0bd6ef981f724673072a8da3d"
+    },
+    {
+      "evaluation_id": "c68ecfd3-ce53-4d0b-8e66-3efba1534202",
+      "original_story_id": "c68ecfd3-ce53-4d0b-8e66-3efba1534202",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.1666666666666665,
+        "consistency": 3.6666666666666665,
+        "fluency": 3.6666666666666665,
+        "meaning": 3.5,
+        "rating": 3.5,
+        "storyness": 4
+      },
+      "story_sha256": "1e52b6174817e727f94a290e94bc48f348490e492a9f05f0c1903e80c230028c"
+    },
+    {
+      "evaluation_id": "f33a78a7-ab64-44dd-a0e7-aa354c5f9344",
+      "original_story_id": "f33a78a7-ab64-44dd-a0e7-aa354c5f9344",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4.714285714285714,
+        "consistency": 4.428571428571429,
+        "fluency": 4.571428571428571,
+        "meaning": 4.142857142857143,
+        "rating": 4.285714285714286,
+        "storyness": 4.285714285714286
+      },
+      "story_sha256": "00ceba70335f769abf7218b9522f0f09cd793c03b5c8a5e9fb81894d2b6d54d9"
+    },
+    {
+      "evaluation_id": "261637f8-c10e-42c6-adb5-ac017809de0d",
+      "original_story_id": "261637f8-c10e-42c6-adb5-ac017809de0d",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.6666666666666665,
+        "consistency": 3.6666666666666665,
+        "fluency": 3.6666666666666665,
+        "meaning": 3.6666666666666665,
+        "rating": 3.1666666666666665,
+        "storyness": 3.6666666666666665
+      },
+      "story_sha256": "3f6c35881cbb498d0824033ca74618bda29fc4826c23345019f8a8999cfc2750"
+    },
+    {
+      "evaluation_id": "bcb176d5-d29b-4673-bf21-9bf14ffc0e42",
+      "original_story_id": "bcb176d5-d29b-4673-bf21-9bf14ffc0e42",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.7142857142857144,
+        "consistency": 3.4285714285714284,
+        "fluency": 3.857142857142857,
+        "meaning": 3.4285714285714284,
+        "rating": 3.2857142857142856,
+        "storyness": 3.142857142857143
+      },
+      "story_sha256": "a111c5ec0302328b94afe97448f7796cf6b0afa5620984b06505d6a62317a6ac"
+    },
+    {
+      "evaluation_id": "a1c82ffd-2f42-405e-8d38-40e8ccccefa1",
+      "original_story_id": "a1c82ffd-2f42-405e-8d38-40e8ccccefa1",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4,
+        "consistency": 3.8333333333333335,
+        "fluency": 3.6666666666666665,
+        "meaning": 3.6666666666666665,
+        "rating": 3.6666666666666665,
+        "storyness": 3
+      },
+      "story_sha256": "153bde9a8d0f4a7f17eaf80856a9ab5d1c0fe876ea1857ae7075edb403d0a064"
+    },
+    {
+      "evaluation_id": "b1c901dc-4e3b-4f3e-90bc-6f8f623d2b67",
+      "original_story_id": "b1c901dc-4e3b-4f3e-90bc-6f8f623d2b67",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4.142857142857143,
+        "consistency": 4.142857142857143,
+        "fluency": 3.857142857142857,
+        "meaning": 4.142857142857143,
+        "rating": 3.5714285714285716,
+        "storyness": 3.7142857142857144
+      },
+      "story_sha256": "abab19b1942624cf7dd68d50ffe94654bd0e78e95c8dcbac83e07b59de2b1112"
+    },
+    {
+      "evaluation_id": "275c7543-204f-4ffd-b93f-ac218077271d",
+      "original_story_id": "275c7543-204f-4ffd-b93f-ac218077271d",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4,
+        "consistency": 3.8333333333333335,
+        "fluency": 4.333333333333333,
+        "meaning": 3.5,
+        "rating": 3.5,
+        "storyness": 3.5
+      },
+      "story_sha256": "4bc033da2421aa9e3b7ca7705ef5fea52679005523a0473a946e5512e36956b0"
+    },
+    {
+      "evaluation_id": "65ae119d-79f7-4be3-a15d-8a68f01d6bc8",
+      "original_story_id": "65ae119d-79f7-4be3-a15d-8a68f01d6bc8",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4.142857142857143,
+        "consistency": 4.285714285714286,
+        "fluency": 4,
+        "meaning": 4.142857142857143,
+        "rating": 4.285714285714286,
+        "storyness": 3.7142857142857144
+      },
+      "story_sha256": "ebaff3472dd7c786ea312786d115e20414702f8f84232a5ffbb46e74663e74c4"
+    },
+    {
+      "evaluation_id": "fd963cbc-2b4f-4d3d-bc40-33b9c9967d91",
+      "original_story_id": "fd963cbc-2b4f-4d3d-bc40-33b9c9967d91",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4,
+        "consistency": 4.166666666666667,
+        "fluency": 3.8333333333333335,
+        "meaning": 3.8333333333333335,
+        "rating": 3.1666666666666665,
+        "storyness": 3.1666666666666665
+      },
+      "story_sha256": "547db2a7f59f75f91aa20271ce614939dbb5b8eda51192cecb4a0a1e875fccc0"
+    },
+    {
+      "evaluation_id": "6b6faa9a-3d93-4162-8251-2c266b32140e",
+      "original_story_id": "6b6faa9a-3d93-4162-8251-2c266b32140e",
+      "type": "Human",
+      "n_raters": 5,
+      "means": {
+        "clearness": 3.8,
+        "consistency": 4.4,
+        "fluency": 4.4,
+        "meaning": 4,
+        "rating": 4.2,
+        "storyness": 4.2
+      },
+      "story_sha256": "05f2d9a2807741b6ade225693aeaf084314cb411ad13f74d3b1aa9a2d8082901"
+    },
+    {
+      "evaluation_id": "63edd78c-9348-44cf-b444-cf3f3dfbdd6f",
+      "original_story_id": "63edd78c-9348-44cf-b444-cf3f3dfbdd6f",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.333333333333333,
+        "consistency": 4.166666666666667,
+        "fluency": 4.333333333333333,
+        "meaning": 4.5,
+        "rating": 3.8333333333333335,
+        "storyness": 4.5
+      },
+      "story_sha256": "8928a4124da910fb756690da721ea4027042d1c03714ae588f2c9a28ca58c224"
+    },
+    {
+      "evaluation_id": "9f02b263-3f9f-4d21-9f26-0de7c1a37fa8",
+      "original_story_id": "9f02b263-3f9f-4d21-9f26-0de7c1a37fa8",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4.142857142857143,
+        "consistency": 4,
+        "fluency": 4.142857142857143,
+        "meaning": 4.285714285714286,
+        "rating": 4,
+        "storyness": 4.142857142857143
+      },
+      "story_sha256": "4dcdd7a1a5daec879c536290be8b28daeb9e28acf775280e1289ecb632ec31f0"
+    },
+    {
+      "evaluation_id": "eb4ded03-5e13-4ac5-9c51-3f9102877057",
+      "original_story_id": "eb4ded03-5e13-4ac5-9c51-3f9102877057",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4.571428571428571,
+        "consistency": 4.571428571428571,
+        "fluency": 4.428571428571429,
+        "meaning": 4.571428571428571,
+        "rating": 4.428571428571429,
+        "storyness": 4.428571428571429
+      },
+      "story_sha256": "700b89e7509bd94e5b1ede518f29164ec208c971f9790deeb60eecbe6cb39565"
+    },
+    {
+      "evaluation_id": "e764a4d8-33d6-4c04-809b-e7bc76f2bc2f",
+      "original_story_id": "e764a4d8-33d6-4c04-809b-e7bc76f2bc2f",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4.428571428571429,
+        "consistency": 4.285714285714286,
+        "fluency": 4.428571428571429,
+        "meaning": 4.571428571428571,
+        "rating": 4.428571428571429,
+        "storyness": 4.571428571428571
+      },
+      "story_sha256": "fdf597bf8327e720944e7328677f925870a0d3969be6306021ce33194cbac7f8"
+    },
+    {
+      "evaluation_id": "b9f49822-f66f-4a5e-8d07-167b992f6a25",
+      "original_story_id": "b9f49822-f66f-4a5e-8d07-167b992f6a25",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4.285714285714286,
+        "consistency": 4,
+        "fluency": 4.142857142857143,
+        "meaning": 3.857142857142857,
+        "rating": 4,
+        "storyness": 3.7142857142857144
+      },
+      "story_sha256": "980c9de155e56ac667dbea87b233cf1baabab293aa6820b22102719fcd58a056"
+    },
+    {
+      "evaluation_id": "35aba524-d6d9-4895-9e74-568569711bed",
+      "original_story_id": "35aba524-d6d9-4895-9e74-568569711bed",
+      "type": "Human",
+      "n_raters": 5,
+      "means": {
+        "clearness": 3.4,
+        "consistency": 3.8,
+        "fluency": 3.6,
+        "meaning": 2.8,
+        "rating": 3.2,
+        "storyness": 3.8
+      },
+      "story_sha256": "b7943dbe4c002cfc8c7726668e75832386bd95713285afa1629147d03e9bc17b"
+    },
+    {
+      "evaluation_id": "e046f6eb-ac93-40b5-b368-283d024e5fe5",
+      "original_story_id": "e046f6eb-ac93-40b5-b368-283d024e5fe5",
+      "type": "Human",
+      "n_raters": 5,
+      "means": {
+        "clearness": 4.6,
+        "consistency": 4.6,
+        "fluency": 4.4,
+        "meaning": 4.2,
+        "rating": 4.6,
+        "storyness": 4.6
+      },
+      "story_sha256": "25cf01992d4fc6bfb32683068985967606f29362f2b281122108e915055e8c21"
+    },
+    {
+      "evaluation_id": "4f9f8a8d-95b8-491b-98ea-f239fdb79713",
+      "original_story_id": "4f9f8a8d-95b8-491b-98ea-f239fdb79713",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4.285714285714286,
+        "consistency": 4,
+        "fluency": 4,
+        "meaning": 4.571428571428571,
+        "rating": 4.142857142857143,
+        "storyness": 4.285714285714286
+      },
+      "story_sha256": "0a1d742f673dbbfaa9141c22069de9fe5f88c8fb91f79df5a948fb05d2561aee"
+    },
+    {
+      "evaluation_id": "9ba40357-f366-4b52-a8f3-fe88df94346a",
+      "original_story_id": "9ba40357-f366-4b52-a8f3-fe88df94346a",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4.142857142857143,
+        "consistency": 4.142857142857143,
+        "fluency": 4,
+        "meaning": 3.5714285714285716,
+        "rating": 4.285714285714286,
+        "storyness": 3.7142857142857144
+      },
+      "story_sha256": "1956bac99ead7ff4ae7d6b5dccabc3b1d268618316593ee17756120e1d3972fd"
+    },
+    {
+      "evaluation_id": "61067468-916d-41d8-af35-7cf380a4904d",
+      "original_story_id": "61067468-916d-41d8-af35-7cf380a4904d",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.166666666666667,
+        "consistency": 4.166666666666667,
+        "fluency": 3.6666666666666665,
+        "meaning": 3.6666666666666665,
+        "rating": 4,
+        "storyness": 3.6666666666666665
+      },
+      "story_sha256": "111c5b1e2c3bd030d599ba9d4c72fafb578e60929ad61fce5a4b654c765d0011"
+    },
+    {
+      "evaluation_id": "81d953ea-cd20-411b-b800-30f76fe92ff3",
+      "original_story_id": "81d953ea-cd20-411b-b800-30f76fe92ff3",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.7142857142857144,
+        "consistency": 3.857142857142857,
+        "fluency": 3.857142857142857,
+        "meaning": 3.2857142857142856,
+        "rating": 3.142857142857143,
+        "storyness": 3.142857142857143
+      },
+      "story_sha256": "b011cc7061a12ca77acf0ffa101bca6313b0345aa6f89297825324bc6d359a22"
+    },
+    {
+      "evaluation_id": "0612bba2-6dd1-4ffa-955c-655312169ec7",
+      "original_story_id": "0612bba2-6dd1-4ffa-955c-655312169ec7",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.833333333333333,
+        "consistency": 5,
+        "fluency": 4.833333333333333,
+        "meaning": 5,
+        "rating": 4.666666666666667,
+        "storyness": 5
+      },
+      "story_sha256": "46385c989b671f0ad1b150dc170ad02b1952efb72218c888dd4aa12d0555dd64"
+    },
+    {
+      "evaluation_id": "13358e9a-1ea1-4cb7-831e-2904108d185a",
+      "original_story_id": "13358e9a-1ea1-4cb7-831e-2904108d185a",
+      "type": "Human",
+      "n_raters": 4,
+      "means": {
+        "clearness": 4.25,
+        "consistency": 4,
+        "fluency": 4.25,
+        "meaning": 4,
+        "rating": 4.25,
+        "storyness": 4.5
+      },
+      "story_sha256": "cd93d6fa6b19f7046b82f29f9041a0fd56ba3ea4748cf69d124269a942ca6403"
+    },
+    {
+      "evaluation_id": "06415264-2185-487b-b698-4d19bb97af45",
+      "original_story_id": "06415264-2185-487b-b698-4d19bb97af45",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.8333333333333335,
+        "consistency": 3.8333333333333335,
+        "fluency": 3.6666666666666665,
+        "meaning": 3.3333333333333335,
+        "rating": 3.5,
+        "storyness": 3.6666666666666665
+      },
+      "story_sha256": "bd3fcc093092df4d7602447ac150f06160c33c54273f5bb4d561d6c80023757d"
+    },
+    {
+      "evaluation_id": "fe6d66fa-5d21-4d3e-b425-c6cf0a694cf6",
+      "original_story_id": "fe6d66fa-5d21-4d3e-b425-c6cf0a694cf6",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.5714285714285716,
+        "consistency": 3.2857142857142856,
+        "fluency": 3.4285714285714284,
+        "meaning": 3.857142857142857,
+        "rating": 3.5714285714285716,
+        "storyness": 3.5714285714285716
+      },
+      "story_sha256": "c4dfa1821515d639a36fa332f910ffd9268e891f8ae4ac79de7c5d6effcd27c7"
+    },
+    {
+      "evaluation_id": "ac1d71be-7549-4022-ab2c-c97a39ed7079",
+      "original_story_id": "ac1d71be-7549-4022-ab2c-c97a39ed7079",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4.285714285714286,
+        "consistency": 4,
+        "fluency": 4.285714285714286,
+        "meaning": 4.285714285714286,
+        "rating": 4.428571428571429,
+        "storyness": 4.142857142857143
+      },
+      "story_sha256": "5999033946c529ebb2c9841a5a188397188e0c29324aff6a63a19dd1ce686d7b"
+    },
+    {
+      "evaluation_id": "9dab57bc-7031-4aa7-8581-6d33d24813d7",
+      "original_story_id": "9dab57bc-7031-4aa7-8581-6d33d24813d7",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.6666666666666665,
+        "consistency": 3.5,
+        "fluency": 3.5,
+        "meaning": 3.8333333333333335,
+        "rating": 3.3333333333333335,
+        "storyness": 3.5
+      },
+      "story_sha256": "9bfd4a71e3a4e64ac4b2494decb71194fe56185ff729b5fcc69cadde63455196"
+    },
+    {
+      "evaluation_id": "bf830ed2-d771-4490-b470-586001c66bf5",
+      "original_story_id": "bf830ed2-d771-4490-b470-586001c66bf5",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 2.7142857142857144,
+        "consistency": 3.7142857142857144,
+        "fluency": 3.5714285714285716,
+        "meaning": 3.142857142857143,
+        "rating": 3,
+        "storyness": 3.7142857142857144
+      },
+      "story_sha256": "f627d4e3bf6dde16c9606b63c40de1922d1110926e90263aa7fef19cb68cee6e"
+    },
+    {
+      "evaluation_id": "2f0a45ff-9bcf-4732-98c8-9d924cf928a0",
+      "original_story_id": "2f0a45ff-9bcf-4732-98c8-9d924cf928a0",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.4285714285714284,
+        "consistency": 3.2857142857142856,
+        "fluency": 3.7142857142857144,
+        "meaning": 3.857142857142857,
+        "rating": 3.2857142857142856,
+        "storyness": 3.857142857142857
+      },
+      "story_sha256": "d6bb56018e07b9286470325d9e6777b834a965fd57c4219158de7bd81feda504"
+    },
+    {
+      "evaluation_id": "fbcc1f1b-5947-46d7-ac46-fc3df404e553",
+      "original_story_id": "fbcc1f1b-5947-46d7-ac46-fc3df404e553",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4,
+        "consistency": 4.142857142857143,
+        "fluency": 4.285714285714286,
+        "meaning": 4.142857142857143,
+        "rating": 3.7142857142857144,
+        "storyness": 3.857142857142857
+      },
+      "story_sha256": "78738f2e470b0592e0f966947d785f4f8a518e7fb3da2b274b9e86f9f43a68f0"
+    },
+    {
+      "evaluation_id": "4b0434f9-93e2-477a-a32e-34e0274060f0",
+      "original_story_id": "4b0434f9-93e2-477a-a32e-34e0274060f0",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.5,
+        "consistency": 3.1666666666666665,
+        "fluency": 3.5,
+        "meaning": 3.1666666666666665,
+        "rating": 3.3333333333333335,
+        "storyness": 3.3333333333333335
+      },
+      "story_sha256": "e5ce0e5758f877245d1d339f754410474cc1efcccef0a3cfaa5be473c73bded7"
+    },
+    {
+      "evaluation_id": "4c49fc5e-2653-44cd-9aeb-558429e28e68",
+      "original_story_id": "4c49fc5e-2653-44cd-9aeb-558429e28e68",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.6666666666666665,
+        "consistency": 3.6666666666666665,
+        "fluency": 3.6666666666666665,
+        "meaning": 3.6666666666666665,
+        "rating": 3.6666666666666665,
+        "storyness": 3.8333333333333335
+      },
+      "story_sha256": "41cb1588746492ba0a5cc1de3301bfb9d9e749510c953a068836c20b8d6740fc"
+    },
+    {
+      "evaluation_id": "072c1b4b-1ecb-42eb-816c-198dfcb45819",
+      "original_story_id": "072c1b4b-1ecb-42eb-816c-198dfcb45819",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.7142857142857144,
+        "consistency": 3.857142857142857,
+        "fluency": 3.4285714285714284,
+        "meaning": 3.7142857142857144,
+        "rating": 3.5714285714285716,
+        "storyness": 3.2857142857142856
+      },
+      "story_sha256": "ef75a83a33b64972f534eee6a30f82ef1514c0b07cbae44f598aef582cb5fb4d"
+    },
+    {
+      "evaluation_id": "2aaffbde-1916-49b7-b37d-627c79c339b4",
+      "original_story_id": "2aaffbde-1916-49b7-b37d-627c79c339b4",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.857142857142857,
+        "consistency": 4,
+        "fluency": 3.7142857142857144,
+        "meaning": 3.5714285714285716,
+        "rating": 3.5714285714285716,
+        "storyness": 4
+      },
+      "story_sha256": "77ac43791b2e224ef743f0516156561cd49fd86cc34db96ead0c2867ee795926"
+    },
+    {
+      "evaluation_id": "373c0f8e-0967-49d8-8d94-ae009c8174d4",
+      "original_story_id": "373c0f8e-0967-49d8-8d94-ae009c8174d4",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.5,
+        "consistency": 4.333333333333333,
+        "fluency": 4.166666666666667,
+        "meaning": 4.5,
+        "rating": 4,
+        "storyness": 3.3333333333333335
+      },
+      "story_sha256": "bd6a46cb334f7dcbc745cc48d1efecbb6d503e9925d391c02f2a11c70e620b73"
+    },
+    {
+      "evaluation_id": "e6ad0cf2-991c-4e6f-b14d-aea8af52ae89",
+      "original_story_id": "e6ad0cf2-991c-4e6f-b14d-aea8af52ae89",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.5,
+        "consistency": 4.333333333333333,
+        "fluency": 4.333333333333333,
+        "meaning": 4.5,
+        "rating": 3.8333333333333335,
+        "storyness": 4.5
+      },
+      "story_sha256": "305361bac19366f09fad40b9861dfe8fdd29e7ae8bcda84d953f116d84de8911"
+    },
+    {
+      "evaluation_id": "95919a86-d663-48a1-a3af-fe680e85645b",
+      "original_story_id": "95919a86-d663-48a1-a3af-fe680e85645b",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4.428571428571429,
+        "consistency": 4,
+        "fluency": 4,
+        "meaning": 4.571428571428571,
+        "rating": 4.571428571428571,
+        "storyness": 4.142857142857143
+      },
+      "story_sha256": "b8e542f886d3560b8c86b5cf74e24687321b970c4a4ad64bc891de18d80e7b29"
+    },
+    {
+      "evaluation_id": "9c72bcbb-ce65-4ae7-b1dc-73da75c98fd7",
+      "original_story_id": "9c72bcbb-ce65-4ae7-b1dc-73da75c98fd7",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.857142857142857,
+        "consistency": 3.7142857142857144,
+        "fluency": 4.142857142857143,
+        "meaning": 3.7142857142857144,
+        "rating": 3.5714285714285716,
+        "storyness": 3.7142857142857144
+      },
+      "story_sha256": "89f11e895899aa46120dd5772f58130c0dc355eb3d05d2e43e569a81ee742b67"
+    },
+    {
+      "evaluation_id": "d469df20-5de5-4fab-96eb-b51aedcb5467",
+      "original_story_id": "d469df20-5de5-4fab-96eb-b51aedcb5467",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4.285714285714286,
+        "consistency": 3.857142857142857,
+        "fluency": 3.857142857142857,
+        "meaning": 4.428571428571429,
+        "rating": 4.285714285714286,
+        "storyness": 3.7142857142857144
+      },
+      "story_sha256": "563bfc575770499ab9fab0b40ea72ef29b720614b24374b8f60a2d92f2c3a54f"
+    },
+    {
+      "evaluation_id": "e8366087-0e2c-4a7d-b351-cbf33268952d",
+      "original_story_id": "e8366087-0e2c-4a7d-b351-cbf33268952d",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.333333333333333,
+        "consistency": 4.166666666666667,
+        "fluency": 3.8333333333333335,
+        "meaning": 4,
+        "rating": 4.333333333333333,
+        "storyness": 3.8333333333333335
+      },
+      "story_sha256": "d281f6cf12b84e38a72edeb843b7079de4f19f5e923f1453cb2413ed87405bf3"
+    },
+    {
+      "evaluation_id": "b30ea0e1-3dc0-4b80-ac6b-52d700b2acd9",
+      "original_story_id": "b30ea0e1-3dc0-4b80-ac6b-52d700b2acd9",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4,
+        "consistency": 3.142857142857143,
+        "fluency": 3.142857142857143,
+        "meaning": 4,
+        "rating": 3.7142857142857144,
+        "storyness": 3.142857142857143
+      },
+      "story_sha256": "eb59555f7a21b1c3fe549335f6be575510b3469c641ead4a75434cc968fdb32f"
+    },
+    {
+      "evaluation_id": "3324f77e-1b80-4379-9a32-709d05e61022",
+      "original_story_id": "3324f77e-1b80-4379-9a32-709d05e61022",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.5,
+        "consistency": 4.333333333333333,
+        "fluency": 4.5,
+        "meaning": 4,
+        "rating": 3.6666666666666665,
+        "storyness": 4.166666666666667
+      },
+      "story_sha256": "6187f836c152e12975f2642e76826e48756c0b90ad0d2f7658d9fe2b0649491e"
+    },
+    {
+      "evaluation_id": "fa25fc67-3be3-404c-a9fa-ad414b8c92a7",
+      "original_story_id": "fa25fc67-3be3-404c-a9fa-ad414b8c92a7",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.6666666666666665,
+        "consistency": 4,
+        "fluency": 4.333333333333333,
+        "meaning": 3.8333333333333335,
+        "rating": 3.3333333333333335,
+        "storyness": 3.6666666666666665
+      },
+      "story_sha256": "2d3b10903213c099537b39115ab972b0257619c234049257fda435617f79f321"
+    },
+    {
+      "evaluation_id": "45c5b0db-218e-4561-aaaa-203f76d69f45",
+      "original_story_id": "45c5b0db-218e-4561-aaaa-203f76d69f45",
+      "type": "Human",
+      "n_raters": 5,
+      "means": {
+        "clearness": 4.6,
+        "consistency": 4.4,
+        "fluency": 4.4,
+        "meaning": 4.2,
+        "rating": 4.6,
+        "storyness": 4.6
+      },
+      "story_sha256": "6e5c3b9993c108357145cf5a2ff80a7f8e7a69b530af81db4f2619e3b6845381"
+    },
+    {
+      "evaluation_id": "846842d7-184a-4c90-895e-ad7e80abd6e1",
+      "original_story_id": "846842d7-184a-4c90-895e-ad7e80abd6e1",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4,
+        "consistency": 3.7142857142857144,
+        "fluency": 4,
+        "meaning": 3.857142857142857,
+        "rating": 3.5714285714285716,
+        "storyness": 3.5714285714285716
+      },
+      "story_sha256": "4149b85c63db699290387241ce63d3c981ca07301e24f4a549bda047fda75c96"
+    },
+    {
+      "evaluation_id": "1c982dc6-2a10-4bb2-929d-cf24d6f21867",
+      "original_story_id": "1c982dc6-2a10-4bb2-929d-cf24d6f21867",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4,
+        "consistency": 4,
+        "fluency": 4.333333333333333,
+        "meaning": 3.3333333333333335,
+        "rating": 3.5,
+        "storyness": 3.6666666666666665
+      },
+      "story_sha256": "58e3b10d2cbad4b206d2f439797fca0d5653cea72a89619d32720db5c92557e9"
+    },
+    {
+      "evaluation_id": "e97450ef-17e2-4e52-a66b-70bff4426c0b",
+      "original_story_id": "e97450ef-17e2-4e52-a66b-70bff4426c0b",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4.142857142857143,
+        "consistency": 4.142857142857143,
+        "fluency": 4.285714285714286,
+        "meaning": 3.857142857142857,
+        "rating": 4,
+        "storyness": 3.857142857142857
+      },
+      "story_sha256": "d5ecc2ac65837b180806001bdd7445ea8b09dc6b3cd7d0bdd2182d44d2498fe0"
+    },
+    {
+      "evaluation_id": "60fa29a6-d966-4e0b-958b-aa114e5c1b51",
+      "original_story_id": "60fa29a6-d966-4e0b-958b-aa114e5c1b51",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.666666666666667,
+        "consistency": 4.666666666666667,
+        "fluency": 4.333333333333333,
+        "meaning": 4,
+        "rating": 4.166666666666667,
+        "storyness": 4.166666666666667
+      },
+      "story_sha256": "15e6916724ca01e4e849b10dedbb22db7da38abf856adcaf03ca031da78ee831"
+    },
+    {
+      "evaluation_id": "1f1a6bd8-6f07-4bcd-8c73-536ee8962798",
+      "original_story_id": "1f1a6bd8-6f07-4bcd-8c73-536ee8962798",
+      "type": "Human",
+      "n_raters": 4,
+      "means": {
+        "clearness": 4,
+        "consistency": 4.25,
+        "fluency": 4,
+        "meaning": 4.25,
+        "rating": 4.25,
+        "storyness": 4
+      },
+      "story_sha256": "8fec9ed1de34f239c3d0417b7c59dda2e3b4b321d680df52eadc0e424b63ac3d"
+    },
+    {
+      "evaluation_id": "c8dd4906-d46e-4c31-b41e-cf35e07a78fa",
+      "original_story_id": "c8dd4906-d46e-4c31-b41e-cf35e07a78fa",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4.142857142857143,
+        "consistency": 4.142857142857143,
+        "fluency": 4.428571428571429,
+        "meaning": 3.857142857142857,
+        "rating": 3.857142857142857,
+        "storyness": 4.285714285714286
+      },
+      "story_sha256": "339b22a3990a8a19160375c4853bbf886dcd536c53d1260cbd55e7113dfe3156"
+    },
+    {
+      "evaluation_id": "8ccec9cc-604e-4936-93fe-49a601bb71dc",
+      "original_story_id": "8ccec9cc-604e-4936-93fe-49a601bb71dc",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.5,
+        "consistency": 4.5,
+        "fluency": 4.333333333333333,
+        "meaning": 4.5,
+        "rating": 4,
+        "storyness": 4
+      },
+      "story_sha256": "3e1c25d4a9e99b78d0da1addbccceb4dfcb4401cf44ecfdfaabdabeb56aee642"
+    },
+    {
+      "evaluation_id": "2ed7f600-d5cf-4b07-a6e9-02c0e21becf4",
+      "original_story_id": "2ed7f600-d5cf-4b07-a6e9-02c0e21becf4",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.166666666666667,
+        "consistency": 4.166666666666667,
+        "fluency": 4.166666666666667,
+        "meaning": 3.6666666666666665,
+        "rating": 4.166666666666667,
+        "storyness": 3.6666666666666665
+      },
+      "story_sha256": "393051252103bd10da49cb45263a3d835171c232065c2562fb68ac8f53e3f6f8"
+    },
+    {
+      "evaluation_id": "c5349321-862f-4bd3-b919-f2ce13a5f1b1",
+      "original_story_id": "c5349321-862f-4bd3-b919-f2ce13a5f1b1",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.142857142857143,
+        "consistency": 3.142857142857143,
+        "fluency": 4,
+        "meaning": 3.2857142857142856,
+        "rating": 3.4285714285714284,
+        "storyness": 3.2857142857142856
+      },
+      "story_sha256": "41b68c1a788e0f4e202280a6262e3ee8b558e3c74782765e82c4b47cbe5edd35"
+    },
+    {
+      "evaluation_id": "48e6af02-4251-4c20-87b2-e5c732ca0925",
+      "original_story_id": "48e6af02-4251-4c20-87b2-e5c732ca0925",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4,
+        "consistency": 4,
+        "fluency": 3.8333333333333335,
+        "meaning": 4.5,
+        "rating": 3.8333333333333335,
+        "storyness": 4.166666666666667
+      },
+      "story_sha256": "27ec3c4cd1ea4851fc48d4501fa46b37c2befd6a2ab00be14090420b620b704d"
+    },
+    {
+      "evaluation_id": "e824f78c-e0a8-47e3-853d-e8fa4042fa59",
+      "original_story_id": "e824f78c-e0a8-47e3-853d-e8fa4042fa59",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.6666666666666665,
+        "consistency": 4.5,
+        "fluency": 4.333333333333333,
+        "meaning": 3.8333333333333335,
+        "rating": 4.333333333333333,
+        "storyness": 4.5
+      },
+      "story_sha256": "084a2fe23a5f85486844b5a758fdddc90b1e586b147752fb3745d07cd6574c83"
+    },
+    {
+      "evaluation_id": "aadcaa21-527c-4ffc-9cce-42c4750a6f05",
+      "original_story_id": "aadcaa21-527c-4ffc-9cce-42c4750a6f05",
+      "type": "Human",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.166666666666667,
+        "consistency": 4.333333333333333,
+        "fluency": 4.5,
+        "meaning": 4,
+        "rating": 3.6666666666666665,
+        "storyness": 4
+      },
+      "story_sha256": "350cb1b9b277449c3c0af25470e8846dbe31e6b034f15b1967c6f7afe2a220c5"
+    },
+    {
+      "evaluation_id": "8acbb3d7-246b-4a59-a7f6-c4d13b994cbb",
+      "original_story_id": "8acbb3d7-246b-4a59-a7f6-c4d13b994cbb",
+      "type": "Human",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.142857142857143,
+        "consistency": 3.142857142857143,
+        "fluency": 3.2857142857142856,
+        "meaning": 3.5714285714285716,
+        "rating": 3.5714285714285716,
+        "storyness": 3
+      },
+      "story_sha256": "52f0716b924f696696f28f18d2e310e1d49b4fc39fc7292696239899e0b1b11b"
+    },
+    {
+      "evaluation_id": "ed6a0693-e7b8-4afd-8ed5-bd04e2a429a3",
+      "original_story_id": "acd2649e-d63c-4587-99da-d4ce064e7d49",
+      "type": "sent_5_random",
+      "n_raters": 7,
+      "means": {
+        "clearness": 2.5714285714285716,
+        "consistency": 2.142857142857143,
+        "fluency": 3.2857142857142856,
+        "meaning": 2.4285714285714284,
+        "rating": 2.4285714285714284,
+        "storyness": 3
+      },
+      "story_sha256": "457b2eb557337e441ba00217fa3c0f22ada8c092fdc9b6f92d6552d67f721dde"
+    },
+    {
+      "evaluation_id": "7d31eee5-9e5b-42d2-81a5-daca335ecec9",
+      "original_story_id": "c03b8215-6853-45c6-9934-a5164bd83f05",
+      "type": "sent_5_random",
+      "n_raters": 4,
+      "means": {
+        "clearness": 3.25,
+        "consistency": 2.75,
+        "fluency": 3,
+        "meaning": 2.25,
+        "rating": 3.25,
+        "storyness": 3.25
+      },
+      "story_sha256": "781c09d38204df94db2775d6893c5b66287d971c8a72fdc503454e20b0c65c72"
+    },
+    {
+      "evaluation_id": "0cb763ed-374c-4d4f-8405-9b62c31282f9",
+      "original_story_id": "41a32d2f-200e-49bc-bded-ac0300aa5b36",
+      "type": "sent_5_random",
+      "n_raters": 6,
+      "means": {
+        "clearness": 2.5,
+        "consistency": 2.3333333333333335,
+        "fluency": 3.1666666666666665,
+        "meaning": 2.1666666666666665,
+        "rating": 2.1666666666666665,
+        "storyness": 3
+      },
+      "story_sha256": "0218fa47349295eb7e2fe5ac1d5269ae0b1569a3d1982035a20c80dcf804ee1c"
+    },
+    {
+      "evaluation_id": "2ae704cd-d91a-4cb1-b186-be221622e995",
+      "original_story_id": "abcc6c04-8bae-4c13-83d1-a226dbacad81",
+      "type": "sent_5_random",
+      "n_raters": 6,
+      "means": {
+        "clearness": 2.8333333333333335,
+        "consistency": 2,
+        "fluency": 2.8333333333333335,
+        "meaning": 2.6666666666666665,
+        "rating": 2.1666666666666665,
+        "storyness": 2.6666666666666665
+      },
+      "story_sha256": "81b51fe9add97c5a05e428cdbc0028619cd1ea38300bae3a12ff4ceab25babab"
+    },
+    {
+      "evaluation_id": "b13dbc68-51ab-40b4-8341-417d05a52af3",
+      "original_story_id": "13358e9a-1ea1-4cb7-831e-2904108d185a",
+      "type": "sent_5_random",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3,
+        "consistency": 2.5,
+        "fluency": 3.1666666666666665,
+        "meaning": 3.1666666666666665,
+        "rating": 3.3333333333333335,
+        "storyness": 3.1666666666666665
+      },
+      "story_sha256": "b8e8b915baf6b07930119f20a122d1ba2c895139e3d10349dc2db078fd83939f"
+    },
+    {
+      "evaluation_id": "86f0ff64-955f-454a-b11c-db06cbdd208c",
+      "original_story_id": "901411bd-28da-4dfc-a1b1-7b08608e99d6",
+      "type": "sent_5_random",
+      "n_raters": 5,
+      "means": {
+        "clearness": 3.4,
+        "consistency": 2.4,
+        "fluency": 3.6,
+        "meaning": 3.2,
+        "rating": 3,
+        "storyness": 3.8
+      },
+      "story_sha256": "0e288e8a5d87a4c0ab1ba1231355d0fa29966fb7dfeca865f087045b86e40d57"
+    },
+    {
+      "evaluation_id": "7fcf4382-bc3d-487a-9068-d1c0831aa4e0",
+      "original_story_id": "074bb6d0-8fc5-4995-946d-b73253bdf082",
+      "type": "sent_5_random",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4.333333333333333,
+        "consistency": 4,
+        "fluency": 3.8333333333333335,
+        "meaning": 3.5,
+        "rating": 3.6666666666666665,
+        "storyness": 4
+      },
+      "story_sha256": "066ac8533cd5145913222402183d6e4c6b5552e56aefed9782207d613c53da0f"
+    },
+    {
+      "evaluation_id": "ec7ffb41-cc1b-4a09-bbc1-4b1ea2db740b",
+      "original_story_id": "ab2c4d2e-3985-41fc-b507-99e4e47af17a",
+      "type": "sent_5_random",
+      "n_raters": 6,
+      "means": {
+        "clearness": 2.5,
+        "consistency": 1.8333333333333333,
+        "fluency": 3.6666666666666665,
+        "meaning": 2.3333333333333335,
+        "rating": 2.6666666666666665,
+        "storyness": 3.1666666666666665
+      },
+      "story_sha256": "db5814738f7b72b9568df47ca065c79d738ac4ac0d85311f023b467c9241866f"
+    },
+    {
+      "evaluation_id": "f587c145-0834-4e8f-afda-6a92daae8427",
+      "original_story_id": "939b7740-48c3-421d-a006-a1e37341792d",
+      "type": "sent_5_random",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.2857142857142856,
+        "consistency": 3.142857142857143,
+        "fluency": 3.4285714285714284,
+        "meaning": 3.142857142857143,
+        "rating": 2.7142857142857144,
+        "storyness": 3.4285714285714284
+      },
+      "story_sha256": "3d3bee6127422a1dbcdf9dd3e8e55d2be22693d93f0519b696da6338d9ef3618"
+    },
+    {
+      "evaluation_id": "3ce0c885-7cc1-4c27-b398-d9abd632861c",
+      "original_story_id": "880109a7-5792-41ed-9b9a-7408480f4133",
+      "type": "sent_5_random",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.4285714285714284,
+        "consistency": 2.5714285714285716,
+        "fluency": 3.4285714285714284,
+        "meaning": 3.142857142857143,
+        "rating": 3.2857142857142856,
+        "storyness": 3.4285714285714284
+      },
+      "story_sha256": "4bfea11498d18bc5f5aa5dcc92f8b07046747bc2f9849ef500e49063ee939078"
+    },
+    {
+      "evaluation_id": "fe11b393-ca34-4604-bc3b-82cb1ad602ef",
+      "original_story_id": "6b7c302c-cc52-467c-9160-2b3b5792545b",
+      "type": "sent_5_same_setting",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.3333333333333335,
+        "consistency": 3.3333333333333335,
+        "fluency": 3.1666666666666665,
+        "meaning": 3.8333333333333335,
+        "rating": 3.5,
+        "storyness": 3.3333333333333335
+      },
+      "story_sha256": "2da3eddfa2d091f95d525df7c440ed2e4b1212a8c3149e3c854f5f7efcdbe8ec"
+    },
+    {
+      "evaluation_id": "e4192718-9e3a-4582-bf51-c7afa9fd15c4",
+      "original_story_id": "1cdef6d0-22bc-4454-a701-608cb97491dc",
+      "type": "sent_5_same_setting",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.1666666666666665,
+        "consistency": 3.1666666666666665,
+        "fluency": 3,
+        "meaning": 3.1666666666666665,
+        "rating": 3,
+        "storyness": 3.1666666666666665
+      },
+      "story_sha256": "05292e01a47832a806f89a587c420cab7e74dace31c9353f3ef263adfe404b12"
+    },
+    {
+      "evaluation_id": "d29ce343-1de6-406c-8eee-2c115b957c2b",
+      "original_story_id": "6b6b5cf1-766f-4a7b-ad5b-eb8002897492",
+      "type": "sent_5_same_setting",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.6666666666666665,
+        "consistency": 3.8333333333333335,
+        "fluency": 4.166666666666667,
+        "meaning": 3.8333333333333335,
+        "rating": 3.8333333333333335,
+        "storyness": 4.166666666666667
+      },
+      "story_sha256": "6894ba01f9f5f2a3d222a9610089221d9820a636b6aded44dbcf9693677b4651"
+    },
+    {
+      "evaluation_id": "64d6ef08-1ff5-4dde-9e2a-cff5d01144b7",
+      "original_story_id": "f12f4d6a-8a91-4f72-bf05-89cb40bf221e",
+      "type": "sent_5_same_setting",
+      "n_raters": 7,
+      "means": {
+        "clearness": 2.4285714285714284,
+        "consistency": 2.2857142857142856,
+        "fluency": 2.2857142857142856,
+        "meaning": 2.7142857142857144,
+        "rating": 2.857142857142857,
+        "storyness": 2.2857142857142856
+      },
+      "story_sha256": "a9fc279a87ca30969c7c36f6369c7ee929982a6ec1780e16d7c4c3eb0b0ecbb4"
+    },
+    {
+      "evaluation_id": "ed5cf929-5cdb-4cf6-9580-e2fed3133e14",
+      "original_story_id": "77311a05-51a8-49ac-b182-b66614d371c5",
+      "type": "sent_5_same_setting",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.8333333333333335,
+        "consistency": 3.5,
+        "fluency": 4,
+        "meaning": 3.5,
+        "rating": 3.6666666666666665,
+        "storyness": 3.8333333333333335
+      },
+      "story_sha256": "32152e0fb0a941f13f67e94ca40b7bce3a6e6c7001af910a898260151287d668"
+    },
+    {
+      "evaluation_id": "90fd2a4e-665e-4b4f-9f15-d92212001e62",
+      "original_story_id": "ebf5e038-24cb-4242-bd67-ea11a528875d",
+      "type": "sent_5_same_setting",
+      "n_raters": 6,
+      "means": {
+        "clearness": 4,
+        "consistency": 4.166666666666667,
+        "fluency": 4.166666666666667,
+        "meaning": 3.6666666666666665,
+        "rating": 3.8333333333333335,
+        "storyness": 3.8333333333333335
+      },
+      "story_sha256": "ce8aaf521f011b60c9cc1ea883d920c504cec885a7daffa92040282a68752cb4"
+    },
+    {
+      "evaluation_id": "57e6dabc-9d21-4ceb-a2a6-fb4c05fdfc66",
+      "original_story_id": "f33a78a7-ab64-44dd-a0e7-aa354c5f9344",
+      "type": "sent_5_same_setting",
+      "n_raters": 6,
+      "means": {
+        "clearness": 3.8333333333333335,
+        "consistency": 4.166666666666667,
+        "fluency": 4.166666666666667,
+        "meaning": 3.6666666666666665,
+        "rating": 4,
+        "storyness": 4
+      },
+      "story_sha256": "049f96c71dba04e645a05b01d07ea055c1b10a2502f5dee1e09339dea8564b99"
+    },
+    {
+      "evaluation_id": "9e97dc42-4f9a-4b38-8d5f-f6a396064feb",
+      "original_story_id": "da6eaf7c-1e2c-4f90-b443-015cdb812807",
+      "type": "sent_5_same_setting",
+      "n_raters": 7,
+      "means": {
+        "clearness": 4,
+        "consistency": 3.5714285714285716,
+        "fluency": 3.7142857142857144,
+        "meaning": 4.285714285714286,
+        "rating": 3.5714285714285716,
+        "storyness": 4.142857142857143
+      },
+      "story_sha256": "02494dd7866edc256c39eb85326e872e7713df174d9f32239e6e71cf0cb80294"
+    },
+    {
+      "evaluation_id": "41df5f1a-f06d-40da-996d-0586e40914ec",
+      "original_story_id": "3513b1f9-574b-4041-b87e-0cad9bf1df75",
+      "type": "sent_5_same_setting",
+      "n_raters": 7,
+      "means": {
+        "clearness": 2.857142857142857,
+        "consistency": 3.4285714285714284,
+        "fluency": 3.142857142857143,
+        "meaning": 3.142857142857143,
+        "rating": 3.4285714285714284,
+        "storyness": 4
+      },
+      "story_sha256": "0624c71b9f482c6369c7a884c801cd070120b63d3490687465a7a65b06b3b654"
+    },
+    {
+      "evaluation_id": "053a1caf-a34a-4ba7-a26b-c1fd234e4850",
+      "original_story_id": "9c72bcbb-ce65-4ae7-b1dc-73da75c98fd7",
+      "type": "sent_5_same_setting",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.2857142857142856,
+        "consistency": 3.5714285714285716,
+        "fluency": 3.857142857142857,
+        "meaning": 3.7142857142857144,
+        "rating": 3.2857142857142856,
+        "storyness": 3.2857142857142856
+      },
+      "story_sha256": "9657d648ad8a79c44b737c366e610947cecb3da01d5b04a2504507b40c710746"
+    },
+    {
+      "evaluation_id": "8fb93f8e-32ad-4d80-a638-0a15ede3ed82",
+      "original_story_id": "d9dd6d36-3ae6-4347-be57-91ed5f3db5ac",
+      "type": "random_order",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.7142857142857144,
+        "consistency": 3.4285714285714284,
+        "fluency": 3.142857142857143,
+        "meaning": 3.7142857142857144,
+        "rating": 3.2857142857142856,
+        "storyness": 3.142857142857143
+      },
+      "story_sha256": "924b28120fe2e9cef5ba0f0fed5c11e5757538fe8fa4b7e446876010a6c446a3"
+    },
+    {
+      "evaluation_id": "f6933720-f831-4dc7-94e6-b2fab2f14334",
+      "original_story_id": "66a0ee68-3944-4c18-a99e-3f5505aa31e7",
+      "type": "random_order",
+      "n_raters": 5,
+      "means": {
+        "clearness": 3.8,
+        "consistency": 3.8,
+        "fluency": 3.6,
+        "meaning": 4,
+        "rating": 3.4,
+        "storyness": 4
+      },
+      "story_sha256": "04aca520e3001770c86aba242605032582535e120ee7e647a6b71793bead11bf"
+    },
+    {
+      "evaluation_id": "702b67b5-3fe7-4616-aa5e-e1c07faf9740",
+      "original_story_id": "135f8376-31be-4d85-91aa-2e10beeecf52",
+      "type": "random_order",
+      "n_raters": 4,
+      "means": {
+        "clearness": 4.25,
+        "consistency": 4.25,
+        "fluency": 4.25,
+        "meaning": 3.5,
+        "rating": 3.75,
+        "storyness": 4
+      },
+      "story_sha256": "15bbdd3641fc40ad59e277516cbbbf29da5ce4041936d9a7aec4d468e9d19a1d"
+    },
+    {
+      "evaluation_id": "a64ef23b-1c26-4449-83fc-c1447effdfd8",
+      "original_story_id": "f64ac34f-d67f-4b18-bfb5-903c6bf763b7",
+      "type": "random_order",
+      "n_raters": 7,
+      "means": {
+        "clearness": 3.857142857142857,
+        "consistency": 4,
+        "fluency": 4,
+        "meaning": 4.285714285714286,
+        "rating": 4,
+        "storyness": 4.428571428571429
+      },
+      "story_sha256": "a07bd28888daa6aa7f322b9f22fe9b055476a5aaa0db6f8968ab1d2c2951fae9"
+    },
+    {
+      "evaluation_id": "96e53d93-4247-4064-a809-5a91ce89d64f",
+      "original_story_id": "520d3576-e79b-4bc2-8577-9c224e914bc1",
+      "type": "random_order",
+      "n_raters": 6,
+      "means": {
+        "clearness": 2.5,
+        "consistency": 2.8333333333333335,
+        "fluency": 2.8333333333333335,
+        "meaning": 2.5,
+        "rating": 2.6666666666666665,
+        "storyness": 3.1666666666666665
+      },
+      "story_sha256": "a1c03a8761ceefe60087fa9b2087a862459040791eb599aadfb2b8dedbafc3ef"
+    }
+  ],
+  "exact_rated_pair_candidates": [
+    {
+      "original_evaluation_id": "13358e9a-1ea1-4cb7-831e-2904108d185a",
+      "variant_evaluation_id": "b13dbc68-51ab-40b4-8341-417d05a52af3",
+      "original_story_id": "13358e9a-1ea1-4cb7-831e-2904108d185a",
+      "perturbation": "sent_5_random"
+    },
+    {
+      "original_evaluation_id": "074bb6d0-8fc5-4995-946d-b73253bdf082",
+      "variant_evaluation_id": "7fcf4382-bc3d-487a-9068-d1c0831aa4e0",
+      "original_story_id": "074bb6d0-8fc5-4995-946d-b73253bdf082",
+      "perturbation": "sent_5_random"
+    },
+    {
+      "original_evaluation_id": "f33a78a7-ab64-44dd-a0e7-aa354c5f9344",
+      "variant_evaluation_id": "57e6dabc-9d21-4ceb-a2a6-fb4c05fdfc66",
+      "original_story_id": "f33a78a7-ab64-44dd-a0e7-aa354c5f9344",
+      "perturbation": "sent_5_same_setting"
+    },
+    {
+      "original_evaluation_id": "9c72bcbb-ce65-4ae7-b1dc-73da75c98fd7",
+      "variant_evaluation_id": "053a1caf-a34a-4ba7-a26b-c1fd234e4850",
+      "original_story_id": "9c72bcbb-ce65-4ae7-b1dc-73da75c98fd7",
+      "perturbation": "sent_5_same_setting"
+    }
+  ]
+}

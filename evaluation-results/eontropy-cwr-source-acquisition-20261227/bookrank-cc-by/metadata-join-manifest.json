@@ -1,0 +1,15 @@
+{
+  "bookrank_dataset": "grynien/bookrank",
+  "bookrank_revision": "2b2180e62a49f4899330224e75e9fd7ff4bbcb5f",
+  "bookrank_url": "https://huggingface.co/datasets/grynien/bookrank/resolve/2b2180e62a49f4899330224e75e9fd7ff4bbcb5f/books.csv",
+  "books_sha256": "7788a1c46e7448f5a142f95a0a5a116132d330ebe89427137bf4ed5c463fddef",
+  "card_sha256": "920b91877784563e75b3e951d0c2459709f7a3a672b8236e88815b6c0cc2ad91",
+  "bookrank_license": "CC BY 4.0, credit BookRank (openbookrank.com); identifiers CC0",
+  "gutenberg_catalog_url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+  "gutenberg_catalog_sha256": "585d9527f0e569be358c8941a811431c62794e22773bbb8088c1c464073c2841",
+  "gutenberg_catalog_bytes": 21303820,
+  "source_scored_dated_through_1930": 286,
+  "exact_english_text_title_author_matches": 167,
+  "prior_folio_exact_overlaps": 18,
+  "limits": "Metadata only, not literary quality or CWR scores. First publication year from BookRank is preliminary; check actual PG edition/translation rights before use. No texts fetched or scores normalized. Avoid treating popularity as quality. Hold out prior works and authors."
+}

@@ -1,0 +1,98 @@
+{
+  "bookrank": {
+    "bookrank_id": "obr:work:the-story-of-doctor-dolittle",
+    "title": "The Story of Doctor Dolittle",
+    "author": "Hugh Lofting",
+    "year": "1920",
+    "score": "7.56",
+    "ratings": "75",
+    "confidence": "0.338",
+    "popularity_percentile": "73",
+    "category": "children",
+    "wikidata": "Q251604",
+    "openlibrary": "OL1449046W",
+    "pg_ids": [
+      "501"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  "gutenberg_id": "501",
+  "book_page": "https://www.gutenberg.org/ebooks/501",
+  "raw_url": "https://www.gutenberg.org/cache/epub/501/pg501.txt",
+  "retrieved_utc": "2026-12-27T21:16:01.509922+00:00",
+  "rights": "US public domain, exact official Project Gutenberg book page; BookRank reader reception CC BY4",
+  "official_metadata": {
+    "Author": [
+      "Lofting, Hugh, 1886-1947"
+    ],
+    "Author of introduction, etc.": [
+      "Walpole, Hugh, 1884-1941"
+    ],
+    "Title": [
+      "The Story of Doctor Dolittle"
+    ],
+    "Note": [
+      "Wikipedia page about this book: en.wikipedia.org/wiki/The_Story_of_Doctor_Dolittle"
+    ],
+    "Credits": [
+      "Produced by Emmy, MWS and the Online Distributed Proofreading Team at www.pgdp.net (This file was produced from images generously made available by The Internet Archive)"
+    ],
+    "Reading Level": [
+      "Reading ease score: 89.9 (6th grade). Easy to read."
+    ],
+    "Language": [
+      "English"
+    ],
+    "LoC Class": [
+      "PZ: Language and Literatures: Juvenile belles lettres"
+    ],
+    "Subject": [
+      "Fantasy literature",
+      "Animals -- Juvenile fiction",
+      "Human-animal communication -- Juvenile fiction"
+    ],
+    "Category": [
+      "Text"
+    ],
+    "eBook-No.": [
+      "501"
+    ],
+    "ISBN (HTML)": [
+      "979-8-238-00501-0"
+    ],
+    "Release Date": [
+      "Apr 1, 1996"
+    ],
+    "Last Update": [
+      "Aug 19, 2024"
+    ],
+    "Copyright": [
+      "Public domain in the USA."
+    ],
+    "Downloads": [
+      "3481 downloads in the last 30 days."
+    ]
+  },
+  "edition_year": "1923",
+  "edition_evidence": "Frederick A. Stokes 1920 title page; 11th printing April 2 1923; later foreword and transcriber notes excluded",
+  "source_sha256": "be531c434149cb3a162d0c0030de47de4766b624988ee752d350c4bcd2c87f77",
+  "clean_sha256": "77ad98549c26f2d5ffbf5a057fbf6d8249a4bd13351a53035f0028b86bc00dc6",
+  "raw_bytes": 173558,
+  "clean_words": 24795,
+  "clean_bytes": 136894,
+  "clean_transform": {
+    "start_end_body_lines_zero_based": [
+      248,
+      3422
+    ],
+    "start_marker": "_THE FIRST CHAPTER_",
+    "end_marker_exclusive": "[Illustration: THE END]",
+    "removed_illustration_and_picture_captions": true,
+    "collapsed_3plus_newlines": true
+  },
+  "split": "weak_train_candidate",
+  "supervision": "Reader population aggregate only. No CWR, module, expert or within-prompt preference label; no fitting or grading yet. Historical content retained."
+}

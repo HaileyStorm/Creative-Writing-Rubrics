@@ -1,0 +1,106 @@
+{
+  "bookrank": {
+    "bookrank_id": "obr:work:daddy-long-legs",
+    "title": "Daddy-Long-Legs",
+    "author": "Jean Webster",
+    "year": "1912",
+    "score": "7.83",
+    "ratings": "73",
+    "confidence": "0.332",
+    "popularity_percentile": "72",
+    "category": "young-adult",
+    "wikidata": "Q1156969",
+    "openlibrary": "OL4322177W",
+    "pg_ids": [
+      "157",
+      "40426",
+      "75857"
+    ],
+    "translation_metadata_marker": false,
+    "status": "candidate_pending_edition_and_dedupe_verification",
+    "prior_provenance_name_matches": [],
+    "prior_author_screen_pass": true
+  },
+  "gutenberg_id": "40426",
+  "book_page": "https://www.gutenberg.org/ebooks/40426",
+  "raw_url": "https://www.gutenberg.org/cache/epub/40426/pg40426.txt",
+  "retrieved_utc": "2026-12-27T21:16:01.152360+00:00",
+  "rights": "US public domain, exact official Project Gutenberg book page; BookRank reader reception CC BY4",
+  "official_metadata": {
+    "Author": [
+      "Webster, Jean, 1876-1916"
+    ],
+    "Title": [
+      "Daddy-Long-Legs"
+    ],
+    "Note": [
+      "Wikipedia page about this book: en.wikipedia.org/wiki/Daddy-Long-Legs_(novel)"
+    ],
+    "Credits": [
+      "Produced by Louise Hope, Bruce Albrecht and the Online Distributed Proofreading Team at www.pgdp.net"
+    ],
+    "Reading Level": [
+      "Reading ease score: 82.0 (6th grade). Easy to read."
+    ],
+    "Language": [
+      "English"
+    ],
+    "LoC Class": [
+      "PS: Language and Literatures: American and Canadian literature"
+    ],
+    "Subject": [
+      "Orphans -- Fiction",
+      "Boarding schools -- Fiction",
+      "Schools -- Fiction",
+      "Young women -- Fiction",
+      "Love stories",
+      "Bildungsromans",
+      "Epistolary fiction",
+      "Women authors -- Fiction",
+      "Philanthropists -- Fiction",
+      "Women college students -- Fiction",
+      "Universities and colleges -- Fiction",
+      "Letters -- Fiction"
+    ],
+    "Category": [
+      "Text"
+    ],
+    "eBook-No.": [
+      "40426"
+    ],
+    "ISBN (HTML)": [
+      "979-8-238-40426-4"
+    ],
+    "Release Date": [
+      "Aug 6, 2012"
+    ],
+    "Last Update": [
+      "Oct 23, 2024"
+    ],
+    "Copyright": [
+      "Public domain in the USA."
+    ],
+    "Downloads": [
+      "2101 downloads in the last 30 days."
+    ]
+  },
+  "edition_year": "1912",
+  "edition_evidence": "Copyright and publication October 1912; title page identifies novel (not play); advertisements excluded",
+  "source_sha256": "e8e03d5b23e10dc518578e39941051b0093acbf1f5f6090f5217e67be4041316",
+  "clean_sha256": "ced4e9d6d9c77d660802912ba524272ef97cb16ece45b1f04a7cb29b6d77967e",
+  "raw_bytes": 255791,
+  "clean_words": 37047,
+  "clean_bytes": 208087,
+  "clean_transform": {
+    "start_end_body_lines_zero_based": [
+      82,
+      5118
+    ],
+    "start_marker": "“BLUE WEDNESDAY”",
+    "end_marker_exclusive": "THE END",
+    "removed_illustration_and_picture_captions": true,
+    "collapsed_3plus_newlines": true
+  },
+  "split": "held_reader_reception",
+  "supervision": "Reader population aggregate only. No CWR, module, expert or within-prompt preference label; no fitting or grading yet. Historical content retained."
+}

@@ -1,0 +1,277 @@
+{
+  "source": "BookRank OpenData CC BY4 joined to exact US-public-domain source editions; see ../manifest.json",
+  "works": 9,
+  "authors": 7,
+  "words": 420225,
+  "raw_bytes": 2604986,
+  "split_counts": {
+    "held_reader_reception": 2,
+    "weak_train_candidate": 7
+  },
+  "held_authors": [
+    "Anne Brontë",
+    "Jean Webster"
+  ],
+  "records": [
+    {
+      "gutenberg_id": "767",
+      "bookrank": {
+        "bookrank_id": "obr:work:agnes-grey",
+        "title": "Agnes Grey",
+        "author": "Anne Brontë",
+        "year": "1847",
+        "score": "7.69",
+        "ratings": "121",
+        "confidence": "0.451",
+        "popularity_percentile": "80",
+        "category": "classics",
+        "wikidata": "",
+        "openlibrary": "OL2462427W",
+        "pg_ids": [
+          "767"
+        ],
+        "translation_metadata_marker": false,
+        "status": "candidate_pending_edition_and_dedupe_verification",
+        "prior_provenance_name_matches": [],
+        "prior_author_screen_pass": true
+      },
+      "edition_year": "1847",
+      "source_sha256": "c4069c6f61522720405a538168a599c0b314c9cfe685f1cd25c4f9809b77ee81",
+      "clean_sha256": "8ad329911ef386e6da1089aedc280ec03fe4ba60baeb772172e589930ce9a57a",
+      "clean_words": 67711,
+      "split": "held_reader_reception"
+    },
+    {
+      "gutenberg_id": "394",
+      "bookrank": {
+        "bookrank_id": "obr:work:cranford",
+        "title": "Cranford",
+        "author": "Elizabeth Cleghorn Gaskell",
+        "year": "1853",
+        "score": "7.73",
+        "ratings": "79",
+        "confidence": "0.35",
+        "popularity_percentile": "73",
+        "category": "classics",
+        "wikidata": "",
+        "openlibrary": "OL1103093W",
+        "pg_ids": [
+          "394",
+          "57539"
+        ],
+        "translation_metadata_marker": false,
+        "status": "candidate_pending_edition_and_dedupe_verification",
+        "prior_provenance_name_matches": [],
+        "prior_author_screen_pass": true
+      },
+      "edition_year": "1904",
+      "source_sha256": "3bb263075a97afd4058933534549f6176d881f7a9f74bb62eb52be26670e3cb0",
+      "clean_sha256": "4ab166a31b5b19b38c3e41be7b06a2f0347e88b07702966026dbd600922d5e2e",
+      "clean_words": 70487,
+      "split": "weak_train_candidate"
+    },
+    {
+      "gutenberg_id": "40426",
+      "bookrank": {
+        "bookrank_id": "obr:work:daddy-long-legs",
+        "title": "Daddy-Long-Legs",
+        "author": "Jean Webster",
+        "year": "1912",
+        "score": "7.83",
+        "ratings": "73",
+        "confidence": "0.332",
+        "popularity_percentile": "72",
+        "category": "young-adult",
+        "wikidata": "Q1156969",
+        "openlibrary": "OL4322177W",
+        "pg_ids": [
+          "157",
+          "40426",
+          "75857"
+        ],
+        "translation_metadata_marker": false,
+        "status": "candidate_pending_edition_and_dedupe_verification",
+        "prior_provenance_name_matches": [],
+        "prior_author_screen_pass": true
+      },
+      "edition_year": "1912",
+      "source_sha256": "e8e03d5b23e10dc518578e39941051b0093acbf1f5f6090f5217e67be4041316",
+      "clean_sha256": "ced4e9d6d9c77d660802912ba524272ef97cb16ece45b1f04a7cb29b6d77967e",
+      "clean_words": 37047,
+      "split": "held_reader_reception"
+    },
+    {
+      "gutenberg_id": "19810",
+      "bookrank": {
+        "bookrank_id": "obr:work:my-antonia",
+        "title": "My Ántonia",
+        "author": "Willa Cather",
+        "year": "1918",
+        "score": "7.63",
+        "ratings": "171",
+        "confidence": "0.538",
+        "popularity_percentile": "84",
+        "category": "classics",
+        "wikidata": "",
+        "openlibrary": "OL12791W",
+        "pg_ids": [
+          "242",
+          "19810"
+        ],
+        "translation_metadata_marker": false,
+        "status": "candidate_pending_edition_and_dedupe_verification",
+        "prior_provenance_name_matches": [],
+        "prior_author_screen_pass": true
+      },
+      "edition_year": "1918",
+      "source_sha256": "1d0e8fc74be8e4f47a5c938bc03e1f0548a85afee9e81acd4151ee11d8312d38",
+      "clean_sha256": "5bbe4bf89b04cfdbe9af509556d2860767b5588e7c227c2d330550f4369d5b28",
+      "clean_words": 81533,
+      "split": "weak_train_candidate"
+    },
+    {
+      "gutenberg_id": "69768",
+      "bookrank": {
+        "bookrank_id": "obr:work:the-bridge-of-san-luis-rey",
+        "title": "The Bridge of San Luis Rey",
+        "author": "Thornton Wilder",
+        "year": "1927",
+        "score": "7.87",
+        "ratings": "90",
+        "confidence": "0.38",
+        "popularity_percentile": "75",
+        "category": "historical-fiction",
+        "wikidata": "Q941462",
+        "openlibrary": "OL482894W",
+        "pg_ids": [
+          "69768"
+        ],
+        "translation_metadata_marker": false,
+        "status": "candidate_pending_edition_and_dedupe_verification",
+        "prior_provenance_name_matches": [],
+        "prior_author_screen_pass": true
+      },
+      "edition_year": "1927",
+      "source_sha256": "e61d740239c5aa4bfcf13eabfdc964c16e287161e82b331a30ea66b8a3231f88",
+      "clean_sha256": "cf8a6e7cfa22b47d98746a18163d162c59b4fc0bd24b12b5d80e2a58b50fd2df",
+      "clean_words": 32302,
+      "split": "weak_train_candidate"
+    },
+    {
+      "gutenberg_id": "14522",
+      "bookrank": {
+        "bookrank_id": "obr:work:the-canterville-ghost",
+        "title": "The Canterville Ghost",
+        "author": "Oscar Wilde",
+        "year": "1887",
+        "score": "7.61",
+        "ratings": "236",
+        "confidence": "0.616",
+        "popularity_percentile": "87",
+        "category": "classics",
+        "wikidata": "Q288020",
+        "openlibrary": "OL14877871W",
+        "pg_ids": [
+          "14522"
+        ],
+        "translation_metadata_marker": false,
+        "status": "candidate_pending_edition_and_dedupe_verification",
+        "prior_provenance_name_matches": [],
+        "prior_author_screen_pass": true
+      },
+      "edition_year": "1906",
+      "source_sha256": "e5e1e64fce9bb1c3b089314900d5e51753462154d23c268ce52b670190b07175",
+      "clean_sha256": "7534d60325d2a44ccd47abb42c02b814aa50b4fa89392334d890a2f3cbef6afa",
+      "clean_words": 11304,
+      "split": "weak_train_candidate"
+    },
+    {
+      "gutenberg_id": "902",
+      "bookrank": {
+        "bookrank_id": "obr:work:the-happy-prince-and-other-tales",
+        "title": "The Happy Prince and other tales",
+        "author": "Oscar Wilde",
+        "year": "1888",
+        "score": "7.83",
+        "ratings": "57",
+        "confidence": "0.279",
+        "popularity_percentile": "69",
+        "category": "classics",
+        "wikidata": "",
+        "openlibrary": "OL8269770W",
+        "pg_ids": [
+          "902",
+          "30120"
+        ],
+        "translation_metadata_marker": false,
+        "status": "candidate_pending_edition_and_dedupe_verification",
+        "prior_provenance_name_matches": [],
+        "prior_author_screen_pass": true
+      },
+      "edition_year": "1910",
+      "source_sha256": "77ae1b3c7be77aea82b1f935e531e53f4df43db572cbc14af39d6cd0d5ba50da",
+      "clean_sha256": "fb1af93ab43c113944943b7f80209f8bf050065f829c43c4aa631d87f3e09b61",
+      "clean_words": 16162,
+      "split": "weak_train_candidate"
+    },
+    {
+      "gutenberg_id": "26740",
+      "bookrank": {
+        "bookrank_id": "obr:work:the-picture-of-dorian-gray",
+        "title": "The Picture of Dorian Gray",
+        "author": "Oscar Wilde",
+        "year": "1891",
+        "score": "8.06",
+        "ratings": "3215",
+        "confidence": "0.956",
+        "popularity_percentile": "100",
+        "category": "classics",
+        "wikidata": "Q82464",
+        "openlibrary": "OL8193416W",
+        "pg_ids": [
+          "174",
+          "4078",
+          "26740"
+        ],
+        "translation_metadata_marker": false,
+        "status": "candidate_pending_edition_and_dedupe_verification",
+        "prior_provenance_name_matches": [],
+        "prior_author_screen_pass": true
+      },
+      "edition_year": "1916",
+      "source_sha256": "2f3cc14f1bf13e3e16300ea445762f53a7a73c270fa8163174ef26173890bac7",
+      "clean_sha256": "442b1b9248df4b040bfccb29718f46d1cab4d2e757144c7c7fbeac1983fbabea",
+      "clean_words": 78884,
+      "split": "weak_train_candidate"
+    },
+    {
+      "gutenberg_id": "501",
+      "bookrank": {
+        "bookrank_id": "obr:work:the-story-of-doctor-dolittle",
+        "title": "The Story of Doctor Dolittle",
+        "author": "Hugh Lofting",
+        "year": "1920",
+        "score": "7.56",
+        "ratings": "75",
+        "confidence": "0.338",
+        "popularity_percentile": "73",
+        "category": "children",
+        "wikidata": "Q251604",
+        "openlibrary": "OL1449046W",
+        "pg_ids": [
+          "501"
+        ],
+        "translation_metadata_marker": false,
+        "status": "candidate_pending_edition_and_dedupe_verification",
+        "prior_provenance_name_matches": [],
+        "prior_author_screen_pass": true
+      },
+      "edition_year": "1923",
+      "source_sha256": "be531c434149cb3a162d0c0030de47de4766b624988ee752d350c4bcd2c87f77",
+      "clean_sha256": "77ad98549c26f2d5ffbf5a057fbf6d8249a4bd13351a53035f0028b86bc00dc6",
+      "clean_words": 24795,
+      "split": "weak_train_candidate"
+    }
+  ],
+  "notes": "Bounded conservative stage. Excluded all prior provenance name matches, translation ambiguity, post-1930 printings, later editions with reused old copyright, and all unspecified edition dates. Robinson Crusoe potentially abridged, not staged. No fits or new grades."
+}

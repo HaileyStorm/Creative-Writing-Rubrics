@@ -1,0 +1,14 @@
+{
+  "revision": "a87bcc9202b657aeb1d5e848d04f5510fc6186b5",
+  "licence": "CC-BY-NC-4.0 per ACL paper ethics statement",
+  "annotation_rows": 250,
+  "open_model_standalone_exact_title_joins": 36,
+  "title_based_GLMS_excluded": 14,
+  "min_words": 4219,
+  "median_words": 5686.0,
+  "max_words": 8260,
+  "min_raw_overall": 1.0,
+  "max_raw_overall": 4.5,
+  "role": "NC research candidate ONLY; no CWR conversion, no grading or fitting, review license scope before use",
+  "archive_sha256": "1f0fd59912d0fddaf7b1ecdd0b303d971dad55ee3044cbea46378887823e15e3"
+}

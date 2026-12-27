@@ -1,0 +1,1 @@
+Third-party source-derived data in this subdirectory: CC-BY-SA-4.0. See ../README.md for attribution, license link, original source and limits. CWR repo license does not relicense third-party data.
