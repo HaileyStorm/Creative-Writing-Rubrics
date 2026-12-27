@@ -76,6 +76,31 @@ once; larger groups contribute more pairs. Singleton items still count
 toward score distributions and drift. If no shared pair survives,
 alignment is null. Omit groups only when all items are comparable.
 
+## Could missing grades change the stable margin?
+
+Set `missing_bounds=True` on either helper. With several methods, read
+`missing_bounds` inside each method's `available` report. The common
+subset already has complete scores. In the example above:
+
+```python
+bounded = compare_repeat_methods(
+    first, second, {"A": 1, "B": 2, "C": 3},
+    score_bounds={"full": (0, 2), "partial": (1, 7)}, missing_bounds=True,
+)
+limits = bounded["methods"]["partial"]["available"]["missing_bounds"]
+assert limits["strict_reference_pairs"] == 3 and limits["incomplete_pairs"] == 2
+assert (limits["net_stable_low"], limits["net_stable_high"]) == (1/3, 1)
+```
+
+The partial method was right twice on A versus B. It ranked C correctly
+against both on the first reading, so neither missing comparison can
+be wrong twice. Both could still lose their correct order on repeat.
+The denominator includes every strict reference pair within groups,
+using shared readers when requested. With none, both limits are null.
+These are conservative limits, not confidence intervals or imputed
+scores. Each pair considers the declared scale endpoints separately;
+the extreme choices need not be possible together for the same item.
+
 ## Did the same readers rate both texts?
 
 By default each reference is one number. With uneven reader coverage,

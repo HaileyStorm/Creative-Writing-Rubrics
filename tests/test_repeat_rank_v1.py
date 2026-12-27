@@ -11,6 +11,23 @@ from hbqrs.repeat_rank_v1 import (
 )
 
 
+def test_missing_bounds_respect_known_ties_and_shared_reader_support():
+    # A beats B on the shared reader. A and C already tie on pass one.
+    # B and C have no shared reader. D belongs to another group.
+    ref = {"A": {"x": 4, "y": 1}, "B": {"x": 3}, "C": {"y": 2}, "D": {"x": 5}}
+    first = {"A": 1, "B": 0, "C": 1, "D": 0}
+    second = dict(first, A=None, C=None)
+    report = compare_repeat_methods(
+        {"partial": first, "full": first}, {"partial": second, "full": first}, ref,
+        score_bounds={"partial": (0, 1), "full": (0, 1)}, shared_readers=True,
+        groups=dict(A="one", B="one", C="one", D="two"), missing_bounds=True,
+    )
+    available = report["methods"]["partial"]["available"]
+    assert available["net_stable"] is None
+    assert available["missing_bounds"] == dict(
+        strict_reference_pairs=2, incomplete_pairs=2, net_stable_low=0, net_stable_high=.5)
+
+
 def test_competitor_coverage_cannot_hide_errors_or_create_cross_group_pairs():
     reference = dict(a=1, b=2, c=3, d=4)
     scores = {"full": dict(a=1, b=2, c=4, d=3), "partial": dict(a=0, b=1, c=0, d=1)}
