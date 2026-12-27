@@ -84,6 +84,52 @@ available representation. It overlaps the rating counts. An independent
 byte-offset check matched all 97 certified quotes across the 20 scored
 holistic responses, including those without an HBQ counterpart.
 
+## Did the two novellas receive different judgments?
+
+Both holistic ratings hit 7/7 and both compact overall ratings hit
+5/5. The compact dimensions differed on three of six comparisons:
+two 4 versus 5, one 5 versus 4. The other three tied at 5. Even
+though both overall scales saturated, individual questions still
+distinguished the books. There is no human ordering to decide which
+differences were useful. Neither full rubric bank was complete.
+
+| Cycle 0, full text | Available / 219 by work | Matched | Both binary | YES in both | NO in both | Opposite |
+|---|---:|---:|---:|---:|---:|---:|
+| Original strict | 104 / 43 | 16 | 14 | 14 | 0 | 0 |
+| Including CRLF projections | 203 / 203 | 195 | 166 | 152 | 2 | 12 |
+| Projected, excluding reordered packet | 195 / 195 | 187 | 158 | 146 | 2 | 10 |
+
+None of the four overall ratings passed original strict admission.
+Of 195 matched projected questions, another 15 were inapplicable twice
+and eight unassessable twice. Six had different states involving
+applicability. Eight questions were present only for each respective
+book and eight absent from both. Packet 22 returned its last question
+first on both books. All eight IDs were unique and the original and
+projected verdicts agreed. The main comparison joins by ID; the last
+row drops that entire packet from both books.
+
+### Did the differences persist when one book was reread?
+
+Hold the second book's initial answers fixed. For the first book's
+early repeat, 48 projected questions were available across all three
+readings. Of 37 binary throughout, one distinguished the books twice
+and 36 tied twice. Under strict admission just eight matched and seven
+were binary, all ties.
+
+For the separate later repeat, 139 projected questions matched and
+121 were binary throughout. Nine distinctions persisted, one became
+a tie and 111 tied twice. None appeared or reversed. The later runtime
+and transport differed. Neither repeat covers the second book or the
+overall comparators. Do not pool the two checks or count unchanged
+answers on the fixed side as evidence of repeatability.
+
+Run [discrimination.py](discrimination.py) with `GROUNDING_CAPACITY_PREFIX
+RETAINED_COPY` for the [counts](discrimination.json). It checks the
+historical packet bindings and reuses the saved tail comparison below.
+A separate join from original verdicts reproduced all three cross-book
+tables. These are dependent questions on just two works, not a whole-book
+score or population estimate.
+
 ## Did the same findings recur on the full novella?
 
 Every matched verdict repeated in the early Sol packets for one novella,

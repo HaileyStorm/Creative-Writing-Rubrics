@@ -1380,6 +1380,14 @@ holistic ratings. With just two citations drawn from each response
 pool the common four cases gave 8.9% versus 10.0%; the gap could reverse
 on omission. No strict matched comparison or human quality inference.
 
+**[Two full novellas](../hbq-longform-representation-supplement-v1/README.md#did-the-two-novellas-receive-different-judgments).**
+Both overall comparators tied at ceiling under exploratory CRLF admission.
+Three of six compact dimensions and 12 of 166 matched binary rubric
+answers differed. Nine of ten available distinctions persisted on a later
+rereading of one book with the other held fixed. Strict admission left
+14 binary pairs, all tied, and no overall ratings. No full rubric scores,
+matched comparator repeats or human ordering.
+
 **Long-form context changes what can be assessed.** On [two novellas
 with six dependency cases](../hbq-longform-representation-supplement-v1/README.md#does-a-rating-mean-the-original-dependency-was-assessable),
 the holistic judge rated all six matched anchored maps and four of six

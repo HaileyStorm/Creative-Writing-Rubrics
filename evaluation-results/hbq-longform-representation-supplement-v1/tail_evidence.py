@@ -43,7 +43,7 @@ def relation(a,b):
     return "disjoint"
 
 
-def analyze(copy, prefix, narrative):
+def analyze(copy, prefix, narrative, *, matched=None):
     raw = narrative.read_bytes()
     shared_no = Counter()
     citations = [dict(),dict()]
@@ -92,6 +92,8 @@ def analyze(copy, prefix, narrative):
                 for k,(t,y) in rows.items() if t=="YES"
                 if any(2*(min(b,d)-max(a,c)) >= max(b,d)-min(a,c) for a,b in x for c,d in y)}
     first, later = map(links,citations)
+    if matched is not None:
+        matched.update({q:(citations[0][q][0],citations[1][q][0]) for q in questions})
     return dict(packets=len(report["pairs"]),matched=len(questions),quotes=quotes,transitions=totals,
                 linked_no=[len({q for q,_ in z}) for z in (first,later)],
                 no_yes_links=[len(first),len(later)], repeated_links=len(first & later),

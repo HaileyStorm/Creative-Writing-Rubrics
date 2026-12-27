@@ -1,0 +1,116 @@
+{
+  "dimension_pairs": {
+    "4->5": 2,
+    "5->4": 1,
+    "5->5": 3
+  },
+  "excluding_reordered": {
+    "both_binary": 158,
+    "matched": 187,
+    "missing_both": 16,
+    "only_first": 8,
+    "only_second": 8,
+    "opposed": 10,
+    "states": {
+      "CANNOT_ASSESS->CANNOT_ASSESS": 8,
+      "CANNOT_ASSESS->NOT_APPLICABLE": 2,
+      "NO->NO": 2,
+      "NO->YES": 8,
+      "NOT_APPLICABLE->NOT_APPLICABLE": 15,
+      "YES->NO": 2,
+      "YES->NOT_APPLICABLE": 4,
+      "YES->YES": 146
+    }
+  },
+  "overall": {
+    "compact": {
+      "5": 2
+    },
+    "holistic": {
+      "7": 2
+    }
+  },
+  "profile": "a781feea1f5ccf80c8dfad63fe78ca0b5187c81b632eaa924588110d130130e5",
+  "projected": {
+    "across": {
+      "both_binary": 166,
+      "matched": 195,
+      "missing_both": 8,
+      "only_first": 8,
+      "only_second": 8,
+      "opposed": 12,
+      "states": {
+        "CANNOT_ASSESS->CANNOT_ASSESS": 8,
+        "CANNOT_ASSESS->NOT_APPLICABLE": 2,
+        "NO->NO": 2,
+        "NO->YES": 8,
+        "NOT_APPLICABLE->NOT_APPLICABLE": 15,
+        "YES->NO": 4,
+        "YES->NOT_APPLICABLE": 4,
+        "YES->YES": 152
+      }
+    },
+    "available": [
+      203,
+      203
+    ],
+    "early_repeat": {
+      "all_state_changes": {},
+      "binary": 37,
+      "distinctions": {
+        "persistent": 1,
+        "tied": 36
+      },
+      "first_opposed": 1,
+      "matched": 48,
+      "repeat_opposed": 1
+    },
+    "late_repeat": {
+      "all_state_changes": {
+        "NO->YES": 1,
+        "NOT_APPLICABLE->CANNOT_ASSESS": 2,
+        "NOT_APPLICABLE->NO": 1,
+        "YES->NOT_APPLICABLE": 3
+      },
+      "binary": 121,
+      "distinctions": {
+        "lost": 1,
+        "persistent": 9,
+        "tied": 111
+      },
+      "first_opposed": 10,
+      "matched": 139,
+      "repeat_opposed": 9
+    }
+  },
+  "reordered_packets": 2,
+  "strict": {
+    "across": {
+      "both_binary": 14,
+      "matched": 16,
+      "missing_both": 88,
+      "only_first": 88,
+      "only_second": 27,
+      "opposed": 0,
+      "states": {
+        "NOT_APPLICABLE->NOT_APPLICABLE": 2,
+        "YES->YES": 14
+      }
+    },
+    "available": [
+      104,
+      43
+    ],
+    "early_repeat": {
+      "all_state_changes": {},
+      "binary": 7,
+      "distinctions": {
+        "tied": 7
+      },
+      "first_opposed": 0,
+      "matched": 8,
+      "repeat_opposed": 0
+    }
+  },
+  "strict_comparators": 0
+}
