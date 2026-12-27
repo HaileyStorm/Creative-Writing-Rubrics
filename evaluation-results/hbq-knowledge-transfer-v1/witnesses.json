@@ -1,0 +1,19 @@
+{
+  "general": {
+    "CANNOT_ASSESS_use_and_other_fragment": 7,
+    "CANNOT_ASSESS_use_only": 9,
+    "absent_repeat_different": 1,
+    "absent_repeat_same": 7,
+    "absent_swap_different": 1,
+    "absent_swap_same": 7,
+    "dated_repeat_same": 16,
+    "dated_swap_same": 16
+  },
+  "linked": {
+    "CANNOT_ASSESS_use_only": 16,
+    "absent_repeat_same": 8,
+    "absent_swap_same": 8,
+    "dated_repeat_same": 16,
+    "dated_swap_same": 16
+  }
+}

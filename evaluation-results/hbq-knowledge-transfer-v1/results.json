@@ -1,0 +1,1446 @@
+{
+  "plan": "9871a1095782ed01cd5662c48b949f43c0b1a454e4ce8ba7ee2a5692a67d14dd",
+  "rows": [
+    {
+      "prompt_sha256": "01c3e0f9d859d89a48c5294546b36fb1d62e404aaadd161dce0d96add18b60f5",
+      "scores": {
+        "first": 0,
+        "second": 1,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        1,
+        2,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "06a0a412d4e6af0d123c76d3aab670254630af781ee9a75c0028674218eb8d00",
+      "scores": {
+        "first": 5,
+        "second": 1,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "08634048af13befd12ae1f2603973ac437122623c44a7920b0e88ab1dc412abc",
+      "scores": {
+        "first": 1,
+        "second": 4,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "0d31f83aee87cafef445b0ceeb1af66bad9dc5a38be87b4743889df7b57f6fa5",
+      "scores": {
+        "first": 4,
+        "second": 6,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        2,
+        2,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "0eebf923f90754968a9bf2f66d370c1094de6b72583cbfc5cd3db674db3c6ad9",
+      "scores": {
+        "first": 1,
+        "second": 4,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "127d6307662c9ea669d6a1ec38fd1240dfdb856f204bbbb60bb48459e9e9932d",
+      "scores": {
+        "first": 4,
+        "second": 1,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "1a3aac0af1f1e75770a62c2f4e02b2b6af49804f63cefc49a231e777de955104",
+      "scores": {
+        "first": 1,
+        "second": 4,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "1d8e0fd800248db1892c2f652efde13eb33acb6c3acb6945ac59b1bcd2b119b9",
+      "scores": {
+        "first": 0,
+        "second": 6,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        0,
+        2,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "20c7b28726b08696a0ed83caf049f98a7f1508902219c34aa3299cdd24261836",
+      "scores": {
+        "first": 2,
+        "second": 6,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "235681959307abb056891fc7b124dc21cc46e5849aef4530a98dcc2ee10241a2",
+      "scores": {
+        "first": 1,
+        "second": 4,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "2dcec31423137e0d1208181590409d9ed30b4ed1dfb2da88235ff13f02506107",
+      "scores": {
+        "first": 1,
+        "second": 5,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "3d8abada8ce9adf8f38517a71cba6e7dd72a40475ad9dcc83d351aefc31b83e9",
+      "scores": {
+        "first": 1,
+        "second": 4,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "406cbd094c12fdb14758798521248b0d6312c9d08e19ff650c7e4aeb5fec163e",
+      "scores": {
+        "first": 3,
+        "second": 6,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "4bed7042710a5854a5228ccf170f1c2414684211dbf11e292d1220efea7202ed",
+      "scores": {
+        "first": 2,
+        "second": 6,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "4ee0ee47fcdd0fb6cfddf22c86916606fe4856594ca5b49d3a5662767fc80e03",
+      "scores": {
+        "first": 6,
+        "second": 3,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "527f7904972fcc164902dd3a6dadb692ec43ea39b5a4836dbdb1d188091df7e1",
+      "scores": {
+        "first": 2,
+        "second": 6,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "549740f3aff35b99af75b0d5cced84b1ba1072a5ecf7023cbdd186f82937e2cf",
+      "scores": {
+        "first": 3,
+        "second": 6,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "54ce6c49e109d2898edd1b5fc5b3b370ca78d4a3a124e4a0ee18a1d0d0e45a67",
+      "scores": {
+        "first": 1,
+        "second": 0,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        3,
+        2,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "554df1b97d17f0fef994e39e7763629dbab9c1c2975beffb425613003a47998d",
+      "scores": {
+        "first": 0,
+        "second": 5,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        3,
+        2,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "5613ab0f35e9033427237a271de9bbc0868cc4f4b1644cdc8ef02d3770f0dfc3",
+      "scores": {
+        "first": 1,
+        "second": 4,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "5841e48fc3b99820ef88da16e389371f1f9854eb4f7c41ae7447010dc39350c7",
+      "scores": {
+        "first": 4,
+        "second": 1,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "5b37fa0be547938a47cf8e1efdae0cd87036f903f4512bb1712b25e9586a4ebe",
+      "scores": {
+        "first": 4,
+        "second": 0,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        1,
+        2,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "654d33899b7bf794629cfa8c5ccd6d7bc9f0d590dc88517bfb83ab79994af578",
+      "scores": {
+        "first": 1,
+        "second": 5,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "6910490292db5bdf172582b56875556acd4e0f32348c9bfb9bfa25d290e4976e",
+      "scores": {
+        "first": 3,
+        "second": 4,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        2,
+        2,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "69f1ac23770f96b8b7c9001fc8f43c1e2235a6b702b8479246c3df4e5e391de7",
+      "scores": {
+        "first": 5,
+        "second": 1,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "6fdc767a5272c229420513a34258a67ff362e8b201cd62ed06d82e913a4402ed",
+      "scores": {
+        "first": 1,
+        "second": 5,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "76f7ed09896280c49eb5201c478ce3f9ffb09c210494d3b92294a27e08f09d1d",
+      "scores": {
+        "first": 4,
+        "second": 5,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        3,
+        2,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "85e9d729138e79d7b7aea97ba29760bad788792cede1b7306e0159e54b2ea16e",
+      "scores": {
+        "first": 2,
+        "second": 0,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        0,
+        2,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "86d91ee1219214061bb8930da68c254223ecf03f3d2ef6cab7445bda3a5bba47",
+      "scores": {
+        "first": 0,
+        "second": 3,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        2,
+        2,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "8b44683467978784ed099e5e3be684f5aac114c32d56289b69778f421d6593eb",
+      "scores": {
+        "first": 6,
+        "second": 2,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "9c6dbe8cd2c265c04f9b221dd11b8ab8ae7e7d1a68e7b6e88a7e02bc913f5610",
+      "scores": {
+        "first": 2,
+        "second": 6,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "a099b7d6a640c086e492624b7e108ebaf29c3d9e770dcc9f8847cafe20e21967",
+      "scores": {
+        "first": 1,
+        "second": 0,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        1,
+        2,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "a2801e0ec426f0b569ee1edc0ead87cbb9c8e33e29f3c46853e6fe2b1c0fe769",
+      "scores": {
+        "first": 0,
+        "second": 6,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        2,
+        2,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "a967940d8c8f4cbe11da9bacdde074acd745201c58324a88aff0df61993128ad",
+      "scores": {
+        "first": 6,
+        "second": 0,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        0,
+        2,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "ba307a9958bf1861c6ea3247c0d768098abb3ec4515e3cf41d3a9f91d024e574",
+      "scores": {
+        "first": 3,
+        "second": 6,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "ce5a4ecb71c78e84963c60a72b0296bff485c5b928e662e3e0541eb1ab220811",
+      "scores": {
+        "first": 0,
+        "second": 4,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        1,
+        2,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "d8a73100f237d3c9ad371dfec6d485d0ac08612ced291a6c474e4a5ebdd2132e",
+      "scores": {
+        "first": 1,
+        "second": 5,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "dc34d1396569ac3f15b378fefd20a94cc03779127cb31519a282cae957719a13",
+      "scores": {
+        "first": 1,
+        "second": 5,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "dc7f8a7f3abac57a043b30d5efc6b6e9a88b47ea283a0aa6e03748707621fdff",
+      "scores": {
+        "first": 3,
+        "second": 6,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "dfe8ca7a1376b4cc93de7a447a84ca98efe361b860639dd7bb78393916cdfda9",
+      "scores": {
+        "first": 0,
+        "second": 2,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        0,
+        2,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "e01d3a685ce5fd6b4900e04e87a8b86c28ca51f32f1590ec233dd8a7e5c86db9",
+      "scores": {
+        "first": 6,
+        "second": 2,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "e1b566e344a0b4721a03ca6db35d5361c222b3b1e6a2aab9d98dc3d69ae645b7",
+      "scores": {
+        "first": 3,
+        "second": 6,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "e4d0b1a1dd45651ce6353e778189305fec81ceaf1225eccf62790fe0adba7f71",
+      "scores": {
+        "first": 6,
+        "second": 3,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "f02da9bb4c5a1f8ddda194d3ea340a6640e31281d29cac291a56c16e944bd00e",
+      "scores": {
+        "first": 2,
+        "second": 6,
+        "verdict": "YES"
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "f1ddaa7fb669259017b75b863e55342dc833969282ec1d6c30a42c7ee70842ae",
+      "scores": {
+        "first": 2,
+        "second": 6,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "fa877ea586edca51a4447ace3ce0721f49d7475e93edf141e12c29c0e8519110",
+      "scores": {
+        "first": 0,
+        "second": 1,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        0,
+        3,
+        2,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "fb15de344c8646e26a77b6793b4d9955ec46fd5c4c5dd6eda70fe8fe55b69712",
+      "scores": {
+        "first": 1,
+        "second": 5,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "fc805c931a98c445e7afac075c4fd1f7b4019c1f3ffc255e2110348f24e17780",
+      "scores": {
+        "first": 3,
+        "second": 6,
+        "verdict": "NO"
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "01c3e0f9d859d89a48c5294546b36fb1d62e404aaadd161dce0d96add18b60f5",
+      "scores": {
+        "first": 0,
+        "second": 1,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        1,
+        2,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "06a0a412d4e6af0d123c76d3aab670254630af781ee9a75c0028674218eb8d00",
+      "scores": {
+        "first": 5,
+        "second": 1,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "08634048af13befd12ae1f2603973ac437122623c44a7920b0e88ab1dc412abc",
+      "scores": {
+        "first": 1,
+        "second": 4,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "0d31f83aee87cafef445b0ceeb1af66bad9dc5a38be87b4743889df7b57f6fa5",
+      "scores": {
+        "first": 4,
+        "second": 6,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        2,
+        2,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "0eebf923f90754968a9bf2f66d370c1094de6b72583cbfc5cd3db674db3c6ad9",
+      "scores": {
+        "first": 1,
+        "second": 4,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "127d6307662c9ea669d6a1ec38fd1240dfdb856f204bbbb60bb48459e9e9932d",
+      "scores": {
+        "first": 4,
+        "second": 1,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "1a3aac0af1f1e75770a62c2f4e02b2b6af49804f63cefc49a231e777de955104",
+      "scores": {
+        "first": 1,
+        "second": 4,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "1d8e0fd800248db1892c2f652efde13eb33acb6c3acb6945ac59b1bcd2b119b9",
+      "scores": {
+        "first": 0,
+        "second": 6,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        0,
+        2,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "20c7b28726b08696a0ed83caf049f98a7f1508902219c34aa3299cdd24261836",
+      "scores": {
+        "first": 2,
+        "second": 6,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "235681959307abb056891fc7b124dc21cc46e5849aef4530a98dcc2ee10241a2",
+      "scores": {
+        "first": 1,
+        "second": 4,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "2dcec31423137e0d1208181590409d9ed30b4ed1dfb2da88235ff13f02506107",
+      "scores": {
+        "first": 1,
+        "second": 5,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "3d8abada8ce9adf8f38517a71cba6e7dd72a40475ad9dcc83d351aefc31b83e9",
+      "scores": {
+        "first": 1,
+        "second": 4,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "406cbd094c12fdb14758798521248b0d6312c9d08e19ff650c7e4aeb5fec163e",
+      "scores": {
+        "first": 3,
+        "second": 6,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "4bed7042710a5854a5228ccf170f1c2414684211dbf11e292d1220efea7202ed",
+      "scores": {
+        "first": 2,
+        "second": 6,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "4ee0ee47fcdd0fb6cfddf22c86916606fe4856594ca5b49d3a5662767fc80e03",
+      "scores": {
+        "first": 6,
+        "second": 3,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "527f7904972fcc164902dd3a6dadb692ec43ea39b5a4836dbdb1d188091df7e1",
+      "scores": {
+        "first": 2,
+        "second": 6,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "549740f3aff35b99af75b0d5cced84b1ba1072a5ecf7023cbdd186f82937e2cf",
+      "scores": {
+        "first": 3,
+        "second": 6,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "54ce6c49e109d2898edd1b5fc5b3b370ca78d4a3a124e4a0ee18a1d0d0e45a67",
+      "scores": {
+        "first": 1,
+        "second": 4,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        3,
+        2,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "554df1b97d17f0fef994e39e7763629dbab9c1c2975beffb425613003a47998d",
+      "scores": {
+        "first": 0,
+        "second": 5,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        3,
+        2,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "5613ab0f35e9033427237a271de9bbc0868cc4f4b1644cdc8ef02d3770f0dfc3",
+      "scores": {
+        "first": 1,
+        "second": 4,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "5841e48fc3b99820ef88da16e389371f1f9854eb4f7c41ae7447010dc39350c7",
+      "scores": {
+        "first": 4,
+        "second": 1,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "5b37fa0be547938a47cf8e1efdae0cd87036f903f4512bb1712b25e9586a4ebe",
+      "scores": {
+        "first": 4,
+        "second": 0,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        1,
+        2,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "654d33899b7bf794629cfa8c5ccd6d7bc9f0d590dc88517bfb83ab79994af578",
+      "scores": {
+        "first": 1,
+        "second": 5,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "6910490292db5bdf172582b56875556acd4e0f32348c9bfb9bfa25d290e4976e",
+      "scores": {
+        "first": 3,
+        "second": 4,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        2,
+        2,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "69f1ac23770f96b8b7c9001fc8f43c1e2235a6b702b8479246c3df4e5e391de7",
+      "scores": {
+        "first": 5,
+        "second": 1,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "6fdc767a5272c229420513a34258a67ff362e8b201cd62ed06d82e913a4402ed",
+      "scores": {
+        "first": 1,
+        "second": 5,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "76f7ed09896280c49eb5201c478ce3f9ffb09c210494d3b92294a27e08f09d1d",
+      "scores": {
+        "first": 4,
+        "second": 5,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        3,
+        2,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "85e9d729138e79d7b7aea97ba29760bad788792cede1b7306e0159e54b2ea16e",
+      "scores": {
+        "first": 2,
+        "second": 0,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        0,
+        2,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "86d91ee1219214061bb8930da68c254223ecf03f3d2ef6cab7445bda3a5bba47",
+      "scores": {
+        "first": 0,
+        "second": 3,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        2,
+        2,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "8b44683467978784ed099e5e3be684f5aac114c32d56289b69778f421d6593eb",
+      "scores": {
+        "first": 6,
+        "second": 2,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "9c6dbe8cd2c265c04f9b221dd11b8ab8ae7e7d1a68e7b6e88a7e02bc913f5610",
+      "scores": {
+        "first": 2,
+        "second": 6,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "a099b7d6a640c086e492624b7e108ebaf29c3d9e770dcc9f8847cafe20e21967",
+      "scores": {
+        "first": 1,
+        "second": 0,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        1,
+        2,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "a2801e0ec426f0b569ee1edc0ead87cbb9c8e33e29f3c46853e6fe2b1c0fe769",
+      "scores": {
+        "first": 0,
+        "second": 6,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        2,
+        2,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "a967940d8c8f4cbe11da9bacdde074acd745201c58324a88aff0df61993128ad",
+      "scores": {
+        "first": 6,
+        "second": 0,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        0,
+        2,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "ba307a9958bf1861c6ea3247c0d768098abb3ec4515e3cf41d3a9f91d024e574",
+      "scores": {
+        "first": 3,
+        "second": 6,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "ce5a4ecb71c78e84963c60a72b0296bff485c5b928e662e3e0541eb1ab220811",
+      "scores": {
+        "first": 0,
+        "second": 4,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        1,
+        2,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "d8a73100f237d3c9ad371dfec6d485d0ac08612ced291a6c474e4a5ebdd2132e",
+      "scores": {
+        "first": 1,
+        "second": 5,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "dc34d1396569ac3f15b378fefd20a94cc03779127cb31519a282cae957719a13",
+      "scores": {
+        "first": 1,
+        "second": 5,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "dc7f8a7f3abac57a043b30d5efc6b6e9a88b47ea283a0aa6e03748707621fdff",
+      "scores": {
+        "first": 3,
+        "second": 6,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        1,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "dfe8ca7a1376b4cc93de7a447a84ca98efe361b860639dd7bb78393916cdfda9",
+      "scores": {
+        "first": 0,
+        "second": 2,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        0,
+        2,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "e01d3a685ce5fd6b4900e04e87a8b86c28ca51f32f1590ec233dd8a7e5c86db9",
+      "scores": {
+        "first": 6,
+        "second": 2,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "e1b566e344a0b4721a03ca6db35d5361c222b3b1e6a2aab9d98dc3d69ae645b7",
+      "scores": {
+        "first": 3,
+        "second": 6,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "e4d0b1a1dd45651ce6353e778189305fec81ceaf1225eccf62790fe0adba7f71",
+      "scores": {
+        "first": 6,
+        "second": 3,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "f02da9bb4c5a1f8ddda194d3ea340a6640e31281d29cac291a56c16e944bd00e",
+      "scores": {
+        "first": 2,
+        "second": 6,
+        "verdict": "YES"
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "f1ddaa7fb669259017b75b863e55342dc833969282ec1d6c30a42c7ee70842ae",
+      "scores": {
+        "first": 2,
+        "second": 6,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        0,
+        "general"
+      ]
+    },
+    {
+      "prompt_sha256": "fa877ea586edca51a4447ace3ce0721f49d7475e93edf141e12c29c0e8519110",
+      "scores": {
+        "first": 0,
+        "second": 1,
+        "verdict": "CANNOT_ASSESS"
+      },
+      "slot": [
+        1,
+        3,
+        2,
+        1,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "fb15de344c8646e26a77b6793b4d9955ec46fd5c4c5dd6eda70fe8fe55b69712",
+      "scores": {
+        "first": 1,
+        "second": 5,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        0,
+        "linked"
+      ]
+    },
+    {
+      "prompt_sha256": "fc805c931a98c445e7afac075c4fd1f7b4019c1f3ffc255e2110348f24e17780",
+      "scores": {
+        "first": 3,
+        "second": 6,
+        "verdict": "NO"
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        0,
+        "general"
+      ]
+    }
+  ],
+  "terminal_sha256": "499cc5aa7714d1d1bcf80467d68be1b3f36e381c0c22d8929177ca983f7a7deb"
+}

@@ -1,11 +1,17 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**[Competing witnesses and missing evidence](../hbq-knowledge-transfer-v1/README.md).**
+Linked passed 12/12 synthetic conditions versus 9/12 for general.
+Both correctly abstained on all missing scenes. Accepting an extra
+citation narrowed the gap to one verdict. Linked repeated 24/24
+verdicts and general 23/24, preserving 8/8 versus 7/8 known timing
+contrasts twice. No matched ties or reversals; one missing rank.
+
 **[Knowing a fact before learning it](../hbq-knowledge-order-v1/README.md).**
 The linked prompt passed all 12 synthetic timing conditions across two
 orders and two readings; general passed 11. Both cited the intended
 fragments every time. One extra abstention explains the entire gap.
-Test the instruction on harder cases before drawing conclusions about
-long works. No human comparison or default change.
+Neither test establishes long-work performance or human alignment.
 
 **[Repairs that leave another error](../hbq-nonfiction-repair-v1/README.md).**
 The fraction of faithful lines and direct 1–7 ratings each recognized
@@ -498,7 +504,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 147 rows from 22 public result files with Python 3.10+ in this directory:
+all 149 rows from 23 public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv

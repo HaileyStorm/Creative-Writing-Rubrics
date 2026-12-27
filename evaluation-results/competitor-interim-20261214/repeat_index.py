@@ -31,6 +31,7 @@ PINS = {
     "hbq-imagery-two-links-v1/aggregate.json": "0ca1213b2ae6b6d4828dbabf4f59cfa293f72965603ae51c5528130a73aa0ff9",
     "hbq-nonfiction-repair-v1/aggregate.json": "5a9c4651500ac929d0e7c81a9502dfd3fe9cf9175c65e62a58388072b3e810a2",
     "hbq-knowledge-order-v1/aggregate.json": "30e9c6f484271931419a134446f4c6f11246af144234dd3b0f1e896ee4d61879",
+    "hbq-knowledge-transfer-v1/aggregate.json": "68f56db4697123767d2edc5687e8ad41b7c17b34dc9def25d8b69284cd716a22",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
@@ -192,7 +193,7 @@ def script_nonfiction(source):
 
 def rows():
     (metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature,
-     spans,caps,anchors,controls,increment,forms,links,repair,knowledge) = PINS
+     spans,caps,anchors,controls,increment,forms,links,repair,knowledge,transfer) = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -425,7 +426,12 @@ def rows():
                       c["tied_once"], 100*score["drift"]/(6 if name=="direct" else 1),
                       drift_pairs=score["matched"])
 
-    data = load(knowledge)
+    yield from timing_rows(knowledge, "Synthetic knowledge")
+    yield from timing_rows(transfer, "Synthetic knowledge transfer")
+
+
+def timing_rows(study, label):
+    data = load(study)
     for arm in ("general","linked"):
         score = data[arm]
         c = Counter()
@@ -438,7 +444,7 @@ def rows():
             else:
                 c["partial" if "tie" in (a,b) else "reversed"] += n
         ends = score["endpoints"]
-        yield row(knowledge, "Synthetic knowledge", "known timing", arm,
+        yield row(study, label, "known timing", arm,
                   "two readings; consistent vs contradictory within display order",
                   16, score["matched"], 32-sum(x["missing"] for x in ends),
                   sum(x["floor"] for x in ends), sum(x["ceiling"] for x in ends),
