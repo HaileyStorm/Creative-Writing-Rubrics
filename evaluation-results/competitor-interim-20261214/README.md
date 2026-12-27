@@ -1,5 +1,12 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**[PsychDepth and Dryad: does applicability improve ranking?](../psychdepth-strategy-20261223/DECISION.md)**
+Dividing the same YES counts by assessed questions instead of twelve
+changed agreement by −.008 on PsychDepth, +.007 on Dryad writing and
++.014 on enjoyment. All three paired ranges include losses. No matched
+repeat grades; three separate P2 stories kept every order despite
+larger score drift for pooled answers than for full CWR.
+
 **[Evidence 577–741 words apart](../hbq-knowledge-distance-v1/README.md).**
 General and linked instructions each got all 12 conditions right on
 both readings in both orders. Both preserved all eight dated contrasts

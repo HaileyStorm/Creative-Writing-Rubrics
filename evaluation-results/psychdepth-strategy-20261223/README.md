@@ -1,5 +1,10 @@
 # PsychDepth: comparisons within and across writing strategies
 
+[Does the denominator matter?](DECISION.md) Accounting for inapplicable
+questions changed 8/110 PsychDepth orders and 38/435 Dryad orders.
+The small changes in reader agreement went in different directions.
+The comparison includes scale endpoints and separate repeat evidence.
+
 On the 47 pairs of stories written using the same strategy, CWR ranked stories near chance against readers' psychological-depth ratings. Adapted PDS and even word count did better. The gap was smaller when the two stories used different strategies. This is an exploratory split of existing judgments, and the uncertainty in the difference is substantial.
 
 ## When four readers favor the shorter story
