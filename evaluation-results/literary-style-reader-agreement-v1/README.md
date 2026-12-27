@@ -102,6 +102,45 @@ worker-first recount matched both panels' 20 method credits and switch
 counts. These deterministic comparisons are neither human revision
 preferences nor tests of the live voice prompts.
 
+## Do other readers switch the same way?
+
+There is a modest shared signal when only the reference changes.
+Of 190 fixed-order comparisons with a shared reader, 92 had at least
+two readers who each answered both questions (272 of 370 slots).
+Across 329 unordered reader pairings, both switched the same way in
+52, opposite ways in 30, and only one switched in 159. Both stayed
+with the same candidate in 51 and with different candidates in 37.
+
+For each switching reader, count each eligible peer once. This gives
+323 directed comparisons (2 × 82 + 159). Score a switch in the same
+direction +1, opposite −1, no strict switch 0. Apply the identical
+weights to controls, counting a tied prediction as no strict switch.
+
+| Fixed order | Follow / oppose / other | Net per switch |
+|---|---:|---:|
+| Another reader | 104 / 60 / 159 | .136 |
+| Character trigrams | 70 / 40 / 213 | .093 |
+| Cadence | 84 / 60 / 179 | .074 |
+| Closest length | 43 / 64 / 216 | −.065 |
+| Always first | 0 / 0 / 323 | .000 |
+
+The peer net ranged from .105 to .181 deleting one excerpt at a time.
+Weighting matters: over **all** pairings, including stays, the net
+was (52 − 30)/329 = .067, versus .138 weighting the 92 comparisons
+equally. Readers, excerpts and questions recur. These are descriptive
+sensitivities, not confidence intervals or a human ceiling.
+
+When display order also changed, always choosing first earned .172
+versus .214 for peers and −.025 for trigrams (355 directed cases).
+Keep fixed order primary for any test of reference sensitivity. This
+is inter-reader agreement on changed inputs, not repeat grading. The
+[voice test](../hbq-voice-crossover-v1/README.md) concerns revisions
+of one original; unrelated excerpts require a distinct style question.
+No voice-model results are inferred here.
+
+Run `python peer_switch.py SOURCE_DIRECTORY` for the
+[aggregate](peer-switch.json) using the same two pinned files above.
+
 ## Anchor reuse sensitivity
 
 All 1,680 triplets use 56 anchor excerpts, with 30 triplets per anchor. As a post-hoc descriptive sensitivity check, we resampled those 56 anchors with replacement 10,000 times (seed 20261210), retaining all judgments for each selected anchor. The middle 95% of resampled values ranged from **0.5166 to 0.5449** for baseline agreement with individual choices and **0.5506 to 0.5690** for reader-pair agreement. These have different denominators and are not directly comparable. They are not confidence intervals: the excerpts are a selected finite set, and the resampling does not model candidate reuse, repeated workers, books, filtering or population sampling.

@@ -1,0 +1,98 @@
+{
+  "fixed": {
+    "controls": {
+      "cadence": {
+        "follow": 84,
+        "net": 0.07430340557275542,
+        "oppose": 60,
+        "other": 179
+      },
+      "first": {
+        "follow": 0,
+        "net": 0.0,
+        "oppose": 0,
+        "other": 323
+      },
+      "length": {
+        "follow": 43,
+        "net": -0.06501547987616099,
+        "oppose": 64,
+        "other": 216
+      },
+      "trigram": {
+        "follow": 70,
+        "net": 0.09287925696594428,
+        "oppose": 40,
+        "other": 213
+      }
+    },
+    "counts": {
+      "both_stay_opposite": 37,
+      "both_stay_same": 51,
+      "both_switch_opposite": 30,
+      "both_switch_same": 52,
+      "one_switch": 159
+    },
+    "equal_question_net_all": 0.13804347826086955,
+    "matched_questions": 92,
+    "matched_slots": 272,
+    "net_all": 0.0668693009118541,
+    "net_given_switch": 0.13622291021671826,
+    "omit_excerpt": [
+      0.10491803278688525,
+      0.1811320754716981
+    ],
+    "opportunities": 323,
+    "pairings": 329,
+    "questions": 190,
+    "reader_slots": 370
+  },
+  "swapped": {
+    "controls": {
+      "cadence": {
+        "follow": 101,
+        "net": 0.10140845070422536,
+        "oppose": 65,
+        "other": 189
+      },
+      "first": {
+        "follow": 208,
+        "net": 0.17183098591549295,
+        "oppose": 147,
+        "other": 0
+      },
+      "length": {
+        "follow": 42,
+        "net": -0.09859154929577464,
+        "oppose": 77,
+        "other": 236
+      },
+      "trigram": {
+        "follow": 70,
+        "net": -0.02535211267605634,
+        "oppose": 79,
+        "other": 206
+      }
+    },
+    "counts": {
+      "both_stay_opposite": 51,
+      "both_stay_same": 83,
+      "both_switch_opposite": 26,
+      "both_switch_same": 64,
+      "one_switch": 175
+    },
+    "equal_question_net_all": 0.10691244239631337,
+    "matched_questions": 93,
+    "matched_slots": 293,
+    "net_all": 0.09523809523809523,
+    "net_given_switch": 0.2140845070422535,
+    "omit_excerpt": [
+      0.16722408026755853,
+      0.24372759856630824
+    ],
+    "opportunities": 355,
+    "pairings": 399,
+    "questions": 185,
+    "reader_slots": 385
+  }
+}

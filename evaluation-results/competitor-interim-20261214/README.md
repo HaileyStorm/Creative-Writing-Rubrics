@@ -14,6 +14,12 @@ repeated 24/24 verdicts but only 16/24 cue choices. Contrast repeated
 23 and 18 respectively. Both missed the sink poem. Closest length alone
 got 11 right with one tie. Do not advance the detailed instruction.
 
+**[Do readers agree on when to switch?](../literary-style-reader-agreement-v1/README.md#do-other-readers-switch-the-same-way)**
+On 323 matched reader-switch comparisons with positions fixed, net
+agreement was .136 for another reader, .093 for trigrams and .074
+for cadence. When positions changed too, always picking first earned
+.172. Keep that condition separate. Neither measures repeat grading.
+
 **[When readers change their style choice](../literary-style-reader-agreement-v1/README.md#does-a-different-reference-change-the-same-readers-choice).**
 Holding both candidates and order fixed, cadence matched .545 of
 individual choices versus .511 for trigrams. On 177 reader switches
