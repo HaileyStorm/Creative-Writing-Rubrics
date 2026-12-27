@@ -43,6 +43,42 @@ rating distributions and intervals. Run `python -B analyze.py AREL.csv GLAC.csv`
 to regenerate it. A separate photo grouping and panel subtraction check
 reproduced the pooled directions. No CWR feedback was used for these edits.
 
+## Can one other reader change the recommendation?
+
+**Yes.** Among 162 edits favored on sharing, deleting just one peer
+could reverse 47 recommendations and reduce another 15 to a tie.
+For craft the corresponding counts were 61 and 19 of 201. These
+are worst cases over deletions, not frequencies on a second grading.
+
+After excluding the focal reader, remove each remaining ID in turn
+from both versions wherever present. Compare means, since one side
+may now have three ratings and the other four. The stricter rule takes
+an edit only if both the pooled decision and every deletion favor it.
+Otherwise keep the draft. The focal outcome below is the change in
+willingness to share (edit minus draft), on the original 1–5 scale.
+
+| Select using | Selected | ≤−2 | −1 | 0 | +1 | ≥+2 | Points per 100 opportunities [95% range] |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Always edit | 349 | 10 | 57 | 192 | 74 | 16 | 8.31 [−1.49, 18.73] |
+| Craft | 201 | 5 | 36 | 104 | 46 | 10 | 5.44 [−2.92, 13.96] |
+| Craft survives every deletion | 121 | 3 | 26 | 55 | 31 | 6 | 2.58 [−3.77, 9.02] |
+| Sharing | 162 | 4 | 21 | 86 | 43 | 8 | 8.60 [1.55, 15.66] |
+| Sharing survives every deletion | 100 | 1 | 17 | 49 | 27 | 6 | 6.30 [.79, 11.80] |
+
+The stricter sharing rule avoided three drops of at least two points
+but gave up two gains that large. Across all changes it lost 2.29
+points per 100 [−2.67, 7.32] versus pooled sharing. Pooled sharing
+itself beat always editing by only .29 [−6.53, 6.61]. That difference
+was negative for AREL and positive for GLAC. No rule advances.
+
+These exploratory point totals assume equal spacing; the counts let
+readers inspect severity without that assumption. Retained drafts add
+zero across the 349 opportunities. Ranges use the same 4,000 paired
+photo-group resamples as above. Run `python -B severity.py AREL.csv GLAC.csv`
+for [the full −4 to +4 counts](severity.json). A separate subtraction
+of each deleted rating from panel totals reproduced the pooled and
+retained histograms and the reversal/tie counts. Development only.
+
 ## Should two panels have to agree before keeping an edit?
 
 **No advantage demonstrated.** Requiring two two-reader panels to

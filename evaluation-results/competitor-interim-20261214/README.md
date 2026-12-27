@@ -1289,6 +1289,12 @@ detail scores earned .529 versus .570 for direct sharing scores and
 inflated it to .713. These are human ratings of existing edits,
 not repeated grades or evidence that CWR feedback caused improvement.
 
+[Removing one other reader](../vist-revision-readers-v1/README.md#can-one-other-reader-change-the-recommendation)
+could reverse 47/162 sharing recommendations or 61/201 craft recommendations.
+Requiring sharing to survive every deletion reduced drops of two or more
+points from four to one but also cut gains that large from eight to six.
+This checks sensitivity to panel membership, not independent repeatability.
+
 [Adjusting for reader scoring tendencies](../vist-revision-readers-v1/README.md#should-we-adjust-for-generous-and-strict-readers)
 reduced net gains per 100 opportunities by .57 for craft [−3.21, 1.81]
 and 4.30 for sharing [−7.87, −.61] relative to raw scores. Sharing
