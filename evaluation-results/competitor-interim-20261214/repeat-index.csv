@@ -144,3 +144,5 @@ Synthetic repairs,nonfiction,fraction,two readings; final repairs; all scores fo
 Synthetic repairs,nonfiction,lines,two readings; final repairs; all scores for drift and endpoints,16,16,32,24,8,8,8,0,0,0,0.0,,,,,,,16,,,,,,,,hbq-nonfiction-repair-v1/aggregate.json,1.0,,,,,,,,,
 Synthetic repairs,nonfiction,target,two readings; final repairs; all scores for drift and endpoints,48,48,96,32,64,8,8,0,0,0,0.0,,,,,,,48,,,,,,,,hbq-nonfiction-repair-v1/aggregate.json,1.0,,,,,,,,,
 Synthetic repairs,nonfiction,whole,two readings; final repairs; all scores for drift and endpoints,16,16,32,24,8,8,8,0,0,0,0.0,,,,,,,16,,,,,,,,hbq-nonfiction-repair-v1/aggregate.json,1.0,,,,,,,,,
+Synthetic knowledge,known timing,general,two readings; consistent vs contradictory within display order,16,15,31,15,16,7,7,0,0,0,0.0,,,,,,,15,,,,,,,,hbq-knowledge-order-v1/aggregate.json,1.0,,,,,,,,,
+Synthetic knowledge,known timing,linked,two readings; consistent vs contradictory within display order,16,16,32,16,16,8,8,0,0,0,0.0,,,,,,,16,,,,,,,,hbq-knowledge-order-v1/aggregate.json,1.0,,,,,,,,,

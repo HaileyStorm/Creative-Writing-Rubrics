@@ -1,5 +1,12 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**[Knowing a fact before learning it](../hbq-knowledge-order-v1/README.md).**
+The linked prompt passed all 12 synthetic timing conditions across two
+orders and two readings; general passed 11. Both cited the intended
+fragments every time. One extra abstention explains the entire gap.
+Test the instruction on harder cases before drawing conclusions about
+long works. No human comparison or default change.
+
 **[Repairs that leave another error](../hbq-nonfiction-repair-v1/README.md).**
 The fraction of faithful lines and direct 1–7 ratings each recognized
 8/8 partial repairs twice. Whole-passage verdicts tied on all eight.
@@ -485,7 +492,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 145 rows from 21 public result files with Python 3.10+ in this directory:
+all 147 rows from 22 public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
@@ -513,6 +520,10 @@ metrics. Zero net can also mean equal numbers right and wrong.
   takes precedence over an intermittent tie. The synthetic poetry rows use only
   within-form pairs and include changes of recorded settings. HANNA uses
   every pair of grades or every disjoint pair of two-grade means.
+- Synthetic knowledge rows compare consistent and contradictory versions
+  within each display order. The eight unknown-timing texts are excluded
+  from numeric comparisons. One general repeat abstained on a contradiction,
+  leaving seven matched ranks instead of eight. Read coverage with the rate.
 - Synthetic repair rows separate eight partial from eight final repairs.
   Drift and endpoints repeat across these rows and cover all 16 passages
   or, for target, all 48 individual lines. Lines requires every line to

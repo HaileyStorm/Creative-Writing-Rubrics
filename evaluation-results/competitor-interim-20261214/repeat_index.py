@@ -30,6 +30,7 @@ PINS = {
     "hbq-script-nonfiction-v1/aggregate.json": "c64c3257479e1ab246a9b5096a86cd45094c9667c327a11927b2e7a2f3aa36c3",
     "hbq-imagery-two-links-v1/aggregate.json": "0ca1213b2ae6b6d4828dbabf4f59cfa293f72965603ae51c5528130a73aa0ff9",
     "hbq-nonfiction-repair-v1/aggregate.json": "5a9c4651500ac929d0e7c81a9502dfd3fe9cf9175c65e62a58388072b3e810a2",
+    "hbq-knowledge-order-v1/aggregate.json": "30e9c6f484271931419a134446f4c6f11246af144234dd3b0f1e896ee4d61879",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
@@ -191,7 +192,7 @@ def script_nonfiction(source):
 
 def rows():
     (metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature,
-     spans,caps,anchors,controls,increment,forms,links,repair) = PINS
+     spans,caps,anchors,controls,increment,forms,links,repair,knowledge) = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -423,6 +424,26 @@ def rows():
                       8-c["missing"], c["improved"]+c["worse"], c["reversed"], c["tied_twice"],
                       c["tied_once"], 100*score["drift"]/(6 if name=="direct" else 1),
                       drift_pairs=score["matched"])
+
+    data = load(knowledge)
+    for arm in ("general","linked"):
+        score = data[arm]
+        c = Counter()
+        for transition,n in score["rank_transitions"].items():
+            a,b = transition.split("->")
+            if "missing" in (a,b):
+                c["missing"] += n
+            elif a==b:
+                c["tied" if a=="tie" else "stable"] += n
+            else:
+                c["partial" if "tie" in (a,b) else "reversed"] += n
+        ends = score["endpoints"]
+        yield row(knowledge, "Synthetic knowledge", "known timing", arm,
+                  "two readings; consistent vs contradictory within display order",
+                  16, score["matched"], 32-sum(x["missing"] for x in ends),
+                  sum(x["floor"] for x in ends), sum(x["ceiling"] for x in ends),
+                  8-c["missing"], c["stable"], c["reversed"], c["tied"], c["partial"],
+                  100*score["mean_drift"] if score["matched"] else None, drift_pairs=score["matched"])
 
 
 if __name__=="__main__":
