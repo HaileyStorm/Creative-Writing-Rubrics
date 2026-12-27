@@ -1,0 +1,334 @@
+{
+  "by_story": {
+    "press": {
+      "general": {
+        "evidence": 6,
+        "joint": 6,
+        "verdict": 6
+      },
+      "linked": {
+        "evidence": 6,
+        "joint": 6,
+        "verdict": 6
+      }
+    },
+    "tide": {
+      "general": {
+        "evidence": 6,
+        "joint": 6,
+        "verdict": 6
+      },
+      "linked": {
+        "evidence": 6,
+        "joint": 6,
+        "verdict": 6
+      }
+    }
+  },
+  "controls": {
+    "constant_correct": 8,
+    "display_order_correct": 8,
+    "lexical_hits": 0,
+    "texts": 24
+  },
+  "decision": "do not advance",
+  "gaps": {
+    "evidence": {
+      "omit_one": [
+        0.0,
+        0.0
+      ],
+      "point": 0.0
+    },
+    "joint": {
+      "omit_one": [
+        0.0,
+        0.0
+      ],
+      "point": 0.0
+    },
+    "verdict": {
+      "omit_one": [
+        0.0,
+        0.0
+      ],
+      "point": 0.0
+    }
+  },
+  "general": {
+    "changes": {
+      "empty_slots": 0,
+      "repeat_CANNOT_ASSESS->CANNOT_ASSESS": 8,
+      "repeat_NO->NO": 8,
+      "repeat_YES->YES": 8,
+      "repeat_support_same": 24,
+      "swap_CANNOT_ASSESS->CANNOT_ASSESS": 8,
+      "swap_NO->NO": 8,
+      "swap_YES->YES": 8,
+      "swap_support_same": 24
+    },
+    "endpoints": [
+      {
+        "ceiling": 8,
+        "floor": 8,
+        "missing": 0
+      },
+      {
+        "ceiling": 8,
+        "floor": 8,
+        "missing": 0
+      }
+    ],
+    "matched": 16,
+    "mean_drift": 0.0,
+    "rank_transitions": {
+      "intended->intended": 8
+    },
+    "rows": [
+      {
+        "evidence": true,
+        "expected": "YES",
+        "family": 0,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "NO",
+        "family": 0,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "CANNOT_ASSESS",
+        "family": 0,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "YES",
+        "family": 1,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "NO",
+        "family": 1,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "CANNOT_ASSESS",
+        "family": 1,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "YES",
+        "family": 2,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "NO",
+        "family": 2,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "CANNOT_ASSESS",
+        "family": 2,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "YES",
+        "family": 3,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "NO",
+        "family": 3,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "CANNOT_ASSESS",
+        "family": 3,
+        "joint": true,
+        "verdict": true
+      }
+    ],
+    "states": {
+      "CANNOT_ASSESS->CANNOT_ASSESS": 16,
+      "NO->NO": 16,
+      "YES->YES": 16
+    },
+    "totals": {
+      "CANNOT_ASSESS": {
+        "evidence": 4,
+        "joint": 4,
+        "verdict": 4
+      },
+      "NO": {
+        "evidence": 4,
+        "joint": 4,
+        "verdict": 4
+      },
+      "YES": {
+        "evidence": 4,
+        "joint": 4,
+        "verdict": 4
+      }
+    }
+  },
+  "linked": {
+    "changes": {
+      "empty_slots": 0,
+      "repeat_CANNOT_ASSESS->CANNOT_ASSESS": 8,
+      "repeat_NO->NO": 8,
+      "repeat_YES->YES": 8,
+      "repeat_support_same": 24,
+      "swap_CANNOT_ASSESS->CANNOT_ASSESS": 8,
+      "swap_NO->NO": 8,
+      "swap_YES->YES": 8,
+      "swap_support_same": 24
+    },
+    "endpoints": [
+      {
+        "ceiling": 8,
+        "floor": 8,
+        "missing": 0
+      },
+      {
+        "ceiling": 8,
+        "floor": 8,
+        "missing": 0
+      }
+    ],
+    "matched": 16,
+    "mean_drift": 0.0,
+    "rank_transitions": {
+      "intended->intended": 8
+    },
+    "rows": [
+      {
+        "evidence": true,
+        "expected": "YES",
+        "family": 0,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "NO",
+        "family": 0,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "CANNOT_ASSESS",
+        "family": 0,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "YES",
+        "family": 1,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "NO",
+        "family": 1,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "CANNOT_ASSESS",
+        "family": 1,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "YES",
+        "family": 2,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "NO",
+        "family": 2,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "CANNOT_ASSESS",
+        "family": 2,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "YES",
+        "family": 3,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "NO",
+        "family": 3,
+        "joint": true,
+        "verdict": true
+      },
+      {
+        "evidence": true,
+        "expected": "CANNOT_ASSESS",
+        "family": 3,
+        "joint": true,
+        "verdict": true
+      }
+    ],
+    "states": {
+      "CANNOT_ASSESS->CANNOT_ASSESS": 16,
+      "NO->NO": 16,
+      "YES->YES": 16
+    },
+    "totals": {
+      "CANNOT_ASSESS": {
+        "evidence": 4,
+        "joint": 4,
+        "verdict": 4
+      },
+      "NO": {
+        "evidence": 4,
+        "joint": 4,
+        "verdict": 4
+      },
+      "YES": {
+        "evidence": 4,
+        "joint": 4,
+        "verdict": 4
+      }
+    }
+  }
+}

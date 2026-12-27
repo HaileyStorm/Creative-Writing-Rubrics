@@ -32,6 +32,7 @@ PINS = {
     "hbq-nonfiction-repair-v1/aggregate.json": "5a9c4651500ac929d0e7c81a9502dfd3fe9cf9175c65e62a58388072b3e810a2",
     "hbq-knowledge-order-v1/aggregate.json": "30e9c6f484271931419a134446f4c6f11246af144234dd3b0f1e896ee4d61879",
     "hbq-knowledge-transfer-v1/aggregate.json": "68f56db4697123767d2edc5687e8ad41b7c17b34dc9def25d8b69284cd716a22",
+    "hbq-knowledge-distance-v1/aggregate.json": "af6cf0c8658e329fa41e0c10e0c249981d1fe66c8edb733ccfba350689a9f7a9",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
@@ -193,7 +194,7 @@ def script_nonfiction(source):
 
 def rows():
     (metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature,
-     spans,caps,anchors,controls,increment,forms,links,repair,knowledge,transfer) = PINS
+     spans,caps,anchors,controls,increment,forms,links,repair,knowledge,transfer,distance) = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -428,6 +429,7 @@ def rows():
 
     yield from timing_rows(knowledge, "Synthetic knowledge")
     yield from timing_rows(transfer, "Synthetic knowledge transfer")
+    yield from timing_rows(distance, "Synthetic distant knowledge")
 
 
 def timing_rows(study, label):

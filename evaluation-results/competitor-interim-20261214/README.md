@@ -1,5 +1,11 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**[Evidence 577–741 words apart](../hbq-knowledge-distance-v1/README.md).**
+General and linked instructions each got all 12 conditions right on
+both readings in both orders. Both preserved all eight dated contrasts
+without ties or reversals. No advantage for linked when both prompts
+had to cite two passages. Two invented stories, no human outcomes.
+
 **[Can saved judgments recover the imagery grade?](../hbq-poetry-image-components-20261223/README.md#can-direct-vividness-and-two-verdicts-recover-the-graded-reading)**
 Direct vividness plus concrete and interaction verdicts could reproduce
 at most 54/82 actual grades. Limiting rounded vividness on negative
@@ -522,7 +528,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 149 rows from 23 public result files with Python 3.10+ in this directory:
+all 151 rows from 24 public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
