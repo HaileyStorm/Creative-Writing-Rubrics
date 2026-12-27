@@ -5,8 +5,8 @@ type: software
 authors:
   - family-names: Collet
     given-names: Hailey
-version: 1.4.20
-date-released: "2026-12-26"
+version: 1.4.21
+date-released: "2026-12-27"
 abstract: >
   Creative-Writing-Rubrics application release, distributing the unchanged
   Apache-2.0 HBQ-RS 1.2.1 rubric standard, with deterministic score aggregation

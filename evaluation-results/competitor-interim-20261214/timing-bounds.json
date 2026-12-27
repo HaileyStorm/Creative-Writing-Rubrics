@@ -1,0 +1,62 @@
+{
+  "distance": {
+    "general": {
+      "common": 8,
+      "incomplete_pairs": 0,
+      "net_stable": 1.0,
+      "net_stable_high": 1.0,
+      "net_stable_low": 1.0,
+      "observed": 8,
+      "strict_reference_pairs": 8
+    },
+    "linked": {
+      "common": 8,
+      "incomplete_pairs": 0,
+      "net_stable": 1.0,
+      "net_stable_high": 1.0,
+      "net_stable_low": 1.0,
+      "observed": 8,
+      "strict_reference_pairs": 8
+    }
+  },
+  "order": {
+    "general": {
+      "common": 7,
+      "incomplete_pairs": 1,
+      "net_stable": 1.0,
+      "net_stable_high": 1.0,
+      "net_stable_low": 0.875,
+      "observed": 7,
+      "strict_reference_pairs": 8
+    },
+    "linked": {
+      "common": 7,
+      "incomplete_pairs": 0,
+      "net_stable": 1.0,
+      "net_stable_high": 1.0,
+      "net_stable_low": 1.0,
+      "observed": 8,
+      "strict_reference_pairs": 8
+    }
+  },
+  "transfer": {
+    "general": {
+      "common": 7,
+      "incomplete_pairs": 1,
+      "net_stable": 1.0,
+      "net_stable_high": 1.0,
+      "net_stable_low": 0.875,
+      "observed": 7,
+      "strict_reference_pairs": 8
+    },
+    "linked": {
+      "common": 7,
+      "incomplete_pairs": 0,
+      "net_stable": 1.0,
+      "net_stable_high": 1.0,
+      "net_stable_low": 1.0,
+      "observed": 8,
+      "strict_reference_pairs": 8
+    }
+  }
+}

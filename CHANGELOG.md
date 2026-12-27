@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.21 — 2026-12-27
+
+- Set `missing_bounds=True` on either repeat comparison helper to bound the stable margin over all strict reference pairs, including those with missing grades. Complete-pair results and HBQ-RS 1.2.1 scoring stay unchanged.
+- Expand the repeat comparison to 151 rows. Both knowledge prompts passed all 12 longer-prose conditions; explicitly linking the passages showed no advantage.
+- Report imagery reconstruction limits. Direct vividness and two verdicts could recover at most 54 of 82 separate grades. Breaking ties by word surprise increased reversals and lowered reader agreement. Neither shortcut is recommended.
+
 ## 1.4.20 — 2026-12-26
 
 - Compare repeated verdicts by check with `compare_revision_verdicts`. The report separates repairs and new failures from persistent problems, disagreement and unavailable evidence. HBQ-RS 1.2.1 scoring is unchanged.

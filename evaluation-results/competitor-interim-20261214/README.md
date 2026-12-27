@@ -6,6 +6,16 @@ both readings in both orders. Both preserved all eight dated contrasts
 without ties or reversals. No advantage for linked when both prompts
 had to cite two passages. Two invented stories, no human outcomes.
 
+**How much do the missed comparisons matter?** In each of the two
+shorter studies, general got all seven complete dated pairs right
+twice. One correct reading and one abstention on the eighth pair
+limit the stable margin over all eight to [.875, 1]. Linked achieved
+1 on all eight. In the longer stories both achieved 1 with no gaps.
+These [limits](timing-bounds.json) describe possible completions,
+not sampling uncertainty. Run [timing_bounds.py](timing_bounds.py)
+with CWR 1.4.21 in the source tree. Uncertain timing cases are excluded:
+abstaining there is correct.
+
 **[Can saved judgments recover the imagery grade?](../hbq-poetry-image-components-20261223/README.md#can-direct-vividness-and-two-verdicts-recover-the-graded-reading)**
 Direct vividness plus concrete and interaction verdicts could reproduce
 at most 54/82 actual grades. Limiting rounded vividness on negative
