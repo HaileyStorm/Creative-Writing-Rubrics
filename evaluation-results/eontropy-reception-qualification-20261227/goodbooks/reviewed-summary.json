@@ -1,0 +1,14 @@
+{
+  "works": 29,
+  "authors": 23,
+  "words": 3138784,
+  "reported_ratings": 3956538,
+  "interior_flags": {
+    "bracketed_illustration_or_picture": 0,
+    "transcriber_editor_heading": 0,
+    "gutenberg_boilerplate_fragment": 0,
+    "C1_control_chars": 0
+  },
+  "works_with_any_interior_flags": [],
+  "train_eligible": 0
+}

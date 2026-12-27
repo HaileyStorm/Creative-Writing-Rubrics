@@ -1,0 +1,17 @@
+{
+  "explicitly_credited_candidates": 226,
+  "plain_source_extracted": 47,
+  "raw_community_votes": 10185,
+  "plain_source_words": 95427,
+  "author_components_partial": 12,
+  "largest_author_component_works": 29,
+  "all_train_eligible": false,
+  "deferred_reasons": {
+    "external_url_or_hidden_comment": 78,
+    "complex_markup_or_transclusion": 113,
+    "rewrite_attribution_pending": 24,
+    "license_box_external_asset_or_text_rights_review": 27,
+    "non_plain_text_or_translation": 12
+  },
+  "approval_median": 0.972972972972973
+}

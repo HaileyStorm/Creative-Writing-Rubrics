@@ -1,0 +1,15 @@
+# Reader reception: first extraction receipts (2026-12-27)
+
+This is a **source preparation supplement**, not a new literary grading bank and not a train/test split. The preceding [Goodbooks/Gutenberg source roster](../eontropy-reader-reception-20261227/) and [SCP tale source roster](../eontropy-scp-reception-20261227/) contain the original reader-reception metadata and provenance. These compact checks record exactly which original bytes and reproducible extractions were staged, without republishing source prose, reader identities, hidden evaluation labels or private grading artifacts. All records remain `train_eligible: false`. Prior-family, content, edition and rights checks must be completed before any modeling use. Do not assign a collection's rating to individual stories.
+
+## Goodbooks/Gutenberg (separate CC BY-SA 4.0 metadata)
+
+29 US-public-domain English work source boundaries were inspected, totaling 3,138,784 words after preliminary extraction and 3,956,538 work-level reported ratings. These are not new ratings and may represent multiple editions. No flagged illustration markers, editorial/transcriber headings, Gutenberg boilerplate or C1 controls occurred in the extracted slices. The interior has not received a full human audit.
+
+See the original [Goodbooks license and provenance](../eontropy-reader-reception-20261227/). Metadata derivatives here are kept under CC BY-SA 4.0; the original Gutenberg text editions are separately US public domain where verified. The recipe in `goodbooks/extract.py` expects the original `source-manifest.jsonl` (the prior committed Goodbooks manifest) and the downloaded `raw-gutenberg/<pg_id>.txt` files in the parent directory, with the script placed in the `reviewed-bounds/` subdirectory. Verify exact SHA before extraction. Historical author/family exclusions are intentionally not published in this supplement.
+
+## SCP (separate CC BY-SA 3.0 metadata)
+
+47 explicitly attributed tales passed a conservative source-only plain-text extraction out of 226 explicitly credited source candidates. These contain 95,427 source-derived words and 10,185 aggregate votes. The filter skips transclusion, complex markup, external URLs and flagged third-party credit text rather than fetching included pages or media. Canon and coauthor clustering remain necessary; common in-world names and series may leak between nominally different authors. The aggregate approval distribution is subject to deletion/survivorship bias, not equivalent to an independent expert craft rubric.
+
+See the [SCP source license](https://scp-wiki.wikidot.com/licensing-guide) and prior source roster. Derived source metadata in this subdirectory is under CC BY-SA 3.0, not a blanket license over third-party assets. For reproduction, use `scp/extract.py` under `reviewed-plain/` next to the previously committed `tale-reception-manifest.jsonl` and the pinned upstream `pages.parquet`. Exact source SHA and original author/source attribution are retained in the preceding manifest. No page contents, media or individual voter records are included here.
