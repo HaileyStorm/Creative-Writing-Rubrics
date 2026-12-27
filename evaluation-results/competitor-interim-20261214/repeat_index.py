@@ -34,6 +34,7 @@ PINS = {
     "hbq-knowledge-transfer-v1/aggregate.json": "68f56db4697123767d2edc5687e8ad41b7c17b34dc9def25d8b69284cd716a22",
     "hbq-knowledge-distance-v1/aggregate.json": "af6cf0c8658e329fa41e0c10e0c249981d1fe66c8edb733ccfba350689a9f7a9",
     "hbq-voice-preservation-v1/aggregate.json": "c14089e5f92e948f157bb45c9ae404657912a0617f00208e7def8dfd467d96fd",
+    "hbq-voice-crossover-v1/aggregate.json": "9a07d221de00b0884257b5e29e7baf2baa22a3d5bff48171e3031ed0b61931d5",
 }
 FIELDS = """study cohort method design planned_items matched_items score_count floor ceiling
 rank_trials stable_strict reversed always_tied sometimes_tied drift_pct_points
@@ -195,7 +196,7 @@ def script_nonfiction(source):
 
 def rows():
     (metaphor,cohe,single,double,poetry,p2,lamp,imagery,depth,context,detail,bridge,feature,
-     spans,caps,anchors,controls,increment,forms,links,repair,knowledge,transfer,distance,voice) = PINS
+     spans,caps,anchors,controls,increment,forms,links,repair,knowledge,transfer,distance,voice,crossover) = PINS
     d = load(cohe)
     n,h = d["stories"],d["strict_reader_pairs"]
     for k,x in d["methods"].items():
@@ -439,6 +440,22 @@ def rows():
                          "two readings; retained vs changed voice", score, 24,
                          sum(x.get("lost",0) for x in ends), sum(x.get("kept",0) for x in ends),
                          score["drift"])
+
+
+    data = load(crossover)
+    for arm in ("voice","overall"):
+        score = data[arm]
+        r = Counter(score["repeat"])
+        stable = r["match->match"] + r["other->other"]
+        reverse = r["match->other"] + r["other->match"]
+        tied = r["TIE->TIE"]
+        partial = sum(r[k] for k in ("TIE->match","TIE->other","match->TIE","other->TIE"))
+        ends = Counter(score["ends"][0]) + Counter(score["ends"][1])
+        n = score["matched"]
+        yield row(crossover,"Synthetic voice crossover","fixed original and order",arm,
+                  "two readings; source match 1, other 0, tie 0.5",24,n,
+                  48-ends["CANNOT_ASSESS"],ends["other"],ends["match"],n,
+                  stable,reverse,tied,partial,100*score["drift"] if n else None,drift_pairs=n)
 
 
 def timing_rows(study, label):

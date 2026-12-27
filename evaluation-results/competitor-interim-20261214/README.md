@@ -1,5 +1,13 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**[Voice under a changed original](../hbq-voice-crossover-v1/README.md).**
+Voice followed both originals in 6/6 constructed families versus 4/6
+for character trigrams and 2/6 for overall editing. Both length and word
+overlap tied throughout. Voice repeated 24/24 choices and switched edits
+with the source 24/24 times; overall repeated 22/24 but switched only
+10/24 times. The 48/48 voice matches measure pattern following, not
+quality discrimination or reader preference. Advance for testing only.
+
 **[Voice preservation](../hbq-voice-preservation-v1/README.md).**
 Both prompts ranked 10/12 synthetic contrasts as intended twice. General
 repeated 24/24 verdicts but only 16/24 cue choices. Contrast repeated
@@ -569,7 +577,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 153 rows from 25 public result files with Python 3.10+ in this directory:
+all 155 rows from 26 public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv

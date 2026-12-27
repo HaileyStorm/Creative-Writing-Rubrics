@@ -1,0 +1,1254 @@
+{
+  "plan": "48645b098df37c257c1c46811a00b5745a87c95c827ad09fc3e31d8f45e46baf",
+  "rows": [
+    {
+      "prompt_sha256": "05bf4adaec7656d273180225cbd9bb137fe3900a3c2186c040875495dc48f08c",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        5,
+        1,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "05cc0e07ad90bc2b8ce9cb134df49dafb56b03646c17527a538224fcded24bc6",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "0cbe3da1d219e588f3049fd63cca185850abbcd4e4ca5a058a9cf2055d2b180a",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        4,
+        0,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "173b7db6d36a8cabb4eea8d834598839074c0367af43c2f65405ef84d37f88bc",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "18ca41d7b212c162b2f0cbfd6b23ecf80e069655faee53a62f5a4c4b3a865e9b",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "19cbdfc81a15ce0ebcfde34d6a3e6b9d651b3a042be4d548d2128b2e281bb71a",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        5,
+        1,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "1c11ea937c98faebfdb4ab4c023353bcadfd29ae7f8b4dfc53f72c403b63ca21",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "1f1a9f9ca800ea21063504229df096c92a28b6db0756f2b2ac07a93673f4312b",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "2aeae032f8b25c4e65e4e0b2fe5d8daebbc1938c76933f2e3d2ac64d3926d28d",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "2ecc9787f6b0f7874a9fc742c590f505be9a08473bdf9716a683e5f8b6af2101",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "2fae715a51bbfa87f0be24f4079c98ffecf64e5fbfcc6c31d47cc73946de291f",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "329d50c4de5448d6dc33e366fd0b185d87843c84e43442355e9c6ffddba99759",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "333514ca9231e1810062d298ebe7959c80043b0dbb43d481b3fa43f9864d72f3",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "37b0c495c9a54a3e7ccd838bebd05a715f3a4d2d652e1a39443530460852c15c",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        4,
+        1,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "3aa9d56c361e78fc021cbd3301b024d8129f0a7be76d2c1a37423803a4305bc3",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "47a713580ebbe3edf15e29db82f380b1422f4fc18454e2ee049d3ba01b5ce016",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "50ee6a03a4fc5f4685b1412888311cde4c9c2cf39b9ab681b7b4b6ea87d092e8",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "517f851d6bbf9151eb4cb2e9f6ae900701c5bee01179c809b849381b6ce1420c",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "588315688ee40fc9c374a8c095fb50c9b98d49c9f6724d990cb48ee735b37d52",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "5f75d83797df3bc57b477d383143db80ef4b8c6e9c039aa7edf3bc83bd1132f6",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "5fcc839108576e0f3b1bedd3eb53598b5d59230841b8db17edc7784ca38b0266",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        5,
+        0,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "608c9889169c998fd04ab68ae9026eb7526774193fdb0bd26422df3acc695c17",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        5,
+        0,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "6af83d9d5611a31002ce55ebb73ffde2c6f00a8125130f9f0fc594861b7d7b4a",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "6ba851f3600aee54c3e121c0d0d6893434e28c9393d019c30cf1f94f68a68db0",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        4,
+        1,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "723c59389c4ea6d4fd101e29a0df074f8717fbee4f787a127d7d4f24947db9f4",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        4,
+        1,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "72dec69d6cb207105bc6e32ffaa635e659f957a3d12eb29e95afa6fba02d1592",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        5,
+        1,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "837e6f714a31ccc2846dd3c9c27ad2ccde4d09d38396bbdcd1413ede3f5fe9d8",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "88fcd8200d12bf115df5e5f8f28faf4eaf7d8f5b81e098715a59dcb01e047b3c",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "8b2ca4a003557284853b7d0868ff3679bfcc9c4ccc7c1afb2496afe026f9f021",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "9482162238fde97a09462c27fbf2c9d13f00378afa53190ecd8a8ee151a794c7",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        0,
+        1,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "9c91f8708bb639002643d53284e2b3de003b6bdf958a2dd4b87c687e23f81761",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "a0fc2d77227df4eb56793fdf83696c82b123ace847a431769956927f08c91b17",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        5,
+        0,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "a681b63cc732d586549de728b5aeeb05c0a62e0ded202be777d3929388ccab3f",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        4,
+        1,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "a952f20cae690d987ed3f5741309bbe5ddb2ffc1c2c60abee5fbf25ac3c41968",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        1,
+        1,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "ae0afb57637195f98e6e76142f2f588bde934c97ac418ec70756a07748df0d6d",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        5,
+        1,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "b02d087883d788836fe1f7634ba6c244eb238c0cd59981d0e7d4bf1d5a383160",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        1,
+        0,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "b9935b77f158fb4c699632d8de771e309243d1cc5e10ceb2484df293288dbe18",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        3,
+        0,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "ba411160be5110857b740b1df86e0c3a0422c8b354f6c7d0d14fbb416fcd7c7a",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "bd935b677b57c7abc6d720c7a5b7dfd9f37b4ded30300d0138fedd0bc30f1dfd",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        0,
+        0,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "c01a57d7fc98187c3d725d1937541dc734d70007b7ad0124051dbe74200dab48",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "deb470518da010aed80723fe504af4df8b0ecfeecf0b83118a94f933a86e36bf",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "debdcf5ef8547487062558895c365f27db06c7547447f971c6c785b6c4375406",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        2,
+        1,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "dfbf0567527a7b41542ac269c1ac97a08920624b203e5bea4a7980ba5e88c747",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        4,
+        0,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "f0c9bb77de6d1466da528b4aae9211305a2039b6a6ab2b30270a8fceeafbab23",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        4,
+        0,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "f32a9cdc31eb27b30e2f879c8e37b721cef4a77771bea3c1fd209297ecd5d24b",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        5,
+        0,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "f5feb633c9b6b5f4f3fcaafc6804676d1747ad1c3755d13215bb3b1aabe8251f",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        2,
+        0,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "f9d325d7c11afcf7737b8e8490eed2596105368f29a815534942d94b103a4c4b",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        0,
+        3,
+        1,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "fb1e54665d7aeca1e13cb9dfa288be71a9e71d697a2f3412dfff9f2648f3fc5d",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        0,
+        4,
+        0,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "05bf4adaec7656d273180225cbd9bb137fe3900a3c2186c040875495dc48f08c",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        5,
+        1,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "05cc0e07ad90bc2b8ce9cb134df49dafb56b03646c17527a538224fcded24bc6",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "0cbe3da1d219e588f3049fd63cca185850abbcd4e4ca5a058a9cf2055d2b180a",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        4,
+        0,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "173b7db6d36a8cabb4eea8d834598839074c0367af43c2f65405ef84d37f88bc",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "18ca41d7b212c162b2f0cbfd6b23ecf80e069655faee53a62f5a4c4b3a865e9b",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "19cbdfc81a15ce0ebcfde34d6a3e6b9d651b3a042be4d548d2128b2e281bb71a",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        5,
+        1,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "1c11ea937c98faebfdb4ab4c023353bcadfd29ae7f8b4dfc53f72c403b63ca21",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "1f1a9f9ca800ea21063504229df096c92a28b6db0756f2b2ac07a93673f4312b",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "2aeae032f8b25c4e65e4e0b2fe5d8daebbc1938c76933f2e3d2ac64d3926d28d",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "2ecc9787f6b0f7874a9fc742c590f505be9a08473bdf9716a683e5f8b6af2101",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "2fae715a51bbfa87f0be24f4079c98ffecf64e5fbfcc6c31d47cc73946de291f",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "329d50c4de5448d6dc33e366fd0b185d87843c84e43442355e9c6ffddba99759",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "333514ca9231e1810062d298ebe7959c80043b0dbb43d481b3fa43f9864d72f3",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "37b0c495c9a54a3e7ccd838bebd05a715f3a4d2d652e1a39443530460852c15c",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        4,
+        1,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "3aa9d56c361e78fc021cbd3301b024d8129f0a7be76d2c1a37423803a4305bc3",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "47a713580ebbe3edf15e29db82f380b1422f4fc18454e2ee049d3ba01b5ce016",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "50ee6a03a4fc5f4685b1412888311cde4c9c2cf39b9ab681b7b4b6ea87d092e8",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "517f851d6bbf9151eb4cb2e9f6ae900701c5bee01179c809b849381b6ce1420c",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "588315688ee40fc9c374a8c095fb50c9b98d49c9f6724d990cb48ee735b37d52",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "5f75d83797df3bc57b477d383143db80ef4b8c6e9c039aa7edf3bc83bd1132f6",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "5fcc839108576e0f3b1bedd3eb53598b5d59230841b8db17edc7784ca38b0266",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        5,
+        0,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "608c9889169c998fd04ab68ae9026eb7526774193fdb0bd26422df3acc695c17",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        5,
+        0,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "6af83d9d5611a31002ce55ebb73ffde2c6f00a8125130f9f0fc594861b7d7b4a",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "6ba851f3600aee54c3e121c0d0d6893434e28c9393d019c30cf1f94f68a68db0",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        4,
+        1,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "723c59389c4ea6d4fd101e29a0df074f8717fbee4f787a127d7d4f24947db9f4",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        4,
+        1,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "72dec69d6cb207105bc6e32ffaa635e659f957a3d12eb29e95afa6fba02d1592",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        5,
+        1,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "837e6f714a31ccc2846dd3c9c27ad2ccde4d09d38396bbdcd1413ede3f5fe9d8",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "88fcd8200d12bf115df5e5f8f28faf4eaf7d8f5b81e098715a59dcb01e047b3c",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "8b2ca4a003557284853b7d0868ff3679bfcc9c4ccc7c1afb2496afe026f9f021",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "9482162238fde97a09462c27fbf2c9d13f00378afa53190ecd8a8ee151a794c7",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        0,
+        1,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "9c91f8708bb639002643d53284e2b3de003b6bdf958a2dd4b87c687e23f81761",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "a0fc2d77227df4eb56793fdf83696c82b123ace847a431769956927f08c91b17",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        5,
+        0,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "a681b63cc732d586549de728b5aeeb05c0a62e0ded202be777d3929388ccab3f",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        4,
+        1,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "a952f20cae690d987ed3f5741309bbe5ddb2ffc1c2c60abee5fbf25ac3c41968",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        1,
+        1,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "ae0afb57637195f98e6e76142f2f588bde934c97ac418ec70756a07748df0d6d",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        5,
+        1,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "b02d087883d788836fe1f7634ba6c244eb238c0cd59981d0e7d4bf1d5a383160",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        1,
+        0,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "b9935b77f158fb4c699632d8de771e309243d1cc5e10ceb2484df293288dbe18",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        3,
+        0,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "ba411160be5110857b740b1df86e0c3a0422c8b354f6c7d0d14fbb416fcd7c7a",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "bd935b677b57c7abc6d720c7a5b7dfd9f37b4ded30300d0138fedd0bc30f1dfd",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        0,
+        0,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "c01a57d7fc98187c3d725d1937541dc734d70007b7ad0124051dbe74200dab48",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "deb470518da010aed80723fe504af4df8b0ecfeecf0b83118a94f933a86e36bf",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "debdcf5ef8547487062558895c365f27db06c7547447f971c6c785b6c4375406",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        2,
+        1,
+        1,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "dfbf0567527a7b41542ac269c1ac97a08920624b203e5bea4a7980ba5e88c747",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        4,
+        0,
+        1,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "f0c9bb77de6d1466da528b4aae9211305a2039b6a6ab2b30270a8fceeafbab23",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        4,
+        0,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "f32a9cdc31eb27b30e2f879c8e37b721cef4a77771bea3c1fd209297ecd5d24b",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        5,
+        0,
+        0,
+        "voice"
+      ]
+    },
+    {
+      "prompt_sha256": "f5feb633c9b6b5f4f3fcaafc6804676d1747ad1c3755d13215bb3b1aabe8251f",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        2,
+        0,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "f9d325d7c11afcf7737b8e8490eed2596105368f29a815534942d94b103a4c4b",
+      "scores": {
+        "choice": "B"
+      },
+      "slot": [
+        1,
+        3,
+        1,
+        0,
+        "overall"
+      ]
+    },
+    {
+      "prompt_sha256": "fb1e54665d7aeca1e13cb9dfa288be71a9e71d697a2f3412dfff9f2648f3fc5d",
+      "scores": {
+        "choice": "A"
+      },
+      "slot": [
+        1,
+        4,
+        0,
+        0,
+        "overall"
+      ]
+    }
+  ],
+  "terminal_sha256": "cda1b2934a96a40720495a2ce4d99d879c58d15d2d14f959f2d6e32f37bb9b65"
+}

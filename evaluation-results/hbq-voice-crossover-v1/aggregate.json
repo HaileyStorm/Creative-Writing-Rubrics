@@ -1,0 +1,230 @@
+{
+  "controls": {
+    "boundary": {
+      "families": 0,
+      "matches": 0,
+      "ties": 12
+    },
+    "cadence": {
+      "families": 2,
+      "matches": 4,
+      "ties": 8
+    },
+    "flat": {
+      "families": 1,
+      "matches": 2,
+      "ties": 10
+    },
+    "jaccard": {
+      "families": 0,
+      "matches": 0,
+      "ties": 12
+    },
+    "length": {
+      "families": 0,
+      "matches": 0,
+      "ties": 12
+    },
+    "size": {
+      "families": 0,
+      "matches": 0,
+      "ties": 12
+    },
+    "trigram": {
+      "families": 4,
+      "matches": 9,
+      "ties": 2
+    }
+  },
+  "decision": "advance for testing",
+  "gap": 0.6666666666666666,
+  "omit_one": [
+    0.6,
+    0.8
+  ],
+  "overall": {
+    "display": {
+      "A": 26,
+      "B": 22
+    },
+    "drift": 0.08333333333333333,
+    "ends": [
+      {
+        "match": 17,
+        "other": 7
+      },
+      {
+        "match": 17,
+        "other": 7
+      }
+    ],
+    "fixed": 2,
+    "follows": 2,
+    "matched": 24,
+    "repeat": {
+      "match->match": 16,
+      "match->other": 1,
+      "other->match": 1,
+      "other->other": 6
+    },
+    "rows": [
+      {
+        "family": 0,
+        "fixed": true,
+        "follows": false,
+        "form": "story",
+        "statuses": [
+          "ORIGINAL_A",
+          "ORIGINAL_A"
+        ]
+      },
+      {
+        "family": 1,
+        "fixed": false,
+        "follows": true,
+        "form": "story",
+        "statuses": [
+          "ORIGINAL_A",
+          "ORIGINAL_B"
+        ]
+      },
+      {
+        "family": 2,
+        "fixed": false,
+        "follows": false,
+        "form": "excerpt",
+        "statuses": [
+          "ORIGINAL_A",
+          "MIXED"
+        ]
+      },
+      {
+        "family": 3,
+        "fixed": false,
+        "follows": true,
+        "form": "excerpt",
+        "statuses": [
+          "ORIGINAL_A",
+          "ORIGINAL_B"
+        ]
+      },
+      {
+        "family": 4,
+        "fixed": true,
+        "follows": false,
+        "form": "poem",
+        "statuses": [
+          "ORIGINAL_A",
+          "ORIGINAL_A"
+        ]
+      },
+      {
+        "family": 5,
+        "fixed": false,
+        "follows": false,
+        "form": "poem",
+        "statuses": [
+          "ORIGINAL_A",
+          "MIXED"
+        ]
+      }
+    ],
+    "source_changes": {
+      "match->match": 10,
+      "match->other": 14
+    },
+    "swaps": {
+      "both_first": 2,
+      "same_strict": 22
+    }
+  },
+  "voice": {
+    "display": {
+      "A": 24,
+      "B": 24
+    },
+    "drift": 0.0,
+    "ends": [
+      {
+        "match": 24
+      },
+      {
+        "match": 24
+      }
+    ],
+    "fixed": 0,
+    "follows": 6,
+    "matched": 24,
+    "repeat": {
+      "match->match": 24
+    },
+    "rows": [
+      {
+        "family": 0,
+        "fixed": false,
+        "follows": true,
+        "form": "story",
+        "statuses": [
+          "ORIGINAL_A",
+          "ORIGINAL_B"
+        ]
+      },
+      {
+        "family": 1,
+        "fixed": false,
+        "follows": true,
+        "form": "story",
+        "statuses": [
+          "ORIGINAL_A",
+          "ORIGINAL_B"
+        ]
+      },
+      {
+        "family": 2,
+        "fixed": false,
+        "follows": true,
+        "form": "excerpt",
+        "statuses": [
+          "ORIGINAL_A",
+          "ORIGINAL_B"
+        ]
+      },
+      {
+        "family": 3,
+        "fixed": false,
+        "follows": true,
+        "form": "excerpt",
+        "statuses": [
+          "ORIGINAL_A",
+          "ORIGINAL_B"
+        ]
+      },
+      {
+        "family": 4,
+        "fixed": false,
+        "follows": true,
+        "form": "poem",
+        "statuses": [
+          "ORIGINAL_A",
+          "ORIGINAL_B"
+        ]
+      },
+      {
+        "family": 5,
+        "fixed": false,
+        "follows": true,
+        "form": "poem",
+        "statuses": [
+          "ORIGINAL_A",
+          "ORIGINAL_B"
+        ]
+      }
+    ],
+    "source_changes": {
+      "match->match": 24
+    },
+    "swaps": {
+      "same_strict": 24
+    }
+  }
+}

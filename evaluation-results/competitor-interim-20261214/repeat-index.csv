@@ -152,3 +152,5 @@ Synthetic distant knowledge,known timing,general,two readings; consistent vs con
 Synthetic distant knowledge,known timing,linked,two readings; consistent vs contradictory within display order,16,16,32,16,16,8,8,0,0,0,0.0,,,,,,,16,,,,,,,,hbq-knowledge-distance-v1/aggregate.json,1.0,,,,,,,,,
 Synthetic voice,fixed anchor status,general,two readings; retained vs changed voice,24,24,48,24,24,12,12,0,0,0,0.0,,,,,,,24,,,,,,,,hbq-voice-preservation-v1/aggregate.json,1.0,,,,,,,,,
 Synthetic voice,fixed anchor status,contrast,two readings; retained vs changed voice,24,24,48,27,21,12,10,0,1,1,4.166666666666666,,,,,,,24,,,,,,,,hbq-voice-preservation-v1/aggregate.json,0.8333333333333334,,,,,,,,,
+Synthetic voice crossover,fixed original and order,voice,"two readings; source match 1, other 0, tie 0.5",24,24,48,0,48,24,24,0,0,0,0.0,,,,,,,24,,,,,,,,hbq-voice-crossover-v1/aggregate.json,1.0,,,,,,,,,
+Synthetic voice crossover,fixed original and order,overall,"two readings; source match 1, other 0, tie 0.5",24,24,48,14,34,24,22,2,0,0,8.333333333333332,,,,,,,24,,,,,,,,hbq-voice-crossover-v1/aggregate.json,0.9166666666666666,,,,,,,,,
