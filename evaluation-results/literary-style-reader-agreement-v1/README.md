@@ -58,6 +58,50 @@ files above. A separate segmentation and normalized-vector recount
 matched both cadence estimates and all 256 reversals. The [aggregate](cadence.json)
 includes pooled credit, position counts and all controls.
 
+## Does a different reference change the same reader's choice?
+
+**Better agreement on individual choices did not mean better detection
+of switches.** At fixed candidate order, cadence matched .545 of the
+two choices per comparison versus .511 for trigrams. But when readers
+switched, cadence followed 39/177 switches (22.0%) and went the other
+way on 28. Character trigrams followed 41 (23.2%) and opposed 22.
+
+We matched pairs of triplets with the same two candidate excerpts and
+different references. Of 435 fixed-order comparisons, 190 shared at
+least one worker ID. They yielded 370 shared-reader slots across 150
+candidate pairs. In 177 slots the reader chose a different candidate;
+in 193 the reader stayed. These are not 370 independent people or
+repeated judgments of identical material.
+
+| Fixed order | Followed / opposed switch | Tie on either / stayed when reader switched | Switched when reader stayed / 193 | Net switch | Both choices' mean credit |
+|---|---:|---:|---:|---:|---:|
+| Cadence | 39 / 28 | 0 / 110 | 69 | .062 | .545 |
+| Trigrams | 41 / 22 | 0 / 114 | 72 | .107 | .511 |
+| Word-set overlap | 32 / 25 | 0 / 120 | 70 | .040 | .535 |
+| Closest length | 25 / 38 | 10 / 104 | 64 | −.073 | .460 |
+| Always first | 0 / 0 | 0 / 177 | 0 | .000 | .531 |
+
+Net is (followed minus opposed) divided by all reader switches. Cadence
+minus trigrams was −.045 [−.097, −.006] omitting each of the 56 excerpts
+from all roles in turn. Giving equal weight to each of the 95 candidate
+pairs with switches yielded .058 for cadence and .108 for trigrams.
+The ranges are deletion checks, not population intervals.
+
+**Swapping candidates changes the interpretation.** Of 448 comparisons
+with both a new reference and exchanged positions, 185 had a shared
+worker, yielding 385 slots across 147 candidate pairs. Readers switched
+in 175. Always picking first followed 99 and opposed 76, but switched
+on all 210 reader stays too. Cadence followed 46 and opposed 37,
+versus 33 and 33 for trigrams. Their net gap changed sign to +.051
+[.000, .133]. Changing both factors cannot isolate a position effect.
+Five same-reference comparisons were excluded throughout.
+
+Use [crossover.py](crossover.py) with the same private directory for
+the [aggregate](crossover.json) and [design](CROSSOVER.md). A separate
+worker-first recount matched both panels' 20 method credits and switch
+counts. These deterministic comparisons are neither human revision
+preferences nor tests of the live voice prompts.
+
 ## Anchor reuse sensitivity
 
 All 1,680 triplets use 56 anchor excerpts, with 30 triplets per anchor. As a post-hoc descriptive sensitivity check, we resampled those 56 anchors with replacement 10,000 times (seed 20261210), retaining all judgments for each selected anchor. The middle 95% of resampled values ranged from **0.5166 to 0.5449** for baseline agreement with individual choices and **0.5506 to 0.5690** for reader-pair agreement. These have different denominators and are not directly comparable. They are not confidence intervals: the excerpts are a selected finite set, and the resampling does not model candidate reuse, repeated workers, books, filtering or population sampling.

@@ -6,6 +6,12 @@ repeated 24/24 verdicts but only 16/24 cue choices. Contrast repeated
 23 and 18 respectively. Both missed the sink poem. Closest length alone
 got 11 right with one tie. Do not advance the detailed instruction.
 
+**[When readers change their style choice](../literary-style-reader-agreement-v1/README.md#does-a-different-reference-change-the-same-readers-choice).**
+Holding both candidates and order fixed, cadence matched .545 of
+individual choices versus .511 for trigrams. On 177 reader switches
+after a new reference, cadence followed 39 and opposed 28, versus
+41 and 22 for trigrams. This is reference sensitivity, not repeatability.
+
 **[Similar style across novel excerpts](../literary-style-reader-agreement-v1/README.md#can-cadence-distinguish-the-closer-style).**
 On 1,680 triplets, cadence matched individual choices at .541 versus
 .531 for trigrams and .531 for first position. Removing line breaks

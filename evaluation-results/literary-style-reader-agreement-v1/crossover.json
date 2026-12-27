@@ -1,0 +1,479 @@
+{
+  "fixed": {
+    "cadence_minus_trigram": {
+      "omit_one": [
+        -0.09696969696969696,
+        -0.0062893081761006275
+      ],
+      "point": -0.04519774011299434
+    },
+    "candidate_pairs": 150,
+    "methods": {
+      "boundary": {
+        "credit": 0.5310810810810811,
+        "equal_pair_net": 0.05631578947368421,
+        "net": 0.06779661016949153,
+        "omit_one": [
+          0.03184713375796178,
+          0.10062893081761007
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 109,
+          "switched": 84
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 113,
+          "switched": 64
+        },
+        "opposite": 26,
+        "right": 38,
+        "right_share": 0.21468926553672316
+      },
+      "cadence": {
+        "credit": 0.5445945945945946,
+        "equal_pair_net": 0.05842105263157896,
+        "net": 0.062146892655367235,
+        "omit_one": [
+          0.03067484662576687,
+          0.10126582278481013
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 124,
+          "switched": 69
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 110,
+          "switched": 67
+        },
+        "opposite": 28,
+        "right": 39,
+        "right_share": 0.22033898305084745
+      },
+      "first": {
+        "credit": 0.5310810810810811,
+        "equal_pair_net": 0.0,
+        "net": 0.0,
+        "omit_one": [
+          0.0,
+          0.0
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 193,
+          "switched": 0
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 177,
+          "switched": 0
+        },
+        "opposite": 0,
+        "right": 0,
+        "right_share": 0.0
+      },
+      "flat": {
+        "credit": 0.518918918918919,
+        "equal_pair_net": -0.004035087719298243,
+        "net": 0.005649717514124294,
+        "omit_one": [
+          -0.026490066225165563,
+          0.043209876543209874
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 111,
+          "switched": 82
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 114,
+          "switched": 63
+        },
+        "opposite": 31,
+        "right": 32,
+        "right_share": 0.1807909604519774
+      },
+      "jaccard": {
+        "credit": 0.5351351351351351,
+        "equal_pair_net": -0.01210526315789474,
+        "net": 0.03954802259887006,
+        "omit_one": [
+          0.0,
+          0.0718562874251497
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 123,
+          "switched": 70
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 120,
+          "switched": 57
+        },
+        "opposite": 25,
+        "right": 32,
+        "right_share": 0.1807909604519774
+      },
+      "length": {
+        "credit": 0.46013513513513515,
+        "equal_pair_net": -0.060000000000000005,
+        "net": -0.07344632768361582,
+        "omit_one": [
+          -0.10062893081761007,
+          -0.02564102564102564
+        ],
+        "on_stay": {
+          "any_tie": 21,
+          "stayed": 108,
+          "switched": 64
+        },
+        "on_switch": {
+          "any_tie": 10,
+          "stayed": 104,
+          "switched": 63
+        },
+        "opposite": 38,
+        "right": 25,
+        "right_share": 0.14124293785310735
+      },
+      "second": {
+        "credit": 0.4689189189189189,
+        "equal_pair_net": 0.0,
+        "net": 0.0,
+        "omit_one": [
+          0.0,
+          0.0
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 193,
+          "switched": 0
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 177,
+          "switched": 0
+        },
+        "opposite": 0,
+        "right": 0,
+        "right_share": 0.0
+      },
+      "size": {
+        "credit": 0.5324324324324324,
+        "equal_pair_net": 0.03824561403508772,
+        "net": 0.04519774011299435,
+        "omit_one": [
+          0.006622516556291391,
+          0.08024691358024691
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 120,
+          "switched": 73
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 107,
+          "switched": 70
+        },
+        "opposite": 31,
+        "right": 39,
+        "right_share": 0.22033898305084745
+      },
+      "tie": {
+        "credit": 0.5,
+        "equal_pair_net": 0.0,
+        "net": 0.0,
+        "omit_one": [
+          0.0,
+          0.0
+        ],
+        "on_stay": {
+          "any_tie": 193,
+          "stayed": 0,
+          "switched": 0
+        },
+        "on_switch": {
+          "any_tie": 177,
+          "stayed": 0,
+          "switched": 0
+        },
+        "opposite": 0,
+        "right": 0,
+        "right_share": 0.0
+      },
+      "trigram": {
+        "credit": 0.5108108108108108,
+        "equal_pair_net": 0.1082456140350877,
+        "net": 0.10734463276836158,
+        "omit_one": [
+          0.06622516556291391,
+          0.14545454545454545
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 121,
+          "switched": 72
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 114,
+          "switched": 63
+        },
+        "opposite": 22,
+        "right": 41,
+        "right_share": 0.23163841807909605
+      }
+    },
+    "pairs_with_switch": 95,
+    "slots": 370,
+    "workers_switched_slots": 177
+  },
+  "inventory": {
+    "fixed": 435,
+    "fixed_shared": 190,
+    "same_reference": 5,
+    "swapped": 448,
+    "swapped_shared": 185
+  },
+  "swapped": {
+    "cadence_minus_trigram": {
+      "omit_one": [
+        0.0,
+        0.13333333333333333
+      ],
+      "point": 0.05142857142857143
+    },
+    "candidate_pairs": 147,
+    "methods": {
+      "boundary": {
+        "credit": 0.4922077922077922,
+        "equal_pair_net": -0.037755102040816335,
+        "net": -0.04,
+        "omit_one": [
+          -0.09316770186335403,
+          0.0
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 127,
+          "switched": 83
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 84,
+          "switched": 91
+        },
+        "opposite": 49,
+        "right": 42,
+        "right_share": 0.24
+      },
+      "cadence": {
+        "credit": 0.5194805194805194,
+        "equal_pair_net": 0.051530612244897946,
+        "net": 0.05142857142857143,
+        "omit_one": [
+          0.006369426751592357,
+          0.08666666666666667
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 138,
+          "switched": 72
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 92,
+          "switched": 83
+        },
+        "opposite": 37,
+        "right": 46,
+        "right_share": 0.26285714285714284
+      },
+      "first": {
+        "credit": 0.5298701298701298,
+        "equal_pair_net": 0.08401360544217686,
+        "net": 0.13142857142857142,
+        "omit_one": [
+          0.08280254777070063,
+          0.1901840490797546
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 0,
+          "switched": 210
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 0,
+          "switched": 175
+        },
+        "opposite": 76,
+        "right": 99,
+        "right_share": 0.5657142857142857
+      },
+      "flat": {
+        "credit": 0.5038961038961038,
+        "equal_pair_net": 0.008333333333333349,
+        "net": 0.011428571428571429,
+        "omit_one": [
+          -0.012987012987012988,
+          0.042682926829268296
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 135,
+          "switched": 75
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 101,
+          "switched": 74
+        },
+        "opposite": 36,
+        "right": 38,
+        "right_share": 0.21714285714285714
+      },
+      "jaccard": {
+        "credit": 0.4961038961038961,
+        "equal_pair_net": 0.036564625850340135,
+        "net": 0.045714285714285714,
+        "omit_one": [
+          -0.006666666666666667,
+          0.08275862068965517
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 159,
+          "switched": 51
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 121,
+          "switched": 54
+        },
+        "opposite": 23,
+        "right": 31,
+        "right_share": 0.17714285714285713
+      },
+      "length": {
+        "credit": 0.4831168831168831,
+        "equal_pair_net": -0.048639455782312935,
+        "net": -0.05714285714285714,
+        "omit_one": [
+          -0.08074534161490683,
+          -0.012269938650306749
+        ],
+        "on_stay": {
+          "any_tie": 7,
+          "stayed": 134,
+          "switched": 69
+        },
+        "on_switch": {
+          "any_tie": 6,
+          "stayed": 107,
+          "switched": 62
+        },
+        "opposite": 36,
+        "right": 26,
+        "right_share": 0.14857142857142858
+      },
+      "second": {
+        "credit": 0.4701298701298701,
+        "equal_pair_net": -0.08401360544217686,
+        "net": -0.13142857142857142,
+        "omit_one": [
+          -0.1901840490797546,
+          -0.08280254777070063
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 0,
+          "switched": 210
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 0,
+          "switched": 175
+        },
+        "opposite": 99,
+        "right": 76,
+        "right_share": 0.4342857142857143
+      },
+      "size": {
+        "credit": 0.5415584415584416,
+        "equal_pair_net": 0.09931972789115648,
+        "net": 0.08,
+        "omit_one": [
+          0.04216867469879518,
+          0.1346153846153846
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 106,
+          "switched": 104
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 93,
+          "switched": 82
+        },
+        "opposite": 34,
+        "right": 48,
+        "right_share": 0.2742857142857143
+      },
+      "tie": {
+        "credit": 0.5,
+        "equal_pair_net": 0.0,
+        "net": 0.0,
+        "omit_one": [
+          0.0,
+          0.0
+        ],
+        "on_stay": {
+          "any_tie": 210,
+          "stayed": 0,
+          "switched": 0
+        },
+        "on_switch": {
+          "any_tie": 175,
+          "stayed": 0,
+          "switched": 0
+        },
+        "opposite": 0,
+        "right": 0,
+        "right_share": 0.0
+      },
+      "trigram": {
+        "credit": 0.5116883116883116,
+        "equal_pair_net": -0.008163265306122448,
+        "net": 0.0,
+        "omit_one": [
+          -0.04666666666666667,
+          0.027586206896551724
+        ],
+        "on_stay": {
+          "any_tie": 0,
+          "stayed": 151,
+          "switched": 59
+        },
+        "on_switch": {
+          "any_tie": 0,
+          "stayed": 109,
+          "switched": 66
+        },
+        "opposite": 33,
+        "right": 33,
+        "right_share": 0.18857142857142858
+      }
+    },
+    "pairs_with_switch": 98,
+    "slots": 385,
+    "workers_switched_slots": 175
+  }
+}
