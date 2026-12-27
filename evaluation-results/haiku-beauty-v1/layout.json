@@ -1,0 +1,84 @@
+{
+  "development": {
+    "high": {
+      "height_ink_opposed": 21,
+      "orders_sha256": "8eb92801b05b2558f33dd6e444f4db098ff051bd19214308a1317bf06d25b8cf",
+      "pairs": 45,
+      "ties": {
+        "ink_height": 0,
+        "ink_pixels": 0,
+        "ink_width": 10
+      }
+    },
+    "low": {
+      "height_ink_opposed": 18,
+      "orders_sha256": "246d9638018af0672192e3fd394c5e8939cf75dc79e5bf8acfdd9fb7a318ac3e",
+      "pairs": 45,
+      "ties": {
+        "ink_height": 3,
+        "ink_pixels": 0,
+        "ink_width": 10
+      }
+    }
+  },
+  "distinct_sizes": 1,
+  "graphic_size": [
+    302,
+    756
+  ],
+  "inventory_sha256": "5d3b89203adf4b275890a3dbfd8b96bc12eb2a6e1a5d222669b30f024837964d",
+  "roster": {
+    "development": [
+      [
+        1,
+        4,
+        6,
+        7,
+        12,
+        13,
+        14,
+        17,
+        18,
+        20
+      ],
+      [
+        24,
+        25,
+        26,
+        28,
+        30,
+        32,
+        33,
+        35,
+        36,
+        39
+      ]
+    ],
+    "reserve": [
+      [
+        2,
+        3,
+        5,
+        8,
+        9,
+        10,
+        11,
+        15,
+        16,
+        19
+      ],
+      [
+        21,
+        22,
+        23,
+        27,
+        29,
+        31,
+        34,
+        37,
+        38,
+        40
+      ]
+    ]
+  }
+}

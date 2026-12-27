@@ -60,11 +60,10 @@ The six dimensions in order are beauty, ambiguity, **interest**,
 emotional valence, emotional intensity and liking. None asks about
 vividness. Substituting the third field would silently change the target.
 
-For a future beauty comparison, the matching graphic references provide
-a possible join across expertise groups. They do not authenticate the
-displayed pixels, transcription, response coding or participant exclusions.
-No images were fetched and no respondent rows were parsed. Neither
-export was used for grading or to select poems.
+The initial header check fetched no graphics or respondent-level results.
+A [separate beauty study](../haiku-beauty-v1/README.md) subsequently
+verified 40 distinct current graphics and pinned a balanced item split.
+This does not establish historical delivery or provide vividness labels.
 
 Run `python -B haiku_headers.py novice_cw20.csv expert_cw20.csv` on
 the raw data files from that OSF project. The [script](haiku_headers.py)
