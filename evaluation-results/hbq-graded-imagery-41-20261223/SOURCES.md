@@ -1,8 +1,8 @@
 # Can another study confirm the graded imagery result?
 
-**No new confirmation panel is ready from the two releases checked.**
-One has reader records without verified text links; the other has
-poems without a verified item-level expert score table. This is an
+**No new confirmation panel is ready from the releases checked.**
+The gaps are text identity, item-level ratings and question identity.
+This is an
 eligibility check. No outcome comparison, prediction or recruitment.
 
 ## Mehl, Gugliano and Belfi: check text identity first
@@ -44,6 +44,33 @@ distinct but have only 160 distinct link strings. Of 163 imagery fields,
 decimal rating. The column name alone does not identify a human score.
 The expert responses could not be joined from this release. This does
 not rule out other releases. A poem URL alone is not a unique key here.
+
+## Haiku: the third question differs across studies
+
+The [Japanese–German comparison](https://doi.org/10.1037/aca0000497)
+describes ten dimensions, with imagery vividness third. We did not
+verify a public item-level linkage between ratings and the exact
+Japanese and German stimuli for that study.
+
+The [expert–novice study](https://www.sciencedirect.com/science/article/pii/S0304422X24000834)
+has [public survey exports](https://osf.io/8gxsu/), but it is a
+different experiment. The two export headers agree on 40 item numbers,
+40 distinct graphic identifiers and all 240 item–question mappings.
+The six dimensions in order are beauty, ambiguity, **interest**,
+emotional valence, emotional intensity and liking. None asks about
+vividness. Substituting the third field would silently change the target.
+
+For a future beauty comparison, the matching graphic references provide
+a possible join across expertise groups. They do not authenticate the
+displayed pixels, transcription, response coding or participant exclusions.
+No images were fetched and no respondent rows were parsed. Neither
+export was used for grading or to select poems.
+
+Run `python -B haiku_headers.py novice_cw20.csv expert_cw20.csv` on
+the raw data files from that OSF project. The [script](haiku_headers.py)
+checks full file hashes but parses just field names and survey labels.
+The [aggregate](haiku-headers.json) contains counts, file references
+and hashes only.
 
 ## Reproduction
 

@@ -1,0 +1,24 @@
+{
+  "files": {
+    "expert": {
+      "osf_id": "65bad29535be2003d6a5053e",
+      "sha256": "516d81631088c2fdad8ec19c3ff7d60f584a563e349dc7eef23f278338008489"
+    },
+    "novice": {
+      "osf_id": "65bad295435c45038ada7f10",
+      "sha256": "f64bcd1a9d2921807834c81ce7faa460c7616724bf25b0525da27dc3fa196a67"
+    }
+  },
+  "identical_item_axis_maps": true,
+  "items": 40,
+  "question_label_sha256": {
+    "1": "7206e6d11cf99dc55bb5b5f3704a3d607b1fba7a617474275f53da9fabdd0c18",
+    "2": "b2dc3270c7cad4b32765da7245fb50a18273ae4e31f49967a37df86a1e0d1645",
+    "3": "4ad5f75b293482d3e527b04999f4aa6c030db574ee3958c931a6cbb79bc85eee",
+    "4": "2a3dcfd46bc57470ed44ffbcd00831ab3b4b4854b5b506493be2da9fcae22cc7",
+    "5": "be293b94265b96bd86eb542d2e000b6df2eb07198567ff871b4e907919366217",
+    "6": "9cf212fd11140e811caff6122c4fc371fa4c0cf6b450b47770bf32b3ebc74022"
+  },
+  "rating_fields_per_form": 240,
+  "unique_graphic_ids": 40
+}

@@ -11,7 +11,9 @@ change or establish a reliable advantage over direct judgment or length.
 The [independent source check](SOURCES.md) found 6,225 within-genre
 pairs with shared readers in a separate study, but no verified mapping
 to exact stimuli. POEMetric's public imagery column did not supply a
-matched expert score table. Neither adds a confirmation result.
+matched expert score table. The [expert–novice haiku survey](SOURCES.md#haiku-the-third-question-differs-across-studies)
+measured interest where a different haiku study measured vividness.
+None adds a confirmation result.
 
 | Method | Correct / tied / reversed | Credit [95% range] | Graded minus method [95% range] | Exact / near ceiling | Mapped MAE |
 |---|---:|---:|---:|---:|---:|
