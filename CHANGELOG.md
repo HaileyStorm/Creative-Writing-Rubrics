@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.20 — 2026-12-26
+
+- Compare repeated verdicts by check with `compare_revision_verdicts`. The report separates repairs and new failures from persistent problems, disagreement and unavailable evidence. HBQ-RS 1.2.1 scoring is unchanged.
+- On synthetic nonfiction, both direct ratings and the share of faithful lines recognized all eight partial repairs twice. The overall verdict correctly stayed NO. The line check did not beat direct.
+- Expand the repeat comparison to 145 rows. In poetry, even the best retrospective ranking of the six observed verdict patterns fell short of direct vividness. No new criterion or weighting is promoted.
+
 ## 1.4.19 — 2026-12-26
 
 - Pass `shared_readers=True` to either repeat comparison helper to compare each pair using only its shared readers. The report counts pairs by overlap and distinguishes missing references from ties.

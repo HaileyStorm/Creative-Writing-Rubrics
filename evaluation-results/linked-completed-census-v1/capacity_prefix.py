@@ -29,6 +29,7 @@ STUDIES = {
     5746: ("control_imagery", 162, "fd84bd5a03d32b9d91d30143b7cece2117ef67a736ffead9e74ae8a21620bef5"),
     5908: ("script_nonfiction", 192, "74aeaf6c580eab2ba99fe7a6ffcb51bf525aeda90dfc6031e25a286efa240c67"),
     6100: ("imagery_two_links", 64, "810ffc99a05c7115e57bc7de45b1f0f563f48a989ffd7d2394cb495d34356ff7"),
+    6164: ("nonfiction_repair", 96, "8b50a465e83057ccf14fda2e1cfc2e468b9235d8606bf76b2fb8ed970adcd1ea"),
 }
 LAST = max(first+n-1 for first, (_,n,_) in STUDIES.items())
 
@@ -92,7 +93,10 @@ def inventory(root):
     need(digest("".join(lines[:6099-35+1]).encode()) ==
          "fbae388701168d41a21a9f4507e7bfb8df4c6e88df5a5060ecd627ab3618b1af",
          "Script and nonfiction reservation snapshot changed")
-    need(snapshot == "6fc61dfc2b72335f46bd5b1742b8e17bb818ffa5fe4f5f99bd92be5d8ed85856",
+    need(digest("".join(lines[:6163-35+1]).encode()) ==
+         "6fc61dfc2b72335f46bd5b1742b8e17bb818ffa5fe4f5f99bd92be5d8ed85856",
+         "Two-link reservation snapshot changed")
+    need(snapshot == "9d85625e2d582b0d340816fc6fa41c612431829026aacef48621b0a9de151b40",
          "Extended reservation snapshot changed")
     anchor = root/"psychdepth-after-two-stops-20261204/cases005-061-v1/capacity34/allocation"
     commit = read(anchor/"commit.json", records[35][3]["prior_commit_sha256"])
@@ -168,7 +172,7 @@ def recent(records, projections, metaphor_path, controls_path):
             scores = read(metaphor_path, "62a83e7d4e11fe08a6a3f5ea7b9cc2c7d233122f5b5e785899875b127b471cba")
             need(scores["terminal_sha256"] == pin and len(scores["rows"]) == n, "Different metaphor replay")
         else:
-            scores = public_scores(name,pin,n) if first in (5402, 5418, 5458, 5682, 5714, 5908, 6100) else None
+            scores = public_scores(name,pin,n) if first in (5402, 5418, 5458, 5682, 5714, 5908, 6100, 6164) else None
         if is_image:
             file, commitment = IMAGES[first]
             projection = read(projections/file,commitment)
@@ -226,7 +230,7 @@ def recent(records, projections, metaphor_path, controls_path):
                          and row["presented_sha256"] == r["presented_sha256"], "Control binding differs")
                 need(scores["plan"] == r["plan_sha256"] and row["slot"] == r["slot"]
                      and row["prompt_sha256"] == r["prompt_sha256"]
-                     and row["scores" if name in ("control_imagery", "script_nonfiction", "imagery_two_links")
+                     and row["scores" if name in ("control_imagery", "script_nonfiction", "imagery_two_links", "nonfiction_repair")
                              else "result"] == value,
                      "Projected score does not match receipt")
                 arms[r["slot"][-1]] += 1

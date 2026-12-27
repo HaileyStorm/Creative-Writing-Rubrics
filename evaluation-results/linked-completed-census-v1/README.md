@@ -1,10 +1,10 @@
 # Partial census of completed study records
 
-## Reservation chain and sixteen recent runs
+## Reservation chain and seventeen recent runs
 
-The [new snapshot](capacity-prefix.json) covers **6,129 reservation
-records**, positions 35–6163 across 104 study directories. These are not
-6,129 completed judgments. Every consecutive predecessor hash matches.
+The [new snapshot](capacity-prefix.json) covers **6,225 reservation
+records**, positions 35–6259 across 105 study directories. These are not
+6,225 completed judgments. Every consecutive predecessor hash matches.
 Position 35 also links to the separate position 34 commit and its intent.
 That commit says `COMMITTED_NO_PROVIDER`; it does not establish what
 happened after allocation. Positions 1–33 are outside this check.
@@ -27,10 +27,11 @@ happened after allocation. Positions 1–33 are outside this check.
 | [Seven-word controls](../hbq-control-imagery-transfer-v1/README.md) | 5746–5907 | 162 | 81 |
 | [Scripts and nonfiction](../hbq-script-nonfiction-v1/README.md) | 5908–6099 | 192 | 96 |
 | [Two imagery links](../hbq-imagery-two-links-v1/README.md) | 6100–6163 | 64 | 32 |
+| [Nonfiction repairs](../hbq-nonfiction-repair-v1/README.md) | 6164–6259 | 96 | 48 |
 
-The 1,248 locally completed positions have 1,248 distinct recorded sessions
-but only 954 distinct response byte strings and 648 distinct prompt hashes.
-600 prompts occurred twice; 48 occurred once. The two 123-call runs share
+The 1,344 locally completed positions have 1,344 distinct recorded sessions
+but only 972 distinct response byte strings and 696 distinct prompt hashes.
+648 prompts occurred twice; 48 occurred once. The two 123-call runs share
 their prompts. Content deduplication would discard planned observations.
 The two 123-call runs include 82 six-question CWR requests with 466 YES,
 10 NO and 16 not applicable answers. These 492 answers are not 492 calls.
@@ -62,6 +63,8 @@ For 5908–6099 it matches all 128 packets and 64 direct ratings, including
 line locators, to the public slots and prompt hashes.
 For 6100–6163 it matches all 64 numeric projections after removing the
 quoted line and explanation.
+For 6164–6259 it matches all 96 nonfiction judgments to the public
+slots, prompt hashes, scores and any line pointers.
 A separate traversal of saved response files matched session, byte,
 prompt-frequency and verdict totals. This relies on prior study-specific
 replays; it does not reauthenticate providers, establish current scoring

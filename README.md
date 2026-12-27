@@ -1,6 +1,6 @@
 # Creative-Writing-Rubrics
 
-**CWR 1.4.19 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
+**CWR 1.4.20 ships HBQ-RS 1.2.1**: a local-first toolkit for turning a review
 brief into small, inspectable questions about creative work, then aggregating
 the answers deterministically. It supports draft review, critique, model and
 dataset evaluation, benchmarking, and synthetic-data workflows without hiding
@@ -210,7 +210,7 @@ The live release-facing work is narrower than the historical experiment log:
 
 ## Install and try it
 
-From the root of the 1.4.19 source distribution or checkout:
+From the root of the 1.4.20 source distribution or checkout:
 
 ```bash
 python -m pip install .
@@ -219,6 +219,8 @@ cwr validate
 ```
 
 For two saved runs of the same draft, see the [editorial comparison instructions](docs/judging.md).
+For two readings of each version, [compare individual verdicts](docs/benchmarking.md#which-checks-improved-twice-and-which-still-fail)
+to see which problems persisted or appeared despite an unchanged total.
 For novels with numbered volumes that restart at Chapter I, use
 [`--segmentation-version 10`](docs/benchmarking.md) to keep each volume
 heading with its opening chapter. Generate new samples and profiles

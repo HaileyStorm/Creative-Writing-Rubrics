@@ -1,0 +1,300 @@
+{
+  "complete": {
+    "direct": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "lines": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "whole": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "decision": "do not advance",
+  "exact": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "final": {
+    "methods": {
+      "direct": {
+        "passes": [
+          {
+            "credit": 1.0,
+            "n": 8
+          },
+          {
+            "credit": 1.0,
+            "n": 8
+          }
+        ],
+        "transitions": {
+          "improved": 8
+        }
+      },
+      "fraction": {
+        "passes": [
+          {
+            "credit": 1.0,
+            "n": 8
+          },
+          {
+            "credit": 1.0,
+            "n": 8
+          }
+        ],
+        "transitions": {
+          "improved": 8
+        }
+      },
+      "lines": {
+        "passes": [
+          {
+            "credit": 1.0,
+            "n": 8
+          },
+          {
+            "credit": 1.0,
+            "n": 8
+          }
+        ],
+        "transitions": {
+          "improved": 8
+        }
+      },
+      "target": {
+        "passes": [
+          {
+            "credit": 1.0,
+            "n": 8
+          },
+          {
+            "credit": 1.0,
+            "n": 8
+          }
+        ],
+        "transitions": {
+          "improved": 8
+        }
+      },
+      "whole": {
+        "passes": [
+          {
+            "credit": 1.0,
+            "n": 8
+          },
+          {
+            "credit": 1.0,
+            "n": 8
+          }
+        ],
+        "transitions": {
+          "improved": 8
+        }
+      }
+    },
+    "omit_one": [
+      0,
+      0
+    ],
+    "other_lines": {
+      "unchanged": 32
+    },
+    "stable_gap": 0
+  },
+  "partial": {
+    "methods": {
+      "direct": {
+        "passes": [
+          {
+            "credit": 1.0,
+            "n": 8
+          },
+          {
+            "credit": 1.0,
+            "n": 8
+          }
+        ],
+        "transitions": {
+          "improved": 8
+        }
+      },
+      "fraction": {
+        "passes": [
+          {
+            "credit": 1.0,
+            "n": 8
+          },
+          {
+            "credit": 1.0,
+            "n": 8
+          }
+        ],
+        "transitions": {
+          "improved": 8
+        }
+      },
+      "lines": {
+        "passes": [
+          {
+            "credit": 0.5,
+            "n": 8
+          },
+          {
+            "credit": 0.5,
+            "n": 8
+          }
+        ],
+        "transitions": {
+          "tied_twice": 8
+        }
+      },
+      "target": {
+        "passes": [
+          {
+            "credit": 1.0,
+            "n": 8
+          },
+          {
+            "credit": 1.0,
+            "n": 8
+          }
+        ],
+        "transitions": {
+          "improved": 8
+        }
+      },
+      "whole": {
+        "passes": [
+          {
+            "credit": 0.5,
+            "n": 8
+          },
+          {
+            "credit": 0.5,
+            "n": 8
+          }
+        ],
+        "transitions": {
+          "tied_twice": 8
+        }
+      }
+    },
+    "omit_one": [
+      0,
+      0
+    ],
+    "other_lines": {
+      "unchanged": 32
+    },
+    "stable_gap": 0
+  },
+  "pointer_both": 8,
+  "pointer_each": [
+    8,
+    8
+  ],
+  "summary": {
+    "direct": {
+      "changed": 2,
+      "drift": 0.125,
+      "matched": 16,
+      "passes": [
+        {
+          "ceiling": 4,
+          "floor": 0,
+          "missing": 0
+        },
+        {
+          "ceiling": 4,
+          "floor": 0,
+          "missing": 0
+        }
+      ],
+      "planned": 16
+    },
+    "fraction": {
+      "changed": 0,
+      "drift": 0.0,
+      "matched": 16,
+      "passes": [
+        {
+          "ceiling": 4,
+          "floor": 0,
+          "missing": 0
+        },
+        {
+          "ceiling": 4,
+          "floor": 0,
+          "missing": 0
+        }
+      ],
+      "planned": 16
+    },
+    "individual": {
+      "changed": 0,
+      "drift": 0,
+      "matched": 48,
+      "passes": [
+        {
+          "ceiling": 32,
+          "floor": 16,
+          "missing": 0
+        },
+        {
+          "ceiling": 32,
+          "floor": 16,
+          "missing": 0
+        }
+      ],
+      "planned": 48
+    },
+    "lines": {
+      "changed": 0,
+      "drift": 0,
+      "matched": 16,
+      "passes": [
+        {
+          "ceiling": 4,
+          "floor": 12,
+          "missing": 0
+        },
+        {
+          "ceiling": 4,
+          "floor": 12,
+          "missing": 0
+        }
+      ],
+      "planned": 16
+    },
+    "whole": {
+      "changed": 0,
+      "drift": 0,
+      "matched": 16,
+      "passes": [
+        {
+          "ceiling": 4,
+          "floor": 12,
+          "missing": 0
+        },
+        {
+          "ceiling": 4,
+          "floor": 12,
+          "missing": 0
+        }
+      ],
+      "planned": 16
+    }
+  }
+}

@@ -1,5 +1,11 @@
 # CWR competitor comparisons: interim, 14 December 2026
 
+**[Repairs that leave another error](../hbq-nonfiction-repair-v1/README.md).**
+The fraction of faithful lines and direct 1–7 ratings each recognized
+8/8 partial repairs twice. Whole-passage verdicts tied on all eight.
+The line check found each error but did not beat direct. Synthetic
+transpositions only, no human ratings.
+
 **[Scripts and creative nonfiction](../hbq-script-nonfiction-v1/README.md).**
 On synthetic script edits all three methods passed 8/8 pairs twice.
 On nonfiction the extra audit instruction passed 3/8 versus 4/8 for
@@ -479,7 +485,7 @@ paired ranges include zero. Keep graded vividness and effectiveness
 separate in further tests.
 
 [Download the repeat comparison (CSV)](repeat-index.csv) or regenerate
-all 135 rows from twenty public result files with Python 3.10+ in this directory:
+all 145 rows from 21 public result files with Python 3.10+ in this directory:
 
 ```text
 python -B repeat_index.py > repeat-index.csv
@@ -507,6 +513,10 @@ metrics. Zero net can also mean equal numbers right and wrong.
   takes precedence over an intermittent tie. The synthetic poetry rows use only
   within-form pairs and include changes of recorded settings. HANNA uses
   every pair of grades or every disjoint pair of two-grade means.
+- Synthetic repair rows separate eight partial from eight final repairs.
+  Drift and endpoints repeat across these rows and cover all 16 passages
+  or, for target, all 48 individual lines. Lines requires every line to
+  pass; fraction is the share passing. Target compares the changed line.
 - Synthetic edit rows separate four losses from four preservations per
   form for ranks. The same drift and endpoint counts for **all 16 texts**
   appear on both rows; do not add them. Strict order can favor either
