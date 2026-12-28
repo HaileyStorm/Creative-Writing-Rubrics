@@ -1,0 +1,153 @@
+{
+  "schema": "lineproof-development-v1",
+  "app_revision": "5e633a46cc6514023271badc8b4830f4209240c3",
+  "bundle": "prose.short_story",
+  "lane": "native gpt-6.2-sol high",
+  "purpose": "Targeted English fiction development evidence only",
+  "question_sha256": {
+    "craft.narrative.plot_and_causality.consequence": "8bef5c9f9ca96b84328c8f41049f6d036b14c18830c5fb2b01230b52cde399db",
+    "craft.narrative.characterization.motives": "76e702ef1d0b975d0693eb7fab523734d8c41957bf640ea99ed9921597d0ca2c",
+    "craft.narrative.dialogue.listening": "368caf65a5218e893cf9c7841f9cf11f5f0c86eafbc58b29040f55fba9d4748f"
+  },
+  "method": "Two isolated packets, one version per family per packet. One assessment per item. Line addresses and exact substrings verified before export. Confidence is subjective. Scores within a family and packet are correlated. Two pairs of alternatives and one pair of distinct works. No holistic grade or preference inferred. Body digests use UTF-8 with visible lines joined by LF, omitting line numbers and final LF. Question digests use compact UTF-8 JSON, sorted keys and literal Unicode.",
+  "records": [
+    {
+      "pair": "a902a1c1d6faaee766bf7eed",
+      "visible_body_sha256": "2b1fcc530c571038330494581411480e852d560e96d1e91351ef155054ccf2ed",
+      "source_type": "public_domain_or_research_revision",
+      "packet_sha256": "2dba4961b6442cce4d42d9b08141cffe48cd3fb13393a55fe3fc518725e3ba4e",
+      "response_sha256": "1020aa65c541c975eac17354cde54c13efdfc9178ffea52c583173d87063290e",
+      "judgments": [
+        {
+          "criterion": "craft.narrative.plot_and_causality.consequence",
+          "verdict": "YES",
+          "confidence": "medium",
+          "masked": false,
+          "verified_span_count": 2
+        },
+        {
+          "criterion": "craft.narrative.dialogue.listening",
+          "verdict": "NOT_APPLICABLE",
+          "confidence": "high",
+          "masked": true,
+          "verified_span_count": 0
+        }
+      ]
+    },
+    {
+      "pair": "075fb9e3d13dbaec2b762cd2",
+      "visible_body_sha256": "37a2c28c3a51b714424236f0d7de73a9141dcb99b44b0c4edebe230da1bb4fa2",
+      "source_type": "public_domain_or_research_revision",
+      "packet_sha256": "2dba4961b6442cce4d42d9b08141cffe48cd3fb13393a55fe3fc518725e3ba4e",
+      "response_sha256": "1020aa65c541c975eac17354cde54c13efdfc9178ffea52c583173d87063290e",
+      "judgments": [
+        {
+          "criterion": "craft.narrative.plot_and_causality.consequence",
+          "verdict": "YES",
+          "confidence": "high",
+          "masked": false,
+          "verified_span_count": 2
+        },
+        {
+          "criterion": "craft.narrative.dialogue.listening",
+          "verdict": "YES",
+          "confidence": "high",
+          "masked": false,
+          "verified_span_count": 2
+        }
+      ]
+    },
+    {
+      "pair": "075fb9e3d13dbaec2b762cd2",
+      "visible_body_sha256": "502ef265fe4dfa7c31f1f66bab6fa36e0ddf237a42f9974e450880a703ed876a",
+      "source_type": "public_domain_or_research_revision",
+      "packet_sha256": "3272270bcab17782ceab368d3cd679795fc2e5e89d6c8221cf5ade1e90ad35ff",
+      "response_sha256": "d0fc8ecabdf2e90186f0f7f3698edb2750ad59c3923cf98eca8f14d2e8bbbc3b",
+      "judgments": [
+        {
+          "criterion": "craft.narrative.plot_and_causality.consequence",
+          "verdict": "YES",
+          "confidence": "high",
+          "masked": false,
+          "verified_span_count": 2
+        },
+        {
+          "criterion": "craft.narrative.dialogue.listening",
+          "verdict": "YES",
+          "confidence": "high",
+          "masked": false,
+          "verified_span_count": 2
+        }
+      ]
+    },
+    {
+      "pair": "cfae3dfcfe4b997235285443",
+      "visible_body_sha256": "6669ea274a306bb74ea8d3238d9a1bf5d38e6d814fd4c6e4e8ce5c8f7d74a5d8",
+      "source_type": "synthetic",
+      "packet_sha256": "3272270bcab17782ceab368d3cd679795fc2e5e89d6c8221cf5ade1e90ad35ff",
+      "response_sha256": "d0fc8ecabdf2e90186f0f7f3698edb2750ad59c3923cf98eca8f14d2e8bbbc3b",
+      "judgments": [
+        {
+          "criterion": "craft.narrative.characterization.motives",
+          "verdict": "NO",
+          "confidence": "medium",
+          "masked": false,
+          "verified_span_count": 2
+        },
+        {
+          "criterion": "craft.narrative.plot_and_causality.consequence",
+          "verdict": "YES",
+          "confidence": "high",
+          "masked": false,
+          "verified_span_count": 2
+        }
+      ]
+    },
+    {
+      "pair": "cfae3dfcfe4b997235285443",
+      "visible_body_sha256": "d43d4fb4e60b88cc408fd2b4d1ce3a6cb67fbbac3cd233ae81d36f080be6f716",
+      "source_type": "synthetic",
+      "packet_sha256": "2dba4961b6442cce4d42d9b08141cffe48cd3fb13393a55fe3fc518725e3ba4e",
+      "response_sha256": "1020aa65c541c975eac17354cde54c13efdfc9178ffea52c583173d87063290e",
+      "judgments": [
+        {
+          "criterion": "craft.narrative.characterization.motives",
+          "verdict": "YES",
+          "confidence": "high",
+          "masked": false,
+          "verified_span_count": 2
+        },
+        {
+          "criterion": "craft.narrative.plot_and_causality.consequence",
+          "verdict": "YES",
+          "confidence": "high",
+          "masked": false,
+          "verified_span_count": 2
+        }
+      ]
+    },
+    {
+      "pair": "a902a1c1d6faaee766bf7eed",
+      "visible_body_sha256": "ed5d74da9414682a0caca03cfdb20f7d5956746c900ea5f9b2ab3370f754d45e",
+      "source_type": "public_domain_or_research_revision",
+      "packet_sha256": "3272270bcab17782ceab368d3cd679795fc2e5e89d6c8221cf5ade1e90ad35ff",
+      "response_sha256": "d0fc8ecabdf2e90186f0f7f3698edb2750ad59c3923cf98eca8f14d2e8bbbc3b",
+      "judgments": [
+        {
+          "criterion": "craft.narrative.plot_and_causality.consequence",
+          "verdict": "NOT_APPLICABLE",
+          "confidence": "medium",
+          "masked": true,
+          "verified_span_count": 0
+        },
+        {
+          "criterion": "craft.narrative.dialogue.listening",
+          "verdict": "NOT_APPLICABLE",
+          "confidence": "high",
+          "masked": true,
+          "verified_span_count": 0
+        }
+      ]
+    }
+  ]
+}
