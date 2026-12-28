@@ -1,0 +1,521 @@
+{
+ "sol27": [
+  "core.economy_and_relevance.detail_relevance",
+  "core.emotional_and_intellectual_effect.modulation",
+  "core.holistic_artistic_success.threshold_1_functional",
+  "core.language_craft.cadence",
+  "core.language_craft.emphasis",
+  "core.length_and_scope_fit.no_padding",
+  "core.mechanics_and_presentation.formatting",
+  "core.mechanics_and_presentation.spelling",
+  "core.task_and_brief_fidelity.pov",
+  "core.task_and_brief_fidelity.sources",
+  "craft.narrative.characterization.behavior",
+  "craft.narrative.dialogue.purpose",
+  "craft.narrative.dialogue.rhythm",
+  "craft.narrative.narrative_momentum.commitment",
+  "craft.narrative.narrative_momentum.no_false_hook",
+  "craft.narrative.narrative_momentum.progress",
+  "craft.narrative.plot_and_causality.complication",
+  "craft.narrative.plot_and_causality.consequence",
+  "craft.narrative.plot_and_causality.decision",
+  "craft.narrative.scene_construction.progression",
+  "craft.narrative.setting_and_atmosphere.atmosphere",
+  "craft.narrative.setting_and_atmosphere.interaction",
+  "craft.narrative.theme_and_subtext.integration",
+  "form.prose.general_prose_fiction.movement",
+  "penalty.purple_prose.proportion",
+  "penalty.repetition.dialogue",
+  "penalty.repetition.image"
+ ],
+ "extra18": [
+  "core.economy_and_relevance.digression",
+  "core.economy_and_relevance.functional_repetition",
+  "core.language_craft.sound",
+  "core.language_craft.syntax",
+  "core.voice_and_stylistic_identity.shift_control",
+  "craft.narrative.characterization.distinction",
+  "craft.narrative.characterization.motives",
+  "craft.narrative.characterization.no_trait_labels",
+  "craft.narrative.dialogue.listening",
+  "craft.narrative.dialogue.naturalness",
+  "craft.narrative.dialogue.voice_distinction",
+  "craft.narrative.narrative_momentum.curiosity",
+  "craft.narrative.plot_and_causality.escalation",
+  "craft.narrative.scene_construction.entry",
+  "craft.narrative.scene_construction.turn",
+  "craft.narrative.theme_and_subtext.emergence",
+  "craft.narrative.theme_and_subtext.subtext",
+  "penalty.repetition.beat"
+ ],
+ "rows": [
+  {
+   "work": "66c896304238b26343da7bcb924df597f1c13d868080f7aba27aa0db5e16bf5e",
+   "mode": "constrained_none",
+   "raw": 86.8921,
+   "adjusted_diagnostic": 81.46240950923836,
+   "role": "development_calibration_only",
+   "qualified": false
+  },
+  {
+   "work": "66c896304238b26343da7bcb924df597f1c13d868080f7aba27aa0db5e16bf5e",
+   "mode": "constrained_sol27",
+   "raw": 86.8921,
+   "adjusted_diagnostic": 81.46240950923836,
+   "role": "development_calibration_only",
+   "qualified": false
+  },
+  {
+   "work": "66c896304238b26343da7bcb924df597f1c13d868080f7aba27aa0db5e16bf5e",
+   "mode": "constrained_sol45",
+   "raw": 87.4964,
+   "adjusted_diagnostic": 81.58611813125633,
+   "role": "development_calibration_only",
+   "qualified": false
+  },
+  {
+   "work": "fc189f116c4719c6b8873581f92abd0a55c27fd6f855c06ce5d60fe3d5fb2f54",
+   "mode": "constrained_none",
+   "raw": 29.8338,
+   "adjusted_diagnostic": 33.77941568709484,
+   "role": "development_calibration_only",
+   "qualified": false
+  },
+  {
+   "work": "fc189f116c4719c6b8873581f92abd0a55c27fd6f855c06ce5d60fe3d5fb2f54",
+   "mode": "constrained_sol27",
+   "raw": 32.1053,
+   "adjusted_diagnostic": 33.765595160870014,
+   "role": "development_calibration_only",
+   "qualified": false
+  },
+  {
+   "work": "fc189f116c4719c6b8873581f92abd0a55c27fd6f855c06ce5d60fe3d5fb2f54",
+   "mode": "constrained_sol45",
+   "raw": 36.6139,
+   "adjusted_diagnostic": 36.83145108557847,
+   "role": "development_calibration_only",
+   "qualified": false
+  },
+  {
+   "work": "419f75a61bf2fd28a9da51b33b654e5d512640ee64a0171498528e44f66f157b",
+   "mode": "constrained_none",
+   "raw": 37.7832,
+   "adjusted_diagnostic": 38.64356482217071,
+   "role": "development_calibration_only",
+   "qualified": false
+  },
+  {
+   "work": "419f75a61bf2fd28a9da51b33b654e5d512640ee64a0171498528e44f66f157b",
+   "mode": "constrained_sol27",
+   "raw": 40.3927,
+   "adjusted_diagnostic": 40.3927,
+   "role": "development_calibration_only",
+   "qualified": false
+  },
+  {
+   "work": "419f75a61bf2fd28a9da51b33b654e5d512640ee64a0171498528e44f66f157b",
+   "mode": "constrained_sol45",
+   "raw": 44.7086,
+   "adjusted_diagnostic": 44.7086,
+   "role": "development_calibration_only",
+   "qualified": false
+  },
+  {
+   "work": "9e0dc5a073156e211d4a078bfb9e469fae10abd20f85ddc218cf54a8daa3dfd4",
+   "mode": "constrained_none",
+   "raw": 43.8099,
+   "adjusted_diagnostic": 43.8099,
+   "role": "development_calibration_only",
+   "qualified": false
+  },
+  {
+   "work": "9e0dc5a073156e211d4a078bfb9e469fae10abd20f85ddc218cf54a8daa3dfd4",
+   "mode": "constrained_sol27",
+   "raw": 45.1206,
+   "adjusted_diagnostic": 45.1206,
+   "role": "development_calibration_only",
+   "qualified": false
+  },
+  {
+   "work": "9e0dc5a073156e211d4a078bfb9e469fae10abd20f85ddc218cf54a8daa3dfd4",
+   "mode": "constrained_sol45",
+   "raw": 49.2059,
+   "adjusted_diagnostic": 49.2059,
+   "role": "development_calibration_only",
+   "qualified": false
+  }
+ ],
+ "development": [
+  {
+   "work": "9e562e4af87e561bec7d6f501fdfd553143b234f95c229cca87d7d4b49f4bddd",
+   "criterion": "craft.narrative.characterization.motives",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.95,
+   "n": 4,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "9e562e4af87e561bec7d6f501fdfd553143b234f95c229cca87d7d4b49f4bddd",
+   "criterion": "craft.narrative.plot_and_causality.consequence",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.95,
+   "n": 4,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "9e562e4af87e561bec7d6f501fdfd553143b234f95c229cca87d7d4b49f4bddd",
+   "criterion": "core.emotional_and_intellectual_effect.modulation",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.96,
+   "n": 6,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "9e562e4af87e561bec7d6f501fdfd553143b234f95c229cca87d7d4b49f4bddd",
+   "criterion": "craft.narrative.dialogue.voice_distinction",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.9428571428571428,
+   "n": 3,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "9e562e4af87e561bec7d6f501fdfd553143b234f95c229cca87d7d4b49f4bddd",
+   "criterion": "craft.narrative.characterization.distinction",
+   "qwen": "NO",
+   "p0": 0.1,
+   "p": 0.39999999999999997,
+   "n": 2,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "331f7d2b71c527623c2fb0eb064b252f41bcfecfdca8fafbb3e1988ea0c3bbfa",
+   "criterion": "craft.narrative.characterization.motives",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.95,
+   "n": 4,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "331f7d2b71c527623c2fb0eb064b252f41bcfecfdca8fafbb3e1988ea0c3bbfa",
+   "criterion": "craft.narrative.plot_and_causality.consequence",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.95,
+   "n": 4,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "331f7d2b71c527623c2fb0eb064b252f41bcfecfdca8fafbb3e1988ea0c3bbfa",
+   "criterion": "core.emotional_and_intellectual_effect.modulation",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.96,
+   "n": 6,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "331f7d2b71c527623c2fb0eb064b252f41bcfecfdca8fafbb3e1988ea0c3bbfa",
+   "criterion": "craft.narrative.dialogue.voice_distinction",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.9428571428571428,
+   "n": 3,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "331f7d2b71c527623c2fb0eb064b252f41bcfecfdca8fafbb3e1988ea0c3bbfa",
+   "criterion": "craft.narrative.characterization.distinction",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.9428571428571428,
+   "n": 3,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "100fe229ff85d8a595e8c329a48cdd571b98fac5f22b726eb9058e78eae4cb81",
+   "criterion": "craft.narrative.characterization.motives",
+   "qwen": "NO",
+   "p0": 0.1,
+   "p": 0.27999999999999997,
+   "n": 1,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "100fe229ff85d8a595e8c329a48cdd571b98fac5f22b726eb9058e78eae4cb81",
+   "criterion": "craft.narrative.plot_and_causality.consequence",
+   "qwen": "NO",
+   "p0": 0.1,
+   "p": 0.27999999999999997,
+   "n": 1,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "100fe229ff85d8a595e8c329a48cdd571b98fac5f22b726eb9058e78eae4cb81",
+   "criterion": "core.emotional_and_intellectual_effect.modulation",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.96,
+   "n": 6,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "100fe229ff85d8a595e8c329a48cdd571b98fac5f22b726eb9058e78eae4cb81",
+   "criterion": "craft.narrative.characterization.distinction",
+   "qwen": "NO",
+   "p0": 0.1,
+   "p": 0.39999999999999997,
+   "n": 2,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "89d3c04fc2bbdf5b0d52b657c258cde05aaf70ec1f35171c36b231234f6d448e",
+   "criterion": "craft.narrative.characterization.motives",
+   "qwen": "NO",
+   "p0": 0.1,
+   "p": 0.27999999999999997,
+   "n": 1,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "89d3c04fc2bbdf5b0d52b657c258cde05aaf70ec1f35171c36b231234f6d448e",
+   "criterion": "craft.narrative.plot_and_causality.consequence",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.9555555555555555,
+   "n": 5,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "89d3c04fc2bbdf5b0d52b657c258cde05aaf70ec1f35171c36b231234f6d448e",
+   "criterion": "core.emotional_and_intellectual_effect.modulation",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.96,
+   "n": 6,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "89d3c04fc2bbdf5b0d52b657c258cde05aaf70ec1f35171c36b231234f6d448e",
+   "criterion": "craft.narrative.dialogue.voice_distinction",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.95,
+   "n": 4,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "89d3c04fc2bbdf5b0d52b657c258cde05aaf70ec1f35171c36b231234f6d448e",
+   "criterion": "craft.narrative.characterization.distinction",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.95,
+   "n": 4,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "328ab78205c27bd7f31a3825451764cb47751d0703b0dd535ce744c39de22dde",
+   "criterion": "craft.narrative.characterization.motives",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.9555555555555555,
+   "n": 5,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "328ab78205c27bd7f31a3825451764cb47751d0703b0dd535ce744c39de22dde",
+   "criterion": "craft.narrative.plot_and_causality.consequence",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.9555555555555555,
+   "n": 5,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "328ab78205c27bd7f31a3825451764cb47751d0703b0dd535ce744c39de22dde",
+   "criterion": "core.emotional_and_intellectual_effect.modulation",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.96,
+   "n": 6,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "328ab78205c27bd7f31a3825451764cb47751d0703b0dd535ce744c39de22dde",
+   "criterion": "craft.narrative.characterization.distinction",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.95,
+   "n": 4,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "d1562c975b022294a31e3ef3da0c5b1075a1404cb24c249d62f6e0020dcd433e",
+   "criterion": "craft.narrative.characterization.motives",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.9555555555555555,
+   "n": 5,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "d1562c975b022294a31e3ef3da0c5b1075a1404cb24c249d62f6e0020dcd433e",
+   "criterion": "craft.narrative.plot_and_causality.consequence",
+   "qwen": "NO",
+   "p0": 0.1,
+   "p": 0.27999999999999997,
+   "n": 1,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "d1562c975b022294a31e3ef3da0c5b1075a1404cb24c249d62f6e0020dcd433e",
+   "criterion": "core.emotional_and_intellectual_effect.modulation",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.96,
+   "n": 6,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "d1562c975b022294a31e3ef3da0c5b1075a1404cb24c249d62f6e0020dcd433e",
+   "criterion": "craft.narrative.characterization.distinction",
+   "qwen": "NO",
+   "p0": 0.1,
+   "p": 0.39999999999999997,
+   "n": 2,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "6f727f4086109234540f5a4a7685487caa47c6f20b3dfb92e0c118dd6313f8e5",
+   "criterion": "craft.narrative.characterization.motives",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.95,
+   "n": 4,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "6f727f4086109234540f5a4a7685487caa47c6f20b3dfb92e0c118dd6313f8e5",
+   "criterion": "craft.narrative.plot_and_causality.consequence",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.95,
+   "n": 4,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "6f727f4086109234540f5a4a7685487caa47c6f20b3dfb92e0c118dd6313f8e5",
+   "criterion": "core.emotional_and_intellectual_effect.modulation",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.96,
+   "n": 6,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "6f727f4086109234540f5a4a7685487caa47c6f20b3dfb92e0c118dd6313f8e5",
+   "criterion": "craft.narrative.dialogue.voice_distinction",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.9428571428571428,
+   "n": 3,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "6f727f4086109234540f5a4a7685487caa47c6f20b3dfb92e0c118dd6313f8e5",
+   "criterion": "craft.narrative.characterization.distinction",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.95,
+   "n": 4,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "aa1ec07635f09a715eac6b24864f8f46addbcb32d2967e15becfd9c5f7677135",
+   "criterion": "craft.narrative.characterization.motives",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.95,
+   "n": 4,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "aa1ec07635f09a715eac6b24864f8f46addbcb32d2967e15becfd9c5f7677135",
+   "criterion": "craft.narrative.plot_and_causality.consequence",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.95,
+   "n": 4,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "aa1ec07635f09a715eac6b24864f8f46addbcb32d2967e15becfd9c5f7677135",
+   "criterion": "core.emotional_and_intellectual_effect.modulation",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.96,
+   "n": 6,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "aa1ec07635f09a715eac6b24864f8f46addbcb32d2967e15becfd9c5f7677135",
+   "criterion": "craft.narrative.dialogue.voice_distinction",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.9428571428571428,
+   "n": 3,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  },
+  {
+   "work": "aa1ec07635f09a715eac6b24864f8f46addbcb32d2967e15becfd9c5f7677135",
+   "criterion": "craft.narrative.characterization.distinction",
+   "qwen": "YES",
+   "p0": 0.9,
+   "p": 0.9428571428571428,
+   "n": 3,
+   "role": "development_group_excluded_only",
+   "qualified": false
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "dev": {
+  "groups": 4,
+  "totals": {
+   "n": 37,
+   "correct": 30,
+   "fails": 0,
+   "brier": {
+    "p0": 0.16135135135135137,
+    "p": 0.08713224517034042
+   }
+  },
+  "cells": [
+   [
+    "consequence",
+    "NO",
+    "YES",
+    1,
+    0.1,
+    0.27999999999999997,
+    2
+   ],
+   [
+    "consequence",
+    "YES",
+    "YES",
+    4,
+    0.9,
+    0.95,
+    4
+   ],
+   [
+    "consequence",
+    "YES",
+    "YES",
+    5,
+    0.9,
+    0.9555555555555555,
+    2
+   ],
+   [
+    "distinction",
+    "NO",
+    "YES",
+    2,
+    0.1,
+    0.39999999999999997,
+    3
+   ],
+   [
+    "distinction",
+    "YES",
+    "YES",
+    3,
+    0.9,
+    0.9428571428571428,
+    2
+   ],
+   [
+    "distinction",
+    "YES",
+    "YES",
+    4,
+    0.9,
+    0.95,
+    3
+   ],
+   [
+    "modulation",
+    "YES",
+    "YES",
+    6,
+    0.9,
+    0.96,
+    8
+   ],
+   [
+    "motives",
+    "NO",
+    "YES",
+    1,
+    0.1,
+    0.27999999999999997,
+    2
+   ],
+   [
+    "motives",
+    "YES",
+    "YES",
+    4,
+    0.9,
+    0.95,
+    4
+   ],
+   [
+    "motives",
+    "YES",
+    "YES",
+    5,
+    0.9,
+    0.9555555555555555,
+    2
+   ],
+   [
+    "voice_distinction",
+    "YES",
+    "YES",
+    3,
+    0.9,
+    0.9428571428571428,
+    4
+   ],
+   [
+    "voice_distinction",
+    "YES",
+    "YES",
+    4,
+    0.9,
+    0.95,
+    1
+   ]
+  ]
+ },
+ "held_medium": {
+  "groups": 4,
+  "totals": {
+   "n": 54,
+   "correct": 46,
+   "fails": 2,
+   "brier": {
+    "p0": 0.12851851851851853,
+    "p": 0.09856764368298761
+   }
+  },
+  "cells": [
+   [
+    "consequence",
+    "NO",
+    "YES",
+    2,
+    0.1,
+    0.39999999999999997,
+    1
+   ],
+   [
+    "consequence",
+    "YES",
+    "YES",
+    6,
+    0.9,
+    0.96,
+    11
+   ],
+   [
+    "distinction",
+    "NO",
+    "YES",
+    3,
+    0.1,
+    0.4857142857142857,
+    1
+   ],
+   [
+    "distinction",
+    "YES",
+    "YES",
+    5,
+    0.9,
+    0.9555555555555555,
+    9
+   ],
+   [
+    "modulation",
+    "NO",
+    "YES",
+    0,
+    0.1,
+    0.1,
+    1
+   ],
+   [
+    "modulation",
+    "YES",
+    "YES",
+    8,
+    0.9,
+    0.9666666666666667,
+    11
+   ],
+   [
+    "motives",
+    "NO",
+    "YES",
+    2,
+    0.1,
+    0.39999999999999997,
+    1
+   ],
+   [
+    "motives",
+    "YES",
+    "NO",
+    6,
+    0.9,
+    0.96,
+    1
+   ],
+   [
+    "motives",
+    "YES",
+    "YES",
+    6,
+    0.9,
+    0.96,
+    10
+   ],
+   [
+    "voice_distinction",
+    "NO",
+    "YES",
+    0,
+    0.1,
+    0.1,
+    2
+   ],
+   [
+    "voice_distinction",
+    "YES",
+    "NO",
+    5,
+    0.9,
+    0.9555555555555555,
+    1
+   ],
+   [
+    "voice_distinction",
+    "YES",
+    "YES",
+    5,
+    0.9,
+    0.9555555555555555,
+    5
+   ]
+  ]
+ },
+ "constrained_none": {
+  "held_families": 2,
+  "held_works": 3,
+  "mae": 8.904999999999994,
+  "refit_mae": 9.066095628561392,
+  "mean_signed": -2.6048000000000044,
+  "dev_slopes": [
+   0.6118888387898289,
+   0.7980934738915277
+  ]
+ },
+ "constrained_sol27": {
+  "held_families": 2,
+  "held_works": 3,
+  "mae": 5.763124999999999,
+  "refit_mae": 8.311346884709803,
+  "mean_signed": -3.8817249999999994,
+  "dev_slopes": [
+   0.7896949648663012,
+   0.7980934738915277
+  ]
+ },
+ "constrained_sol45": {
+  "held_families": 2,
+  "held_works": 3,
+  "mae": 5.5670749999999956,
+  "refit_mae": 8.037704152121563,
+  "mean_signed": -2.718525000000003,
+  "dev_slopes": [
+   0.9357517245271931,
+   0.7850525207393088
+  ]
+ },
+ "medium_ranks": {
+  "comparisons": 12,
+  "qwen": 11,
+  "length": 5
+ },
+ "high_overlap": {
+  "sol": {
+   "refs": 48,
+   "valid": 44,
+   "agree": 44
+  },
+  "astra": {
+   "refs": 2,
+   "valid": 2,
+   "agree": 2
+  }
+ },
+ "wpb_full": {
+  "words": {
+   "available": 10,
+   "decided": 10,
+   "correct": 8,
+   "length_same": 8,
+   "regret": 2
+  },
+  "direct": {
+   "available": 10,
+   "decided": 9,
+   "correct": 5,
+   "length_same": 7,
+   "regret": 5
+  },
+  "full": {
+   "available": 10,
+   "decided": 10,
+   "correct": 7,
+   "length_same": 8,
+   "regret": 3
+  },
+  "patched": {
+   "available": 10,
+   "decided": 10,
+   "correct": 7,
+   "length_same": 8,
+   "regret": 3
+  }
+ },
+ "wpb_held": {
+  "total": 31,
+  "decisive": 31,
+  "longer": 21,
+  "n_standalone": 23,
+  "dual_cites": 2,
+  "cap": 119,
+  "coverage_both": 0,
+  "direct": [
+   30,
+   20,
+   21,
+   7
+  ],
+  "stable": [
+   16,
+   13,
+   12,
+   4
+  ],
+  "concordant": [
+   14,
+   11,
+   10,
+   4
+  ],
+  "strict": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "cost": {
+  "calls": 336,
+  "input": 1327552,
+  "output": 151038,
+  "cached": 131072,
+  "seconds": 608.0924584768072
+ },
+ "provenance": {
+  "plusbank/calibration.json": "6dacfd910a98a2af305c2b165af62fe59dfa4aad56126173390df18b496b8f02",
+  "verdictlab/mixmetrics.json": "50f89fdefec6f4f674a0c7408a3664723cbf8296806e5f1bb6adc1f85a74c2bf",
+  "extendedplus/comparison.json": "3ff61281ab39ce74323c908d44c04b1dc4bc214bbd7030b457b4bd535b6836bd",
+  "plusfull/ordering.json": "e32198ee61846b2e14c21fa18cb84129e2a73f3a375296ecb5e37274868be1fe",
+  "plusfull/cost.json": "df8380b7c56c80b7097f28dc5c38edf7d85e947794488f3b6d728df6deb62a3e",
+  "admit/prior_stats.json": "24f07048504a82b923d4e90edcd637676f2996023d0b02467aa283395b415b88",
+  "plusbank/independent.json": "ca846eb77bcfef55c8b704ec3ecabd4b9877b0ae820f280f42f7877a51475040"
+ }
+}

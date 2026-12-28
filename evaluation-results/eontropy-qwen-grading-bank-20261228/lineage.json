@@ -1,0 +1,26 @@
+{
+ "version": 1,
+ "local_teacher": "Qwen4-35B-A3B",
+ "publication_role": "observations_only",
+ "artifacts": {
+  "weakbank/pool.json": "d34eb16c87ff5af79f9eb18f87a948a3a0fbfd8944a24e7019fc2239e92d828a",
+  "weakbank/weak.json": "17acc39188f1df131f71ce85b108e4d17bea0d5b822918bec67b98e3460f3641",
+  "shelf/bank.json": "389237a3f81fe829d85440637a41c2ea3adcf87905ff8ff4042e5ab5ef9262c5",
+  "extendedplus/addressed.jsonl.gz": "17199dfbaf2997b9c666e578cd0509cd801d84df185ef1b057f405cd3c94bffd",
+  "firstread/criterion.json": "ff4b6c0113e9897d53dbb1f61715a4ffadd9782c5328e59826fbb6fd1948cf8d",
+  "firstread/human.json": "3445d7096a7f4842dbd2af731892bfbd11af4989b5fdc579af6f851cca88748a",
+  "firstread/sensitivity.json": "eb8044559fc607fb002631d460dfea73e185b4324d9ced81355824723cd25bc1",
+  "admit/screened.jsonl": "6f1e6f12dd96fba41f98d8daea8f47e2f91af9cd97739a9d0176501d3fd2af8a",
+  "plusfull/full.jsonl.gz": "ca85a3b9c7245208daaac6ec1baf67f69beac1d9bd2292c8c2aa820bc9ca092e",
+  "plusbank/bundle.json": "d89f006cea3ad1946f73f9a71407d425d2631b3e1a951f363ec91579d4c60ca9",
+  "plusbank/calibration.json": "6dacfd910a98a2af305c2b165af62fe59dfa4aad56126173390df18b496b8f02",
+  "verdictlab/table.json": "9224dfe6f302978862b80733eff8640602437b8c53a2cc80c35580a94ca5d90c",
+  "signedbank/questions.json": "ee0004a902cd14e8999299abc2f469278ede10e5887bde590bc6ea95ad860a68"
+ },
+ "development_sources": {
+  "historical_catalog": "71d278659b7221284cda7a34e59fef4dadabcda1d921b81520af653e139a72f0",
+  "form_contexts": "906bc3b0cca4381c3cd2c60ad4a757862aeebd61858ce0c0db642d64d7d3d543",
+  "spectrum_contexts": "2e658b19aa597b70d18e8add36f9045ff62278a700f2dfdb74d245745e320531",
+  "grid_protocol": "9744c3b29ef3d3881bfbf421d099d6977051faf9c24587e162b8363c6499cb7d"
+ }
+}

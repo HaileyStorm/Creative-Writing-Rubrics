@@ -1,0 +1,414 @@
+{
+ "ecs/anchor": {
+  "slots": 72,
+  "unique": 72,
+  "status": {
+   "SCORED": 72
+  },
+  "verdict": {
+   "YES": 5921,
+   "NOT_APPLICABLE": 1598,
+   "NO": 966,
+   "CANNOT_ASSESS": 11
+  },
+  "numeric_n": 72,
+  "score_sum": 5671.798500000001,
+  "public_records": 0
+ },
+ "ecs/contextual": {
+  "slots": 76,
+  "unique": 76,
+  "status": {
+   "SCORED": 76
+  },
+  "verdict": {
+   "YES": 7693,
+   "NOT_APPLICABLE": 1696,
+   "NO": 719,
+   "CANNOT_ASSESS": 12
+  },
+  "numeric_n": 76,
+  "score_sum": 6531.544199999998,
+  "public_records": 0
+ },
+ "ecs/donorlab": {
+  "slots": 24,
+  "unique": 24,
+  "status": {
+   "SCORED": 24
+  },
+  "verdict": {
+   "YES": 3846,
+   "NOT_APPLICABLE": 366,
+   "NO": 57,
+   "CANNOT_ASSESS": 3
+  },
+  "numeric_n": 24,
+  "score_sum": 2328.9727,
+  "public_records": 0
+ },
+ "ecs/editorial": {
+  "slots": 24,
+  "unique": 24,
+  "status": {
+   "SCORED": 24
+  },
+  "verdict": {
+   "NO": 166,
+   "NOT_APPLICABLE": 336,
+   "YES": 2706,
+   "CANNOT_ASSESS": 8
+  },
+  "numeric_n": 24,
+  "score_sum": 2144.879,
+  "public_records": 0
+ },
+ "ecs/forms": {
+  "slots": 16,
+  "unique": 16,
+  "status": {
+   "SCORED": 16
+  },
+  "verdict": {
+   "YES": 1957,
+   "NOT_APPLICABLE": 225,
+   "NO": 157,
+   "CANNOT_ASSESS": 5
+  },
+  "numeric_n": 16,
+  "score_sum": 1431.0795,
+  "public_records": 16
+ },
+ "ecs/grades": {
+  "slots": 105,
+  "unique": 105,
+  "status": {
+   "SCORED": 105
+  },
+  "verdict": {
+   "YES": 16875,
+   "NOT_APPLICABLE": 1411,
+   "NO": 396,
+   "CANNOT_ASSESS": 8
+  },
+  "numeric_n": 105,
+  "score_sum": 10082.844000000001,
+  "public_records": 0
+ },
+ "ecs/grounded": {
+  "slots": 16,
+  "unique": 16,
+  "status": {
+   "SCORED": 16
+  },
+  "verdict": {
+   "YES": 1670,
+   "NOT_APPLICABLE": 367,
+   "NO": 105,
+   "CANNOT_ASSESS": 2
+  },
+  "numeric_n": 16,
+  "score_sum": 1451.3932,
+  "public_records": 0
+ },
+ "ecs/linklab/corate": {
+  "slots": 57,
+  "unique": 57,
+  "status": {
+   "SCORED": 57
+  },
+  "verdict": {
+   "YES": 6005,
+   "NO": 1756,
+   "NOT_APPLICABLE": 1329
+  },
+  "numeric_n": 57,
+  "score_sum": 4024.471500000001,
+  "public_records": 0
+ },
+ "ecs/linklab/grades": {
+  "slots": 16,
+  "unique": 16,
+  "status": {
+   "SCORED": 16
+  },
+  "verdict": {
+   "YES": 1402,
+   "NOT_APPLICABLE": 321,
+   "NO": 415,
+   "CANNOT_ASSESS": 6
+  },
+  "numeric_n": 16,
+  "score_sum": 1165.9704,
+  "public_records": 0
+ },
+ "ecs/linklab/headguard": {
+  "slots": 24,
+  "unique": 24,
+  "status": {
+   "SCORED": 24
+  },
+  "verdict": {
+   "YES": 1506,
+   "NOT_APPLICABLE": 267,
+   "NO": 507
+  },
+  "numeric_n": 24,
+  "score_sum": 1662.9688999999998,
+  "public_records": 0
+ },
+ "ecs/linklab/longfit": {
+  "slots": 36,
+  "unique": 36,
+  "status": {
+   "SCORED": 36
+  },
+  "verdict": {
+   "YES": 4016,
+   "NOT_APPLICABLE": 869,
+   "NO": 1235
+  },
+  "numeric_n": 36,
+  "score_sum": 2492.433299999999,
+  "public_records": 0
+ },
+ "ecs/linklab/plusfull": {
+  "slots": 68,
+  "unique": 59,
+  "status": {
+   "SCORED": 59
+  },
+  "verdict": {
+   "YES": 8380,
+   "NO": 1505,
+   "NOT_APPLICABLE": 617
+  },
+  "numeric_n": 59,
+  "score_sum": 4673.671000000002,
+  "public_records": 58
+ },
+ "ecs/linklab/rankcheck": {
+  "slots": 56,
+  "unique": 56,
+  "status": {
+   "PROVISIONAL": 1,
+   "SCORED": 55
+  },
+  "verdict": {
+   "CANNOT_ASSESS": 140,
+   "YES": 6426,
+   "NO": 2535,
+   "NOT_APPLICABLE": 535
+  },
+  "numeric_n": 55,
+  "score_sum": 3437.5287000000003,
+  "public_records": 0
+ },
+ "ecs/linklab/verdictlab": {
+  "slots": 17,
+  "unique": 17,
+  "status": {
+   "SCORED": 17
+  },
+  "verdict": {
+   "YES": 2028,
+   "NO": 804,
+   "NOT_APPLICABLE": 194
+  },
+  "numeric_n": 17,
+  "score_sum": 1081.4259,
+  "public_records": 4
+ },
+ "ecs/linklab/weak": {
+  "slots": 12,
+  "unique": 12,
+  "status": {
+   "SCORED": 12
+  },
+  "verdict": {
+   "YES": 1861,
+   "NOT_APPLICABLE": 142,
+   "NO": 133
+  },
+  "numeric_n": 12,
+  "score_sum": 1080.3242999999998,
+  "public_records": 0
+ },
+ "ecs/linklab/weakbank": {
+  "slots": 27,
+  "unique": 27,
+  "status": {
+   "SCORED": 26,
+   "INELIGIBLE": 1
+  },
+  "verdict": {
+   "YES": 2118,
+   "NOT_APPLICABLE": 301,
+   "NO": 1723
+  },
+  "numeric_n": 26,
+  "score_sum": 1189.3462,
+  "public_records": 4
+ },
+ "ecs/planprobe": {
+  "slots": 58,
+  "unique": 58,
+  "status": {
+   "SCORED": 58
+  },
+  "verdict": {
+   "YES": 9181,
+   "NOT_APPLICABLE": 714,
+   "NO": 425,
+   "CANNOT_ASSESS": 4
+  },
+  "numeric_n": 58,
+  "score_sum": 5351.498499999998,
+  "public_records": 0
+ },
+ "ecs/prefill": {
+  "slots": 32,
+  "unique": 32,
+  "status": {
+   "SCORED": 32
+  },
+  "verdict": {
+   "YES": 5080,
+   "NOT_APPLICABLE": 411,
+   "NO": 204,
+   "CANNOT_ASSESS": 1
+  },
+  "numeric_n": 32,
+  "score_sum": 3005.9850999999994,
+  "public_records": 0
+ },
+ "ecs/reader3": {
+  "slots": 36,
+  "unique": 36,
+  "status": {
+   "SCORED": 36
+  },
+  "verdict": {
+   "YES": 4575,
+   "NOT_APPLICABLE": 507,
+   "NO": 264,
+   "CANNOT_ASSESS": 6
+  },
+  "numeric_n": 36,
+  "score_sum": 3241.2971,
+  "public_records": 36
+ },
+ "ecs/reliability": {
+  "slots": 60,
+  "unique": 60,
+  "status": {
+   "SCORED": 60
+  },
+  "verdict": {
+   "NO": 533,
+   "NOT_APPLICABLE": 1394,
+   "YES": 6042,
+   "CANNOT_ASSESS": 7
+  },
+  "numeric_n": 60,
+  "score_sum": 5175.514899999999,
+  "public_records": 0
+ },
+ "ecs/storyjudge": {
+  "slots": 56,
+  "unique": 56,
+  "status": {
+   "SCORED": 56
+  },
+  "verdict": {
+   "YES": 8563,
+   "NOT_APPLICABLE": 914,
+   "NO": 491
+  },
+  "numeric_n": 56,
+  "score_sum": 5134.8524,
+  "public_records": 0
+ },
+ "ecs/tokenprobe": {
+  "slots": 29,
+  "unique": 29,
+  "status": {
+   "SCORED": 29
+  },
+  "verdict": {
+   "YES": 4212,
+   "NOT_APPLICABLE": 474,
+   "NO": 472,
+   "CANNOT_ASSESS": 4
+  },
+  "numeric_n": 29,
+  "score_sum": 2455.4027,
+  "public_records": 0
+ },
+ "ecs/transferstudy": {
+  "slots": 48,
+  "unique": 48,
+  "status": {
+   "SCORED": 48
+  },
+  "verdict": {
+   "YES": 6137,
+   "NOT_APPLICABLE": 655,
+   "NO": 342,
+   "CANNOT_ASSESS": 2
+  },
+  "numeric_n": 48,
+  "score_sum": 4359.7117,
+  "public_records": 0
+ },
+ "efficiency-adapters-20261224": {
+  "slots": 262,
+  "unique": 262,
+  "status": {
+   "SCORED": 262
+  },
+  "verdict": {
+   "YES": 42144,
+   "NOT_APPLICABLE": 3116,
+   "NO": 1361,
+   "CANNOT_ASSESS": 15
+  },
+  "numeric_n": 262,
+  "score_sum": 24923.943000000014,
+  "public_records": 99
+ },
+ "grid": {
+  "slots": 464,
+  "unique": 464,
+  "status": {
+   "SCORED": 386,
+   "INELIGIBLE": 78
+  },
+  "verdict": {
+   "YES": 61476,
+   "NOT_APPLICABLE": 5087,
+   "NO": 4387,
+   "CANNOT_ASSESS": 2346
+  },
+  "numeric_n": 386,
+  "score_sum": 35970.895099999994,
+  "public_records": 224
+ },
+ "uncapped": {
+  "slots": 146,
+  "unique": 145,
+  "status": {
+   "INELIGIBLE": 29,
+   "SCORED": 116
+  },
+  "verdict": {
+   "NO": 1105,
+   "YES": 18594,
+   "NOT_APPLICABLE": 1544,
+   "CANNOT_ASSESS": 915
+  },
+  "numeric_n": 116,
+  "score_sum": 10941.196400000003,
+  "public_records": 61
+ }
+}
