@@ -1,0 +1,115 @@
+{
+ "kind": "development_source_coverage",
+ "description": "Inventory of existing independent reviewer decisions on English fiction. No new grades. Families within each module may overlap across modules. These counts do not measure human alignment.",
+ "reference_revision": "2a7bcb731fa8feca30790a7f9d76b6364f46d7a8",
+ "canonical_story_question_payload_sha256": "d66c9a9e8471bb57d9ad80c4780349126464c177663b8dca012f44ff2ce52c11",
+ "eligibility": "Development items only. Excludes prior local comparison prompts. No per-item identifiers, ballots, answers or prose.",
+ "rule": "Within a work, two reviewers independently pass one domain criterion and fail another in the same module. Across works, they both pass one draft and both fail the other on the identical question. Missing states, differences and inapplicable responses cannot supply either sign.",
+ "sources": {
+  "TTCW": {
+   "description": "AI-written subset of Art or Artifice, verified matching question payload. State decisions only.",
+   "unit": "plot",
+   "reviewers": "Historical Sol High and Grok",
+   "works": 24,
+   "families": 8,
+   "words_at_least_1000": 23,
+   "modules": {
+    "character": {
+     "mixed": 23,
+     "mixed_families": 8,
+     "mixed_long": 22,
+     "flip_families": 8
+    },
+    "plot": {
+     "mixed": 20,
+     "mixed_families": 8,
+     "mixed_long": 19,
+     "flip_families": 8
+    },
+    "effect": {
+     "mixed": 17,
+     "mixed_families": 8,
+     "mixed_long": 16,
+     "flip_families": 5
+    },
+    "scope": {
+     "mixed": 24,
+     "mixed_families": 8,
+     "mixed_long": 23,
+     "flip_families": 6
+    },
+    "dialogue": {
+     "mixed": 14,
+     "mixed_families": 7,
+     "mixed_long": 14,
+     "flip_families": 5
+    }
+   },
+   "source": "https://github.com/salesforce/creativity_eval/tree/3d029879df6878f611363db88cc02d465699bc51/Art_or_Artifice"
+  },
+  "Bindery": {
+   "description": "Intact public-domain works and research revisions. Selected exact questions. Intact pairs can be separate stories.",
+   "unit": "same-author comparison",
+   "reviewers": "Sol Medium and Astra Medium",
+   "works": 112,
+   "families": 56,
+   "words_at_least_1000": 52,
+   "modules": {
+    "character": {
+     "mixed": 23,
+     "mixed_families": 17,
+     "mixed_long": 8,
+     "flip_families": 7
+    },
+    "plot": {
+     "mixed": 8,
+     "mixed_families": 7,
+     "mixed_long": 6,
+     "flip_families": 5
+    },
+    "effect": {
+     "mixed": 21,
+     "mixed_families": 14,
+     "mixed_long": 14,
+     "flip_families": 7
+    }
+   },
+   "source": "evaluation-results/eontropy-independent-review-metadata-20261227"
+  },
+  "Atlas": {
+   "description": "Original synthetic research fiction, paired editions. Selected exact questions.",
+   "unit": "premise",
+   "reviewers": "Sol Medium and Astra Medium",
+   "works": 30,
+   "families": 15,
+   "words_at_least_1000": 6,
+   "modules": {
+    "character": {
+     "mixed": 3,
+     "mixed_families": 3,
+     "mixed_long": 0,
+     "flip_families": 3
+    },
+    "plot": {
+     "mixed": 3,
+     "mixed_families": 3,
+     "mixed_long": 0,
+     "flip_families": 4
+    },
+    "effect": {
+     "mixed": 5,
+     "mixed_families": 5,
+     "mixed_long": 0,
+     "flip_families": 5
+    }
+   },
+   "source": "evaluation-results/eontropy-independent-review-metadata-20261227"
+  }
+ },
+ "fields": {
+  "mixed": "Works with both signs",
+  "mixed_families": "Families with such a work",
+  "mixed_long": "Such works with at least 1000 whitespace-delimited words",
+  "flip_families": "Families with an opposite decision on the same question across two works or versions"
+ }
+}
