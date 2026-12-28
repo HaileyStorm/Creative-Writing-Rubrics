@@ -1,0 +1,1560 @@
+{
+ "released": {
+  "reports": 64,
+  "mixed": 4,
+  "works": 34,
+  "answers": 448,
+  "registry_joins": 30
+ },
+ "inputs": {
+  "parent_works": "3c35116ed23dd355a18bae242ffdfce2b4b5a6ded281667b86d94b7d25501a6a",
+  "parent_grades": "7717b9866074d347581f3aa4873f9d332035d83202faa5138e164d8e54af50d5",
+  "sequel_grades": "b7841770ba32550a70c6dac89ba3f2f607f6cf20b439b77522f7bde43d66aa35",
+  "criteria": "85d3cdd5fb0537a7749203b614c0f064f827521d98828b3899f09c37a6b5ea01",
+  "reference_bank": "8bc163435a1db802685070bea9ac896ebb4ab966a77f0b01a7371dfbaa33e2fb",
+  "split": "4085f7e74fbc169a2e833fa37c89391709f04bda56d081c1652d57d02c1f15c0",
+  "plan": "d291eb6881e82e3abb9233bb36f86c7720b06a949e06026b89186f68ddfc80a3",
+  "experiment": "f4512ce2a91c96890fa17bb05b84bc8e4adc493aee7248c9791d5b3e790844f0",
+  "expert_data": "25e4ae154d1365e47ce68eae17b1af0da57705d54eddc321bb0b9ac4ca696192",
+  "edited_review": "1a0d4290db443524fd7b6383085df6bd0bbe4c2c619220e366b892a7b33671df",
+  "editor_questions": "78c3c228fba73430c8ad5fd40107db6f952f3dd0cc778fdb947cdeabdb1be846"
+ },
+ "human": {
+  "plots": 8,
+  "all": {
+   "qwen": {
+    "candidates": 24,
+    "references": 24,
+    "decided": 24,
+    "correct": 20,
+    "loss": 15,
+    "tie": 0,
+    "groups": 8,
+    "all_three": 5
+   },
+   "shorter": {
+    "candidates": 24,
+    "references": 24,
+    "decided": 24,
+    "correct": 18,
+    "loss": 32,
+    "tie": 0,
+    "groups": 8,
+    "all_three": 2,
+    "paired_p_vs_qwen": 0.75
+   },
+   "longer": {
+    "candidates": 24,
+    "references": 24,
+    "decided": 24,
+    "correct": 6,
+    "loss": 146,
+    "tie": 0,
+    "groups": 8,
+    "all_three": 0
+   },
+   "generator_loo": {
+    "candidates": 24,
+    "references": 24,
+    "decided": 24,
+    "correct": 20,
+    "loss": 18,
+    "tie": 0,
+    "groups": 8,
+    "all_three": 4,
+    "paired_p_vs_qwen": 1.0
+   },
+   "direct": {
+    "candidates": 24,
+    "references": 24,
+    "decided": 23,
+    "correct": 12,
+    "loss": 64,
+    "tie": 1,
+    "groups": 8,
+    "all_three": 2
+   }
+  },
+  "subset_outside_fit": {
+   "qwen": {
+    "candidates": 12,
+    "references": 12,
+    "decided": 12,
+    "correct": 9,
+    "loss": 11,
+    "tie": 0,
+    "groups": 4,
+    "all_three": 2
+   },
+   "shorter": {
+    "candidates": 12,
+    "references": 12,
+    "decided": 12,
+    "correct": 9,
+    "loss": 11,
+    "tie": 0,
+    "groups": 4,
+    "all_three": 1
+   },
+   "longer": {
+    "candidates": 12,
+    "references": 12,
+    "decided": 12,
+    "correct": 3,
+    "loss": 61,
+    "tie": 0,
+    "groups": 4,
+    "all_three": 0
+   },
+   "generator_loo": {
+    "candidates": 12,
+    "references": 12,
+    "decided": 12,
+    "correct": 10,
+    "loss": 9,
+    "tie": 0,
+    "groups": 4,
+    "all_three": 2
+   },
+   "direct": {
+    "candidates": 12,
+    "references": 12,
+    "decided": 12,
+    "correct": 6,
+    "loss": 26,
+    "tie": 0,
+    "groups": 4,
+    "all_three": 1
+   }
+  },
+  "by_generator_pair": {
+   "Claude-GPT3.5/qwen": {
+    "candidates": 8,
+    "references": 8,
+    "decided": 8,
+    "correct": 7,
+    "loss": 4,
+    "tie": 0
+   },
+   "Claude-GPT3.5/generator_loo": {
+    "candidates": 8,
+    "references": 8,
+    "decided": 8,
+    "correct": 8,
+    "loss": 0,
+    "tie": 0
+   },
+   "Claude-GPT3.5/shorter": {
+    "candidates": 8,
+    "references": 8,
+    "decided": 8,
+    "correct": 8,
+    "loss": 0,
+    "tie": 0
+   },
+   "Claude-GPT4/qwen": {
+    "candidates": 8,
+    "references": 8,
+    "decided": 8,
+    "correct": 6,
+    "loss": 7,
+    "tie": 0
+   },
+   "Claude-GPT4/generator_loo": {
+    "candidates": 8,
+    "references": 8,
+    "decided": 8,
+    "correct": 5,
+    "loss": 14,
+    "tie": 0
+   },
+   "Claude-GPT4/shorter": {
+    "candidates": 8,
+    "references": 8,
+    "decided": 8,
+    "correct": 5,
+    "loss": 14,
+    "tie": 0
+   },
+   "GPT3.5-GPT4/qwen": {
+    "candidates": 8,
+    "references": 8,
+    "decided": 8,
+    "correct": 7,
+    "loss": 4,
+    "tie": 0
+   },
+   "GPT3.5-GPT4/generator_loo": {
+    "candidates": 8,
+    "references": 8,
+    "decided": 8,
+    "correct": 7,
+    "loss": 4,
+    "tie": 0
+   },
+   "GPT3.5-GPT4/shorter": {
+    "candidates": 8,
+    "references": 8,
+    "decided": 8,
+    "correct": 5,
+    "loss": 18,
+    "tie": 0
+   }
+  },
+  "tests": {
+   "0": 799,
+   "1": 209
+  },
+  "test_votes": 1008
+ },
+ "alignment": {
+  "ttcw": {
+   "works": 24,
+   "leaves": {
+    "core.length_and_scope_fit.form": {
+     "n": 24,
+     "shared": 24,
+     "counts": {
+      "YN": 10,
+      "YY": 14
+     },
+     "positive_recall": 0.5833333333333334,
+     "negative_recall": null
+    },
+    "core.length_and_scope_fit.operation": {
+     "n": 17,
+     "shared": 17,
+     "counts": {
+      "YY": 14,
+      "YN": 3
+     },
+     "positive_recall": 0.8235294117647058,
+     "negative_recall": null
+    },
+    "core.length_and_scope_fit.development": {
+     "n": 23,
+     "shared": 23,
+     "counts": {
+      "YY": 4,
+      "NY": 16,
+      "NN": 2,
+      "YN": 1
+     },
+     "positive_recall": 0.8,
+     "negative_recall": 0.1111111111111111
+    },
+    "core.length_and_scope_fit.density": {
+     "n": 24,
+     "shared": 24,
+     "counts": {
+      "NN": 23,
+      "NY": 1
+     },
+     "positive_recall": null,
+     "negative_recall": 0.9583333333333334
+    },
+    "core.length_and_scope_fit.ending": {
+     "n": 16,
+     "shared": 16,
+     "counts": {
+      "YY": 12,
+      "NN": 2,
+      "NY": 1,
+      "YN": 1
+     },
+     "positive_recall": 0.9230769230769231,
+     "negative_recall": 0.6666666666666666
+    },
+    "core.length_and_scope_fit.no_padding": {
+     "n": 19,
+     "shared": 19,
+     "counts": {
+      "NN": 14,
+      "NY": 4,
+      "YY": 1
+     },
+     "positive_recall": 1.0,
+     "negative_recall": 0.7777777777777778
+    },
+    "core.length_and_scope_fit.no_underbuild": {
+     "n": 11,
+     "shared": 10,
+     "counts": {
+      "YY": 7,
+      "NY": 2,
+      "YN": 1,
+      "NX": 1
+     },
+     "positive_recall": 0.875,
+     "negative_recall": 0.0
+    },
+    "craft.narrative.characterization.dimensionality": {
+     "n": 22,
+     "shared": 22,
+     "counts": {
+      "YN": 13,
+      "YY": 6,
+      "NN": 3
+     },
+     "positive_recall": 0.3157894736842105,
+     "negative_recall": 1.0
+    },
+    "craft.narrative.characterization.behavior": {
+     "n": 23,
+     "shared": 23,
+     "counts": {
+      "YN": 16,
+      "YY": 7
+     },
+     "positive_recall": 0.30434782608695654,
+     "negative_recall": null
+    },
+    "craft.narrative.characterization.motives": {
+     "n": 19,
+     "shared": 19,
+     "counts": {
+      "NN": 5,
+      "NY": 12,
+      "YY": 1,
+      "YN": 1
+     },
+     "positive_recall": 0.5,
+     "negative_recall": 0.29411764705882354
+    },
+    "craft.narrative.characterization.contradiction": {
+     "n": 15,
+     "shared": 15,
+     "counts": {
+      "YN": 8,
+      "NN": 3,
+      "YY": 4
+     },
+     "positive_recall": 0.3333333333333333,
+     "negative_recall": 1.0
+    },
+    "craft.narrative.characterization.agency": {
+     "n": 21,
+     "shared": 21,
+     "counts": {
+      "YY": 3,
+      "YN": 16,
+      "NN": 2
+     },
+     "positive_recall": 0.15789473684210525,
+     "negative_recall": 1.0
+    },
+    "craft.narrative.characterization.distinction": {
+     "n": 21,
+     "shared": 21,
+     "counts": {
+      "NN": 8,
+      "YN": 9,
+      "YY": 4
+     },
+     "positive_recall": 0.3076923076923077,
+     "negative_recall": 1.0
+    },
+    "craft.narrative.characterization.development": {
+     "n": 17,
+     "shared": 17,
+     "counts": {
+      "YN": 4,
+      "NN": 10,
+      "NY": 2,
+      "YY": 1
+     },
+     "positive_recall": 0.2,
+     "negative_recall": 0.8333333333333334
+    },
+    "craft.narrative.characterization.canon": {
+     "n": 0,
+     "shared": 0,
+     "counts": {},
+     "positive_recall": null,
+     "negative_recall": null
+    },
+    "craft.narrative.characterization.no_trait_labels": {
+     "n": 20,
+     "shared": 20,
+     "counts": {
+      "NN": 19,
+      "NY": 1
+     },
+     "positive_recall": null,
+     "negative_recall": 0.95
+    },
+    "craft.narrative.plot_and_causality.causal_chain": {
+     "n": 15,
+     "shared": 15,
+     "counts": {
+      "YN": 1,
+      "NN": 11,
+      "YY": 3
+     },
+     "positive_recall": 0.75,
+     "negative_recall": 1.0
+    },
+    "craft.narrative.plot_and_causality.setup": {
+     "n": 21,
+     "shared": 21,
+     "counts": {
+      "YN": 4,
+      "NN": 13,
+      "YY": 3,
+      "NY": 1
+     },
+     "positive_recall": 0.42857142857142855,
+     "negative_recall": 0.9285714285714286
+    },
+    "craft.narrative.plot_and_causality.decision": {
+     "n": 19,
+     "shared": 19,
+     "counts": {
+      "YY": 6,
+      "YN": 12,
+      "NN": 1
+     },
+     "positive_recall": 0.3333333333333333,
+     "negative_recall": 1.0
+    },
+    "craft.narrative.plot_and_causality.consequence": {
+     "n": 13,
+     "shared": 13,
+     "counts": {
+      "YN": 3,
+      "NN": 6,
+      "NY": 2,
+      "YY": 2
+     },
+     "positive_recall": 0.4,
+     "negative_recall": 0.75
+    },
+    "craft.narrative.plot_and_causality.escalation": {
+     "n": 16,
+     "shared": 16,
+     "counts": {
+      "NN": 7,
+      "YN": 6,
+      "YY": 3
+     },
+     "positive_recall": 0.3333333333333333,
+     "negative_recall": 1.0
+    },
+    "craft.narrative.plot_and_causality.complication": {
+     "n": 9,
+     "shared": 9,
+     "counts": {
+      "NN": 7,
+      "YN": 2
+     },
+     "positive_recall": 0.0,
+     "negative_recall": 1.0
+    },
+    "craft.narrative.plot_and_causality.reversal": {
+     "n": 19,
+     "shared": 17,
+     "counts": {
+      "NN": 17,
+      "NX": 2
+     },
+     "positive_recall": null,
+     "negative_recall": 1.0
+    },
+    "craft.narrative.plot_and_causality.no_convenience": {
+     "n": 20,
+     "shared": 20,
+     "counts": {
+      "NN": 11,
+      "YY": 7,
+      "NY": 2
+     },
+     "positive_recall": 1.0,
+     "negative_recall": 0.8461538461538461
+    },
+    "craft.narrative.dialogue.voice_distinction": {
+     "n": 9,
+     "shared": 9,
+     "counts": {
+      "NN": 6,
+      "YY": 1,
+      "YN": 2
+     },
+     "positive_recall": 0.3333333333333333,
+     "negative_recall": 1.0
+    },
+    "craft.narrative.dialogue.subtext": {
+     "n": 6,
+     "shared": 6,
+     "counts": {
+      "NN": 2,
+      "YY": 4
+     },
+     "positive_recall": 1.0,
+     "negative_recall": 1.0
+    },
+    "craft.narrative.dialogue.naturalness": {
+     "n": 15,
+     "shared": 15,
+     "counts": {
+      "NN": 7,
+      "YY": 3,
+      "YN": 4,
+      "NY": 1
+     },
+     "positive_recall": 0.42857142857142855,
+     "negative_recall": 0.875
+    },
+    "craft.narrative.dialogue.purpose": {
+     "n": 16,
+     "shared": 16,
+     "counts": {
+      "YN": 12,
+      "YY": 4
+     },
+     "positive_recall": 0.25,
+     "negative_recall": null
+    },
+    "craft.narrative.dialogue.rhythm": {
+     "n": 8,
+     "shared": 2,
+     "counts": {
+      "YY": 1,
+      "NN": 1,
+      "YX": 3,
+      "NX": 3
+     },
+     "positive_recall": 1.0,
+     "negative_recall": 1.0
+    },
+    "craft.narrative.dialogue.listening": {
+     "n": 10,
+     "shared": 5,
+     "counts": {
+      "YN": 4,
+      "YY": 1,
+      "YX": 4,
+      "NX": 1
+     },
+     "positive_recall": 0.2,
+     "negative_recall": null
+    },
+    "craft.narrative.dialogue.action_balance": {
+     "n": 20,
+     "shared": 19,
+     "counts": {
+      "YN": 11,
+      "YY": 8,
+      "YX": 1
+     },
+     "positive_recall": 0.42105263157894735,
+     "negative_recall": null
+    },
+    "craft.narrative.dialogue.no_exposition": {
+     "n": 19,
+     "shared": 17,
+     "counts": {
+      "YN": 3,
+      "NN": 8,
+      "YY": 6,
+      "YX": 1,
+      "NX": 1
+     },
+     "positive_recall": 0.6666666666666666,
+     "negative_recall": 1.0
+    },
+    "core.emotional_and_intellectual_effect.intended_effect": {
+     "n": 22,
+     "shared": 22,
+     "counts": {
+      "NN": 21,
+      "NY": 1
+     },
+     "positive_recall": null,
+     "negative_recall": 0.9545454545454546
+    },
+    "core.emotional_and_intellectual_effect.earned_emotion": {
+     "n": 18,
+     "shared": 18,
+     "counts": {
+      "NN": 15,
+      "YY": 1,
+      "NY": 2
+     },
+     "positive_recall": 1.0,
+     "negative_recall": 0.8823529411764706
+    },
+    "core.emotional_and_intellectual_effect.conceptual_interest": {
+     "n": 15,
+     "shared": 15,
+     "counts": {
+      "YN": 1,
+      "NN": 10,
+      "YY": 4
+     },
+     "positive_recall": 0.8,
+     "negative_recall": 1.0
+    },
+    "core.emotional_and_intellectual_effect.modulation": {
+     "n": 17,
+     "shared": 17,
+     "counts": {
+      "YN": 11,
+      "NN": 2,
+      "YY": 4
+     },
+     "positive_recall": 0.26666666666666666,
+     "negative_recall": 1.0
+    },
+    "core.emotional_and_intellectual_effect.restraint": {
+     "n": 24,
+     "shared": 24,
+     "counts": {
+      "NN": 24
+     },
+     "positive_recall": null,
+     "negative_recall": 1.0
+    },
+    "core.emotional_and_intellectual_effect.aftermath": {
+     "n": 20,
+     "shared": 20,
+     "counts": {
+      "YN": 1,
+      "NN": 18,
+      "YY": 1
+     },
+     "positive_recall": 0.5,
+     "negative_recall": 1.0
+    }
+   },
+   "all": {
+    "n": 643,
+    "shared": 626,
+    "counts": {
+     "YN": 160,
+     "YY": 140,
+     "NN": 278,
+     "NY": 48,
+     "YX": 9,
+     "NX": 8
+    },
+    "positive_recall": 0.4666666666666667,
+    "negative_recall": 0.852760736196319
+   },
+   "coverage": {
+    "both": 643,
+    "mixed_or_masked": 269
+   },
+   "expert_prevalence": {
+    "0": 799,
+    "1": 209
+   },
+   "expert_test_count_order": {
+    "observed": {
+     "candidates": 24,
+     "references": 24,
+     "decided": 24,
+     "correct": 20,
+     "loss": 15,
+     "tie": 0
+    },
+    "direct": {
+     "candidates": 24,
+     "references": 24,
+     "decided": 23,
+     "correct": 12,
+     "loss": 64,
+     "tie": 1
+    },
+    "words": {
+     "candidates": 24,
+     "references": 24,
+     "decided": 24,
+     "correct": 6,
+     "loss": 146,
+     "tie": 0
+    }
+   },
+   "plots": 8,
+   "specific": {
+    "form.prose.short_story.ending": {
+     "n": 24,
+     "shared": 24,
+     "counts": {
+      "NN": 11,
+      "NY": 11,
+      "YY": 2
+     },
+     "positive_recall": 1.0,
+     "negative_recall": 0.5
+    },
+    "craft.narrative.characterization.dimensionality": {
+     "n": 24,
+     "shared": 24,
+     "counts": {
+      "NN": 18,
+      "NY": 6
+     },
+     "positive_recall": null,
+     "negative_recall": 0.75
+    },
+    "craft.narrative.setting_and_atmosphere.identity": {
+     "n": 24,
+     "shared": 24,
+     "counts": {
+      "NN": 10,
+      "YY": 7,
+      "YN": 1,
+      "NY": 6
+     },
+     "positive_recall": 0.875,
+     "negative_recall": 0.625
+    }
+   }
+  },
+  "bindery": {
+   "works": 48,
+   "leaves": {
+    "core.holistic_artistic_success.threshold_1_functional": {
+     "n": 48,
+     "shared": 48,
+     "counts": {
+      "YY": 48
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "core.holistic_artistic_success.threshold_2_effective": {
+     "n": 47,
+     "shared": 47,
+     "counts": {
+      "YY": 47
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "core.holistic_artistic_success.threshold_3_keepworthy": {
+     "n": 44,
+     "shared": 44,
+     "counts": {
+      "YY": 44
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "core.holistic_artistic_success.threshold_4_exceptional": {
+     "n": 42,
+     "shared": 42,
+     "counts": {
+      "YY": 4,
+      "NY": 26,
+      "NN": 12
+     },
+     "positive_recall": 1.0,
+     "negative_recall": 0.3157894736842105
+    },
+    "core.voice_and_stylistic_identity.distinctive": {
+     "n": 48,
+     "shared": 48,
+     "counts": {
+      "YY": 48
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "core.voice_and_stylistic_identity.sustained": {
+     "n": 48,
+     "shared": 48,
+     "counts": {
+      "YY": 48
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "core.voice_and_stylistic_identity.suitable": {
+     "n": 47,
+     "shared": 47,
+     "counts": {
+      "YY": 47
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "core.voice_and_stylistic_identity.project_fidelity": {
+     "n": 0,
+     "shared": 0,
+     "counts": {},
+     "positive_recall": null,
+     "negative_recall": null
+    },
+    "core.voice_and_stylistic_identity.shift_control": {
+     "n": 47,
+     "shared": 47,
+     "counts": {
+      "YY": 47
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "core.voice_and_stylistic_identity.ownership": {
+     "n": 48,
+     "shared": 48,
+     "counts": {
+      "YY": 48
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "craft.narrative.characterization.dimensionality": {
+     "n": 42,
+     "shared": 42,
+     "counts": {
+      "YY": 36,
+      "NY": 3,
+      "YN": 2,
+      "NN": 1
+     },
+     "positive_recall": 0.9473684210526315,
+     "negative_recall": 0.25
+    },
+    "craft.narrative.characterization.behavior": {
+     "n": 48,
+     "shared": 48,
+     "counts": {
+      "YY": 46,
+      "YN": 2
+     },
+     "positive_recall": 0.9583333333333334,
+     "negative_recall": null
+    },
+    "craft.narrative.characterization.motives": {
+     "n": 47,
+     "shared": 47,
+     "counts": {
+      "YY": 46,
+      "YN": 1
+     },
+     "positive_recall": 0.9787234042553191,
+     "negative_recall": null
+    },
+    "craft.narrative.characterization.contradiction": {
+     "n": 32,
+     "shared": 32,
+     "counts": {
+      "YY": 31,
+      "YN": 1
+     },
+     "positive_recall": 0.96875,
+     "negative_recall": null
+    },
+    "craft.narrative.characterization.agency": {
+     "n": 44,
+     "shared": 44,
+     "counts": {
+      "YY": 43,
+      "YN": 1
+     },
+     "positive_recall": 0.9772727272727273,
+     "negative_recall": null
+    },
+    "craft.narrative.characterization.distinction": {
+     "n": 42,
+     "shared": 42,
+     "counts": {
+      "YY": 40,
+      "YN": 2
+     },
+     "positive_recall": 0.9523809523809523,
+     "negative_recall": null
+    },
+    "craft.narrative.characterization.development": {
+     "n": 40,
+     "shared": 40,
+     "counts": {
+      "YY": 38,
+      "YN": 2
+     },
+     "positive_recall": 0.95,
+     "negative_recall": null
+    },
+    "craft.narrative.characterization.canon": {
+     "n": 0,
+     "shared": 0,
+     "counts": {},
+     "positive_recall": null,
+     "negative_recall": null
+    },
+    "craft.narrative.characterization.no_trait_labels": {
+     "n": 48,
+     "shared": 48,
+     "counts": {
+      "YY": 45,
+      "NN": 2,
+      "YN": 1
+     },
+     "positive_recall": 0.9782608695652174,
+     "negative_recall": 1.0
+    },
+    "craft.narrative.plot_and_causality.causal_chain": {
+     "n": 46,
+     "shared": 45,
+     "counts": {
+      "YY": 44,
+      "YN": 1,
+      "YX": 1
+     },
+     "positive_recall": 0.9777777777777777,
+     "negative_recall": null
+    },
+    "craft.narrative.plot_and_causality.setup": {
+     "n": 46,
+     "shared": 45,
+     "counts": {
+      "YY": 44,
+      "YN": 1,
+      "YX": 1
+     },
+     "positive_recall": 0.9777777777777777,
+     "negative_recall": null
+    },
+    "craft.narrative.plot_and_causality.decision": {
+     "n": 42,
+     "shared": 41,
+     "counts": {
+      "YY": 37,
+      "YN": 4,
+      "YX": 1
+     },
+     "positive_recall": 0.9024390243902439,
+     "negative_recall": null
+    },
+    "craft.narrative.plot_and_causality.consequence": {
+     "n": 46,
+     "shared": 45,
+     "counts": {
+      "YY": 45,
+      "YX": 1
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "craft.narrative.plot_and_causality.escalation": {
+     "n": 46,
+     "shared": 46,
+     "counts": {
+      "YY": 42,
+      "YN": 4
+     },
+     "positive_recall": 0.9130434782608695,
+     "negative_recall": null
+    },
+    "craft.narrative.plot_and_causality.complication": {
+     "n": 44,
+     "shared": 43,
+     "counts": {
+      "YY": 39,
+      "YN": 4,
+      "YX": 1
+     },
+     "positive_recall": 0.9069767441860465,
+     "negative_recall": null
+    },
+    "craft.narrative.plot_and_causality.reversal": {
+     "n": 44,
+     "shared": 42,
+     "counts": {
+      "YY": 35,
+      "YN": 5,
+      "NY": 2,
+      "YX": 2
+     },
+     "positive_recall": 0.875,
+     "negative_recall": 0.0
+    },
+    "craft.narrative.plot_and_causality.no_convenience": {
+     "n": 39,
+     "shared": 38,
+     "counts": {
+      "YY": 38,
+      "YX": 1
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "core.emotional_and_intellectual_effect.intended_effect": {
+     "n": 48,
+     "shared": 48,
+     "counts": {
+      "YY": 47,
+      "YN": 1
+     },
+     "positive_recall": 0.9791666666666666,
+     "negative_recall": null
+    },
+    "core.emotional_and_intellectual_effect.earned_emotion": {
+     "n": 46,
+     "shared": 46,
+     "counts": {
+      "YY": 46
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "core.emotional_and_intellectual_effect.conceptual_interest": {
+     "n": 46,
+     "shared": 46,
+     "counts": {
+      "YY": 46
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "core.emotional_and_intellectual_effect.modulation": {
+     "n": 48,
+     "shared": 48,
+     "counts": {
+      "YY": 48
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "core.emotional_and_intellectual_effect.restraint": {
+     "n": 38,
+     "shared": 38,
+     "counts": {
+      "YY": 36,
+      "NN": 2
+     },
+     "positive_recall": 1.0,
+     "negative_recall": 1.0
+    },
+    "core.emotional_and_intellectual_effect.aftermath": {
+     "n": 48,
+     "shared": 48,
+     "counts": {
+      "YY": 46,
+      "NY": 2
+     },
+     "positive_recall": 1.0,
+     "negative_recall": 0.0
+    },
+    "core.economy_and_relevance.earns_place": {
+     "n": 47,
+     "shared": 47,
+     "counts": {
+      "YY": 44,
+      "YN": 3
+     },
+     "positive_recall": 0.9361702127659575,
+     "negative_recall": null
+    },
+    "core.economy_and_relevance.no_restatement": {
+     "n": 37,
+     "shared": 37,
+     "counts": {
+      "YY": 32,
+      "NY": 2,
+      "YN": 3
+     },
+     "positive_recall": 0.9142857142857143,
+     "negative_recall": 0.0
+    },
+    "core.economy_and_relevance.functional_repetition": {
+     "n": 40,
+     "shared": 40,
+     "counts": {
+      "YY": 38,
+      "YN": 2
+     },
+     "positive_recall": 0.95,
+     "negative_recall": null
+    },
+    "core.economy_and_relevance.detail_relevance": {
+     "n": 48,
+     "shared": 48,
+     "counts": {
+      "YY": 48
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "core.economy_and_relevance.digression": {
+     "n": 20,
+     "shared": 20,
+     "counts": {
+      "YY": 20
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "core.economy_and_relevance.length_fit": {
+     "n": 48,
+     "shared": 48,
+     "counts": {
+      "YY": 48
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    },
+    "core.economy_and_relevance.no_flattening": {
+     "n": 48,
+     "shared": 48,
+     "counts": {
+      "YY": 48
+     },
+     "positive_recall": 1.0,
+     "negative_recall": null
+    }
+   },
+   "all": {
+    "n": 1677,
+    "shared": 1669,
+    "counts": {
+     "YY": 1577,
+     "NY": 35,
+     "NN": 17,
+     "YN": 40,
+     "YX": 8
+    },
+    "positive_recall": 0.9752628324056896,
+    "negative_recall": 0.3269230769230769
+   },
+   "coverage": {
+    "both": 1677,
+    "mixed_or_masked": 243
+   },
+   "review_states": {
+    "both": 15,
+    "partial": 3,
+    "split": 6
+   },
+   "relative": {
+    "observed": {
+     "candidates": 15,
+     "references": 15,
+     "decided": 12,
+     "correct": 5,
+     "loss": 7,
+     "tie": 3
+    },
+    "direct": {
+     "candidates": 15,
+     "references": 15,
+     "decided": 7,
+     "correct": 5,
+     "loss": 2,
+     "tie": 8
+    },
+    "words": {
+     "candidates": 15,
+     "references": 15,
+     "decided": 15,
+     "correct": 8,
+     "loss": 7,
+     "tie": 0
+    },
+    "original": {
+     "candidates": 15,
+     "references": 15,
+     "decided": 15,
+     "correct": 4,
+     "loss": 11,
+     "tie": 0
+    }
+   },
+   "same_question": {
+    "unchanged": 820,
+    "extra_flip": 31,
+    "no_consensus": 132,
+    "local_masked": 8
+   }
+  }
+ },
+ "calibration": {
+  "TTCW": {
+   "same_source": {
+    "fit": 293,
+    "joint": 333,
+    "groups": 4,
+    "positive": 157,
+    "matched": 326,
+    "brier": {
+     "baseline": 0.2958858858858859,
+     "by_sign": 0.2296859184629442,
+     "by_question": 0.14050881566651444,
+     "always_yes": 0.5285285285285285,
+     "fit_mean": 0.24946112346082064,
+     "question_without_sign": 0.12818469765710505
+    }
+   },
+   "other_source": {
+    "fit": 1150,
+    "joint": 333,
+    "groups": 4,
+    "positive": 157,
+    "matched": 166,
+    "brier": {
+     "baseline": 0.2958858858858859,
+     "by_sign": 0.27608977438838683,
+     "by_question": 0.25312148545442553,
+     "always_yes": 0.5285285285285285,
+     "fit_mean": 0.4895485004853625,
+     "question_without_sign": 0.499745150593935
+    }
+   },
+   "pooled": {
+    "fit": 1443,
+    "joint": 333,
+    "groups": 4,
+    "positive": 157,
+    "matched": 326,
+    "brier": {
+     "baseline": 0.2958858858858859,
+     "by_sign": 0.24075050543782545,
+     "by_question": 0.1466886595375184,
+     "always_yes": 0.5285285285285285,
+     "fit_mean": 0.4044902090640136,
+     "question_without_sign": 0.3005594189335862
+    }
+   }
+  },
+  "Bindery": {
+   "same_source": {
+    "fit": 1150,
+    "joint": 519,
+    "groups": 3,
+    "positive": 511,
+    "matched": 519,
+    "brier": {
+     "baseline": 0.03774566473988439,
+     "by_sign": 0.018395636197485403,
+     "by_question": 0.01505033012919531,
+     "always_yes": 0.015414258188824663,
+     "fit_mean": 0.01569862648469683,
+     "question_without_sign": 0.0056041497435782356
+    }
+   },
+   "other_source": {
+    "fit": 293,
+    "joint": 519,
+    "groups": 3,
+    "positive": 511,
+    "matched": 270,
+    "brier": {
+     "baseline": 0.03774566473988439,
+     "by_sign": 0.07096478100194965,
+     "by_question": 0.051527239023433875,
+     "always_yes": 0.015414258188824663,
+     "fit_mean": 0.2617198261651822,
+     "question_without_sign": 0.32120921022362847
+    }
+   },
+   "pooled": {
+    "fit": 1443,
+    "joint": 519,
+    "groups": 3,
+    "positive": 511,
+    "matched": 519,
+    "brier": {
+     "baseline": 0.03774566473988439,
+     "by_sign": 0.023007942630822315,
+     "by_question": 0.016802214230517587,
+     "always_yes": 0.015414258188824663,
+     "fit_mean": 0.02934429415868615,
+     "question_without_sign": 0.02043207545924566
+    }
+   }
+  }
+ },
+ "earlier_choice_check": {
+  "all": {
+   "n": 16,
+   "agree": 8,
+   "human_student": 12,
+   "human_qwen": 10,
+   "long_student": 13,
+   "long_qwen": 7,
+   "prior_utility": 12,
+   "unpenalized": 8,
+   "penalty_flip": 0,
+   "student_direct": 9,
+   "median_student_gap": 8.429615020751953,
+   "median_qwen_gap": 8.573699999999995
+  },
+  "miss": {
+   "n": 8,
+   "agree": 0,
+   "human_student": 5,
+   "human_qwen": 3,
+   "long_student": 7,
+   "long_qwen": 1,
+   "prior_utility": 5,
+   "unpenalized": 0,
+   "penalty_flip": 0,
+   "student_direct": 2,
+   "median_student_gap": 5.673305511474609,
+   "median_qwen_gap": 7.658299999999997
+  },
+  "match": {
+   "n": 8,
+   "agree": 8,
+   "human_student": 7,
+   "human_qwen": 7,
+   "long_student": 6,
+   "long_qwen": 6,
+   "prior_utility": 7,
+   "unpenalized": 8,
+   "penalty_flip": 0,
+   "student_direct": 7,
+   "median_student_gap": 9.911872863769531,
+   "median_qwen_gap": 10.456800000000001
+  },
+  "student_teacher_gap_r": 0.3562175808721493,
+  "close_only_gap_r": 0.4642207922905225
+ },
+ "batches": [
+  {
+   "rubric": "cb11e9b319cdd7d3304fbf39b895ac7821d8c0f2",
+   "scores": {
+    "TMAS": {
+     "works": 24,
+     "words": 37694,
+     "families": 24,
+     "states": {
+      "Y": 3094,
+      "N": 970,
+      "X": 208
+     },
+     "status": {
+      "SCORED": 24
+     },
+     "scored": {
+      "n": 24,
+      "minimum": 38.1091,
+      "median": 70.55905,
+      "maximum": 92.9101,
+      "mean": 68.694075
+     },
+     "impression": {
+      "n": 24,
+      "minimum": 0,
+      "median": 52.0,
+      "maximum": 72,
+      "mean": 45
+     },
+     "gap_mae": {
+      "n": 24,
+      "minimum": 0.10909999999999798,
+      "median": 21.79165,
+      "maximum": 77.4886,
+      "mean": 23.694075
+     },
+     "sections": 624,
+     "at_cap": 0
+    },
+    "ttcw": {
+     "works": 24,
+     "words": 38619,
+     "families": 8,
+     "states": {
+      "N": 2270,
+      "X": 324,
+      "Y": 1678
+     },
+     "status": {
+      "SCORED": 24
+     },
+     "scored": {
+      "n": 24,
+      "minimum": 9.9134,
+      "median": 26.4104,
+      "maximum": 57.3865,
+      "mean": 29.9550875
+     },
+     "impression": {
+      "n": 24,
+      "minimum": 0,
+      "median": 31.0,
+      "maximum": 55,
+      "mean": 27.125
+     },
+     "gap_mae": {
+      "n": 24,
+      "minimum": 0.0602999999999998,
+      "median": 10.250549999999999,
+      "maximum": 47.3152,
+      "mean": 11.9782875
+     },
+     "sections": 624,
+     "at_cap": 1
+    },
+    "all": {
+     "works": 48,
+     "words": 76313,
+     "families": 32,
+     "states": {
+      "N": 3240,
+      "X": 532,
+      "Y": 4772
+     },
+     "status": {
+      "SCORED": 48
+     },
+     "scored": {
+      "n": 48,
+      "minimum": 9.9134,
+      "median": 50.31655000000001,
+      "maximum": 92.9101,
+      "mean": 49.32458125
+     },
+     "impression": {
+      "n": 48,
+      "minimum": 0,
+      "median": 38.0,
+      "maximum": 72,
+      "mean": 36.0625
+     },
+     "gap_mae": {
+      "n": 48,
+      "minimum": 0.0602999999999998,
+      "median": 12.937149999999999,
+      "maximum": 77.4886,
+      "mean": 17.83618125
+     },
+     "sections": 1248,
+     "at_cap": 1
+    }
+   },
+   "direct_at_cap": 46,
+   "word_min": 831,
+   "word_max": 2641,
+   "requests": {
+    "all": {
+     "calls": 336,
+     "input": 1160798,
+     "output": 151351,
+     "cached": 107776,
+     "seconds": 601.2782293230994
+    },
+    "rubric": {
+     "calls": 288,
+     "input": 1044108,
+     "output": 147615,
+     "cached": 0,
+     "seconds": 582.9712628059788
+    },
+    "direct": {
+     "calls": 48,
+     "input": 116690,
+     "output": 3736,
+     "cached": 107776,
+     "seconds": 18.3069665171206
+    }
+   },
+   "bank_sha256": "538b0bd6f8c7b23a41ebb54b7eed9ff7d21aab363fd4b5261d62e988ea916351"
+  },
+  {
+   "rubric": "cb11e9b319cdd7d3304fbf39b895ac7821d8c0f2",
+   "scores": {
+    "Bindery": {
+     "works": 48,
+     "words": 56730,
+     "families": 11,
+     "states": {
+      "Y": 7666,
+      "N": 287,
+      "X": 591
+     },
+     "status": {
+      "SCORED": 48
+     },
+     "scored": {
+      "n": 48,
+      "minimum": 78.2468,
+      "median": 98.43709999999999,
+      "maximum": 99.828,
+      "mean": 95.51893541666666
+     },
+     "impression": {
+      "n": 48,
+      "minimum": 1,
+      "median": 72.0,
+      "maximum": 100,
+      "mean": 67.83333333333333
+     },
+     "gap_mae": {
+      "n": 48,
+      "minimum": 1.3312999999999988,
+      "median": 25.9559,
+      "maximum": 97.8817,
+      "mean": 27.741072916666667
+     },
+     "sections": 1248,
+     "at_cap": 0
+    },
+    "all": {
+     "works": 48,
+     "words": 56730,
+     "families": 11,
+     "states": {
+      "Y": 7666,
+      "N": 287,
+      "X": 591
+     },
+     "status": {
+      "SCORED": 48
+     },
+     "scored": {
+      "n": 48,
+      "minimum": 78.2468,
+      "median": 98.43709999999999,
+      "maximum": 99.828,
+      "mean": 95.51893541666666
+     },
+     "impression": {
+      "n": 48,
+      "minimum": 1,
+      "median": 72.0,
+      "maximum": 100,
+      "mean": 67.83333333333333
+     },
+     "gap_mae": {
+      "n": 48,
+      "minimum": 1.3312999999999988,
+      "median": 25.9559,
+      "maximum": 97.8817,
+      "mean": 27.741072916666667
+     },
+     "sections": 1248,
+     "at_cap": 0
+    }
+   },
+   "direct_at_cap": 47,
+   "word_min": 343,
+   "word_max": 6089,
+   "requests": {
+    "all": {
+     "calls": 336,
+     "input": 980205,
+     "output": 148180,
+     "cached": 145152,
+     "seconds": 597.2715669567988
+    },
+    "rubric": {
+     "calls": 288,
+     "input": 889314,
+     "output": 144328,
+     "cached": 64000,
+     "seconds": 578.1341770016879
+    },
+    "direct": {
+     "calls": 48,
+     "input": 90891,
+     "output": 3852,
+     "cached": 81152,
+     "seconds": 19.137389955110848
+    }
+   },
+   "bank_sha256": "95c9196e30d1e266ea64a7a24e1ff087a9e722779af317f5e114f2c6d380aefb"
+  }
+ ]
+}

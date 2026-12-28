@@ -1,0 +1,35 @@
+{
+ "all": {
+  "pairs": 24,
+  "same_verdict_vector": 1,
+  "same_score": 3,
+  "same_direct": 13,
+  "original_higher": 8,
+  "changed_states": 224,
+  "signed_changes": 127,
+  "median_gap": 1.0793000000000035,
+  "median_word_gap": 7.5
+ },
+ "two_decisive": {
+  "pairs": 15,
+  "same_verdict_vector": 1,
+  "same_score": 3,
+  "same_direct": 8,
+  "original_higher": 5,
+  "changed_states": 164,
+  "signed_changes": 89,
+  "median_gap": 3.4536999999999978,
+  "median_word_gap": 6
+ },
+ "long": {
+  "pairs": 11,
+  "same_verdict_vector": 1,
+  "same_score": 3,
+  "same_direct": 8,
+  "original_higher": 2,
+  "changed_states": 81,
+  "signed_changes": 41,
+  "median_gap": 0.7869000000000028,
+  "median_word_gap": 8
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "study": "Selective same-story development review",
+ "revision": "cb11e9b319cdd7d3304fbf39b895ac7821d8c0f2",
+ "bundle": "prose.short_story",
+ "sessions": [
+  {
+   "native": "gpt-6.2-sol",
+   "effort": "high",
+   "packet_sha256": "def266a8336d636e46073cb51fa34262f9bbde8cf6e6500d2916f33e890e61e9",
+   "response_sha256": "10398eadab05de841252a146c28b7d249e039bd8dfa651acdf74d215d93d3a93"
+  },
+  {
+   "native": "gpt-6.2-sol",
+   "effort": "high",
+   "packet_sha256": "e67de7ed1d9fb3e387c50da72dabd7214ee1d559db051baa4d1c1d0b5df99a12",
+   "response_sha256": "a7ac419d4be52f69c2efb08ebb2c09d442e86105a6fd1b6993524fba4260d36d"
+  },
+  {
+   "native": "gpt-6.3-astra",
+   "effort": "high",
+   "packet_sha256": "3973d160018774bd270e415089c751e73ce8db1488e5b326d844a12b5a5f92cb",
+   "response_sha256": "10b444bea49ff88e6999a53239eb84a20343c6e542a96f66260b30025750518d"
+  }
+ ],
+ "source": "See the exact pinned Standard Ebooks edition manifests in SOURCES.md",
+ "method": "Alternatives in separate orders and contexts. Opposite local signs on difficult criteria without prior same-question reviews. Overlapping audits have no additional vote weight.",
+ "records": [
+  {
+   "session": 0,
+   "artifact_sha256_utf8": "4e73454a2fde09e38356cf67a082b75d93c98673fb4783c2db2e6e0c55a50b7c",
+   "brief_sha256_utf8": "cfcee15a94376e4272508a804740d88b1d9bfc76156a0afe37fc56edededcfa6",
+   "origin": "Standard Ebooks and local variant",
+   "criterion": "penalty.repetition.beat",
+   "verdict": "YES",
+   "confidence": "medium",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 0,
+   "artifact_sha256_utf8": "c775d94fa14e799f8248de0cf44b068fa7511b0dabb296940d7249b23e4259c8",
+   "brief_sha256_utf8": "cfcee15a94376e4272508a804740d88b1d9bfc76156a0afe37fc56edededcfa6",
+   "origin": "Standard Ebooks and local variant",
+   "criterion": "core.mechanics_and_presentation.spelling",
+   "verdict": "NO",
+   "confidence": "high",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 1,
+   "artifact_sha256_utf8": "90f26faff1871920db09cfaa0fb248d34266f1a27a27bf9b4cc9bf28ccafd498",
+   "brief_sha256_utf8": "cfcee15a94376e4272508a804740d88b1d9bfc76156a0afe37fc56edededcfa6",
+   "origin": "Standard Ebooks and local variant",
+   "criterion": "penalty.repetition.beat",
+   "verdict": "NO",
+   "confidence": "medium",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 1,
+   "artifact_sha256_utf8": "063608c20b524b6e7e521e89d19bc440e7bbee0a60c8286a5b4fc0d857dc0f83",
+   "brief_sha256_utf8": "cfcee15a94376e4272508a804740d88b1d9bfc76156a0afe37fc56edededcfa6",
+   "origin": "Standard Ebooks and local variant",
+   "criterion": "core.mechanics_and_presentation.spelling",
+   "verdict": "NO",
+   "confidence": "high",
+   "masked": false,
+   "verified_spans": 1
+  },
+  {
+   "session": 2,
+   "artifact_sha256_utf8": "90f26faff1871920db09cfaa0fb248d34266f1a27a27bf9b4cc9bf28ccafd498",
+   "brief_sha256_utf8": "cfcee15a94376e4272508a804740d88b1d9bfc76156a0afe37fc56edededcfa6",
+   "origin": "Standard Ebooks and local variant",
+   "criterion": "penalty.repetition.beat",
+   "verdict": "YES",
+   "confidence": "high",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 2,
+   "artifact_sha256_utf8": "4e73454a2fde09e38356cf67a082b75d93c98673fb4783c2db2e6e0c55a50b7c",
+   "brief_sha256_utf8": "cfcee15a94376e4272508a804740d88b1d9bfc76156a0afe37fc56edededcfa6",
+   "origin": "Standard Ebooks and local variant",
+   "criterion": "penalty.repetition.beat",
+   "verdict": "YES",
+   "confidence": "high",
+   "masked": false,
+   "verified_spans": 2
+  }
+ ]
+}

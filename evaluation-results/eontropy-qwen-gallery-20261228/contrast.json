@@ -1,0 +1,50 @@
+[
+ {
+  "record_index": 0,
+  "work": "db1d32efb3f254db7b729d0a4719316df797978af8e026fefa57a994f20ec2f7",
+  "criterion": "penalty.repetition.beat",
+  "question_sha256": "114a1e4726aca21e204d7248bfcf5e40577e333dff4ae0af3bdab91423fec324",
+  "qwen": "N",
+  "after": "Y"
+ },
+ {
+  "record_index": 1,
+  "work": "d92496e96ac749be7decd571dd24ca1ee53950c28cf18da6e5d8accad4daa42e",
+  "criterion": "core.mechanics_and_presentation.spelling",
+  "question_sha256": "3479eb4203b4dafc36b25c29cf38c042a06ddff35bd8af3a3a582419bfd1ffbd",
+  "qwen": "N",
+  "after": "N"
+ },
+ {
+  "record_index": 2,
+  "work": "12bf88951f792c98339ace2a85d8ecba3ba184ab07f289831b43fa68797cd533",
+  "criterion": "penalty.repetition.beat",
+  "question_sha256": "114a1e4726aca21e204d7248bfcf5e40577e333dff4ae0af3bdab91423fec324",
+  "qwen": "Y",
+  "after": "N"
+ },
+ {
+  "record_index": 3,
+  "work": "27af2a0ee0e3425da8de45386b393c03045947bf66a6cd44459c739aa97a66c7",
+  "criterion": "core.mechanics_and_presentation.spelling",
+  "question_sha256": "3479eb4203b4dafc36b25c29cf38c042a06ddff35bd8af3a3a582419bfd1ffbd",
+  "qwen": "Y",
+  "after": "N"
+ },
+ {
+  "record_index": 4,
+  "work": "12bf88951f792c98339ace2a85d8ecba3ba184ab07f289831b43fa68797cd533",
+  "criterion": "penalty.repetition.beat",
+  "question_sha256": "114a1e4726aca21e204d7248bfcf5e40577e333dff4ae0af3bdab91423fec324",
+  "qwen": "Y",
+  "after": "N"
+ },
+ {
+  "record_index": 5,
+  "work": "db1d32efb3f254db7b729d0a4719316df797978af8e026fefa57a994f20ec2f7",
+  "criterion": "penalty.repetition.beat",
+  "question_sha256": "114a1e4726aca21e204d7248bfcf5e40577e333dff4ae0af3bdab91423fec324",
+  "qwen": "N",
+  "after": "Y"
+ }
+]
