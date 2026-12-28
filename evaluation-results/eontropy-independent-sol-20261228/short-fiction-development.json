@@ -1,0 +1,76 @@
+{
+ "study": "English short fiction, development only",
+ "app_revision": "18ab2580d8a4b4e7f1e6d5a501f4b73a0f96b96a",
+ "bundle": "prose.short_story",
+ "rubric": "Creative Writing Rubrics 1.4.22",
+ "teacher": "gpt-6.2-sol",
+ "effort": "high",
+ "lane": "native",
+ "method": "Independent blind full rubric. Each group requests one verdict per ordered question with one evidence summary and one confidence per group. Strict import v7. Teacher opinions, without human validation. The confidence values are self-reported. Only unreserved development observations are included. No prose or evidence summary is distributed.",
+ "origins": {
+  "benchmark": "https://huggingface.co/datasets/lars1234/story_writing_benchmark/tree/0aab83bf0fbc716db74ee3ff895fd2087c5bebdd",
+  "tmas": "Tell Me A Story, DeepMind Technologies Limited 2024, Huot et al., CC BY 4.0, https://github.com/google-deepmind/tell_me_a_story/tree/e4910ea1d2bae82efcaf8ba9fde50ab3a419320e"
+ },
+ "records": [
+  {
+   "artifact_sha256_utf8": "cac8a665e5ecd8dbba6491e87b4716d04c5b0fa7cf5250c965cdb44bb9133882",
+   "brief_sha256_utf8": "b9400b4dfb68f3d6661f734c8574c985b6398263db3c0c983539c640f7b87b99",
+   "source": "tmas",
+   "family_sha256": "8999cb8a7f6f824a7c537b32a99593dcb7a870803801dd8b62356293f7818648",
+   "input_packet_sha256": "23045b4c3f67d52f571a58fce8806f4730531859a0c2ad386876aa96fb3cfd9b",
+   "native_answer_sha256": "7c9711e397d810db9d52314f38c13ac3b9dbd48bec87efbac60b9af691f8d2bb",
+   "verdict_file_sha256": "bea1c7a5070c25aa612559a8fcddfaf8176de1193db02c782fa2a2604efb1974",
+   "report_sha256": "9f669e5c7ec6e1b222570d11baccc0208d7a9a4481974ae7ee2c3759bdf4772e",
+   "verdicts_in_compiled_question_order": "YXYYYYYYYYYYYYYYYYYYYYNYYYNYYYYNYXYYYYYYXXYYYYYYXNYNYYYYYYXYYYNYYYYNYYYYYYYNNYYXYNNYYYYYYYYYYYYYYYYYYYYYYYYNYYYYYYYNYNNNNNYYYYNYYYYYYYYYYYYYYYNYNNYYNYYYNYYYNXXYYYXYXYXYYYYYYYYYYY",
+   "scale": "Y yes, N no, X not applicable, U cannot assess",
+   "status": "SCORED",
+   "observed_overall": 78.4592,
+   "coverage": 1.0
+  },
+  {
+   "artifact_sha256_utf8": "27e0690d2efff6a2199c911c922668ba348e396ce4172d9dfa39374528c675cc",
+   "brief_sha256_utf8": "52042b267e2fbea5e8a84f32b25bd896b444ad15d9c726ee80e2a624642022ee",
+   "source": "benchmark",
+   "family_sha256": "14cb96f91d0eb072b8638b45c67a941988a2b8e1e59ebfcb57dcf6a9f8847d2e",
+   "input_packet_sha256": "b591c990973af01766bc5b63a57a5c17542ebbc050a5b1e8cb24ee90a3bd8d7e",
+   "native_answer_sha256": "d353d52abcd9d26abf97154909580eaba75407c1d4b6c4663a21b7b9201d927c",
+   "verdict_file_sha256": "00b9c32e7c591eef13ae118f059900f0546b3c6bba2b71aeb9081d575c830786",
+   "report_sha256": "965c63d6096af4f5ea9a805a9b669aa547d8442c0926bac4279a320a17d54dfb",
+   "verdicts_in_compiled_question_order": "YXYNNNNYNNYYYYYNNYYYYYNNYYNYYNYNNXNYYYYYXXNNYYYNNNYYYNYYYYXYNNNNYYYNNNNNNXYNNYYXYNXNYYYYYNYYNYYYNYNYNNNNNNNNNNXNNNYNNNNNNNYYYNNYYXNNNYYYYYYYNNNYYYYYYXNNNYNYNXXYYYXYXXXYYNNNNYNYNY",
+   "scale": "Y yes, N no, X not applicable, U cannot assess",
+   "status": "SCORED",
+   "observed_overall": 44.4211,
+   "coverage": 1.0
+  },
+  {
+   "artifact_sha256_utf8": "96401ec702972748d3233b0eef71d310c733fef7643b2df5a604bfe55a6d29fc",
+   "brief_sha256_utf8": "9d398c4300083a21ebc890ddb98edef870fca22ac2f44944d1ffcc148236788f",
+   "source": "benchmark",
+   "family_sha256": "5798e39b9854f7764a30dba4ad1778388d44a21adb9a8c5ddac37836bb1d764d",
+   "input_packet_sha256": "73ecb7eb36d5eea41a582a6760264f63f04aac71fc66542c14b44e35d70abcd4",
+   "native_answer_sha256": "efad10da5dd9e5c924ea72a916161f54ca04612b18d08f9d5e0ee96dd2c9a6a7",
+   "verdict_file_sha256": "7a37cbddaac6989c6db7e265bc4d31e5fc68dd46e63c5a32da7eac8928a4ddb1",
+   "report_sha256": "b6ff81faf068cfe205ac72497f3b6f72ee929cc63baa38d21bb3a3d259247c1f",
+   "verdicts_in_compiled_question_order": "YXYYYNNYNNYYYYYYYYYNNYNNYNNYYNYNYXYYYYYYXXNNYYYYNNYYYYYYYYXYYYNYYYYNYYNNYYYNNYYXYNYNYYYYYNYYYYYYYYYYNYNNYYNNYNNNYYYNNNNNNNYYYNNYYYNNYYYYYYYYYNNYNNYYNNNNNYYYNXXYYYXYXXXYYYYYYYYYYY",
+   "scale": "Y yes, N no, X not applicable, U cannot assess",
+   "status": "SCORED",
+   "observed_overall": 59.8719,
+   "coverage": 1.0
+  },
+  {
+   "artifact_sha256_utf8": "af26aab2066ead417040cfd8afcb51acdf193c2adcd6222495f8c3be095dcdec",
+   "brief_sha256_utf8": "0bcf004b60b926fd4c515cb734999adb755929394d7894849ab0a5204324ea11",
+   "source": "benchmark",
+   "family_sha256": "629e314f865851d43ac4ba085802150649f3207049fa0d7d8f05af41a875af28",
+   "input_packet_sha256": "ca005b8ad736427183b00b376b42772e534ee9c2456b18f6e640366da51c575c",
+   "native_answer_sha256": "3415c0caf37b387c87c42a3107197d0a0c7e92cad33c8cd4ebcbdd1d8f101184",
+   "verdict_file_sha256": "843c9f0bacffc7bf4981b72d6443b3f5298b2418dc60d56466eb5addcc531bee",
+   "report_sha256": "43424b1677f67c5b8a943177a35825bfd0aacc915c0aaf135981aa3999a8b541",
+   "verdicts_in_compiled_question_order": "YXYNNNNYNNYYYYYNYYYYYYNNYYYYYNYYNXYYYYYYXYNNYYYYYNYYYYYYYYXYYYNYYYYNYYYYYYYNNYYXYNXYNYYYYNYYYYYYYYYYNYNNYYYNYNXNYYYNNNNNNNYYYNNNYYNNYYYYYYYYNNNYNNYNNNNNNYYYNXXYYYXYXXXYYNNYYYYYYY",
+   "scale": "Y yes, N no, X not applicable, U cannot assess",
+   "status": "SCORED",
+   "observed_overall": 60.856,
+   "coverage": 1.0
+  }
+ ]
+}
