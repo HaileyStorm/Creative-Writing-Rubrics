@@ -1,0 +1,161 @@
+{
+  "schema": "cwr-source-inventory/1",
+  "scope": "source-only aggregate, no rubric, model or grade payload",
+  "yearbooks": {
+    "citation": "Edward J. O’Brien, ed., The Best Short Stories of 1915 and The Best Short Stories of 1916, annual short-story indexes, Little Review entries.",
+    "index_scope": "Both volumes list the magazine in full-coverage sections. Keep index distinctions, roll marks and reprinting separate. No negative verdict follows from omission.",
+    "source_editions": [
+      {
+        "pg": 20303,
+        "page": "https://www.gutenberg.org/ebooks/20303",
+        "rdf": "https://www.gutenberg.org/cache/epub/20303/pg20303.rdf",
+        "rdf_sha256": "9ac178cf5792181f3463d8b252e4e75fe01c4ee6d95f0a4f422d4ce108ab63fb",
+        "text_sha256": "63a29015228f9c51e2367dcc6ef2a2051bc50345dd4c2e1aff4d64d54fe9b09e",
+        "rights": "Public domain in the USA",
+        "metadata_date_caution": false
+      },
+      {
+        "pg": 79656,
+        "page": "https://www.gutenberg.org/ebooks/79656",
+        "rdf": "https://www.gutenberg.org/cache/epub/79656/pg79656.rdf",
+        "rdf_sha256": "7f71d3f73fee830acf4571c0b11134e3a592b913dfd5eab9b15334277cd467b2",
+        "text_sha256": "0782c873a1c82e8b5d301c0b9d56c4d620334c33758452ab7f8928e910afa815",
+        "rights": "Public domain in the USA",
+        "metadata_date_caution": false
+      },
+      {
+        "pg": 66217,
+        "page": "https://www.gutenberg.org/ebooks/66217",
+        "rdf": "https://www.gutenberg.org/cache/epub/66217/pg66217.rdf",
+        "rdf_sha256": "7a6c9c56f7784f6aa970c11e24d92e6256edcefe5b0b0bd92eb7a155559d52e2",
+        "text_sha256": "7d25c35cdb1da6e853239a2f6fd9119eaed5848ff84f5e189eb26cf69e02cee8",
+        "rights": "Public domain in the USA",
+        "metadata_date_caution": false
+      },
+      {
+        "pg": 66551,
+        "page": "https://www.gutenberg.org/ebooks/66551",
+        "rdf": "https://www.gutenberg.org/cache/epub/66551/pg66551.rdf",
+        "rdf_sha256": "70d7780045858ca98b25c0878c5669803a7853840c507ba4cf1bebd994ab6249",
+        "text_sha256": "acb690fe9a3c6544f70fa5cce671a65d7e99a51c4b7cb66ff01e47d67dce754b",
+        "rights": "Public domain in the USA",
+        "metadata_date_caution": false
+      },
+      {
+        "pg": 66647,
+        "page": "https://www.gutenberg.org/ebooks/66647",
+        "rdf": "https://www.gutenberg.org/cache/epub/66647/pg66647.rdf",
+        "rdf_sha256": "0361539fc8909ff2e0d29fe5fca8fb0359e1005d53e828ae009917070305129d",
+        "text_sha256": "d830b6724715f436bcf9dc5bae28bc28ecf76502027d22953044066f13c7be0e",
+        "rights": "Public domain in the USA",
+        "metadata_date_caution": false
+      },
+      {
+        "pg": 67047,
+        "page": "https://www.gutenberg.org/ebooks/67047",
+        "rdf": "https://www.gutenberg.org/cache/epub/67047/pg67047.rdf",
+        "rdf_sha256": "7320b146d0053f0e2e53aaf4aa891d4fa597d87ddfb31c04f65b22ac2f113b82",
+        "text_sha256": "58e1e1ad58c21126a2239462d11c482956b4748d87cd1fb6bf9f321ec5463cda",
+        "rights": "Public domain in the USA",
+        "metadata_date_caution": false
+      },
+      {
+        "pg": 67209,
+        "page": "https://www.gutenberg.org/ebooks/67209",
+        "rdf": "https://www.gutenberg.org/cache/epub/67209/pg67209.rdf",
+        "rdf_sha256": "dff2d5b15b350c9d6621bcf5b139fa113195f87da30c5fdeb0e1252718e2f3d0",
+        "text_sha256": "52ac8332c9b3ea4e4916e3baa92b521934e17df6d4d85a06259bb3cead187ff5",
+        "rights": "Public domain in the USA",
+        "metadata_date_caution": false
+      },
+      {
+        "pg": 67467,
+        "page": "https://www.gutenberg.org/ebooks/67467",
+        "rdf": "https://www.gutenberg.org/cache/epub/67467/pg67467.rdf",
+        "rdf_sha256": "28ce1ef55c8fb52ceb7776edd8a1d9111dc196de0f317d225db922b72cdef07d",
+        "text_sha256": "ab847f6c42f0cc2ef4441dbdfdbd0552295ddcfebade591a899692893a296d59",
+        "rights": "Public domain in the USA",
+        "metadata_date_caution": false
+      },
+      {
+        "pg": 75706,
+        "page": "https://www.gutenberg.org/ebooks/75706",
+        "rdf": "https://www.gutenberg.org/cache/epub/75706/pg75706.rdf",
+        "rdf_sha256": "81bc464842be275ee7df4de5ffaca15aa1f114607af971de35a57515ce818561",
+        "text_sha256": "de19ed889fd9bffe1f6fdfa63c7306f6c4a9cdd1803eebbc58d6f7b69a89fc3c",
+        "rights": "Public domain in the USA",
+        "metadata_date_caution": true
+      },
+      {
+        "pg": 75854,
+        "page": "https://www.gutenberg.org/ebooks/75854",
+        "rdf": "https://www.gutenberg.org/cache/epub/75854/pg75854.rdf",
+        "rdf_sha256": "25e9cebaf2e9e6ebe5fb45615d11121f29344f0a1e54b1b32367c3e3cadfd4ad",
+        "text_sha256": "f7126e6dc234546dd58bee0b2daa9810e65820528ff4cd919875ba07a4bfa87c",
+        "rights": "Public domain in the USA",
+        "metadata_date_caution": true
+      }
+    ],
+    "counts": {
+      "works": 15,
+      "total_words": 19680,
+      "distinct_authors": 6,
+      "issues": 8,
+      "components": 4,
+      "same_issue": 11
+    },
+    "matched_prose": {
+      "same_issue_prose": {
+        "0": 9,
+        "0.6666666666666666": 5,
+        "0.8": 2,
+        "0.9": 0
+      },
+      "same_writer_issue_prose": {
+        "0": 6,
+        "0.6666666666666666": 5,
+        "0.8": 2,
+        "0.9": 0
+      }
+    }
+  },
+  "reception": {
+    "attribution": "BookRank (openbookrank.com)",
+    "license": "CC BY 4.0 for scores, ranks and confidence. Identifiers CC0.",
+    "notice": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://huggingface.co/datasets/grynien/bookrank/tree/2b2180e62a49f4899330224e75e9fd7ff4bbcb5f",
+    "csv_sha256": "7788a1c46e7448f5a142f95a0a5a116132d330ebe89427137bf4ed5c463fddef",
+    "catalog": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+    "catalog_sha256": "585d9527f0e569be358c8941a811431c62794e22773bbb8088c1c464073c2841",
+    "scope": "Work-level reception. The release does not tie a rating to a particular copy, edition or reader ballot. No redistribution of individual ratings.",
+    "counts": {
+      "source_scored_dated_through_1930": 286,
+      "exact_english_text_title_author_matches": 167,
+      "prior_folio_exact_overlaps": 18
+    },
+    "verified": {
+      "narratives": 38,
+      "authors": 28,
+      "words": 3106987,
+      "editions": {
+        "Standard Ebooks": 13,
+        "PG": 25
+      },
+      "print_evidence": 8
+    },
+    "aggregate_geometry": {
+      "primary": {
+        "pairs": 27,
+        "author_disjoint": 7
+      },
+      "close": {
+        "pairs": 13,
+        "author_disjoint": 6
+      },
+      "high": {
+        "pairs": 3,
+        "author_disjoint": 3
+      }
+    }
+  }
+}
