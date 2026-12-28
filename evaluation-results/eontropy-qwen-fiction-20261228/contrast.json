@@ -1,0 +1,114 @@
+[
+ {
+  "work": "7027f3616c36277b62755e4aae2990960f53d12cbd38632f9015f9ba6d7cd20b",
+  "record_index": 4,
+  "criterion": "craft.narrative.theme_and_subtext.subtext",
+  "question_sha256": "70a3d98758561ae7b084e8f000d526fd5e635c9c87e12d19b6aebdd4e6b4f7b1",
+  "qwen": "Y",
+  "after": "Y"
+ },
+ {
+  "work": "7027f3616c36277b62755e4aae2990960f53d12cbd38632f9015f9ba6d7cd20b",
+  "record_index": 5,
+  "criterion": "craft.narrative.dialogue.voice_distinction",
+  "question_sha256": "125bbcdd86f62e40c546de51e2198ffd7bb8c8e962eef0320e91aa19beedf8dc",
+  "qwen": "Y",
+  "after": "Y"
+ },
+ {
+  "work": "a2b101d07f1412595ada06ce9674db430eeec3da690bad81c599cea7297e90c7",
+  "record_index": 11,
+  "criterion": "craft.narrative.theme_and_subtext.subtext",
+  "question_sha256": "70a3d98758561ae7b084e8f000d526fd5e635c9c87e12d19b6aebdd4e6b4f7b1",
+  "qwen": "N",
+  "after": "Y"
+ },
+ {
+  "work": "a2b101d07f1412595ada06ce9674db430eeec3da690bad81c599cea7297e90c7",
+  "record_index": 12,
+  "criterion": "craft.narrative.dialogue.voice_distinction",
+  "question_sha256": "125bbcdd86f62e40c546de51e2198ffd7bb8c8e962eef0320e91aa19beedf8dc",
+  "qwen": "N",
+  "after": "Y"
+ },
+ {
+  "work": "3e284663502637e33255c87649690014186a4156df80df754c7ea14fcfcbb3db",
+  "record_index": 9,
+  "criterion": "penalty.repetition.beat",
+  "question_sha256": "114a1e4726aca21e204d7248bfcf5e40577e333dff4ae0af3bdab91423fec324",
+  "qwen": "N",
+  "after": "N"
+ },
+ {
+  "work": "3e284663502637e33255c87649690014186a4156df80df754c7ea14fcfcbb3db",
+  "record_index": 10,
+  "criterion": "craft.narrative.dialogue.voice_distinction",
+  "question_sha256": "125bbcdd86f62e40c546de51e2198ffd7bb8c8e962eef0320e91aa19beedf8dc",
+  "qwen": "N",
+  "after": "Y"
+ },
+ {
+  "work": "0441827339a0822426548b2910ab85896322cd6485b25325b189f2a81899983c",
+  "record_index": 0,
+  "criterion": "penalty.repetition.beat",
+  "question_sha256": "114a1e4726aca21e204d7248bfcf5e40577e333dff4ae0af3bdab91423fec324",
+  "qwen": "Y",
+  "after": "Y"
+ },
+ {
+  "work": "0441827339a0822426548b2910ab85896322cd6485b25325b189f2a81899983c",
+  "record_index": 1,
+  "criterion": "craft.narrative.dialogue.voice_distinction",
+  "question_sha256": "125bbcdd86f62e40c546de51e2198ffd7bb8c8e962eef0320e91aa19beedf8dc",
+  "qwen": "Y",
+  "after": "Y"
+ },
+ {
+  "work": "458c026b51f72f1c18373126db764fefc58c5e16461eed7e0c1c961e4a51e656",
+  "record_index": 6,
+  "criterion": "craft.narrative.dialogue.naturalness",
+  "question_sha256": "3f4d3b3432eec25a6754a5aae89c01fd4cddf80aeb428669b779c6de79a9c0fb",
+  "qwen": "N",
+  "after": "Y"
+ },
+ {
+  "work": "458c026b51f72f1c18373126db764fefc58c5e16461eed7e0c1c961e4a51e656",
+  "record_index": 7,
+  "criterion": "penalty.repetition.beat",
+  "question_sha256": "114a1e4726aca21e204d7248bfcf5e40577e333dff4ae0af3bdab91423fec324",
+  "qwen": "Y",
+  "after": "N"
+ },
+ {
+  "work": "458c026b51f72f1c18373126db764fefc58c5e16461eed7e0c1c961e4a51e656",
+  "record_index": 8,
+  "criterion": "craft.narrative.characterization.no_trait_labels",
+  "question_sha256": "fb9f99bc0c45794df00841afc3856f3ce1dcb88ad9d444234ac5be87f2d2a20b",
+  "qwen": "N",
+  "after": "N"
+ },
+ {
+  "work": "1ba918b80066a9b1fd066a81d2687302d0fb4b663d35794dfae8a89b4e3d85cc",
+  "record_index": 2,
+  "criterion": "penalty.repetition.beat",
+  "question_sha256": "114a1e4726aca21e204d7248bfcf5e40577e333dff4ae0af3bdab91423fec324",
+  "qwen": "N",
+  "after": "Y"
+ },
+ {
+  "work": "1ba918b80066a9b1fd066a81d2687302d0fb4b663d35794dfae8a89b4e3d85cc",
+  "record_index": 3,
+  "criterion": "core.economy_and_relevance.functional_repetition",
+  "question_sha256": "86682e3a59840319e713fc784b79e5fb52a8b39e1b8a34f7f93acc2897ae5045",
+  "qwen": "N",
+  "after": "Y"
+ },
+ {
+  "work": "69a959bb88feecdcb1c7d52f2f23ea362eae19926e166c5232057ae151ae713b",
+  "record_index": 13,
+  "criterion": "core.economy_and_relevance.functional_repetition",
+  "question_sha256": "86682e3a59840319e713fc784b79e5fb52a8b39e1b8a34f7f93acc2897ae5045",
+  "qwen": "Y",
+  "after": "Y"
+ }
+]

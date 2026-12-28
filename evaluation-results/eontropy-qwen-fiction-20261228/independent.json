@@ -1,0 +1,180 @@
+{
+ "study": "Second English story development audit, earlier error criteria first",
+ "revision": "b20dfadf5692b8f50306edab5caa8d0e8616ce56",
+ "bundle": "prose.short_story",
+ "sessions": [
+  {
+   "native": "gpt-6.2-sol",
+   "effort": "high",
+   "packet_sha256": "6fda3b0f17d23935dc4079e2d495dfabf37cc09436a00a9a132a5097ab976013",
+   "response_sha256": "315ed74b41dd19beb7c3905c8144200e8d8146d8d85dba6781c57ef6894231e0"
+  },
+  {
+   "native": "gpt-6.2-sol",
+   "effort": "high",
+   "packet_sha256": "267b65ef4cc4cfeeefb08cea2fd2d04712759e4e45a1f4fb507eb76f1a881142",
+   "response_sha256": "57f116ee0290b96812c4f1151bb327d9db4995bf1728e382104a927abba20449"
+  }
+ ],
+ "sources": {
+  "writing_preference_bench": "Ying et al., WritingPreferenceBench. ODC-BY 1.0. Original English training alternatives. https://github.com/WritingPreferenceBench/Writing-Preference-Bench/tree/c6ac5821582e77fb34d27f6b54aac937904ee112",
+  "commission": "DeepMind Technologies Limited 2024, Huot et al. Tell Me A Story. CC BY 4.0. https://github.com/google-deepmind/tell_me_a_story/tree/e4910ea1d2bae82efcaf8ba9fde50ab3a419320e"
+ },
+ "method": "Development only. Prior error questions first, then opposite predicted signs in different modules and a commissioned story check. Alternatives in separate contexts. Exact span hashes verified locally. Omitted the evaluation fold and invalid citations. No preference or general accuracy inference.",
+ "records": [
+  {
+   "session": 0,
+   "artifact_sha256_utf8": "57f210a29a9cb59f3d87e56348a910c90511b960fc68583bf35b076044e31b6c",
+   "brief_sha256_utf8": "c5b49191d1af1b35dda8a2438e0f162d79fdb3034d03adf07d566ae241cbf0f6",
+   "origin": "writing_preference_bench",
+   "criterion": "penalty.repetition.beat",
+   "verdict": "YES",
+   "confidence": "medium",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 0,
+   "artifact_sha256_utf8": "57f210a29a9cb59f3d87e56348a910c90511b960fc68583bf35b076044e31b6c",
+   "brief_sha256_utf8": "c5b49191d1af1b35dda8a2438e0f162d79fdb3034d03adf07d566ae241cbf0f6",
+   "origin": "writing_preference_bench",
+   "criterion": "craft.narrative.dialogue.voice_distinction",
+   "verdict": "YES",
+   "confidence": "high",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 0,
+   "artifact_sha256_utf8": "25ba6c8747ff573cc546bfdafe45ac4497adbec20657f3ada7a3bfb5bb5f19fd",
+   "brief_sha256_utf8": "863c42aa240e0186c9ab18efd1250c50a42b69fb10d76f95503bed3bc34dcf30",
+   "origin": "writing_preference_bench",
+   "criterion": "penalty.repetition.beat",
+   "verdict": "YES",
+   "confidence": "high",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 0,
+   "artifact_sha256_utf8": "25ba6c8747ff573cc546bfdafe45ac4497adbec20657f3ada7a3bfb5bb5f19fd",
+   "brief_sha256_utf8": "863c42aa240e0186c9ab18efd1250c50a42b69fb10d76f95503bed3bc34dcf30",
+   "origin": "writing_preference_bench",
+   "criterion": "core.economy_and_relevance.functional_repetition",
+   "verdict": "YES",
+   "confidence": "high",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 0,
+   "artifact_sha256_utf8": "a25bbe4a5d5d592242c5028a344a41978d92e6baff6ad8c6252840be74062242",
+   "brief_sha256_utf8": "83589022c7a3412cae5e66f1e17102cfee160dd5f750c44df764e6fc98ac5d6d",
+   "origin": "writing_preference_bench",
+   "criterion": "craft.narrative.theme_and_subtext.subtext",
+   "verdict": "YES",
+   "confidence": "high",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 0,
+   "artifact_sha256_utf8": "a25bbe4a5d5d592242c5028a344a41978d92e6baff6ad8c6252840be74062242",
+   "brief_sha256_utf8": "83589022c7a3412cae5e66f1e17102cfee160dd5f750c44df764e6fc98ac5d6d",
+   "origin": "writing_preference_bench",
+   "criterion": "craft.narrative.dialogue.voice_distinction",
+   "verdict": "YES",
+   "confidence": "high",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 1,
+   "artifact_sha256_utf8": "a5bacef7c7119ce789544d9379d99f6bc9d206c11971fb99dabd3c67f2c4ccce",
+   "brief_sha256_utf8": "8c117b486f5442c9ec5de0b99711b41ba68d50aff87d602752885fea32d70d57",
+   "origin": "commission",
+   "criterion": "craft.narrative.dialogue.naturalness",
+   "verdict": "YES",
+   "confidence": "medium",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 1,
+   "artifact_sha256_utf8": "a5bacef7c7119ce789544d9379d99f6bc9d206c11971fb99dabd3c67f2c4ccce",
+   "brief_sha256_utf8": "8c117b486f5442c9ec5de0b99711b41ba68d50aff87d602752885fea32d70d57",
+   "origin": "commission",
+   "criterion": "penalty.repetition.beat",
+   "verdict": "NO",
+   "confidence": "medium",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 1,
+   "artifact_sha256_utf8": "a5bacef7c7119ce789544d9379d99f6bc9d206c11971fb99dabd3c67f2c4ccce",
+   "brief_sha256_utf8": "8c117b486f5442c9ec5de0b99711b41ba68d50aff87d602752885fea32d70d57",
+   "origin": "commission",
+   "criterion": "craft.narrative.characterization.no_trait_labels",
+   "verdict": "NO",
+   "confidence": "medium",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 1,
+   "artifact_sha256_utf8": "19bfbc2decae19f4fb93c353beeb041c529218b193746b883af0831d38a8dc83",
+   "brief_sha256_utf8": "c5b49191d1af1b35dda8a2438e0f162d79fdb3034d03adf07d566ae241cbf0f6",
+   "origin": "writing_preference_bench",
+   "criterion": "penalty.repetition.beat",
+   "verdict": "NO",
+   "confidence": "medium",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 1,
+   "artifact_sha256_utf8": "19bfbc2decae19f4fb93c353beeb041c529218b193746b883af0831d38a8dc83",
+   "brief_sha256_utf8": "c5b49191d1af1b35dda8a2438e0f162d79fdb3034d03adf07d566ae241cbf0f6",
+   "origin": "writing_preference_bench",
+   "criterion": "craft.narrative.dialogue.voice_distinction",
+   "verdict": "YES",
+   "confidence": "medium",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 1,
+   "artifact_sha256_utf8": "6e0a0ea7affbf868377f400724de2c2f55a0b42ef34d32267b869dd707b04cc8",
+   "brief_sha256_utf8": "83589022c7a3412cae5e66f1e17102cfee160dd5f750c44df764e6fc98ac5d6d",
+   "origin": "writing_preference_bench",
+   "criterion": "craft.narrative.theme_and_subtext.subtext",
+   "verdict": "YES",
+   "confidence": "high",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 1,
+   "artifact_sha256_utf8": "6e0a0ea7affbf868377f400724de2c2f55a0b42ef34d32267b869dd707b04cc8",
+   "brief_sha256_utf8": "83589022c7a3412cae5e66f1e17102cfee160dd5f750c44df764e6fc98ac5d6d",
+   "origin": "writing_preference_bench",
+   "criterion": "craft.narrative.dialogue.voice_distinction",
+   "verdict": "YES",
+   "confidence": "high",
+   "masked": false,
+   "verified_spans": 2
+  },
+  {
+   "session": 1,
+   "artifact_sha256_utf8": "c22adab618a414543377148de30f06677dddecc8c6ea2c343c38c9da5938a479",
+   "brief_sha256_utf8": "863c42aa240e0186c9ab18efd1250c50a42b69fb10d76f95503bed3bc34dcf30",
+   "origin": "writing_preference_bench",
+   "criterion": "core.economy_and_relevance.functional_repetition",
+   "verdict": "YES",
+   "confidence": "high",
+   "masked": false,
+   "verified_spans": 2
+  }
+ ]
+}

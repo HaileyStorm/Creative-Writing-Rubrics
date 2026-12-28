@@ -1,0 +1,32 @@
+{
+ "vs_length": {
+  "n": 31,
+  "wins": 5,
+  "losses": 3,
+  "two_sided_exact": 0.7265625
+ },
+ "vs_utility": {
+  "n": 31,
+  "wins": 4,
+  "losses": 2,
+  "two_sided_exact": 0.6875
+ },
+ "vs_qwen": {
+  "n": 16,
+  "wins": 5,
+  "losses": 3,
+  "two_sided_exact": 0.7265625
+ },
+ "same_order_as_qwen": 8,
+ "human_weighted_loss": {
+  "student": 10,
+  "length": 13,
+  "utility": 11
+ },
+ "cpu_reader_60_s": 208.18664806714514,
+ "local_qwen_60_rubric_s": 750.2274643108831,
+ "local_qwen_60_direct_s": 25.024448894138914,
+ "reader_ratio": 3.6036291053061045,
+ "source_mean_holdout_mae": 5.90775864253393,
+ "reader_whole_tokens": 215112
+}

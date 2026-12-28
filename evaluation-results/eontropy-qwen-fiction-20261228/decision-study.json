@@ -1,0 +1,746 @@
+{
+ "parameters": 15322,
+ "fit_failure_groups": 33,
+ "fit_failures": 783,
+ "bench": {
+  "train_mean": {
+   "fit": {
+    "works": 47,
+    "families": 33,
+    "mae": 11.797124862670898,
+    "bias": 2.663186251083971e-06,
+    "module_mae": 13.173925399780273,
+    "signed": 7949,
+    "failures": 783,
+    "brier": 0.07176297903060913,
+    "scope_brier": 0.01999938115477562,
+    "positive_recall": 0.9939994215965271,
+    "negative_recall": 0.14176245033740997
+   },
+   "unseen": {
+    "works": 13,
+    "families": 9,
+    "mae": 12.752991676330566,
+    "bias": 2.681926965713501,
+    "module_mae": 14.120311737060547,
+    "signed": 2189,
+    "failures": 245,
+    "brier": 0.07878444343805313,
+    "scope_brier": 0.017886772751808167,
+    "positive_recall": 0.9948559403419495,
+    "negative_recall": 0.12653061747550964
+   },
+   "unseen_TMAS": {
+    "works": 8,
+    "families": 8,
+    "mae": 13.281722068786621,
+    "bias": 11.800018310546875,
+    "module_mae": 16.568344116210938,
+    "signed": 1358,
+    "failures": 239,
+    "brier": 0.11393587291240692,
+    "scope_brier": 0.017474833875894547,
+    "positive_recall": 0.9946380853652954,
+    "negative_recall": 0.10460250824689865
+   },
+   "unseen_author": {
+    "works": 5,
+    "families": 1,
+    "mae": 11.907018661499023,
+    "bias": -11.907018661499023,
+    "module_mae": 10.203455924987793,
+    "signed": 831,
+    "failures": 6,
+    "brier": 0.021340832114219666,
+    "scope_brier": 0.018545879051089287,
+    "positive_recall": 0.9951515197753906,
+    "negative_recall": 1.0
+   },
+   "WPB_full": {
+    "works": 32,
+    "families": 16,
+    "mae": 13.127599716186523,
+    "bias": 11.074246406555176,
+    "module_mae": 16.909746170043945,
+    "signed": 5353,
+    "failures": 875,
+    "brier": 0.11558905988931656,
+    "scope_brier": 0.027242103591561317,
+    "positive_recall": 0.9975435733795166,
+    "negative_recall": 0.07085714489221573
+   }
+  },
+  "protected": {
+   "fit": {
+    "works": 47,
+    "families": 33,
+    "mae": 57.95972442626953,
+    "bias": -57.95972442626953,
+    "module_mae": 41.666805267333984,
+    "signed": 7949,
+    "failures": 783
+   },
+   "unseen": {
+    "works": 13,
+    "families": 9,
+    "mae": 56.179054260253906,
+    "bias": -56.179054260253906,
+    "module_mae": 41.18751907348633,
+    "signed": 2189,
+    "failures": 245
+   },
+   "unseen_TMAS": {
+    "works": 8,
+    "families": 8,
+    "mae": 52.65306091308594,
+    "bias": -52.65306091308594,
+    "module_mae": 41.77630615234375,
+    "signed": 1358,
+    "failures": 239
+   },
+   "unseen_author": {
+    "works": 5,
+    "families": 1,
+    "mae": 61.82064437866211,
+    "bias": -61.82064437866211,
+    "module_mae": 40.245460510253906,
+    "signed": 831,
+    "failures": 6
+   },
+   "WPB_full": {
+    "works": 32,
+    "families": 16,
+    "mae": 44.0797004699707,
+    "bias": -40.88772964477539,
+    "module_mae": 30.572561264038086,
+    "signed": 5353,
+    "failures": 875
+   }
+  },
+  "length": {
+   "fit": {
+    "works": 47,
+    "families": 33,
+    "mae": 9.438446998596191,
+    "bias": 5.326372502167942e-06,
+    "signed": 7949,
+    "failures": 783
+   },
+   "unseen": {
+    "works": 13,
+    "families": 9,
+    "mae": 10.605772018432617,
+    "bias": 1.643304705619812,
+    "signed": 2189,
+    "failures": 245
+   },
+   "unseen_TMAS": {
+    "works": 8,
+    "families": 8,
+    "mae": 11.57184886932373,
+    "bias": 8.332898139953613,
+    "signed": 1358,
+    "failures": 239
+   },
+   "unseen_author": {
+    "works": 5,
+    "families": 1,
+    "mae": 9.06004524230957,
+    "bias": -9.06004524230957,
+    "signed": 831,
+    "failures": 6
+   },
+   "WPB_full": {
+    "works": 32,
+    "families": 16,
+    "mae": 13.811922073364258,
+    "bias": -1.338971734046936,
+    "signed": 5353,
+    "failures": 875
+   }
+  }
+ },
+ "human": {
+  "student": {
+   "close": {
+    "n": 15,
+    "right": 11,
+    "decided": 15,
+    "longer_chosen": 12,
+    "shorter_right": 3,
+    "shorter_wins": 7,
+    "lost_margin": 6
+   },
+   "long": {
+    "n": 1,
+    "right": 1,
+    "decided": 1,
+    "longer_chosen": 1,
+    "shorter_right": 0,
+    "shorter_wins": 0,
+    "lost_margin": 0
+   },
+   "stress": {
+    "n": 15,
+    "right": 11,
+    "decided": 15,
+    "longer_chosen": 10,
+    "shorter_right": 2,
+    "shorter_wins": 3,
+    "lost_margin": 4
+   }
+  },
+  "protected": {
+   "close": {
+    "n": 15,
+    "right": 8,
+    "decided": 15,
+    "longer_chosen": 7,
+    "shorter_right": 4,
+    "shorter_wins": 7,
+    "lost_margin": 10
+   },
+   "long": {
+    "n": 1,
+    "right": 1,
+    "decided": 1,
+    "longer_chosen": 1,
+    "shorter_right": 0,
+    "shorter_wins": 0,
+    "lost_margin": 0
+   },
+   "stress": {
+    "n": 15,
+    "right": 7,
+    "decided": 15,
+    "longer_chosen": 8,
+    "shorter_right": 1,
+    "shorter_wins": 3,
+    "lost_margin": 11
+   }
+  },
+  "utility": {
+   "close": {
+    "n": 15,
+    "right": 9,
+    "decided": 15,
+    "longer_chosen": 10,
+    "shorter_right": 3,
+    "shorter_wins": 7,
+    "lost_margin": 7
+   },
+   "long": {
+    "n": 1,
+    "right": 1,
+    "decided": 1,
+    "longer_chosen": 1,
+    "shorter_right": 0,
+    "shorter_wins": 0,
+    "lost_margin": 0
+   },
+   "stress": {
+    "n": 15,
+    "right": 11,
+    "decided": 15,
+    "longer_chosen": 12,
+    "shorter_right": 1,
+    "shorter_wins": 3,
+    "lost_margin": 4
+   }
+  },
+  "longer": {
+   "close": {
+    "n": 15,
+    "right": 8,
+    "decided": 15,
+    "longer_chosen": 15,
+    "shorter_right": 0,
+    "shorter_wins": 7,
+    "lost_margin": 10
+   },
+   "long": {
+    "n": 1,
+    "right": 1,
+    "decided": 1,
+    "longer_chosen": 1,
+    "shorter_right": 0,
+    "shorter_wins": 0,
+    "lost_margin": 0
+   },
+   "stress": {
+    "n": 15,
+    "right": 12,
+    "decided": 15,
+    "longer_chosen": 15,
+    "shorter_right": 0,
+    "shorter_wins": 3,
+    "lost_margin": 3
+   }
+  },
+  "length_score": {
+   "close": {
+    "n": 15,
+    "right": 8,
+    "decided": 15,
+    "longer_chosen": 15,
+    "shorter_right": 0,
+    "shorter_wins": 7,
+    "lost_margin": 10
+   },
+   "long": {
+    "n": 1,
+    "right": 1,
+    "decided": 1,
+    "longer_chosen": 1,
+    "shorter_right": 0,
+    "shorter_wins": 0,
+    "lost_margin": 0
+   },
+   "stress": {
+    "n": 15,
+    "right": 12,
+    "decided": 15,
+    "longer_chosen": 15,
+    "shorter_right": 0,
+    "shorter_wins": 3,
+    "lost_margin": 3
+   }
+  },
+  "full_qwen": {
+   "close": {
+    "n": 15,
+    "right": 10,
+    "decided": 15,
+    "longer_chosen": 7,
+    "shorter_right": 5,
+    "shorter_wins": 7,
+    "lost_margin": 6
+   },
+   "long": {
+    "n": 1,
+    "right": 0,
+    "decided": 1,
+    "longer_chosen": 0,
+    "shorter_right": 0,
+    "shorter_wins": 0,
+    "lost_margin": 1
+   }
+  }
+ },
+ "curves": {
+  "1": {
+   "loss": 0.45513197779655457,
+   "seconds": 0.008821026014629751,
+   "groups": {
+    "fit": {
+     "works": 47,
+     "families": 33,
+     "mae": 12.689757347106934,
+     "bias": -2.9217307567596436,
+     "module_mae": 33.549644470214844,
+     "signed": 7949,
+     "failures": 783,
+     "brier": 0.06538809090852737,
+     "scope_brier": 0.020268630236387253,
+     "positive_recall": 0.9951158165931702,
+     "negative_recall": 0.14303958415985107
+    },
+    "unseen": {
+     "works": 13,
+     "families": 9,
+     "mae": 11.122261047363281,
+     "bias": -0.696366548538208,
+     "module_mae": 33.19073486328125,
+     "signed": 2189,
+     "failures": 245,
+     "brier": 0.0745236873626709,
+     "scope_brier": 0.017689913511276245,
+     "positive_recall": 0.9958847761154175,
+     "negative_recall": 0.1428571492433548
+    },
+    "unseen_TMAS": {
+     "works": 8,
+     "families": 8,
+     "mae": 9.52563762664795,
+     "bias": 7.416440486907959,
+     "module_mae": 31.97173500061035,
+     "signed": 1358,
+     "failures": 239,
+     "brier": 0.11260875314474106,
+     "scope_brier": 0.017604682594537735,
+     "positive_recall": 0.9946380853652954,
+     "negative_recall": 0.12133891135454178
+    },
+    "unseen_author": {
+     "works": 5,
+     "families": 1,
+     "mae": 13.676857948303223,
+     "bias": -13.676857948303223,
+     "module_mae": 35.14112854003906,
+     "signed": 831,
+     "failures": 6,
+     "brier": 0.012286003679037094,
+     "scope_brier": 0.01782628521323204,
+     "positive_recall": 0.9975757598876953,
+     "negative_recall": 1.0
+    },
+    "WPB_full": {
+     "works": 32,
+     "families": 16,
+     "mae": 12.570154190063477,
+     "bias": 10.450432777404785,
+     "module_mae": 27.255287170410156,
+     "signed": 5353,
+     "failures": 875,
+     "brier": 0.11448211222887039,
+     "scope_brier": 0.027501864358782768,
+     "positive_recall": 0.9975435733795166,
+     "negative_recall": 0.07085714489221573
+    }
+   }
+  },
+  "10": {
+   "loss": 0.2571468651294708,
+   "seconds": 0.04925572199863382,
+   "groups": {
+    "fit": {
+     "works": 47,
+     "families": 33,
+     "mae": 4.749288558959961,
+     "bias": -2.0762107372283936,
+     "module_mae": 12.59263801574707,
+     "signed": 7949,
+     "failures": 783,
+     "brier": 0.04751451686024666,
+     "scope_brier": 0.01630713976919651,
+     "positive_recall": 0.983951985836029,
+     "negative_recall": 0.4584929645061493
+    },
+    "unseen": {
+     "works": 13,
+     "families": 9,
+     "mae": 5.919701099395752,
+     "bias": 0.9050047993659973,
+     "module_mae": 14.57771110534668,
+     "signed": 2189,
+     "failures": 245,
+     "brier": 0.06263106316328049,
+     "scope_brier": 0.015203731134533882,
+     "positive_recall": 0.9850823283195496,
+     "negative_recall": 0.37959182262420654
+    },
+    "unseen_TMAS": {
+     "works": 8,
+     "families": 8,
+     "mae": 7.740549087524414,
+     "bias": 3.3495984077453613,
+     "module_mae": 19.999004364013672,
+     "signed": 1358,
+     "failures": 239,
+     "brier": 0.10029863566160202,
+     "scope_brier": 0.016598045825958252,
+     "positive_recall": 0.9740840196609497,
+     "negative_recall": 0.3682008385658264
+    },
+    "unseen_author": {
+     "works": 5,
+     "families": 1,
+     "mae": 3.00634503364563,
+     "bias": -3.00634503364563,
+     "module_mae": 5.903641700744629,
+     "signed": 831,
+     "failures": 6,
+     "brier": 0.001075631007552147,
+     "scope_brier": 0.012972828932106495,
+     "positive_recall": 1.0,
+     "negative_recall": 0.8333333134651184
+    },
+    "WPB_full": {
+     "works": 32,
+     "families": 16,
+     "mae": 11.992218017578125,
+     "bias": 10.414929389953613,
+     "module_mae": 18.86697769165039,
+     "signed": 5353,
+     "failures": 875,
+     "brier": 0.11423464119434357,
+     "scope_brier": 0.031548190861940384,
+     "positive_recall": 0.9852612614631653,
+     "negative_recall": 0.16914285719394684
+    }
+   }
+  },
+  "30": {
+   "loss": 0.18307697772979736,
+   "seconds": 0.1347926979942713,
+   "groups": {
+    "fit": {
+     "works": 47,
+     "families": 33,
+     "mae": 1.784734845161438,
+     "bias": 1.0077753067016602,
+     "module_mae": 10.841241836547852,
+     "signed": 7949,
+     "failures": 783,
+     "brier": 0.03590724617242813,
+     "scope_brier": 0.01171698234975338,
+     "positive_recall": 0.9852079153060913,
+     "negative_recall": 0.6360152959823608
+    },
+    "unseen": {
+     "works": 13,
+     "families": 9,
+     "mae": 6.97769832611084,
+     "bias": 6.743837833404541,
+     "module_mae": 13.617722511291504,
+     "signed": 2189,
+     "failures": 245,
+     "brier": 0.06179771199822426,
+     "scope_brier": 0.011439656838774681,
+     "positive_recall": 0.991769552230835,
+     "negative_recall": 0.3469387888908386
+    },
+    "unseen_TMAS": {
+     "works": 8,
+     "families": 8,
+     "mae": 11.031230926513672,
+     "bias": 11.031230926513672,
+     "module_mae": 19.550371170043945,
+     "signed": 1358,
+     "failures": 239,
+     "brier": 0.09843795746564865,
+     "scope_brier": 0.013314547017216682,
+     "positive_recall": 0.9857015013694763,
+     "negative_recall": 0.33472803235054016
+    },
+    "unseen_author": {
+     "works": 5,
+     "families": 1,
+     "mae": 0.49204587936401367,
+     "bias": -0.11599063873291016,
+     "module_mae": 4.125484943389893,
+     "signed": 831,
+     "failures": 6,
+     "brier": 0.001921126153320074,
+     "scope_brier": 0.008439834229648113,
+     "positive_recall": 1.0,
+     "negative_recall": 0.8333333134651184
+    },
+    "WPB_full": {
+     "works": 32,
+     "families": 16,
+     "mae": 12.940938949584961,
+     "bias": 9.0621337890625,
+     "module_mae": 20.267810821533203,
+     "signed": 5353,
+     "failures": 875,
+     "brier": 0.10951564460992813,
+     "scope_brier": 0.03265909478068352,
+     "positive_recall": 0.9732023477554321,
+     "negative_recall": 0.27314284443855286
+    }
+   }
+  },
+  "60": {
+   "loss": 0.11655010282993317,
+   "seconds": 0.2581367809907533,
+   "groups": {
+    "fit": {
+     "works": 47,
+     "families": 33,
+     "mae": 1.34712815284729,
+     "bias": 0.1296718716621399,
+     "module_mae": 9.468232154846191,
+     "signed": 7949,
+     "failures": 783,
+     "brier": 0.02025309018790722,
+     "scope_brier": 0.007937341928482056,
+     "positive_recall": 0.9937203526496887,
+     "negative_recall": 0.8058748245239258
+    },
+    "unseen": {
+     "works": 13,
+     "families": 9,
+     "mae": 5.582660675048828,
+     "bias": 5.333931922912598,
+     "module_mae": 12.890192985534668,
+     "signed": 2189,
+     "failures": 245,
+     "brier": 0.0676058903336525,
+     "scope_brier": 0.011881801299750805,
+     "positive_recall": 0.9891975522041321,
+     "negative_recall": 0.3183673322200775
+    },
+    "unseen_TMAS": {
+     "works": 8,
+     "families": 8,
+     "mae": 8.758750915527344,
+     "bias": 8.758750915527344,
+     "module_mae": 19.572336196899414,
+     "signed": 1358,
+     "failures": 239,
+     "brier": 0.10805966705083847,
+     "scope_brier": 0.013911855407059193,
+     "positive_recall": 0.9812332391738892,
+     "negative_recall": 0.3054393231868744
+    },
+    "unseen_author": {
+     "works": 5,
+     "families": 1,
+     "mae": 0.5009174346923828,
+     "bias": -0.14577865600585938,
+     "module_mae": 2.1987624168395996,
+     "signed": 831,
+     "failures": 6,
+     "brier": 0.0014973077923059464,
+     "scope_brier": 0.00863371416926384,
+     "positive_recall": 1.0,
+     "negative_recall": 0.8333333134651184
+    },
+    "WPB_full": {
+     "works": 32,
+     "families": 16,
+     "mae": 11.315345764160156,
+     "bias": 8.045315742492676,
+     "module_mae": 19.43109893798828,
+     "signed": 5353,
+     "failures": 875,
+     "brier": 0.11376964300870895,
+     "scope_brier": 0.03349155932664871,
+     "positive_recall": 0.9763287305831909,
+     "negative_recall": 0.26514285802841187
+    }
+   }
+  },
+  "120": {
+   "loss": 0.057372622191905975,
+   "seconds": 0.49820018699392676,
+   "groups": {
+    "fit": {
+     "works": 47,
+     "families": 33,
+     "mae": 1.264464259147644,
+     "bias": 0.5337475538253784,
+     "module_mae": 9.944822311401367,
+     "signed": 7949,
+     "failures": 783,
+     "brier": 0.00634858850389719,
+     "scope_brier": 0.004392758011817932,
+     "positive_recall": 0.9981858730316162,
+     "negative_recall": 0.9438058733940125
+    },
+    "unseen": {
+     "works": 13,
+     "families": 9,
+     "mae": 6.387620449066162,
+     "bias": 5.73626708984375,
+     "module_mae": 12.94900894165039,
+     "signed": 2189,
+     "failures": 245,
+     "brier": 0.07310415804386139,
+     "scope_brier": 0.012238224036991596,
+     "positive_recall": 0.9814814925193787,
+     "negative_recall": 0.3469387888908386
+    },
+    "unseen_TMAS": {
+     "works": 8,
+     "families": 8,
+     "mae": 9.850658416748047,
+     "bias": 9.850658416748047,
+     "module_mae": 19.48516082763672,
+     "signed": 1358,
+     "failures": 239,
+     "brier": 0.11678438633680344,
+     "scope_brier": 0.014472473412752151,
+     "positive_recall": 0.9678283929824829,
+     "negative_recall": 0.33472803235054016
+    },
+    "unseen_author": {
+     "works": 5,
+     "families": 1,
+     "mae": 0.846759021282196,
+     "bias": -0.846759021282196,
+     "module_mae": 2.491163969039917,
+     "signed": 831,
+     "failures": 6,
+     "brier": 0.0017229773802682757,
+     "scope_brier": 0.008663424290716648,
+     "positive_recall": 1.0,
+     "negative_recall": 0.8333333134651184
+    },
+    "WPB_full": {
+     "works": 32,
+     "families": 16,
+     "mae": 11.574626922607422,
+     "bias": 9.247715950012207,
+     "module_mae": 19.819318771362305,
+     "signed": 5353,
+     "failures": 875,
+     "brier": 0.12432143837213516,
+     "scope_brier": 0.03630678728222847,
+     "positive_recall": 0.9714158177375793,
+     "negative_recall": 0.2742857038974762
+    }
+   }
+  }
+ },
+ "wall": 0.501674072991591,
+ "readout_s": 8.678993033187952e-06,
+ "reader_s": 325.8889297681744,
+ "median_reader_s": 1.765925284998957,
+ "tokens": 346447,
+ "split": {
+  "fit": {
+   "texts": 47,
+   "groups": 33
+  },
+  "hold": {
+   "texts": 13,
+   "groups": 9
+  },
+  "comparison": {
+   "texts": 32,
+   "groups": 16
+  },
+  "stress": {
+   "texts": 30,
+   "groups": 15
+  }
+ },
+ "model": {
+  "cold_load": 1.2927553100162186,
+  "pins": [
+   "c0a279589fbff39cd7b91a4b42ea7ed96389c4e86cc1fb2e72108093e27d74ba",
+   "b5532d1ac29999721a53569e8b2a1ef1026f4411cfbc2843a434183ce5df0d92"
+  ],
+  "modules": [
+   "core.audience_and_purpose_fit",
+   "core.economy_and_relevance",
+   "core.emotional_and_intellectual_effect",
+   "core.freshness_and_non_genericness",
+   "core.holistic_artistic_success",
+   "core.language_craft",
+   "core.length_and_scope_fit",
+   "core.mechanics_and_presentation",
+   "core.specificity_and_embodiment",
+   "core.task_and_brief_fidelity",
+   "core.voice_and_stylistic_identity",
+   "craft.narrative.characterization",
+   "craft.narrative.dialogue",
+   "craft.narrative.narrative_momentum",
+   "craft.narrative.plot_and_causality",
+   "craft.narrative.point_of_view_and_focalization",
+   "craft.narrative.scene_construction",
+   "craft.narrative.setting_and_atmosphere",
+   "craft.narrative.theme_and_subtext",
+   "form.poetry.general_poetry",
+   "form.prose.short_story"
+  ],
+  "reader_sha": "c794b35d484ccd1b03ad2f9007b285c74d8b5ba694661442e89825064e2b6897",
+  "device": "cpu",
+  "threads": 6
+ },
+ "checkpoint_sha256": "503ffa3fc9651a7e934f5b8915cd3fc3332877774d2a188f4c73580717e8937b",
+ "method_sha256": "1b68a37d0740a60f7b6274c23221e78ecd7354f17b9ce304613162e29aa0f785",
+ "fit_work_sha256": "ad53326260f3c3cd0888a4345c240f8842be5a2bff7295e37eccba2374c2ef87"
+}
