@@ -1,0 +1,45 @@
+{
+  "schema": "lineproof-development-v1",
+  "app_revision": "5e633a46cc6514023271badc8b4830f4209240c3",
+  "bundle": "prose.short_story",
+  "lane": "native gpt-6.3-astra high",
+  "purpose": "Targeted English fiction development audit only",
+  "question_sha256": {
+    "craft.narrative.characterization.motives": "76e702ef1d0b975d0693eb7fab523734d8c41957bf640ea99ed9921597d0ca2c"
+  },
+  "method": "One blinded session saw both pieces in a selected pair. The reviewer assessed each piece independently on one criterion without access to earlier ratings. Correlated judgments, selection enriched for disagreement. Exact line and quotation checks passed. Confidence is subjective. No preference or holistic grade inferred. Body hashes use LF-joined visible lines without numbering or final LF.",
+  "records": [
+    {
+      "pair": "cfae3dfcfe4b997235285443",
+      "source_type": "synthetic",
+      "visible_body_sha256": "6669ea274a306bb74ea8d3238d9a1bf5d38e6d814fd4c6e4e8ce5c8f7d74a5d8",
+      "packet_sha256": "e33f00d3340985781f31aa1d2c4e94d9d7ec07ae0a952b8e320b2843759b25a4",
+      "response_sha256": "3403a1c11db2cd563144b3806d0c341724da4260670c5e1410f6447ce7c4d001",
+      "judgments": [
+        {
+          "criterion": "craft.narrative.characterization.motives",
+          "verdict": "NO",
+          "confidence": "high",
+          "masked": false,
+          "verified_span_count": 2
+        }
+      ]
+    },
+    {
+      "pair": "cfae3dfcfe4b997235285443",
+      "source_type": "synthetic",
+      "visible_body_sha256": "d43d4fb4e60b88cc408fd2b4d1ce3a6cb67fbbac3cd233ae81d36f080be6f716",
+      "packet_sha256": "e33f00d3340985781f31aa1d2c4e94d9d7ec07ae0a952b8e320b2843759b25a4",
+      "response_sha256": "3403a1c11db2cd563144b3806d0c341724da4260670c5e1410f6447ce7c4d001",
+      "judgments": [
+        {
+          "criterion": "craft.narrative.characterization.motives",
+          "verdict": "YES",
+          "confidence": "high",
+          "masked": false,
+          "verified_span_count": 2
+        }
+      ]
+    }
+  ]
+}
