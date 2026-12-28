@@ -1,0 +1,532 @@
+{
+ "study": "Selective independent English fiction development audit",
+ "revision": "917081f14513e7cb83d77102fa8bb8486ae54d4d",
+ "bundle": "prose.short_story",
+ "method": "Two isolated assessment sessions with six works each. Opposing sides of difficulty-enriched same-request contrasts were assigned to separate sessions. The third session audited one selected question on two previously assessed drafts. Correlated and nonrepresentative observations. Confidence is subjective. No overall grade. Omitted one rejected evidence record.",
+ "sources": {
+  "synthetic": "Original generated English fiction, research development only",
+  "commission": "Tell Me A Story, DeepMind Technologies Limited 2024, Huot et al., CC BY 4.0. Selected training stories formatted with line numbers. https://github.com/google-deepmind/tell_me_a_story/tree/e4910ea1d2bae82efcaf8ba9fde50ab3a419320e"
+ },
+ "sessions": [
+  {
+   "model": "gpt-6.2-sol",
+   "effort": "high",
+   "route": "native",
+   "packet_sha256": "bf00beb97e23fb9f20fc867484cde431dbb93f5996689336124e82a3953c5790",
+   "answer_sha256": "22214816b4aedd4e25c0e42b1cbf249f0fc7e4b7c2ce55959eb8085ce94dc185"
+  },
+  {
+   "model": "gpt-6.2-sol",
+   "effort": "high",
+   "route": "native",
+   "packet_sha256": "0f3d2b2126a2dc31be9763b07870b1043ab38f019dbe2b3e5b87097ca514c0a7",
+   "answer_sha256": "9550236fe875ad4f812325519547845b1289130e453776ea485d585ac5792324"
+  },
+  {
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "route": "native",
+   "packet_sha256": "e677636b15c7b627dd2de5dacbaffd8324ce511621659de38ddb60b619633b9c",
+   "answer_sha256": "d4bf79afde45d5a770f3869fbc842a7f46ec92606fd28c806a929a93f1cda58d"
+  }
+ ],
+ "questions": [
+  "craft.narrative.characterization.motives",
+  "craft.narrative.plot_and_causality.consequence",
+  "core.emotional_and_intellectual_effect.modulation",
+  "craft.narrative.dialogue.voice_distinction",
+  "craft.narrative.characterization.distinction"
+ ],
+ "columns": [
+  "zero_based_question_index",
+  "verdict",
+  "confidence",
+  "exact_span_count",
+  "masked"
+ ],
+ "records": [
+  {
+   "session": 0,
+   "origin": "synthetic",
+   "artifact_sha256_utf8": "e7f38f730eba0715f9c465337b55de00662130a8d516f49a7e6a3e024fd1c792",
+   "brief_sha256_utf8": "41a76f9ada5b8caee7c2e7c3e99c36ed096083f34fa1726f536353a12de4a5b1",
+   "items": [
+    [
+     0,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     1,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     2,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     3,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     4,
+     "YES",
+     "high",
+     2,
+     false
+    ]
+   ]
+  },
+  {
+   "session": 0,
+   "origin": "synthetic",
+   "artifact_sha256_utf8": "975bfb3441febfc2d47a70d46f034b52f11f0480dbb245fcfcdc4feff52bfdce",
+   "brief_sha256_utf8": "2e95671ac84aade5b595c57d4da3f3cb3f6b552288468c00efb6214471d703e4",
+   "items": [
+    [
+     0,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     1,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     2,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     3,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     4,
+     "YES",
+     "high",
+     2,
+     false
+    ]
+   ]
+  },
+  {
+   "session": 0,
+   "origin": "commission",
+   "artifact_sha256_utf8": "a55d618c0baee25a53b3ea2e65a9d455708af4e32e3d728ae22b4e5916c6d94b",
+   "brief_sha256_utf8": "c099f96b54a790da57dfb7558817ac8301e1bce15eb4a7ebe895a488b654c8ab",
+   "items": [
+    [
+     0,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     1,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     2,
+     "YES",
+     "high",
+     2,
+     false
+    ]
+   ]
+  },
+  {
+   "session": 0,
+   "origin": "synthetic",
+   "artifact_sha256_utf8": "b748c55f5f4460b07515a52e1524b874f738b42eb1c51c46461bed9e762d3e73",
+   "brief_sha256_utf8": "0a3c4f1a26e32fba2974a07a5d3ddc48da0b471099103081eb3c75eaf7f5d758",
+   "items": [
+    [
+     0,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     1,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     2,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     3,
+     "NOT_APPLICABLE",
+     "high",
+     0,
+     true
+    ],
+    [
+     4,
+     "YES",
+     "high",
+     2,
+     false
+    ]
+   ]
+  },
+  {
+   "session": 0,
+   "origin": "commission",
+   "artifact_sha256_utf8": "9fb7e50e3320445f9309e9a4c02db9f042789d9c09d62ddb9b7eae0ceaef8fa1",
+   "brief_sha256_utf8": "f8a67f741a318a8ae8f9b093a2656ab4cd275a1e2c03b3fcbafeabdcd53c2997",
+   "items": [
+    [
+     0,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     1,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     2,
+     "YES",
+     "high",
+     2,
+     false
+    ]
+   ]
+  },
+  {
+   "session": 0,
+   "origin": "synthetic",
+   "artifact_sha256_utf8": "421a22c3761dba9273ff31ebf50ef631f7f50b7cd19ad497575bf8ce843c366d",
+   "brief_sha256_utf8": "3fc35a129fe8a1757cec7971c8fccf76578f6627efc9b8995c43e8f5e305e0af",
+   "items": [
+    [
+     0,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     1,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     2,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     3,
+     "YES",
+     "medium",
+     2,
+     false
+    ],
+    [
+     4,
+     "YES",
+     "high",
+     2,
+     false
+    ]
+   ]
+  },
+  {
+   "session": 1,
+   "origin": "synthetic",
+   "artifact_sha256_utf8": "60ffe1a2e4f2ae2b8730746021cbf21fc66ffd04ad44e39a23dc979348e9e3f5",
+   "brief_sha256_utf8": "0a3c4f1a26e32fba2974a07a5d3ddc48da0b471099103081eb3c75eaf7f5d758",
+   "items": [
+    [
+     0,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     1,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     2,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     3,
+     "NOT_APPLICABLE",
+     "high",
+     0,
+     true
+    ],
+    [
+     4,
+     "YES",
+     "high",
+     2,
+     false
+    ]
+   ]
+  },
+  {
+   "session": 1,
+   "origin": "synthetic",
+   "artifact_sha256_utf8": "9777f5fb3795d544c771c7e2c0f4d05335714d96e6ed5a23ee16f8d8f6fa2f8a",
+   "brief_sha256_utf8": "3fc35a129fe8a1757cec7971c8fccf76578f6627efc9b8995c43e8f5e305e0af",
+   "items": [
+    [
+     0,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     1,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     2,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     3,
+     "CANNOT_ASSESS",
+     "high",
+     0,
+     true
+    ],
+    [
+     4,
+     "YES",
+     "medium",
+     2,
+     false
+    ]
+   ]
+  },
+  {
+   "session": 1,
+   "origin": "commission",
+   "artifact_sha256_utf8": "bde87e1864ba26c3f33b3bedec78ca5aeafffab9c61e5b70ff04e16794f9aa59",
+   "brief_sha256_utf8": "fa048f2543928be15af61c89f5b42e6e7391a9edbc8911da53e0011ef461a1ac",
+   "items": [
+    [
+     0,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     1,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     2,
+     "YES",
+     "high",
+     2,
+     false
+    ]
+   ]
+  },
+  {
+   "session": 1,
+   "origin": "commission",
+   "artifact_sha256_utf8": "f97ea8d9cdb89e88b0c536e40518e590ee2afbe28f0d46663ee5c0cb0d96ef5c",
+   "brief_sha256_utf8": "c8e5e6cc2fa3696b988bf89b0d6aa7de1a24122e8b117cf4b7471a180152febf",
+   "items": [
+    [
+     1,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     2,
+     "YES",
+     "medium",
+     2,
+     false
+    ]
+   ]
+  },
+  {
+   "session": 1,
+   "origin": "synthetic",
+   "artifact_sha256_utf8": "9e018d461dc10ff525f9766ee69860b93c0ced0d23140352cdf886d383bec471",
+   "brief_sha256_utf8": "41a76f9ada5b8caee7c2e7c3e99c36ed096083f34fa1726f536353a12de4a5b1",
+   "items": [
+    [
+     0,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     1,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     2,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     3,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     4,
+     "YES",
+     "high",
+     2,
+     false
+    ]
+   ]
+  },
+  {
+   "session": 1,
+   "origin": "synthetic",
+   "artifact_sha256_utf8": "1b5a60dba479d0e81f8f85616de5aba22ac042398d26df72c62d7de589e899dd",
+   "brief_sha256_utf8": "2e95671ac84aade5b595c57d4da3f3cb3f6b552288468c00efb6214471d703e4",
+   "items": [
+    [
+     0,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     1,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     2,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     3,
+     "YES",
+     "high",
+     2,
+     false
+    ],
+    [
+     4,
+     "YES",
+     "high",
+     2,
+     false
+    ]
+   ]
+  },
+  {
+   "session": 2,
+   "origin": "synthetic",
+   "artifact_sha256_utf8": "9777f5fb3795d544c771c7e2c0f4d05335714d96e6ed5a23ee16f8d8f6fa2f8a",
+   "brief_sha256_utf8": "3fc35a129fe8a1757cec7971c8fccf76578f6627efc9b8995c43e8f5e305e0af",
+   "items": [
+    [
+     1,
+     "YES",
+     "high",
+     2,
+     false
+    ]
+   ]
+  },
+  {
+   "session": 2,
+   "origin": "synthetic",
+   "artifact_sha256_utf8": "421a22c3761dba9273ff31ebf50ef631f7f50b7cd19ad497575bf8ce843c366d",
+   "brief_sha256_utf8": "3fc35a129fe8a1757cec7971c8fccf76578f6627efc9b8995c43e8f5e305e0af",
+   "items": [
+    [
+     1,
+     "YES",
+     "medium",
+     2,
+     false
+    ]
+   ]
+  }
+ ]
+}
