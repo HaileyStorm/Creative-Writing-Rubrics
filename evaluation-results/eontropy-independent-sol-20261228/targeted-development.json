@@ -1,0 +1,662 @@
+{
+ "title": "Independent targeted development review metadata",
+ "scope": "Partial, enriched subset of short-fiction criteria only. No official overall scores. Two artifacts have both readers. Same works as the linked full review. Do not count repeated ratings as independent stories or use for held qualification.",
+ "prior_full_receipts": "ee72e04f2840f668c6f95355fb1c7bdc8d88df87",
+ "bundle": "prose.short_story",
+ "rubric": "Creative Writing Rubrics 1.4.22",
+ "origins": {
+  "benchmark": "https://huggingface.co/datasets/lars1234/story_writing_benchmark/tree/0aab83bf0fbc716db74ee3ff895fd2087c5bebdd",
+  "tmas": "Tell Me A Story, DeepMind Technologies Limited 2024, Huot et al., CC BY 4.0, https://github.com/google-deepmind/tell_me_a_story/tree/e4910ea1d2bae82efcaf8ba9fde50ab3a419320e"
+ },
+ "scale": "One string per question group, ordered within each group. Y yes, N no, X not applicable, U cannot assess. Self-reported confidence from 0 to 100.",
+ "selection": "Two separate targeted subsets selected for disagreement on development works. Assessments are correlated across packets and with existing reviews of the same works. These are independent reviewer opinions on specific criteria, not full assessments or estimates of human preference.",
+ "records": [
+  {
+   "teacher": "gpt-6.2-sol",
+   "effort": "high",
+   "role": "development",
+   "lane": "native",
+   "source": "benchmark",
+   "family_sha256": "5798e39b9854f7764a30dba4ad1778388d44a21adb9a8c5ddac37836bb1d764d",
+   "artifact_sha256_utf8": "96401ec702972748d3233b0eef71d310c733fef7643b2df5a604bfe55a6d29fc",
+   "brief_sha256_utf8": "9d398c4300083a21ebc890ddb98edef870fca22ac2f44944d1ffcc148236788f",
+   "input_packet_sha256": "57391eda29855d559f7b94c6bfe1ad701abead1cd2a52fd89272a5c75074f90d",
+   "native_answer_sha256": "62630bae9d24d0cfa8b5fe888c0801d606416afc436bcecacff1d2c39dd13cd5",
+   "states": [
+    "N",
+    "Y",
+    "YYN",
+    "Y",
+    "YYN",
+    "NN",
+    "YN",
+    "YY",
+    "Y",
+    "Y",
+    "N",
+    "YY",
+    "Y",
+    "N",
+    "YN",
+    "XX",
+    "Y"
+   ],
+   "confidence": [
+    78,
+    88,
+    91,
+    91,
+    88,
+    88,
+    85,
+    94,
+    83,
+    87,
+    84,
+    96,
+    79,
+    95,
+    88,
+    99,
+    98
+   ],
+   "packet": "first"
+  },
+  {
+   "teacher": "gpt-6.3-astra",
+   "effort": "high",
+   "role": "development",
+   "lane": "native",
+   "source": "benchmark",
+   "family_sha256": "5798e39b9854f7764a30dba4ad1778388d44a21adb9a8c5ddac37836bb1d764d",
+   "artifact_sha256_utf8": "96401ec702972748d3233b0eef71d310c733fef7643b2df5a604bfe55a6d29fc",
+   "brief_sha256_utf8": "9d398c4300083a21ebc890ddb98edef870fca22ac2f44944d1ffcc148236788f",
+   "input_packet_sha256": "57391eda29855d559f7b94c6bfe1ad701abead1cd2a52fd89272a5c75074f90d",
+   "native_answer_sha256": "b96804c9ce63cccf02945ea20e6c58ccfa8738ef537d7967474ff48c67539f0a",
+   "states": [
+    "N",
+    "Y",
+    "YNY",
+    "Y",
+    "YYY",
+    "NN",
+    "YY",
+    "YY",
+    "Y",
+    "Y",
+    "Y",
+    "YY",
+    "Y",
+    "N",
+    "NY",
+    "XX",
+    "Y"
+   ],
+   "confidence": [
+    79,
+    92,
+    87,
+    90,
+    87,
+    85,
+    80,
+    96,
+    92,
+    88,
+    84,
+    97,
+    93,
+    94,
+    80,
+    99,
+    97
+   ],
+   "packet": "first"
+  },
+  {
+   "teacher": "gpt-6.2-sol",
+   "effort": "high",
+   "role": "development",
+   "lane": "native",
+   "source": "benchmark",
+   "family_sha256": "14cb96f91d0eb072b8638b45c67a941988a2b8e1e59ebfcb57dcf6a9f8847d2e",
+   "artifact_sha256_utf8": "27e0690d2efff6a2199c911c922668ba348e396ce4172d9dfa39374528c675cc",
+   "brief_sha256_utf8": "52042b267e2fbea5e8a84f32b25bd896b444ad15d9c726ee80e2a624642022ee",
+   "input_packet_sha256": "a966b88432e0f73cb2c5260617d6a415c16c1acc9d229f45e54a7b47d7fcacd3",
+   "native_answer_sha256": "82e2c4e8812af3cfc173a7d6f674b1bb071568f8619810feda380b991a36da77",
+   "states": [
+    "N",
+    "Y",
+    "YYN",
+    "Y",
+    "YYY",
+    "NN",
+    "XX",
+    "NY",
+    "N",
+    "Y",
+    "N",
+    "YY",
+    "Y",
+    "Y",
+    "NN",
+    "XX",
+    "Y"
+   ],
+   "confidence": [
+    86,
+    79,
+    89,
+    88,
+    96,
+    92,
+    96,
+    90,
+    88,
+    89,
+    89,
+    97,
+    81,
+    88,
+    80,
+    99,
+    99
+   ],
+   "packet": "first"
+  },
+  {
+   "teacher": "gpt-6.3-astra",
+   "effort": "high",
+   "role": "development",
+   "lane": "native",
+   "source": "benchmark",
+   "family_sha256": "14cb96f91d0eb072b8638b45c67a941988a2b8e1e59ebfcb57dcf6a9f8847d2e",
+   "artifact_sha256_utf8": "27e0690d2efff6a2199c911c922668ba348e396ce4172d9dfa39374528c675cc",
+   "brief_sha256_utf8": "52042b267e2fbea5e8a84f32b25bd896b444ad15d9c726ee80e2a624642022ee",
+   "input_packet_sha256": "a966b88432e0f73cb2c5260617d6a415c16c1acc9d229f45e54a7b47d7fcacd3",
+   "native_answer_sha256": "08b733494d6e6f89f87e0a7f4b9b01d2d316807e6de1ab6d525ac46c0833b28c",
+   "states": [
+    "N",
+    "Y",
+    "YNY",
+    "Y",
+    "YYY",
+    "NN",
+    "YX",
+    "YY",
+    "Y",
+    "Y",
+    "Y",
+    "YY",
+    "Y",
+    "Y",
+    "YX",
+    "XX",
+    "Y"
+   ],
+   "confidence": [
+    85,
+    80,
+    83,
+    76,
+    81,
+    92,
+    79,
+    84,
+    78,
+    81,
+    84,
+    95,
+    79,
+    81,
+    78,
+    99,
+    96
+   ],
+   "packet": "first"
+  },
+  {
+   "teacher": "gpt-6.2-sol",
+   "effort": "high",
+   "role": "development",
+   "lane": "native",
+   "source": "tmas",
+   "family_sha256": "8999cb8a7f6f824a7c537b32a99593dcb7a870803801dd8b62356293f7818648",
+   "artifact_sha256_utf8": "cac8a665e5ecd8dbba6491e87b4716d04c5b0fa7cf5250c965cdb44bb9133882",
+   "brief_sha256_utf8": "b9400b4dfb68f3d6661f734c8574c985b6398263db3c0c983539c640f7b87b99",
+   "input_packet_sha256": "e91c7ee13091c9a0724eefe6fce87e9b5ead0568f6dbbd8f68a3c0bf644a3503",
+   "native_answer_sha256": "2e71b15d0a711cb8d1af7ab3d954bd4eaa969ee379a4c3aa61993829cec2b896",
+   "states": [
+    "Y",
+    "Y",
+    "YYY",
+    "Y",
+    "YYY",
+    "YY",
+    "YY",
+    "YY",
+    "Y",
+    "Y",
+    "Y",
+    "YY",
+    "Y",
+    "Y",
+    "YY",
+    "XY",
+    "Y"
+   ],
+   "confidence": [
+    97,
+    97,
+    93,
+    96,
+    97,
+    92,
+    98,
+    98,
+    95,
+    98,
+    95,
+    98,
+    96,
+    87,
+    97,
+    99,
+    99
+   ],
+   "packet": "first"
+  },
+  {
+   "teacher": "gpt-6.2-sol",
+   "effort": "high",
+   "role": "development",
+   "lane": "native",
+   "source": "benchmark",
+   "family_sha256": "629e314f865851d43ac4ba085802150649f3207049fa0d7d8f05af41a875af28",
+   "artifact_sha256_utf8": "af26aab2066ead417040cfd8afcb51acdf193c2adcd6222495f8c3be095dcdec",
+   "brief_sha256_utf8": "0bcf004b60b926fd4c515cb734999adb755929394d7894849ab0a5204324ea11",
+   "input_packet_sha256": "f88b2817ef673df6cf0b130d8ff4bc7b1616f87ffb54caa5760f2f115b5ee57d",
+   "native_answer_sha256": "c52770ea480d9a9118030e1e637f8bc7e34c8b9bb9fcbb6e9ee96ecda271575f",
+   "states": [
+    "Y",
+    "Y",
+    "YYY",
+    "Y",
+    "YYY",
+    "NN",
+    "XX",
+    "YY",
+    "Y",
+    "Y",
+    "N",
+    "YY",
+    "Y",
+    "N",
+    "YN",
+    "XX",
+    "Y"
+   ],
+   "confidence": [
+    88,
+    89,
+    84,
+    87,
+    96,
+    88,
+    95,
+    96,
+    95,
+    88,
+    80,
+    97,
+    91,
+    96,
+    86,
+    99,
+    98
+   ],
+   "packet": "first"
+  },
+  {
+   "packet": "extension",
+   "teacher": "gpt-6.2-sol",
+   "effort": "high",
+   "role": "development",
+   "lane": "native",
+   "source": "tmas",
+   "family_sha256": "8999cb8a7f6f824a7c537b32a99593dcb7a870803801dd8b62356293f7818648",
+   "artifact_sha256_utf8": "cac8a665e5ecd8dbba6491e87b4716d04c5b0fa7cf5250c965cdb44bb9133882",
+   "brief_sha256_utf8": "b9400b4dfb68f3d6661f734c8574c985b6398263db3c0c983539c640f7b87b99",
+   "input_packet_sha256": "2a8a672204e385cc45c028930625a1766b6efd8930736cad74a98c11801df56d",
+   "native_answer_sha256": "232cb68005f229a438e407cc438adf420a1ff8a35008ee0fbd9a2108ae3b93a9",
+   "states": [
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y"
+   ],
+   "confidence": [
+    94,
+    91,
+    96,
+    95,
+    91,
+    98,
+    88,
+    91,
+    91,
+    95,
+    90,
+    97,
+    98,
+    97,
+    96,
+    96,
+    88,
+    88
+   ]
+  },
+  {
+   "packet": "extension",
+   "teacher": "gpt-6.2-sol",
+   "effort": "high",
+   "role": "development",
+   "lane": "native",
+   "source": "benchmark",
+   "family_sha256": "14cb96f91d0eb072b8638b45c67a941988a2b8e1e59ebfcb57dcf6a9f8847d2e",
+   "artifact_sha256_utf8": "27e0690d2efff6a2199c911c922668ba348e396ce4172d9dfa39374528c675cc",
+   "brief_sha256_utf8": "52042b267e2fbea5e8a84f32b25bd896b444ad15d9c726ee80e2a624642022ee",
+   "input_packet_sha256": "08796b3a170bc9d8959baf2e78eac06b2337ea2389f8128a5633752d17108ad9",
+   "native_answer_sha256": "f8daf7cc5693ebf31ba3e6eb9e7e16188224c712faa5b426e9896fb9f4f9c94b",
+   "states": [
+    "Y",
+    "N",
+    "N",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "N",
+    "Y",
+    "Y",
+    "X",
+    "N",
+    "X",
+    "N",
+    "N",
+    "Y",
+    "X",
+    "N"
+   ],
+   "confidence": [
+    82,
+    93,
+    97,
+    89,
+    79,
+    97,
+    83,
+    93,
+    83,
+    84,
+    99,
+    89,
+    98,
+    90,
+    94,
+    86,
+    93,
+    92
+   ]
+  },
+  {
+   "packet": "extension",
+   "teacher": "gpt-6.2-sol",
+   "effort": "high",
+   "role": "development",
+   "lane": "native",
+   "source": "benchmark",
+   "family_sha256": "5798e39b9854f7764a30dba4ad1778388d44a21adb9a8c5ddac37836bb1d764d",
+   "artifact_sha256_utf8": "96401ec702972748d3233b0eef71d310c733fef7643b2df5a604bfe55a6d29fc",
+   "brief_sha256_utf8": "9d398c4300083a21ebc890ddb98edef870fca22ac2f44944d1ffcc148236788f",
+   "input_packet_sha256": "efe5e86624f09a3d7dd413c3ffe466c520a00bc8f9c16a89b85abdb117e9e353",
+   "native_answer_sha256": "24b7866ec636e459d8c559b30fd04f1f3f97ef1605c358b3ca3e4b7f6f2a4cb9",
+   "states": [
+    "N",
+    "Y",
+    "N",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "N",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "Y",
+    "N",
+    "Y",
+    "N",
+    "N"
+   ],
+   "confidence": [
+    80,
+    91,
+    94,
+    96,
+    81,
+    99,
+    87,
+    87,
+    78,
+    87,
+    92,
+    76,
+    97,
+    93,
+    89,
+    96,
+    83,
+    90
+   ]
+  },
+  {
+   "packet": "extension",
+   "teacher": "gpt-6.2-sol",
+   "effort": "high",
+   "role": "development",
+   "lane": "native",
+   "source": "benchmark",
+   "family_sha256": "629e314f865851d43ac4ba085802150649f3207049fa0d7d8f05af41a875af28",
+   "artifact_sha256_utf8": "af26aab2066ead417040cfd8afcb51acdf193c2adcd6222495f8c3be095dcdec",
+   "brief_sha256_utf8": "0bcf004b60b926fd4c515cb734999adb755929394d7894849ab0a5204324ea11",
+   "input_packet_sha256": "786c7882599682b1dbc79e6aea7dd82a135ee1423fa747506e51d3811bec1777",
+   "native_answer_sha256": "fcb61c7d5cd16f416b1736a35a4619e09f3ca8efafbb5c1565d6f5fb39edb80a",
+   "states": [
+    "Y",
+    "Y",
+    "N",
+    "Y",
+    "N",
+    "Y",
+    "Y",
+    "Y",
+    "N",
+    "Y",
+    "X",
+    "N",
+    "X",
+    "Y",
+    "N",
+    "Y",
+    "X",
+    "Y"
+   ],
+   "confidence": [
+    83,
+    88,
+    86,
+    95,
+    85,
+    97,
+    79,
+    83,
+    82,
+    86,
+    99,
+    87,
+    98,
+    94,
+    92,
+    94,
+    91,
+    84
+   ]
+  }
+ ],
+ "packets": {
+  "first": {
+   "questions": [
+    [
+     "core.length_and_scope_fit.no_padding"
+    ],
+    [
+     "craft.narrative.characterization.behavior"
+    ],
+    [
+     "craft.narrative.plot_and_causality.decision",
+     "craft.narrative.plot_and_causality.consequence",
+     "craft.narrative.plot_and_causality.complication"
+    ],
+    [
+     "craft.narrative.scene_construction.progression"
+    ],
+    [
+     "craft.narrative.narrative_momentum.progress",
+     "craft.narrative.narrative_momentum.commitment",
+     "craft.narrative.narrative_momentum.no_false_hook"
+    ],
+    [
+     "core.language_craft.cadence",
+     "core.language_craft.emphasis"
+    ],
+    [
+     "craft.narrative.dialogue.purpose",
+     "craft.narrative.dialogue.rhythm"
+    ],
+    [
+     "craft.narrative.setting_and_atmosphere.atmosphere",
+     "craft.narrative.setting_and_atmosphere.interaction"
+    ],
+    [
+     "craft.narrative.theme_and_subtext.integration"
+    ],
+    [
+     "core.emotional_and_intellectual_effect.modulation"
+    ],
+    [
+     "core.economy_and_relevance.detail_relevance"
+    ],
+    [
+     "core.mechanics_and_presentation.spelling",
+     "core.mechanics_and_presentation.formatting"
+    ],
+    [
+     "core.holistic_artistic_success.threshold_1_functional"
+    ],
+    [
+     "penalty.purple_prose.proportion"
+    ],
+    [
+     "penalty.repetition.image",
+     "penalty.repetition.dialogue"
+    ],
+    [
+     "core.task_and_brief_fidelity.sources",
+     "core.task_and_brief_fidelity.pov"
+    ],
+    [
+     "form.prose.general_prose_fiction.movement"
+    ]
+   ],
+   "revision": "18ab2580d8a4b4e7f1e6d5a501f4b73a0f96b96a",
+   "confidence_scope": "group"
+  },
+  "extension": {
+   "questions": [
+    [
+     "craft.narrative.characterization.motives"
+    ],
+    [
+     "craft.narrative.characterization.distinction"
+    ],
+    [
+     "craft.narrative.characterization.no_trait_labels"
+    ],
+    [
+     "craft.narrative.plot_and_causality.escalation"
+    ],
+    [
+     "craft.narrative.scene_construction.entry"
+    ],
+    [
+     "craft.narrative.scene_construction.turn"
+    ],
+    [
+     "craft.narrative.narrative_momentum.curiosity"
+    ],
+    [
+     "core.language_craft.syntax"
+    ],
+    [
+     "core.language_craft.sound"
+    ],
+    [
+     "core.voice_and_stylistic_identity.shift_control"
+    ],
+    [
+     "craft.narrative.dialogue.voice_distinction"
+    ],
+    [
+     "craft.narrative.dialogue.naturalness"
+    ],
+    [
+     "craft.narrative.dialogue.listening"
+    ],
+    [
+     "craft.narrative.theme_and_subtext.emergence"
+    ],
+    [
+     "craft.narrative.theme_and_subtext.subtext"
+    ],
+    [
+     "core.economy_and_relevance.functional_repetition"
+    ],
+    [
+     "core.economy_and_relevance.digression"
+    ],
+    [
+     "penalty.repetition.beat"
+    ]
+   ],
+   "revision": "ee72e04f2840f668c6f95355fb1c7bdc8d88df87",
+   "confidence_scope": "question"
+  }
+ }
+}
