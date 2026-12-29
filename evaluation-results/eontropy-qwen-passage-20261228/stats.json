@@ -1,0 +1,892 @@
+{
+ "inputs": {
+  "parent_works": "3c35116ed23dd355a18bae242ffdfce2b4b5a6ded281667b86d94b7d25501a6a",
+  "criteria": "85d3cdd5fb0537a7749203b614c0f064f827521d98828b3899f09c37a6b5ea01",
+  "parent_grades": "7717b9866074d347581f3aa4873f9d332035d83202faa5138e164d8e54af50d5",
+  "sequel_grades": "b7841770ba32550a70c6dac89ba3f2f607f6cf20b439b77522f7bde43d66aa35",
+  "gallery_grades": "2bfc24f1ea72a72814ccfc52dbcf31706c415bd7e9d9b06aa3b7d15657e3f8f8",
+  "library_grades": "73cbf0a661dbc6b216e8ee6f55dcf4015f62973c2b9c14cc35da45bb2157e88f",
+  "report_sha": "372e66055aee245bcba464f22e217edf3f0f08fa1dd668e2a2288be10f617cb7",
+  "sol": "e3d070dc4cd5aeab09b831a60584f0eff296985ce1c909acb63b15ca3c854493",
+  "human": "7ff10ab2466e52ad9085d71cf30dde8db0b3335d6190eb517e2c45c044867c6c",
+  "student": "3d2a3c74a51d9db5085a2811cf0624afd4c8833a0cbe5079eda8c298da0b78eb"
+ },
+ "released": {
+  "reports": 46,
+  "answers": 322
+ },
+ "omitted": 0,
+ "timings": {
+  "all": {
+   "calls": 322,
+   "input": 1516780,
+   "output": 142188,
+   "cached": 166144,
+   "seconds": 611.1167514364934
+  },
+  "rubric": {
+   "calls": 276,
+   "input": 1347188,
+   "output": 138495,
+   "cached": 6144,
+   "seconds": 591.3156536625174
+  },
+  "direct": {
+   "calls": 46,
+   "input": 169592,
+   "output": 3693,
+   "cached": 160000,
+   "seconds": 19.801097773975926
+  }
+ },
+ "comparison": {
+  "psych": {
+   "eligible": 16,
+   "excluded": 0,
+   "roots": 3,
+   "seconds": 7.436130344984122,
+   "scalar": {
+    "qwen": {
+     "fast": {
+      "n": 16,
+      "mae": 27.015046755599975,
+      "bias": 27.015046755599975,
+      "median_absolute": 24.01005330505371
+     },
+     "holistic": {
+      "n": 16,
+      "mae": 14.2319,
+      "bias": -3.2057,
+      "median_absolute": 7.700600000000001
+     }
+    },
+    "Sol": {
+     "qwen": {
+      "n": 16,
+      "mae": 26.91313125,
+      "bias": -26.91313125,
+      "median_absolute": 26.8016
+     },
+     "fast": {
+      "n": 16,
+      "mae": 11.158415216445922,
+      "bias": 0.1019155055999752,
+      "median_absolute": 10.994216262817382
+     },
+     "holistic": {
+      "n": 16,
+      "mae": 37.50179375,
+      "bias": -30.11883125,
+      "median_absolute": 34.6285
+     }
+    }
+   },
+   "comparisons": {
+    "all": {
+     "qwen": {
+      "longer": {
+       "total": 36,
+       "decisive": 36,
+       "ties": 0,
+       "right": 20,
+       "abstain": 0,
+       "regret": 4.002427777777778
+      },
+      "fast": {
+       "total": 36,
+       "decisive": 36,
+       "ties": 0,
+       "right": 26,
+       "abstain": 0,
+       "regret": 1.194122222222222
+      },
+      "holistic": {
+       "total": 36,
+       "decisive": 36,
+       "ties": 0,
+       "right": 22,
+       "abstain": 4,
+       "regret": 2.513895833333333
+      }
+     },
+     "Sol": {
+      "longer": {
+       "total": 36,
+       "decisive": 36,
+       "ties": 0,
+       "right": 20,
+       "abstain": 0,
+       "regret": 3.393200000000001
+      },
+      "fast": {
+       "total": 36,
+       "decisive": 36,
+       "ties": 0,
+       "right": 24,
+       "abstain": 0,
+       "regret": 2.0200444444444443
+      },
+      "qwen": {
+       "total": 36,
+       "decisive": 36,
+       "ties": 0,
+       "right": 26,
+       "abstain": 0,
+       "regret": 1.1210388888888891
+      },
+      "holistic": {
+       "total": 36,
+       "decisive": 36,
+       "ties": 0,
+       "right": 24,
+       "abstain": 4,
+       "regret": 1.5245222222222226
+      }
+     },
+     "authenticity_score": {
+      "longer": {
+       "total": 36,
+       "decisive": 34,
+       "ties": 2,
+       "right": 22,
+       "abstain": 0,
+       "regret": 0.22941176470588234
+      },
+      "fast": {
+       "total": 36,
+       "decisive": 34,
+       "ties": 2,
+       "right": 22,
+       "abstain": 0,
+       "regret": 0.14705882352941174
+      },
+      "qwen": {
+       "total": 36,
+       "decisive": 34,
+       "ties": 2,
+       "right": 20,
+       "abstain": 0,
+       "regret": 0.19999999999999996
+      },
+      "holistic": {
+       "total": 36,
+       "decisive": 34,
+       "ties": 2,
+       "right": 22,
+       "abstain": 3,
+       "regret": 0.29411764705882354
+      }
+     },
+     "empathy_score": {
+      "longer": {
+       "total": 36,
+       "decisive": 33,
+       "ties": 3,
+       "right": 20,
+       "abstain": 0,
+       "regret": 0.2303030303030303
+      },
+      "fast": {
+       "total": 36,
+       "decisive": 33,
+       "ties": 3,
+       "right": 18,
+       "abstain": 0,
+       "regret": 0.3515151515151515
+      },
+      "qwen": {
+       "total": 36,
+       "decisive": 33,
+       "ties": 3,
+       "right": 17,
+       "abstain": 0,
+       "regret": 0.42424242424242425
+      },
+      "holistic": {
+       "total": 36,
+       "decisive": 33,
+       "ties": 3,
+       "right": 15,
+       "abstain": 4,
+       "regret": 0.4484848484848485
+      }
+     },
+     "engagement_score": {
+      "longer": {
+       "total": 36,
+       "decisive": 35,
+       "ties": 1,
+       "right": 22,
+       "abstain": 0,
+       "regret": 0.4228571428571428
+      },
+      "fast": {
+       "total": 36,
+       "decisive": 35,
+       "ties": 1,
+       "right": 19,
+       "abstain": 0,
+       "regret": 0.4228571428571429
+      },
+      "qwen": {
+       "total": 36,
+       "decisive": 35,
+       "ties": 1,
+       "right": 19,
+       "abstain": 0,
+       "regret": 0.45142857142857146
+      },
+      "holistic": {
+       "total": 36,
+       "decisive": 35,
+       "ties": 1,
+       "right": 18,
+       "abstain": 4,
+       "regret": 0.5285714285714287
+      }
+     },
+     "emotion_provoking_score": {
+      "longer": {
+       "total": 36,
+       "decisive": 32,
+       "ties": 4,
+       "right": 19,
+       "abstain": 0,
+       "regret": 0.3125
+      },
+      "fast": {
+       "total": 36,
+       "decisive": 32,
+       "ties": 4,
+       "right": 17,
+       "abstain": 0,
+       "regret": 0.4
+      },
+      "qwen": {
+       "total": 36,
+       "decisive": 32,
+       "ties": 4,
+       "right": 13,
+       "abstain": 0,
+       "regret": 0.525
+      },
+      "holistic": {
+       "total": 36,
+       "decisive": 32,
+       "ties": 4,
+       "right": 16,
+       "abstain": 3,
+       "regret": 0.44375
+      }
+     },
+     "narrative_complexity_score": {
+      "longer": {
+       "total": 36,
+       "decisive": 35,
+       "ties": 1,
+       "right": 26,
+       "abstain": 0,
+       "regret": 0.34285714285714286
+      },
+      "fast": {
+       "total": 36,
+       "decisive": 35,
+       "ties": 1,
+       "right": 14,
+       "abstain": 0,
+       "regret": 0.6742857142857143
+      },
+      "qwen": {
+       "total": 36,
+       "decisive": 35,
+       "ties": 1,
+       "right": 16,
+       "abstain": 0,
+       "regret": 0.6914285714285714
+      },
+      "holistic": {
+       "total": 36,
+       "decisive": 35,
+       "ties": 1,
+       "right": 16,
+       "abstain": 4,
+       "regret": 0.6257142857142857
+      }
+     }
+    },
+    "within10": {
+     "qwen": {
+      "longer": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 4,
+       "abstain": 0,
+       "regret": 6.074622222222223
+      },
+      "fast": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 9,
+       "abstain": 0,
+       "regret": 0.0
+      },
+      "holistic": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 5,
+       "abstain": 1,
+       "regret": 3.3452888888888888
+      }
+     },
+     "Sol": {
+      "longer": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 5,
+       "abstain": 0,
+       "regret": 3.7306000000000017
+      },
+      "fast": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 6,
+       "abstain": 0,
+       "regret": 0.8862777777777779
+      },
+      "qwen": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 6,
+       "abstain": 0,
+       "regret": 0.8862777777777779
+      },
+      "holistic": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 6,
+       "abstain": 1,
+       "regret": 1.6072944444444444
+      }
+     },
+     "authenticity_score": {
+      "longer": {
+       "total": 9,
+       "decisive": 8,
+       "ties": 1,
+       "right": 4,
+       "abstain": 0,
+       "regret": 0.39999999999999997
+      },
+      "fast": {
+       "total": 9,
+       "decisive": 8,
+       "ties": 1,
+       "right": 4,
+       "abstain": 0,
+       "regret": 0.17499999999999993
+      },
+      "qwen": {
+       "total": 9,
+       "decisive": 8,
+       "ties": 1,
+       "right": 4,
+       "abstain": 0,
+       "regret": 0.17499999999999993
+      },
+      "holistic": {
+       "total": 9,
+       "decisive": 8,
+       "ties": 1,
+       "right": 4,
+       "abstain": 1,
+       "regret": 0.30000000000000004
+      }
+     },
+     "empathy_score": {
+      "longer": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 4,
+       "abstain": 0,
+       "regret": 0.3777777777777778
+      },
+      "fast": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 3,
+       "abstain": 0,
+       "regret": 0.6
+      },
+      "qwen": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 3,
+       "abstain": 0,
+       "regret": 0.6
+      },
+      "holistic": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 3,
+       "abstain": 1,
+       "regret": 0.5444444444444444
+      }
+     },
+     "engagement_score": {
+      "longer": {
+       "total": 9,
+       "decisive": 8,
+       "ties": 1,
+       "right": 3,
+       "abstain": 0,
+       "regret": 0.9750000000000001
+      },
+      "fast": {
+       "total": 9,
+       "decisive": 8,
+       "ties": 1,
+       "right": 5,
+       "abstain": 0,
+       "regret": 0.575
+      },
+      "qwen": {
+       "total": 9,
+       "decisive": 8,
+       "ties": 1,
+       "right": 5,
+       "abstain": 0,
+       "regret": 0.575
+      },
+      "holistic": {
+       "total": 9,
+       "decisive": 8,
+       "ties": 1,
+       "right": 5,
+       "abstain": 1,
+       "regret": 0.55
+      }
+     },
+     "emotion_provoking_score": {
+      "longer": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 3,
+       "abstain": 0,
+       "regret": 0.5777777777777777
+      },
+      "fast": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 4,
+       "abstain": 0,
+       "regret": 0.6444444444444444
+      },
+      "qwen": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 4,
+       "abstain": 0,
+       "regret": 0.6444444444444444
+      },
+      "holistic": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 4,
+       "abstain": 1,
+       "regret": 0.41111111111111115
+      }
+     },
+     "narrative_complexity_score": {
+      "longer": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 4,
+       "abstain": 0,
+       "regret": 0.8
+      },
+      "fast": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 3,
+       "abstain": 0,
+       "regret": 0.7777777777777778
+      },
+      "qwen": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 3,
+       "abstain": 0,
+       "regret": 0.7777777777777778
+      },
+      "holistic": {
+       "total": 9,
+       "decisive": 9,
+       "ties": 0,
+       "right": 3,
+       "abstain": 1,
+       "regret": 0.6555555555555556
+      }
+     }
+    },
+    "same_writer": {
+     "qwen": {
+      "longer": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 0,
+       "abstain": 0,
+       "regret": 3.014850000000001
+      },
+      "fast": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 1,
+       "abstain": 0,
+       "regret": 2.9502000000000006
+      },
+      "holistic": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 1,
+       "abstain": 0,
+       "regret": 0.06465000000000032
+      }
+     },
+     "Sol": {
+      "longer": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 1,
+       "abstain": 0,
+       "regret": 3.79795
+      },
+      "fast": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 0,
+       "abstain": 0,
+       "regret": 8.114799999999999
+      },
+      "qwen": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 1,
+       "abstain": 0,
+       "regret": 4.316849999999999
+      },
+      "holistic": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 2,
+       "abstain": 0,
+       "regret": 0.0
+      }
+     },
+     "authenticity_score": {
+      "longer": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 2,
+       "abstain": 0,
+       "regret": 0.0
+      },
+      "fast": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 1,
+       "abstain": 0,
+       "regret": 0.10000000000000009
+      },
+      "qwen": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 0,
+       "abstain": 0,
+       "regret": 0.30000000000000004
+      },
+      "holistic": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 1,
+       "abstain": 0,
+       "regret": 0.19999999999999996
+      }
+     },
+     "empathy_score": {
+      "longer": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 2,
+       "abstain": 0,
+       "regret": 0.0
+      },
+      "fast": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 1,
+       "abstain": 0,
+       "regret": 0.30000000000000004
+      },
+      "qwen": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 0,
+       "abstain": 0,
+       "regret": 0.7
+      },
+      "holistic": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 1,
+       "abstain": 0,
+       "regret": 0.3999999999999999
+      }
+     },
+     "engagement_score": {
+      "longer": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 2,
+       "abstain": 0,
+       "regret": 0.0
+      },
+      "fast": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 1,
+       "abstain": 0,
+       "regret": 0.10000000000000009
+      },
+      "qwen": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 0,
+       "abstain": 0,
+       "regret": 0.5000000000000002
+      },
+      "holistic": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 1,
+       "abstain": 0,
+       "regret": 0.40000000000000013
+      }
+     },
+     "emotion_provoking_score": {
+      "longer": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 2,
+       "abstain": 0,
+       "regret": 0.0
+      },
+      "fast": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 1,
+       "abstain": 0,
+       "regret": 0.10000000000000009
+      },
+      "qwen": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 0,
+       "abstain": 0,
+       "regret": 0.5
+      },
+      "holistic": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 1,
+       "abstain": 0,
+       "regret": 0.3999999999999999
+      }
+     },
+     "narrative_complexity_score": {
+      "longer": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 2,
+       "abstain": 0,
+       "regret": 0.0
+      },
+      "fast": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 1,
+       "abstain": 0,
+       "regret": 1.2
+      },
+      "qwen": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 0,
+       "abstain": 0,
+       "regret": 1.7999999999999998
+      },
+      "holistic": {
+       "total": 2,
+       "decisive": 2,
+       "ties": 0,
+       "right": 1,
+       "abstain": 0,
+       "regret": 0.6
+      }
+     }
+    }
+   }
+  },
+  "Standard-Ebooks": {
+   "eligible": 30,
+   "excluded": 0,
+   "roots": 3,
+   "seconds": 161.45133828005055,
+   "scalar": {
+    "qwen": {
+     "fast": {
+      "n": 30,
+      "mae": 0.9551697619628915,
+      "bias": 0.24633735310872187,
+      "median_absolute": 0.7951523010253894
+     },
+     "holistic": {
+      "n": 30,
+      "mae": 40.63358,
+      "bias": -40.28579333333334,
+      "median_absolute": 26.636700000000005
+     }
+    }
+   },
+   "comparisons": {
+    "all": {
+     "qwen": {
+      "longer": {
+       "total": 15,
+       "decisive": 11,
+       "ties": 4,
+       "right": 6,
+       "abstain": 0,
+       "regret": 1.1198636363636363
+      },
+      "fast": {
+       "total": 15,
+       "decisive": 11,
+       "ties": 4,
+       "right": 7,
+       "abstain": 0,
+       "regret": 0.4436909090909092
+      },
+      "holistic": {
+       "total": 15,
+       "decisive": 11,
+       "ties": 4,
+       "right": 3,
+       "abstain": 3,
+       "regret": 1.2286772727272728
+      }
+     }
+    },
+    "within10": {
+     "qwen": {
+      "longer": {
+       "total": 15,
+       "decisive": 11,
+       "ties": 4,
+       "right": 6,
+       "abstain": 0,
+       "regret": 1.1198636363636363
+      },
+      "fast": {
+       "total": 15,
+       "decisive": 11,
+       "ties": 4,
+       "right": 7,
+       "abstain": 0,
+       "regret": 0.4436909090909092
+      },
+      "holistic": {
+       "total": 15,
+       "decisive": 11,
+       "ties": 4,
+       "right": 3,
+       "abstain": 3,
+       "regret": 1.2286772727272728
+      }
+     }
+    },
+    "same_writer": {
+     "qwen": {
+      "longer": {
+       "total": 15,
+       "decisive": 11,
+       "ties": 4,
+       "right": 6,
+       "abstain": 0,
+       "regret": 1.1198636363636363
+      },
+      "fast": {
+       "total": 15,
+       "decisive": 11,
+       "ties": 4,
+       "right": 7,
+       "abstain": 0,
+       "regret": 0.4436909090909092
+      },
+      "holistic": {
+       "total": 15,
+       "decisive": 11,
+       "ties": 4,
+       "right": 3,
+       "abstain": 3,
+       "regret": 1.2286772727272728
+      }
+     }
+    }
+   }
+  }
+ }
+}
