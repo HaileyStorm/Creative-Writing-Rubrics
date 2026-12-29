@@ -1,0 +1,1043 @@
+{
+ "released": {
+  "reports": 147,
+  "works": 72,
+  "answers": 1029,
+  "registry_joins": 75
+ },
+ "inputs": {
+  "parent_works": "3c35116ed23dd355a18bae242ffdfce2b4b5a6ded281667b86d94b7d25501a6a",
+  "parent_grades": "7717b9866074d347581f3aa4873f9d332035d83202faa5138e164d8e54af50d5",
+  "sequel_grades": "b7841770ba32550a70c6dac89ba3f2f607f6cf20b439b77522f7bde43d66aa35",
+  "gallery_grades": "2bfc24f1ea72a72814ccfc52dbcf31706c415bd7e9d9b06aa3b7d15657e3f8f8",
+  "criteria": "85d3cdd5fb0537a7749203b614c0f064f827521d98828b3899f09c37a6b5ea01",
+  "reference_bank": "a56ec33c0ac6ce0aa75cb9f4e77c87a0c062c5c92c3477fffbc811f5de7d46c0",
+  "split": "d35d7d082b43d3a7a31e9902f6ae0a0bc1489618c69b52051bd74395dfba4822",
+  "plan": "6cec584bfe636920c1a7345111f737bed7d7d0291bfe1dd5f1c56fd1395b13ce",
+  "experiment": "982c39043ebcb03fbd7b54f3c9557de2be1d05d41fe36f8100017a965c6629f8",
+  "readers": "ead64a2e311573d41a72604e4e9a32b151f6eeebce47d095d845f7a8e228389a",
+  "atlas": "9f5e87be7fe36199e919e6603778959baa5c787a54f288ac86b23ca1e5e00d86",
+  "author": "1a0d4290db443524fd7b6383085df6bd0bbe4c2c619220e366b892a7b33671df"
+ },
+ "supply": {
+  "scored": 192,
+  "full_coverage": 191,
+  "withheld": 44,
+  "partial_training_only": {
+   "works": 1,
+   "coverage": 0.9871,
+   "unassessable": 6,
+   "omitted_raw_replies": 7
+  }
+ },
+ "alignment": {
+  "Bindery intact_fit": {
+   "works": 46,
+   "groups": 7,
+   "pairs": 23,
+   "within_10pct": 22,
+   "references": {
+    "unanimous_editorial": {
+     "decisive": 15,
+     "length_right": 11,
+     "observed_tie": 2,
+     "direct_right": 7,
+     "observed_wrong": 5,
+     "direct_tie": 4,
+     "length_wrong": 4,
+     "direct_wrong": 4,
+     "observed_right": 8,
+     "disputed_or_missing": 8
+    }
+   },
+   "decisions": {
+    "Y": 7257,
+    "N": 391,
+    "X": 540
+   },
+   "ledger": {
+    "YY": 1367,
+    "NY": 63,
+    "unresolved": 322,
+    "NN": 28,
+    "YN": 55,
+    "YX": 5
+   },
+   "by_question": {
+    "core.holistic_artistic_success.threshold_1_functional": {
+     "YY": 46
+    },
+    "core.holistic_artistic_success.threshold_2_effective": {
+     "YY": 46
+    },
+    "core.holistic_artistic_success.threshold_3_keepworthy": {
+     "YY": 42,
+     "unresolved": 3,
+     "NY": 1
+    },
+    "core.holistic_artistic_success.threshold_4_exceptional": {
+     "NY": 22,
+     "NN": 13,
+     "YY": 3,
+     "unresolved": 8
+    },
+    "core.voice_and_stylistic_identity.distinctive": {
+     "YY": 45,
+     "unresolved": 1
+    },
+    "core.voice_and_stylistic_identity.sustained": {
+     "YY": 46
+    },
+    "core.voice_and_stylistic_identity.suitable": {
+     "YY": 46
+    },
+    "core.voice_and_stylistic_identity.project_fidelity": {
+     "unresolved": 46
+    },
+    "core.voice_and_stylistic_identity.shift_control": {
+     "YY": 46
+    },
+    "core.voice_and_stylistic_identity.ownership": {
+     "YY": 46
+    },
+    "craft.narrative.characterization.dimensionality": {
+     "YY": 13,
+     "unresolved": 17,
+     "NY": 7,
+     "NN": 9
+    },
+    "craft.narrative.characterization.behavior": {
+     "YY": 35,
+     "YN": 10,
+     "unresolved": 1
+    },
+    "craft.narrative.characterization.motives": {
+     "YY": 36,
+     "NY": 1,
+     "unresolved": 5,
+     "YN": 4
+    },
+    "craft.narrative.characterization.contradiction": {
+     "YY": 16,
+     "YN": 1,
+     "unresolved": 29
+    },
+    "craft.narrative.characterization.agency": {
+     "YY": 30,
+     "unresolved": 6,
+     "NY": 1,
+     "YN": 9
+    },
+    "craft.narrative.characterization.distinction": {
+     "YY": 27,
+     "unresolved": 8,
+     "NN": 1,
+     "YN": 10
+    },
+    "craft.narrative.characterization.development": {
+     "YY": 26,
+     "unresolved": 12,
+     "YN": 7,
+     "NN": 1
+    },
+    "craft.narrative.characterization.canon": {
+     "unresolved": 46
+    },
+    "craft.narrative.characterization.no_trait_labels": {
+     "YY": 34,
+     "NY": 2,
+     "unresolved": 8,
+     "NN": 1,
+     "YN": 1
+    },
+    "craft.narrative.plot_and_causality.causal_chain": {
+     "YY": 38,
+     "unresolved": 7,
+     "YN": 1
+    },
+    "craft.narrative.plot_and_causality.setup": {
+     "YY": 37,
+     "unresolved": 7,
+     "YN": 2
+    },
+    "craft.narrative.plot_and_causality.decision": {
+     "YY": 33,
+     "unresolved": 8,
+     "YN": 4,
+     "YX": 1
+    },
+    "craft.narrative.plot_and_causality.consequence": {
+     "YY": 39,
+     "unresolved": 6,
+     "YN": 1
+    },
+    "craft.narrative.plot_and_causality.escalation": {
+     "YY": 41,
+     "unresolved": 2,
+     "YN": 2,
+     "YX": 1
+    },
+    "craft.narrative.plot_and_causality.complication": {
+     "YY": 38,
+     "unresolved": 5,
+     "NY": 1,
+     "YN": 1,
+     "YX": 1
+    },
+    "craft.narrative.plot_and_causality.reversal": {
+     "YY": 26,
+     "unresolved": 16,
+     "YN": 1,
+     "YX": 2,
+     "NY": 1
+    },
+    "craft.narrative.plot_and_causality.no_convenience": {
+     "YY": 37,
+     "NY": 4,
+     "unresolved": 5
+    },
+    "core.emotional_and_intellectual_effect.intended_effect": {
+     "YY": 46
+    },
+    "core.emotional_and_intellectual_effect.earned_emotion": {
+     "YY": 45,
+     "NY": 1
+    },
+    "core.emotional_and_intellectual_effect.conceptual_interest": {
+     "YY": 44,
+     "NY": 1,
+     "unresolved": 1
+    },
+    "core.emotional_and_intellectual_effect.modulation": {
+     "YY": 46
+    },
+    "core.emotional_and_intellectual_effect.restraint": {
+     "YY": 26,
+     "unresolved": 7,
+     "NY": 12,
+     "NN": 1
+    },
+    "core.emotional_and_intellectual_effect.aftermath": {
+     "YY": 42,
+     "unresolved": 4
+    },
+    "core.economy_and_relevance.earns_place": {
+     "NY": 5,
+     "unresolved": 11,
+     "YY": 29,
+     "NN": 1
+    },
+    "core.economy_and_relevance.no_restatement": {
+     "unresolved": 11,
+     "YY": 32,
+     "NN": 1,
+     "NY": 2
+    },
+    "core.economy_and_relevance.functional_repetition": {
+     "YY": 46
+    },
+    "core.economy_and_relevance.detail_relevance": {
+     "YY": 46
+    },
+    "core.economy_and_relevance.digression": {
+     "YY": 8,
+     "unresolved": 35,
+     "NY": 2,
+     "YN": 1
+    },
+    "core.economy_and_relevance.length_fit": {
+     "unresolved": 7,
+     "YY": 39
+    },
+    "core.economy_and_relevance.no_flattening": {
+     "YY": 46
+    }
+   }
+  },
+  "atlas_fit": {
+   "works": 28,
+   "groups": 14,
+   "pairs": 14,
+   "within_10pct": 10,
+   "references": {
+    "unanimous_editorial": {
+     "decisive": 11,
+     "length_right": 7,
+     "observed_tie": 8,
+     "direct_tie": 7,
+     "observed_right": 3,
+     "direct_wrong": 3,
+     "length_tie": 1,
+     "length_wrong": 3,
+     "direct_right": 1,
+     "disputed_or_missing": 3
+    }
+   },
+   "decisions": {
+    "Y": 4666,
+    "N": 45,
+    "X": 273
+   },
+   "ledger": {
+    "YY": 870,
+    "NY": 50,
+    "unresolved": 194,
+    "NN": 4,
+    "YN": 1,
+    "YX": 1
+   },
+   "by_question": {
+    "core.holistic_artistic_success.threshold_1_functional": {
+     "YY": 28
+    },
+    "core.holistic_artistic_success.threshold_2_effective": {
+     "YY": 24,
+     "unresolved": 4
+    },
+    "core.holistic_artistic_success.threshold_3_keepworthy": {
+     "YY": 20,
+     "NY": 4,
+     "unresolved": 4
+    },
+    "core.holistic_artistic_success.threshold_4_exceptional": {
+     "NY": 23,
+     "YY": 1,
+     "NN": 3,
+     "unresolved": 1
+    },
+    "core.voice_and_stylistic_identity.distinctive": {
+     "YY": 26,
+     "unresolved": 2
+    },
+    "core.voice_and_stylistic_identity.sustained": {
+     "YY": 26,
+     "NY": 2
+    },
+    "core.voice_and_stylistic_identity.suitable": {
+     "YY": 26,
+     "unresolved": 2
+    },
+    "core.voice_and_stylistic_identity.project_fidelity": {
+     "unresolved": 28
+    },
+    "core.voice_and_stylistic_identity.shift_control": {
+     "YY": 26,
+     "NY": 2
+    },
+    "core.voice_and_stylistic_identity.ownership": {
+     "YY": 26,
+     "NY": 1,
+     "unresolved": 1
+    },
+    "craft.narrative.characterization.dimensionality": {
+     "YY": 23,
+     "unresolved": 3,
+     "NY": 2
+    },
+    "craft.narrative.characterization.behavior": {
+     "YY": 28
+    },
+    "craft.narrative.characterization.motives": {
+     "YY": 22,
+     "unresolved": 6
+    },
+    "craft.narrative.characterization.contradiction": {
+     "YY": 13,
+     "unresolved": 14,
+     "YN": 1
+    },
+    "craft.narrative.characterization.agency": {
+     "YY": 28
+    },
+    "craft.narrative.characterization.distinction": {
+     "YY": 24,
+     "unresolved": 4
+    },
+    "craft.narrative.characterization.development": {
+     "YY": 24,
+     "unresolved": 3,
+     "NY": 1
+    },
+    "craft.narrative.characterization.canon": {
+     "unresolved": 28
+    },
+    "craft.narrative.characterization.no_trait_labels": {
+     "YY": 26,
+     "NY": 1,
+     "unresolved": 1
+    },
+    "craft.narrative.plot_and_causality.causal_chain": {
+     "YY": 24,
+     "unresolved": 4
+    },
+    "craft.narrative.plot_and_causality.setup": {
+     "unresolved": 10,
+     "YY": 18
+    },
+    "craft.narrative.plot_and_causality.decision": {
+     "YY": 26,
+     "unresolved": 2
+    },
+    "craft.narrative.plot_and_causality.consequence": {
+     "YY": 23,
+     "NY": 1,
+     "unresolved": 4
+    },
+    "craft.narrative.plot_and_causality.escalation": {
+     "YY": 26,
+     "unresolved": 2
+    },
+    "craft.narrative.plot_and_causality.complication": {
+     "YY": 22,
+     "NY": 2,
+     "NN": 1,
+     "unresolved": 3
+    },
+    "craft.narrative.plot_and_causality.reversal": {
+     "YY": 11,
+     "unresolved": 16,
+     "YX": 1
+    },
+    "craft.narrative.plot_and_causality.no_convenience": {
+     "unresolved": 7,
+     "YY": 20,
+     "NY": 1
+    },
+    "core.emotional_and_intellectual_effect.intended_effect": {
+     "YY": 24,
+     "unresolved": 4
+    },
+    "core.emotional_and_intellectual_effect.earned_emotion": {
+     "YY": 26,
+     "unresolved": 1,
+     "NY": 1
+    },
+    "core.emotional_and_intellectual_effect.conceptual_interest": {
+     "YY": 28
+    },
+    "core.emotional_and_intellectual_effect.modulation": {
+     "YY": 28
+    },
+    "core.emotional_and_intellectual_effect.restraint": {
+     "YY": 25,
+     "NY": 3
+    },
+    "core.emotional_and_intellectual_effect.aftermath": {
+     "YY": 22,
+     "NY": 3,
+     "unresolved": 3
+    },
+    "core.economy_and_relevance.earns_place": {
+     "unresolved": 7,
+     "YY": 21
+    },
+    "core.economy_and_relevance.no_restatement": {
+     "YY": 24,
+     "NY": 2,
+     "unresolved": 2
+    },
+    "core.economy_and_relevance.functional_repetition": {
+     "YY": 25,
+     "NY": 1,
+     "unresolved": 2
+    },
+    "core.economy_and_relevance.detail_relevance": {
+     "YY": 28
+    },
+    "core.economy_and_relevance.digression": {
+     "unresolved": 26,
+     "YY": 2
+    },
+    "core.economy_and_relevance.length_fit": {
+     "YY": 28
+    },
+    "core.economy_and_relevance.no_flattening": {
+     "YY": 28
+    }
+   }
+  },
+  "atlas_hold": {
+   "works": 14,
+   "groups": 7,
+   "pairs": 7,
+   "within_10pct": 5,
+   "references": {
+    "unanimous_editorial": {
+     "decisive": 5,
+     "length_wrong": 2,
+     "observed_tie": 3,
+     "direct_tie": 1,
+     "length_right": 3,
+     "direct_right": 2,
+     "observed_right": 2,
+     "direct_wrong": 2,
+     "disputed_or_missing": 2
+    }
+   },
+   "decisions": {
+    "Y": 2284,
+    "N": 21,
+    "X": 187
+   },
+   "ledger": {
+    "YY": 447,
+    "unresolved": 92,
+    "NY": 21
+   },
+   "by_question": {
+    "core.holistic_artistic_success.threshold_1_functional": {
+     "YY": 14
+    },
+    "core.holistic_artistic_success.threshold_2_effective": {
+     "YY": 13,
+     "unresolved": 1
+    },
+    "core.holistic_artistic_success.threshold_3_keepworthy": {
+     "unresolved": 3,
+     "YY": 10,
+     "NY": 1
+    },
+    "core.holistic_artistic_success.threshold_4_exceptional": {
+     "NY": 10,
+     "unresolved": 3,
+     "YY": 1
+    },
+    "core.voice_and_stylistic_identity.distinctive": {
+     "YY": 13,
+     "unresolved": 1
+    },
+    "core.voice_and_stylistic_identity.sustained": {
+     "YY": 13,
+     "NY": 1
+    },
+    "core.voice_and_stylistic_identity.suitable": {
+     "YY": 13,
+     "unresolved": 1
+    },
+    "core.voice_and_stylistic_identity.project_fidelity": {
+     "unresolved": 14
+    },
+    "core.voice_and_stylistic_identity.shift_control": {
+     "YY": 13,
+     "NY": 1
+    },
+    "core.voice_and_stylistic_identity.ownership": {
+     "YY": 13,
+     "NY": 1
+    },
+    "craft.narrative.characterization.dimensionality": {
+     "YY": 11,
+     "NY": 1,
+     "unresolved": 2
+    },
+    "craft.narrative.characterization.behavior": {
+     "YY": 14
+    },
+    "craft.narrative.characterization.motives": {
+     "unresolved": 3,
+     "YY": 11
+    },
+    "craft.narrative.characterization.contradiction": {
+     "unresolved": 7,
+     "YY": 7
+    },
+    "craft.narrative.characterization.agency": {
+     "YY": 14
+    },
+    "craft.narrative.characterization.distinction": {
+     "unresolved": 3,
+     "YY": 11
+    },
+    "craft.narrative.characterization.development": {
+     "unresolved": 2,
+     "YY": 12
+    },
+    "craft.narrative.characterization.canon": {
+     "unresolved": 14
+    },
+    "craft.narrative.characterization.no_trait_labels": {
+     "YY": 13,
+     "NY": 1
+    },
+    "craft.narrative.plot_and_causality.causal_chain": {
+     "YY": 14
+    },
+    "craft.narrative.plot_and_causality.setup": {
+     "unresolved": 3,
+     "YY": 10,
+     "NY": 1
+    },
+    "craft.narrative.plot_and_causality.decision": {
+     "unresolved": 3,
+     "YY": 11
+    },
+    "craft.narrative.plot_and_causality.consequence": {
+     "unresolved": 1,
+     "YY": 13
+    },
+    "craft.narrative.plot_and_causality.escalation": {
+     "YY": 14
+    },
+    "craft.narrative.plot_and_causality.complication": {
+     "unresolved": 3,
+     "YY": 10,
+     "NY": 1
+    },
+    "craft.narrative.plot_and_causality.reversal": {
+     "unresolved": 5,
+     "YY": 9
+    },
+    "craft.narrative.plot_and_causality.no_convenience": {
+     "unresolved": 2,
+     "YY": 12
+    },
+    "core.emotional_and_intellectual_effect.intended_effect": {
+     "YY": 13,
+     "unresolved": 1
+    },
+    "core.emotional_and_intellectual_effect.earned_emotion": {
+     "YY": 13,
+     "unresolved": 1
+    },
+    "core.emotional_and_intellectual_effect.conceptual_interest": {
+     "YY": 14
+    },
+    "core.emotional_and_intellectual_effect.modulation": {
+     "YY": 14
+    },
+    "core.emotional_and_intellectual_effect.restraint": {
+     "YY": 13,
+     "NY": 1
+    },
+    "core.emotional_and_intellectual_effect.aftermath": {
+     "unresolved": 3,
+     "YY": 11
+    },
+    "core.economy_and_relevance.earns_place": {
+     "YY": 12,
+     "unresolved": 2
+    },
+    "core.economy_and_relevance.no_restatement": {
+     "YY": 13,
+     "NY": 1
+    },
+    "core.economy_and_relevance.functional_repetition": {
+     "YY": 13,
+     "NY": 1
+    },
+    "core.economy_and_relevance.detail_relevance": {
+     "YY": 14
+    },
+    "core.economy_and_relevance.digression": {
+     "unresolved": 14
+    },
+    "core.economy_and_relevance.length_fit": {
+     "YY": 14
+    },
+    "core.economy_and_relevance.no_flattening": {
+     "YY": 14
+    }
+   }
+  },
+  "hanna_fit": {
+   "works": 29,
+   "groups": 16,
+   "pairs": 18,
+   "within_10pct": 0,
+   "references": {
+    "Relevance": {
+     "decisive": 16,
+     "length_wrong": 9,
+     "observed_right": 9,
+     "direct_wrong": 2,
+     "length_right": 7,
+     "observed_wrong": 4,
+     "observed_tie": 3,
+     "direct_tie": 4,
+     "direct_right": 10,
+     "reference_tied": 2
+    },
+    "Coherence": {
+     "decisive": 16,
+     "length_wrong": 3,
+     "observed_right": 3,
+     "direct_wrong": 10,
+     "length_right": 13,
+     "observed_wrong": 10,
+     "observed_tie": 3,
+     "direct_tie": 4,
+     "reference_tied": 2,
+     "direct_right": 2
+    },
+    "Empathy": {
+     "decisive": 18,
+     "length_wrong": 7,
+     "observed_right": 8,
+     "direct_wrong": 8,
+     "length_right": 11,
+     "observed_wrong": 7,
+     "observed_tie": 3,
+     "direct_tie": 4,
+     "direct_right": 6
+    },
+    "Surprise": {
+     "decisive": 14,
+     "length_right": 11,
+     "observed_wrong": 9,
+     "direct_right": 4,
+     "direct_wrong": 7,
+     "length_wrong": 3,
+     "observed_tie": 1,
+     "direct_tie": 3,
+     "reference_tied": 4,
+     "observed_right": 4
+    },
+    "Engagement": {
+     "decisive": 18,
+     "length_wrong": 4,
+     "observed_right": 3,
+     "direct_wrong": 11,
+     "length_right": 14,
+     "observed_wrong": 12,
+     "observed_tie": 3,
+     "direct_tie": 4,
+     "direct_right": 3
+    },
+    "Complexity": {
+     "reference_tied": 1,
+     "decisive": 17,
+     "length_right": 14,
+     "observed_wrong": 11,
+     "direct_wrong": 9,
+     "length_wrong": 3,
+     "observed_tie": 3,
+     "direct_tie": 4,
+     "observed_right": 3,
+     "direct_right": 4
+    }
+   },
+   "decisions": {
+    "N": 3845,
+    "Y": 931,
+    "X": 386
+   }
+  },
+  "hanna_hold": {
+   "works": 14,
+   "groups": 7,
+   "pairs": 10,
+   "within_10pct": 0,
+   "references": {
+    "Relevance": {
+     "decisive": 9,
+     "length_right": 9,
+     "observed_wrong": 6,
+     "direct_wrong": 3,
+     "direct_right": 3,
+     "reference_tied": 1,
+     "observed_right": 3,
+     "direct_tie": 3
+    },
+    "Coherence": {
+     "decisive": 9,
+     "length_right": 7,
+     "observed_wrong": 5,
+     "direct_wrong": 3,
+     "reference_tied": 1,
+     "length_wrong": 2,
+     "observed_right": 3,
+     "direct_right": 3,
+     "observed_tie": 1,
+     "direct_tie": 3
+    },
+    "Empathy": {
+     "decisive": 10,
+     "length_wrong": 4,
+     "observed_right": 7,
+     "direct_right": 5,
+     "direct_wrong": 2,
+     "length_right": 6,
+     "observed_tie": 1,
+     "direct_tie": 3,
+     "observed_wrong": 2
+    },
+    "Surprise": {
+     "reference_tied": 1,
+     "decisive": 9,
+     "length_wrong": 5,
+     "observed_right": 4,
+     "direct_wrong": 2,
+     "direct_right": 4,
+     "length_right": 4,
+     "observed_tie": 1,
+     "direct_tie": 3,
+     "observed_wrong": 4
+    },
+    "Engagement": {
+     "reference_tied": 3,
+     "decisive": 7,
+     "length_right": 7,
+     "observed_wrong": 4,
+     "direct_right": 3,
+     "observed_tie": 1,
+     "observed_right": 2,
+     "direct_tie": 3,
+     "direct_wrong": 1
+    },
+    "Complexity": {
+     "decisive": 10,
+     "length_right": 9,
+     "observed_wrong": 5,
+     "direct_wrong": 2,
+     "direct_right": 5,
+     "length_wrong": 1,
+     "observed_right": 4,
+     "observed_tie": 1,
+     "direct_tie": 3
+    }
+   },
+   "decisions": {
+    "N": 1854,
+    "Y": 450,
+    "X": 188
+   }
+  },
+  "benchmark_fit": {
+   "works": 32,
+   "groups": 2,
+   "pairs": 16,
+   "within_10pct": 16,
+   "references": {
+    "q3": {
+     "decisive": 9,
+     "length_right": 4,
+     "observed_wrong": 4,
+     "direct_wrong": 5,
+     "length_wrong": 5,
+     "observed_right": 5,
+     "reference_tied": 7,
+     "direct_right": 2,
+     "direct_tie": 2
+    },
+    "q5": {
+     "decisive": 14,
+     "length_right": 6,
+     "observed_wrong": 6,
+     "direct_wrong": 5,
+     "direct_right": 7,
+     "observed_right": 8,
+     "length_wrong": 7,
+     "direct_tie": 2,
+     "length_tie": 1,
+     "reference_tied": 2
+    },
+    "q14": {
+     "decisive": 11,
+     "length_right": 6,
+     "observed_wrong": 4,
+     "direct_wrong": 3,
+     "length_wrong": 4,
+     "observed_right": 7,
+     "direct_right": 5,
+     "reference_tied": 5,
+     "direct_tie": 3,
+     "length_tie": 1
+    },
+    "q15": {
+     "decisive": 11,
+     "length_right": 7,
+     "observed_wrong": 6,
+     "direct_wrong": 6,
+     "length_wrong": 3,
+     "observed_right": 5,
+     "reference_tied": 5,
+     "direct_tie": 3,
+     "direct_right": 2,
+     "length_tie": 1
+    }
+   },
+   "decisions": {
+    "Y": 2145,
+    "N": 3177,
+    "X": 374
+   }
+  },
+  "benchmark_hold": {
+   "works": 16,
+   "groups": 1,
+   "pairs": 8,
+   "within_10pct": 8,
+   "references": {
+    "q3": {
+     "decisive": 8,
+     "length_wrong": 3,
+     "observed_wrong": 3,
+     "direct_right": 6,
+     "length_right": 5,
+     "observed_right": 5,
+     "direct_wrong": 2
+    },
+    "q5": {
+     "decisive": 7,
+     "length_wrong": 4,
+     "observed_wrong": 4,
+     "direct_right": 4,
+     "reference_tied": 1,
+     "length_right": 3,
+     "observed_right": 3,
+     "direct_wrong": 3
+    },
+    "q14": {
+     "decisive": 4,
+     "length_wrong": 2,
+     "observed_wrong": 1,
+     "direct_right": 4,
+     "length_right": 2,
+     "observed_right": 3,
+     "reference_tied": 4
+    },
+    "q15": {
+     "decisive": 6,
+     "length_wrong": 3,
+     "observed_wrong": 2,
+     "direct_right": 4,
+     "length_right": 3,
+     "observed_right": 4,
+     "reference_tied": 2,
+     "direct_wrong": 2
+    }
+   },
+   "decisions": {
+    "Y": 1116,
+    "N": 1531,
+    "X": 201
+   }
+  },
+  "Standard-Ebooks_fit": {
+   "works": 12,
+   "groups": 2,
+   "pairs": 6,
+   "within_10pct": 6,
+   "references": {},
+   "decisions": {
+    "Y": 2006,
+    "N": 21,
+    "X": 109
+   }
+  }
+ },
+ "windows": [
+  {
+   "works": 46,
+   "words": 55242,
+   "calls": {
+    "all": {
+     "calls": 322,
+     "input": 964004,
+     "output": 142722,
+     "cached": 94976,
+     "seconds": 585.7188004696509
+    },
+    "rubric": {
+     "calls": 276,
+     "input": 873380,
+     "output": 139018,
+     "cached": 12800,
+     "seconds": 567.677401594643
+    },
+    "direct": {
+     "calls": 46,
+     "input": 90624,
+     "output": 3704,
+     "cached": 82176,
+     "seconds": 18.04139887500787
+    }
+   },
+   "digest": "5a7081e61067c6162b031079bc805977a108dea91664264e4c781bb80b63673d"
+  },
+  {
+   "works": 48,
+   "words": 62408,
+   "calls": {
+    "all": {
+     "calls": 336,
+     "input": 1033482,
+     "output": 151789,
+     "cached": 90368,
+     "seconds": 612.1631073330063
+    },
+    "rubric": {
+     "calls": 288,
+     "input": 934980,
+     "output": 147909,
+     "cached": 0,
+     "seconds": 593.1915808821213
+    },
+    "direct": {
+     "calls": 48,
+     "input": 98502,
+     "output": 3880,
+     "cached": 90368,
+     "seconds": 18.971526450884994
+    }
+   },
+   "digest": "812b1c5e6656d555d032484e20c25c145654ceba6209968321bfdf8144d2776e"
+  },
+  {
+   "works": 48,
+   "words": 40704,
+   "calls": {
+    "all": {
+     "calls": 336,
+     "input": 830622,
+     "output": 147176,
+     "cached": 85248,
+     "seconds": 592.2712758799898
+    },
+    "rubric": {
+     "calls": 288,
+     "input": 761100,
+     "output": 143445,
+     "cached": 22016,
+     "seconds": 574.2825303318969
+    },
+    "direct": {
+     "calls": 48,
+     "input": 69522,
+     "output": 3731,
+     "cached": 63232,
+     "seconds": 17.988745548092993
+    }
+   },
+   "digest": "7eda4df93cfaa79be19d24d0d0245b44f71a4b248ba01824989fcc646681c8ff"
+  },
+  {
+   "works": 50,
+   "words": 30039,
+   "calls": {
+    "all": {
+     "calls": 350,
+     "input": 772721,
+     "output": 153100,
+     "cached": 71680,
+     "seconds": 610.6952094391454
+    },
+    "rubric": {
+     "calls": 300,
+     "input": 713518,
+     "output": 149158,
+     "cached": 22528,
+     "seconds": 592.2362491812091
+    },
+    "direct": {
+     "calls": 50,
+     "input": 59203,
+     "output": 3942,
+     "cached": 49152,
+     "seconds": 18.45896025793627
+    }
+   },
+   "digest": "88f1914f540f0f707669760f2dba21343ae0245e4a0aaf3dc15f40904e49aa34"
+  }
+ ]
+}
